@@ -36,7 +36,7 @@
   ]
  },
  "234": {
-  "_why": "Spec §6 rule 4: the ICJ advisory opinion of 19 July 2024 finds Israel's presence in the Occupied Palestinian Territory unlawful (occupying power), while rule 2 would make Israel blue: the rules point opposite ways, so grey. The fighting is in Gaza, so Palestine is the main theatre.",
+  "_why": "Spec §6 rule 4: the ICJ advisory opinion of 19 July 2024 finds Israel's presence in the Occupied Palestinian Territory unlawful (occupying power), while rule 2 would make Israel blue: the rules point opposite ways, so grey. The fighting is in Gaza, so Palestine is the main theatre. Start: issue #15, the helper start date was dropped and the build fell back to UCDP's 2021 episode start; the current war dates from 7 October 2023 (UN News that day). Roots stay with the helper (1948, UCDP).",
   "countries": [
    "Palestine",
    "Israel"
@@ -52,6 +52,11 @@
     "basis": null,
     "basisSrc": null
    }
+  },
+  "start": {
+   "date": "2023-10-07",
+   "label": "Hamas-led attack on Israel from Gaza; Israel declares a state of war and strikes Gaza",
+   "src": "https://news.un.org/en/story/2023/10/1142012"
   }
  },
  "302": {
