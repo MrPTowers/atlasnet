@@ -485,6 +485,9 @@ function attachTex(){let m;try{m=world.globeMaterial()}catch(e){}if(!m||!m.map||
 const HI={f:0,on:false,LAT:85.0511,packs:{},want:new Set(),R:100};
 async function hiLoad(){try{const r=await fetch('img/tiles/index.json');if(!r.ok)return;HI.idx=await r.json();HI.has=new Set(HI.idx.packs);
   const b=new Image();b.src='img/tiles/base.jpg';[HI.ib]=await Promise.all([ibCheck(),b.decode()]);HI.base=b;
+  /* tiles crop base.jpg all the time: from an <img> each createImageBitmap call copies the whole picture on the main thread
+     (25-40 ms), from an ImageBitmap it takes ~1 ms, so convert it once */
+  if(HI.ib)try{HI.base=await createImageBitmap(b)}catch(e){}
   const p=document.createElement('canvas');p.width=p.height=1;const px=p.getContext('2d');px.fillStyle=`rgb(${HI.idx.water},${HI.idx.water},${HI.idx.water})`;px.fillRect(0,0,1,1);HI.PH=p.toDataURL();
   HI.on=true}catch(e){HI.on=false}}
 /* can this browser crop, scale and flip an image off the main thread? (createImageBitmap with resize + imageOrientation:'flipY';
@@ -501,6 +504,7 @@ function hiStart(){if(!HI.on||HI.gl)return;const gm=world.globeMaterial();let gr
  /* the old sphere is hidden (the engine does that); only two small caps of it remain for the poles, which Mercator tiles don't reach */
  const G=gl.geometry.constructor;HI.cap=(t0,t1,mat)=>{const g=new G(HI.R*.9995,64,3,0,Math.PI*2,t0,t1-t0),uv=g.attributes.uv,n=uv.count;/* just under the tiles where they overlap */
    for(let i=0;i<n;i++){const iy=Math.floor(i/65);uv.setY(i,1-(t0+(t1-t0)*iy/3)/Math.PI)}const m=new gl.constructor(g,mat);m.rotation.copy(gl.rotation);gl.parent.add(m);return m};
+ {const sc=world.scene(),pre=sc.onBeforeRender;sc.onBeforeRender=function(){hiVis();if(pre)return pre.apply(this,arguments)}}/* tile visibility, right before each render */
  buildBase(null,true);drawPolys();requestAnimationFrame(hiTick);hiBorders()}
 /* tiles blend the colour layer (MAP.cv, equirectangular) into their own shading: one pass instead of a second transparent globe */
 function hiShader(sh){const u=this.userData.ov||[-180,360];sh.uniforms.ovMap={value:MAP.tex};sh.uniforms.ovL0={value:u[0]};sh.uniforms.ovLs={value:u[1]};
@@ -513,25 +517,35 @@ function hiShader(sh){const u=this.userData.ov||[-180,360];sh.uniforms.ovMap={va
   'vec2 dq=vec2(fract(vOv.x-ovBox.x),vOv.y-ovBox.y)/max(ovBox.zw,1e-6);vec4 dv=texture2D(ovDet,clamp(dq,0.,1.));dv.a*=smoothstep(.006,.012,sampledDiffuseColor.g);'+
   'ov=mix(ov,dv,step(1e-6,ovBox.z)*step(dq.x,1.)*step(0.,dq.y)*step(dq.y,1.));'+
   'ov.a*=step(abs(vOv.y-.5),.466);if(rvU.z>.5)ov=rvApply(ov);diffuseColor.rgb=mix(diffuseColor.rgb,ov.rgb,ov.a);')}/* not the painted polar caps (beyond 84°) */
+/* what the camera can see: a circle around the point below it (the camera always looks at the globe's centre) */
+function hiSeen(){const pv=world.pointOfView(),D=Math.PI/180,asp=innerWidth/innerHeight,vr=Math.min(Math.acos(1/(1+pv.altitude)),1.3*pv.altitude*Math.tan(world.camera().fov*D/2)*Math.hypot(1,Math.max(asp,1/asp))),
+  cv=Math.cos(vr),sl=Math.sin(pv.lat*D),cl=Math.cos(pv.lat*D);
+ return m=>{let b=m.__b;if(!b){const [l,x,y]=m.__key.split('/').map(Number),n=2**l,la=t=>Math.atan(Math.sinh(Math.PI*(1-2*t/n)))/D;b=m.__b=[x/n*360-180,(x+1)/n*360-180,la(y+1),la(y)]}
+  /* nearest point of the tile to the view centre, then its angular distance */
+  const c=(b[0]+b[1])/2,h=(b[1]-b[0])/2,lng=c+Math.max(-h,Math.min(h,(pv.lng-c+540)%360-180)),lat=Math.max(b[2],Math.min(b[3],pv.lat));
+  return sl*Math.sin(lat*D)+cl*Math.cos(lat*D)*Math.cos((lng-pv.lng)*D)>cv}}
+/* which tiles draw, every frame just before the render (the engine adds tiles inside its own update, after hiTick):
+   a tile still holding the placeholder (or still loading it) would show black, so it is hidden. Only the next-coarser level is kept
+   as gap filler, except while in-view tiles of these two levels are unpainted (a fast zoom can jump two levels): then every coarser
+   painted tile in view stays on underneath until they are painted. Coarser tiles draw after the current level and pushed back,
+   so the depth test drops them wherever a sharp tile exists. m.__on = in view at a level that wants a sharp image (used by hiTick). */
+function hiVis(){const te=HI.te;if(!te)return;const L=te.level,seen=hiSeen(),fill=[];let gaps=0;
+ for(const m of te.children){const mt=m.material,mp=mt&&mt.map;if(!mp)continue;/* the engine's backing sphere has no map */
+  if(!m.__key){const key=mp.__k?mp.__k.key:mp.image&&(mp.image.src||'').split('#')[1];if(!key){m.visible=false;continue}m.__key=key;m.__lv=+key.split('/')[0]}
+  const d=L-m.__lv,near=d<2,on=near&&seen(m),k=mp.__k;m.__on=on;
+  if(near)m.visible=!!k;else{m.visible=false;if(k&&seen(m))fill.push(m)}if(near&&!k&&on)gaps++;
+  if(d>0){if(m.renderOrder!==d){m.renderOrder=d;mt.polygonOffset=true;mt.polygonOffsetFactor=1;mt.polygonOffsetUnits=4*d}}else if(m.renderOrder){m.renderOrder=0;mt.polygonOffset=false}}
+ if(gaps){for(const m of fill)m.visible=true;HI.dirty=true}HI.gapStat=[gaps,gaps?fill.length:0]}
 function hiTick(){requestAnimationFrame(hiTick);/* tiles arrive asynchronously: look for unpainted ones a few times a second (a short loop over the visible tiles) */
  if(++HI.f%6&&!HI.dirty)return;if(!HI.caps&&HI.te){const t=HI.te.children.find(m=>m.material&&m.material.map&&m.material.map.__k);
   if(t){const M=new t.material.constructor({map:MAP.tex}),c=(90-HI.LAT+.1)*Math.PI/180;HI.caps=[HI.cap(0,c,M),HI.cap(Math.PI-c,Math.PI,M)]}}/* polar caps, shaded like the tiles */
  if(!HI.te){world.scene().traverse(o=>{if(!HI.te&&o.type==='Group'&&'tileUrl' in o&&o.tileUrl)HI.te=o});if(!HI.te)return;
   /* the engine's black backing sphere has 32k triangles; a coarser one does the same job */
   const bk=HI.te.children.find(m=>!m.material.map&&m.geometry.parameters&&m.geometry.parameters.radius<HI.R);if(bk){const G=bk.geometry.constructor,p=bk.geometry.parameters;bk.geometry.dispose();bk.geometry=new G(p.radius,48,24)}}HI.dirty=false;
- /* what the camera can see: a circle around the point below it (the camera always looks at the globe's centre) */
- const pv=world.pointOfView(),D=Math.PI/180,asp=innerWidth/innerHeight,vr=Math.min(Math.acos(1/(1+pv.altitude)),1.3*pv.altitude*Math.tan(world.camera().fov*D/2)*Math.hypot(1,Math.max(asp,1/asp))),
-  cv=Math.cos(vr),sl=Math.sin(pv.lat*D),cl=Math.cos(pv.lat*D);
- const seen=m=>{let b=m.__b;if(!b){const [l,x,y]=m.__key.split('/').map(Number),n=2**l,la=t=>Math.atan(Math.sinh(Math.PI*(1-2*t/n)))/D;b=m.__b=[x/n*360-180,(x+1)/n*360-180,la(y+1),la(y)]}
-  /* nearest point of the tile to the view centre, then its angular distance */
-  const c=(b[0]+b[1])/2,h=(b[1]-b[0])/2,lng=c+Math.max(-h,Math.min(h,(pv.lng-c+540)%360-180)),lat=Math.max(b[2],Math.min(b[3],pv.lat));
-  return sl*Math.sin(lat*D)+cl*Math.cos(lat*D)*Math.cos((lng-pv.lng)*D)>cv};
- const L=HI.te.level,todo=[],down=[];for(const m of HI.te.children){const mp=m.material&&m.material.map;if(!mp||!mp.image)continue;const k=mp.__k,key=k?k.key:(mp.image.src||'').split('#')[1];if(!key)continue;m.__key=key;
-  /* coarser tiles the engine keeps underneath: draw them after the current level and pushed back, so the depth test drops them wherever a sharp tile exists */
-  const lv=+key.split('/')[0],d=L-lv,mt=m.material;m.visible=d<2;/* only the next-coarser level is kept as gap filler */if(d>0){m.renderOrder=d;mt.polygonOffset=true;mt.polygonOffsetFactor=1;mt.polygonOffsetUnits=4*d}else if(m.renderOrder){m.renderOrder=0;mt.polygonOffset=false}
+ const L=HI.te.level,todo=[],down=[];for(const m of HI.te.children){const mp=m.material&&m.material.map,key=m.__key;if(!mp||!mp.image||!key)continue;const k=mp.__k,lv=m.__lv,d=L-lv;
   /* the engine keeps every tile it ever made down to the current level (all 64 at zoom 3, most of the world at zoom 4): only tiles
      in view ask for a sharper image; the rest get a cheap one, painted last, so they aren't blank if the view comes back to them */
-  const on=m.__on=m.visible&&seen(m);if(on)m.__seen=HI.f;if(m.__busy)continue;
+  const on=m.__on;if(on)m.__seen=HI.f;if(m.__busy)continue;
   if(k&&k.low&&on){if(k.low==='b3')hiB3();else{const P=HI.packs[k.low];if(P)P.t=HI.f;else hiPack(k.low)}}
   if(!k)todo.push([on?d:9,m,key]);else if(on&&k.low&&(k.low==='b3'?HI.b3:(HI.packs[k.low]||{}).img))todo.push([d,m,key]);
   /* a sharp tile (zoom 3+) out of view for ~10 s goes back to a cheap 128 px image, so panning around doesn't pile up
