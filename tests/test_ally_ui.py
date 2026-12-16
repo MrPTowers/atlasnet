@@ -169,6 +169,9 @@ def test_clear_all_no_error(browser):
 
 def test_leave_mode_while_playing(browser):
     pg = boot(browser)
+    # News draws arcs only for a selected story or with COUNTRY OVERLAY on (since d9700ba): turn the overlay on
+    pg.wait_for_selector('[data-ov]', state='attached')
+    pg.evaluate('()=>document.querySelector("[data-ov]").click()')
     pg.wait_for_function('()=>{const n=__atlas.world.arcsData().length,o=window.__n;window.__n=n;return n>0&&n===o}', polling=600, timeout=30000)
     news_arcs = pg.evaluate('()=>__atlas.world.arcsData().length')
     news_mk = pg.evaluate('()=>!!(__atlas.MK.br&&__atlas.MK.br.visible)')
@@ -488,6 +491,7 @@ def test_country_label_white_unless_news_overlay(browser):
     n = pg.evaluate('()=>Object.keys(__atlas.S.heat)[0]')
     bg = lambda: pg.evaluate('()=>getComputedStyle(document.querySelector(".tag .n")).backgroundColor')
     pg.evaluate('n=>openCountry(n,false)', n)
+    pg.wait_for_selector('.tag .n')  # globe.gl attaches the label on its next render
     assert bg() == 'rgb(255, 255, 255)'
     pg.evaluate('()=>document.querySelector("[data-ov]").click()')
     assert bg() != 'rgb(255, 255, 255)'
