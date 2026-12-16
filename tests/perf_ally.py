@@ -1,11 +1,14 @@
 """Alliances mode frame timing: idle fps, then the 1946→2026 timeline play, at desktop and phone viewports.
-Needs the local server (python -m http.server 8765 --directory site). SwiftShader numbers are far below a real GPU;
+Needs the local server (python -m http.server 8765 --directory site). Usage: python tests/perf_ally.py [swiftshader|gpu]. SwiftShader numbers are far below a real GPU;
 use them to compare versions, and the browser pane / a phone for absolute figures."""
 import json
+import sys
 from playwright.sync_api import sync_playwright
 
 URL = 'http://localhost:8765/index.html'
-ARGS = ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist']
+MODE_ARG = sys.argv[1] if len(sys.argv) > 1 else 'swiftshader'  # 'gpu' = the machine's real GPU (D3D11), as in perf_fly.py
+ARGS = {'gpu': ['--enable-gpu', '--ignore-gpu-blocklist', '--use-angle=d3d11', '--enable-zero-copy'],
+        'swiftshader': ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist']}[MODE_ARG]
 IDLE = '''async()=>{let n=0;const t0=performance.now();await new Promise(r=>{(function f(t){n++;if(t-t0<2500)requestAnimationFrame(f);else r()})(t0)});return +(n/2.5).toFixed(1)}'''
 PLAY = '''async()=>{const A=__atlas.ally;A.allySetYear(1946);await new Promise(r=>setTimeout(r,1500));
  const lt=[];const ob=new PerformanceObserver(l=>{for(const e of l.getEntries())lt.push(Math.round(e.duration))});ob.observe({entryTypes:['longtask']});

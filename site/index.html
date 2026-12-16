@@ -377,7 +377,7 @@ const visible=()=>stories().filter(s=>S.on.has(s.cat));
 function heat(){const m={};for(const s of visible())for(const c of s.countries){(m[c]=m[c]||{n:0,cats:{}}).n++;m[c].cats[s.cat]=(m[c].cats[s.cat]||0)+1}
  let mx=1;for(const k in m){mx=Math.max(mx,m[k].n);m[k].cat=Object.entries(m[k].cats).sort((a,b)=>b[1]-a[1]||PRI.indexOf(a[0])-PRI.indexOf(b[0]))[0][0]}S.max=mx;return m}
 /* 2D countries: borders and fills are painted onto the globe's surface image (no 3D meshes) */
-const MAP={W:4096,rects:[]};MAP.H=MAP.W/2;MAP.cv=document.createElement('canvas');MAP.cv.width=MAP.W;MAP.cv.height=MAP.H;MAP.ctx=MAP.cv.getContext('2d');
+const MAP={W:4096,rects:[]};MAP.H=MAP.W/2;MAP.cv=document.createElement('canvas');MAP.cv.width=MAP.W;MAP.cv.height=MAP.H;MAP.ctx=MAP.cv.getContext('2d',{willReadFrequently:true});
 const px=(lng,lat)=>[(lng+180)/360*MAP.W,(90-lat)/180*MAP.H];
 function buildPaths(){for(const f of S.countries){const p=new Path2D(),g=f.geometry,polys=g.type==='Polygon'?[g.coordinates]:g.coordinates;let wrap=false;
  for(const poly of polys)for(const r of poly){r.forEach(([x,y],i)=>{if(x>180||x<-180)wrap=true;const [a,b]=px(x,y);i?p.lineTo(a,b):p.moveTo(a,b)});p.closePath()}
@@ -426,10 +426,12 @@ function bbPx(b){const pad=6,x0=Math.max(0,Math.floor((b[0]+180)/360*MAP.W)-pad)
  y0=Math.max(0,Math.floor((90-b[3])/180*MAP.H)-pad),y1=Math.min(MAP.H,Math.ceil((90-b[1])/180*MAP.H)+pad);
  return {x:x0,y:y0,w:x1-x0,h:y1-y0}}
 /* a country's patches: its box, plus the copy each() paints one world-width over when it crosses the antimeridian */
+function rectU(u,r){const x=Math.min(u.x,r.x),y=Math.min(u.y,r.y);return {x,y,w:Math.max(u.x+u.w,r.x+r.w)-x,h:Math.max(u.y+u.h,r.y+r.h)-y}}
 function bbRects(f){const b=f.bb,R=[bbPx(b)];if(b[2]>180)R.push(bbPx([-180,b[1],b[2]-360,b[3]]));if(b[0]<-180)R.push(bbPx([b[0]+360,b[1],180,b[3]]));return R}
 /* fills and outlines, in colour-layer pixels; k scales the line widths (the detail canvas draws the same at a finer scale) */
-/* the selected country's highlight moved from a to b (either may be null): repaint just those two patches when they're compact */
-function hlRedraw(a,b){if(a===b)return;for(const n of [a,b]){if(!n)continue;const f=S.byName[n];if(!f||f.wrap){drawPolys();return}drawPolysRegion(bbPx(f.bb))}}
+/* the selected country's highlight moved from a to b (either may be null): repaint just those two patches
+   (an antimeridian country patches both of its copies: a full repaint re-uploads the whole 4096x2048 layer, a 80-170 ms frame) */
+function hlRedraw(a,b){if(a===b)return;for(const n of [a,b]){if(!n)continue;const f=S.byName[n];if(!f||!f.bb){drawPolys();return}for(const r of bbRects(f))drawPolysRegion(r)}}
 function paintPolys(x,k){const H=S.heat;x.lineJoin='round';
  if(S.mode==='conf'){paintConf(x,k);return}
  if(S.mode==='ally'){paintAlly(x,k);return}
@@ -1262,13 +1264,15 @@ function allyArcs(){const A=[],y=S.ally.year;
  for(const g of allyShownGroups()){const h=g.hub&&S.byName[g.hub];if(!h)continue;const [hl,ha]=h.properties.c;
   const add=(n,alpha)=>{const f=S.byName[n];if(!f||n===g.hub)return;const [l,a]=f.properties.c;A.push({startLat:ha,startLng:hl,endLat:a,endLng:l,col:g.colour,alpha,ally:true,g:g.id,lbl:g.name})};
   for(const n of allyMembers(g,y))add(n,.9);for(const n of allyDim(g,y))add(n,.35)}return A}
-/* a timeline step repaints only the countries whose status changed (their patches), or everything when a changed country
-   wraps the antimeridian or many changed at once */
+/* a timeline step repaints only the countries whose status changed (their patches); when many changed at once, one union
+   rectangle of their patches (each patch repaints every country under its clip), or everything when that covers half the layer */
 const ALLY_STATS={full:0,region:0,last:[]};
 function allyYearRepaint(y0,y1){const ch=[];let wrap=false;
  for(const f of S.countries){const n=f.properties.n,a=allyState(n,y0),b=allyState(n,y1);if(a.full.join()!==b.full.join()||a.dim.join()!==b.dim.join()){ch.push(f);if(!f.bb)wrap=true}}
  ALLY_STATS.last=ch.map(f=>f.properties.n);S.ally.painted=y1;
- if(wrap||ch.length>25){ALLY_STATS.full++;drawPolys()}else for(const f of ch)for(const r of bbRects(f)){ALLY_STATS.region++;drawPolysRegion(r)}
+ if(!wrap&&ch.length>25){let u=null;for(const f of ch)for(const r of bbRects(f))u=u?rectU(u,r):{...r};
+  if(u&&u.w*u.h<MAP.W*MAP.H/2){ALLY_STATS.region++;drawPolysRegion(u);ch.length=0}else wrap=true}
+ if(wrap){ALLY_STATS.full++;drawPolys()}else for(const f of ch)for(const r of bbRects(f)){ALLY_STATS.region++;drawPolysRegion(r)}
  allySetArcs()}
 /* hands globe.gl a new arc list only when it differs (a new list rebuilds every arc mesh) */
 function allySetArcs(force){const A=allyArcs(),key=A.map(a=>a.g+a.endLat+','+a.endLng+a.alpha).join('|');if(!force&&key===allySetArcs.key)return;allySetArcs.key=key;world.arcsData(A);ARC.set(A)}
@@ -1442,7 +1446,7 @@ function confPaintSel(x,k,c){const A=S.conf.areas,ct=c.control||{},known=!!A&&ct
 function confPatch(c){const fs=[...(c.countries||[]).map(n=>S.byName[n]).filter(Boolean),...(S.conf.areas||[]).map(o=>o.f)];
  if(fs.some(f=>f.wrap||!f.bb)){CONF_STATS.full++;CONF_STATS.last='full';drawPolys();return}CONF_STATS.region++;CONF_STATS.last='region';
  /* one union rectangle: each patch repaints every conflict under its clip, so a province per patch costs n paints */
- let u=null;for(const f of fs)for(const r of bbRects(f))u=u?{x:Math.min(u.x,r.x),y:Math.min(u.y,r.y),w:Math.max(u.x+u.w,r.x+r.w)-Math.min(u.x,r.x),h:Math.max(u.y+u.h,r.y+r.h)-Math.min(u.y,r.y)}:{...r};
+ let u=null;for(const f of fs)for(const r of bbRects(f))u=u?rectU(u,r):{...r};
  CONF_STATS.rects=u?1:0;if(u)drawPolysRegion(u)}
 function confArcs(c){const A=[];if(!c||!c.centre)return A;const [el,ea]=c.centre;
  for(const b of c.backers||[]){const f=S.byName[b.n];if(!f)continue;const P=PLACES.D&&PLACES.D[b.n],[l,a]=P&&(P.k||P.g)||f.properties.c,s=confSide(c,b.side),p=s&&s.parties&&s.parties[0];

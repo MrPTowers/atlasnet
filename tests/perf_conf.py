@@ -1,12 +1,15 @@
 """Conflict mode frame timing per phase: enter the mode, select the biggest war, deselect, select the admin1 conflict with
 the most provinces, back to News. Desktop 1440x900, then phone 390x844 with 4x CPU throttle. Prints max / p95 frame ms.
-Needs the local server (python -m http.server 8765 --directory site). SwiftShader numbers are far below a real GPU:
+Needs the local server (python -m http.server 8765 --directory site). Usage: python tests/perf_conf.py [swiftshader|gpu]. SwiftShader numbers are far below a real GPU:
 use them to compare versions; the plan's bar is desktop max frame <= 50 ms in every phase."""
 import json
+import sys
 from playwright.sync_api import sync_playwright
 
 URL = 'http://localhost:8765/index.html'
-ARGS = ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist']
+MODE_ARG = sys.argv[1] if len(sys.argv) > 1 else 'swiftshader'  # 'gpu' = the machine's real GPU (D3D11), as in perf_fly.py
+ARGS = {'gpu': ['--enable-gpu', '--ignore-gpu-blocklist', '--use-angle=d3d11', '--enable-zero-copy'],
+        'swiftshader': ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist']}[MODE_ARG]
 # run an action, then keep sampling frames for `ms`; frame gaps + long tasks while it settles
 PHASE = '''async([act,ms])=>{const lt=[];const ob=new PerformanceObserver(l=>{for(const e of l.getEntries())lt.push(Math.round(e.duration))});
  ob.observe({entryTypes:['longtask']});const fr=[];let last=performance.now(),run=true;
