@@ -23,6 +23,9 @@ NATIONAL_ONLY = {'MLT', 'NPL', 'BHS', 'AIA', 'VNM', 'LAO'}
 RENAME = {'Næ̆gĕnahira paḷāta': 'Eastern', 'Uturu paḷāta': 'Northern', 'Vayamba paḷāta': 'North Western', 'Basnāhira paḷāta': 'Western',
           'Dakuṇu paḷāta': 'Southern', 'Sabaragamuva paḷāta': 'Sabaragamuwa', 'Ūva paḷāta': 'Uva', 'Madhyama paḷāta': 'Central',
           'Uturumæ̆da paḷāta': 'North Central', 'Repuplika Srpska': 'Republika Srpska'}
+# admin-1 units Natural Earth files under another country: Crimea (UA-43) and Sevastopol (UA-40) are under Russia there, while UN GA
+# resolution 68/262 affirms Ukraine's borders; Conflict mode's Russia-Ukraine control areas (data/conflicts/control.json) need them in UKR.json
+EXTRA = {'UKR': ('UA-43', 'UA-40')}
 IRL_PROV = {'Connacht': ['Galway', 'Leitrim', 'Mayo', 'Roscommon', 'Sligo'], 'Ulster': ['Cavan', 'Donegal', 'Monaghan']}
 
 def pop(name):
@@ -62,7 +65,8 @@ index, meta = {}, {}
 for name, c in cal.items():
     a3 = c['iso3']
     if a3 in done or not any(e.get('direct') and e.get('type') in ('legislative', 'presidential', 'governor') for e in c['elections']): continue
-    fs = feats.get(NE_CODE.get(a3, a3), [])
+    code = NE_CODE.get(a3, a3)
+    fs = feats.get(code, []) + [f for k, v in feats.items() if k != code for f in v if f['properties'].get('iso_3166_2') in EXTRA.get(a3, ())]
     if a3 == 'HRV':  # Natural Earth labels Pozega-Slavonia as a second Brod-Posavina; the northern one is Pozega
         dup = sorted([f for f in fs if f['properties']['iso_3166_2'] == 'HR-12'], key=lambda f: -shape(f['geometry']).centroid.y)
         if len(dup) == 2:
