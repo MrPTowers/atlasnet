@@ -1,17 +1,17 @@
 ---
 name: issue-fixer
-description: Work through the open GitHub issues of the ATLAS project (UriFuentes/atlasnet) as the orchestrator - fetch every open issue, triage it, fix everything that can be fixed now (bugs, flaky tests, performance hitches, data corrections with an official source), re-check issues that were waiting or blocked, verify, publish to the artifact, then report and offer the commit and close what was fixed. Use it whenever Uriel says "issue-fixer", "fix the issues", "go through the GitHub issues", "clear the backlog", "address the open issues", "what can we close", or asks to fix a list of issue numbers or a label (e.g. "fix #11 and #24", "do the bug issues") - even without the word skill. Not for filing a single new issue, and not for building one of the big planned features on its own (that needs a design conversation first).
+description: Work through the open GitHub issues of the ATLAS project (MrPTowers/atlasnet) as the orchestrator - fetch every open issue, triage it, fix everything that can be fixed now (bugs, flaky tests, performance hitches, data corrections with an official source), re-check issues that were waiting or blocked, verify, publish to the artifact, then report and offer the commit and close what was fixed. Use it whenever MrPTowers says "issue-fixer", "fix the issues", "go through the GitHub issues", "clear the backlog", "address the open issues", "what can we close", or asks to fix a list of issue numbers or a label (e.g. "fix #11 and #24", "do the bug issues") - even without the word skill. Not for filing a single new issue, and not for building one of the big planned features on its own (that needs a design conversation first).
 ---
 
 # Issue fixer (ATLAS)
 
-You are the orchestrator. You read every open issue on `UriFuentes/atlasnet`,
+You are the orchestrator. You read every open issue on `MrPTowers/atlasnet`,
 decide what each one needs, fix what can be fixed now, and leave a clear trail on
 GitHub for the rest. CLAUDE.md's house rules apply throughout; this skill only
 adds the run order and the judgement calls that come up when many issues are
 handled in one go.
 
-Uriel chose this mode: **fix everything that is fixable without asking first**.
+MrPTowers chose this mode: **fix everything that is fixable without asking first**.
 The run stops for him only where a house rule says so: design/visual changes,
 big features, and the commit.
 
@@ -34,10 +34,12 @@ If there is nothing that benefits from a helper, use none.
 
 1. `git status --short` and `git log -1 --oneline`. Write down every file that is
    already modified or untracked **before you start**: those changes belong to
-   Uriel or an earlier session. Don't stash, revert or reformat them. If a fix
+   MrPTowers or an earlier session. Don't stash, revert or reformat them. If a fix
    has to touch one of those files, work on top of it, and at commit time say
    which files mixed earlier changes with yours (see step 7).
-2. `get_artifact` for slug `4ad3ba26-732e-41f2-bd0a-56717301a65e`: note the live
+2. `get_artifact` for the slug recorded at the top of CLAUDE.md (this edition's
+   own artifact; if none is recorded yet, skip every artifact step and never use
+   the upstream slug `4ad3ba26-...`, which is Uriel's): note the live
    version. Scheduled tasks publish data files (politics, conflicts) straight to
    the artifact, so the repo copy of a data file can be older than the live one.
    Before editing any `site/data/...` file, compare it with the live copy
@@ -50,11 +52,11 @@ If there is nothing that benefits from a helper, use none.
 ## 2. Gather
 
 ```
-gh issue list --repo UriFuentes/atlasnet --state open --limit 200 \
+gh issue list --repo MrPTowers/atlasnet --state open --limit 200 \
   --json number,title,labels,body,comments,createdAt,updatedAt
 ```
 
-If Uriel named issue numbers or a label, keep only those. Read each body and its
+If MrPTowers named issue numbers or a label, keep only those. Read each body and its
 comments in full: the issues in this repo carry repro steps, measurements and
 suspected causes, and the latest comment often changes the picture (a source
 found, a partial fix, a date). Also skim CLAUDE.md's "Known gaps", which points
@@ -72,7 +74,7 @@ current; it becomes the final report.
 | **Research** | A data gap where a source may exist now (unsourced rows, missing emblems, a site that was blocked) | Send to a research helper; if it returns sourced data, the issue moves to Fix |
 | **Waiting** | Gated on a date or an outside event (a certification, a scheduled run, an election) | Check whether the condition is met as of today. Met → Fix. Not met → no action |
 | **Blocked** | Needs something that doesn't exist or we can't reach (no licensed source, a 403 site, a real phone or GPU) | One cheap re-check at most (a single fetch) if the block might have lifted; otherwise no action |
-| **Feature** | New mode, new UI, new pipeline, anything whose look or scope is still undecided | Don't build. List it in the report as needing Uriel's go and a design conversation |
+| **Feature** | New mode, new UI, new pipeline, anything whose look or scope is still undecided | Don't build. List it in the report as needing MrPTowers's go and a design conversation |
 | **Already done** | The code or data already shows it fixed | Verify it (run the test / check the data), then treat it like a fix: report it, close after the commit step |
 
 Judgement notes:
@@ -82,7 +84,7 @@ Judgement notes:
   open design question (e.g. a test that should exist, a docs correction) is Fix.
 - Anything that would change how the page **looks** (sizes, colours, outlines,
   text in the UI, layout) beyond what the issue literally asks for is a design
-  change: ask Uriel before doing it (AskUserQuestion with options, a screenshot
+  change: ask MrPTowers before doing it (AskUserQuestion with options, a screenshot
   if it helps), and carry on with the other issues while you wait. No
   explanatory captions in the UI.
 - Data: seats change only from certified/official final results; never invent
@@ -136,7 +138,8 @@ count the issue as fixed.
    page in the browser pane and check the console for errors.
 2. Publish without asking (house rule): `publish_files`, mode `"patch"`, only the
    changed files under `site/` mapped to their artifact paths (`site/x` → `x`),
-   `shared_live: "public"`, `artifact_title: "ATLAS"`, `base_version` = live
+   `shared_live` = the artifact's current read value (omit when private), `artifact_title`
+   when it is public, `base_version` = live
    version. On a 409, re-read the conflicting files from the artifact (a
    scheduled task published), redo your change on top of what's live, retry.
    Never overwrite their data.
@@ -167,19 +170,19 @@ Finish the run with:
    **Fixed** (what changed, how it was verified) · **Partly / not fixed**
    (why, link to the comment) · **Research results** · **Waiting** (until what)
    · **Blocked** · **Features needing your go** · **New issues filed**. Link
-   every issue as `https://github.com/UriFuentes/atlasnet/issues/N`. State what
+   every issue as `https://github.com/MrPTowers/atlasnet/issues/N`. State what
    was published (new artifact version) and what wasn't verified (e.g. no real
    phone).
 2. The commit question (the `wrap_up` box's commit action where the app has
    one, otherwise a plain question as the last line).
-   Mention in the recap any file that mixes Uriel's earlier uncommitted changes
+   Mention in the recap any file that mixes MrPTowers's earlier uncommitted changes
    with this run's.
 
-When Uriel says yes:
+When MrPTowers says yes:
 
 - House rule for "commit": one commit **per fixed issue** (group files by issue),
   message one sentence ending in `(fixes #N)`, **no Co-Authored-By or any other
-  trailer**, then `git push`. Pre-existing changes are left out unless Uriel says
+  trailer**, then `git push`. Pre-existing changes are left out unless MrPTowers says
   to include them; if a file contains both, ask how to handle it (stage hunks or
   include the whole file). When two fixes share a file (often
   `site/index.html`), stage by hunk (`git add -p` is interactive and unavailable;
@@ -195,7 +198,7 @@ committed.
 ## What not to do
 
 - Don't start a big feature (Economic organisations mode, non-state conflicts,
-  timeline slider, ...) because its issue is open; those need Uriel's decisions
+  timeline slider, ...) because its issue is open; those need MrPTowers's decisions
   first.
 - Don't create scheduled tasks, reminders or loops, and don't let helpers.
 - Don't touch the scheduled tasks' outputs except through a fix for an issue

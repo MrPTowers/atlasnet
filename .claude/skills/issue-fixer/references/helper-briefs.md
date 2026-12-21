@@ -37,7 +37,7 @@ Ground rules:
 
 ```
 Task: find sourced data for these ATLAS issues. Read each issue first:
-  gh issue view <N> --repo UriFuentes/atlasnet --comments
+  gh issue view <N> --repo MrPTowers/atlasnet --comments
 Issues: #A (<one line: what is missing>), #B (...)
 
 For each item, find an official or primary source (government, parliament, electoral
@@ -57,7 +57,7 @@ Reply with a short summary per issue: found / partly / not found, and the file p
 
 ```
 Task: fix ATLAS issue #N: <title>.
-Read it first: gh issue view N --repo UriFuentes/atlasnet --comments
+Read it first: gh issue view N --repo MrPTowers/atlasnet --comments
 What the orchestrator knows so far: <repro result, suspected cause, measurements>.
 
 Files you may edit: <exact list, none of which the orchestrator is editing>.

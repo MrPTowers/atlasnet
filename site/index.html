@@ -89,6 +89,10 @@ select,.btn{white-space:nowrap;height:34px;border:1px solid var(--line);backgrou
 .card h2{font-size:22px;line-height:1.22;margin:10px 0 10px;font-weight:600;text-wrap:balance}
 .card p{margin:0 0 12px;color:#cfd3d8}
 .why{border-left:2px solid var(--c);padding:6px 0 6px 12px;margin:14px 0;color:var(--ink)}
+.cmt{--k:#e0457b;border:1px dashed var(--k);border-left:3px solid var(--k);border-radius:4px;padding:10px 12px;margin:16px 0;background:rgba(224,69,123,.06);color:var(--ink)}
+.cmt .ck{display:flex;justify-content:space-between;gap:8px;font:500 10px "IBM Plex Mono",monospace;letter-spacing:.1em;color:var(--k);margin-bottom:6px;text-transform:uppercase}.cmt .ck small{color:var(--dim);letter-spacing:.04em;text-transform:none}
+.cmt p{margin:0 0 6px}.cmt sup a{color:var(--k);text-decoration:none;font-size:10px}.cmt ol{margin:6px 0 0;padding-left:18px;font:10px "IBM Plex Mono",monospace;color:var(--dim)}.cmt ol a{color:var(--dim)}
+#settings .about{max-width:300px;font-size:11px;line-height:1.5;color:var(--dim)}#settings .about b{color:#e0457b;letter-spacing:.08em}
 .why b{display:block;font:500 11px "IBM Plex Mono",monospace;color:var(--dim);margin-bottom:3px;letter-spacing:.06em}
 .lbl{font:500 11px "IBM Plex Mono",monospace;color:var(--dim);letter-spacing:.06em;margin:16px 0 8px}
 .cts{display:flex;flex-wrap:wrap;gap:6px}
@@ -288,6 +292,7 @@ body.sideopen .legend{right:calc(var(--right) + 30px)}.legend span{display:inlin
     <label><input type="radio" name="selanim" value="2" checked> Wide dot field</label>
     <label><input type="radio" name="selanim" value="1"> Dots in the brackets</label>
     <label><input type="radio" name="selanim" value="3"> Scanning dots</label></div>
+   <div class="srow about" id="about"><b>ABOUT · SOCIALIST COMMENTARY</b><span>Blocks marked "Socialist commentary" are this site's editorial opinion, written from a socialist, pro-labour and anti-imperialist perspective. Every factual claim in them links to a source. Statements from state media are quoted as that government's view, not as fact. Everything outside those blocks (seats, results, casualties, economic figures) comes from official and recognised sources and is not altered.</span></div>
   </div>
  </div>
 </header>
@@ -953,7 +958,7 @@ function openStory(s,go){ARMS.hide();if(S.ally)S.ally.sel=null;if(S.conf&&S.conf
  const thread=(s.thread||[]).map(t=>`<button class="ct" style="--c:${c}" data-day="${esc(t.date)}" data-sid="${esc(t.id)}">${esc(t.date)}</button>`).join('');
  $('#card').innerHTML=`<div class="cat" style="--c:${c}"><i></i>${esc(CATS[s.cat].n)} · ${pips(s.level,c)}</div>
  <h2>${esc(s.headline)}</h2><div class="coord">${esc(s.place)} · ${fmtLL(s.lat,s.lng)} · ${esc(S.news.days[S.day].date)}</div><br>
- <p>${esc(s.summary)}</p><div class="why" style="--c:${c}"><b>WHY IT MATTERS</b>${esc(s.why)}</div>
+ <p>${esc(s.summary)}</p><div class="why" style="--c:${c}"><b>WHY IT MATTERS</b>${esc(s.why)}</div>${cmtHTML(s.commentary)}
  <div class="lbl">COUNTRIES INVOLVED</div><div class="cts">${s.countries.map(n=>`<button class="ct" style="--c:${c}" data-country="${esc(n)}">${esc(n)}</button>`).join('')}</div>${confStoryLinks(s)}
  <div class="lbl">SOURCES</div><div class="src">${s.sources.map(x=>`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}<span>open ↗</span></a>`).join('')}</div>
  <div class="lbl">DEVELOPING STORY</div>${thread?`<div class="cts">${thread}</div>`:'<div class="soon">No earlier coverage in the last 7 days yet.</div>'}
@@ -966,6 +971,16 @@ const SPEC={'far-left':'#8b1a2b','left':'#d7263d','centre-left':'#f08a6c','centr
 let POL=null,polLoading=false;try{S.polMode=({gov:'bloc',overview:'bloc',official:'party',spectrum:'align'})[localStorage.getItem('atlas-polmode')]||localStorage.getItem('atlas-polmode')||'bloc'}catch(e){S.polMode='bloc'}if(!['party','bloc','overlay','align'].includes(S.polMode))S.polMode='bloc';try{S.ovl=localStorage.getItem('atlas-ovl')==='1'||S.polMode==='overlay'||S.polMode==='align'}catch(e){S.ovl=false}if(S.ovl&&S.polMode==='party')S.polMode='align';if(S.ovl&&S.polMode==='bloc')S.polMode='overlay';if(!S.ovl&&S.polMode==='align')S.polMode='party';if(!S.ovl&&S.polMode==='overlay')S.polMode='bloc';
 S.ctab='news';
 async function loadPol(){if(POL||polLoading)return;polLoading=true;try{const r=await fetch('data/politics.json');POL=r.ok?await r.json():{countries:{}}}catch(e){POL={countries:{}}}polLoading=false;if(S.country&&S.ctab==='politics')openCountry(S.country,false)}
+/* Socialist commentary: editorial opinion kept apart from the data layer. data/commentary/<area>.json = {updated, items:{key:{text, sources:[{name,url}], date}}};
+   news stories carry s.commentary in the same shape. [n] in text links to sources[n-1]; a block whose markers point past its sources is not shown (every fact must be cited). */
+const CMT={politics:null,conflicts:null,loading:{}};
+async function loadCmt(a){if(CMT[a]||CMT.loading[a])return;CMT.loading[a]=true;try{const r=await fetch('data/commentary/'+a+'.json');CMT[a]=r.ok?await r.json():{items:{}}}catch(e){CMT[a]={items:{}}}
+ if(a==='politics'&&S.country&&S.ctab==='politics')openCountry(S.country,false);if(a==='conflicts'&&S.conf&&S.conf.sel&&$('#sidehead').textContent==='CONFLICT'&&CONF&&CONF.byId[S.conf.sel]){const t=$('#card').scrollTop;$('#card').innerHTML=confCardHTML(CONF.byId[S.conf.sel]);$('#card').scrollTop=t}}
+function cmtOk(c){if(!c||!c.text)return false;const n=(c.sources||[]).length;const refs=[...String(c.text).matchAll(/\[(\d+)\]/g)].map(m=>+m[1]);return refs.every(i=>i>=1&&i<=n)&&(c.sources||[]).every(x=>/^https?:\/\//.test(x.url||''))}
+function cmtHTML(c){if(!cmtOk(c))return '';const src=c.sources||[];
+ const body=String(c.text).split(/\n\s*\n/).map(par=>'<p>'+esc(par).replace(/\[(\d+)\]/g,(m,i)=>`<sup><a href="${esc(src[i-1].url)}" target="_blank" rel="noopener">[${i}]</a></sup>`)+'</p>').join('');
+ return `<div class="cmt" role="note" aria-label="Socialist commentary, editorial opinion"><div class="ck"><span>Socialist commentary · opinion</span>${c.date?`<small>${esc(c.date)}</small>`:''}</div>${body}${src.length?`<ol>${src.map(x=>`<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name||x.url)}</a></li>`).join('')}</ol>`:''}</div>`}
+function cmtFor(a,key){if(!CMT[a]){loadCmt(a);return ''}return cmtHTML((CMT[a].items||{})[key])}
 function pOrder(p){const i=POS.indexOf(p.position);return p.position==='big-tent'?3:i<0?7:i}
 function pColor(p,mode){if((mode==='overview'||mode==='official'||mode==='gov')&&/^#[0-9a-f]{6}$/i.test(p.color||''))return p.color;return SPEC[p.position]||'#6b737b'}
 const SIDES=[['gov','GOVERNMENT','#eef3f7',1],['support','SUPPORTS GOVT','#eef3f7',.75],['opp','OPPOSITION','#6f7b88',.4],['none','OTHER / UNPLACED','#3a4149',.4]];
@@ -1051,6 +1066,7 @@ function polHTML(name){if(!POL){loadPol();return '<div class="empty">Loading pol
  else h+=`<div class="lbl">LEGISLATURE</div>${NOINFO}`;
  const cab=(d.cabinet||[]).filter(c=>c.name);if(!cab.length)h+=`<div class="lbl">CABINET</div>${NOINFO}`;if(cab.length)h+=`<div class="lbl">CABINET</div><table class="ctab">${cab.map(c=>`<tr><td>${esc(c.role)}</td><td>${esc(c.name)}</td></tr>`).join('')}</table>`;
  const e=d.elections||{};if(!e.last&&!e.next)h+=`<div class="lbl">ELECTIONS</div>${NOINFO}`;if(e.last||e.next)h+=`<div class="lbl">ELECTIONS</div><table class="ctab">${e.last?`<tr><td>Last</td><td>${esc(e.last.date||'')} · ${esc(e.last.what||'')}</td></tr>`:''}${e.next?`<tr><td>Next</td><td>${esc(e.next.date||'')} · ${esc(e.next.what||'')}</td></tr>`:''}</table>`;
+ h+=cmtFor('politics',name);
  if(d.notes)h+=`<div class="soon" style="margin-top:12px">${esc(d.notes)}</div>`;
  if(d.sources&&d.sources.length)h+=`<div class="lbl">SOURCES</div><div class="src">${d.sources.slice(0,6).map(u=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u.replace(/^https?:\/\/(www\.)?/,'').slice(0,48))}<span>open ↗</span></a>`).join('')}</div>`;
  return h+`<div class="soon">Politics data as of ${esc(POL.updated||'')}; refreshed monthly.</div>`}
@@ -1492,6 +1508,7 @@ function confCardHTML(c){const now=new Date(),ct=c.control||{},col=c.tier==='fro
  h+=`<div class="lbl">CASUALTIES</div>`+(cas.length?cas.map(r=>`<div class="crow"><span>${esc(CONF_CAS[r.type]||r.type)}<small>${esc(r.period||'')}${r.asOf?' · as of '+esc(confDate(r.asOf)):''}</small></span><b>${r.value!=null?nf(r.value):r.high!=null?nf(r.low)+'–'+nf(r.high):'at least '+nf(r.low)}</b>${confLnk(r.src,(r.srcName||'source')+' ↗')}</div>`).join(''):NOINFO);
  h+=`<div class="lbl">DIRECT BACKERS</div>`+((c.backers||[]).length?c.backers.map(b=>`<div class="crow"><span>${esc(b.n)} → ${esc(confSideName(c,b.side))}<small>${esc(b.kind)}${b.from?' · since '+esc(confDate(b.from)):''}${b.to?' · until '+esc(confDate(b.to)):''}</small></span>${confLnk(b.src)}</div>`).join(''):NOINFO);
  h+=`<div class="lbl">SUPPORT (SOURCED)</div>`+((c.support||[]).length?c.support.map(r=>`<div class="crow"><span>${esc(r.n)} → ${esc(confSideName(c,r.side))}<small>${esc(r.kind||'')}${r.alleged?' (alleged)':''}</small></span>${confLnk(r.src)}</div>`).join(''):NOINFO);
+ h+=cmtFor('conflicts',c.id);
  const st=confStories(c.id);
  h+=`<div class="lbl">RELATED NEWS</div>`+(st.length?st.map(o=>`<button class="item" data-conf-story="${o.day}|${esc(o.story.id)}" style="--c:${CATS[o.story.cat]?CATS[o.story.cat].c:'#fff'};padding-inline:0"><span class="bar"></span><span><h3>${esc(o.story.headline)}</h3><span class="meta"><span>${esc(o.story.place)} · ${esc(o.date)}</span></span></span></button>`).join(''):'<div class="empty">No stories about this conflict in the last 7 days.</div>');
  h+=`<div class="lbl">SOURCES</div><div class="src">${(c.sources||[]).map(u=>{let host=u;try{host=new URL(u).hostname.replace(/^www\./,'')}catch(e){}return `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(host)}<span>open ↗</span></a>`}).join('')||NOINFO}</div>`;
