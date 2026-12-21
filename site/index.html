@@ -316,7 +316,7 @@ body.sideopen .legend{right:calc(var(--right) + 30px)}.legend span{display:inlin
 <script src="https://cdn.jsdelivr.net/npm/globe.gl@2.46.2/dist/globe.gl.min.js"></script>
 <script>
 {
-const CATS={conflict:{n:'Conflict & security',c:'#ff4d4d'},diplomacy:{n:'Diplomacy & alliances',c:'#35d0e6'},trade:{n:'Trade, sanctions & energy',c:'#ffb02e'},elections:{n:'Elections & leadership',c:'#8ee05a'},other:{n:'Other',c:'#e8eaed'}};
+const CATS={conflict:{n:'Conflict & security',c:'#ff4d4d'},diplomacy:{n:'Diplomacy & alliances',c:'#35d0e6'},trade:{n:'Trade, sanctions & energy',c:'#ffb02e'},elections:{n:'Elections & leadership',c:'#8ee05a'},labour:{n:'Labour & social',c:'#b07cff'},climate:{n:'Climate & environment',c:'#3ee0a8'},other:{n:'Other',c:'#e8eaed'}};
 const PRI=['conflict','trade','elections','diplomacy','other'];
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -1724,6 +1724,7 @@ async function liveNews(){const wait=(ms,v)=>new Promise(r=>setTimeout(()=>r(v),
 (async()=>{try{
  log('Loading news feed');bar(.1);S.news=await getJSON('data/news.json','news feed');log('News feed',true);bar(.3);
  await liveNews();
+ for(const d of S.news.days||[])for(const st of d.stories||[])if(!CATS[st.cat])st.cat='other';/* an unknown category from a nightly run shows as Other, not an error */
  log('Loading borders');const C=await getJSON('data/countries.json','borders');log('Borders · '+C.features.length+' countries & territories',true);bar(.7);
  for(const f of C.features){f.bb=bbox(f.geometry);S.byName[f.properties.n]=f}S.countries=C.features;buildPaths();
  log('Painting map');const img=new Image();img.crossOrigin='anonymous';/* same request mode as globe.gl's loader, so the file is fetched once */img.src='img/earth-gray.jpg';await Promise.all([img.decode(),hiLoad()]);buildBase(img);log('Map',true);attachTex();

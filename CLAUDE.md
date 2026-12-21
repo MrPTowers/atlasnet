@@ -56,11 +56,11 @@ pipelines/
   calendar/   CALENDAR.md (helper rules), merge.py, calendar_status.py, election-calendar.md
   heraldry/   fetch.py (Wikidata P94/P237/P158 -> Commons thumbnails, manifest.json, gaps.md), build_site.py (grey PNGs -> sheets + arms.json)
   map/        build_countries.py (1:50m shapes for fills/picking), build_borders10.py (1:10m lines), build_tiles.py (relief tile packs), places.py (main-landmass centres + capitals -> capitals.json; used by heraldry/build_site.py)
-  news/       initial builders
+  news/       NEWS.md (nightly rules: ~20 stories, quota of 5+ labour/climate, factual story fields, cited commentary on level 2-3, state media only as a quoted government view), merge_news.py (validates a day file in news/work/ and merges it into site/data/news.json, newest 7 days); make_news.py = old initial builder
 tests/        Playwright screenshot + frame-timing scripts (headless Chrome + SwiftShader); perf_tiles.py compares an old index.html with the current one; perf_fly.py times camera flights between selected countries (frame times, createImageBitmap, unpainted-tile frames; `gpu` uses the real GPU);
               pytest suites: test_ally_ui.py (Alliances, needs the :8765 server), test_arms_ui.py + test_arms_pipeline.py (coat of arms; perf_arms.py times it), test_stack_ui.py (stacked markers; perf_stack.py times cycling), test_alliances_pipeline.py, test_mil_merge.py; perf_ally.py times timeline play;
               test_conflicts_pipeline.py + test_conf_ui.py (Conflict mode; perf_conf.py times enter/select/deselect); test_patch_ui.py (selection and timeline patches instead of full repaints);
-              test_regions_world.py (region builder: Crimea/Sevastopol in UKR); test_commentary_ui.py (commentary blocks, uncited blocks hidden, About note); perf_conf.py, perf_ally.py and perf_fly.py take `gpu` to use the real GPU
+              test_regions_world.py (region builder: Crimea/Sevastopol in UKR); test_commentary_ui.py (commentary blocks, uncited blocks hidden, About note, Labour/Climate categories on desktop and phone); test_news_pipeline.py (merge_news rules); perf_conf.py, perf_ally.py and perf_fly.py take `gpu` to use the real GPU
 ```
 
 The pipeline scripts use absolute paths under `/home/claude/...` (they were written in Claude's cloud workspace). Adjust paths if running elsewhere.
@@ -89,7 +89,7 @@ Tests in `tests/` expect that server and route globe.gl to a local copy; they pr
 - Arcs (ARC in index.html, "launch track"): each arc draws out from the story's location with a white-hot head, holds, retracts into the target (5 s loop), with a screen-facing ring flash at launch and a ripple on impact that lies flat on the globe (tangent-plane quad sized in screen pixels via uU). One merged screen-space ribbon mesh + one endpoint-quad mesh, animated in the shaders. News shows only the selected story's arcs, launched 0.25 s apart (ARC.GAP); with COUNTRY OVERLAY on and nothing selected, every visible story's arcs launch together; otherwise none. Country shading waits for the arcs (litStage, S.lit): a selected story's countries light one by one as each arc lands (with its impact ripple; the story's own country with the first landing), and the overlay appears when its arcs land; each landing repaints only that country's patch. Alliances hub arcs use the same look. globe.gl still gets the arcs for hover labels/clicks, but ARC.hush stops them writing colour or depth (a transparent globe.gl arc still writes depth and would hide ours).
 - Country light-up "power-on" (RV in index.html): flicker on/off/on/off, then a white flash and fading glow (0.8 s) with a relay-click, hum and chime sound (SFX on). It plays as each story country lights, when the overlay appears, and on the country a user selects (its white highlight; replaces the old click blink). The colour layer is painted at once; the tile shader (rvApply) reveals it through a 1024x512 mask whose R channel is each country's start time (1/40 s after rvU.x), so the animation costs one small upload per start, not a repaint per frame. A selection joins a reveal still running (RV.add).
 - News country shading: off by default; the COUNTRY OVERLAY switch on the map legend (alone on phones) turns on the shading by each country's main topic. A selected story outlines its countries with a light fill in its topic colour and hides the overlay until closed.
-- Category colours: conflict `#ff4d4d`, diplomacy `#35d0e6`, trade `#ffb02e`, elections `#8ee05a`, other white. Monospace UI (IBM Plex Mono), dark situation-room look.
+- Category colours: conflict `#ff4d4d`, diplomacy `#35d0e6`, trade `#ffb02e`, elections `#8ee05a`, labour (Labour & social) `#b07cff`, climate (Climate & environment) `#3ee0a8`, other white. A story with an unknown `cat` is shown as Other. Monospace UI (IBM Plex Mono), dark situation-room look.
 - Country panel tabs: **News**, **Economy** (tiles with world rank, gridded charts with green/red rise/fall shading, IMF forecasts dotted, Nominal/PPP and Region/World switches, trade partners, FX/policy rate/ratings, wages vs prices), **Politics** (leaders, Results map buttons, chamber seat charts), **Alliances** (memberships as of the timeline year with status meanings, former memberships, territory note; group names open the dashboard).
 - Seat charts: **Party | Governing Bloc**, plus an **Overlay** switch under both that colours seats by left–right position (it stays on across the tabs; S.ovl, localStorage `atlas-ovl`). Modes: party / align (Party + overlay) share left–right seating; bloc / overlay (Governing Bloc + overlay) share government/opposition seating. Moving between seatings uses the **Orbit** animation (seats travel along the arc) drawn on a temporary canvas.
 - Election results map: Politics → Results map → Legislative / Presidential (Governor for Puerto Rico). Regions are painted into the colour layer (and the detail overlay when zoomed in), coloured by the leader, stronger with a bigger share; hover/tap (regionAt, screenLL) shows every party's share and votes, and a hover change repaints only the two regions' patches.
@@ -102,11 +102,16 @@ Tests in `tests/` expect that server and route globe.gl to a local copy; they pr
 
 ## Scheduled tasks
 
-None set up yet for this edition. Uriel's upstream tasks (nightly news, monthly conflict refresh, monthly politics refresh) write to his artifact and are not ours. Planned, each to be confirmed with MrPTowers before creating:
+Uriel's upstream tasks (nightly news, monthly conflict refresh, monthly politics refresh) write to his artifact and are not ours.
+
+| Task | When (America/Puerto_Rico) | Updates |
+| --- | --- | --- |
+| ATLAS nightly news (socialist edition) | daily 7:30 PM | Sonnet 5.5 orchestrator + Haiku helpers, no connectors; follows pipelines/news/NEWS.md, validates with merge_news.py, commits site/data/news.json + the day file to `main` and pushes (no Claude credit) |
+
+Planned, each to be confirmed with MrPTowers before creating:
 
 | Task | Updates |
 | --- | --- |
-| Nightly news | this artifact's news docs; stories get `commentary` in the advocacy voice under the editorial rules above |
 | Monthly conflict refresh | data/conflicts.json, data/conflicts/*, plus data/commentary/conflicts.json |
 | Monthly politics refresh | data/politics.json (certified seats only), plus data/commentary/politics.json |
 | Monthly economy refresh | economy.json, including the planned inequality, labour, social-spending and climate indicators |

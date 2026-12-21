@@ -1,6 +1,7 @@
 """Socialist commentary blocks (story card, Politics tab, conflict dossier) and the About note.
 Needs the local server: python -m http.server 8765 --directory site."""
 import json
+import os
 
 import pytest
 
@@ -74,3 +75,29 @@ def test_conflict_commentary(page):
     page.evaluate('__atlas.conf.open("sudan-war",false)')
     page.evaluate(FRAME)
     assert cmt(page) == []
+
+
+CAT_NEWS = {**NEWS, 'days': [{'date': '2026-12-03', 'stories': [
+    dict(NEWS_STORY, id='strike', cat='labour', headline='Dock strike', lat=48.85, lng=2.35, countries=['France']),
+    dict(NEWS_STORY, id='flood', cat='climate', headline='Floods', lat=-3.1, lng=-60.0, countries=['Brazil']),
+    dict(NEWS_STORY, id='odd', cat='sports', headline='Odd category', lat=40.4, lng=-3.7, countries=['Spain'])]}]}
+
+
+@pytest.mark.parametrize('vp', [{'width': 1440, 'height': 900}, {'width': 390, 'height': 844}])
+def test_labour_climate_categories(browser, vp):  # noqa: F811
+    ctx = browser.new_context(viewport=vp)
+    pg = ctx.new_page()
+    pg.route('**/data/news.json', lambda r: r.fulfill(body=json.dumps(CAT_NEWS), content_type='application/json'))
+    errors = []
+    pg.on('pageerror', lambda e: errors.append(str(e)))
+    pg.goto(T.URL)
+    pg.wait_for_function('document.querySelector("#boot")&&document.querySelector("#boot").classList.contains("gone")', timeout=90000)
+    chips = pg.evaluate('[...document.querySelectorAll("#filters .chip")].map(c=>c.dataset.k+":"+c.querySelector("small").textContent)')
+    assert chips == ['conflict:0', 'diplomacy:0', 'trade:0', 'elections:0', 'labour:1', 'climate:1', 'other:1']
+    assert pg.evaluate('__atlas.S.news.days[0].stories.find(s=>s.id==="odd").cat') == 'other'
+    pg.evaluate('__atlas.openStory(__atlas.S.news.days[0].stories.find(s=>s.id==="strike"),false)')
+    assert 'Labour & social' in pg.evaluate('document.querySelector("#card .cat").textContent')
+    if os.environ.get('SHOT_DIR'):
+        pg.screenshot(path=f'{os.environ["SHOT_DIR"]}/cats-{vp["width"]}.png')
+    assert errors == []
+    ctx.close()
