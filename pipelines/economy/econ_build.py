@@ -1,15 +1,17 @@
-"""Build /home/claude/atlas/data/economy.json from raw downloads in /home/claude/econ/raw."""
+"""Build economy.json from raw downloads in $ECON_HOME/raw (default <repo>/raw/econ/raw); output $ECON_OUT."""
+import os as _os
+E = _os.environ.get('ECON_HOME', _os.path.join(_os.path.dirname(_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))), 'raw', 'econ'))
 import json, csv, re, glob, os, math, collections
-R = '/home/claude/econ/raw/'
-OUT = os.environ.get('ECON_OUT', '/home/claude/econ/economy.json')
-PREV = '/home/claude/econ/prev_economy.json'  # last published file; partners/policy carried over when not refreshed
+R = E + '/raw/'
+OUT = os.environ.get('ECON_OUT', E + '/economy.json')
+PREV = _os.environ.get('ECON_PREV', '')  # optional last published file: partners carried over when not refreshed (off unless set)
 import datetime as _dt
 _t = _dt.date.today()
 YA = _t.year - 1 if _t.month >= 4 else _t.year - 2   # last full actual year
 Y0, YF = YA - 9, YA + 3
 YEARS = list(range(Y0, YF + 1))
 
-rows = json.load(open('/home/claude/econ/countries_iso.json'))
+rows = json.load(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 'countries_iso.json')))
 by3 = {r['iso3']: r for r in rows if r['iso3']}
 IMF_ALIAS = {'XKX': 'UVK', 'PSE': 'WBG'}  # ATLAS iso3 -> IMF code
 
@@ -160,10 +162,10 @@ def bis_entry(a2):
 EURO = {'AUT','BEL','HRV','CYP','EST','FIN','FRA','DEU','GRC','IRL','ITA','LVA','LTU','LUX','MLT','NLD','PRT','SVK','SVN','ESP','BGR'}
 ANCHOR = {'USD': 'US', 'AUD': 'AU', 'NZD': 'NZ', 'GBP': 'GB', 'DKK': 'DK', 'CHF': 'CH', 'INR': 'IN', 'ZAR': 'ZA'}
 helpers = {}
-for f in glob.glob('/home/claude/econ/rate_out/*.json'):
+for f in glob.glob(E + '/rate_out/*.json'):
     try: helpers.update(json.load(open(f)))
     except Exception as ex: print('bad rate file', f, ex)
-extra = json.load(open('/home/claude/econ/rates_extra.json')) if os.path.exists('/home/claude/econ/rates_extra.json') else {}
+extra = json.load(open(E + '/rates_extra.json')) if os.path.exists(E + '/rates_extra.json') else {}
 for name, e in C.items():
     a2 = next((r['iso2'] for r in rows if r['name'] == name), None)
     i3 = e['iso3']; cur = e['currency']
@@ -237,7 +239,7 @@ for f in glob.glob(R + 'ct/*.json'):
 
 
 # ---------- carry over from the previous published file ----------
-if os.path.exists(PREV):
+if PREV and os.path.exists(PREV):
     old = json.load(open(PREV)).get('countries', {})
     for n, e in C.items():
         o = old.get(n) or {}

@@ -1,11 +1,15 @@
-"""Build per-country region (state/province) boundary files for the election overlay."""
-import json, collections
+"""Build per-country region (state/province) boundary files for the election overlay (pilot countries).
+
+Usage: python build_regions.py <ne_10m_admin_1_states_provinces.geojson> <us counties geojson (plotly geojson-counties-fips)> <countries_iso.json> <out regions dir> <work dir> [ISO3,ISO3,...]
+"""
+import json, collections, sys, os
 from shapely.geometry import shape, mapping
 from shapely.ops import unary_union
-R = '/home/claude/elec/raw/'
-PILOT = ['USA','PRI','CAN','MEX','BRA','ARG','COL','CHL','PER','GBR','FRA','DEU','ITA','ESP','PRT','NLD','POL','SWE','TUR','RUS','ZAF','NGA','KEN','IND','IDN','PHL','JPN','KOR','TWN','AUS']
-iso = {r['iso3']: r['name'] for r in json.load(open('/home/claude/econ/countries_iso.json')) if r['iso3']}
-feats = json.load(open(R + 'admin1.geojson'))['features']
+ADM1, PRC, ISOF, OUTD, WORK = sys.argv[1:6]
+PILOT_ALL = ['USA','PRI','CAN','MEX','BRA','ARG','COL','CHL','PER','GBR','FRA','DEU','ITA','ESP','PRT','NLD','POL','SWE','TUR','RUS','ZAF','NGA','KEN','IND','IDN','PHL','JPN','KOR','TWN','AUS']
+PILOT = [a for a in PILOT_ALL if len(sys.argv) < 7 or a in sys.argv[6].split(',')]
+iso = {r['iso3']: r['name'] for r in json.load(open(ISOF, encoding='utf-8')) if r['iso3']}
+feats = json.load(open(ADM1, encoding='utf-8'))['features']
 def group_key(p):
     a3 = p['adm0_a3']
     if a3 == 'GBR': return p['geonunit'] if p.get('geonunit') in ('Scotland', 'Wales', 'Northern Ireland') else (p.get('region') or p['name'])
@@ -32,7 +36,7 @@ out_jobs = {}
 for a3 in PILOT:
     groups = collections.OrderedDict()
     if a3 == 'PRI':
-        for f in json.load(open(R + 'pr_counties.json'))['features']:
+        for f in json.load(open(PRC, encoding='utf-8'))['features']:
             if f['id'].startswith('72'):
                 groups.setdefault(f['properties']['NAME'], {'geoms': [], 'alt': set(), 'id': 'PR-' + f['id'][2:]})['geoms'].append(shape(f['geometry']))
     else:
@@ -61,15 +65,14 @@ for a3 in PILOT:
         feats_out.append({'type': 'Feature', 'properties': {'id': e['id'], 'n': name, 'c': [round(c.x, 3), round(c.y, 3)]},
                           'geometry': json.loads(json.dumps(mapping(geom), default=lambda o: o), parse_float=lambda s: round(float(s), 3))})
         reglist.append({'id': e['id'], 'name': name, 'also': sorted(e['alt'] - {name})[:6]})
-    json.dump({'type': 'FeatureCollection', 'country': iso.get(a3, a3), 'features': feats_out}, open(f'/home/claude/atlas/data/regions/{a3}.json', 'w'), separators=(',', ':'))
+    json.dump({'type': 'FeatureCollection', 'country': iso.get(a3, a3), 'features': feats_out}, open(f'{OUTD}/{a3}.json', 'w'), separators=(',', ':'))
     out_jobs[a3] = {'country': iso.get(a3, a3), 'iso3': a3, 'regions': reglist}
-json.dump(out_jobs, open('/home/claude/elec/regions_index.json', 'w'), ensure_ascii=False, indent=1)
-import os
-print({a3: (len(v['regions']), os.path.getsize(f'/home/claude/atlas/data/regions/{a3}.json') // 1024) for a3, v in out_jobs.items()})
+json.dump(out_jobs, open(f'{WORK}/regions_index_pilot.json', 'w'), ensure_ascii=False, indent=1)
+print({a3: (len(v['regions']), os.path.getsize(f'{OUTD}/{a3}.json') // 1024) for a3, v in out_jobs.items()})
 # drop slivers that coordinate rounding turned inside-out
 from shapely.geometry import shape as _shape
 for a3 in PILOT:
-    fn = f'/home/claude/atlas/data/regions/{a3}.json'; d = json.load(open(fn)); ch = 0
+    fn = f'{OUTD}/{a3}.json'; d = json.load(open(fn)); ch = 0
     for f in d['features']:
         g = f['geometry']
         if g['type'] == 'MultiPolygon':

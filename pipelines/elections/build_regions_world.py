@@ -1,6 +1,6 @@
 """Region shapes + job lists for every remaining country with direct national elections (wave 2+).
 
-Usage: python build_regions_world.py <admin1.geojson> <work dir> <site dir>
+Usage: python build_regions_world.py <admin1.geojson> <work dir> <site dir> [ISO3,ISO3,... (only these; output dir = <site>/data/regions)]
 Writes <site>/data/regions/<ISO3>.json for countries with 2+ regions, and <work>/regions_index.json
 (merged with the pilot countries' index if <work>/regions_index_pilot.json exists) plus <work>/countries.json
 (wave order by population, national-only flags).
@@ -12,6 +12,7 @@ from shapely.ops import unary_union
 from shapely import affinity
 
 NE, WORK, SITE = sys.argv[1:4]
+ONLY = set(sys.argv[4].split(',')) if len(sys.argv) > 4 else None
 cal = json.load(open(f'{SITE}/data/election-calendar.json', encoding='utf-8'))['countries']
 _pilot = f'{WORK}/regions_index_pilot.json'  # countries done in the pilot keep their own regions
 done = set(json.load(open(_pilot, encoding='utf-8'))) if os.path.exists(_pilot) else {v['iso3'] for v in json.load(open(f'{SITE}/data/elections/index.json', encoding='utf-8')).values()}
@@ -64,7 +65,9 @@ def group_key(a3, p, counties):
 index, meta = {}, {}
 for name, c in cal.items():
     a3 = c['iso3']
-    if a3 in done or not any(e.get('direct') and e.get('type') in ('legislative', 'presidential', 'governor') for e in c['elections']): continue
+    if ONLY is not None:
+        if a3 not in ONLY: continue
+    elif a3 in done or not any(e.get('direct') and e.get('type') in ('legislative', 'presidential', 'governor') for e in c['elections']): continue
     code = NE_CODE.get(a3, a3)
     fs = feats.get(code, []) + [f for k, v in feats.items() if k != code for f in v if f['properties'].get('iso_3166_2') in EXTRA.get(a3, ())]
     if a3 == 'HRV':  # Natural Earth labels Pozega-Slavonia as a second Brod-Posavina; the northern one is Pozega

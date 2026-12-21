@@ -7,7 +7,7 @@ For each entity in site/data/countries.json (matched by ISO 3166 numeric code, W
 The first one found is downloaded as a 960 px thumbnail (PNG for SVGs) to raw/<id>.<ext>; licence and author come from the Commons API.
 Writes manifest.json (one row per entity, with source URLs) and gaps.md (entities with no file).
 
-Usage: python fetch.py            (re-run skips files already downloaded)
+Usage: python fetch.py [countries.json]   (default site/data/countries.json; re-run skips files already downloaded)
 """
 import json, os, sys, time, urllib.parse, urllib.request
 
@@ -49,7 +49,7 @@ def fname(v):
 
 
 def main():
-    feats = json.load(open(os.path.join(ROOT, "site/data/countries.json"), encoding="utf-8"))["features"]
+    feats = json.load(open(sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, "site/data/countries.json"), encoding="utf-8"))["features"]
     ents = [f["properties"] for f in feats]
 
     q = """SELECT ?item ?code ?links ?arms ?armsItemImg ?seal WHERE {

@@ -1,13 +1,14 @@
-"""Download raw economy sources into /home/claude/econ/raw using curl (IMF blocks python's default client)."""
+"""Download raw economy sources into $ECON_HOME/raw (default <repo>/raw/econ/raw) using curl (IMF blocks python's default client)."""
+import os as _os
+E = _os.environ.get('ECON_HOME', _os.path.join(_os.path.dirname(_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))), 'raw', 'econ'))
 import subprocess, os, sys
-R = '/home/claude/econ/raw/'; os.makedirs(R, exist_ok=True)
+R = E + '/raw/'; os.makedirs(R, exist_ok=True)
 def get(u, f):
     for _ in range(3):
         r = subprocess.run(['curl', '-sL', '--max-time', '180', '-A', 'Mozilla/5.0 ATLAS', '-o', R + f, '-w', '%{http_code}', u], capture_output=True, text=True)
         if r.stdout == '200' and os.path.getsize(R + f) > 100: print('ok', f, os.path.getsize(R + f)); return True
     print('FAIL', f, r.stdout); return False
-for i in ['NGDPD','PPPGDP','NGDPDPC','PPPPC','NGDP_RPCH','PCPIPCH','LUR','GGXWDG_NGDP','GGXCNL_NGDP','BCA_NGDPD','LP']:
-    get(f'https://www.imf.org/external/datamapper/api/v1/{i}', f'imf_{i}.json')
+# IMF series come from imf_fetch.py (api.imf.org); www.imf.org's DataMapper refuses this network
 for w in ['NY.GDP.MKTP.CD','NY.GDP.MKTP.PP.CD','NY.GDP.PCAP.CD','NY.GDP.PCAP.PP.CD','NY.GDP.MKTP.KD.ZG','FP.CPI.TOTL.ZG','SL.UEM.TOTL.ZS','NE.EXP.GNFS.CD','NE.IMP.GNFS.CD','PA.NUS.FCRF','SP.POP.TOTL','GC.DOD.TOTL.GD.ZS','BN.CAB.XOKA.GD.ZS']:
     get(f'https://api.worldbank.org/v2/country/all/indicator/{w}?format=json&per_page=20000&date=2010:2026', f'wb_{w}.json')
 get('https://api.worldbank.org/v2/country?format=json&per_page=400', 'wb_countries.json')

@@ -30,7 +30,7 @@ site/                       exactly what the artifact serves
   data/conflicts.json       Conflict mode: active state-based conflicts (UCDP) in tiers war / minor / frozen, with sides (role blue/red/grey1/grey2 + basis + source), backers, support, casualties (UCDP, UN, UNHCR rows with sources), start/roots, summary; ended conflicts kept under `ended`
   data/conflicts/control.json   province (admin-1) control areas per conflict: held / contested, region ids + regionFiles, asOf and source; archive-<year>.json = one snapshot per month
   data/alliances.json       13 security groups: members/observers/partners/suspended as dated rows with a source each, status meanings, AU PSC, hub treaties, territory→sovereign map
-  data/countries.json       simplified country/territory shapes (237 entities; territories are separate)
+  data/countries.json       simplified country/territory shapes (238 entities incl. Tuvalu; territories are separate; Russia and Fiji run continuously past 180°)
   data/borders10.json       1:10m border lines (loaded only when zooming in), delta-encoded
   data/borders-coarse.json  the same lines at 0.04° (loaded at boot, shown zoomed out)
   img/tiles/                base.jpg (world, zoom 0-2) + base3.jpg (world, zoom 3) + <x>-<y>.jpg packs per zoom-3 tile (zoom 4-5), index.json; Natural Earth GRAY_HR_SR_W
@@ -44,7 +44,7 @@ site/                       exactly what the artifact serves
 pipelines/
   politics/   build.py (merges helper outputs, official colours from Wikipedia Module:Political_party, side overrides)
               wiki_sync.py + WIKI_SYNC.md: agent-free check of every chamber against its Wikipedia infobox (sides, seats); report in wiki_sync/report.md
-  economy/    econ_fetch.py → econ_build.py; make_rate_jobs.py + RATES.md (Haiku policy-rate helpers); comtrade.py
+  economy/    imf_fetch.py (IMF WEO from api.imf.org into DataMapper layout; www.imf.org blocks this network) + econ_fetch.py → econ_build.py (paths under $ECON_HOME, default raw/econ; no carry-over unless ECON_PREV); make_rate_jobs.py + RATES.md (Haiku policy-rate helpers); comtrade.py
   elections/  build_regions.py (Natural Earth admin-1 → regions), ELECTIONS.md (helper rules), validate.py, build.py  [pilot, 29 countries]
               build_regions_world.py, ELECTIONS_WORLD.md, validate_world.py, build_world.py, helper_out_world/  [all other countries, Dec 2026]
   alliances/  groups.json (ids, colours, hubs, sets), ALLIANCES.md + jobs/ (Haiku helper rules), helper_out/ (parts; later files override per group; checks/ = spot-check reports),
@@ -54,16 +54,16 @@ pipelines/
               bundle.py packs the state into the artifact's tools/conflicts/state.json for the cloud monthly run (scripts also in tools/conflicts/); checks/<month>.md = spot-check reports
   economy/mil_merge.py      adds s.mil / s.milGdp to economy.json from World Bank MS.MIL.XPND.* + the SIPRI xlsx (merge only; also in the artifact's tools/)
   calendar/   CALENDAR.md (helper rules), merge.py, calendar_status.py, election-calendar.md
-  heraldry/   fetch.py (Wikidata P94/P237/P158 -> Commons thumbnails, manifest.json, gaps.md), build_site.py (grey PNGs -> sheets + arms.json)
-  map/        build_countries.py (1:50m shapes for fills/picking), build_borders10.py (1:10m lines), build_tiles.py (relief tile packs), places.py (main-landmass centres + capitals -> capitals.json; used by heraldry/build_site.py)
+  heraldry/   fetch.py [countries.json] (Wikidata P94/P237/P158 -> Commons thumbnails, manifest.json, gaps.md), greyscale.py (raw -> grey/<country>.png), build_site.py (grey PNGs -> sheets + arms.json)
+  map/        build_countries.py (Natural Earth 1:50m shapes for fills/picking), build_boot_image.py (earth-gray.jpg), build_places_lists.py (cities.json, country-names.json), build_regions_all.py (every region file via the three region builders; keeps fallback ids), build_borders10.py (1:10m lines), build_tiles.py (relief tile packs), places.py (main-landmass centres + capitals -> capitals.json; used by heraldry/build_site.py)
   news/       NEWS.md (nightly rules: ~20 stories, quota of 5+ labour/climate, factual story fields, cited commentary on level 2-3, state media only as a quoted government view), merge_news.py (validates a day file in news/work/ and merges it into site/data/news.json, newest 7 days); make_news.py = old initial builder
 tests/        Playwright screenshot + frame-timing scripts (headless Chrome + SwiftShader); perf_tiles.py compares an old index.html with the current one; perf_fly.py times camera flights between selected countries (frame times, createImageBitmap, unpainted-tile frames; `gpu` uses the real GPU);
               pytest suites: test_ally_ui.py (Alliances, needs the :8765 server), test_arms_ui.py + test_arms_pipeline.py (coat of arms; perf_arms.py times it), test_stack_ui.py (stacked markers; perf_stack.py times cycling), test_alliances_pipeline.py, test_mil_merge.py; perf_ally.py times timeline play;
               test_conflicts_pipeline.py + test_conf_ui.py (Conflict mode; perf_conf.py times enter/select/deselect); test_patch_ui.py (selection and timeline patches instead of full repaints);
-              test_regions_world.py (region builder: Crimea/Sevastopol in UKR); test_commentary_ui.py (commentary blocks, uncited blocks hidden, About note, Labour/Climate categories on desktop and phone); test_news_pipeline.py (merge_news rules); perf_conf.py, perf_ally.py and perf_fly.py take `gpu` to use the real GPU
+              test_regions_world.py (region builder: Crimea/Sevastopol in UKR); test_commentary_ui.py (commentary blocks, uncited blocks hidden, About note, Labour/Climate categories on desktop and phone); test_news_pipeline.py (merge_news rules); test_imf_fetch.py (IMF XML parsing: empty series, scale, half-up rounding); perf_conf.py, perf_ally.py and perf_fly.py take `gpu` to use the real GPU
 ```
 
-The pipeline scripts use absolute paths under `/home/claude/...` (they were written in Claude's cloud workspace). Adjust paths if running elsewhere.
+`pipelines/REBUILD.md` rebuilds every primary-source file (map, tiles, regions, arms, capitals, cities, economy) in this repo from public downloads into `raw/stage/` (git-ignored), to compare before copying into `site/`. Done 2026-12-21. Some older scripts (politics, elections pilot build, conflicts) still use absolute paths under `/home/claude/...` from Claude's cloud workspace; adjust them when those areas are redone.
 
 ## Running locally
 
@@ -125,8 +125,9 @@ Planned, each to be confirmed with MrPTowers before creating:
 - Results map: about half the elections are national only (whole country coloured by the winner, hover shows national shares) because no official regional figures could be sourced or the constituencies don't nest in admin-1 regions. No data (left as gaps on purpose): Venezuela (2024 result disputed, no tally sheets), Ethiopia/Egypt/Pakistan-style seat-only legislatures, provisional-only counts (DR Congo legislative, Chad legislative, Aruba, Cayman, St-Barthélemy, Zambia 2026 presidential), non-partisan legislatures (Gulf states, Pacific islands, Channel Islands). Each helper file's notes/sources explain its gaps.
 - Results map: South Africa is national only (no provincial national-ballot data). Mexico, Peru and Kenya have presidential only. France legislative misses the overseas departments and shows coalitions only; Chile legislative has 11/16 regions; Italy lacks Valle d'Aosta; Russia presidential lacks Perm.
 - Results waiting on certification: Brazil 2026 (due Dec 18, 2026), Spain Nov 29, 2026, US House 2026. The map shows the previous certified elections for these.
-- Economy: trade partners cover ~127 countries (UN Comtrade is slow); some policy rates come from secondary sources; ILO wage figures can be several years old.
+- Economy: policy rates cover 91 countries (BIS only) until the helper research is redone (#2); trade partners depend on UN Comtrade, which throttles (rerun comtrade.py to fill gaps); ILO wage figures can be several years old; Macao debt and a few IMF years show as gaps where the IMF API has no value.
 - Alliances: several rows rest on Wikipedia because official sites blocked the helpers; AU Peace and Security Council seats show No information (names unverified) and AU suspensions before 2020 are missing; SCO partners Bahrain, Maldives, Myanmar, UAE and Rio's Cuba are left out (dates/status unsourced); Thailand's post-1977 Manila Pact standing and the Russia–North Korea dates need a working source. Each group's `gaps` field in pipelines/alliances/helper_out says what is missing; GitHub issues track them. Not yet in a scheduled refresh.
 - Conflict mode: no province-level control source for Myanmar, Burkina Faso, Mali JNIM, Pakistan, Balochistan (#14); UCDP 402 grey (#16); XXX-actor candidates skipped (#17); frozen tier rests on UN missions and resolutions since RULAC moved (#23); civilian deaths are sparse (most conflicts have no UN figure). Timeline slider and non-state conflicts are planned (#20, #21).
 - Planned phase still to build: Economic organisations globe mode (reuse the Alliances engine: members light up, stripes, dashboard, timeline).
+- Coat of arms: Burkina Faso shows the 1997–2025 design (#3).
 - Commentary: no commentary written yet (phases 3–5); the new Economy indicators (phase 6) are not built.

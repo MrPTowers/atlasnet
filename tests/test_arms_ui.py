@@ -1,5 +1,6 @@
 """Coat of arms on direct country selection (ARMS in index.html): decode entrance, scale 0.65 (0.5 for China, India, Russia), 60% opacity.
 Needs the local server: python -m http.server 8765 --directory site (preview 'atlas')."""
+import json
 import math
 import pathlib
 import pytest
@@ -149,4 +150,5 @@ def test_tag_on_capital_and_emblem_on_centre(browser):
     assert abs(lat - 39.525) < .2 and abs(lng + 99.146) < .2  # main-landmass centre (Kansas)
     select(pg, 'Antarctica')  # no capital: the tag falls back to the centre
     pg.wait_for_function('()=>{const e=document.querySelector(".tag .n");return !!e&&e.textContent==="ANTARCTICA"}', timeout=15000)
-    assert pg.inner_text('.tag .c') == '74.50°S 75.05°W'
+    lng, lat = json.loads((pathlib.Path(__file__).resolve().parent.parent / 'site/data/capitals.json').read_text())['Antarctica']['g']
+    assert pg.inner_text('.tag .c') == f"{abs(lat):.2f}°{'S' if lat < 0 else 'N'} {abs(lng):.2f}°{'W' if lng < 0 else 'E'}"
