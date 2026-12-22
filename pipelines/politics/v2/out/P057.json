@@ -1,0 +1,393 @@
+[
+ {
+  "country": "Denmark",
+  "system": {
+   "value": "Unitary parliamentary constitutional monarchy",
+   "source": "https://en.wikipedia.org/wiki/Politics_of_Denmark"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "King",
+    "name": "Frederik X",
+    "source": "https://en.wikipedia.org/wiki/Frederiksen_III_Cabinet"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Mette Frederiksen",
+    "source": "https://www.stm.dk/"
+   }
+  },
+  "ruling": {
+   "value": "Frederiksen III Cabinet: Social Democrats, Green Left, Moderates, Social Liberals (minority coalition, supported by Red–Green Alliance, Alternative, Faroe Social Democratic and Union parties, Inuit Ataqatigiit, Naleraq)",
+   "source": "https://en.wikipedia.org/wiki/Frederiksen_III_Cabinet"
+  },
+  "chambers": [
+   {
+    "name": "Folketing",
+    "type": "unicameral",
+    "total": 179,
+    "source": "https://en.wikipedia.org/w/index.php?title=Folketing&oldid=1391317002",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Social Democrats",
+      "short": "Social Democrats",
+      "seats": 38,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Social_Democrats_%28Denmark%29&oldid=1391977715",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Frederiksen_III_Cabinet"
+     },
+     {
+      "name": "Green Left",
+      "short": "Green Left",
+      "seats": 20,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Green_Left_%28Denmark%29&oldid=1390529221",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Frederiksen_III_Cabinet"
+     },
+     {
+      "name": "Moderates",
+      "short": "Moderates",
+      "seats": 14,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Moderates_%28Denmark%29&oldid=1389031826",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Frederiksen_III_Cabinet"
+     },
+     {
+      "name": "Danish Social Liberal Party",
+      "short": "Social Liberals",
+      "seats": 10,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Danish_Social_Liberal_Party&oldid=1388975043",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Frederiksen_III_Cabinet"
+     },
+     {
+      "name": "Red–Green Alliance",
+      "short": "Red–Green Alliance",
+      "seats": 11,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Red%E2%80%93Green_Alliance_%28Denmark%29&oldid=1390277184",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/Frederiksen_III_Cabinet"
+     },
+     {
+      "name": "The Alternative",
+      "short": "Alternative",
+      "seats": 5,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=The_Alternative_%28Denmark%29&oldid=1389020403",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/Frederiksen_III_Cabinet"
+     },
+     {
+      "name": "Social Democratic Party",
+      "short": "Social Democratic",
+      "seats": 1,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Social_Democratic_Party_%28Faroe_Islands%29&oldid=1388980630",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/Frederiksen_III_Cabinet"
+     },
+     {
+      "name": "Union Party",
+      "short": "Union",
+      "seats": 1,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Union_Party_%28Faroe_Islands%29&oldid=1388974765",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/Frederiksen_III_Cabinet"
+     },
+     {
+      "name": "Inuit Ataqatigiit",
+      "short": "Inuit Ataqatigiit",
+      "seats": 1,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Inuit_Ataqatigiit&oldid=1391241008",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/Frederiksen_III_Cabinet"
+     },
+     {
+      "name": "Naleraq",
+      "short": "Naleraq",
+      "seats": 1,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Naleraq&oldid=1389019486",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/Frederiksen_III_Cabinet"
+     },
+     {
+      "name": "Venstre",
+      "short": "Venstre",
+      "seats": 17,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Venstre_%28Denmark%29&oldid=1391461123",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Folketing"
+     },
+     {
+      "name": "Danish People's Party",
+      "short": "Danish People's",
+      "seats": 16,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Danish_People%27s_Party&oldid=1391655222",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Folketing"
+     },
+     {
+      "name": "Liberal Alliance",
+      "short": "Liberal Alliance",
+      "seats": 15,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Liberal_Alliance_%28Denmark%29&oldid=1390212788",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Folketing"
+     },
+     {
+      "name": "Conservative People's Party",
+      "short": "The Conservatives",
+      "seats": 13,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Conservative_People%27s_Party_%28Denmark%29&oldid=1388968434",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Folketing"
+     },
+     {
+      "name": "Denmark Democrats",
+      "short": "Denmark Democrats",
+      "seats": 10,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Denmark_Democrats&oldid=1389033813",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Folketing"
+     },
+     {
+      "name": "Citizens' Party",
+      "short": "Citizens'",
+      "seats": 1,
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Citizens%27_Party_%28Denmark%29&oldid=1389038989",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Folketing"
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 5,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Folketing"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Lars Løkke Rasmussen",
+    "source": "https://www.regeringen.dk/",
+    "note": "Udenrigsminister"
+   },
+   {
+    "role": "Defence",
+    "name": "Jeppe Bruus",
+    "source": "https://www.regeringen.dk/",
+    "note": "Forsvarsminister"
+   },
+   {
+    "role": "Finance",
+    "name": "Peter Hummelgaard",
+    "source": "https://www.regeringen.dk/",
+    "note": "Finansminister; on parental leave 19 Dec 2026 to 15 Jan 2027, Morten Bødskov acting (https://stm.dk/presse/pressemeddelelser/2026/finansministeren-gaar-paa-foraeldreorlov/)"
+   },
+   {
+    "role": "Interior",
+    "name": "Pia Olsen Dyhr",
+    "source": "https://www.regeringen.dk/",
+    "note": "Økonomi- og indenrigsminister (Economic Affairs and the Interior)"
+   },
+   {
+    "role": "Labour",
+    "name": "Ane Halsboe-Jørgensen",
+    "source": "https://www.regeringen.dk/",
+    "note": "Beskæftigelsesminister og minister for ligestilling (Employment and Gender Equality)"
+   },
+   {
+    "role": "Health",
+    "name": "Ida Auken",
+    "source": "https://www.regeringen.dk/",
+    "note": "Sundheds- og kirkeminister (Health and Ecclesiastical Affairs)"
+   },
+   {
+    "role": "Environment",
+    "name": "Maria Reumert Gjerding",
+    "source": "https://www.regeringen.dk/",
+    "note": "Miljøminister"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2026-03-24",
+    "what": "Legislative election (Folketing)",
+    "source": "https://en.wikipedia.org/wiki/2026_Danish_general_election"
+   },
+   "next": {
+    "date": "2030-03-23",
+    "what": "General election (legal deadline, no date set)",
+    "source": "https://en.wikipedia.org/wiki/Folketing"
+   }
+  },
+  "notes": "Folketing composition and party sides come from the current English Wikipedia Folketing article (government 82, support 20, opposition 77 incl. 5 independents listed by Wikipedia under opposition); seats kept from the script. Official parliament site ft.dk returned HTTP 403 to both curl and WebFetch, so sourceType is wikipedia. Official pages read: stm.dk (PM Mette Frederiksen), regeringen.dk (ministers), kongehuset.dk (loaded, king's name not extracted, so Frederik X is cited to Wikipedia). Head of state name cited to Wikipedia cabinet article. Frederiksen III cabinet formed 3 June 2026 (minority). Independent row side 'opp' per Wikipedia grouping. Finance minister on leave with Morten Bødskov acting (Interior minister and the acting role are not separate posts).",
+  "sources": [
+   "https://www.stm.dk/",
+   "https://www.regeringen.dk/",
+   "https://www.kongehuset.dk/",
+   "https://en.wikipedia.org/wiki/Frederiksen_III_Cabinet",
+   "https://en.wikipedia.org/wiki/Folketing",
+   "https://en.wikipedia.org/wiki/2026_Danish_general_election",
+   "https://en.wikipedia.org/wiki/Politics_of_Denmark",
+   "https://stm.dk/presse/pressemeddelelser/2026/finansministeren-gaar-paa-foraeldreorlov/"
+  ]
+ },
+ {
+  "country": "Saint Helena",
+  "system": {
+   "value": "British Overseas Territory with limited self-government: Governor-led Executive Council and unicameral elected Legislative Council",
+   "source": "https://en.wikipedia.org/wiki/Politics_of_Saint_Helena"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "King (Monarch of the United Kingdom, represented by the Governor)",
+    "name": "Charles III",
+    "source": "https://en.wikipedia.org/wiki/Politics_of_Saint_Helena"
+   },
+   "headOfGovernment": {
+    "title": "Governor",
+    "name": "Belinda Lewis",
+    "source": "https://www.sainthelena.gov.sh/belinda-lewis-sworn-in-as-her-excellency-the-governor-of-saint-helena-ascension-and-tristan-da-cunha/"
+   }
+  },
+  "ruling": {
+   "value": "No political parties: independent Executive Council led by Chief Minister Rebecca Cairns-Wicks",
+   "source": "https://www.sainthelena.gov.sh/government/executive-council/"
+  },
+  "chambers": [
+   {
+    "name": "Legislative Council",
+    "type": "unicameral",
+    "total": 15,
+    "source": "https://www.sainthelena.gov.sh/government/legislative-council/",
+    "sourceType": "official",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Independent (Executive Council members)",
+      "short": "Independent (government)",
+      "seats": 5,
+      "side": "gov",
+      "sideSource": "https://www.sainthelena.gov.sh/government/executive-council/",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Independent (other elected members)",
+      "short": "Independent (opposition)",
+      "seats": 7,
+      "side": "opp",
+      "sideSource": "https://www.sainthelena.gov.sh/government/executive-council/",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Speaker and Deputy Speaker",
+      "short": "Speaker",
+      "seats": 2,
+      "side": "none",
+      "sideSource": null,
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Attorney General (ex officio, non-voting)",
+      "short": "Attorney General",
+      "seats": 1,
+      "side": "none",
+      "sideSource": null,
+      "position": null,
+      "positionSource": null
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": null,
+    "source": null,
+    "note": "Reserved to the UK government; no St Helena post"
+   },
+   {
+    "role": "Defence",
+    "name": null,
+    "source": null,
+    "note": "Reserved to the UK government; no St Helena post"
+   },
+   {
+    "role": "Finance",
+    "name": "Rebecca Cairns-Wicks",
+    "source": "https://en.wikipedia.org/wiki/Politics_of_Saint_Helena",
+    "note": "Chief Minister, Treasury and Central Support Services (portfolio per Wikipedia, not on official page)"
+   },
+   {
+    "role": "Interior",
+    "name": "Gillian Brooks",
+    "source": "https://en.wikipedia.org/wiki/Politics_of_Saint_Helena",
+    "note": "Safety, Security and Home Affairs"
+   },
+   {
+    "role": "Labour",
+    "name": "Andrew Turner",
+    "source": "https://en.wikipedia.org/wiki/Politics_of_Saint_Helena",
+    "note": "Education, Skills and Employment (employment part)"
+   },
+   {
+    "role": "Health",
+    "name": "Martin Henry",
+    "source": "https://en.wikipedia.org/wiki/Politics_of_Saint_Helena",
+    "note": "Health and Social Care"
+   },
+   {
+    "role": "Environment",
+    "name": "Karl Thrower",
+    "source": "https://en.wikipedia.org/wiki/Politics_of_Saint_Helena",
+    "note": "Environment, Natural Resources and Planning; Economic Development"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-09-03",
+    "what": "General election (Legislative Council)",
+    "source": "https://www.sainthelena.gov.sh/2025/press-releases/general-election-2025-the-results/"
+   },
+   "next": {
+    "date": "2029",
+    "what": "General election (four-year term, no date set)",
+    "source": "https://www.sainthelena.gov.sh/government/legislative-council/"
+   }
+  },
+  "notes": "Official pages read: sainthelena.gov.sh Legislative Council (15 members: Speaker, Deputy Speaker, 12 elected, Attorney General ex officio), Executive Council (Chief Minister Dr Rebecca Cairns-Wicks and four Ministers), Governor's message page, 2025 results. The Governor's message page still shows Nigel Phillips CBE, but the official press release (Belinda Lewis sworn in 12 Sept 2026, cited by Wikipedia) is used for the Governor. Monarch name and portfolio mapping from the English Wikipedia Politics of Saint Helena article (fallback). Speaker and Deputy Speaker not named (official page gives no names here); Wikipedia lists Maureen Thompson as Speaker, not used. Members are independents: no party rows. Government (5) = Executive Council; opposition (7) = remaining elected members. Foreign affairs and defence are UK-reserved (null). Monarch is head of state; Governor is head of government per Wikipedia, Chief Minister leads the elected government.",
+  "sources": [
+   "https://www.sainthelena.gov.sh/government/legislative-council/",
+   "https://www.sainthelena.gov.sh/government/executive-council/",
+   "https://www.sainthelena.gov.sh/2025/press-releases/general-election-2025-the-results/",
+   "https://en.wikipedia.org/wiki/Politics_of_Saint_Helena",
+   "https://www.sainthelena.gov.sh/government/governors-message/",
+   "https://www.sainthelena.gov.sh/belinda-lewis-sworn-in-as-her-excellency-the-governor-of-saint-helena-ascension-and-tristan-da-cunha/"
+  ]
+ }
+]

@@ -1,0 +1,346 @@
+[
+ {
+  "country": "Grenada",
+  "system": {
+   "value": "Parliamentary constitutional monarchy (Commonwealth realm)",
+   "source": "https://en.wikipedia.org/wiki/Governor-General_of_Grenada"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "King (represented by the Governor-General, Dame Cécile La Grenade)",
+    "name": "Charles III",
+    "source": "https://en.wikipedia.org/wiki/Grenada"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Dickon Mitchell",
+    "source": "https://www.gov.gd/"
+   }
+  },
+  "ruling": {
+   "value": "National Democratic Congress (single-party government)",
+   "source": "https://en.wikipedia.org/wiki/Grenada"
+  },
+  "chambers": [
+   {
+    "name": "Senate",
+    "type": "upper",
+    "total": 13,
+    "source": "https://en.wikipedia.org/w/index.php?title=Senate_%28Grenada%29&oldid=1389691197",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "National Democratic Congress",
+      "short": "National Democratic Congress",
+      "seats": 7,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Democratic_Congress_%28Grenada%29&oldid=1392065484",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Grenada"
+     },
+     {
+      "name": "New National Party",
+      "short": "New National Party",
+      "seats": 3,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=New_National_Party_%28Grenada%29&oldid=1388969190",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/2026_Grenadian_general_election"
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 3,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": null
+     }
+    ],
+    "asOf": "2026-12-21"
+   },
+   {
+    "name": "House of Representatives",
+    "type": "lower",
+    "total": 16,
+    "source": "https://en.wikipedia.org/wiki/2022_Grenadian_general_election",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "National Democratic Congress",
+      "short": "National Democratic Congress",
+      "seats": 9,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Democratic_Congress_%28Grenada%29&oldid=1392065484",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Grenada"
+     },
+     {
+      "name": "New National Party",
+      "short": "New National Party",
+      "seats": 6,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=New_National_Party_%28Grenada%29&oldid=1388969190",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/2026_Grenadian_general_election"
+     },
+     {
+      "name": "List of speakers of the House of Representatives of Grenada",
+      "short": "Speaker",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": null
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Tarlie Francis",
+    "source": "https://www.gov.gd/government/cabinet-ministers",
+    "note": "Minister for Foreign Affairs, Trade and Export Development (Senator)"
+   },
+   {
+    "role": "Defence",
+    "name": null,
+    "source": null,
+    "note": "No defence ministry; security sits with National Security (Dennis Cornwall)"
+   },
+   {
+    "role": "Finance",
+    "name": "David E. Andrew",
+    "source": "https://www.gov.gd/government/cabinet-ministers",
+    "note": "Minister for Finance and Economic Planning"
+   },
+   {
+    "role": "Interior",
+    "name": "Dennis Cornwall",
+    "source": "https://www.gov.gd/government/cabinet-ministers",
+    "note": "Minister for National Security, Home Affairs and Disaster Management (Senator)"
+   },
+   {
+    "role": "Labour",
+    "name": "Caris A. Degannes",
+    "source": "https://www.gov.gd/government/cabinet-ministers",
+    "note": "Minister for Youth, Department of Public Administration, Labor and Consumer Affairs"
+   },
+   {
+    "role": "Health",
+    "name": "Philip A. Telesford",
+    "source": "https://www.gov.gd/government/cabinet-ministers",
+    "note": "Minister for Health and Mental Wellness"
+   },
+   {
+    "role": "Environment",
+    "name": "Joseph Andall",
+    "source": "https://www.gov.gd/government/cabinet-ministers",
+    "note": "Minister for the Blue Economy, Marine Affairs, Climate Resilience and the Environment"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2026-11-05",
+    "what": "House of Representatives general election (provisional, not certified)",
+    "source": "https://en.wikipedia.org/wiki/2026_Grenadian_general_election"
+   },
+   "next": {
+    "date": "2031",
+    "what": "House of Representatives general election (legal deadline: at most five years)",
+    "source": "https://www.gov.gd/government/the-house-of-representatives"
+   }
+  },
+  "notes": "Official pages read: gov.gd home, cabinet-ministers, the-house-of-representatives, the-senate (curl and WebFetch both loaded); gov.gd/government/prime-ministers loaded but has no current-data fields used. gg.gd is an unrelated site; no official Governor-General page was found, so the head of state comes from Wikipedia (Grenada, Governor-General of Grenada). House: the 2026 general election (5 Nov 2026, Wikipedia) reports NDC 14 and NNP 1, but the only sources found are provisional (Rio Times, Jamaica Observer/CMC); no certified count was found. Per the rule, the House keeps the 2022 composition (NDC 9, NNP 6, Speaker 1, Wikipedia 2022 election article) until a certified result is published; the script's 14/1 was replaced. Re-check the Electoral Office / official declaration. Defence: no defence ministry exists, so null. Interior is the National Security, Home Affairs ministry. Senate: 13 appointed members; the official Senate page lists the members and roles but not party labels, so the script's Wikipedia counts (NDC 7, NNP 3, independent 3) are kept, sourceType wikipedia. Its 'Independent' row and the Speaker are side none.",
+  "sources": [
+   "https://www.gov.gd/",
+   "https://www.gov.gd/government/cabinet-ministers",
+   "https://www.gov.gd/government/the-senate",
+   "https://www.gov.gd/government/the-house-of-representatives",
+   "https://www.gov.gd/government/prime-ministers",
+   "https://en.wikipedia.org/wiki/Grenada",
+   "https://en.wikipedia.org/wiki/Governor-General_of_Grenada",
+   "https://en.wikipedia.org/wiki/2022_Grenadian_general_election",
+   "https://en.wikipedia.org/wiki/2026_Grenadian_general_election",
+   "https://en.wikipedia.org/wiki/Cabinet_of_Grenada",
+   "https://en.wikipedia.org/w/index.php?title=Senate_%28Grenada%29&oldid=1389691197"
+  ]
+ },
+ {
+  "country": "Sweden",
+  "system": {
+   "value": "Parliamentary constitutional monarchy",
+   "source": "https://en.wikipedia.org/wiki/Government_of_Sweden"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "King",
+    "name": "Carl XVI Gustaf",
+    "source": "https://www.kungahuset.se/"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Ulf Kristersson",
+    "source": "https://www.regeringen.se/sveriges-regering/"
+   }
+  },
+  "ruling": {
+   "value": "Moderates, Centre, Christian Democrats and Liberals (Kristersson II cabinet, minority, since 4 Dec 2026)",
+   "source": "https://en.wikipedia.org/wiki/Kristersson_II_cabinet"
+  },
+  "chambers": [
+   {
+    "name": "Riksdag",
+    "type": "unicameral",
+    "total": 349,
+    "source": "https://www.val.se/valresultat-och-statistik/riksdags--region--och-kommunval/valresultat-2026",
+    "sourceType": "official",
+    "parties": [
+     {
+      "name": "Moderate Party",
+      "short": "Moderates",
+      "seats": 70,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Moderate_Party&oldid=1390765791",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Kristersson_II_cabinet"
+     },
+     {
+      "name": "Centre Party",
+      "short": "Centre Party",
+      "seats": 25,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Centre_Party_%28Sweden%29&oldid=1390730802",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Kristersson_II_cabinet"
+     },
+     {
+      "name": "Christian Democrats",
+      "short": "Christian Democrats",
+      "seats": 22,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Christian_Democrats_%28Sweden%29&oldid=1392395243",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Kristersson_II_cabinet"
+     },
+     {
+      "name": "Liberals",
+      "short": "Liberals",
+      "seats": 19,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Liberals_%28Sweden%29&oldid=1391163528",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Kristersson_II_cabinet"
+     },
+     {
+      "name": "Swedish Social Democratic Party",
+      "short": "Social Democrats",
+      "seats": 99,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Swedish_Social_Democratic_Party&oldid=1389526036",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Kristersson_II_cabinet"
+     },
+     {
+      "name": "Sweden Democrats",
+      "short": "Sweden Democrats",
+      "seats": 62,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Sweden_Democrats&oldid=1392450329",
+      "side": null,
+      "sideSource": null
+     },
+     {
+      "name": "Left Party",
+      "short": "Left Party",
+      "seats": 30,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Left_Party_%28Sweden%29&oldid=1392618936",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Kristersson_II_cabinet"
+     },
+     {
+      "name": "Green Party",
+      "short": "Green Party",
+      "seats": 22,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Green_Party_%28Sweden%29&oldid=1390530610",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Kristersson_II_cabinet"
+     }
+    ],
+    "asOf": "2026-11-25"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Ebba Busch",
+    "source": "https://www.regeringen.se/sveriges-regering/",
+    "note": "Utrikesminister"
+   },
+   {
+    "role": "Defence",
+    "name": "Pål Jonson",
+    "source": "https://www.regeringen.se/sveriges-regering/",
+    "note": "Försvarsminister"
+   },
+   {
+    "role": "Finance",
+    "name": "Elisabeth Svantesson",
+    "source": "https://www.regeringen.se/sveriges-regering/",
+    "note": "Finansminister"
+   },
+   {
+    "role": "Interior",
+    "name": "Gunnar Strömmer",
+    "source": "https://www.regeringen.se/sveriges-regering/",
+    "note": "Justitieminister; Sweden has no interior ministry, police sit under Justice"
+   },
+   {
+    "role": "Labour",
+    "name": "Magnus Demervall",
+    "source": "https://www.regeringen.se/sveriges-regering/",
+    "note": "Arbetsmarknadsminister (Centre)"
+   },
+   {
+    "role": "Health",
+    "name": "Jakob Forssmed",
+    "source": "https://www.regeringen.se/sveriges-regering/",
+    "note": "Sjukvårds- och äldreminister (health care and older people); Lina Nordquist is Socialminister"
+   },
+   {
+    "role": "Environment",
+    "name": "Emma Ytterell",
+    "source": "https://www.regeringen.se/sveriges-regering/",
+    "note": "Miljö- och klimatminister (Centre)"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2026-09-13",
+    "what": "Riksdag general election",
+    "source": "https://www.val.se/valresultat-och-statistik/riksdags--region--och-kommunval/valresultat-2026"
+   },
+   "next": {
+    "date": "2030-09",
+    "what": "Riksdag general election (fixed four-year term; exact day not read)",
+    "source": "https://www.riksdagen.se/en/"
+   }
+  },
+  "notes": "Official pages read: val.se valresultat-2026 (final result, published 25 Nov 2026: seats 99/70/62/30/25/22/22/19 = 349, all seats taken from the script, now sourceType official); regeringen.se/sveriges-regering (cabinet list, Strömmer, Ytterell, Demervall etc.); kungahuset.se (King Carl XVI Gustaf is on the page). Head of state and PM names are confirmed on those pages; system wording is from Wikipedia (Government of Sweden). regeringen.se ministry pages and government.se: government.se returns 403 to both curl and WebFetch; regeringen.se works. Government: Kristersson II cabinet (M, C, KD, L, 136 seats) from 4 Dec 2026, per Wikipedia Kristersson II cabinet. Sweden Democrats (62) dropped the demand for cabinet seats and said it would tolerate or abstain (Wikipedia, citing SVT, 6 Nov 2026); no written support agreement was found, so SD side is null (checker flag, left on purpose). Social Democrats, Left and Greens are opp per the cabinet article. Interior and Health are mapped to the nearest ministries (Justice; Health Care and Older People), see cabinet notes. Next election: the fixed four-year term gives September 2030; no exact day was read.",
+  "sources": [
+   "https://www.val.se/valresultat-och-statistik/riksdags--region--och-kommunval/valresultat-2026",
+   "https://www.regeringen.se/sveriges-regering/",
+   "https://www.regeringen.se/",
+   "https://www.kungahuset.se/",
+   "https://en.wikipedia.org/wiki/Kristersson_II_cabinet",
+   "https://en.wikipedia.org/wiki/2026_Swedish_general_election",
+   "https://en.wikipedia.org/wiki/Government_of_Sweden",
+   "https://en.wikipedia.org/wiki/Ulf_Kristersson",
+   "https://www.riksdagen.se/en/"
+  ]
+ }
+]

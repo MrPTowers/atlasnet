@@ -1,0 +1,982 @@
+{
+ "job": "T009",
+ "countries": [
+  {
+   "country": "Congo",
+   "current": {
+    "country": "Congo",
+    "system": {
+     "value": "Unitary semi-presidential republic",
+     "source": "https://en.wikipedia.org/wiki/Politics_of_the_Republic_of_the_Congo"
+    },
+    "leaders": {
+     "headOfState": {
+      "title": "President",
+      "name": "Denis Sassou N'Guesso",
+      "source": "https://www.presidence.cg/"
+     },
+     "headOfGovernment": {
+      "title": "Prime Minister, Head of Government",
+      "name": "Anatole Collinet Makosso",
+      "source": "https://gouvernement.cg/"
+     }
+    },
+    "ruling": {
+     "value": "Congolese Party of Labour (PCT)-led coalition",
+     "source": "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso%27s_government"
+    },
+    "chambers": [
+     {
+      "name": "Senate",
+      "type": "upper",
+      "total": 72,
+      "source": "https://en.wikipedia.org/w/index.php?title=2023_Republic_of_the_Congo_Senate_election&action=raw",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Congolese Party of Labour",
+        "short": "PCT",
+        "seats": 52,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Congolese_Party_of_Labour&oldid=1388976571",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso%27s_government"
+       },
+       {
+        "name": "Rally for Democracy and Social Progress",
+        "short": "RDPS",
+        "seats": 3,
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Rally_for_Democracy_and_Social_Progress&oldid=1389000950",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso%27s_government"
+       },
+       {
+        "name": "Action and Renewal Movement",
+        "short": "MAR",
+        "seats": 2,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Action_and_Renewal_Movement&oldid=1389000942",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso%27s_government"
+       },
+       {
+        "name": "Club 2002 – Party for the Unity of the Republic",
+        "short": "Club 2002",
+        "seats": 2,
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Club_2002_%E2%80%93_Party_for_the_Unity_and_the_Republic&oldid=1389000946",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso%27s_government"
+       },
+       {
+        "name": "Pan-African Union for Social Democracy",
+        "short": "UPADS",
+        "seats": 1,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Pan-African_Union_for_Social_Democracy&oldid=1388977008",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Republic_of_the_Congo)"
+       },
+       {
+        "name": "PRL",
+        "short": "PRL",
+        "seats": 1,
+        "position": null,
+        "positionSource": null,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Republic_of_the_Congo)"
+       },
+       {
+        "name": "UDLC",
+        "short": "UDLC",
+        "seats": 1,
+        "position": null,
+        "positionSource": null,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Republic_of_the_Congo)"
+       },
+       {
+        "name": "MCDDI",
+        "short": "MCDDI",
+        "seats": 1,
+        "position": null,
+        "positionSource": null,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Republic_of_the_Congo)"
+       },
+       {
+        "name": "LCEM",
+        "short": "LCEM",
+        "seats": 1,
+        "position": null,
+        "positionSource": null,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Republic_of_the_Congo)"
+       },
+       {
+        "name": "Independents",
+        "short": "Independents",
+        "seats": 7,
+        "position": null,
+        "positionSource": null,
+        "side": "none"
+       },
+       {
+        "name": "Citizen Rally",
+        "short": "RC",
+        "seats": 1,
+        "position": null,
+        "side": "gov",
+        "sideSource": "https://gouvernement.cg/membres-du-gouvernement/"
+       }
+      ],
+      "asOf": "2026-12-21"
+     },
+     {
+      "name": "National Assembly",
+      "type": "lower",
+      "total": 151,
+      "source": "https://en.wikipedia.org/wiki/National_Assembly_(Republic_of_the_Congo)",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Congolese Party of Labour",
+        "short": "PCT",
+        "seats": 112,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Congolese_Party_of_Labour&oldid=1388976571",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso%27s_government"
+       },
+       {
+        "name": "Action and Renewal Movement",
+        "short": "MAR",
+        "seats": 4,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Action_and_Renewal_Movement&oldid=1389000942",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso%27s_government"
+       },
+       {
+        "name": "Club 2002 – Party for the Unity and the Republic",
+        "short": "Club 2002",
+        "seats": 2,
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Club_2002_%E2%80%93_Party_for_the_Unity_and_the_Republic&oldid=1389000946",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso%27s_government"
+       },
+       {
+        "name": "Rally for Democracy and Social Progress",
+        "short": "RDPS",
+        "seats": 2,
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Rally_for_Democracy_and_Social_Progress&oldid=1389000950",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso%27s_government"
+       },
+       {
+        "name": "Perspectives and Realities Club",
+        "short": "CPR",
+        "seats": 1,
+        "position": null,
+        "positionSource": null,
+        "side": "support",
+        "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Republic_of_the_Congo)"
+       },
+       {
+        "name": "Union for the Reconstruction and Development of Congo",
+        "short": "URDP",
+        "seats": 1,
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Union_for_the_Reconstruction_and_Development_of_Congo&oldid=1389040991",
+        "side": "support",
+        "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Republic_of_the_Congo)"
+       },
+       {
+        "name": "Citizen Rally",
+        "short": "RC",
+        "seats": 1,
+        "position": null,
+        "positionSource": null,
+        "side": "gov",
+        "sideSource": "https://gouvernement.cg/membres-du-gouvernement/"
+       },
+       {
+        "name": "Pan-African Union for Social Democracy",
+        "short": "UPADS",
+        "seats": 7,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Pan-African_Union_for_Social_Democracy&oldid=1388977008",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Republic_of_the_Congo)"
+       },
+       {
+        "name": "Union of Humanist Democrats-Yuki",
+        "short": "UDH-Yuki",
+        "seats": 7,
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Union_of_Humanist_Democrats-Yuki&oldid=1389034786",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Republic_of_the_Congo)"
+       },
+       {
+        "name": "MUST",
+        "short": "MUST",
+        "seats": 1,
+        "position": null,
+        "positionSource": null,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Republic_of_the_Congo)"
+       },
+       {
+        "name": "Congolese Movement for Democracy and Integral Development",
+        "short": "MCDDI",
+        "seats": 1,
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Congolese_Movement_for_Democracy_and_Integral_Development&oldid=1389000938",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Republic_of_the_Congo)"
+       },
+       {
+        "name": "Republican and Liberal Party",
+        "short": "PRL",
+        "seats": 2,
+        "position": null,
+        "positionSource": null,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Republic_of_the_Congo)"
+       },
+       {
+        "name": "Dynamic for the Republic and Recovery",
+        "short": "DRD",
+        "seats": 2,
+        "position": null,
+        "positionSource": null,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Republic_of_the_Congo)"
+       },
+       {
+        "name": "Permanent Action for the Congo",
+        "short": "APC",
+        "seats": 1,
+        "position": null,
+        "positionSource": null,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Republic_of_the_Congo)"
+       },
+       {
+        "name": "Movement for Democracy and Progress",
+        "short": "MDP",
+        "seats": 1,
+        "position": null,
+        "positionSource": null,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Republic_of_the_Congo)"
+       },
+       {
+        "name": "Independents",
+        "short": "Independents",
+        "seats": 6,
+        "position": null,
+        "positionSource": null,
+        "side": "none"
+       }
+      ],
+      "asOf": "2026-12-21"
+     }
+    ],
+    "cabinet": [
+     {
+      "role": "Foreign affairs",
+      "name": "Constant Serge Bounda",
+      "source": "https://gouvernement.cg/membres-du-gouvernement/",
+      "note": "Minister of Foreign Affairs, Francophonie and Congolese Abroad"
+     },
+     {
+      "role": "Defence",
+      "name": "Raymond Zéphirin Mboulou",
+      "source": "https://gouvernement.cg/membres-du-gouvernement/",
+      "note": "Minister of National Defence"
+     },
+     {
+      "role": "Finance",
+      "name": "Christian Yoka",
+      "source": "https://gouvernement.cg/membres-du-gouvernement/",
+      "note": "Minister of Finance, Budget and Public Portfolio"
+     },
+     {
+      "role": "Interior",
+      "name": "Jean Ollessongo Ondaye",
+      "source": "https://gouvernement.cg/membres-du-gouvernement/",
+      "note": "Minister of the Interior and Decentralisation"
+     },
+     {
+      "role": "Labour",
+      "name": "Pierre Mabiala",
+      "source": "https://gouvernement.cg/membres-du-gouvernement/",
+      "note": "Minister of State, Public Service, Labour and Social Dialogue"
+     },
+     {
+      "role": "Health",
+      "name": "Jean Rosaire Ibara",
+      "source": "https://gouvernement.cg/membres-du-gouvernement/",
+      "note": "Minister of Health and Population"
+     },
+     {
+      "role": "Environment",
+      "name": "Arlette Soudan-Nonault",
+      "source": "https://gouvernement.cg/membres-du-gouvernement/",
+      "note": "Minister of Environment, Congo Basin and Sustainable Development"
+     }
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-03-15",
+      "what": "Presidential election",
+      "source": "https://en.wikipedia.org/wiki/2026_Republic_of_the_Congo_presidential_election"
+     },
+     "next": {
+      "date": "2027",
+      "what": "Legislative election (National Assembly, 5-year term from July 2022; no date set)",
+      "source": "https://en.wikipedia.org/wiki/National_Assembly_(Republic_of_the_Congo)"
+     }
+    },
+    "notes": "Official sites loaded with curl: presidence.cg (head of state) and gouvernement.cg (PM, members page). assemblee-nationale.cg is under maintenance; senat.cg, assnat.cg and conel.cg did not respond, so chamber seats are Wikipedia (NA infobox; Senate from the 2023 Senate election infobox). Senate: the script's rows added to 71 of 72; the 2023 infobox lists Citizen Rally with 1 seat, added. RC (Citizen Rally): side gov, not the script's support, because its president Claude Alphonse Nsilou is a minister on the official members page (Wikipedia RC article: served in government since 2002). Presidential 15 March 2026 (Wikipedia; certification not checked). Legislative 2022 (10 and 31 July); next 2027, no date set. Positions null where the Wikipedia infobox has no 'Political position' field (not checked party by party). Parties outside the government and support blocs are opp, per the rules (PRL, DRD, APC, MDP, LCEM, UDLC, MUST).",
+    "sources": [
+     "https://www.presidence.cg/",
+     "https://gouvernement.cg/",
+     "https://gouvernement.cg/membres-du-gouvernement/",
+     "https://www.assemblee-nationale.cg",
+     "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso%27s_government",
+     "https://en.wikipedia.org/wiki/National_Assembly_(Republic_of_the_Congo)",
+     "https://en.wikipedia.org/w/index.php?title=2023_Republic_of_the_Congo_Senate_election&action=raw",
+     "https://en.wikipedia.org/wiki/Politics_of_the_Republic_of_the_Congo",
+     "https://en.wikipedia.org/wiki/2026_Republic_of_the_Congo_presidential_election"
+    ]
+   },
+   "issues": [
+    "National Assembly: Citizen Rally is 'gov' here but the infobox script read it as 'support' (under heading \"Confidence and supply (3)\", https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Republic_of_the_Congo%29&oldid=1391515594). The script may have misread the infobox: read the current raw wikitext and, if possible, an official or news page; keep the side a source states in so many words, and say in notes which source decided it."
+   ]
+  },
+  {
+   "country": "Greenland",
+   "current": {
+    "country": "Greenland",
+    "system": {
+     "value": "Devolved parliamentary government within a unitary constitutional monarchy (self-governing territory of Denmark)",
+     "source": "https://en.wikipedia.org/wiki/Greenland"
+    },
+    "leaders": {
+     "headOfState": {
+      "title": "Monarch",
+      "name": "Frederik X",
+      "source": "https://inatsisartut.gl/"
+     },
+     "headOfGovernment": {
+      "title": "Premier (Formand for Naalakkersuisut)",
+      "name": "Jens-Frederik Nielsen",
+      "source": "https://naalakkersuisut.gl/Naalakkersuisut?sc_lang=da"
+     }
+    },
+    "ruling": {
+     "value": "Demokraatit, Inuit Ataqatigiit and Atassut coalition (Siumut left 13 March 2026)",
+     "source": "https://www.thestar.com.my/news/world/2026/03/13/greenland039s-siumut-party-withdraws-from-governing-coalition"
+    },
+    "chambers": [
+     {
+      "name": "Inatsisartut",
+      "type": "unicameral",
+      "total": 31,
+      "source": "https://inatsisartut.gl/aaqqissuussaaneq/inatsisartunut-ilaasortat/",
+      "sourceType": "official",
+      "asOf": "2026-12-21",
+      "parties": [
+       {
+        "name": "Demokraatit",
+        "short": "Democrats",
+        "seats": 11,
+        "side": "gov",
+        "sideSource": "https://naalakkersuisut.gl/Naalakkersuisut?sc_lang=da",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/wiki/Democrats_(Greenland)"
+       },
+       {
+        "name": "Inuit Ataqatigiit",
+        "short": "Inuit Ataqatigiit",
+        "seats": 8,
+        "side": "gov",
+        "sideSource": "https://naalakkersuisut.gl/Naalakkersuisut?sc_lang=da",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/wiki/Inuit_Ataqatigiit"
+       },
+       {
+        "name": "Siumut",
+        "short": "Siumut",
+        "seats": 2,
+        "side": "opp",
+        "sideSource": "https://www.thestar.com.my/news/world/2026/03/13/greenland039s-siumut-party-withdraws-from-governing-coalition",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/wiki/Siumut"
+       },
+       {
+        "name": "Atassut",
+        "short": "Atassut",
+        "seats": 2,
+        "side": "gov",
+        "sideSource": "https://naalakkersuisut.gl/Naalakkersuisut?sc_lang=da",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/wiki/Atassut"
+       },
+       {
+        "name": "Naleraq",
+        "short": "Naleraq",
+        "seats": 8,
+        "side": "opp",
+        "sideSource": "https://naalakkersuisut.gl/Naalakkersuisut?sc_lang=da",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/wiki/Naleraq"
+       }
+      ]
+     }
+    ],
+    "cabinet": [
+     {
+      "role": "Foreign affairs",
+      "name": "Múte Bourup Egede",
+      "source": "https://naalakkersuisut.gl/Naalakkersuisut?sc_lang=da",
+      "note": "Naalakkersuisoq for Foreign Affairs, Business and Mineral Resources"
+     },
+     {
+      "role": "Defence",
+      "name": null,
+      "source": null,
+      "note": "No Greenland defence minister; defence is a Danish Realm matter"
+     },
+     {
+      "role": "Finance",
+      "name": "Aqqaluaq B. Egede",
+      "source": "https://naalakkersuisut.gl/Naalakkersuisut?sc_lang=da",
+      "note": "Naalakkersuisoq for Finance"
+     },
+     {
+      "role": "Interior",
+      "name": "Stine Egede",
+      "source": "https://naalakkersuisut.gl/Naalakkersuisut?sc_lang=da",
+      "note": "Naalakkersuisoq for Social Affairs, Labour Market, Families and Interior Affairs"
+     },
+     {
+      "role": "Labour",
+      "name": "Stine Egede",
+      "source": "https://naalakkersuisut.gl/Naalakkersuisut?sc_lang=da",
+      "note": "Naalakkersuisoq for Social Affairs, Labour Market, Families and Interior Affairs"
+     },
+     {
+      "role": "Health",
+      "name": "Anna Wangenheim",
+      "source": "https://naalakkersuisut.gl/Naalakkersuisut?sc_lang=da",
+      "note": "Naalakkersuisoq for Health and Persons with Disabilities"
+     },
+     {
+      "role": "Environment",
+      "name": "Jens-Erik Kirkegaard",
+      "source": "https://naalakkersuisut.gl/Naalakkersuisut?sc_lang=da",
+      "note": "Naalakkersuisoq for Environment, Nature, Energy and Research"
+     }
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-03-11",
+      "what": "Inatsisartut election",
+      "source": "https://en.wikipedia.org/wiki/Inatsisartut"
+     },
+     "next": {
+      "date": "2029",
+      "what": "Inatsisartut election (term up to four years; no date set)",
+      "source": "https://en.wikipedia.org/wiki/Inatsisartut"
+     }
+    },
+    "notes": "Official pages read with curl and WebFetch: naalakkersuisut.gl (government, Danish page), inatsisartut.gl (members list, parties page, homepage), valg.gl (results page, no date in static HTML). Seats: the official members list (inatsisartut.gl/aaqqissuussaaneq/inatsisartunut-ilaasortat/) shows 31 members: Demokraatit 11, Inuit Ataqatigiit 8, Naleraq 8, Atassut 2, Siumut 2. Wikipedia's 2025 election figures differ (Demokraatit 10, Siumut 4, Inuit Ataqatigiit 7, Naleraq 8, Atassut 2); the current official composition is used. The reason for the change was not verified. Replaces the script's Folketing (Danish parliament) with the Inatsisartut. Head of state: Frederik X is named as King on inatsisartut.gl (news item of 9 Dec 2026); no kongehuset.dk page with the name loaded. Coalition: the government page names Demokraatit, Inuit Ataqatigiit, Siumut and Atassut in the coalition agreement; Naleraq is opposition. Party positions from Wikipedia infoboxes (first value of a range). Defence: null, no Greenland minister. Labour and Interior are both held by Stine Egede. Second pass: Siumut withdrew from the governing coalition on 13 March 2026 (Reuters report reprinted by The Star; altinget.dk 'Siumut trækker sig fra den grønlandske regering'); the coalition agreement page on naalakkersuisut.gl is the 2025 agreement and predates the exit, so Siumut is set to opp (every other party). The official members list (2 Siumut) is kept; press reports at the March exit gave Siumut 4 seats, the difference is not explained by sources read. Foreign affairs minister Vivian Motzfeldt (Siumut) resigned in March 2026; Múte Bourup Egede (IA) now listed as Foreign Affairs minister on naalakkersuisut.gl. Member party counts from the official list: Demokraatit 11, Inuit Ataqatigiit 8, Naleraq 8, Atassut 2, Siumut 2 = 31 (counted from the page's member entries). Wikipedia's 2025 figures differ, partly because members changed party or went independent; the reason for each change was not verified for every member.",
+    "sources": [
+     "https://naalakkersuisut.gl/Naalakkersuisut?sc_lang=da",
+     "https://naalakkersuisut.gl/",
+     "https://inatsisartut.gl/",
+     "https://inatsisartut.gl/aaqqissuussaaneq/inatsisartunut-ilaasortat/",
+     "https://inatsisartut.gl/inatsisartut-pillugit/oqartussaaqataaneq/partiit/",
+     "https://valg.gl/resultater",
+     "https://en.wikipedia.org/wiki/Inatsisartut",
+     "https://en.wikipedia.org/wiki/Greenland",
+     "https://en.wikipedia.org/wiki/Democrats_(Greenland)",
+     "https://en.wikipedia.org/wiki/Inuit_Ataqatigiit",
+     "https://en.wikipedia.org/wiki/Siumut",
+     "https://en.wikipedia.org/wiki/Atassut",
+     "https://en.wikipedia.org/wiki/Naleraq",
+     "https://www.thestar.com.my/news/world/2026/03/13/greenland039s-siumut-party-withdraws-from-governing-coalition",
+     "https://www.altinget.dk/arktis/artikel/siumut-traekker-sig-fra-den-groenlandske-regering"
+    ]
+   },
+   "issues": [
+    "Inatsisartut: Atassut is 'gov' here but the infobox script read it as 'opp' (under heading \"Opposition (12)\", https://en.wikipedia.org/w/index.php?title=Inatsisartut&oldid=1388743407). The script may have misread the infobox: read the current raw wikitext and, if possible, an official or news page; keep the side a source states in so many words, and say in notes which source decided it."
+   ]
+  },
+  {
+   "country": "Mauritania",
+   "current": {
+    "country": "Mauritania",
+    "system": {
+     "value": "Unitary presidential republic (unicameral legislature)",
+     "source": "https://en.wikipedia.org/w/index.php?action=raw&title=Politics_of_Mauritania"
+    },
+    "leaders": {
+     "headOfState": {
+      "title": "President",
+      "name": "Mohamed Ould Cheikh El Ghazouani",
+      "source": "https://www.primature.gov.mr/"
+     },
+     "headOfGovernment": {
+      "title": "Prime Minister",
+      "name": "Mokhtar Ould Djay",
+      "source": "https://www.primature.gov.mr/fr"
+     }
+    },
+    "ruling": {
+     "value": "Equity Party (El Insaf) in coalition with AND, El Islah and UDP (UDP joined the cabinet on 18 Sep 2025)",
+     "source": "https://en.wikipedia.org/w/index.php?action=raw&title=Government_of_Mokhtar_Ould_Djay"
+    },
+    "chambers": [
+     {
+      "name": "National Assembly",
+      "type": "unicameral",
+      "total": 176,
+      "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Mauritania%29&oldid=1388746654",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Equity Party",
+        "short": "El Insaf",
+        "seats": 107,
+        "position": null,
+        "positionSource": null,
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=Government_of_Mokhtar_Ould_Djay"
+       },
+       {
+        "name": "Union for Democracy and Progress",
+        "short": "UDP",
+        "seats": 10,
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Union_for_Democracy_and_Progress&oldid=1388982453",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=Government_of_Mokhtar_Ould_Djay"
+       },
+       {
+        "name": "National Democratic Alliance",
+        "short": "AND",
+        "seats": 6,
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Democratic_Alliance_%28Mauritania%29&oldid=1389034998",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=Government_of_Mokhtar_Ould_Djay"
+       },
+       {
+        "name": "El Islah",
+        "short": "El Islah",
+        "seats": 6,
+        "position": null,
+        "positionSource": null,
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=Government_of_Mokhtar_Ould_Djay"
+       },
+       {
+        "name": "El Karama",
+        "short": "El Karama",
+        "seats": 5,
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=El_Karama&oldid=1389018441",
+        "side": "support",
+        "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=Coordination_of_Parties_of_the_Majority"
+       },
+       {
+        "name": "Mauritanian Party of Union and Change",
+        "short": "HATEM",
+        "seats": 3,
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Mauritanian_Party_of_Union_and_Change&oldid=1389000381",
+        "side": "support",
+        "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=Coordination_of_Parties_of_the_Majority"
+       },
+       {
+        "name": "El Vadila",
+        "short": "El Vadila",
+        "seats": 2,
+        "position": null,
+        "positionSource": null,
+        "side": "support",
+        "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=Coordination_of_Parties_of_the_Majority"
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 1,
+        "position": null,
+        "positionSource": null,
+        "side": "none",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Mauritania%29&oldid=1388746654"
+       },
+       {
+        "name": "Nida El Watan",
+        "short": "Nida El Watan",
+        "seats": 5,
+        "position": "far-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Nida_El_Watan&oldid=1389038003",
+        "side": "support",
+        "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=Coordination_of_Parties_of_the_Majority"
+       },
+       {
+        "name": "HIWAR",
+        "short": "HIWAR",
+        "seats": 3,
+        "position": null,
+        "positionSource": null,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=Government_of_Mokhtar_Ould_Djay"
+       },
+       {
+        "name": "National Rally for Reform and Development",
+        "short": "Tewassoul",
+        "seats": 11,
+        "position": null,
+        "positionSource": null,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=Government_of_Mokhtar_Ould_Djay"
+       },
+       {
+        "name": "Democratic Alternation Pole",
+        "short": "Sawab–RAG",
+        "seats": 5,
+        "position": null,
+        "positionSource": null,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=Government_of_Mokhtar_Ould_Djay"
+       },
+       {
+        "name": "Alliance for Justice and Democracy/Movement for Renewal",
+        "short": "AJD/MR+",
+        "seats": 4,
+        "position": null,
+        "positionSource": null,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=Government_of_Mokhtar_Ould_Djay"
+       },
+       {
+        "name": "State of Justice Coalition",
+        "short": "State of Justice",
+        "seats": 1,
+        "position": "big-tent",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=State_of_Justice_Coalition&oldid=1389034691",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=Government_of_Mokhtar_Ould_Djay"
+       },
+       {
+        "name": "Hope Mauritania",
+        "short": "Hope Mauritania",
+        "seats": 5,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Hope_Mauritania&oldid=1389034845",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=Government_of_Mokhtar_Ould_Djay"
+       },
+       {
+        "name": "Alliance of People's Forces",
+        "short": "People's Forces",
+        "seats": 2,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Alliance_of_People%27s_Forces&oldid=1389038860",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=Government_of_Mokhtar_Ould_Djay"
+       }
+      ],
+      "asOf": "2026-12-21"
+     }
+    ],
+    "cabinet": [
+     {
+      "role": "Foreign affairs",
+      "name": "Mohamed Salem Ould Merzoug",
+      "source": "https://en.wikipedia.org/w/index.php?action=raw&title=Government_of_Mokhtar_Ould_Djay",
+      "note": "Minister of Foreign Affairs, African Cooperation and Mauritanians Abroad"
+     },
+     {
+      "role": "Defence",
+      "name": "Hanena Ould Sidi",
+      "source": "https://en.wikipedia.org/w/index.php?action=raw&title=Government_of_Mokhtar_Ould_Djay",
+      "note": "Minister of Defense and Pensioners' Affairs and Sons of Martyrs"
+     },
+     {
+      "role": "Finance",
+      "name": "Codioro Moussa N'Guenore",
+      "source": "https://en.wikipedia.org/w/index.php?action=raw&title=Government_of_Mokhtar_Ould_Djay",
+      "note": "Minister of Finance (separate post since 18 Sep 2025; Economy and Finance split)"
+     },
+     {
+      "role": "Interior",
+      "name": "Mohamed Ahmed Ould Mohamed Lemine",
+      "source": "https://en.wikipedia.org/w/index.php?action=raw&title=Government_of_Mokhtar_Ould_Djay",
+      "note": "Minister of the Interior, Decentralization and Local Development"
+     },
+     {
+      "role": "Labour",
+      "name": "Mohamed Ould Soueidatt",
+      "source": "https://en.wikipedia.org/w/index.php?action=raw&title=Government_of_Mokhtar_Ould_Djay",
+      "note": "Minister of Public Service and Labour"
+     },
+     {
+      "role": "Health",
+      "name": "Abdallahi Ould Wedih",
+      "source": "https://en.wikipedia.org/w/index.php?action=raw&title=Government_of_Mokhtar_Ould_Djay",
+      "note": "Minister of Health"
+     },
+     {
+      "role": "Environment",
+      "name": "Messouda Mint Baham",
+      "source": "https://en.wikipedia.org/w/index.php?action=raw&title=Government_of_Mokhtar_Ould_Djay",
+      "note": "Minister of Environment and Sustainable Development"
+     }
+    ],
+    "elections": {
+     "last": {
+      "date": "2024-06-29",
+      "what": "Presidential election",
+      "source": "https://en.wikipedia.org/w/index.php?action=raw&title=2024_Mauritanian_presidential_election"
+     },
+     "next": {
+      "date": "2028",
+      "what": "Legislative election (National Assembly, five-year term from May 2023; no date set)",
+      "source": "https://en.wikipedia.org/w/index.php?action=raw&title=2023_Mauritanian_parliamentary_election"
+     }
+    },
+    "notes": "Official pages read: primature.gov.mr (French homepage and politique-gov page name the Prime Minister, Mokhtar Ould Diay, and the president, Mohamed Ould Cheikh El Ghazouani). presidence.mr loads but names no one on its homepage; ceni.mr and senat.mr were not used for composition or results; assembleenationale.mr and the individual ministry sites (gouvernement.mr, mf, sante, interieur, etc.) did not connect. Cabinet names come from the Wikipedia article 'Government of Mokhtar Ould Djay' (it is the only readable list), so all seven are Wikipedia-sourced. The Senate is not listed: Wikipedia's Senate of Mauritania article describes it as a 1992-2017 upper house, so the legislature is unicameral. Seats are the script's Wikipedia figures from the 2023 election; no certified official composition was readable. Sides: El Insaf, UDP, AND and El Islah hold cabinet posts (gov); El Karama, HATEM, El Vadila, Nida El Watan and HIWAR sit in the Coordination of Parties of the Majority / El Insaf group that backs the president (support, per Wikipedia CPM article); the independent is 'none'; the six listed opposition parties follow the Wikipedia government article's opposition list. Positions left null (no Wikipedia infobox position): Equity Party, El Islah, El Vadila, HIWAR, Tewassoul, Sawab-RAG, AJD/MR+. Elections: the presidential election (29 June 2024) is the last national vote; the next legislative election is due in 2028 (no date set, from the 2023 election's 'next election' entry). Note: all elections and the cabinet rest on Wikipedia, not on the CENI or the government's own pages.",
+    "sources": [
+     "https://www.primature.gov.mr/",
+     "https://www.primature.gov.mr/fr",
+     "https://en.wikipedia.org/w/index.php?action=raw&title=Politics_of_Mauritania",
+     "https://en.wikipedia.org/w/index.php?action=raw&title=Government_of_Mokhtar_Ould_Djay",
+     "https://en.wikipedia.org/w/index.php?action=raw&title=Coordination_of_Parties_of_the_Majority",
+     "https://en.wikipedia.org/w/index.php?action=raw&title=2024_Mauritanian_presidential_election",
+     "https://en.wikipedia.org/w/index.php?action=raw&title=2023_Mauritanian_parliamentary_election",
+     "https://en.wikipedia.org/w/index.php?title=Mauritania&oldid=1392145839",
+     "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Mauritania%29&oldid=1388746654"
+    ]
+   },
+   "issues": [
+    "National Assembly: HIWAR is 'opp' here but the infobox script read it as 'support' (under heading \"Confidence and supply (19)\", https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Mauritania%29&oldid=1388746654). The script may have misread the infobox: read the current raw wikitext and, if possible, an official or news page; keep the side a source states in so many words, and say in notes which source decided it."
+   ]
+  },
+  {
+   "country": "Ukraine",
+   "current": {
+    "country": "Ukraine",
+    "system": {
+     "value": "Unitary semi-presidential republic",
+     "source": "https://en.wikipedia.org/wiki/Ukraine"
+    },
+    "leaders": {
+     "headOfState": {
+      "title": "President",
+      "name": "Volodymyr Zelenskyy",
+      "source": "https://en.wikipedia.org/wiki/Ukraine"
+     },
+     "headOfGovernment": {
+      "title": "Prime Minister",
+      "name": "Sergii Koretskyi",
+      "source": "https://www.kmu.gov.ua/en"
+     }
+    },
+    "ruling": {
+     "value": "Servant of the People-led Koretskyi Government (formed 16 July 2026)",
+     "source": "https://en.wikipedia.org/wiki/Koretskyi_Government"
+    },
+    "chambers": [
+     {
+      "name": "Verkhovna Rada",
+      "type": "unicameral",
+      "total": 450,
+      "source": "https://en.wikipedia.org/wiki/Verkhovna_Rada",
+      "sourceType": "wikipedia",
+      "asOf": "2026-12-21",
+      "parties": [
+       {
+        "name": "Servant of the People",
+        "short": "Servant of the People",
+        "seats": 229,
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Koretskyi_Government",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Servant_of_the_People&oldid=1391787195"
+       },
+       {
+        "name": "Platform for Life and Peace",
+        "short": "Platform for Life and Peace",
+        "seats": 21,
+        "side": "support",
+        "sideSource": "https://en.wikipedia.org/wiki/Verkhovna_Rada",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Platform_for_Life_and_Peace&oldid=1392592111"
+       },
+       {
+        "name": "Dovira",
+        "short": "Dovira",
+        "seats": 19,
+        "side": "support",
+        "sideSource": "https://en.wikipedia.org/wiki/Verkhovna_Rada",
+        "position": "big-tent",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Dovira&oldid=1389030691"
+       },
+       {
+        "name": "Restoration of Ukraine",
+        "short": "Restoration of Ukraine",
+        "seats": 17,
+        "side": "support",
+        "sideSource": "https://en.wikipedia.org/wiki/Verkhovna_Rada",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "For the Future",
+        "short": "For the Future",
+        "seats": 18,
+        "side": "support",
+        "sideSource": "https://en.wikipedia.org/wiki/Verkhovna_Rada",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=For_the_Future_%28political_party%29&oldid=1389014182"
+       },
+       {
+        "name": "European Solidarity",
+        "short": "European Solidarity",
+        "seats": 26,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/Verkhovna_Rada",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=European_Solidarity&oldid=1388981247"
+       },
+       {
+        "name": "Batkivshchyna",
+        "short": "Batkivshchyna",
+        "seats": 24,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/Verkhovna_Rada",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Batkivshchyna&oldid=1392573341"
+       },
+       {
+        "name": "Holos",
+        "short": "Holos",
+        "seats": 20,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/Verkhovna_Rada",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Holos_%28Ukraine%29&oldid=1389028331"
+       },
+       {
+        "name": "Independents",
+        "short": "Independents",
+        "seats": 19,
+        "side": "none",
+        "sideSource": "https://en.wikipedia.org/wiki/Verkhovna_Rada",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Vacant",
+        "short": "Vacant",
+        "seats": 60,
+        "side": "none",
+        "sideSource": "https://en.wikipedia.org/wiki/Verkhovna_Rada",
+        "position": null,
+        "positionSource": null
+       }
+      ]
+     }
+    ],
+    "cabinet": [
+     {
+      "role": "Foreign affairs",
+      "name": "Andrii Sybiha",
+      "source": "https://en.wikipedia.org/wiki/Koretskyi_Government",
+      "note": "Minister of Foreign Affairs; mfa.gov.ua returns 403"
+     },
+     {
+      "role": "Defence",
+      "name": "Yevhenii Khmara",
+      "source": "https://en.wikipedia.org/wiki/Koretskyi_Government",
+      "note": "Minister of Defense per the Wikipedia cabinet table (Incumbent since 16 July 2026); footnote: acting 20 July to 19 August 2026. mod.gov.ua (read 2026-12-21) carries his name in its news; the page does not state his title"
+     },
+     {
+      "role": "Finance",
+      "name": "Serhiy Marchenko",
+      "source": "https://en.wikipedia.org/wiki/Koretskyi_Government",
+      "note": "Minister of Finance; mof.gov.ua returns 403"
+     },
+     {
+      "role": "Interior",
+      "name": "Ivan Vyhivskyi",
+      "source": "https://en.wikipedia.org/wiki/Koretskyi_Government",
+      "note": "Minister of Internal Affairs per the Wikipedia cabinet table (Incumbent); mvs.gov.ua returned HTTP 522 on 2026-12-21, so no official page was read"
+     },
+     {
+      "role": "Labour",
+      "name": null,
+      "source": null,
+      "note": "No labour ministry in Wikipedia list; the Ministry of Social Policy, Family and Unity (Denys Uliutin) is the nearest post and was not matched; msp.gov.ua returns 403"
+     },
+     {
+      "role": "Health",
+      "name": "Viktor Liashko",
+      "source": "https://en.wikipedia.org/wiki/Koretskyi_Government",
+      "note": "Minister of Health; moz.gov.ua read, no names in text"
+     },
+     {
+      "role": "Environment",
+      "name": "Oleksandr Kravchenko",
+      "source": "https://en.wikipedia.org/wiki/Koretskyi_Government",
+      "note": "Minister of Economy and Environmental Protection (combined title per Wikipedia)"
+     }
+    ],
+    "elections": {
+     "last": {
+      "date": "2019-07-21",
+      "what": "Legislative election",
+      "source": "https://en.wikipedia.org/wiki/Verkhovna_Rada"
+     },
+     "next": {
+      "date": null,
+      "what": "Not scheduled (martial law)",
+      "source": "https://en.wikipedia.org/wiki/Verkhovna_Rada"
+     }
+    },
+    "notes": "rada.gov.ua unreachable (curl 000 on 2026-12-21, several Rada hosts tried); president.gov.ua 403; mod.gov.ua read (news 21 Dec 2026 carries the defence minister's name); kmu.gov.ua/en read: the cabinet page names 'Sergii Koretskyi' as Prime Minister, so the official spelling is used (Wikipedia has 'Serhii'); mvs.gov.ua returned HTTP 522; cvk.gov.ua read but has no composition. Composition and cabinet from Wikipedia (Verkhovna Rada raw wikitext and Koretskyi Government raw wikitext, read 2026-12-21): no official seat list read. The script's 'Opposition (69)' row is a bloc heading and was dropped. OPEN: the party rows sum to 453 against the 450 total. Wikipedia's own headings sum to 452 (229 government + 75 supported + 69 opposition + 19 others + 60 vacant), and its opposition heading says 69 while its three opposition rows give 70 (26 + 24 + 20). No page read settles which figure is right, so the party seats are kept as given and this stays flagged. Restoration of Ukraine has no position in its Wikipedia infobox (null). Support = Wikipedia 'Supported by (75)' heading (Platform, Dovira, Restoration, For the Future). Labour null: the Ministry of Social Policy, Family and Unity (Denys Uliutin) is the nearest post and was not matched to the Labour role. Next election: martial law, none scheduled, so no date (null). Last election = the 21 July 2019 legislative vote.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Verkhovna_Rada",
+     "https://en.wikipedia.org/wiki/Koretskyi_Government",
+     "https://en.wikipedia.org/wiki/Ukraine",
+     "https://www.kmu.gov.ua/en",
+     "https://mod.gov.ua/",
+     "https://moz.gov.ua/",
+     "https://mepr.gov.ua/",
+     "https://www.kmu.gov.ua/en/news",
+     "https://www.cvk.gov.ua/"
+    ]
+   },
+   "issues": [
+    "Verkhovna Rada: Platform for Life and Peace is 'support' here but the infobox script read it as 'gov' (under heading \"Government (Koretskyi Government) (229)\", https://en.wikipedia.org/w/index.php?title=Verkhovna_Rada&oldid=1391316605). The script may have misread the infobox: read the current raw wikitext and, if possible, an official or news page; keep the side a source states in so many words, and say in notes which source decided it.",
+    "Verkhovna Rada: Dovira is 'support' here but the infobox script read it as 'gov' (under heading \"Government (Koretskyi Government) (229)\", https://en.wikipedia.org/w/index.php?title=Verkhovna_Rada&oldid=1391316605). The script may have misread the infobox: read the current raw wikitext and, if possible, an official or news page; keep the side a source states in so many words, and say in notes which source decided it.",
+    "Verkhovna Rada: Restoration of Ukraine is 'support' here but the infobox script read it as 'gov' (under heading \"Government (Koretskyi Government) (229)\", https://en.wikipedia.org/w/index.php?title=Verkhovna_Rada&oldid=1391316605). The script may have misread the infobox: read the current raw wikitext and, if possible, an official or news page; keep the side a source states in so many words, and say in notes which source decided it.",
+    "Verkhovna Rada: For the Future is 'support' here but the infobox script read it as 'gov' (under heading \"Government (Koretskyi Government) (229)\", https://en.wikipedia.org/w/index.php?title=Verkhovna_Rada&oldid=1391316605). The script may have misread the infobox: read the current raw wikitext and, if possible, an official or news page; keep the side a source states in so many words, and say in notes which source decided it.",
+    "Verkhovna Rada: European Solidarity is 'opp' here but the infobox script read it as 'gov' (under heading \"Government (Koretskyi Government) (229)\", https://en.wikipedia.org/w/index.php?title=Verkhovna_Rada&oldid=1391316605). The script may have misread the infobox: read the current raw wikitext and, if possible, an official or news page; keep the side a source states in so many words, and say in notes which source decided it.",
+    "Verkhovna Rada: Batkivshchyna is 'opp' here but the infobox script read it as 'gov' (under heading \"Government (Koretskyi Government) (229)\", https://en.wikipedia.org/w/index.php?title=Verkhovna_Rada&oldid=1391316605). The script may have misread the infobox: read the current raw wikitext and, if possible, an official or news page; keep the side a source states in so many words, and say in notes which source decided it.",
+    "Verkhovna Rada: Holos is 'opp' here but the infobox script read it as 'gov' (under heading \"Government (Koretskyi Government) (229)\", https://en.wikipedia.org/w/index.php?title=Verkhovna_Rada&oldid=1391316605). The script may have misread the infobox: read the current raw wikitext and, if possible, an official or news page; keep the side a source states in so many words, and say in notes which source decided it."
+   ]
+  }
+ ]
+}

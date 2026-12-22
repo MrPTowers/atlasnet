@@ -1,0 +1,539 @@
+{
+ "job": "P073",
+ "countries": [
+  {
+   "country": "France",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=France&oldid=1391436828",
+    "chambers": [
+     {
+      "name": "Senate",
+      "article": "Senate (France)",
+      "type": "upper",
+      "total": 348,
+      "source": "https://en.wikipedia.org/w/index.php?title=Senate_%28France%29&oldid=1388743421",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Senate Republicans",
+        "short": "LR",
+        "seats": 124,
+        "article": "Senate Republicans (France)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Senate Majority (236)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Senate_Republicans_%28France%29&oldid=1382876180"
+       },
+       {
+        "name": "Centrist Union group",
+        "short": "UC",
+        "seats": 63,
+        "article": "Centrist Union group",
+        "wikiBloc": "gov",
+        "wikiHeading": "Senate Majority (236)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "European Democratic and Social Rally group",
+        "short": "RDSE",
+        "seats": 18,
+        "article": "European Democratic and Social Rally group",
+        "wikiBloc": "gov",
+        "wikiHeading": "Senate Majority (236)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Rally of Democrats, Progressive and Independent group",
+        "short": "RDPI",
+        "seats": 16,
+        "article": "Rally of Democrats, Progressive and Independent group",
+        "wikiBloc": "gov",
+        "wikiHeading": "Senate Majority (236)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "The Independents – Republic and Territories group",
+        "short": "LIRT",
+        "seats": 15,
+        "article": "The Independents – Republic and Territories group",
+        "wikiBloc": "gov",
+        "wikiHeading": "Senate Majority (236)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=The_Independents_%E2%80%93_Republic_and_Territories_group&oldid=1379083496"
+       },
+       {
+        "name": "Socialist group in the Senate",
+        "short": "SER",
+        "seats": 62,
+        "article": "Socialist group in the Senate",
+        "wikiBloc": "opp",
+        "wikiHeading": "Senate Opposition (112)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Communist, Republican, Citizen and Ecologist group",
+        "short": "CRCE-K",
+        "seats": 18,
+        "article": "Communist, Republican, Citizen and Ecologist group",
+        "wikiBloc": "opp",
+        "wikiHeading": "Senate Opposition (112)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Ecologist group",
+        "short": "GEST",
+        "seats": 15,
+        "article": "Ecologist group (Senate)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Senate Opposition (112)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "National Union for Territories Group",
+        "short": "UNT",
+        "seats": 15,
+        "article": "National Union for Territories Group",
+        "wikiBloc": "opp",
+        "wikiHeading": "Senate Opposition (112)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Administrative meeting of senators not appearing on the list of any group",
+        "short": "RASNAG",
+        "seats": 2,
+        "article": "Administrative meeting of senators not appearing on the list of any group",
+        "wikiBloc": "opp",
+        "wikiHeading": "Senate Opposition (112)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     },
+     {
+      "name": "National Assembly",
+      "article": "National Assembly (France)",
+      "type": "lower",
+      "total": 577,
+      "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28France%29&oldid=1391934322",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Together for the Republic group",
+        "short": "EPR",
+        "seats": 92,
+        "article": "Together for the Republic group",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (second Lecornu government) (162)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "The Democrats group",
+        "short": "LD",
+        "seats": 36,
+        "article": "The Democrats group",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (second Lecornu government) (162)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Horizons group",
+        "short": "HOR",
+        "seats": 34,
+        "article": "Horizons group (National Assembly)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (second Lecornu government) (162)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "National Rally group",
+        "short": "RN",
+        "seats": 123,
+        "article": "National Rally group",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (415)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "La France Insoumise group",
+        "short": "LFI",
+        "seats": 71,
+        "article": "La France Insoumise group",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (415)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Socialists and affiliated group",
+        "short": "SOC",
+        "seats": 69,
+        "article": "Socialists and affiliated group",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (415)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Republican Right group",
+        "short": "DR",
+        "seats": 49,
+        "article": "Republican Right group",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (415)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Republican_Right&oldid=1391107280"
+       },
+       {
+        "name": "Ecologist Group",
+        "short": "E&S",
+        "seats": 38,
+        "article": "Ecologist Group",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (415)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Liberties, Independents, Overseas and Territories",
+        "short": "LIOT",
+        "seats": 22,
+        "article": "Liberties, Independents, Overseas and Territories",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (415)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Democratic and Republican Left group",
+        "short": "GDR",
+        "seats": 17,
+        "article": "Democratic and Republican Left group",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (415)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "UDR group",
+        "short": "UDR",
+        "seats": 17,
+        "article": "UDR group",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (415)",
+        "position": "far-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=UDR_%28parliamentary_group%29&oldid=1381658136"
+       },
+       {
+        "name": "Non-Attached Members",
+        "short": "NI",
+        "seats": 9,
+        "article": "Non-Attached Members (France)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (415)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  },
+  {
+   "country": "Spain",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Spain&oldid=1391306329",
+    "chambers": [
+     {
+      "name": "Senate of Spain",
+      "article": "Senate of Spain",
+      "type": "upper",
+      "total": 267,
+      "source": "https://en.wikipedia.org/w/index.php?title=Senate_of_Spain&oldid=1391446889",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Spanish Socialist Workers' Party",
+        "short": "PSOE",
+        "seats": 91,
+        "article": "Spanish Socialist Workers' Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (95)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Spanish_Socialist_Workers%27_Party&oldid=1392197910"
+       },
+       {
+        "name": "Más Madrid",
+        "short": "MM",
+        "seats": 1,
+        "article": "Más Madrid",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (95)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=M%C3%A1s_Madrid&oldid=1391913874"
+       },
+       {
+        "name": "Pacte Progressista",
+        "short": "EiFS",
+        "seats": 1,
+        "article": "Pacte Progressista",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (95)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Pacte_Progressista&oldid=1389025821"
+       },
+       {
+        "name": "Gomera Socialist Group",
+        "short": "ASG",
+        "seats": 1,
+        "article": "Gomera Socialist Group",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (95)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Gomera_Socialist_Group&oldid=1392490010"
+       },
+       {
+        "name": "Geroa Bai",
+        "short": "GBai",
+        "seats": 1,
+        "article": "Geroa Bai",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (95)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Geroa_Bai&oldid=1389012706"
+       },
+       {
+        "name": "Left for Independence",
+        "short": "ERC-EH Bildu",
+        "seats": 9,
+        "article": "Left for Independence",
+        "wikiBloc": "support",
+        "wikiHeading": "Supported by (17)",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Left_for_Independence&oldid=1391354038"
+       },
+       {
+        "name": "Basque Nationalist Party",
+        "short": "PNV",
+        "seats": 5,
+        "article": "Basque Nationalist Party",
+        "wikiBloc": "support",
+        "wikiHeading": "Supported by (17)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Basque_Nationalist_Party&oldid=1390223249"
+       },
+       {
+        "name": "Coalició Compromís",
+        "short": "Compromís",
+        "seats": 1,
+        "article": "Coalició Compromís",
+        "wikiBloc": "support",
+        "wikiHeading": "Supported by (17)",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Coalici%C3%B3_Comprom%C3%ADs&oldid=1392426015"
+       },
+       {
+        "name": "Galician Nationalist Bloc",
+        "short": "BNG",
+        "seats": 1,
+        "article": "Galician Nationalist Bloc",
+        "wikiBloc": "support",
+        "wikiHeading": "Supported by (17)",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Galician_Nationalist_Bloc&oldid=1392266406"
+       },
+       {
+        "name": "Canarian Coalition",
+        "short": "CCa",
+        "seats": 1,
+        "article": "Canarian Coalition",
+        "wikiBloc": "support",
+        "wikiHeading": "Supported by (17)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Canarian_Coalition&oldid=1388969831"
+       },
+       {
+        "name": "People's Party",
+        "short": "PP",
+        "seats": 145,
+        "article": "People's Party (Spain)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (154)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_Party_%28Spain%29&oldid=1391591719"
+       },
+       {
+        "name": "Together for Catalonia",
+        "short": "Junts",
+        "seats": 4,
+        "article": "Together for Catalonia (2020)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (154)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Together_for_Catalonia_%282020%29&oldid=1391530033"
+       },
+       {
+        "name": "Vox",
+        "short": "Vox",
+        "seats": 3,
+        "article": "Vox (political party)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (154)",
+        "position": "far-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Vox_%28political_party%29&oldid=1392084702"
+       },
+       {
+        "name": "Independent Herrenian Group",
+        "short": "AHI",
+        "seats": 1,
+        "article": "Independent Herrenian Group",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (154)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Independent_Herrenian_Group&oldid=1389023515"
+       },
+       {
+        "name": "Navarrese People's Union",
+        "short": "UPN",
+        "seats": 1,
+        "article": "Navarrese People's Union",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (154)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Navarrese_People%27s_Union&oldid=1388975820"
+       }
+      ],
+      "flags": [
+       "groups add to 266, infobox seats 267"
+      ]
+     },
+     {
+      "name": "Congress of Deputies",
+      "article": "Congress of Deputies",
+      "type": "lower",
+      "total": 350,
+      "source": "https://en.wikipedia.org/w/index.php?title=Congress_of_Deputies&oldid=1392281227",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Spanish Socialist Workers' Party",
+        "short": "PSOE",
+        "seats": 121,
+        "article": "Spanish Socialist Workers' Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (147)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Spanish_Socialist_Workers%27_Party&oldid=1392197910"
+       },
+       {
+        "name": "Sumar",
+        "short": "Sumar",
+        "seats": 26,
+        "article": "Sumar (electoral alliance)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (147)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Sumar_%28electoral_alliance%29&oldid=1392707793"
+       },
+       {
+        "name": "Republican Left of Catalonia",
+        "short": "ERC",
+        "seats": 7,
+        "article": "Republican Left of Catalonia",
+        "wikiBloc": "support",
+        "wikiHeading": "Supported by (24)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Republican_Left_of_Catalonia&oldid=1391219215"
+       },
+       {
+        "name": "EH Bildu",
+        "short": "EH Bildu",
+        "seats": 6,
+        "article": "EH Bildu",
+        "wikiBloc": "support",
+        "wikiHeading": "Supported by (24)",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=EH_Bildu&oldid=1389933189"
+       },
+       {
+        "name": "Basque Nationalist Party",
+        "short": "EAJ/PNV",
+        "seats": 5,
+        "article": "Basque Nationalist Party",
+        "wikiBloc": "support",
+        "wikiHeading": "Supported by (24)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Basque_Nationalist_Party&oldid=1390223249"
+       },
+       {
+        "name": "Mixed Group",
+        "short": "Mixed Group",
+        "seats": 6,
+        "article": "Mixed Group (Spain)",
+        "wikiBloc": "support",
+        "wikiHeading": "Supported by (24)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "People's Party",
+        "short": "PP",
+        "seats": 137,
+        "article": "People's Party (Spain)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (179)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_Party_%28Spain%29&oldid=1391591719"
+       },
+       {
+        "name": "Vox",
+        "short": "Vox",
+        "seats": 32,
+        "article": "Vox (political party)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (179)",
+        "position": "far-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Vox_%28political_party%29&oldid=1392084702"
+       },
+       {
+        "name": "Together for Catalonia",
+        "short": "Junts",
+        "seats": 7,
+        "article": "Together for Catalonia (2020)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (179)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Together_for_Catalonia_%282020%29&oldid=1391530033"
+       },
+       {
+        "name": "Mixed Group",
+        "short": "Mixed Group",
+        "seats": 3,
+        "article": "Mixed Group (Spain)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (179)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  }
+ ]
+}

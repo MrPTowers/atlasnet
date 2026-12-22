@@ -1,0 +1,245 @@
+{
+ "job": "R016",
+ "countries": [
+  {
+   "country": "Guyana",
+   "current": {
+    "country": "Guyana",
+    "system": {
+     "value": "parliamentary republic",
+     "source": "https://en.wikipedia.org/wiki/Politics_of_Guyana"
+    },
+    "leaders": {
+     "headOfState": {
+      "title": "President",
+      "name": "Irfaan Ali",
+      "source": "https://en.wikipedia.org/wiki/Politics_of_Guyana"
+     },
+     "headOfGovernment": {
+      "title": "Prime Minister",
+      "name": "Mark Phillips",
+      "source": "https://villagevoicenews.com/2025/09/14/pres-ali-unveils-new-cabinet-permanent-secretaries-promises-accountability-and-accelerated-transformation/"
+     }
+    },
+    "ruling": {
+     "value": "People's Progressive Party/Civic (PPP/C), majority government",
+     "source": "https://en.wikipedia.org/wiki/Cabinet_of_Guyana"
+    },
+    "chambers": [
+     {
+      "name": "National Assembly",
+      "type": "unicameral",
+      "total": 65,
+      "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Guyana%29&oldid=1388747278",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "People's Progressive Party/Civic",
+        "short": "PPP/C",
+        "seats": 36,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_Progressive_Party/Civic&oldid=1388978297",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Guyana"
+       },
+       {
+        "name": "We Invest in Nationhood",
+        "short": "WIN",
+        "seats": 16,
+        "position": null,
+        "positionSource": null,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Guyana)"
+       },
+       {
+        "name": "People's National Congress Reform",
+        "short": "PNCR – APNU",
+        "seats": 12,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_National_Congress_Reform&oldid=1388979253",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Guyana)"
+       },
+       {
+        "name": "FGM",
+        "short": "FGM",
+        "seats": 1,
+        "position": null,
+        "positionSource": null,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Guyana)"
+       }
+      ],
+      "asOf": "2026-12-21"
+     }
+    ],
+    "cabinet": [
+     {
+      "role": "Foreign affairs",
+      "name": "Hugh Todd",
+      "source": "https://en.wikipedia.org/wiki/Cabinet_of_Guyana",
+      "note": "Minister of Foreign Affairs and International Cooperation (Wikipedia list as of 13 Sep 2025)"
+     },
+     {
+      "role": "Defence",
+      "name": null,
+      "source": null,
+      "note": "No Defence minister on the cabinet list"
+     },
+     {
+      "role": "Finance",
+      "name": "Ashni Kumar Singh",
+      "source": "https://en.wikipedia.org/wiki/Cabinet_of_Guyana",
+      "note": "Senior Minister in the Office of the President with Responsibility for Finance"
+     },
+     {
+      "role": "Interior",
+      "name": "Oneidge Walrond",
+      "source": "https://en.wikipedia.org/wiki/Cabinet_of_Guyana",
+      "note": "Minister of Home Affairs"
+     },
+     {
+      "role": "Labour",
+      "name": "Keoma Griffith",
+      "source": "https://en.wikipedia.org/wiki/Cabinet_of_Guyana",
+      "note": "Minister of Labour and Manpower Planning"
+     },
+     {
+      "role": "Health",
+      "name": "Frank C.S. Anthony",
+      "source": "https://en.wikipedia.org/wiki/Cabinet_of_Guyana",
+      "note": "Minister of Health"
+     },
+     {
+      "role": "Environment",
+      "name": null,
+      "source": null,
+      "note": "No Environment ministry on the cabinet list"
+     }
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-09-01",
+      "what": "General and regional elections (National Assembly)",
+      "source": "https://en.wikipedia.org/wiki/2025_Guyanese_general_election"
+     },
+     "next": {
+      "date": "2030",
+      "what": "General election (legal: five-year term from the first sitting of the new National Assembly)",
+      "source": "https://en.wikipedia.org/wiki/National_Assembly_(Guyana)"
+     }
+    },
+    "notes": "Official sites: parliament.gov.gy loads (13th Parliament, no seat table, its Parliamentarians page says the 12th Parliament list 'will be updated shortly'); statehouse.gov.gy, guyana.gov.gy, gov.gy did not resolve; dpi.gov.gy and kaieteurnewsonline.com returned 403; ec/gecom only partly loads. Head of state from Wikipedia (Politics of Guyana); PM Mark Phillips re-appointed Sept 2025 per Village Voice (news, not official). Cabinet is the Wikipedia list as of 13 Sep 2025 (fallback; the Cabinet article's infobox still shows 2020 dates). Seats are the script's (Wikipedia). Sides: PPP/C in cabinet; WIN, PNCR-APNU and FGM opposition per Wikipedia's heading; WIN leads the opposition (Azruddin Mohamed, Leader of the Opposition, per NA article). Position null for WIN (no position in its Wikipedia infobox) and FGM (no Wikipedia article). Defence and Environment posts: none on the list, left null. Last election date is the 1 Sep 2025 polling day; check certification not read. Next: five-year term per Article 70(3) (NA article), no date set.",
+    "sources": [
+     "https://en.wikipedia.org/w/index.php?title=Guyana&oldid=1391524400",
+     "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Guyana%29&oldid=1388747278",
+     "https://en.wikipedia.org/wiki/2025_Guyanese_general_election",
+     "https://en.wikipedia.org/wiki/Cabinet_of_Guyana",
+     "https://en.wikipedia.org/wiki/National_Assembly_(Guyana)",
+     "https://en.wikipedia.org/wiki/Politics_of_Guyana",
+     "https://parliament.gov.gy",
+     "https://villagevoicenews.com/2025/09/14/pres-ali-unveils-new-cabinet-permanent-secretaries-promises-accountability-and-accelerated-transformation/"
+    ]
+   },
+   "issues": [
+    "Guyana (P088): cabinet from Wikipedia list as of Sep 2025 (check for changes); 2025 result certification not checked."
+   ]
+  },
+  {
+   "country": "Haiti",
+   "current": {
+    "country": "Haiti",
+    "territory": false,
+    "system": {
+     "value": "Semi-presidential republic (de jure)",
+     "source": "https://en.wikipedia.org/wiki/Haiti"
+    },
+    "leaders": {
+     "headOfState": {
+      "title": "President",
+      "name": null,
+      "source": "https://en.wikipedia.org/wiki/Haiti"
+     },
+     "headOfGovernment": {
+      "title": "Prime Minister",
+      "name": "Alix Didier Fils-Aimé",
+      "source": "https://www.primature.gouv.ht/"
+     }
+    },
+    "ruling": {
+     "value": "Transitional government (no elected executive or legislature)",
+     "source": "https://www.primature.gouv.ht/"
+    },
+    "chambers": [],
+    "cabinet": [
+     {
+      "role": "Foreign affairs",
+      "name": "Raina Forbin",
+      "source": "https://www.jamaicaobserver.com/2026/03/04/haitian-pm-names-new-cabinet/",
+      "note": "Minister of Foreign Affairs and Religious Affairs (cabinet named 4 Mar 2026)"
+     },
+     {
+      "role": "Defence",
+      "name": "Mario Andresol",
+      "source": "https://www.jamaicaobserver.com/2026/03/04/haitian-pm-names-new-cabinet/",
+      "note": "Minister of Defence (cabinet named 4 Mar 2026)"
+     },
+     {
+      "role": "Finance",
+      "name": "Serge Gabriel Collin",
+      "source": "https://www.jamaicaobserver.com/2026/03/04/haitian-pm-names-new-cabinet/",
+      "note": "Minister of Economy and Finance (cabinet named 4 Mar 2026)"
+     },
+     {
+      "role": "Interior",
+      "name": "Paul Antoine Bien-Aimé",
+      "source": "https://www.jamaicaobserver.com/2026/03/04/haitian-pm-names-new-cabinet/",
+      "note": "Minister of the Interior and Local Authorities (cabinet named 4 Mar 2026)"
+     },
+     {
+      "role": "Labour",
+      "name": "Marc Elie Nelson",
+      "source": "https://www.jamaicaobserver.com/2026/03/04/haitian-pm-names-new-cabinet/",
+      "note": "Minister of Social Affairs and Labour (cabinet named 4 Mar 2026)"
+     },
+     {
+      "role": "Health",
+      "name": "Bertrand Sinal",
+      "source": "https://www.jamaicaobserver.com/2026/03/04/haitian-pm-names-new-cabinet/",
+      "note": "Minister of Public Health and Population (cabinet named 4 Mar 2026)"
+     },
+     {
+      "role": "Environment",
+      "name": "Valery Fils Aime",
+      "source": "https://www.jamaicaobserver.com/2026/03/04/haitian-pm-names-new-cabinet/",
+      "note": "Minister of the Environment (cabinet named 4 Mar 2026)"
+     }
+    ],
+    "elections": {
+     "last": {
+      "date": "2016",
+      "what": "Senate election (2016–17)",
+      "source": "https://en.wikipedia.org/wiki/Senate_(Haiti)"
+     },
+     "next": {
+      "date": null,
+      "what": "Legislative and presidential elections (postponed; no election date set)",
+      "source": "https://en.wikipedia.org/wiki/Haiti"
+     }
+    },
+    "notes": "Chambers: [] because no legislature exists. Wikipedia infoboxes for the Senate and National Assembly show both chambers 'Currently Dissolved' / vacant (Senate 30 vacant, Chamber of Deputies 119 vacant); the Senate article says the Senate was reduced to 10 members in 2015 and the Chamber closed, and the Haiti article says the Transitional Presidential Council's mandate ended 7 Feb 2026. Official parliament site (leparlementhaitien.info) is 'under construction' and has no composition data; not used. Head of state: name null. The official Primature page (https://www.primature.gouv.ht/) names Leslie Voltaire as 'Président du Conseil présidentiel de transition', but Wikipedia (Haiti article) says the council remained in power until 7 Feb 2026 and infobox lists president as vacant; sources conflict, so left null rather than judged. Head of government: Primature page gives no acting/permanent status; Wikipedia infobox labels Fils-Aimé 'acting'. Cabinet: sourced from Jamaica Observer (4 Mar 2026, the only read list; article says 17 members but lists 18 names; portfolios above only). The official Primature cabinet page was not read for ministers (no ministry pages loaded). The CEP calendar had 30 Aug 2026 (Haitian Times snippet, not read) and Wikipedia says the elections were postponed indefinitely, so next date is null (no election date set). Official sites tried: primature.gouv.ht (WebFetch and curl, loads), leparlementhaitien.info (curl, under construction), lemoniteur.ht (no response), cep.ht (no response), haitilibre.com (403). Haiti Wikipedia wikitext read via curl.",
+    "sources": [
+     "https://www.primature.gouv.ht/",
+     "https://en.wikipedia.org/wiki/Haiti",
+     "https://en.wikipedia.org/wiki/Senate_(Haiti)",
+     "https://en.wikipedia.org/wiki/National_Assembly_(Haiti)",
+     "https://www.jamaicaobserver.com/2026/03/04/haitian-pm-names-new-cabinet/",
+     "https://www.leparlementhaitien.info/"
+    ]
+   },
+   "issues": [
+    "checker: headOfState missing"
+   ]
+  }
+ ]
+}

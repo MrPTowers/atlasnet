@@ -1,0 +1,444 @@
+[
+ {
+  "country": "Côte d'Ivoire",
+  "system": {
+   "value": "Unitary presidential republic",
+   "source": "https://en.wikipedia.org/wiki/Politics_of_Ivory_Coast"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Alassane Ouattara",
+    "source": "https://www.presidence.ci/"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Robert Beugré Mambé",
+    "source": "https://www.presidence.ci/communiques-presidence/communique-de-la-presidence-de-la-republique-8/"
+   }
+  },
+  "ruling": {
+   "value": "Rally of Houphouëtists for Democracy and Peace (RHDP)",
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_Ivory_Coast"
+  },
+  "chambers": [
+   {
+    "name": "National Assembly",
+    "type": "lower",
+    "total": 255,
+    "source": "https://en.wikipedia.org/wiki/National_Assembly_(Ivory_Coast)",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Rally of Houphouëtists for Democracy and Peace",
+      "short": "RHDP",
+      "seats": 196,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Rally_of_Houphouëtists_for_Democracy_and_Peace&oldid=1389021718",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Ivory_Coast)"
+     },
+     {
+      "name": "Democratic Party of Ivory Coast – African Democratic Rally",
+      "short": "PDCI-RDA",
+      "seats": 32,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Party_of_Ivory_Coast_%E2%80%93_African_Democratic_Rally&oldid=1391449706",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Ivory_Coast)"
+     },
+     {
+      "name": "Ivorian Popular Front",
+      "short": "FPI",
+      "seats": 1,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Ivorian_Popular_Front&oldid=1388977013",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Ivory_Coast)"
+     },
+     {
+      "name": "Union for the Republic",
+      "short": "Union for the Republic",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Ivory_Coast)"
+     },
+     {
+      "name": "Le Buffle",
+      "short": "Le Buffle",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Ivory_Coast)"
+     },
+     {
+      "name": "Independents",
+      "short": "Independents",
+      "seats": 24,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Ivory_Coast)"
+     }
+    ]
+   },
+   {
+    "name": "Senate",
+    "type": "upper",
+    "total": 99,
+    "source": "https://en.wikipedia.org/wiki/Senate_of_Ivory_Coast",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Rally of Houphouëtists for Democracy and Peace",
+      "short": "RHDP",
+      "seats": 58,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Rally_of_Houphouëtists_for_Democracy_and_Peace&oldid=1389021718",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_Ivory_Coast"
+     },
+     {
+      "name": "Democratic Party of Ivory Coast – African Democratic Rally",
+      "short": "PDCI-RDA",
+      "seats": 6,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Party_of_Ivory_Coast_%E2%80%93_African_Democratic_Rally&oldid=1391449706",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_Ivory_Coast"
+     },
+     {
+      "name": "Independents",
+      "short": "Independents",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_Ivory_Coast"
+     },
+     {
+      "name": "Independent politician (appointed)",
+      "short": "Appointed",
+      "seats": 31,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_Ivory_Coast"
+     },
+     {
+      "name": "Other or vacant (not split in source)",
+      "short": "Other",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_Ivory_Coast"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Nialé Kaba",
+    "source": "https://www.presidence.ci/communiques-presidence/communique-de-la-presidence-de-la-republique-8/",
+    "note": "Minister of State, Minister of Foreign Affairs and International Cooperation"
+   },
+   {
+    "role": "Defence",
+    "name": "Téné Birahima Ouattara",
+    "source": "https://www.presidence.ci/communiques-presidence/communique-de-la-presidence-de-la-republique-8/",
+    "note": "Vice Prime Minister, Minister of Defence"
+   },
+   {
+    "role": "Finance",
+    "name": "Adama Coulibaly",
+    "source": "https://www.presidence.ci/communiques-presidence/communique-de-la-presidence-de-la-republique-8/",
+    "note": "Minister of Economy, Finance and Budget"
+   },
+   {
+    "role": "Interior",
+    "name": "Vagondo Diomandé",
+    "source": "https://www.presidence.ci/communiques-presidence/communique-de-la-presidence-de-la-republique-8/",
+    "note": "Gen.; Minister of the Interior and Security"
+   },
+   {
+    "role": "Labour",
+    "name": "Adama Kamara",
+    "source": "https://www.presidence.ci/communiques-presidence/communique-de-la-presidence-de-la-republique-8/",
+    "note": "Minister of Employment, Social Protection and Vocational Training"
+   },
+   {
+    "role": "Health",
+    "name": "Pierre N'Gou Dimba",
+    "source": "https://www.presidence.ci/communiques-presidence/communique-de-la-presidence-de-la-republique-8/",
+    "note": "Minister of Health, Public Hygiene and Universal Health Coverage"
+   },
+   {
+    "role": "Environment",
+    "name": "Abou Bamba",
+    "source": "https://www.presidence.ci/communiques-presidence/communique-de-la-presidence-de-la-republique-8/",
+    "note": "Minister of Environment and Ecological Transition"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-12-27",
+    "what": "Legislative election (National Assembly)",
+    "source": "https://en.wikipedia.org/wiki/National_Assembly_(Ivory_Coast)"
+   },
+   "next": {
+    "date": "2030",
+    "what": "Presidential election (five-year term, no date set; legal deadline 2030)",
+    "source": "https://en.wikipedia.org/wiki/2025_Ivorian_presidential_election"
+   }
+  },
+  "notes": "Leaders: presidence.ci homepage (Président section) and decree communique no. 2026-08 of 23 Jan 2026 (presidence.ci) name Mambé as PM and the cabinet; the page is the official communique. Cabinet names read from that communique (Labour and Environment titles too). Ruling party from the Cabinet article (Wikipedia). gouv.ci and assnat.ci returned 403 to WebFetch and curl (the assnat.ci homepage loaded with curl but shows no composition); senat.ci homepage loads (Présidente Kandia Kamissoko Camara) but no seat breakdown. National Assembly: 2025 results per Wikipedia (provisional CEI proclamation 29 Dec 2025, RHDP 196 / PDCI 32 / FPI 1 / UPR 1 / Le Buffle 1 / Independents 24, sums to 255). CEI re-runs: constituencies 021 Toumodi and 204 Dualla-Massala voted 21 Feb 2026; CEI final results (communique of 13 Mar 2026, cei.ci) name the winners ALLIALI Hervé Dominique and DOSSO Aboubacar Sidiky but the communique gives no party, so the party counts are NOT re-checked for those two seats (open gap). Union for the Republic and Le Buffle have no Wikipedia article or position, so position is null. Senate: infobox gives RHDP 58, PDCI-RDA 6, Independents 2, Appointed 31 = 97 of 99; the two unallocated seats are shown as 'Other or vacant' (source does not split them). Senate elected 2023 (indirect); no newer composition found. Elections: the 2025 presidential election (25 Oct 2025) is earlier than the legislative (27 Dec 2025), so the legislative is 'last'. Next: the constitution's five-year term gives a 2030 presidential election (no date set, per Wikipedia 2025 presidential article).",
+  "sources": [
+   "https://www.presidence.ci/communiques-presidence/communique-de-la-presidence-de-la-republique-8/",
+   "https://www.presidence.ci/",
+   "https://en.wikipedia.org/wiki/Politics_of_Ivory_Coast",
+   "https://en.wikipedia.org/wiki/Cabinet_of_Ivory_Coast",
+   "https://en.wikipedia.org/wiki/National_Assembly_(Ivory_Coast)",
+   "https://en.wikipedia.org/wiki/Senate_of_Ivory_Coast",
+   "https://en.wikipedia.org/wiki/2025_Ivorian_presidential_election",
+   "https://cei.ci/",
+   "https://www.presidence.ci/gouvernement/composition/",
+   "https://www.senat.ci/",
+   "https://www.assnat.ci/"
+  ]
+ },
+ {
+  "country": "Russia",
+  "system": {
+   "value": "Federal semi-presidential republic",
+   "source": "https://en.wikipedia.org/wiki/Politics_of_Russia"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Vladimir Putin",
+    "source": "https://en.wikipedia.org/wiki/President_of_Russia"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Mikhail Mishustin",
+    "source": "https://en.wikipedia.org/wiki/Mikhail_Mishustin%27s_Second_Cabinet"
+   }
+  },
+  "ruling": {
+   "value": "United Russia",
+   "source": "https://en.wikipedia.org/wiki/United_Russia"
+  },
+  "chambers": [
+   {
+    "name": "Federation Council",
+    "type": "upper",
+    "total": 178,
+    "source": "https://en.wikipedia.org/wiki/Federation_Council_(Russia)",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "United Russia",
+      "short": "United Russia",
+      "seats": 136,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=United_Russia&oldid=1391787463",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Federation_Council_(Russia)"
+     },
+     {
+      "name": "Liberal Democratic Party of Russia",
+      "short": "LDPR",
+      "seats": 3,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Liberal_Democratic_Party_of_Russia&oldid=1388968244",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Federation_Council_(Russia)"
+     },
+     {
+      "name": "Communist Party of the Russian Federation",
+      "short": "CPRF",
+      "seats": 2,
+      "position": "far-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Communist_Party_of_the_Russian_Federation&oldid=1389403404",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Federation_Council_(Russia)"
+     },
+     {
+      "name": "A Just Russia",
+      "short": "A Just Russia",
+      "seats": 1,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=A_Just_Russia&oldid=1390591151",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Federation_Council_(Russia)"
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 34,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Federation_Council_(Russia)"
+     },
+     {
+      "name": "Vacant seats",
+      "short": "Vacant seats",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Federation_Council_(Russia)"
+     }
+    ]
+   },
+   {
+    "name": "State Duma",
+    "type": "lower",
+    "total": 450,
+    "source": "https://en.wikipedia.org/wiki/2026_Russian_legislative_election",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "United Russia",
+      "short": "United Russia",
+      "seats": 349,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=United_Russia&oldid=1391787463",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/State_Duma"
+     },
+     {
+      "name": "Liberal Democratic Party of Russia",
+      "short": "Liberal Democratic",
+      "seats": 23,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Liberal_Democratic_Party_of_Russia&oldid=1388968244",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/State_Duma"
+     },
+     {
+      "name": "Communist Party of the Russian Federation",
+      "short": "Communist",
+      "seats": 37,
+      "position": "far-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Communist_Party_of_the_Russian_Federation&oldid=1389403404",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/State_Duma"
+     },
+     {
+      "name": "New People",
+      "short": "New People",
+      "seats": 19,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=New_People_%28Russia%29&oldid=1392372103",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/State_Duma"
+     },
+     {
+      "name": "A Just Russia",
+      "short": "A Just Russia",
+      "seats": 17,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=A_Just_Russia&oldid=1390591151",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/State_Duma"
+     },
+     {
+      "name": "Rodina",
+      "short": "Rodina",
+      "seats": 1,
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Rodina_%28political_party%29&oldid=1388987701",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/State_Duma"
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 4,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/State_Duma"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Sergey Lavrov",
+    "source": "https://en.wikipedia.org/wiki/Mikhail_Mishustin%27s_Second_Cabinet",
+    "note": "Minister of Foreign Affairs"
+   },
+   {
+    "role": "Defence",
+    "name": "Andrey Belousov",
+    "source": "https://en.wikipedia.org/wiki/Mikhail_Mishustin%27s_Second_Cabinet",
+    "note": "Minister of Defence"
+   },
+   {
+    "role": "Finance",
+    "name": "Anton Siluanov",
+    "source": "https://en.wikipedia.org/wiki/Mikhail_Mishustin%27s_Second_Cabinet",
+    "note": "Minister of Finance"
+   },
+   {
+    "role": "Interior",
+    "name": "Vladimir Kolokoltsev",
+    "source": "https://en.wikipedia.org/wiki/Mikhail_Mishustin%27s_Second_Cabinet",
+    "note": "Minister of Internal Affairs"
+   },
+   {
+    "role": "Labour",
+    "name": "Anton Kotyakov",
+    "source": "https://en.wikipedia.org/wiki/Mikhail_Mishustin%27s_Second_Cabinet",
+    "note": "Minister of Labour and Social Protection"
+   },
+   {
+    "role": "Health",
+    "name": "Mikhail Murashko",
+    "source": "https://en.wikipedia.org/wiki/Mikhail_Mishustin%27s_Second_Cabinet",
+    "note": "Minister of Health"
+   },
+   {
+    "role": "Environment",
+    "name": "Alexander Kozlov",
+    "source": "https://en.wikipedia.org/wiki/Mikhail_Mishustin%27s_Second_Cabinet",
+    "note": "Minister of Natural Resources and Ecology"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2026-09-18",
+    "what": "Legislative election (State Duma), held 18–20 Sep 2026",
+    "source": "https://en.wikipedia.org/wiki/2026_Russian_legislative_election"
+   },
+   "next": {
+    "date": "2031-09",
+    "what": "Legislative election (State Duma), due September 2031 or earlier",
+    "source": "https://en.wikipedia.org/wiki/State_Duma"
+   }
+  },
+  "notes": "Official sites not reachable: kremlin.ru, government.ru, duma.gov.ru, council.gov.ru and cikrf.ru returned no data to curl (000 / timeout) and WebFetch timed out on kremlin.ru/structure/government. Everything for Russia therefore rests on Wikipedia (fallback): leaders and cabinet from 'Mikhail Mishustin's Second Cabinet' (Wikipedia), President from 'President of Russia'. State Duma: the script's composition was the 8th Duma (2021). The 2026 legislative election (18–20 Sep 2026; the 9th Duma convened 30 Sep 2026 per the State Duma article) gives the seats used here: United Russia 349, CPRF 37, LDPR 23, New People 19, A Just Russia 17, Rodina 1, Independents 4 (sums to 450); the 'Independent' row is 4 from the results table (the Duma article's group breakdown differs slightly). Results are in the Wikipedia article citing izbirkom.ru (CEC); the article does not state the CEC final certification date, so treat as provisional until checked. Yabloko was removed from the ballot by the Supreme Court (10 Aug 2026). Sides: LDPR listed as gov on the State Duma article's 'Government' grouping (no formal coalition or cabinet post); CPRF, New People, A Just Russia, Rodina opp. Federation Council: composition from the Wikipedia article (UR 136, LDPR 3, CPRF 2, A Just Russia 1, Independent 34, vacant 2 = 178); not directly elected, so kept from the script. Party positions kept from the script (United Russia and LDPR from their articles).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Politics_of_Russia",
+   "https://en.wikipedia.org/wiki/President_of_Russia",
+   "https://en.wikipedia.org/wiki/Mikhail_Mishustin%27s_Second_Cabinet",
+   "https://en.wikipedia.org/wiki/United_Russia",
+   "https://en.wikipedia.org/wiki/2026_Russian_legislative_election",
+   "https://en.wikipedia.org/wiki/State_Duma",
+   "https://en.wikipedia.org/wiki/Federation_Council_(Russia)"
+  ]
+ }
+]

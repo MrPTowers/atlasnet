@@ -1,0 +1,76 @@
+{
+ "job": "P092",
+ "countries": [
+  {
+   "country": "Hungary",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Hungary&oldid=1392636535",
+    "chambers": [
+     {
+      "name": "National Assembly",
+      "article": "National Assembly (Hungary)",
+      "type": "unicameral",
+      "total": 199,
+      "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Hungary%29&oldid=1391885502",
+      "sourceType": "wikipedia",
+      "parties": [],
+      "flags": [
+       "groups add to 0, infobox seats 199"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "country": "Tonga",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Tonga&oldid=1392424158",
+    "chambers": [
+     {
+      "name": "Legislative Assembly of Tonga",
+      "article": "Legislative Assembly of Tonga",
+      "type": "unicameral",
+      "total": 29,
+      "source": "https://en.wikipedia.org/w/index.php?title=Legislative_Assembly_of_Tonga&oldid=1389116957",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "People's Representatives",
+        "short": "People's Representatives",
+        "seats": 17,
+        "article": null,
+        "wikiBloc": "none",
+        "wikiHeading": "Independents (29)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Ex officio",
+        "short": "Ex officio members",
+        "seats": 3,
+        "article": "Ex officio",
+        "wikiBloc": "none",
+        "wikiHeading": "Independents (29)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Nobles' Representatives",
+        "short": "Nobles' Representatives",
+        "seats": 9,
+        "article": null,
+        "wikiBloc": "none",
+        "wikiHeading": "Independents (29)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  }
+ ]
+}

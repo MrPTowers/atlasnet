@@ -1,0 +1,237 @@
+{
+ "job": "P096",
+ "countries": [
+  {
+   "country": "Iraq",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Iraq&oldid=1391767761",
+    "chambers": [
+     {
+      "name": "Council of Representatives",
+      "article": "Council of Representatives (Iraq)",
+      "type": "unicameral",
+      "total": 329,
+      "source": "https://en.wikipedia.org/w/index.php?title=Council_of_Representatives_%28Iraq%29&oldid=1390484992",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Reconstruction and Development Coalition",
+        "short": "RDC",
+        "seats": 46,
+        "article": "Reconstruction and Development Coalition",
+        "wikiBloc": "none",
+        "wikiHeading": "State Administration Assembly (243)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Reconstruction_and_Development_Coalition&oldid=1389039925"
+       },
+       {
+        "name": "State of Law Coalition",
+        "short": "State of Law",
+        "seats": 29,
+        "article": "State of Law Coalition",
+        "wikiBloc": "none",
+        "wikiHeading": "State Administration Assembly (243)",
+        "position": "big-tent",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=State_of_Law_Coalition&oldid=1389005692"
+       },
+       {
+        "name": "Al Sadiqoun Bloc",
+        "short": "Al Sadiqoun",
+        "seats": 27,
+        "article": "Al Sadiqoun Bloc",
+        "wikiBloc": "none",
+        "wikiHeading": "State Administration Assembly (243)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Al-Sadiqoun_Bloc&oldid=1390494924"
+       },
+       {
+        "name": "Progress Party",
+        "short": "Takadum",
+        "seats": 27,
+        "article": "Progress Party (Iraq)",
+        "wikiBloc": "none",
+        "wikiHeading": "State Administration Assembly (243)",
+        "position": "big-tent",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Progress_Party_%28Iraq%29&oldid=1389032442"
+       },
+       {
+        "name": "Kurdistan Democratic Party",
+        "short": "KDP",
+        "seats": 26,
+        "article": "Kurdistan Democratic Party",
+        "wikiBloc": "none",
+        "wikiHeading": "State Administration Assembly (243)",
+        "position": "big-tent",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Kurdistan_Democratic_Party&oldid=1389008219"
+       },
+       {
+        "name": "Badr Organisation",
+        "short": "Badr Organisation",
+        "seats": 18,
+        "article": "Badr Organisation",
+        "wikiBloc": "none",
+        "wikiHeading": "State Administration Assembly (243)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Badr_Organization&oldid=1388977910"
+       },
+       {
+        "name": "Patriotic Union of Kurdistan",
+        "short": "PUK",
+        "seats": 15,
+        "article": "Patriotic Union of Kurdistan",
+        "wikiBloc": "none",
+        "wikiHeading": "State Administration Assembly (243)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Patriotic_Union_of_Kurdistan&oldid=1388966040"
+       },
+       {
+        "name": "Azem Alliance",
+        "short": "Azem Alliance",
+        "seats": 15,
+        "article": "Azem Alliance",
+        "wikiBloc": "none",
+        "wikiHeading": "State Administration Assembly (243)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Azem_Alliance&oldid=1389033621"
+       },
+       {
+        "name": "Babylon Movement",
+        "short": "Babylon Movement",
+        "seats": 2,
+        "article": "Babylon Movement",
+        "wikiBloc": "none",
+        "wikiHeading": "State Administration Assembly (243)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Alliance of Nation State Forces",
+        "short": "Alliance of Nation State Forces",
+        "seats": 18,
+        "article": "Alliance of Nation State Forces",
+        "wikiBloc": "none",
+        "wikiHeading": "State Administration Assembly (243)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Alliance_of_Nation_State_Forces&oldid=1389040709"
+       },
+       {
+        "name": "Al-Asas",
+        "short": "Al-Asas",
+        "seats": 8,
+        "article": null,
+        "wikiBloc": "none",
+        "wikiHeading": "State Administration Assembly (243)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Tasmim Alliance",
+        "short": "Tasmim Alliance",
+        "seats": 6,
+        "article": "Tasmim Alliance",
+        "wikiBloc": "none",
+        "wikiHeading": "State Administration Assembly (243)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Kataib Hezbollah",
+        "short": "Huqouq Movement",
+        "seats": 6,
+        "article": "Kataib Hezbollah",
+        "wikiBloc": "none",
+        "wikiHeading": "State Administration Assembly (243)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Al-Siyadah",
+        "short": "Al-Siyadah",
+        "seats": 8,
+        "article": null,
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (75)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Ishraqat Kanoon",
+        "short": "Ishraqat Kanoon",
+        "seats": 8,
+        "article": "Ishraqat Kanoon",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (75)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Ishraqat_Kanoon&oldid=1389035965"
+       }
+      ],
+      "flags": [
+       "groups add to 259, infobox seats 329"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "country": "Turkmenistan",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Turkmenistan&oldid=1392025502",
+    "chambers": [
+     {
+      "name": "Assembly of Turkmenistan",
+      "article": "Assembly of Turkmenistan",
+      "type": "unicameral",
+      "total": 125,
+      "source": "https://en.wikipedia.org/w/index.php?title=Assembly_of_Turkmenistan&oldid=1388747568",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Democratic Party of Turkmenistan",
+        "short": "TDP",
+        "seats": 65,
+        "article": "Democratic Party of Turkmenistan",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (65)",
+        "position": "big-tent",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Party_of_Turkmenistan&oldid=1390936620"
+       },
+       {
+        "name": "Agrarian Party of Turkmenistan",
+        "short": "TAP",
+        "seats": 24,
+        "article": "Agrarian Party of Turkmenistan",
+        "wikiBloc": "support",
+        "wikiHeading": "Supported by (60)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Party of Industrialists and Entrepreneurs of Turkmenistan",
+        "short": "TSTP",
+        "seats": 18,
+        "article": "Party of Industrialists and Entrepreneurs of Turkmenistan",
+        "wikiBloc": "support",
+        "wikiHeading": "Supported by (60)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Independents",
+        "short": "Independents",
+        "seats": 18,
+        "article": "Independent politician",
+        "wikiBloc": "support",
+        "wikiHeading": "Supported by (60)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  }
+ ]
+}

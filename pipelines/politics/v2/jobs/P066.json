@@ -1,0 +1,206 @@
+{
+ "job": "P066",
+ "countries": [
+  {
+   "country": "Estonia",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Estonia&oldid=1392607748",
+    "chambers": [
+     {
+      "name": "Riigikogu",
+      "article": "Riigikogu",
+      "type": "unicameral",
+      "total": 101,
+      "source": "https://en.wikipedia.org/w/index.php?title=Riigikogu&oldid=1390627076",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Estonian Reform Party",
+        "short": "Reform",
+        "seats": 38,
+        "article": "Estonian Reform Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (49)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Estonian_Reform_Party&oldid=1390147574"
+       },
+       {
+        "name": "Estonia 200",
+        "short": "E200",
+        "seats": 11,
+        "article": "Estonia 200",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (49)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Estonia_200&oldid=1389027319"
+       },
+       {
+        "name": "Social Democratic Party",
+        "short": "SDE",
+        "seats": 15,
+        "article": "Social Democratic Party (Estonia)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (52)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Social_Democratic_Party_%28Estonia%29&oldid=1389932833"
+       },
+       {
+        "name": "Isamaa",
+        "short": "Isamaa",
+        "seats": 12,
+        "article": "Isamaa",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (52)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Isamaa&oldid=1388990567"
+       },
+       {
+        "name": "Estonian Centre Party",
+        "short": "Centre",
+        "seats": 10,
+        "article": "Estonian Centre Party",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (52)",
+        "position": null,
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Estonian_Centre_Party&oldid=1388968126"
+       },
+       {
+        "name": "Conservative People's Party of Estonia",
+        "short": "EKRE",
+        "seats": 9,
+        "article": "Conservative People's Party of Estonia",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (52)",
+        "position": "far-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Conservative_People%27s_Party_of_Estonia&oldid=1389244827"
+       },
+       {
+        "name": "Parempoolsed",
+        "short": "PP",
+        "seats": 1,
+        "article": "Parempoolsed",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (52)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Parempoolsed&oldid=1389395385"
+       },
+       {
+        "name": "ERK Party",
+        "short": "EERK",
+        "seats": 1,
+        "article": "ERK Party",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (52)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=ERK_Party&oldid=1390136272"
+       },
+       {
+        "name": "Independents",
+        "short": "Independents",
+        "seats": 4,
+        "article": "Independent politician",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (52)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  },
+  {
+   "country": "Sint Maarten",
+   "territory": true,
+   "sovereign": "Netherlands",
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Sint_Maarten&oldid=1390518950",
+    "chambers": [
+     {
+      "name": "Parliament of Sint Maarten",
+      "article": "Parliament of Sint Maarten",
+      "type": "unicameral",
+      "total": 15,
+      "source": "https://en.wikipedia.org/w/index.php?title=Parliament_of_Sint_Maarten&oldid=1388753109",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Unified Resilient St. Maarten Movement",
+        "short": "URSM",
+        "seats": 3,
+        "article": "Unified Resilient St. Maarten Movement",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (9)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Democratic Party Sint Maarten",
+        "short": "DP",
+        "seats": 3,
+        "article": "Democratic Party Sint Maarten",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (9)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Party_Sint_Maarten&oldid=1388982127"
+       },
+       {
+        "name": "PFP",
+        "short": "PFP",
+        "seats": 2,
+        "article": null,
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (9)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "SAM",
+        "short": "SAM",
+        "seats": 1,
+        "article": null,
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (9)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "National Alliance",
+        "short": "NA",
+        "seats": 3,
+        "article": "National Alliance (Sint Maarten)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (6)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Alliance_%28Sint_Maarten%29&oldid=1388982149"
+       },
+       {
+        "name": "United People's Party",
+        "short": "UPP",
+        "seats": 2,
+        "article": "United People's Party (Sint Maarten)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (6)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=United_People%27s_Party_%28Sint_Maarten%29&oldid=1389018687"
+       },
+       {
+        "name": "N.O.W.",
+        "short": "N.O.W.",
+        "seats": 1,
+        "article": null,
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (6)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "job": "P085",
+ "countries": [
+  {
+   "country": "Guernsey",
+   "territory": true,
+   "sovereign": "United Kingdom",
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Guernsey&oldid=1392164141",
+    "chambers": [
+     {
+      "name": "States of Guernsey",
+      "article": "States of Guernsey",
+      "type": "unicameral",
+      "total": 40,
+      "source": "https://en.wikipedia.org/w/index.php?title=States_of_Guernsey&oldid=1388745925",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 35,
+        "article": null,
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Forward Guernsey",
+        "short": "Forward Guernsey",
+        "seats": 3,
+        "article": "Forward Guernsey",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "States of Alderney",
+        "short": "Alderney representatives",
+        "seats": 2,
+        "article": "States of Alderney",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  },
+  {
+   "country": "São Tomé and Príncipe",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe&oldid=1391515186",
+    "chambers": [
+     {
+      "name": "National Assembly",
+      "article": "National Assembly (São Tomé and Príncipe)",
+      "type": "unicameral",
+      "total": 55,
+      "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe%29&oldid=1388861859",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Independent Democratic Action",
+        "short": "ADI",
+        "seats": 23,
+        "article": "Independent Democratic Action",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (23)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Independent_Democratic_Action&oldid=1388975795"
+       },
+       {
+        "name": "Movement of Independent Citizens of São Tomé and Príncipe – Socialist Party",
+        "short": "MCI–PS",
+        "seats": 6,
+        "article": "Movement of Independent Citizens of São Tomé and Príncipe – Socialist Party",
+        "wikiBloc": "support",
+        "wikiHeading": "Confidence and supply (6)",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Movement_of_Independent_Citizens_of_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe_%E2%80%93_Socialist_Party&oldid=1389027454"
+       },
+       {
+        "name": "Movement for the Liberation of São Tomé and Príncipe – Social Democratic Party",
+        "short": "MLSTP–PSD",
+        "seats": 26,
+        "article": "Movement for the Liberation of São Tomé and Príncipe – Social Democratic Party",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (28)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Movement_for_the_Liberation_of_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe_%E2%80%93_Social_Democratic_Party&oldid=1388972473"
+       },
+       {
+        "name": "Basta",
+        "short": "Basta",
+        "seats": 2,
+        "article": "Basta (São Tomé and Príncipe)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (28)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Basta_Movement&oldid=1389034592"
+       }
+      ],
+      "flags": [
+       "groups add to 57, infobox seats 55"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

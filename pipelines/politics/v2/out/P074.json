@@ -1,0 +1,365 @@
+[
+ {
+  "country": "French Polynesia",
+  "system": {
+   "value": "Overseas collectivity of France with a territorial parliamentary government",
+   "source": "https://en.wikipedia.org/wiki/Politics_of_French_Polynesia"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President of the French Republic",
+    "name": "Emmanuel Macron",
+    "source": "https://www.elysee.fr/"
+   },
+   "headOfGovernment": {
+    "title": "President of French Polynesia",
+    "name": "Moetai Brotherson",
+    "source": "https://gouvernement.pf/fr/p/le-president"
+   }
+  },
+  "ruling": {
+   "value": "Tāvini Huiraʻatira (President's party); A fano tià group split from it in April 2026",
+   "source": "https://www.lnc.nc/article/polynesie-les-dissidents-du-parti-independantiste-tavini-creent-un-groupe-a-l-assemblee"
+  },
+  "chambers": [
+   {
+    "name": "Assembly of French Polynesia",
+    "type": "unicameral",
+    "total": 57,
+    "source": "https://www.assemblee.pf/representants/groupes-politiques",
+    "sourceType": "official",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Tāvini Huiraʻatira",
+      "short": "Tāvini Huiraʻatira",
+      "seats": 22,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/wiki/T%C4%81vini_Huira%CA%BBatira",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Assembly_of_French_Polynesia"
+     },
+     {
+      "name": "Tāpura Huiraʻatira",
+      "short": "Tāpura Huiraʻatira",
+      "seats": 16,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/wiki/T%C4%81pura_Huira%CA%BBatira",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Assembly_of_French_Polynesia"
+     },
+     {
+      "name": "A fano tià",
+      "short": "A fano tià",
+      "seats": 15,
+      "position": null,
+      "positionSource": null,
+      "side": null,
+      "sideSource": null
+     },
+     {
+      "name": "Non-inscrit",
+      "short": "Non-inscrit",
+      "seats": 4,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": null
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Moetai Brotherson",
+    "source": "https://gouvernement.pf/fr/p/le-president",
+    "note": "President of French Polynesia, in charge of international affairs (no separate foreign minister)"
+   },
+   {
+    "role": "Defence",
+    "name": null,
+    "source": null,
+    "note": "No territorial defence post (defence is a French state competence)"
+   },
+   {
+    "role": "Finance",
+    "name": "Warren Dexter",
+    "source": "https://gouvernement.pf/fr/p/le-gouvernement",
+    "note": "Minister of Economy, Budget and Finance"
+   },
+   {
+    "role": "Interior",
+    "name": null,
+    "source": null,
+    "note": "No territorial interior post; decentralisation is with Jordy Chan (Minister of Major Works)"
+   },
+   {
+    "role": "Labour",
+    "name": "Christelle Lecomte-Sandford",
+    "source": "https://gouvernement.pf/fr/p/le-gouvernement",
+    "note": "Minister of Civil Service, Employment, Labour"
+   },
+   {
+    "role": "Health",
+    "name": "Raihei Ansquer",
+    "source": "https://gouvernement.pf/fr/p/le-gouvernement",
+    "note": "Minister of Health"
+   },
+   {
+    "role": "Environment",
+    "name": "Taivini Teai",
+    "source": "https://gouvernement.pf/fr/p/le-gouvernement",
+    "note": "Minister of Agriculture, Marine Resources and Environment"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2023-04-30",
+    "what": "Legislative election (second round; first round 16 April 2023)",
+    "source": "https://en.wikipedia.org/wiki/2023_French_Polynesian_legislative_election"
+   },
+   "next": {
+    "date": "2028",
+    "what": "Legislative election (no date set; due 2028, five-year term)",
+    "source": "https://www.assemblee.pf/representants"
+   }
+  },
+  "notes": "Chamber: the script's 2023 Wikipedia seats (38/15/3/1) are superseded by the Assembly's own political-groups page (fetched 2026-12-21, undated page), which shows 22/16/15/4 after the April 2026 split (A fano tià, 15 members, formed 7 April 2026 from Tāvini dissidents; LNC/Radio 1 Tahiti). A fano tià: side left null, because the sources say it was created at the initiative of President Brotherson and co-wrote its manifesto with him, but none shows a formal support agreement or cabinet seat. Its position is null (no Wikipedia infobox read). Tāpura and A fano tià and Tāvini have no position/side source beyond Wikipedia (Tāvini gov and Tāpura opp use the Assembly Wikipedia article's government/opposition headings, marked as fallback). Defence and Interior have no territorial post. Brotherson holds international affairs. Official URLs read: gouvernement.pf/fr/p/le-president, /fr/p/le-gouvernement, assemblee.pf (home, /representants, /representants/groupes-politiques). Head of state from elysee.fr homepage (names Emmanuel Macron). Next election: no date set; the Assembly's page gives the legal rule (5-year term, renewal within 2 months before the mandate expires), so 2028 is the year, not a day.",
+  "sources": [
+   "https://gouvernement.pf/fr/p/le-president",
+   "https://gouvernement.pf/fr/p/le-gouvernement",
+   "https://gouvernement.pf/fr/",
+   "https://www.assemblee.pf/",
+   "https://www.assemblee.pf/representants",
+   "https://www.assemblee.pf/representants/groupes-politiques",
+   "https://www.elysee.fr/",
+   "https://www.lnc.nc/article/polynesie-les-dissidents-du-parti-independantiste-tavini-creent-un-groupe-a-l-assemblee",
+   "https://en.wikipedia.org/wiki/Assembly_of_French_Polynesia",
+   "https://en.wikipedia.org/wiki/2023_French_Polynesian_legislative_election",
+   "https://en.wikipedia.org/wiki/Politics_of_French_Polynesia"
+  ]
+ },
+ {
+  "country": "Sri Lanka",
+  "system": {
+   "value": "Unitary semi-presidential republic",
+   "source": "https://en.wikipedia.org/wiki/Politics_of_Sri_Lanka"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Anura Kumara Dissanayake",
+    "source": "https://en.wikipedia.org/wiki/Anura_Kumara_Dissanayake"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Harini Amarasuriya",
+    "source": "https://en.wikipedia.org/wiki/Harini_Amarasuriya"
+   }
+  },
+  "ruling": {
+   "value": "National People's Power (single-party government)",
+   "source": "https://en.wikipedia.org/wiki/Second_Dissanayake_cabinet"
+  },
+  "chambers": [
+   {
+    "name": "Parliament of Sri Lanka",
+    "type": "unicameral",
+    "total": 225,
+    "source": "https://en.wikipedia.org/wiki/Parliament_of_Sri_Lanka",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "National People's Power",
+      "short": "NPP",
+      "seats": 159,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=National_People%27s_Power&oldid=1389053149",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Dissanayake_cabinet"
+     },
+     {
+      "name": "Samagi Jana Balawegaya",
+      "short": "SJB",
+      "seats": 40,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Samagi_Jana_Balawegaya&oldid=1389029168",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Parliament_of_Sri_Lanka"
+     },
+     {
+      "name": "Ilankai Tamil Arasu Kachchi",
+      "short": "ITAK",
+      "seats": 8,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Parliament_of_Sri_Lanka"
+     },
+     {
+      "name": "New Democratic Front",
+      "short": "NDF",
+      "seats": 5,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=New_Democratic_Front_%28Sri_Lanka%29&oldid=1390197193",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Parliament_of_Sri_Lanka"
+     },
+     {
+      "name": "Sri Lanka Podujana Peramuna",
+      "short": "SLPP",
+      "seats": 3,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Sri_Lanka_Podujana_Peramuna&oldid=1389867792",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Parliament_of_Sri_Lanka"
+     },
+     {
+      "name": "Sri Lanka Muslim Congress",
+      "short": "SLMC",
+      "seats": 3,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Parliament_of_Sri_Lanka"
+     },
+     {
+      "name": "Sarvajana Balaya",
+      "short": "SB",
+      "seats": 1,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Sarvajana_Balaya&oldid=1389038692",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Parliament_of_Sri_Lanka"
+     },
+     {
+      "name": "United National Party",
+      "short": "UNP",
+      "seats": 1,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=United_National_Party&oldid=1391805753",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Parliament_of_Sri_Lanka"
+     },
+     {
+      "name": "Democratic Tamil National Alliance",
+      "short": "DTNA",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Parliament_of_Sri_Lanka"
+     },
+     {
+      "name": "Tamil National People's Front",
+      "short": "TNPF",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Parliament_of_Sri_Lanka"
+     },
+     {
+      "name": "All Ceylon Makkal Congress",
+      "short": "ACMC",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Parliament_of_Sri_Lanka"
+     },
+     {
+      "name": "Sri Lanka Labour Party",
+      "short": "SLLP",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Parliament_of_Sri_Lanka"
+     },
+     {
+      "name": "Independent politician",
+      "short": "IND",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": null
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Vijitha Herath",
+    "source": "https://en.wikipedia.org/wiki/Second_Dissanayake_cabinet",
+    "note": "Minister of Foreign Affairs, Foreign Employment and Tourism"
+   },
+   {
+    "role": "Defence",
+    "name": "Anura Kumara Dissanayake",
+    "source": "https://en.wikipedia.org/wiki/Second_Dissanayake_cabinet",
+    "note": "President holds Minister of Defence"
+   },
+   {
+    "role": "Finance",
+    "name": "Anura Kumara Dissanayake",
+    "source": "https://en.wikipedia.org/wiki/Second_Dissanayake_cabinet",
+    "note": "President holds Minister of Finance, Planning and Economic Development"
+   },
+   {
+    "role": "Interior",
+    "name": "Ananda Wijepala",
+    "source": "https://en.wikipedia.org/wiki/Second_Dissanayake_cabinet",
+    "note": "Minister of Public Security and Parliamentary Affairs (no ministry titled Interior; closest post)"
+   },
+   {
+    "role": "Labour",
+    "name": "Anil Jayantha",
+    "source": "https://en.wikipedia.org/wiki/Second_Dissanayake_cabinet",
+    "note": "Minister of Labour"
+   },
+   {
+    "role": "Health",
+    "name": "Nalinda Jayatissa",
+    "source": "https://en.wikipedia.org/wiki/Second_Dissanayake_cabinet",
+    "note": "Minister of Health and Mass Media"
+   },
+   {
+    "role": "Environment",
+    "name": "Dammika Patabendi",
+    "source": "https://en.wikipedia.org/wiki/Second_Dissanayake_cabinet",
+    "note": "Minister of Environment"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2024-11-14",
+    "what": "Parliamentary election",
+    "source": "https://en.wikipedia.org/wiki/2024_Sri_Lankan_parliamentary_election"
+   },
+   "next": {
+    "date": "2030-02-21",
+    "what": "Parliamentary election (legal deadline as given in the article; no date set)",
+    "source": "https://en.wikipedia.org/wiki/Parliament_of_Sri_Lanka"
+   }
+  },
+  "notes": "Official URLs tried: parliament.lk (home, /members-of-parliament/political-parties, /members-of-parliament/party-composition) and presidentsoffice.gov.lk (home, /administration/cabinet/), president.gov.lk, cabinetoffice.gov.lk. The party-composition page is rendered in the browser (no seat figures in curl or the static HTML), so the chamber keeps the script's Wikipedia figures (2024 election, as of 2026-12-21; sourceType wikipedia). The official cabinet page loads without names (JS), so the ministers and the President/Prime Minister names come from Wikipedia (Second Dissanayake cabinet, Harini Amarasuriya, Anura Kumara Dissanayake), marked as fallback. Interior is the Public Security and Parliamentary Affairs post (no post titled Interior). Defence and Finance are held by the President. Positions null in the script (no infobox position): ITAK, SLMC, DTNA, TNPF, ACMC, SLLP, kept null. Opposition sides use the Parliament article's Opposition heading (Wikipedia fallback); NPP's side is from the cabinet article. Next election: the Parliament article's infobox says 'By 21 February 2030' for the five-year term; not verified against the constitution text.",
+  "sources": [
+   "https://www.parliament.lk/members-of-parliament/political-parties",
+   "https://www.parliament.lk/members-of-parliament/party-composition",
+   "https://www.presidentsoffice.gov.lk/administration/cabinet/",
+   "https://www.president.gov.lk/",
+   "https://en.wikipedia.org/wiki/Parliament_of_Sri_Lanka",
+   "https://en.wikipedia.org/wiki/Second_Dissanayake_cabinet",
+   "https://en.wikipedia.org/wiki/Harini_Amarasuriya",
+   "https://en.wikipedia.org/wiki/Anura_Kumara_Dissanayake",
+   "https://en.wikipedia.org/wiki/2024_Sri_Lankan_parliamentary_election",
+   "https://en.wikipedia.org/wiki/Politics_of_Sri_Lanka",
+   "https://en.wikipedia.org/wiki/Cabinet_of_Sri_Lanka"
+  ]
+ }
+]

@@ -1,0 +1,619 @@
+[
+ {
+  "country": "Croatia",
+  "system": {
+   "value": "Unitary parliamentary republic",
+   "source": "https://en.wikipedia.org/wiki/Politics_of_Croatia"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Zoran Milanović",
+    "source": "https://www.predsjednik.hr/"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Andrej Plenković",
+    "source": "https://vlada.gov.hr/clanovi-vlade/128"
+   }
+  },
+  "ruling": {
+   "value": "HDZ government (Plenković III), supported by HSLS, HNS–HSS, Nezavisni–HSU, Drito and independents",
+   "source": "https://en.wikipedia.org/w/index.php?title=Croatian_Parliament&oldid=1392529037"
+  },
+  "chambers": [
+   {
+    "name": "Croatian Parliament",
+    "type": "unicameral",
+    "total": 151,
+    "source": "https://en.wikipedia.org/w/index.php?title=Croatian_Parliament&oldid=1392529037",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Croatian Democratic Union",
+      "short": "HDZ",
+      "seats": 58,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Democratic_Union&oldid=1392114719",
+      "side": "gov",
+      "sideSource": "https://vlada.gov.hr/clanovi-vlade/128"
+     },
+     {
+      "name": "Croatian Social Liberal Party",
+      "short": "HSLS & ind.",
+      "seats": 3,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Social_Liberal_Party&oldid=1391117257",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Parliament&oldid=1392529037"
+     },
+     {
+      "name": "Croatian People's Party – Liberal Democrats",
+      "short": "HNS – HSS & ind.",
+      "seats": 3,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Croatian_People%27s_Party_%E2%80%93_Liberal_Democrats&oldid=1388969183",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Parliament&oldid=1392529037"
+     },
+     {
+      "name": "Croatian Party of Pensioners",
+      "short": "Nezavisni – HSU",
+      "seats": 3,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Party_of_Pensioners&oldid=1388969143",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Parliament&oldid=1392529037"
+     },
+     {
+      "name": "Drito",
+      "short": "Drito",
+      "seats": 1,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Drito_%28political_party%29&oldid=1389040912",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Parliament&oldid=1392529037"
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 3,
+      "position": null,
+      "positionSource": null,
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Parliament&oldid=1392529037"
+     },
+     {
+      "name": "Social Democratic Party of Croatia",
+      "short": "SDP",
+      "seats": 34,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Social_Democratic_Party_of_Croatia&oldid=1388968620",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Parliament&oldid=1392529037"
+     },
+     {
+      "name": "We Can!",
+      "short": "We Can!",
+      "seats": 10,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=We_Can%21_%28Croatia%29&oldid=1392384198",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Parliament&oldid=1392529037"
+     },
+     {
+      "name": "Homeland Movement",
+      "short": "DP",
+      "seats": 8,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Homeland_Movement_%28Croatia%29&oldid=1391510599",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Parliament&oldid=1392529037"
+     },
+     {
+      "name": "The Bridge",
+      "short": "The Bridge",
+      "seats": 7,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=The_Bridge_%28Croatia%29&oldid=1389229006",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Parliament&oldid=1392529037"
+     },
+     {
+      "name": "Centre",
+      "short": "Centre – NPS – GLAS",
+      "seats": 5,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Centre_%28Croatian_political_party%29&oldid=1389025526",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Parliament&oldid=1392529037"
+     },
+     {
+      "name": "Home and National Rally",
+      "short": "DOMiNO – HS",
+      "seats": 4,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Home_and_National_Rally&oldid=1390259492",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Parliament&oldid=1392529037"
+     },
+     {
+      "name": "Independent Democratic Serb Party",
+      "short": "SDSS",
+      "seats": 3,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Independent_Democratic_Serb_Party&oldid=1388968177",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Parliament&oldid=1392529037"
+     },
+     {
+      "name": "Drito",
+      "short": "Drito",
+      "seats": 2,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Drito_%28political_party%29&oldid=1389040912",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Parliament&oldid=1392529037"
+     },
+     {
+      "name": "Istrian Democratic Assembly",
+      "short": "IDS",
+      "seats": 2,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Istrian_Democratic_Assembly&oldid=1391622491",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Parliament&oldid=1392529037"
+     },
+     {
+      "name": "Dalija Orešković and People with a First and Last Name",
+      "short": "DO i SIP",
+      "seats": 1,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Dalija_Ore%C5%A1kovi%C4%87_and_People_with_a_First_and_Last_Name&oldid=1391520169",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Parliament&oldid=1392529037"
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 3,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Parliament&oldid=1392529037"
+     },
+     {
+      "name": "Vacant seat",
+      "short": "Vacant seat",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Parliament&oldid=1392529037"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Gordan Grlić Radman",
+    "source": "https://vlada.gov.hr/clanovi-vlade/128",
+    "note": "Minister of Foreign and European Affairs; Deputy PM"
+   },
+   {
+    "role": "Defence",
+    "name": "Ivan Anušić",
+    "source": "https://vlada.gov.hr/clanovi-vlade/128",
+    "note": "Minister of Defence; Deputy PM"
+   },
+   {
+    "role": "Finance",
+    "name": "Tomislav Ćorić",
+    "source": "https://vlada.gov.hr/clanovi-vlade/128",
+    "note": "Minister of Finance; Deputy PM"
+   },
+   {
+    "role": "Interior",
+    "name": "Davor Božinović",
+    "source": "https://vlada.gov.hr/clanovi-vlade/128",
+    "note": "Minister of the Interior; Deputy PM"
+   },
+   {
+    "role": "Labour",
+    "name": "Alen Ružić",
+    "source": "https://vlada.gov.hr/clanovi-vlade/128",
+    "note": "Minister of Labour, Pension System, Family and Social Policy"
+   },
+   {
+    "role": "Health",
+    "name": "Irena Hrstić",
+    "source": "https://vlada.gov.hr/clanovi-vlade/128",
+    "note": "Minister of Health"
+   },
+   {
+    "role": "Environment",
+    "name": "Marija Vučković",
+    "source": "https://vlada.gov.hr/clanovi-vlade/128",
+    "note": "Minister of Environmental Protection and Green Transition"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-01-12",
+    "what": "Presidential election (runoff); later than the 2024-04-17 parliamentary election",
+    "source": "https://en.wikipedia.org/wiki/2024%E2%80%9325_Croatian_presidential_election"
+   },
+   "next": {
+    "date": "2028-04-30",
+    "what": "Parliamentary election (legal deadline; 'due by 30 April 2028')",
+    "source": "https://en.wikipedia.org/wiki/Next_Croatian_parliamentary_election"
+   }
+  },
+  "notes": "Head of state and government confirmed at predsjednik.hr (Milanović) and vlada.gov.hr/clanovi-vlade/128 (cabinet page dated 31.12.2025, the newest it shows). Cabinet names and titles come from that official page; no official date of change is shown. A government news item of 21.12.2026 says ministers Ante Šušnjar and Ivan Šipić 'expressed the wish to stay in their posts' (reason not in the snippet read); the cabinet list is kept as the official page shows it, to be checked. Parliament seats: Sabor club list page (sabor.hr/hr/zastupnici/klubovi-zastupnika, 11th term, elected 2024-04-17) loads but shows no per-club counts in the text read, so the script's seats are kept (sourceType wikipedia). Wikipedia's infobox has Government = HDZ alone (58) with four support blocs; the 'Drito' party appears twice (1 supporting, 2 opposition) in the script's rows: kept as read, each row takes its bloc's side. Next election: legal deadline only; no date set (Wikipedia). Official site izbori.hr loads but its election calendar text was not read.",
+  "sources": [
+   "https://www.predsjednik.hr/",
+   "https://vlada.gov.hr/clanovi-vlade/128",
+   "https://www.sabor.hr/hr/zastupnici/klubovi-zastupnika",
+   "https://en.wikipedia.org/wiki/Croatian_Parliament",
+   "https://en.wikipedia.org/wiki/Politics_of_Croatia",
+   "https://en.wikipedia.org/wiki/2024%E2%80%9325_Croatian_presidential_election",
+   "https://en.wikipedia.org/wiki/2024_Croatian_parliamentary_election",
+   "https://en.wikipedia.org/wiki/Next_Croatian_parliamentary_election",
+   "https://www.izbori.hr/site/"
+  ]
+ },
+ {
+  "country": "Philippines",
+  "system": {
+   "value": "Unitary presidential republic",
+   "source": "https://en.wikipedia.org/wiki/Politics_of_the_Philippines"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Bongbong Marcos",
+    "source": "https://en.wikipedia.org/wiki/Politics_of_the_Philippines"
+   },
+   "headOfGovernment": {
+    "title": "President (also head of government)",
+    "name": "Bongbong Marcos",
+    "source": "https://en.wikipedia.org/wiki/Politics_of_the_Philippines"
+   }
+  },
+  "ruling": {
+   "value": "Marcos administration; President's party PFP with the House majority coalition (Lakas, NUP, PFP, NPC and others)",
+   "source": "https://en.wikipedia.org/wiki/House_of_Representatives_of_the_Philippines"
+  },
+  "chambers": [
+   {
+    "name": "Senate of the Philippines",
+    "type": "upper",
+    "total": 24,
+    "source": "https://en.wikipedia.org/w/index.php?title=Senate_of_the_Philippines&oldid=1388742046",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Nationalist People's Coalition",
+      "short": "NPC",
+      "seats": 5,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Nationalist_People%27s_Coalition&oldid=1390093625",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_the_Philippines"
+     },
+     {
+      "name": "Akbayan",
+      "short": "Akbayan",
+      "seats": 1,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Akbayan&oldid=1392667988",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_the_Philippines"
+     },
+     {
+      "name": "Katipunan ng Nagkakaisang Pilipino",
+      "short": "KANP",
+      "seats": 1,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Katipunan_ng_Nagkakaisang_Pilipino&oldid=1389033133",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_the_Philippines"
+     },
+     {
+      "name": "Lakas–CMD",
+      "short": "Lakas",
+      "seats": 1,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Lakas%E2%80%93CMD&oldid=1392184626",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_the_Philippines"
+     },
+     {
+      "name": "Liberal Party",
+      "short": "Liberal",
+      "seats": 1,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Liberal_Party_%28Philippines%29&oldid=1392187872",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_the_Philippines"
+     },
+     {
+      "name": "Nacionalista Party",
+      "short": "Nacionalista",
+      "seats": 1,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Nacionalista_Party&oldid=1389895491",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_the_Philippines"
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 4,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_the_Philippines"
+     },
+     {
+      "name": "Nacionalista Party",
+      "short": "Nacionalista",
+      "seats": 3,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Nacionalista_Party&oldid=1389895491",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_the_Philippines"
+     },
+     {
+      "name": "PDP–Laban",
+      "short": "PDP–Laban",
+      "seats": 3,
+      "position": "big-tent",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=PDP%E2%80%93Laban&oldid=1392697733",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_the_Philippines"
+     },
+     {
+      "name": "Nationalist People's Coalition",
+      "short": "NPC",
+      "seats": 1,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Nationalist_People%27s_Coalition&oldid=1390093625",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_the_Philippines"
+     },
+     {
+      "name": "Pwersa ng Masang Pilipino",
+      "short": "PMP",
+      "seats": 1,
+      "position": "big-tent",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Pwersa_ng_Masang_Pilipino&oldid=1380715535",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_the_Philippines"
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_the_Philippines"
+     }
+    ],
+    "asOf": "2026-12-21"
+   },
+   {
+    "name": "House of Representatives of the Philippines",
+    "type": "lower",
+    "total": 318,
+    "source": "https://en.wikipedia.org/wiki/House_of_Representatives_of_the_Philippines",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Lakas–CMD",
+      "short": "Lakas",
+      "seats": 75,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Lakas%E2%80%93CMD&oldid=1392184626",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Representatives_of_the_Philippines"
+     },
+     {
+      "name": "National Unity Party",
+      "short": "NUP",
+      "seats": 56,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Unity_Party_%28Philippines%29&oldid=1390092863",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Representatives_of_the_Philippines"
+     },
+     {
+      "name": "Partido Federal ng Pilipinas",
+      "short": "PFP",
+      "seats": 52,
+      "position": "big-tent",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Partido_Federal_ng_Pilipinas&oldid=1391601877",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Representatives_of_the_Philippines"
+     },
+     {
+      "name": "Party-list representation in the House of Representatives of the Philippines",
+      "short": "Party-lists",
+      "seats": 64,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Representatives_of_the_Philippines"
+     },
+     {
+      "name": "Nationalist People's Coalition",
+      "short": "NPC",
+      "seats": 36,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Nationalist_People%27s_Coalition&oldid=1390093625",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Representatives_of_the_Philippines"
+     },
+     {
+      "name": "Nacionalista Party",
+      "short": "Nacionalista",
+      "seats": 18,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Nacionalista_Party&oldid=1389895491",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Representatives_of_the_Philippines"
+     },
+     {
+      "name": "Liberal Party",
+      "short": "Liberal",
+      "seats": 6,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Liberal_Party_%28Philippines%29&oldid=1392187872",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Representatives_of_the_Philippines"
+     },
+     {
+      "name": "Makatizens United Party",
+      "short": "MKTZNU",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Representatives_of_the_Philippines"
+     },
+     {
+      "name": "One Cebu",
+      "short": "1CEBU",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Representatives_of_the_Philippines"
+     },
+     {
+      "name": "Centrist Democratic Party of the Philippines",
+      "short": "CDP",
+      "seats": 1,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Centrist_Democratic_Party_of_the_Philippines&oldid=1344533932",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Representatives_of_the_Philippines"
+     },
+     {
+      "name": "Laban ng Demokratikong Pilipino",
+      "short": "LDP",
+      "seats": 1,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Laban_ng_Demokratikong_Pilipino&oldid=1380624117",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Representatives_of_the_Philippines"
+     },
+     {
+      "name": "Partido Navoteño",
+      "short": "Navoteño",
+      "seats": 1,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Partido_Navote%C3%B1o&oldid=1362373556",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Representatives_of_the_Philippines"
+     },
+     {
+      "name": "Partido Demokratiko Pilipino",
+      "short": "PDP",
+      "seats": 1,
+      "position": "big-tent",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=PDP%E2%80%93Laban&oldid=1392697733",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Representatives_of_the_Philippines"
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Representatives_of_the_Philippines"
+     },
+     {
+      "name": "Hugpong sa Tawong Lungsod",
+      "short": "HTL",
+      "seats": 3,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Representatives_of_the_Philippines"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Tess Lazaro",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Bongbong_Marcos",
+    "note": "Secretary of Foreign Affairs, since 2025-07-01"
+   },
+   {
+    "role": "Defence",
+    "name": "Gilbert Teodoro",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Bongbong_Marcos",
+    "note": "Secretary of National Defense, since 2023-06-05"
+   },
+   {
+    "role": "Finance",
+    "name": "Frederick Go",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Bongbong_Marcos",
+    "note": "Secretary of Finance, since 2025-11-17"
+   },
+   {
+    "role": "Interior",
+    "name": "Jonvic Remulla",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Bongbong_Marcos",
+    "note": "Secretary of the Interior and Local Government, since 2024-10-08"
+   },
+   {
+    "role": "Labour",
+    "name": "Francis Tolentino",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Bongbong_Marcos",
+    "note": "Acting Secretary of Labor and Employment, since 2026-05-25"
+   },
+   {
+    "role": "Health",
+    "name": "Edwin Mercado",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Bongbong_Marcos",
+    "note": "Secretary of Health, ad interim, since 2026-08-10"
+   },
+   {
+    "role": "Environment",
+    "name": "Juan Miguel Cuna",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Bongbong_Marcos",
+    "note": "Acting Secretary of Environment and Natural Resources, since 2026-02-27"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-05-12",
+    "what": "General election (midterm: House, 12 Senate seats, local)",
+    "source": "https://en.wikipedia.org/wiki/2025_Philippine_general_election"
+   },
+   "next": {
+    "date": "2028-05",
+    "what": "General election (terms run to 2028-06-30; exact date not given in source)",
+    "source": "https://en.wikipedia.org/wiki/2025_Philippine_general_election"
+   }
+  },
+  "notes": "Official sites (malacanang.gov.ph, pco.gov.ph, senate.gov.ph, congress.gov.ph, dole.gov.ph, doh.gov.ph, denr.gov.ph, dfa.gov.ph) returned 403, timeout or no response to curl and WebFetch; cabinet, leaders and elections come from Wikipedia (Cabinet of Bongbong Marcos, Politics of the Philippines, 2025 general election). Cabinet holders at DOLE/DOH/DENR are acting or ad interim per Wikipedia and need the official sites to confirm. Vice President listed as vacant by Politics of the Philippines (not a row here). Senate: script rows kept; Wikipedia's 24-seat table (majority 14 / minority 10) gives the bloc; NPC (6 total) is gov, Nacionalista (4 total) and PDP–Laban and PMP are opp, Independents none; Nacionalista has seats on both sides, so one side is assigned for the chamber. House: the script's rows summed to 341 against 318 (party rows repeated across the majority, minority and independent groups). Rebuilt from Wikipedia's composition (majority 286, minority 27, independent 5), one row per party, total 318. Majority parties are gov, minority-only parties opp; Lakas, NUP, Nacionalista and Liberal also hold minority seats, and Party-lists is a category (none). Position null: Makatizens United Party, One Cebu and Hugpong sa Tawong Lungsod have no Wikipedia infobox position. Hugpong sa Tawong Lungsod (HTL, 3 seats) sits in the independent group and its alignment is not in the sources read, so it is side none. Croatia: Drito has 1 seat listed as supporting and 2 as opposition in the Wikipedia infobox; one side is set (opp) for both rows. Speaker Bojie Dy (PFP), since 2025-09-17. House composition date not shown by the page (asOf = read date). Next election: 2028 general election, date not set in the source.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/House_of_Representatives_of_the_Philippines",
+   "https://en.wikipedia.org/wiki/Senate_of_the_Philippines",
+   "https://en.wikipedia.org/wiki/Politics_of_the_Philippines",
+   "https://en.wikipedia.org/wiki/Cabinet_of_Bongbong_Marcos",
+   "https://en.wikipedia.org/wiki/2025_Philippine_general_election"
+  ]
+ }
+]

@@ -1,0 +1,470 @@
+{
+ "job": "P000",
+ "countries": [
+  {
+   "country": "South Africa",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=South_Africa&oldid=1391547163",
+    "chambers": [
+     {
+      "name": "National Council of Provinces",
+      "article": "National Council of Provinces",
+      "type": "upper",
+      "total": 90,
+      "source": "https://en.wikipedia.org/w/index.php?title=National_Council_of_Provinces&oldid=1388743838",
+      "sourceType": "wikipedia",
+      "parties": [],
+      "flags": [
+       "groups add to 0, infobox seats 90"
+      ]
+     },
+     {
+      "name": "National Assembly",
+      "article": "National Assembly (South Africa)",
+      "type": "lower",
+      "total": 400,
+      "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28South_Africa%29&oldid=1388744778",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "African National Congress",
+        "short": "ANC",
+        "seats": 159,
+        "article": "African National Congress",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (287)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=African_National_Congress&oldid=1392476470"
+       },
+       {
+        "name": "Democratic Alliance",
+        "short": "DA",
+        "seats": 87,
+        "article": "Democratic Alliance (South Africa)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (287)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Alliance_%28South_Africa%29&oldid=1391751334"
+       },
+       {
+        "name": "Inkatha Freedom Party",
+        "short": "IFP",
+        "seats": 17,
+        "article": "Inkatha Freedom Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (287)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Inkatha_Freedom_Party&oldid=1392058774"
+       },
+       {
+        "name": "Patriotic Alliance",
+        "short": "PA",
+        "seats": 9,
+        "article": "Patriotic Alliance",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (287)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Patriotic_Alliance&oldid=1389017391"
+       },
+       {
+        "name": "Freedom Front Plus",
+        "short": "VF+",
+        "seats": 6,
+        "article": "Freedom Front Plus",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (287)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Freedom_Front_Plus&oldid=1391680547"
+       },
+       {
+        "name": "United Democratic Movement",
+        "short": "UDM",
+        "seats": 3,
+        "article": "United Democratic Movement",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (287)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=United_Democratic_Movement&oldid=1388970458"
+       },
+       {
+        "name": "Al Jama-ah",
+        "short": "Al Jama-ah",
+        "seats": 2,
+        "article": "Al Jama-ah",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (287)",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Al_Jama-ah&oldid=1390753095"
+       },
+       {
+        "name": "Rise Mzansi",
+        "short": "RISE",
+        "seats": 2,
+        "article": "Rise Mzansi",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (287)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Rise_Mzansi&oldid=1389035987"
+       },
+       {
+        "name": "Good",
+        "short": "Good",
+        "seats": 1,
+        "article": "Good (political party)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (287)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Good_%28political_party%29&oldid=1389027672"
+       },
+       {
+        "name": "Pan Africanist Congress of Azania",
+        "short": "PAC",
+        "seats": 1,
+        "article": "Pan Africanist Congress of Azania",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (287)",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Pan_Africanist_Congress_of_Azania&oldid=1388970506"
+       },
+       {
+        "name": "Progressive Caucus",
+        "short": "PC",
+        "seats": 100,
+        "article": "Progressive Caucus (South Africa)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (113)",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Progressive_Caucus_%28South_Africa%29&oldid=1389037840"
+       },
+       {
+        "name": "ActionSA",
+        "short": "ActionSA",
+        "seats": 6,
+        "article": "ActionSA",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (113)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=ActionSA&oldid=1391128184"
+       },
+       {
+        "name": "African Christian Democratic Party",
+        "short": "ACDP",
+        "seats": 3,
+        "article": "African Christian Democratic Party",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (113)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=African_Christian_Democratic_Party&oldid=1388970297"
+       },
+       {
+        "name": "Build One South Africa",
+        "short": "BOSA",
+        "seats": 2,
+        "article": "Build One South Africa",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (113)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Build_One_South_Africa&oldid=1389034456"
+       },
+       {
+        "name": "National Coloured Congress",
+        "short": "NCC",
+        "seats": 2,
+        "article": "National Coloured Congress",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (113)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  },
+  {
+   "country": "Japan",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Japan&oldid=1391747226",
+    "chambers": [
+     {
+      "name": "Senate",
+      "article": "Senate (Japan)",
+      "type": "upper",
+      "total": 248,
+      "source": "https://en.wikipedia.org/w/index.php?title=Senate_%28Japan%29&oldid=1392232360",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Liberal Democratic Party",
+        "short": "LDP",
+        "seats": 100,
+        "article": "Liberal Democratic Party (Japan)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (119)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Liberal_Democratic_Party_%28Japan%29&oldid=1392459839"
+       },
+       {
+        "name": "Japan Innovation Party",
+        "short": "Ishin",
+        "seats": 19,
+        "article": "Japan Innovation Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (119)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Japan_Innovation_Party&oldid=1391410251"
+       },
+       {
+        "name": "Constitutional Democratic Party of Japan",
+        "short": "CDP",
+        "seats": 34,
+        "article": "Constitutional Democratic Party of Japan",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (119)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Constitutional_Democratic_Party_of_Japan&oldid=1392319580"
+       },
+       {
+        "name": "Democratic Party For the People",
+        "short": "DPFP",
+        "seats": 25,
+        "article": "Democratic Party For the People",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (119)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Party_For_the_People&oldid=1392247254"
+       },
+       {
+        "name": "Kōmeitō",
+        "short": "Kōmeitō",
+        "seats": 21,
+        "article": "Kōmeitō",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (119)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Komeito&oldid=1388966314"
+       },
+       {
+        "name": "Sanseitō",
+        "short": "Sanseitō",
+        "seats": 15,
+        "article": "Sanseitō",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (119)",
+        "position": "far-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Sanseit%C5%8D&oldid=1391900496"
+       },
+       {
+        "name": "Japanese Communist Party",
+        "short": "JCP",
+        "seats": 7,
+        "article": "Japanese Communist Party",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (119)",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Japanese_Communist_Party&oldid=1388967821"
+       },
+       {
+        "name": "Liberal Conservative Party",
+        "short": "LCP",
+        "seats": 5,
+        "article": "Liberal Conservative Party (Japan)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (119)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Liberal_Conservative_Party_%28Japan%29&oldid=1392449701"
+       },
+       {
+        "name": "Party of Life",
+        "short": "Life",
+        "seats": 4,
+        "article": "Party of Life (Japan)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (119)",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Party_of_Life_%28Japan%29&oldid=1392229152"
+       },
+       {
+        "name": "Conservative Party of Japan",
+        "short": "CPJ",
+        "seats": 2,
+        "article": "Conservative Party of Japan",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (119)",
+        "position": "far-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Conservative_Party_of_Japan&oldid=1389035994"
+       },
+       {
+        "name": "Okinawa Whirlwind",
+        "short": "Okinawa Whirlwind",
+        "seats": 2,
+        "article": null,
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (119)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Team Mirai",
+        "short": "Team Mirai",
+        "seats": 2,
+        "article": "Team Mirai",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (119)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Team_Mirai&oldid=1389039793"
+       },
+       {
+        "name": "Social Democratic Party",
+        "short": "SDP",
+        "seats": 2,
+        "article": "Social Democratic Party (Japan)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (119)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Social_Democratic_Party_%28Japan%29&oldid=1388968080"
+       },
+       {
+        "name": "LDP (1/Speaker) CDP (1/Vice Speaker) Independent",
+        "short": "LDP (1/Speaker) CDP (1/Vice Speaker) Independent",
+        "seats": 6,
+        "article": "Liberal Democratic Party (Japan)",
+        "wikiBloc": "none",
+        "wikiHeading": "Unaffiliated (8)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Vacant",
+        "short": "Vacant",
+        "seats": 2,
+        "article": "Casual vacancy",
+        "wikiBloc": "none",
+        "wikiHeading": "Vacant (2)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": [
+       "groups add to 246, infobox seats 248"
+      ]
+     },
+     {
+      "name": "House of Representatives",
+      "article": "House of Representatives (Japan)",
+      "type": "lower",
+      "total": 465,
+      "source": "https://en.wikipedia.org/w/index.php?title=House_of_Representatives_%28Japan%29&oldid=1391876517",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Liberal Democratic Party",
+        "short": "LDP",
+        "seats": 315,
+        "article": "Liberal Democratic Party (Japan)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Second Takaichi cabinet) (351)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Liberal_Democratic_Party_%28Japan%29&oldid=1392459839"
+       },
+       {
+        "name": "Japan Innovation Party",
+        "short": "JIP",
+        "seats": 36,
+        "article": "Japan Innovation Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Second Takaichi cabinet) (351)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Japan_Innovation_Party&oldid=1391410251"
+       },
+       {
+        "name": "Centrists",
+        "short": "Centrists",
+        "seats": 46,
+        "article": null,
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (107)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Democratic Party For the People",
+        "short": "DPFP",
+        "seats": 28,
+        "article": "Democratic Party For the People",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (107)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Party_For_the_People&oldid=1392247254"
+       },
+       {
+        "name": "Sanseitō",
+        "short": "Sanseitō",
+        "seats": 15,
+        "article": "Sanseitō",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (107)",
+        "position": "far-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Sanseit%C5%8D&oldid=1391900496"
+       },
+       {
+        "name": "Team Mirai",
+        "short": "Team Mirai",
+        "seats": 11,
+        "article": "Team Mirai",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (107)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Team_Mirai&oldid=1389039793"
+       },
+       {
+        "name": "Japanese Communist Party",
+        "short": "JCP",
+        "seats": 4,
+        "article": "Japanese Communist Party",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (107)",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Japanese_Communist_Party&oldid=1388967821"
+       },
+       {
+        "name": "Association of Patriots",
+        "short": "Association of Patriots",
+        "seats": 2,
+        "article": null,
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (107)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 7,
+        "article": "Independent politician",
+        "wikiBloc": "none",
+        "wikiHeading": "Unaffiliated (6)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Vacant",
+        "short": "Vacant",
+        "seats": 1,
+        "article": "Casual vacancy",
+        "wikiBloc": "none",
+        "wikiHeading": "Vacant (1)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,584 @@
+[
+ {
+  "country": "Lesotho",
+  "system": {
+   "value": "Unitary parliamentary constitutional monarchy",
+   "source": "https://en.wikipedia.org/wiki/Lesotho"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "King",
+    "name": "Letsie III",
+    "source": "https://www.gov.ls/cabinet/"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Sam Matekane",
+    "source": "https://www.gov.ls/cabinet/"
+   }
+  },
+  "ruling": {
+   "value": "Revolution for Prosperity (RFP) in coalition with Alliance of Democrats (AD) and Movement for Economic Change (MEC)",
+   "source": "https://www.gov.ls/cabinet/"
+  },
+  "chambers": [
+   {
+    "name": "Senate of Lesotho",
+    "type": "upper",
+    "total": 33,
+    "source": "https://en.wikipedia.org/wiki/Senate_of_Lesotho",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Non-partisan",
+      "short": "Non-partisan",
+      "seats": 33,
+      "side": "none",
+      "sideSource": null,
+      "position": null,
+      "positionSource": null
+     }
+    ]
+   },
+   {
+    "name": "National Assembly",
+    "type": "lower",
+    "total": 120,
+    "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Lesotho%29&oldid=1388746570",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Revolution for Prosperity",
+      "short": "RFP",
+      "seats": 57,
+      "side": "gov",
+      "sideSource": "https://www.gov.ls/cabinet/",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Basotho Action Party",
+      "short": "BAP",
+      "seats": 6,
+      "side": null,
+      "sideSource": null,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Basotho_Action_Party&oldid=1389034549"
+     },
+     {
+      "name": "Alliance of Democrats",
+      "short": "AD",
+      "seats": 4,
+      "side": "gov",
+      "sideSource": "https://www.gov.ls/cabinet/",
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Alliance_of_Democrats_%28Lesotho%29&oldid=1389288033"
+     },
+     {
+      "name": "Movement for Economic Change",
+      "short": "MEC",
+      "seats": 4,
+      "side": "gov",
+      "sideSource": "https://www.gov.ls/cabinet/",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Lesotho Congress for Democracy",
+      "short": "LCD",
+      "seats": 3,
+      "side": null,
+      "sideSource": null,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Lesotho_Congress_for_Democracy&oldid=1388973949"
+     },
+     {
+      "name": "Lesotho People's Congress",
+      "short": "LPC",
+      "seats": 1,
+      "side": null,
+      "sideSource": null,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Lesotho_People%27s_Congress&oldid=1388979315"
+     },
+     {
+      "name": "HOPE – Mphatlalatsane",
+      "short": "HOPE",
+      "seats": 1,
+      "side": null,
+      "sideSource": null,
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Democratic Congress",
+      "short": "DC",
+      "seats": 26,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Lesotho)",
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Congress&oldid=1389013550"
+     },
+     {
+      "name": "All Basotho Convention",
+      "short": "ABC",
+      "seats": 8,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Lesotho)",
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=All_Basotho_Convention&oldid=1388995184"
+     },
+     {
+      "name": "Socialist Revolutionaries",
+      "short": "SR",
+      "seats": 2,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Lesotho)",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Basotho National Party",
+      "short": "BNP",
+      "seats": 2,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Lesotho)",
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Basotho_National_Party&oldid=1388979308"
+     },
+     {
+      "name": "Popular Front for Democracy",
+      "short": "PFD",
+      "seats": 1,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Lesotho)",
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Popular_Front_for_Democracy&oldid=1388979329"
+     },
+     {
+      "name": "Basotho Covenant Movement",
+      "short": "BCM",
+      "seats": 1,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Lesotho)",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Mpulule Political Summit",
+      "short": "MPS",
+      "seats": 1,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Lesotho)",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "National Independent Party",
+      "short": "NIP",
+      "seats": 1,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Lesotho)",
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Independent_Party&oldid=1388979324"
+     },
+     {
+      "name": "United for Change",
+      "short": "UFC",
+      "seats": 1,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Lesotho)",
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=United_for_Change_%28Lesotho%29&oldid=1389036036"
+     },
+     {
+      "name": "Basotho Patriotic Party",
+      "short": "BPP",
+      "seats": 1,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Lesotho)",
+      "position": null,
+      "positionSource": null
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Limpho Tau",
+    "source": "https://www.gov.ls/cabinet/",
+    "note": "Minister of Foreign Affairs and International Relations"
+   },
+   {
+    "role": "Defence",
+    "name": "Sam Matekane",
+    "source": "https://www.gov.ls/cabinet/",
+    "note": "Prime Minister and Minister of Defence and National Security"
+   },
+   {
+    "role": "Finance",
+    "name": "Retselisitsoe Matlanyane",
+    "source": "https://www.gov.ls/cabinet/",
+    "note": "Minister of Finance and Development Planning"
+   },
+   {
+    "role": "Interior",
+    "name": "Voeswa Tsheka",
+    "source": "https://www.gov.ls/cabinet/",
+    "note": "Minister of Home Affairs and Police"
+   },
+   {
+    "role": "Labour",
+    "name": "Tseliso Mokhosi",
+    "source": "https://www.gov.ls/cabinet/",
+    "note": "Minister of Labour and Employment"
+   },
+   {
+    "role": "Health",
+    "name": "Mamokete Ntsekhe",
+    "source": "https://www.gov.ls/cabinet/",
+    "note": "Minister of Health"
+   },
+   {
+    "role": "Environment",
+    "name": "Thabo Mofosi",
+    "source": "https://www.gov.ls/cabinet/",
+    "note": "Minister of Environment and Forestry"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2022-10-07",
+    "what": "General election (National Assembly)",
+    "source": "https://en.wikipedia.org/wiki/2022_Lesotho_general_election"
+   },
+   "next": {
+    "date": "2027-10",
+    "what": "General election (National Assembly); no date set, legal deadline five years after 7 October 2022",
+    "source": "https://en.wikipedia.org/wiki/National_Assembly_(Lesotho)"
+   }
+  },
+  "notes": "Official pages read: https://www.gov.ls/cabinet/ (King, PM, coalition wording, full cabinet list), https://www.gov.ls/the-national-assembly/ and https://www.gov.ls/the-senate/ (no party composition shown), https://www.gov.ls/office-of-the-prime-minister/ and https://www.gov.ls/directory/ (404). parliament.gov.ls did not resolve with curl. Cabinet page: the PM is also Minister of Defence and National Security, so Defence is the PM. Chamber seats kept from the script (Wikipedia infobox, 2022 election). Side conflict: the official cabinet page says the PM 'heads the Government in coalition with Alliance of Democrats (AD) and Movement for Economic Change (MEC)', so RFP, AD and MEC are gov. The Wikipedia infobox ('Government (76)', citing a 2023 Maseru Metro item that now returns 404) also puts BAP (6), LCD (3), LPC (1) and HOPE (1) in government. BTI 2026 country report (https://bti-project.org/content/en/downloads/reports/country_report_2026_LSO.pdf) says BAP has since left the coalition; no 2026 source confirms LCD, LPC or HOPE status. Owner decision needed: BAP, LCD, LPC and HOPE have side null (official page silent, sources conflict) instead of gov. Senate has no parties: one row 'Non-partisan' with all 33 seats (22 hereditary chiefs and 11 nominated by the King on the PM's advice, per Wikipedia). Positions null (no position in the party infobox per script): RFP, MEC, HOPE, SR, BCM, MPS, BPP.",
+  "sources": [
+   "https://www.gov.ls/cabinet/",
+   "https://www.gov.ls/the-national-assembly/",
+   "https://www.gov.ls/the-senate/",
+   "https://www.gov.ls/office-of-the-prime-minister/",
+   "https://en.wikipedia.org/wiki/Lesotho",
+   "https://en.wikipedia.org/wiki/Politics_of_Lesotho",
+   "https://en.wikipedia.org/wiki/National_Assembly_(Lesotho)",
+   "https://en.wikipedia.org/wiki/Senate_of_Lesotho",
+   "https://en.wikipedia.org/wiki/2022_Lesotho_general_election",
+   "https://en.wikipedia.org/w/index.php?title=Basotho_Action_Party&oldid=1389034549",
+   "https://en.wikipedia.org/w/index.php?title=Alliance_of_Democrats_%28Lesotho%29&oldid=1389288033",
+   "https://en.wikipedia.org/w/index.php?title=Lesotho_Congress_for_Democracy&oldid=1388973949",
+   "https://en.wikipedia.org/w/index.php?title=Lesotho_People%27s_Congress&oldid=1388979315",
+   "https://en.wikipedia.org/w/index.php?title=Democratic_Congress&oldid=1389013550",
+   "https://en.wikipedia.org/w/index.php?title=All_Basotho_Convention&oldid=1388995184",
+   "https://en.wikipedia.org/w/index.php?title=Basotho_National_Party&oldid=1388979308",
+   "https://en.wikipedia.org/w/index.php?title=Popular_Front_for_Democracy&oldid=1388979329",
+   "https://en.wikipedia.org/w/index.php?title=National_Independent_Party&oldid=1388979324",
+   "https://en.wikipedia.org/w/index.php?title=United_for_Change_%28Lesotho%29&oldid=1389036036",
+   "https://bti-project.org/content/en/downloads/reports/country_report_2026_LSO.pdf",
+   "https://www.maserumetro.com/news/politics/matekane-expands-government/"
+  ]
+ },
+ {
+  "country": "Liberia",
+  "system": {
+   "value": "Unitary presidential republic",
+   "source": "https://en.wikipedia.org/wiki/Liberia"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Joseph Boakai",
+    "source": "https://emansion.gov.lr/"
+   },
+   "headOfGovernment": {
+    "title": "President",
+    "name": "Joseph Boakai",
+    "source": "https://emansion.gov.lr/"
+   }
+  },
+  "ruling": {
+   "value": "Unity Party (UP)",
+   "source": "https://allafrica.com/stories/202601140320.html"
+  },
+  "chambers": [
+   {
+    "name": "Senate of Liberia",
+    "type": "upper",
+    "total": 30,
+    "source": "https://en.wikipedia.org/wiki/Senate_of_Liberia",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Coalition for Democratic Change",
+      "short": "Coalition for Democratic Change",
+      "seats": 9,
+      "side": null,
+      "sideSource": null,
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Unity Party",
+      "short": "Unity Party",
+      "seats": 3,
+      "side": "gov",
+      "sideSource": "https://allafrica.com/stories/202601140320.html",
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/wiki/Unity_Party_(Liberia)"
+     },
+     {
+      "name": "Collaborating Political Parties",
+      "short": "Collaborating Political Parties",
+      "seats": 3,
+      "side": null,
+      "sideSource": null,
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Movement for Democracy and Reconstruction",
+      "short": "Movement for Democracy and Reconstruction",
+      "seats": 2,
+      "side": null,
+      "sideSource": null,
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "People's Unification Party",
+      "short": "People's Unification Party",
+      "seats": 1,
+      "side": null,
+      "sideSource": null,
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "All Liberian Party",
+      "short": "All Liberian Party",
+      "seats": 1,
+      "side": null,
+      "sideSource": null,
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Liberia Restoration Party",
+      "short": "Liberia Restoration Party",
+      "seats": 1,
+      "side": null,
+      "sideSource": null,
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Independents",
+      "short": "Independents",
+      "seats": 10,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_Liberia",
+      "position": null,
+      "positionSource": null
+     }
+    ]
+   },
+   {
+    "name": "House of Representatives",
+    "type": "lower",
+    "total": 73,
+    "source": "https://en.wikipedia.org/wiki/House_of_Representatives_(Liberia)",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Congress for Democratic Change",
+      "short": "CDC",
+      "seats": 25,
+      "position": "big-tent",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Congress_for_Democratic_Change&oldid=1388984362",
+      "side": null,
+      "sideSource": null
+     },
+     {
+      "name": "Unity Party",
+      "short": "Unity",
+      "seats": 11,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Unity_Party_%28Liberia%29&oldid=1388979529",
+      "side": "gov",
+      "sideSource": "https://allafrica.com/stories/202601140320.html"
+     },
+     {
+      "name": "Liberty Party",
+      "short": "Liberty",
+      "seats": 6,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Liberty_Party_%28Liberia%29&oldid=1388986426",
+      "side": null,
+      "sideSource": null
+     },
+     {
+      "name": "Movement for Democracy and Reconstruction",
+      "short": "MDR",
+      "seats": 4,
+      "position": null,
+      "positionSource": null,
+      "side": null,
+      "sideSource": null
+     },
+     {
+      "name": "People's Unification Party",
+      "short": "PUP",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": null,
+      "sideSource": null
+     },
+     {
+      "name": "All Liberian Party",
+      "short": "ALP",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": null,
+      "sideSource": null
+     },
+     {
+      "name": "Liberia National Union",
+      "short": "LNU",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": null,
+      "sideSource": null
+     },
+     {
+      "name": "Liberia Transformation Party",
+      "short": "LTP",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": null,
+      "sideSource": null
+     },
+     {
+      "name": "Movement for Progressive Change",
+      "short": "MPC",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": null,
+      "sideSource": null
+     },
+     {
+      "name": "Liberia Restoration Party",
+      "short": "LRP",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": null,
+      "sideSource": null
+     },
+     {
+      "name": "National Democratic Coalition",
+      "short": "NDC",
+      "seats": 1,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Democratic_Coalition_%28Liberia%29&oldid=1389011976",
+      "side": null,
+      "sideSource": null
+     },
+     {
+      "name": "Independents",
+      "short": "Independents",
+      "seats": 19,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Representatives_(Liberia)"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Sara Beysolow Nyanti",
+    "source": "https://emansion.gov.lr/general/the-cabinet",
+    "note": "Minister, Ministry of Foreign Affairs"
+   },
+   {
+    "role": "Defence",
+    "name": "Geraldine Janet George",
+    "source": "https://emansion.gov.lr/general/the-cabinet",
+    "note": "Brigadier General (Retired); Minister, Ministry of National Defense"
+   },
+   {
+    "role": "Finance",
+    "name": "Augustine Kpehe Ngafuan",
+    "source": "https://emansion.gov.lr/general/the-cabinet",
+    "note": "Minister, Ministry of Finance and Development Planning"
+   },
+   {
+    "role": "Interior",
+    "name": "Francis Sakila Nyumalin",
+    "source": "https://emansion.gov.lr/general/the-cabinet",
+    "note": "Minister, Ministry of Internal Affairs"
+   },
+   {
+    "role": "Labour",
+    "name": "Cooper Kruah",
+    "source": "https://emansion.gov.lr/general/the-cabinet",
+    "note": "Minister, Ministry of Labor"
+   },
+   {
+    "role": "Health",
+    "name": "Louise M. Kpoto",
+    "source": "https://emansion.gov.lr/general/the-cabinet",
+    "note": "Minister, Ministry of Health and Social Welfare"
+   },
+   {
+    "role": "Environment",
+    "name": null,
+    "source": null,
+    "note": "No environment ministry on the presidency cabinet list; the Environmental Protection Agency is an agency, not a ministry"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2023-11-14",
+    "what": "Presidential election runoff (legislative and Senate election held 10 October 2023)",
+    "source": "https://en.wikipedia.org/wiki/2023_Liberian_general_election"
+   },
+   "next": {
+    "date": "2029-10",
+    "what": "General election (legislative and presidential; legal deadline, by October 2029)",
+    "source": "https://en.wikipedia.org/wiki/2029_Liberian_general_election"
+   }
+  },
+  "notes": "Official sites read: emansion.gov.lr (president, cabinet page, loaded with curl). legislature.gov.lr and senate.gov.lr did not respond; the Senate and House rows are from Wikipedia (infobox seat groups, 2023 election; Senate has 30 seats, 9+3+3+2+1+1+1+10). Sides: no source in so many words says which parties are in government or opposition (the Wikipedia articles say MDR's Koung became a full Unity Party member and MDR distanced itself from the government by 2024, but no page calls the coalition 'government'), so every party side is null. Ruling: null for the same reason (no source calls Unity Party the ruling party). Positions: Coalition for Democratic Change, Collaborating Political Parties, MDR, PUP, ALP and LRP have no political position in their infobox, so null. The Senate's 'Coalition for Democratic Change (9)' is an infobox coalition group, not a registered party. Environment: null (no ministry). Presidency cabinet page gives no party or ministry titles beyond the ones shown. Presidential system: VP Jeremiah Koung presides the Senate, not a row. Ruling set to Unity Party from Liberian Observer (via allAfrica, 13 Jan 2026), which calls it 'the Unity Party (UP) administration of President Joseph N. Boakai' and refers to 'ruling party lawmakers'; this is news, not an official page. Flags left on purpose: every party side is null (see above), and positions are null for the House's MDR, PUP, ALP, LNU, LTP, MPC, LRP and NDC rows and the Senate's CPP, MDR, PUP, ALP and LRP rows, because their infobox gives no political position.",
+  "sources": [
+   "https://emansion.gov.lr/",
+   "https://emansion.gov.lr/general/the-cabinet",
+   "https://en.wikipedia.org/wiki/Senate_of_Liberia",
+   "https://en.wikipedia.org/wiki/House_of_Representatives_(Liberia)",
+   "https://en.wikipedia.org/wiki/Liberia",
+   "https://en.wikipedia.org/wiki/2023_Liberian_general_election",
+   "https://en.wikipedia.org/wiki/2029_Liberian_general_election",
+   "https://en.wikipedia.org/wiki/Unity_Party_(Liberia)",
+   "https://en.wikipedia.org/wiki/Movement_for_Democracy_and_Reconstruction",
+   "https://en.wikipedia.org/wiki/Coalition_for_Democratic_Change",
+   "https://allafrica.com/stories/202601140320.html"
+  ]
+ }
+]

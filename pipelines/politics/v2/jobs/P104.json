@@ -1,0 +1,208 @@
+{
+ "job": "P104",
+ "countries": [
+  {
+   "country": "Kazakhstan",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Kazakhstan&oldid=1392263446",
+    "chambers": [
+     {
+      "name": "Kurultai",
+      "article": "Kurultai (Kazakhstan)",
+      "type": "unicameral",
+      "total": 145,
+      "source": "https://en.wikipedia.org/w/index.php?title=Kurultai_%28Kazakhstan%29&oldid=1388778028",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Ädilet",
+        "short": "Ädilet",
+        "seats": 110,
+        "article": "Ädilet (political party)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (110)",
+        "position": "big-tent",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=%C3%84dilet_%28political_party%29&oldid=1391934716"
+       },
+       {
+        "name": "Auyl",
+        "short": "Auyl",
+        "seats": 10,
+        "article": "Auyl",
+        "wikiBloc": "none",
+        "wikiHeading": "Others (35)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Auyl&oldid=1388985405"
+       },
+       {
+        "name": "Respublica",
+        "short": "Respublica",
+        "seats": 9,
+        "article": "Respublica (Kazakh political party)",
+        "wikiBloc": "none",
+        "wikiHeading": "Others (35)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Respublica_%28Kazakh_political_party%29&oldid=1389035002"
+       },
+       {
+        "name": "Aq Jol",
+        "short": "Aq Jol",
+        "seats": 8,
+        "article": "Aq Jol",
+        "wikiBloc": "none",
+        "wikiHeading": "Others (35)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Aq_Jol&oldid=1388978508"
+       },
+       {
+        "name": "Nationwide Social Democratic Party",
+        "short": "JSDP",
+        "seats": 8,
+        "article": "Nationwide Social Democratic Party",
+        "wikiBloc": "none",
+        "wikiHeading": "Others (35)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Nationwide_Social_Democratic_Party&oldid=1388997785"
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  },
+  {
+   "country": "Uruguay",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Uruguay&oldid=1391519407",
+    "chambers": [
+     {
+      "name": "Senate of Uruguay",
+      "article": "Senate of Uruguay",
+      "type": "upper",
+      "total": 30,
+      "source": "https://en.wikipedia.org/w/index.php?title=Senate_of_Uruguay&oldid=1388747443",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Broad Front",
+        "short": "Broad Front",
+        "seats": 16,
+        "article": "Broad Front (Uruguay)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (16)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Broad_Front_%28Uruguay%29&oldid=1388985224"
+       },
+       {
+        "name": "National Party",
+        "short": "National",
+        "seats": 9,
+        "article": "National Party (Uruguay)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (14)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Party_%28Uruguay%29&oldid=1388977128"
+       },
+       {
+        "name": "Colorado Party",
+        "short": "Colorado",
+        "seats": 5,
+        "article": "Colorado Party (Uruguay)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (14)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Colorado_Party_%28Uruguay%29&oldid=1391566656"
+       }
+      ],
+      "flags": []
+     },
+     {
+      "name": "Chamber of Representatives of Uruguay",
+      "article": "Chamber of Representatives of Uruguay",
+      "type": "lower",
+      "total": 99,
+      "source": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Representatives_of_Uruguay&oldid=1388747445",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Broad Front",
+        "short": "Broad Front",
+        "seats": 48,
+        "article": "Broad Front (Uruguay)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (48)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Broad_Front_%28Uruguay%29&oldid=1388985224"
+       },
+       {
+        "name": "Republican Coalition",
+        "short": "Republican Coalition",
+        "seats": 49,
+        "article": "Republican Coalition",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (51)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Republican_Coalition&oldid=1389029233"
+       },
+       {
+        "name": "National Party",
+        "short": "National Party",
+        "seats": 29,
+        "article": "National Party (Uruguay)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (51)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Party_%28Uruguay%29&oldid=1388977128"
+       },
+       {
+        "name": "Colorado Party",
+        "short": "Colorado Party",
+        "seats": 17,
+        "article": "Colorado Party (Uruguay)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (51)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Colorado_Party_%28Uruguay%29&oldid=1391566656"
+       },
+       {
+        "name": "Open Cabildo",
+        "short": "Open Cabildo",
+        "seats": 2,
+        "article": "Open Cabildo (Uruguay)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (51)",
+        "position": "far-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Cabildo_Abierto&oldid=1389028284"
+       },
+       {
+        "name": "Independent Party",
+        "short": "Independent Party",
+        "seats": 1,
+        "article": "Independent Party (Uruguay)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (51)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Sovereign Identity",
+        "short": "Sovereign Identity",
+        "seats": 2,
+        "article": "Sovereign Identity",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (51)",
+        "position": "far-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Sovereign_Identity&oldid=1389038591"
+       }
+      ],
+      "flags": [
+       "groups add to 148, infobox seats 99"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

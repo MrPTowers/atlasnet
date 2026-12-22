@@ -1,0 +1,511 @@
+{
+ "job": "P043",
+ "countries": [
+  {
+   "country": "Chile",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Chile&oldid=1392269598",
+    "chambers": [
+     {
+      "name": "Senate of Chile",
+      "article": "Senate of Chile",
+      "type": "upper",
+      "total": 50,
+      "source": "https://en.wikipedia.org/w/index.php?title=Senate_of_Chile&oldid=1389548442",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Chile Grande y Unido",
+        "short": "ChGU",
+        "seats": 17,
+        "article": "Chile Grande y Unido",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (24)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Chile_Grande_y_Unido&oldid=1389040445"
+       },
+       {
+        "name": "Change for Chile",
+        "short": "CpCh",
+        "seats": 7,
+        "article": "Change for Chile",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (24)",
+        "position": "far-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Change_for_Chile&oldid=1389040006"
+       },
+       {
+        "name": "National Libertarian Party",
+        "short": "PNL",
+        "seats": 1,
+        "article": "National Libertarian Party",
+        "wikiBloc": "support",
+        "wikiHeading": "Supported by (1)",
+        "position": "far-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Libertarian_Party&oldid=1389039008"
+       },
+       {
+        "name": "Unidad por Chile",
+        "short": "UpCh",
+        "seats": 20,
+        "article": "Unidad por Chile",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (25)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Unidad_por_Chile&oldid=1389034807"
+       },
+       {
+        "name": "Social Green Regionalist Federation",
+        "short": "FREVS",
+        "seats": 2,
+        "article": "Social Green Regionalist Federation",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (25)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Social_Green_Regionalist_Federation&oldid=1389026035"
+       },
+       {
+        "name": "Independents",
+        "short": "Independents",
+        "seats": 2,
+        "article": "Independent politician",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (25)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": [
+       "groups add to 49, infobox seats 50"
+      ]
+     },
+     {
+      "name": "Chamber of Deputies of Chile",
+      "article": "Chamber of Deputies of Chile",
+      "type": "lower",
+      "total": 155,
+      "source": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_of_Chile&oldid=1392467383",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Republican Party",
+        "short": "Republican",
+        "seats": 30,
+        "article": "Republican Party (Chile, 2019)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (67)",
+        "position": "far-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Republican_Party_of_Chile&oldid=1389028453"
+       },
+       {
+        "name": "Independent Democratic Union",
+        "short": "UDI",
+        "seats": 18,
+        "article": "Independent Democratic Union",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (67)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Independent_Democratic_Union&oldid=1392475497"
+       },
+       {
+        "name": "National Renewal",
+        "short": "RN",
+        "seats": 16,
+        "article": "National Renewal (Chile)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (67)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Renewal_%28Chile%29&oldid=1388980642"
+       },
+       {
+        "name": "Independents",
+        "short": "Independents",
+        "seats": 3,
+        "article": "Independent politician",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (67)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "National Libertarian Party",
+        "short": "PNL",
+        "seats": 8,
+        "article": "National Libertarian Party",
+        "wikiBloc": "support",
+        "wikiHeading": "Supported by (8)",
+        "position": "far-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Libertarian_Party&oldid=1389039008"
+       },
+       {
+        "name": "Party of the People",
+        "short": "PDG",
+        "seats": 15,
+        "article": "Party of the People (Chile)",
+        "wikiBloc": "none",
+        "wikiHeading": "Independents (15)",
+        "position": "big-tent",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Party_of_the_People_%28Chile%29&oldid=1389032138"
+       },
+       {
+        "name": "Broad Front",
+        "short": "Broad Front",
+        "seats": 18,
+        "article": "Broad Front (Chilean political party)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (65)",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Frente_Amplio_%28Chilean_political_party%29&oldid=1389038001"
+       },
+       {
+        "name": "Socialist Party of Chile",
+        "short": "Socialist",
+        "seats": 15,
+        "article": "Socialist Party of Chile",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (65)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Socialist_Party_of_Chile&oldid=1388968878"
+       },
+       {
+        "name": "Communist Party of Chile",
+        "short": "Communist",
+        "seats": 12,
+        "article": "Communist Party of Chile",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (65)",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Communist_Party_of_Chile&oldid=1388978238"
+       },
+       {
+        "name": "Party for Democracy",
+        "short": "PPD",
+        "seats": 10,
+        "article": "Party for Democracy (Chile)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (65)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Party_for_Democracy_%28Chile%29&oldid=1388968854"
+       },
+       {
+        "name": "Christian Democratic Party",
+        "short": "PDC",
+        "seats": 10,
+        "article": "Christian Democratic Party (Chile)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (65)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Christian_Democratic_Party_%28Chile%29&oldid=1388968849"
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  },
+  {
+   "country": "Pakistan",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Pakistan&oldid=1392543898",
+    "chambers": [
+     {
+      "name": "Senate of Pakistan",
+      "article": "Senate of Pakistan",
+      "type": "upper",
+      "total": 96,
+      "source": "https://en.wikipedia.org/w/index.php?title=Senate_of_Pakistan&oldid=1388744046",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Pakistan People's Party",
+        "short": "PPP",
+        "seats": 26,
+        "article": "Pakistan People's Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (65)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Pakistan_People%27s_Party&oldid=1391176619"
+       },
+       {
+        "name": "Pakistan Muslim League",
+        "short": "PMLN",
+        "seats": 20,
+        "article": "Pakistan Muslim League (N)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (65)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Pakistan_Muslim_League_%E2%80%93_Nawaz&oldid=1392529029"
+       },
+       {
+        "name": "Balochistan Awami Party",
+        "short": "BAP",
+        "seats": 4,
+        "article": "Balochistan Awami Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (65)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Balochistan_Awami_Party&oldid=1390087426"
+       },
+       {
+        "name": "Muttahida Qaumi Movement-Pakistan",
+        "short": "MQM-P",
+        "seats": 3,
+        "article": "Muttahida Qaumi Movement-Pakistan",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (65)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Muttahida_Qaumi_Movement_%E2%80%93_Pakistan&oldid=1392528586"
+       },
+       {
+        "name": "Awami National Party",
+        "short": "ANP",
+        "seats": 3,
+        "article": "Awami National Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (65)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Awami_National_Party&oldid=1388982785"
+       },
+       {
+        "name": "National Party",
+        "short": "NP",
+        "seats": 1,
+        "article": "National Party (Pakistan)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (65)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Party_%28Pakistan%29&oldid=1389001635"
+       },
+       {
+        "name": "Pakistan Muslim League",
+        "short": "PML(Q)",
+        "seats": 1,
+        "article": "Pakistan Muslim League (Q)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (65)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Pakistan_Muslim_League_%E2%80%93_Quaid&oldid=1388969250"
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 7,
+        "article": "Independent politician",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (65)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Pakistan Tehreek-e-Insaf",
+        "short": "PTI",
+        "seats": 14,
+        "article": "Pakistan Tehreek-e-Insaf",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (30)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Pakistan_Tehreek-e-Insaf&oldid=1390941755"
+       },
+       {
+        "name": "Jamiat Ulema-e-Islam",
+        "short": "JUI (F)",
+        "seats": 7,
+        "article": "Jamiat Ulema-e-Islam (F)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (30)",
+        "position": "far-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Jamiat_Ulema-e-Islam_%E2%80%93_F&oldid=1389009175"
+       },
+       {
+        "name": "Majlis Wahdat-e-Muslimeen",
+        "short": "MWM",
+        "seats": 1,
+        "article": "Majlis Wahdat-e-Muslimeen",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (30)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Majlis_Wahdat-e-Muslimeen&oldid=1389015872"
+       },
+       {
+        "name": "Sunni Ittehad Council",
+        "short": "SIC",
+        "seats": 1,
+        "article": "Sunni Ittehad Council",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (30)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Sunni_Ittihad_Council&oldid=1389014256"
+       }
+      ],
+      "flags": [
+       "groups add to 88, infobox seats 96"
+      ]
+     },
+     {
+      "name": "National Assembly of Pakistan",
+      "article": "National Assembly of Pakistan",
+      "type": "lower",
+      "total": 336,
+      "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_of_Pakistan&oldid=1392527453",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Pakistan Muslim League",
+        "short": "PMLN",
+        "seats": 131,
+        "article": "Pakistan Muslim League (N)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (243)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Pakistan_Muslim_League_%E2%80%93_Nawaz&oldid=1392529029"
+       },
+       {
+        "name": "Pakistan People's Party",
+        "short": "PPP",
+        "seats": 74,
+        "article": "Pakistan People's Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (243)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Pakistan_People%27s_Party&oldid=1391176619"
+       },
+       {
+        "name": "Muttahida Qaumi Movement – Pakistan",
+        "short": "MQM-P",
+        "seats": 22,
+        "article": "Muttahida Qaumi Movement – Pakistan",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (243)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Muttahida_Qaumi_Movement_%E2%80%93_Pakistan&oldid=1392528586"
+       },
+       {
+        "name": "Pakistan Muslim League",
+        "short": "PML(Q)",
+        "seats": 5,
+        "article": "Pakistan Muslim League (Q)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (243)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Pakistan_Muslim_League_%E2%80%93_Quaid&oldid=1388969250"
+       },
+       {
+        "name": "Independent politician",
+        "short": "IND",
+        "seats": 4,
+        "article": "Independent politician",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (243)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Istehkam-e-Pakistan Party",
+        "short": "IPP",
+        "seats": 4,
+        "article": "Istehkam-e-Pakistan Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (243)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Pakistan Muslim League",
+        "short": "PML(Z)",
+        "seats": 1,
+        "article": "Pakistan Muslim League (Z)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (243)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Pakistan_Muslim_League_%E2%80%93_Zia&oldid=1388983821"
+       },
+       {
+        "name": "Balochistan Awami Party",
+        "short": "BAP",
+        "seats": 1,
+        "article": "Balochistan Awami Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (243)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Balochistan_Awami_Party&oldid=1390087426"
+       },
+       {
+        "name": "National Party",
+        "short": "NP",
+        "seats": 1,
+        "article": "National Party (Pakistan)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (243)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Party_%28Pakistan%29&oldid=1389001635"
+       },
+       {
+        "name": "Jamiat Ulema-e-Islam",
+        "short": "JUI (F)",
+        "seats": 10,
+        "article": "Jamiat Ulema-e-Islam (F)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (88)",
+        "position": "far-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Jamiat_Ulema-e-Islam_%E2%80%93_F&oldid=1389009175"
+       },
+       {
+        "name": "Independent politician",
+        "short": "IND",
+        "seats": 75,
+        "article": "Independent politician",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (88)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Pashtunkhwa National Awami Party",
+        "short": "PKNAP",
+        "seats": 1,
+        "article": "Pashtunkhwa National Awami Party",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (88)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Majlis Wahdat-e-Muslimeen",
+        "short": "MWM",
+        "seats": 1,
+        "article": "Majlis Wahdat-e-Muslimeen",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (88)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Majlis_Wahdat-e-Muslimeen&oldid=1389015872"
+       },
+       {
+        "name": "Pashtunkhwa Milli Awami Party",
+        "short": "PKMAP",
+        "seats": 1,
+        "article": "Pashtunkhwa Milli Awami Party",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (88)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Pashtunkhwa_Milli_Awami_Party&oldid=1389222337"
+       },
+       {
+        "name": "Vacant",
+        "short": "Vacant",
+        "seats": 5,
+        "article": "Casual vacancy",
+        "wikiBloc": "none",
+        "wikiHeading": "Vacant (5)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  }
+ ]
+}

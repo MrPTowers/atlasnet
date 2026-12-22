@@ -1,0 +1,407 @@
+[
+ {
+  "country": "Bhutan",
+  "system": {
+   "value": "Unitary parliamentary constitutional monarchy",
+   "source": "https://en.wikipedia.org/w/index.php?title=Politics_of_Bhutan&action=raw"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "King (Druk Gyalpo)",
+    "name": "Jigme Khesar Namgyel Wangchuck",
+    "source": "https://en.wikipedia.org/w/index.php?title=Politics_of_Bhutan&action=raw"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Tshering Tobgay",
+    "source": "https://en.wikipedia.org/w/index.php?title=Politics_of_Bhutan&action=raw"
+   }
+  },
+  "ruling": {
+   "value": "People's Democratic Party (PDP), single-party government",
+   "source": "https://en.wikipedia.org/w/index.php?title=Politics_of_Bhutan&action=raw"
+  },
+  "chambers": [
+   {
+    "name": "National Council",
+    "type": "upper",
+    "total": 25,
+    "source": "https://en.wikipedia.org/w/index.php?title=National_Council_%28Bhutan%29&oldid=1388749954",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Non-partisan",
+      "short": "Non-partisan",
+      "seats": 20,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Council_%28Bhutan%29&action=raw"
+     },
+     {
+      "name": "Appointed",
+      "short": "Appointed",
+      "seats": 5,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Council_%28Bhutan%29&action=raw"
+     }
+    ]
+   },
+   {
+    "name": "National Assembly",
+    "type": "lower",
+    "total": 47,
+    "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Bhutan%29&oldid=1388749976",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "People's Democratic Party",
+      "short": "PDP",
+      "seats": 31,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_Democratic_Party_%28Bhutan%29&oldid=1389001114",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Bhutan%29&action=raw"
+     },
+     {
+      "name": "Bhutan Tendrel Party",
+      "short": "BTP",
+      "seats": 16,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Bhutan%29&action=raw"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "D N Dhungyel",
+    "source": "https://en.wikipedia.org/w/index.php?title=Council_of_Ministers_(Bhutan)&action=raw",
+    "note": "Foreign Affairs and External Trade"
+   },
+   {
+    "role": "Defence",
+    "name": null,
+    "source": null,
+    "note": "No defence ministry in the cabinet list"
+   },
+   {
+    "role": "Finance",
+    "name": "Lekey Dorji",
+    "source": "https://en.wikipedia.org/w/index.php?title=Council_of_Ministers_(Bhutan)&action=raw"
+   },
+   {
+    "role": "Interior",
+    "name": "Lungten Dorji",
+    "source": "https://en.wikipedia.org/w/index.php?title=Council_of_Ministers_(Bhutan)&action=raw",
+    "note": "Home and Cultural Affairs; since 2026 (previously Lyonpo Tshering, 2024-2026)"
+   },
+   {
+    "role": "Labour",
+    "name": "Namgyal Dorji",
+    "source": "https://en.wikipedia.org/w/index.php?title=Council_of_Ministers_(Bhutan)&action=raw",
+    "note": "Minister of Industry, Commerce and Employment (employment post)"
+   },
+   {
+    "role": "Health",
+    "name": "Tandin Wangchuk",
+    "source": "https://en.wikipedia.org/w/index.php?title=Council_of_Ministers_(Bhutan)&action=raw"
+   },
+   {
+    "role": "Environment",
+    "name": null,
+    "source": null,
+    "note": "No environment ministry; nearest is Energy and Natural Resources (Sonam Tashi, since 2026), not used"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2024-01-09",
+    "what": "National Assembly election (final round; first round 30 November 2023)",
+    "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Bhutan%29&action=raw"
+   },
+   "next": {
+    "date": "2029",
+    "what": "National Assembly election (five-year term; no date set)",
+    "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Bhutan%29&action=raw"
+   }
+  },
+  "notes": "Official sites tried: moha.gov.bt (loads via WebFetch and curl; no cabinet list); cabinet.gov.bt, pmo.gov.bt, nationalassembly.gov.bt, nc.gov.bt, mof.gov.bt, parliament.gov.bt, gov.bt did not connect from here (curl 000); ecb.bt returns 403. Cabinet, PM, King, and elections are from English Wikipedia (fallback, current article read via action=raw). Seats kept from the script; NC and NA compositions checked against Wikipedia. Labour: Namgyal Dorji holds employment within Industry, Commerce and Employment; no Labour and Human Resources minister exists now. Defence and Environment: no such ministries, left null. Party positions: BTP has no infobox position, null, no further action. Non-partisan and Appointed NC seats are side none. Caretaker status: none reported.",
+  "sources": [
+   "https://en.wikipedia.org/w/index.php?title=Politics_of_Bhutan&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Council_of_Ministers_(Bhutan)&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Bhutan%29&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=National_Council_%28Bhutan%29&action=raw",
+   "https://www.moha.gov.bt"
+  ]
+ },
+ {
+  "country": "Namibia",
+  "system": {
+   "value": "Unitary semi-presidential republic",
+   "source": "https://en.wikipedia.org/w/index.php?title=Politics_of_Namibia&action=raw"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Netumbo Nandi-Ndaitwah",
+    "source": "https://en.wikipedia.org/w/index.php?title=Prime_Minister_of_Namibia&action=raw"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Elijah Ngurare",
+    "source": "https://en.wikipedia.org/w/index.php?title=Prime_Minister_of_Namibia&action=raw"
+   }
+  },
+  "ruling": {
+   "value": "SWAPO (single-party government)",
+   "source": "https://en.wikipedia.org/w/index.php?title=Politics_of_Namibia&action=raw"
+  },
+  "chambers": [
+   {
+    "name": "National Council",
+    "type": "upper",
+    "total": 42,
+    "source": "https://en.wikipedia.org/w/index.php?title=National_Council_%28Namibia%29&oldid=1388746484",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "SWAPO",
+      "short": "SWAPO",
+      "seats": 39,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=SWAPO&oldid=1392075589",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Namibia&action=raw"
+     },
+     {
+      "name": "Popular Democratic Movement",
+      "short": "PDM",
+      "seats": 2,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Popular_Democratic_Movement&oldid=1388979831",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Namibia&action=raw"
+     },
+     {
+      "name": "United Democratic Front",
+      "short": "UDF",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Namibia&action=raw"
+     }
+    ]
+   },
+   {
+    "name": "National Assembly",
+    "type": "lower",
+    "total": 104,
+    "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Namibia%29&oldid=1388746457",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "SWAPO",
+      "short": "SWAPO",
+      "seats": 51,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=SWAPO&oldid=1392075589",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Namibia&action=raw"
+     },
+     {
+      "name": "Appointed members",
+      "short": "Appointed members",
+      "seats": 8,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Namibia&action=raw"
+     },
+     {
+      "name": "Independent Patriots for Change",
+      "short": "IPC",
+      "seats": 20,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Namibia&action=raw"
+     },
+     {
+      "name": "Affirmative Repositioning",
+      "short": "AR",
+      "seats": 6,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Affirmative_Repositioning&oldid=1389020464",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Namibia&action=raw"
+     },
+     {
+      "name": "Popular Democratic Movement",
+      "short": "PDM",
+      "seats": 5,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Popular_Democratic_Movement&oldid=1388979831",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Namibia&action=raw"
+     },
+     {
+      "name": "Landless People's Movement",
+      "short": "LPM",
+      "seats": 5,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Landless_People%27s_Movement_%28Namibia%29&oldid=1389027801",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Namibia&action=raw"
+     },
+     {
+      "name": "United Democratic Front",
+      "short": "UDF",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Namibia&action=raw"
+     },
+     {
+      "name": "Namibian Economic Freedom Fighters",
+      "short": "NEFF",
+      "seats": 1,
+      "position": "far-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Namibian_Economic_Freedom_Fighters&oldid=1389019244",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Namibia&action=raw"
+     },
+     {
+      "name": "SWANU",
+      "short": "SWANU",
+      "seats": 1,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=SWANU&oldid=1388994018",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Namibia&action=raw"
+     },
+     {
+      "name": "Republican Party",
+      "short": "RP",
+      "seats": 1,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Republican_Party_%28Namibia%29&oldid=1388979850",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Namibia&action=raw"
+     },
+     {
+      "name": "National Unity Democratic Organization",
+      "short": "NUDO",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Namibia&action=raw"
+     },
+     {
+      "name": "All People's Party",
+      "short": "APP",
+      "seats": 1,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=All_People%27s_Party_%28Namibia%29&oldid=1389003446",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Namibia&action=raw"
+     },
+     {
+      "name": "National Democratic Party",
+      "short": "NDP",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Namibia&action=raw"
+     },
+     {
+      "name": "Body of Christ Party",
+      "short": "BCP",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Namibia&action=raw"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Selma Ashipala-Musavyi",
+    "source": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Namibia&action=raw",
+    "note": "Minister of International Relations and Trade (no separate foreign ministry listed)"
+   },
+   {
+    "role": "Defence",
+    "name": "Frans Kapofi",
+    "source": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Namibia&action=raw",
+    "note": "Minister of Defence and Veterans Affairs"
+   },
+   {
+    "role": "Finance",
+    "name": "Erica Shafudah",
+    "source": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Namibia&action=raw",
+    "note": "Minister of Finance and Social Grants Management"
+   },
+   {
+    "role": "Interior",
+    "name": "Lucia Iipumbu",
+    "source": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Namibia&action=raw",
+    "note": "Minister of Home Affairs, Immigration, Safety and Security"
+   },
+   {
+    "role": "Labour",
+    "name": "Fillemon Wise Immanuel",
+    "source": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Namibia&action=raw",
+    "note": "Minister of Justice and Labour Relations (labour post)"
+   },
+   {
+    "role": "Health",
+    "name": "Esperance Luvindao",
+    "source": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Namibia&action=raw",
+    "note": "Minister of Health and Social Services"
+   },
+   {
+    "role": "Environment",
+    "name": "Indileni Daniel",
+    "source": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Namibia&action=raw",
+    "note": "Minister of Environment, Forestry and Tourism"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2024-11-27",
+    "what": "National Assembly and presidential election (held 27-30 November 2024)",
+    "source": "https://en.wikipedia.org/w/index.php?title=2024_Namibian_general_election&action=raw"
+   },
+   "next": {
+    "date": "2029",
+    "what": "National Assembly and presidential election (five-year term; no date set)",
+    "source": "https://en.wikipedia.org/w/index.php?title=2024_Namibian_general_election&action=raw"
+   }
+  },
+  "notes": "Official sites tried: parliament.na loads (curl 200, WebFetch) but shows only the Speaker (Saara Kuugongelwa-Amadhila) and no seat table or cabinet; opm.gov.na and gov.na did not connect from here (curl timeout/000, WebFetch certificate error); ec.org.na did not connect. Cabinet, PM and seats are from English Wikipedia (fallback). Cabinet list is Wikipedia's version dated 22 March 2025; no start dates given. National Assembly: the script read UDF with 1 seat; the 2024 election infobox gives 2, so elected seats total 96 and the chamber totals 104 (with 8 appointed). This correction is from Wikipedia, not an official page. Parties without a Wikipedia position (IPC, UDF, NUDO, NDP, BCP) stay null. Appointed members are side none. No opposition party is in cabinet; all non-SWAPO parties are opp. The 2029 date is the five-year term, not yet set.",
+  "sources": [
+   "https://en.wikipedia.org/w/index.php?title=Politics_of_Namibia&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Prime_Minister_of_Namibia&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Namibia&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=2024_Namibian_general_election&action=raw",
+   "https://www.parliament.na/"
+  ]
+ }
+]

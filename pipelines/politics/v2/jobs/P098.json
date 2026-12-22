@@ -1,0 +1,137 @@
+{
+ "job": "P098",
+ "countries": [
+  {
+   "country": "Isle of Man",
+   "territory": true,
+   "sovereign": "United Kingdom",
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Isle_of_Man&oldid=1392687345",
+    "chambers": [
+     {
+      "name": "Legislative Council of the Isle of Man",
+      "article": "Legislative Council of the Isle of Man",
+      "type": "upper",
+      "total": 11,
+      "source": "https://en.wikipedia.org/w/index.php?title=Legislative_Council_of_the_Isle_of_Man&oldid=1389584078",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 8,
+        "article": "Independent (politician)",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Ex officio",
+        "short": "Ex officio",
+        "seats": 3,
+        "article": "Ex officio",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     },
+     {
+      "name": "House of Keys",
+      "article": "House of Keys",
+      "type": "lower",
+      "total": 24,
+      "source": "https://en.wikipedia.org/w/index.php?title=House_of_Keys&oldid=1388742070",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 1,
+        "article": "Independent Politician",
+        "wikiBloc": "skip",
+        "wikiHeading": "Speaker (1)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 9,
+        "article": "Independent politician",
+        "wikiBloc": "none",
+        "wikiHeading": "Council of Ministers (9)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 12,
+        "article": "Independent politician",
+        "wikiBloc": "none",
+        "wikiHeading": "Others (14)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Manx Labour Party",
+        "short": "Manx Labour",
+        "seats": 2,
+        "article": "Manx Labour Party",
+        "wikiBloc": "none",
+        "wikiHeading": "Others (14)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Manx_Labour_Party&oldid=1388971823"
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  },
+  {
+   "country": "Tuvalu",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Tuvalu&oldid=1392544770",
+    "chambers": [
+     {
+      "name": "Parliament of Tuvalu",
+      "article": "Parliament of Tuvalu",
+      "type": "unicameral",
+      "total": 16,
+      "source": "https://en.wikipedia.org/w/index.php?title=Parliament_of_Tuvalu&oldid=1388747282",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Teo Ministry",
+        "short": "Government",
+        "seats": 10,
+        "article": "Teo Ministry",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Opposition",
+        "short": "Opposition",
+        "seats": 6,
+        "article": null,
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  }
+ ]
+}

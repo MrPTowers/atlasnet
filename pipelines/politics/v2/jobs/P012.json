@@ -1,0 +1,186 @@
+{
+ "job": "P012",
+ "countries": [
+  {
+   "country": "Antigua and Barbuda",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Antigua_and_Barbuda&oldid=1392617646",
+    "chambers": [
+     {
+      "name": "Senate",
+      "article": "Senate (Antigua and Barbuda)",
+      "type": "upper",
+      "total": 17,
+      "source": "https://en.wikipedia.org/w/index.php?title=Senate_%28Antigua_and_Barbuda%29&oldid=1388747158",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Antigua and Barbuda Labour Party",
+        "short": "Labour",
+        "seats": 11,
+        "article": "Antigua and Barbuda Labour Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government Senators",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Antigua_and_Barbuda_Labour_Party&oldid=1388969015"
+       },
+       {
+        "name": "United Progressive Party",
+        "short": "UPP",
+        "seats": 4,
+        "article": "United Progressive Party",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition Senators",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=United_Progressive_Party&oldid=1389039019"
+       },
+       {
+        "name": "Barbuda People's Movement",
+        "short": "BPM",
+        "seats": 1,
+        "article": "Barbuda People's Movement",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition Senators",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Barbuda_People%27s_Movement&oldid=1389523697"
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 1,
+        "article": "Independent politician",
+        "wikiBloc": "none",
+        "wikiHeading": "Independent Senators",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     },
+     {
+      "name": "House of Representatives",
+      "article": "House of Representatives (Antigua and Barbuda)",
+      "type": "lower",
+      "total": 17,
+      "source": "https://en.wikipedia.org/w/index.php?title=House_of_Representatives_%28Antigua_and_Barbuda%29&oldid=1388746748",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Antigua and Barbuda Labour Party",
+        "short": "Labour",
+        "seats": 15,
+        "article": "Antigua and Barbuda Labour Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "His Majesty's Government (15)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Antigua_and_Barbuda_Labour_Party&oldid=1388969015"
+       },
+       {
+        "name": "United Progressive Party",
+        "short": "UPP",
+        "seats": 1,
+        "article": "United Progressive Party",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (2)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=United_Progressive_Party&oldid=1389039019"
+       },
+       {
+        "name": "Barbuda People's Movement",
+        "short": "BPM",
+        "seats": 1,
+        "article": "Barbuda People's Movement",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (2)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Barbuda_People%27s_Movement&oldid=1389523697"
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  },
+  {
+   "country": "Maldives",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Maldives&oldid=1392620924",
+    "chambers": [
+     {
+      "name": "People's Majlis",
+      "article": "People's Majlis",
+      "type": "unicameral",
+      "total": 93,
+      "source": "https://en.wikipedia.org/w/index.php?title=People%27s_Majlis&oldid=1389228511",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "People's National Congress",
+        "short": "PNC",
+        "seats": 74,
+        "article": "People's National Congress (Maldives)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Majority (74)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_National_Congress_%28Maldives%29&oldid=1392652073"
+       },
+       {
+        "name": "Maldivian Democratic Party",
+        "short": "MDP",
+        "seats": 13,
+        "article": "Maldivian Democratic Party",
+        "wikiBloc": "none",
+        "wikiHeading": "Minority (13)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Maldivian_Democratic_Party&oldid=1388973010"
+       },
+       {
+        "name": "Maldives Development Alliance",
+        "short": "MDA",
+        "seats": 2,
+        "article": "Maldives Development Alliance",
+        "wikiBloc": "none",
+        "wikiHeading": "Others (6)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Jumhooree Party",
+        "short": "JP",
+        "seats": 1,
+        "article": "Jumhooree Party",
+        "wikiBloc": "none",
+        "wikiHeading": "Others (6)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Jumhooree_Party&oldid=1389003507"
+       },
+       {
+        "name": "Maldives National Party",
+        "short": "MNP",
+        "seats": 1,
+        "article": "Maldives National Party",
+        "wikiBloc": "none",
+        "wikiHeading": "Others (6)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Maldives_National_Party&oldid=1389032845"
+       },
+       {
+        "name": "Independent",
+        "short": "IND",
+        "seats": 2,
+        "article": "Independent (politician)",
+        "wikiBloc": "none",
+        "wikiHeading": "Others (6)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  }
+ ]
+}

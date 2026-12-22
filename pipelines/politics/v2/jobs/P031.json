@@ -1,0 +1,129 @@
+{
+ "job": "P031",
+ "countries": [
+  {
+   "country": "British Virgin Islands",
+   "territory": true,
+   "sovereign": "United Kingdom",
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=British_Virgin_Islands&oldid=1389579015",
+    "chambers": [
+     {
+      "name": "House of Assembly of the British Virgin Islands",
+      "article": "House of Assembly of the British Virgin Islands",
+      "type": "unicameral",
+      "total": 15,
+      "source": "https://en.wikipedia.org/w/index.php?title=House_of_Assembly_of_the_British_Virgin_Islands&oldid=1389400053",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Virgin Islands Party",
+        "short": "VIP",
+        "seats": 7,
+        "article": "Virgin Islands Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (7)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Progressive Virgin Islands Movement",
+        "short": "PVIM",
+        "seats": 3,
+        "article": "Progressive Virgin Islands Movement",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (6)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "National Democratic Party",
+        "short": "NDP",
+        "seats": 2,
+        "article": "National Democratic Party (British Virgin Islands)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (6)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Progressives United",
+        "short": "PU",
+        "seats": 1,
+        "article": "Progressives United (political party)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (6)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Ex officio member",
+        "short": "Ex officio",
+        "seats": 2,
+        "article": "Ex officio member",
+        "wikiBloc": "none",
+        "wikiHeading": "Ex officio (2)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  },
+  {
+   "country": "New Caledonia",
+   "territory": true,
+   "sovereign": "France",
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=New_Caledonia&oldid=1392032589",
+    "chambers": [
+     {
+      "name": "Congress of New Caledonia",
+      "article": "Congress of New Caledonia",
+      "type": "unicameral",
+      "total": 54,
+      "source": "https://en.wikipedia.org/w/index.php?title=Congress_of_New_Caledonia&oldid=1388747628",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Les Loyalistes",
+        "short": "Les Loyalistes",
+        "seats": 18,
+        "article": "Les Loyalistes",
+        "wikiBloc": "gov",
+        "wikiHeading": "Majority (28)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=The_Loyalists_%28New_Caledonia%29&oldid=1391130325"
+       },
+       {
+        "name": "The Rally",
+        "short": "LR",
+        "seats": 6,
+        "article": "The Rally (New Caledonia)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Majority (28)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=The_Rally_%28New_Caledonia%29&oldid=1388982708"
+       },
+       {
+        "name": "Non-Attached",
+        "short": "Non-Attached",
+        "seats": 4,
+        "article": "Non-Attached Members (France)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Majority (28)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": [
+       "groups add to 28, infobox seats 54"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

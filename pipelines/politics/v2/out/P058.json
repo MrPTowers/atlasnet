@@ -1,0 +1,293 @@
+[
+ {
+  "country": "Djibouti",
+  "system": {
+   "value": "Unitary presidential republic",
+   "source": "https://en.wikipedia.org/wiki/Djibouti"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Ismaïl Omar Guelleh",
+    "source": "https://www.presidence.dj/page/biographie-du-president"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Abdoulkader Kamil Mohamed",
+    "source": "https://www.presidence.dj/composition"
+   }
+  },
+  "ruling": {
+   "value": "Union for the Presidential Majority (UPM)",
+   "source": "https://www.presidence.dj/composition"
+  },
+  "chambers": [
+   {
+    "name": "National Assembly",
+    "type": "unicameral",
+    "total": 65,
+    "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Djibouti%29&oldid=1388745758",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Union for the Presidential Majority",
+      "short": "UPM",
+      "seats": 58,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Union_for_the_Presidential_Majority&oldid=1389015882",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Union_for_the_Presidential_Majority_(Djibouti)"
+     },
+     {
+      "name": "Djibouti Union for Democracy and Justice",
+      "short": "UDJ",
+      "seats": 7,
+      "position": "big-tent",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Djibouti_Union_for_Democracy_and_Justice&oldid=1388986166",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/2023_Djiboutian_parliamentary_election"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Abdoulkader Houssein Omar",
+    "source": "https://www.presidence.dj/composition",
+    "note": "Minister of Foreign Affairs and International Cooperation; also government spokesperson"
+   },
+   {
+    "role": "Defence",
+    "name": "Hassan Omar Mohamed Bourhan",
+    "source": "https://www.presidence.dj/composition",
+    "note": "Minister of Defence"
+   },
+   {
+    "role": "Finance",
+    "name": "Ilyas Moussa Dawaleh",
+    "source": "https://www.presidence.dj/composition",
+    "note": "Minister of Economy and Finance, in charge of Industry"
+   },
+   {
+    "role": "Interior",
+    "name": "Omar Abdi Said",
+    "source": "https://www.presidence.dj/composition",
+    "note": "Minister of the Interior"
+   },
+   {
+    "role": "Labour",
+    "name": "Yonis Ali Guedi",
+    "source": "https://www.presidence.dj/composition",
+    "note": "Minister of Labour, in charge of Formalisation and Social Protection"
+   },
+   {
+    "role": "Health",
+    "name": "Mouna Osman Aden",
+    "source": "https://www.presidence.dj/composition",
+    "note": "Minister of Health"
+   },
+   {
+    "role": "Environment",
+    "name": "Mohamed Ahmed Awaleh",
+    "source": "https://www.presidence.dj/composition",
+    "note": "Minister of Environment and Sustainable Development"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2026-04-10",
+    "what": "Presidential election",
+    "source": "https://en.wikipedia.org/wiki/2026_Djiboutian_presidential_election"
+   },
+   "next": {
+    "date": "2028-02",
+    "what": "Legislative election (legal deadline: by February 2028; no date set)",
+    "source": "https://en.wikipedia.org/wiki/2028_Djiboutian_parliamentary_election"
+   }
+  },
+  "notes": "Head of state and government posts: presidence.dj biography (Guelleh) and composition page (PM and ministers; the page shows no date, read 2026-12-21). Presidential result confirmed by the Constitutional Council on 21 April 2026 (France24 https://www.france24.com/en/live-news/20260421-djibouti-president-re-election-confirmed-with-97-of-vote). Official parliament page (assemblee-nationale) gives no current composition: seats are the Wikipedia infobox from the script (sourceType wikipedia), last legislative election 24 February 2023. Sides: UPM holds the cabinet and the presidency (gov); UDJ is listed as Opposition in the 2023 election article (opp). Official URLs tried: presidence.dj (WebFetch not used; curl loads), assemblee.dj (no response to curl), interieur.gouv.dj not read. Environment post confirmed on presidence.dj composition page.",
+  "sources": [
+   "https://www.presidence.dj/page/biographie-du-president",
+   "https://www.presidence.dj/composition",
+   "https://www.presidence.dj/page/assemblee-nationale",
+   "https://en.wikipedia.org/wiki/Djibouti",
+   "https://en.wikipedia.org/wiki/2026_Djiboutian_presidential_election",
+   "https://en.wikipedia.org/wiki/2023_Djiboutian_parliamentary_election",
+   "https://en.wikipedia.org/wiki/2028_Djiboutian_parliamentary_election",
+   "https://en.wikipedia.org/wiki/Union_for_the_Presidential_Majority_(Djibouti)",
+   "https://en.wikipedia.org/wiki/Djibouti_Union_for_Democracy_and_Justice",
+   "https://www.france24.com/en/live-news/20260421-djibouti-president-re-election-confirmed-with-97-of-vote",
+   "https://en.wikipedia.org/w/index.php?title=Djibouti&oldid=1386521185",
+   "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Djibouti%29&oldid=1388745758"
+  ]
+ },
+ {
+  "country": "Saint Lucia",
+  "system": {
+   "value": "Parliamentary constitutional monarchy",
+   "source": "https://en.wikipedia.org/wiki/Parliament_of_Saint_Lucia"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "King (represented by Acting Governor-General)",
+    "name": "Charles III; Felix Finisterre (acting Governor-General since 1 Aug 2026)",
+    "source": "https://www.caribbeannationalweekly.com/posts/saint-lucia-appoints-felix-finisterre-as-acting-governor-general-following-sir-errol-charles-departure"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Philip J. Pierre",
+    "source": "https://www.caribbeannationalweekly.com/posts/st-lucia-pm-philip-j-pierre-names-new-cabinet"
+   }
+  },
+  "ruling": {
+   "value": "Saint Lucia Labour Party (SLP)",
+   "source": "https://www.caribbeannationalweekly.com/posts/st-lucia-pm-philip-j-pierre-names-new-cabinet"
+  },
+  "chambers": [
+   {
+    "name": "Senate of Saint Lucia",
+    "type": "upper",
+    "total": 11,
+    "source": "https://en.wikipedia.org/w/index.php?title=Senate_of_Saint_Lucia&oldid=1388747529",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Saint Lucia Labour Party",
+      "short": "SLP",
+      "seats": 6,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Saint_Lucia_Labour_Party&oldid=1388980018",
+      "side": "gov",
+      "sideSource": "https://www.caribbeannationalweekly.com/posts/st-lucia-pm-philip-j-pierre-names-new-cabinet"
+     },
+     {
+      "name": "United Workers Party",
+      "short": "UWP",
+      "seats": 3,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=United_Workers_Party_%28Saint_Lucia%29&oldid=1388980026",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_Saint_Lucia"
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_Saint_Lucia"
+     }
+    ],
+    "asOf": "2026-12-21"
+   },
+   {
+    "name": "House of Assembly of Saint Lucia",
+    "type": "lower",
+    "total": 17,
+    "source": "https://en.wikipedia.org/w/index.php?title=House_of_Assembly_of_Saint_Lucia&oldid=1388747108",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Saint Lucia Labour Party",
+      "short": "SLP",
+      "seats": 14,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Saint_Lucia_Labour_Party&oldid=1388980018",
+      "side": "gov",
+      "sideSource": "https://www.caribbeannationalweekly.com/posts/st-lucia-pm-philip-j-pierre-names-new-cabinet"
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=House_of_Assembly_of_Saint_Lucia&oldid=1388747108"
+     },
+     {
+      "name": "United Workers Party",
+      "short": "UWP",
+      "seats": 1,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=United_Workers_Party_%28Saint_Lucia%29&oldid=1388980026",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=House_of_Assembly_of_Saint_Lucia&oldid=1388747108"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Alva Baptiste",
+    "source": "https://www.caribbeannationalweekly.com/posts/st-lucia-pm-philip-j-pierre-names-new-cabinet",
+    "note": "Minister for External Affairs, International Trade, Civil Aviation and Diaspora Affairs"
+   },
+   {
+    "role": "Defence",
+    "name": "Philip J. Pierre",
+    "source": "https://www.caribbeannationalweekly.com/posts/st-lucia-pm-philip-j-pierre-names-new-cabinet",
+    "note": "Prime Minister holds National Security; no separate defence minister"
+   },
+   {
+    "role": "Finance",
+    "name": "Philip J. Pierre",
+    "source": "https://www.caribbeannationalweekly.com/posts/st-lucia-pm-philip-j-pierre-names-new-cabinet",
+    "note": "Prime Minister holds the Finance portfolio"
+   },
+   {
+    "role": "Interior",
+    "name": "Jeremiah Norbert",
+    "source": "https://www.caribbeannationalweekly.com/posts/st-lucia-pm-philip-j-pierre-names-new-cabinet",
+    "note": "Minister for Home Affairs, Crime Prevention and Persons with Disabilities"
+   },
+   {
+    "role": "Labour",
+    "name": "Emma Hippolyte",
+    "source": "https://www.caribbeannationalweekly.com/posts/st-lucia-pm-philip-j-pierre-names-new-cabinet",
+    "note": "Labour and Gender Affairs with Equity, Social Justice and Consumer Welfare"
+   },
+   {
+    "role": "Health",
+    "name": "Moses Jn Baptiste",
+    "source": "https://www.caribbeannationalweekly.com/posts/st-lucia-pm-philip-j-pierre-names-new-cabinet",
+    "note": "Minister for Health and Wellness"
+   },
+   {
+    "role": "Environment",
+    "name": null,
+    "source": null,
+    "note": "No environment portfolio found in the December 2025 cabinet announcement read"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-12-01",
+    "what": "Legislative election (House of Assembly)",
+    "source": "https://en.wikipedia.org/wiki/2025_Saint_Lucian_general_election"
+   },
+   "next": {
+    "date": "2030",
+    "what": "Legislative election (five-year House term; no date set)",
+    "source": "https://en.wikipedia.org/w/index.php?title=House_of_Assembly_of_Saint_Lucia&oldid=1388747108"
+   }
+  },
+  "notes": "Official pages tried: govt.lc (redirects to a JavaScript page, curl and no content read), parliament.govt.lc (Senate page returns a server error). Cabinet and PM from the Caribbean National Weekly report of the 12 Dec 2025 cabinet ceremony (news, not official; govt.lc cabinet page not readable). Environment post not found: null. Governor-General: Felix Finisterre acting from 1 Aug 2026 (news; Sir Errol Charles left office 31 July 2026). Senate: the script read no parties. The 11 seats are split 6 government, 3 opposition, 2 independents under the Constitution (Senate article, which lists the 2021 names); the December 2025 Senate appointments (gazette 15 Dec 2025, image PDF, not readable; the Caribbean National Weekly also reports a new Senate president and appointments) mean the individual names and possibly the split are out of date. Treat the Senate figures as provisional; sourceType wikipedia. House of Assembly: 2025 result (SLP 14, UWP 1, Independents 2) from the 2025 election article; the 2 independents are marked gov following the House article's 'HM Government' heading, with no official confirmation, and position null (no infobox position). Caretaker: none; the parliament was dissolved 10 Nov 2025 and the election held 1 Dec 2025.",
+  "sources": [
+   "https://www.caribbeannationalweekly.com/posts/st-lucia-pm-philip-j-pierre-names-new-cabinet",
+   "https://www.caribbeannationalweekly.com/posts/saint-lucia-appoints-felix-finisterre-as-acting-governor-general-following-sir-errol-charles-departure",
+   "https://en.wikipedia.org/wiki/Parliament_of_Saint_Lucia",
+   "https://en.wikipedia.org/wiki/2025_Saint_Lucian_general_election",
+   "https://en.wikipedia.org/wiki/Senate_of_Saint_Lucia",
+   "https://en.wikipedia.org/w/index.php?title=House_of_Assembly_of_Saint_Lucia&oldid=1388747108",
+   "https://parliament.govt.lc/senate",
+   "https://npc.govt.lc/files/documents/gazettesx/2025/12/Extraordinary%20Gazette%20Monday%20December%2015th,%202025.pdf",
+   "https://en.wikipedia.org/w/index.php?title=Saint_Lucia&oldid=1392614909"
+  ]
+ }
+]

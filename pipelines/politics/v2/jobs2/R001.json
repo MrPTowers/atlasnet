@@ -1,0 +1,315 @@
+{
+ "job": "R001",
+ "countries": [
+  {
+   "country": "Aruba",
+   "current": {
+    "country": "Aruba",
+    "system": {
+     "value": "Parliamentary constitutional state, constituent country of the Kingdom of the Netherlands (Governor as King's representative)",
+     "source": "https://en.wikipedia.org/w/index.php?title=Politics_of_Aruba&action=raw"
+    },
+    "leaders": {
+     "headOfState": {
+      "title": "Governor (King's representative)",
+      "name": "Alfonso Boekhoudt",
+      "source": "https://www.gobierno.aw/en/governors-christmas-address-2026"
+     },
+     "headOfGovernment": {
+      "title": "Prime Minister",
+      "name": "Mike Eman",
+      "source": "https://english.24ora.com/arthur-dowers-set-to-succeed-mike-eman-as-prime-minister/"
+     }
+    },
+    "ruling": {
+     "value": "AVP-FUTURO coalition (Eman cabinet, sworn in 28 March 2025)",
+     "source": "https://www.gobierno.aw/en/formateurs-present-coalition-agreement-to-governor"
+    },
+    "chambers": [
+     {
+      "name": "Parliament of Aruba",
+      "type": "unicameral",
+      "total": 21,
+      "sourceType": "wikipedia",
+      "source": "https://en.wikipedia.org/w/index.php?title=Parliament_of_Aruba&oldid=1388747151",
+      "asOf": "2026-12-21",
+      "parties": [
+       {
+        "name": "Aruban People's Party",
+        "short": "AVP",
+        "seats": 9,
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Aruban_People%27s_Party&oldid=1388978950",
+        "side": "gov",
+        "sideSource": "https://www.gobierno.aw/en/formateurs-present-coalition-agreement-to-governor"
+       },
+       {
+        "name": "FUTURO",
+        "short": "FUTURO",
+        "seats": 3,
+        "position": null,
+        "positionSource": null,
+        "side": "gov",
+        "sideSource": "https://www.gobierno.aw/en/formateurs-present-coalition-agreement-to-governor"
+       },
+       {
+        "name": "People's Electoral Movement",
+        "short": "MEP",
+        "seats": 8,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_Electoral_Movement_%28Aruba%29&oldid=1388978959",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=Parliament_of_Aruba&action=raw"
+       },
+       {
+        "name": "Aruban Patriotic Party",
+        "short": "PPA",
+        "seats": 1,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Aruban_Patriotic_Party&oldid=1389565816",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=Parliament_of_Aruba&action=raw"
+       }
+      ]
+     }
+    ],
+    "cabinet": [
+     {
+      "role": "Foreign affairs",
+      "name": null,
+      "source": null,
+      "note": "Foreign affairs is a Kingdom responsibility, not an Aruban ministry"
+     },
+     {
+      "role": "Defence",
+      "name": null,
+      "source": null,
+      "note": "Defence is a Kingdom responsibility, not an Aruban ministry"
+     },
+     {
+      "role": "Finance",
+      "name": "Geoffrey Wever",
+      "source": "https://www.gobierno.aw/en/formateurs-present-coalition-agreement-to-governor",
+      "note": "Minister of Finance, Economic Affairs and Primary Sector (FUTURO)"
+     },
+     {
+      "role": "Interior",
+      "name": "Mike Eman",
+      "source": "https://www.gobierno.aw/en/formateurs-present-coalition-agreement-to-governor",
+      "note": "Prime Minister; Minister of General Affairs, Culture, Environment and Nature (closest to Interior; no separate interior ministry). Handover to Arthur Dowers planned 1 Jan 2027"
+     },
+     {
+      "role": "Labour",
+      "name": "Gervais Herde",
+      "source": "https://www.gobierno.aw/en/swearing-in-of-minister-herde",
+      "note": "Titled Minister of Labor, Energy and Integration in the official swearing-in notice (9 July 2025). The March 2025 nominee list gives labour to Wendrick Cicilia (Tourism, Transport and Labour); unresolved"
+     },
+     {
+      "role": "Health",
+      "name": "Melvin Wyatt-Ras",
+      "source": "https://www.gobierno.aw/en/formateurs-present-coalition-agreement-to-governor",
+      "note": "Minister of Health, Social Affairs and Elderly Care and Addiction Care (named Mervin in 24ora)"
+     },
+     {
+      "role": "Environment",
+      "name": "Mike Eman",
+      "source": "https://www.gobierno.aw/en/formateurs-present-coalition-agreement-to-governor",
+      "note": "Minister of General Affairs, Culture, Environment and Nature (Eman); handover to Arthur Dowers planned 1 Jan 2027"
+     }
+    ],
+    "elections": {
+     "last": {
+      "date": "2024-12-06",
+      "what": "General election (Parliament of Aruba)",
+      "source": "https://en.wikipedia.org/w/index.php?title=Parliament_of_Aruba&action=raw"
+     },
+     "next": {
+      "date": "2028-12",
+      "what": "General election: four-year term from 6 Dec 2024; no date set (month is an estimate of the legal deadline)",
+      "source": "https://en.wikipedia.org/w/index.php?title=Parliament_of_Aruba&action=raw"
+     }
+    },
+    "notes": "Head of government: the Governor is the de jure head; the Prime Minister leads the cabinet. Seats: script composition (AVP 9, MEP 8, FUTURO 3, PPA 1) is the 6 Dec 2024 result per the Wikipedia Parliament article; kept. Sides: AVP and FUTURO formed the government (formateurs' coalition agreement, gobierno.aw 26-03-2025); MEP and PPA are opposition (Wikipedia). Handover: 24ora (17 Dec 2026) reports Eman resigns and Arthur Dowers becomes PM on 1 Jan 2027; not on an official page, so Eman is kept as PM today. Cabinet: official sites tried: gobierno.aw (home, /en/government lists ministries without names, ministry pages list agencies only), parlamento.aw (no member list in the pages loaded by curl or WebFetch). Names from the official formateurs notice and swearing-in notice on gobierno.aw; Dowers and Wever cross-checked with 24ora. Labour and Environment unresolved as noted. Foreign affairs and Defence: Kingdom affairs, null. Governor Boekhoudt from gobierno.aw Christmas address notice. FUTURO position null: its Wikipedia infobox has no political position, so it stays null.",
+    "sources": [
+     "https://www.gobierno.aw/en/governors-christmas-address-2026",
+     "https://www.gobierno.aw/en/formateurs-present-coalition-agreement-to-governor",
+     "https://www.gobierno.aw/en/swearing-in-of-minister-herde",
+     "https://www.gobierno.aw/en/government",
+     "https://www.gobierno.aw/en",
+     "https://www.parlamento.aw/",
+     "https://english.24ora.com/new-government-team-ready-for-the-challenge-after-swearing-in-ceremony/",
+     "https://english.24ora.com/arthur-dowers-set-to-succeed-mike-eman-as-prime-minister/",
+     "https://arubanews.ca/rene-baba-herde-sworn-in-as-minister/",
+     "https://en.wikipedia.org/w/index.php?title=Politics_of_Aruba&action=raw",
+     "https://en.wikipedia.org/w/index.php?title=Parliament_of_Aruba&action=raw",
+     "https://en.wikipedia.org/w/index.php?title=Mike_Eman&action=raw",
+     "https://en.wikipedia.org/w/index.php?title=Prime_Minister_of_Aruba&action=raw"
+    ]
+   },
+   "issues": [
+    "Aruba (P015): Labour minister conflict (Herde Jul 2025 notice vs Cicilia Mar 2025 list)."
+   ]
+  },
+  {
+   "country": "Barbados",
+   "current": {
+    "country": "Barbados",
+    "system": {
+     "value": "Parliamentary republic",
+     "source": "https://en.wikipedia.org/wiki/Cabinet_of_Barbados"
+    },
+    "leaders": {
+     "headOfState": {
+      "title": "President",
+      "name": "Jeffrey Bostic",
+      "source": "https://en.wikipedia.org/wiki/2026_Barbadian_general_election"
+     },
+     "headOfGovernment": {
+      "title": "Prime Minister",
+      "name": "Mia Mottley",
+      "source": "https://en.wikipedia.org/wiki/2026_Barbadian_general_election"
+     }
+    },
+    "ruling": {
+     "value": "Barbados Labour Party (all 30 House of Assembly seats)",
+     "source": "https://en.wikipedia.org/wiki/2026_Barbadian_general_election"
+    },
+    "chambers": [
+     {
+      "name": "Senate of Barbados",
+      "type": "upper",
+      "total": 21,
+      "source": "https://en.wikipedia.org/w/index.php?title=Senate_of_Barbados&oldid=1388745720",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Barbados Labour Party",
+        "short": "BLP",
+        "seats": 12,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Barbados_Labour_Party&oldid=1389591700",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Barbados"
+       },
+       {
+        "name": "Independents",
+        "short": "Independents",
+        "seats": 7,
+        "position": null,
+        "positionSource": null,
+        "side": "none",
+        "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Barbados"
+       },
+       {
+        "name": "Democratic Labour Party",
+        "short": "DLP",
+        "seats": 1,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Labour_Party_%28Barbados%29&oldid=1389596374",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/2026_Barbadian_general_election"
+       },
+       {
+        "name": "Friends of Democracy",
+        "short": "FOD",
+        "seats": 1,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Friends_of_Democracy&oldid=1389598383",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/2026_Barbadian_general_election"
+       }
+      ],
+      "asOf": "2026-12-21"
+     },
+     {
+      "name": "House of Assembly of Barbados",
+      "type": "lower",
+      "total": 30,
+      "source": "https://en.wikipedia.org/w/index.php?title=House_of_Assembly_of_Barbados&oldid=1388746598",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Barbados Labour Party",
+        "short": "BLP",
+        "seats": 30,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Barbados_Labour_Party&oldid=1389591700",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Barbados"
+       }
+      ],
+      "asOf": "2026-12-21"
+     }
+    ],
+    "cabinet": [
+     {
+      "role": "Foreign affairs",
+      "name": "Christopher Sinckler",
+      "source": "https://en.wikipedia.org/wiki/Cabinet_of_Barbados",
+      "note": "Senior Minister, Foreign Affairs and Foreign Trade (senator)"
+     },
+     {
+      "role": "Defence",
+      "name": "Mia Mottley",
+      "source": "https://en.wikipedia.org/wiki/Cabinet_of_Barbados",
+      "note": "Minister of National Security, held by the Prime Minister; no separate defence ministry in the list"
+     },
+     {
+      "role": "Finance",
+      "name": "Ryan Straughn",
+      "source": "https://en.wikipedia.org/wiki/Cabinet_of_Barbados",
+      "note": "Minister of Finance"
+     },
+     {
+      "role": "Interior",
+      "name": "Gregory Nicholls",
+      "source": "https://en.wikipedia.org/wiki/Cabinet_of_Barbados",
+      "note": "Minister of Home Affairs and Information"
+     },
+     {
+      "role": "Labour",
+      "name": "Colin Jordan",
+      "source": "https://en.wikipedia.org/wiki/Cabinet_of_Barbados",
+      "note": "Minister of Labour, Social Security and Third Sector"
+     },
+     {
+      "role": "Health",
+      "name": "Lisa Cummins",
+      "source": "https://en.wikipedia.org/wiki/Cabinet_of_Barbados",
+      "note": "Minister of Health and Wellness (senator)"
+     },
+     {
+      "role": "Environment",
+      "name": "Santia Bradshaw",
+      "source": "https://en.wikipedia.org/wiki/Cabinet_of_Barbados",
+      "note": "Minister of Environment, National Beautification and Fisheries; also Deputy Prime Minister"
+     }
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-02-11",
+      "what": "House of Assembly (general) election; Wikipedia infobox date, the article text says 12 February",
+      "source": "https://en.wikipedia.org/wiki/2026_Barbadian_general_election"
+     },
+     "next": {
+      "date": "2031-02",
+      "what": "General election (legal deadline: Parliament stands dissolved five years after its first sitting, about 20 Feb 2026 + 5 years; no date set)",
+      "source": "https://en.wikipedia.org/wiki/2026_Barbadian_general_election"
+     }
+    },
+    "notes": "Official pages: gov.bb loads (curl) but its Cabinet and Prime Minister pages carry no names in the fetched HTML; parliament.gov.bb did not connect (curl 000); barbadosparliament.com not reached. Names, seats and cabinet therefore from the Wikipedia articles Cabinet of Barbados (cabinet sworn 16 Feb 2026) and the 2026 election article, both marked Wikipedia. Senate: the script's composition (BLP 12, DLP 1, FOD 1, Independents 7 = 21) kept; it matches the opposition senators sworn 20 Feb 2026 (Ryan Walters DLP, Karina Goodridge FOD) and seven president-appointed independents. Independent senators are set to side none (no known alignment). Cabinet of 22 MPs and 5 government senators per Wikipedia; Attorney General Wilfred Abrahams is not one of the seven posts. Next election: the constitution (s.61) sets the five-year term; no date has been set. Head of state Jeffrey Bostic is President (republic since 30 Nov 2021).",
+    "sources": [
+     "https://en.wikipedia.org/w/index.php?title=Barbados&oldid=1392242177",
+     "https://en.wikipedia.org/w/index.php?title=House_of_Assembly_of_Barbados&oldid=1388746598",
+     "https://en.wikipedia.org/w/index.php?title=Senate_of_Barbados&oldid=1388745720",
+     "https://en.wikipedia.org/wiki/2026_Barbadian_general_election",
+     "https://en.wikipedia.org/wiki/Cabinet_of_Barbados",
+     "https://www.gov.bb/"
+    ]
+   },
+   "issues": [
+    "Barbados (P022): election date 11 vs 12 Feb 2026."
+   ]
+  }
+ ]
+}

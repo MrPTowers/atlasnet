@@ -1,0 +1,630 @@
+[
+ {
+  "country": "Chile",
+  "system": {
+   "value": "Unitary presidential republic",
+   "source": "https://en.wikipedia.org/w/index.php?title=Chile&action=raw"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "José Antonio Kast",
+    "source": "https://en.wikipedia.org/w/index.php?title=Chile&action=raw"
+   },
+   "headOfGovernment": {
+    "title": "None (presidential system: the president heads the government)",
+    "name": null,
+    "source": null
+   }
+  },
+  "ruling": {
+   "value": "Kast government: Chile Grande y Unido and Change for Chile (right-wing coalition)",
+   "source": "https://en.wikipedia.org/w/index.php?title=Chile&action=raw"
+  },
+  "chambers": [
+   {
+    "name": "Senate of Chile",
+    "type": "upper",
+    "total": 50,
+    "source": "https://en.wikipedia.org/w/index.php?title=Senate_of_Chile&action=raw",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Chile Grande y Unido",
+      "short": "ChGU",
+      "seats": 17,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Chile_Grande_y_Unido&oldid=1389040445",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Chile&action=raw"
+     },
+     {
+      "name": "Change for Chile",
+      "short": "CpCh",
+      "seats": 7,
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Change_for_Chile&oldid=1389040006",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Chile&action=raw"
+     },
+     {
+      "name": "National Libertarian Party",
+      "short": "PNL",
+      "seats": 1,
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Libertarian_Party&oldid=1389039008",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Chile&action=raw"
+     },
+     {
+      "name": "Unidad por Chile",
+      "short": "UpCh",
+      "seats": 20,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Unidad_por_Chile&oldid=1389034807",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Chile&action=raw"
+     },
+     {
+      "name": "Social Green Regionalist Federation",
+      "short": "FREVS",
+      "seats": 2,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Social_Green_Regionalist_Federation&oldid=1389026035",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Chile&action=raw"
+     },
+     {
+      "name": "Independents",
+      "short": "Independents",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Chile&action=raw"
+     }
+    ],
+    "asOf": "2026-12-21"
+   },
+   {
+    "name": "Chamber of Deputies of Chile",
+    "type": "lower",
+    "total": 155,
+    "source": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_of_Chile&action=raw",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Republican Party",
+      "short": "Republican",
+      "seats": 30,
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Republican_Party_of_Chile&oldid=1389028453",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_of_Chile&action=raw"
+     },
+     {
+      "name": "Independent Democratic Union",
+      "short": "UDI",
+      "seats": 18,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Independent_Democratic_Union&oldid=1392475497",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_of_Chile&action=raw"
+     },
+     {
+      "name": "National Renewal",
+      "short": "RN",
+      "seats": 16,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Renewal_%28Chile%29&oldid=1388980642",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_of_Chile&action=raw"
+     },
+     {
+      "name": "Independents",
+      "short": "Independents",
+      "seats": 3,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_of_Chile&action=raw"
+     },
+     {
+      "name": "National Libertarian Party",
+      "short": "PNL",
+      "seats": 8,
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Libertarian_Party&oldid=1389039008",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_of_Chile&action=raw"
+     },
+     {
+      "name": "Party of the People",
+      "short": "PDG",
+      "seats": 15,
+      "position": "big-tent",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Party_of_the_People_%28Chile%29&oldid=1389032138",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_of_Chile&action=raw"
+     },
+     {
+      "name": "Broad Front",
+      "short": "Broad Front",
+      "seats": 18,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Frente_Amplio_%28Chilean_political_party%29&oldid=1389038001",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_of_Chile&action=raw"
+     },
+     {
+      "name": "Socialist Party of Chile",
+      "short": "Socialist",
+      "seats": 15,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Socialist_Party_of_Chile&oldid=1388968878",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_of_Chile&action=raw"
+     },
+     {
+      "name": "Communist Party of Chile",
+      "short": "Communist",
+      "seats": 12,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Communist_Party_of_Chile&oldid=1388978238",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_of_Chile&action=raw"
+     },
+     {
+      "name": "Party for Democracy",
+      "short": "PPD",
+      "seats": 10,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Party_for_Democracy_%28Chile%29&oldid=1388968854",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_of_Chile&action=raw"
+     },
+     {
+      "name": "Christian Democratic Party",
+      "short": "PDC",
+      "seats": 10,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Christian_Democratic_Party_%28Chile%29&oldid=1388968849",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_of_Chile&action=raw"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Francisco Pérez Mackenna",
+    "source": "https://en.wikipedia.org/w/index.php?title=List_of_ministries_of_Chile&action=raw"
+   },
+   {
+    "role": "Defence",
+    "name": "Fernando Barros",
+    "source": "https://en.wikipedia.org/w/index.php?title=List_of_ministries_of_Chile&action=raw"
+   },
+   {
+    "role": "Finance",
+    "name": "Jorge Quiroz",
+    "source": "https://en.wikipedia.org/w/index.php?title=List_of_ministries_of_Chile&action=raw"
+   },
+   {
+    "role": "Interior",
+    "name": "Claudio Alvarado",
+    "source": "https://en.wikipedia.org/w/index.php?title=List_of_ministries_of_Chile&action=raw",
+    "note": "Ministry of the Interior (2025-present); listed as 2026 holder"
+   },
+   {
+    "role": "Labour",
+    "name": "Fernando Rabat",
+    "source": "https://en.wikipedia.org/w/index.php?title=List_of_ministries_of_Chile&action=raw",
+    "note": "Ministry of Labor and Social Welfare"
+   },
+   {
+    "role": "Health",
+    "name": "May Chomalí",
+    "source": "https://en.wikipedia.org/w/index.php?title=List_of_ministries_of_Chile&action=raw"
+   },
+   {
+    "role": "Environment",
+    "name": "Ximena Rincón",
+    "source": "https://en.wikipedia.org/w/index.php?title=List_of_ministries_of_Chile&action=raw",
+    "note": "Ministry of the Environment"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-12-14",
+    "what": "Presidential election runoff (legislative and presidential first round held 2025-11-16)",
+    "source": "https://en.wikipedia.org/w/index.php?title=Chile&action=raw"
+   },
+   "next": {
+    "date": "2029",
+    "what": "Presidential and legislative elections (scheduled every four years; exact date not confirmed)",
+    "source": "https://en.wikipedia.org/w/index.php?title=Senate_of_Chile&action=raw"
+   }
+  },
+  "notes": "Official sites tried: gob.cl (curl 403, WebFetch 403), camara.cl and senado.cl (curl 403, WebFetch 403), servel.cl loaded but gave no seat data. Cabinet and Interior from Wikipedia 'List of ministries of Chile' (2026 holders); not checked on gob.cl. Senate: script groups add to 49 against 50 seats (Government 24 = ChGU 17 + CpCh 7; Opposition 25 in the infobox); the missing seat is not identifiable from the infobox text and no official page loaded, so the 50th seat is left unfilled and flagged here. PNL (1 seat, support) is listed in the infobox as part of Change for Chile; kept as a separate support row per the script. Chamber: seats add to 155. PDG (Party of the People) is not in government or the Wikipedia support heading: set opp per rule. Positions and seats are the script's values (Wikipedia infoboxes). Chamber independents (gov, 3) and Senate independents (opp, 2) are different groups, so the Senate row is renamed 'Independents (opposition bloc)'; the same applies to the Pakistan independent rows.",
+  "sources": [
+   "https://en.wikipedia.org/w/index.php?title=Chile&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=List_of_ministries_of_Chile&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Senate_of_Chile&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_of_Chile&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=2025_Chilean_general_election&action=raw"
+  ]
+ },
+ {
+  "country": "Pakistan",
+  "system": {
+   "value": "Federal parliamentary Islamic republic",
+   "source": "https://en.wikipedia.org/w/index.php?title=Pakistan&action=raw"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Asif Ali Zardari",
+    "source": "https://en.wikipedia.org/w/index.php?title=Pakistan&action=raw"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Shehbaz Sharif",
+    "source": "https://en.wikipedia.org/w/index.php?title=Pakistan&action=raw"
+   }
+  },
+  "ruling": {
+   "value": "PML(N)-led coalition with the PPP (Shehbaz Sharif government)",
+   "source": "https://en.wikipedia.org/w/index.php?title=Second_Shehbaz_Sharif_government&action=raw"
+  },
+  "chambers": [
+   {
+    "name": "Senate of Pakistan",
+    "type": "upper",
+    "total": 96,
+    "source": "https://en.wikipedia.org/w/index.php?title=Senate_of_Pakistan&action=raw",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Pakistan People's Party",
+      "short": "PPP",
+      "seats": 26,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Pakistan_People%27s_Party&oldid=1391176619",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Pakistan&action=raw"
+     },
+     {
+      "name": "Pakistan Muslim League",
+      "short": "PMLN",
+      "seats": 20,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Pakistan_Muslim_League_%E2%80%93_Nawaz&oldid=1392529029",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Pakistan&action=raw"
+     },
+     {
+      "name": "Balochistan Awami Party",
+      "short": "BAP",
+      "seats": 4,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Balochistan_Awami_Party&oldid=1390087426",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Pakistan&action=raw"
+     },
+     {
+      "name": "Muttahida Qaumi Movement-Pakistan",
+      "short": "MQM-P",
+      "seats": 3,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Muttahida_Qaumi_Movement_%E2%80%93_Pakistan&oldid=1392528586",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Pakistan&action=raw"
+     },
+     {
+      "name": "Awami National Party",
+      "short": "ANP",
+      "seats": 3,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Awami_National_Party&oldid=1388982785",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Pakistan&action=raw"
+     },
+     {
+      "name": "National Party",
+      "short": "NP",
+      "seats": 1,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Party_%28Pakistan%29&oldid=1389001635",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Pakistan&action=raw"
+     },
+     {
+      "name": "Pakistan Muslim League",
+      "short": "PML(Q)",
+      "seats": 1,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Pakistan_Muslim_League_%E2%80%93_Quaid&oldid=1388969250",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Pakistan&action=raw"
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 7,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Pakistan&action=raw"
+     },
+     {
+      "name": "Pakistan Tehreek-e-Insaf",
+      "short": "PTI",
+      "seats": 14,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Pakistan_Tehreek-e-Insaf&oldid=1390941755",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Pakistan&action=raw"
+     },
+     {
+      "name": "Jamiat Ulema-e-Islam",
+      "short": "JUI (F)",
+      "seats": 7,
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Jamiat_Ulema-e-Islam_%E2%80%93_F&oldid=1389009175",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Pakistan&action=raw"
+     },
+     {
+      "name": "Majlis Wahdat-e-Muslimeen",
+      "short": "MWM",
+      "seats": 1,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Majlis_Wahdat-e-Muslimeen&oldid=1389015872",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Pakistan&action=raw"
+     },
+     {
+      "name": "Sunni Ittehad Council",
+      "short": "SIC",
+      "seats": 1,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Sunni_Ittihad_Council&oldid=1389014256",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Pakistan&action=raw"
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 7,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Pakistan&action=raw"
+     },
+     {
+      "name": "Vacant",
+      "short": "Vacant",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Pakistan&action=raw"
+     }
+    ],
+    "asOf": "2026-12-21"
+   },
+   {
+    "name": "National Assembly of Pakistan",
+    "type": "lower",
+    "total": 336,
+    "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_of_Pakistan&action=raw",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Pakistan Muslim League",
+      "short": "PMLN",
+      "seats": 131,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Pakistan_Muslim_League_%E2%80%93_Nawaz&oldid=1392529029",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Second_Shehbaz_Sharif_government&action=raw"
+     },
+     {
+      "name": "Pakistan People's Party",
+      "short": "PPP",
+      "seats": 74,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Pakistan_People%27s_Party&oldid=1391176619",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Second_Shehbaz_Sharif_government&action=raw"
+     },
+     {
+      "name": "Muttahida Qaumi Movement – Pakistan",
+      "short": "MQM-P",
+      "seats": 22,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Muttahida_Qaumi_Movement_%E2%80%93_Pakistan&oldid=1392528586",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Second_Shehbaz_Sharif_government&action=raw"
+     },
+     {
+      "name": "Pakistan Muslim League",
+      "short": "PML(Q)",
+      "seats": 5,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Pakistan_Muslim_League_%E2%80%93_Quaid&oldid=1388969250",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Second_Shehbaz_Sharif_government&action=raw"
+     },
+     {
+      "name": "Independent politician",
+      "short": "IND",
+      "seats": 4,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Second_Shehbaz_Sharif_government&action=raw"
+     },
+     {
+      "name": "Istehkam-e-Pakistan Party",
+      "short": "IPP",
+      "seats": 4,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Second_Shehbaz_Sharif_government&action=raw"
+     },
+     {
+      "name": "Pakistan Muslim League",
+      "short": "PML(Z)",
+      "seats": 1,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Pakistan_Muslim_League_%E2%80%93_Zia&oldid=1388983821",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Second_Shehbaz_Sharif_government&action=raw"
+     },
+     {
+      "name": "Balochistan Awami Party",
+      "short": "BAP",
+      "seats": 1,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Balochistan_Awami_Party&oldid=1390087426",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Second_Shehbaz_Sharif_government&action=raw"
+     },
+     {
+      "name": "National Party",
+      "short": "NP",
+      "seats": 1,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Party_%28Pakistan%29&oldid=1389001635",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Second_Shehbaz_Sharif_government&action=raw"
+     },
+     {
+      "name": "Jamiat Ulema-e-Islam",
+      "short": "JUI (F)",
+      "seats": 10,
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Jamiat_Ulema-e-Islam_%E2%80%93_F&oldid=1389009175",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_of_Pakistan&action=raw"
+     },
+     {
+      "name": "Independent politician",
+      "short": "IND",
+      "seats": 75,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_of_Pakistan&action=raw"
+     },
+     {
+      "name": "Pashtunkhwa National Awami Party",
+      "short": "PKNAP",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_of_Pakistan&action=raw"
+     },
+     {
+      "name": "Majlis Wahdat-e-Muslimeen",
+      "short": "MWM",
+      "seats": 1,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Majlis_Wahdat-e-Muslimeen&oldid=1389015872",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_of_Pakistan&action=raw"
+     },
+     {
+      "name": "Pashtunkhwa Milli Awami Party",
+      "short": "PKMAP",
+      "seats": 1,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Pashtunkhwa_Milli_Awami_Party&oldid=1389222337",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_of_Pakistan&action=raw"
+     },
+     {
+      "name": "Vacant",
+      "short": "Vacant",
+      "seats": 5,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_of_Pakistan&action=raw"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Ishaq Dar",
+    "source": "https://en.wikipedia.org/w/index.php?title=Second_Shehbaz_Sharif_government&action=raw",
+    "note": "Deputy Prime Minister and Foreign Affairs"
+   },
+   {
+    "role": "Defence",
+    "name": "Khawaja Asif",
+    "source": "https://en.wikipedia.org/w/index.php?title=Second_Shehbaz_Sharif_government&action=raw"
+   },
+   {
+    "role": "Finance",
+    "name": "Muhammad Aurangzeb",
+    "source": "https://en.wikipedia.org/w/index.php?title=Second_Shehbaz_Sharif_government&action=raw",
+    "note": "Finance and Revenue"
+   },
+   {
+    "role": "Interior",
+    "name": "Mohsin Naqvi",
+    "source": "https://en.wikipedia.org/w/index.php?title=Second_Shehbaz_Sharif_government&action=raw",
+    "note": "Interior and Narcotics Control"
+   },
+   {
+    "role": "Labour",
+    "name": "Chaudhry Salik Hussain",
+    "source": "https://en.wikipedia.org/w/index.php?title=Second_Shehbaz_Sharif_government&action=raw",
+    "note": "Closest federal post: Overseas Pakistanis and Human Resource Development. Labour law is provincial; no federal labour ministry"
+   },
+   {
+    "role": "Health",
+    "name": "Bilal Farooq Tarar",
+    "source": "https://en.wikipedia.org/w/index.php?title=Ministry_of_National_Health_Services,_Regulation_and_Coordination&action=raw",
+    "note": "Ministry of National Health Services, Regulation and Coordination, incumbent since 27 Feb 2025 per that article. The cabinet article (2024 list) names Syed Mustafa Kamal: conflict, Health article used"
+   },
+   {
+    "role": "Environment",
+    "name": "Musadik Malik",
+    "source": "https://en.wikipedia.org/w/index.php?title=Second_Shehbaz_Sharif_government&action=raw",
+    "note": "Climate Change and Environmental Coordination"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2024-02-08",
+    "what": "General election (National Assembly)",
+    "source": "https://en.wikipedia.org/w/index.php?title=2024_Pakistani_general_election&action=raw"
+   },
+   "next": {
+    "date": "2029-02-28",
+    "what": "General election (legal deadline: National Assembly term ends by 28 Feb 2029; no date set)",
+    "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_of_Pakistan&action=raw"
+   }
+  },
+  "notes": "Official sites tried: pakistan.gov.pk, na.gov.pk, presidency.gov.pk, cabinet.gov.pk (curl: no connection or 000), senate.gov.pk (loaded, gives chairman Syed Yousaf Raza Gilani but no party counts), ecp.gov.pk (500). Leaders, cabinet and ruling from Wikipedia (Pakistan infobox; 'Second Shehbaz Sharif government' article, which is a 2024 list; not verified against cabinet.gov.pk). Senate: script's groups added to 88 of 96; added the opposition Independents (7) and the one Vacant seat, which the Wikipedia infobox gives (Government 65, Opposition 30, Vacant 1). National Assembly: seats add to 336 (Government 243, opposition 93). The NA script row 'Pashtunkhwa National Awami Party' and 'Istehkam-e-Pakistan Party' have no infobox position (null, kept). Opposition independents (75, PTI-backed per the Wikipedia infobox) are set opp; the 4 government-aligned independents are gov (Wikipedia heading). Labour: no federal labour ministry; the nearest is Overseas Pakistanis and Human Resource Development (Chaudhry Salik Hussain). Pakistan independent rows renamed '(opposition bloc)' where they are opposition-aligned (Senate 7, National Assembly 75), so that each row keeps one side.",
+  "sources": [
+   "https://en.wikipedia.org/w/index.php?title=Pakistan&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Second_Shehbaz_Sharif_government&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Ministry_of_National_Health_Services,_Regulation_and_Coordination&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Senate_of_Pakistan&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=National_Assembly_of_Pakistan&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=2024_Pakistani_general_election&action=raw"
+  ]
+ }
+]

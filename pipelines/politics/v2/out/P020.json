@@ -1,0 +1,285 @@
+[
+ {
+  "country": "Bahrain",
+  "system": {
+   "value": "Constitutional hereditary monarchy with a bicameral National Assembly",
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_Bahrain"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "King",
+    "name": "Hamad bin Isa Al Khalifa",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Bahrain"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Salman bin Hamad Al Khalifa",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Bahrain"
+   }
+  },
+  "ruling": {
+   "value": "Royal cabinet appointed by the King; no political parties (independents only)",
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_Bahrain"
+  },
+  "chambers": [
+   {
+    "name": "Consultative Council",
+    "type": "upper",
+    "total": 40,
+    "source": "https://en.wikipedia.org/wiki/Consultative_Council_(Bahrain)",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Independents (appointed)",
+      "short": "Independents",
+      "seats": 40,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Consultative_Council_(Bahrain)",
+      "position": null,
+      "positionSource": null
+     }
+    ]
+   },
+   {
+    "name": "Council of Representatives",
+    "type": "lower",
+    "total": 40,
+    "source": "https://en.wikipedia.org/wiki/Council_of_Representatives_(Bahrain)",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Independents",
+      "short": "Independents",
+      "seats": 40,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Council_of_Representatives_(Bahrain)",
+      "position": null,
+      "positionSource": null
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Abdullatif bin Rashid Al Zayani",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Bahrain"
+   },
+   {
+    "role": "Defence",
+    "name": "Abdulla bin Hasan AlNuaimi",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Bahrain",
+    "note": "Minister of Defence Affairs"
+   },
+   {
+    "role": "Finance",
+    "name": "Salman bin Khalifa Al Khalifa",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Bahrain",
+    "note": "Minister of Finance and National Economy"
+   },
+   {
+    "role": "Interior",
+    "name": "Rashid bin Abdulla Al Khalifa",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Bahrain"
+   },
+   {
+    "role": "Labour",
+    "name": "Yousif bin Abdulhussain Khalaf",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Bahrain",
+    "note": "Minister of Labour and Minister of Legal Affairs"
+   },
+   {
+    "role": "Health",
+    "name": "Jalila bint Al Sayyed Jawad Hassan",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Bahrain"
+   },
+   {
+    "role": "Environment",
+    "name": "Mohammed bin Mubarak bin Daina",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Bahrain",
+    "note": "Minister of Oil and Environment"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2022-11-12",
+    "what": "Council of Representatives general election (runoffs 19 November 2022)",
+    "source": "https://en.wikipedia.org/wiki/2022_Bahraini_general_election"
+   },
+   "next": {
+    "date": "2027-12",
+    "what": "Council of Representatives and Consultative Council (term extended to December 2027)",
+    "source": "https://en.wikipedia.org/wiki/Next_Bahraini_general_election"
+   }
+  },
+  "notes": "Official sites blocked: pmo.gov.bh, bna.bh, nuwab.bh and mola.gov.bh return 403 to curl and WebFetch; shura.bh loads (Arabic, no member list read) and moh.gov.bh loads, not used. Leaders, cabinet and system are from the English Wikipedia Cabinet of Bahrain article (table dated 2024; Wikipedia, not official). Cabinet ministers' names not confirmed on an official page. Council of Representatives: 40 elected, all listed as independents (Wikipedia infobox and 2022 election article); the parliament mandate was extended to December 2027 per the Wikipedia Next Bahraini general election article citing The Daily Tribune (30 April 2026), which I could not open directly. Consultative Council: 40 appointed members, no party. Script chambers kept; the script's parties were empty, so 'Independents' rows were added with seats = total. Bahrain has no party with a side.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cabinet_of_Bahrain",
+   "https://en.wikipedia.org/wiki/Council_of_Representatives_(Bahrain)",
+   "https://en.wikipedia.org/wiki/Consultative_Council_(Bahrain)",
+   "https://en.wikipedia.org/wiki/2022_Bahraini_general_election",
+   "https://en.wikipedia.org/wiki/Next_Bahraini_general_election",
+   "https://www.shura.bh",
+   "https://www.newsofbahrain.com/bahrain/131686.html"
+  ]
+ },
+ {
+  "country": "Moldova",
+  "system": {
+   "value": "Unitary parliamentary republic",
+   "source": "https://en.wikipedia.org/wiki/Parliament_of_Moldova"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Maia Sandu",
+    "source": "https://en.wikipedia.org/wiki/Tofan_Cabinet"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Vasile Tofan",
+    "source": "https://en.wikipedia.org/wiki/Tofan_Cabinet"
+   }
+  },
+  "ruling": {
+   "value": "PAS majority government (Tofan Cabinet, since 22 July 2026)",
+   "source": "https://en.wikipedia.org/wiki/Tofan_Cabinet"
+  },
+  "chambers": [
+   {
+    "name": "Parliament of Moldova",
+    "type": "unicameral",
+    "total": 101,
+    "source": "https://en.wikipedia.org/wiki/Parliament_of_Moldova",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Party of Action and Solidarity",
+      "short": "PAS",
+      "seats": 55,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Party_of_Action_and_Solidarity&oldid=1389023425",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Tofan_Cabinet"
+     },
+     {
+      "name": "Party of Socialists of the Republic of Moldova",
+      "short": "PSRM",
+      "seats": 17,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Party_of_Socialists_of_the_Republic_of_Moldova&oldid=1390770373",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Tofan_Cabinet"
+     },
+     {
+      "name": "Party of Communists of the Republic of Moldova",
+      "short": "PCRM",
+      "seats": 8,
+      "position": "far-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Party_of_Communists_of_the_Republic_of_Moldova&oldid=1391464601",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Tofan_Cabinet"
+     },
+     {
+      "name": "Alternative",
+      "short": "Alternative",
+      "seats": 7,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Alternative_%28political_bloc%29&oldid=1389039126",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Tofan_Cabinet"
+     },
+     {
+      "name": "Our Party",
+      "short": "PN",
+      "seats": 6,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Our_Party_%28Moldova%29&oldid=1388980762",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Tofan_Cabinet"
+     },
+     {
+      "name": "Democracy at Home Party",
+      "short": "PPDA",
+      "seats": 6,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Democracy_at_Home_Party&oldid=1389030466",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Tofan_Cabinet"
+     },
+     {
+      "name": "Unaffiliated",
+      "short": "Unaffiliated",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Tofan_Cabinet"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Mihai Popșoi",
+    "source": "https://en.wikipedia.org/wiki/Tofan_Cabinet",
+    "note": "also Deputy Prime Minister"
+   },
+   {
+    "role": "Defence",
+    "name": "Anatolie Nosatîi",
+    "source": "https://en.wikipedia.org/wiki/Tofan_Cabinet"
+   },
+   {
+    "role": "Finance",
+    "name": "Victoria Belous",
+    "source": "https://en.wikipedia.org/wiki/Tofan_Cabinet"
+   },
+   {
+    "role": "Interior",
+    "name": "Daniella Misail-Nichitin",
+    "source": "https://en.wikipedia.org/wiki/Tofan_Cabinet"
+   },
+   {
+    "role": "Labour",
+    "name": "Natalia Plugaru",
+    "source": "https://en.wikipedia.org/wiki/Tofan_Cabinet",
+    "note": "Minister of Labour and Social Protection"
+   },
+   {
+    "role": "Health",
+    "name": "Alexandru Gasnaș",
+    "source": "https://en.wikipedia.org/wiki/Tofan_Cabinet"
+   },
+   {
+    "role": "Environment",
+    "name": "Gheorghe Hajder",
+    "source": "https://en.wikipedia.org/wiki/Tofan_Cabinet"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-09-28",
+    "what": "Parliamentary election",
+    "source": "https://en.wikipedia.org/wiki/2025_Moldovan_parliamentary_election"
+   },
+   "next": {
+    "date": "2029",
+    "what": "Parliamentary election (due by 2029, no date set)",
+    "source": "https://en.wikipedia.org/wiki/Next_Moldovan_parliamentary_election"
+   }
+  },
+  "notes": "Official sites blocked: gov.md returns 403 to curl and WebFetch; parlament.md returns 403 to curl; cec.md redirects to a.cec.md, which showed only a regional election (15.11.2026), no parliamentary date. Leaders, cabinet and the Tofan Cabinet composition come from the English Wikipedia Tofan Cabinet article (Wikipedia fallback, not official). Government formed 22 July 2026; Tofan is the 23rd cabinet. Cabinet posts are from the Wikipedia table. Chamber: 101 seats, script figures kept (Wikipedia Parliament article and 2025 election article). Sides: PAS gov; PSRM, PCRM, Alternative, Our Party and Democracy at Home opp per the Tofan Cabinet article; Unaffiliated (2 independents) none. Next election: legal term of four years, so by 2029; no date set.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tofan_Cabinet",
+   "https://en.wikipedia.org/wiki/Parliament_of_Moldova",
+   "https://en.wikipedia.org/wiki/2025_Moldovan_parliamentary_election",
+   "https://en.wikipedia.org/wiki/Next_Moldovan_parliamentary_election",
+   "https://a.cec.md/"
+  ]
+ }
+]

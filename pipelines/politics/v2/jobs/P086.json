@@ -1,0 +1,88 @@
+{
+ "job": "P086",
+ "countries": [
+  {
+   "country": "Guinea",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Guinea&oldid=1392533407",
+    "chambers": [
+     {
+      "name": "Senate of Guinea",
+      "article": "Senate of Guinea",
+      "type": "upper",
+      "total": 87,
+      "source": "https://en.wikipedia.org/w/index.php?title=Senate_of_Guinea&oldid=1388777729",
+      "sourceType": "wikipedia",
+      "parties": [],
+      "flags": [
+       "no political groups in the infobox"
+      ]
+     },
+     {
+      "name": "National Assembly",
+      "article": "National Assembly (Guinea)",
+      "type": "lower",
+      "total": 147,
+      "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Guinea%29&oldid=1388746563",
+      "sourceType": "wikipedia",
+      "parties": [],
+      "flags": [
+       "no political groups in the infobox"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "country": "Taiwan",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Taiwan&oldid=1392570547",
+    "chambers": [
+     {
+      "name": "Legislative Yuan",
+      "article": "Legislative Yuan",
+      "type": "unicameral",
+      "total": 113,
+      "source": "https://en.wikipedia.org/w/index.php?title=Legislative_Yuan&oldid=1391313113",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Democratic Progressive Party",
+        "short": "DPP",
+        "seats": 51,
+        "article": "Democratic Progressive Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (51)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Progressive_Party&oldid=1392697182"
+       },
+       {
+        "name": "Kuomintang",
+        "short": "KMT Caucus",
+        "seats": 54,
+        "article": "Kuomintang",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (62)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Kuomintang&oldid=1392502497"
+       },
+       {
+        "name": "Taiwan People's Party",
+        "short": "TPP",
+        "seats": 8,
+        "article": "Taiwan People's Party",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (62)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Taiwan_People%27s_Party&oldid=1392478780"
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  }
+ ]
+}

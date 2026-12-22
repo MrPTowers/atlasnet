@@ -1,0 +1,348 @@
+[
+ {
+  "country": "Iceland",
+  "system": {
+   "value": "Unitary parliamentary republic",
+   "source": "https://en.wikipedia.org/wiki/Iceland"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Halla Tómasdóttir",
+    "source": "https://forseti.is/en/"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Kristrún Frostadóttir",
+    "source": "https://www.government.is/government/current-government/"
+   }
+  },
+  "ruling": {
+   "value": "Coalition of Social Democratic Alliance, Reform Party (Viðreisn) and People's Party",
+   "source": "https://www.government.is/government/current-government/"
+  },
+  "chambers": [
+   {
+    "name": "Althing",
+    "type": "unicameral",
+    "total": 63,
+    "source": "https://en.wikipedia.org/wiki/Althing",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Social Democratic Alliance",
+      "short": "Social Democratic Alliance",
+      "seats": 15,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Social_Democratic_Alliance&oldid=1373311545",
+      "side": "gov",
+      "sideSource": "https://www.government.is/government/current-government/"
+     },
+     {
+      "name": "Viðreisn",
+      "short": "Viðreisn",
+      "seats": 10,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Vi%C3%B0reisn&oldid=1376303100",
+      "side": "gov",
+      "sideSource": "https://www.government.is/government/current-government/"
+     },
+     {
+      "name": "People's Party",
+      "short": "People's",
+      "seats": 9,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_Party_%28Iceland%29&oldid=1379576517",
+      "side": "gov",
+      "sideSource": "https://www.government.is/government/current-government/"
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/Althing"
+     },
+     {
+      "name": "Independence Party",
+      "short": "Independence",
+      "seats": 14,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://www.government.is/government/current-government/"
+     },
+     {
+      "name": "Centre Party",
+      "short": "Centre",
+      "seats": 8,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Centre_Party_%28Iceland%29&oldid=1379710327",
+      "side": "opp",
+      "sideSource": "https://www.government.is/government/current-government/"
+     },
+     {
+      "name": "Progressive Party",
+      "short": "Progressive",
+      "seats": 5,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Progressive_Party_%28Iceland%29&oldid=1386227017",
+      "side": "opp",
+      "sideSource": "https://www.government.is/government/current-government/"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Þorgerður Katrín Gunnarsdóttir",
+    "source": "https://www.government.is/government/current-government/",
+    "note": "Minister for Foreign Affairs"
+   },
+   {
+    "role": "Defence",
+    "name": null,
+    "source": null,
+    "note": "No defence ministry on the ministries list at https://www.government.is/ministries/"
+   },
+   {
+    "role": "Finance",
+    "name": "Daði Már Kristófersson",
+    "source": "https://www.government.is/government/current-government/",
+    "note": "Minister of Finance and Economic Affairs"
+   },
+   {
+    "role": "Interior",
+    "name": null,
+    "source": null,
+    "note": "No interior ministry on the government.is ministries list; police and law and order sit under the Ministry of Justice (Þorbjörg Sigríður Gunnlaugsdóttir), not filled as Interior"
+   },
+   {
+    "role": "Labour",
+    "name": null,
+    "source": null,
+    "note": "No labour ministry on the list; the nearest is the Ministry of Social Affairs and Housing (Ragnar Þór Ingólfsson), not filled"
+   },
+   {
+    "role": "Health",
+    "name": "Alma D. Möller",
+    "source": "https://www.government.is/government/current-government/",
+    "note": "Minister of Health"
+   },
+   {
+    "role": "Environment",
+    "name": "Jóhann Páll Jóhannsson",
+    "source": "https://www.government.is/government/current-government/",
+    "note": "Minister of the Environment, Energy and Climate"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2024-11-30",
+    "what": "Legislative election (Althing)",
+    "source": "https://en.wikipedia.org/wiki/Althing"
+   },
+   "next": {
+    "date": "2028-11-30",
+    "what": "Legislative election (Althing); no date set, legal deadline 'Before 30 November 2028' per the infobox",
+    "source": "https://en.wikipedia.org/wiki/Next_Icelandic_parliamentary_election"
+   }
+  },
+  "notes": "Official sites read: government.is (current government, ministries list, Ministry of Finance page), forseti.is/en (president). althingi.is returned HTTP 403 to both curl and WebFetch, so the Althing composition is Wikipedia's infobox (sourceType wikipedia; the script's seats match it, 63 total). The 2024 results table shows Viðreisn 11 and People's Party 10; the current infobox shows 10 and 9 plus 2 independents, which is kept. Party names: the government page calls Viðreisn the 'Reform Party'. Independence Party: no 'Political position' field in its Wikipedia infobox (ideology only), so position null. Independent 2: side support is from the Althing infobox heading 'Confidence and Supply (2)', the only source read. Next election: the infobox says 'Before 30 November 2028' and the article text says 'by 2 December 2028'; the infobox date is used. Cabinet: Defence, Interior and Labour are null (see notes per post); Environment matched to the Minister of the Environment, Energy and Climate. Government in office since 21 December 2024 per government.is. Speaker Þórunn Sveinbjarnardóttir (Feb 2025) per Wikipedia, not in the seat rows.",
+  "sources": [
+   "https://www.government.is/government/current-government/",
+   "https://www.government.is/ministries/",
+   "https://forseti.is/en/",
+   "https://en.wikipedia.org/wiki/Althing",
+   "https://en.wikipedia.org/wiki/Iceland",
+   "https://en.wikipedia.org/wiki/Next_Icelandic_parliamentary_election",
+   "https://en.wikipedia.org/w/index.php?title=Social_Democratic_Alliance&oldid=1373311545",
+   "https://en.wikipedia.org/w/index.php?title=Vi%C3%B0reisn&oldid=1376303100",
+   "https://en.wikipedia.org/w/index.php?title=People%27s_Party_%28Iceland%29&oldid=1379576517",
+   "https://en.wikipedia.org/w/index.php?title=Centre_Party_%28Iceland%29&oldid=1379710327",
+   "https://en.wikipedia.org/w/index.php?title=Progressive_Party_%28Iceland%29&oldid=1386227017"
+  ]
+ },
+ {
+  "country": "Trinidad and Tobago",
+  "system": {
+   "value": "Unitary parliamentary republic",
+   "source": "https://en.wikipedia.org/wiki/Trinidad_and_Tobago"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Christine Kangaloo",
+    "source": "https://www.ttparliament.org/members/"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Kamla Persad-Bissessar",
+    "source": "https://www.ttparliament.org/members/member/kamla-persad-bissessar/"
+   }
+  },
+  "ruling": {
+   "value": "United National Congress (majority government, 26 of 41 House seats)",
+   "source": "https://en.wikipedia.org/wiki/2025_Trinidad_and_Tobago_general_election"
+  },
+  "chambers": [
+   {
+    "name": "Senate",
+    "type": "upper",
+    "total": 31,
+    "source": "https://www.ttparliament.org/members/",
+    "sourceType": "official",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "United National Congress",
+      "short": "United National Congress – Coalition of Interests",
+      "seats": 15,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=United_National_Congress&oldid=1388971812",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/2025_Trinidad_and_Tobago_general_election"
+     },
+     {
+      "name": "People's National Movement",
+      "short": "People's National Movement",
+      "seats": 6,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_National_Movement&oldid=1392224504",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/2025_Trinidad_and_Tobago_general_election"
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 9,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": null
+     },
+     {
+      "name": "Other (no party listed)",
+      "short": "Other",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": null
+     }
+    ]
+   },
+   {
+    "name": "House of Representatives",
+    "type": "lower",
+    "total": 41,
+    "source": "https://www.ttparliament.org/members/",
+    "sourceType": "official",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "United National Congress",
+      "short": "United National Congress – Coalition of Interests",
+      "seats": 26,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=United_National_Congress&oldid=1388971812",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/2025_Trinidad_and_Tobago_general_election"
+     },
+     {
+      "name": "People's National Movement",
+      "short": "People's National Movement",
+      "seats": 13,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_National_Movement&oldid=1392224504",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/2025_Trinidad_and_Tobago_general_election"
+     },
+     {
+      "name": "Tobago People's Party",
+      "short": "Tobago People's Party",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/2025_Trinidad_and_Tobago_general_election"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Sean Sobers",
+    "source": "https://www.foreign.gov.tt/",
+    "note": "Minister of Foreign and CARICOM Affairs"
+   },
+   {
+    "role": "Defence",
+    "name": null,
+    "source": null,
+    "note": "No defence ministry on the official ministry sites read (foreign, finance, homeland security, health, planning, energy)"
+   },
+   {
+    "role": "Finance",
+    "name": "Davendranath Tancoo",
+    "source": "https://www.finance.gov.tt/",
+    "note": "Minister of Finance (page read through WebFetch; curl returned 403)"
+   },
+   {
+    "role": "Interior",
+    "name": "Roger Alexander",
+    "source": "https://homelandsecurity.gov.tt/about-us/ministers-profile/",
+    "note": "Minister of Homeland Security"
+   },
+   {
+    "role": "Labour",
+    "name": null,
+    "source": null,
+    "note": "labour.gov.tt returned 403 to curl ('Malware detected') and WebFetch named no minister; not filled"
+   },
+   {
+    "role": "Health",
+    "name": "Lackram Bodoe",
+    "source": "https://www.health.gov.tt/the-minister-of-health",
+    "note": "Minister of Health (Dr. Lackram Bodoe)"
+   },
+   {
+    "role": "Environment",
+    "name": null,
+    "source": null,
+    "note": "planning.gov.tt shows environment and climate as a focal area and Minister Swaratsingh's COP31 statements, but no page gives his title for the environment portfolio; not filled"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-04-28",
+    "what": "General election (House of Representatives)",
+    "source": "https://en.wikipedia.org/wiki/2025_Trinidad_and_Tobago_general_election"
+   },
+   "next": {
+    "date": "2030",
+    "what": "General election; no date set, legal deadline is a five-year maximum term from the first sitting after 2025",
+    "source": "https://en.wikipedia.org/wiki/Trinidad_and_Tobago"
+   }
+  },
+  "notes": "Official sites read: ttparliament.org/members (House, Senate and President/PM sections; the page is undated, asOf is the read date), ttparliament member pages, foreign.gov.tt, health.gov.tt, homelandsecurity.gov.tt, planning.gov.tt, finance.gov.tt (WebFetch). opm.gov.tt has no minister list and returned no cabinet page. House: official list shows UNC 26, PNM 13, TPP 2 (plus the Speaker, outside the 41), matching the script; sourceType official. Senate: the official list shows UNC 15, PNM 6, Independent 9 and one senator with no party listed (Wade Mark, row 'Other (no party listed)'), not the script's UNC 16. The official figures are used, which is a difference from the script and from Wikipedia's text (16 government senators, 6 opposition, 9 independent); the difference is not resolved. Senate sides: independents and the no-party senator are side none (no source says they back the government). Positions: Tobago People's Party infobox has an empty political_position field, so position null. Sides for UNC/PNM/TPP: the 2025 election article (UNC majority government; PNM in opposition; TPP won both Tobago seats) and the Trinidad article's Senate opposition note. Cabinet: Defence, Labour and Environment are null (see per-post notes). Environment is not filled because the planning ministry site gives no title for it. Elections: 2025 general election 28 April 2025 (Wikipedia). Next election: no date set; the article gives a five-year maximum term, so the year 2030 is used.",
+  "sources": [
+   "https://www.ttparliament.org/members/",
+   "https://www.ttparliament.org/members/member/kamla-persad-bissessar/",
+   "https://www.foreign.gov.tt/",
+   "https://www.finance.gov.tt/",
+   "https://homelandsecurity.gov.tt/about-us/ministers-profile/",
+   "https://www.health.gov.tt/the-minister-of-health",
+   "https://www.planning.gov.tt/",
+   "https://en.wikipedia.org/wiki/2025_Trinidad_and_Tobago_general_election",
+   "https://en.wikipedia.org/wiki/Trinidad_and_Tobago",
+   "https://en.wikipedia.org/w/index.php?title=United_National_Congress&oldid=1388971812",
+   "https://en.wikipedia.org/w/index.php?title=People%27s_National_Movement&oldid=1392224504"
+  ]
+ }
+]

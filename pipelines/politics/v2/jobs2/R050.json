@@ -1,0 +1,377 @@
+{
+ "job": "R050",
+ "countries": [
+  {
+   "country": "Uzbekistan",
+   "current": {
+    "country": "Uzbekistan",
+    "system": {
+     "value": "Unitary semi-presidential republic",
+     "source": "https://en.wikipedia.org/wiki/Uzbekistan"
+    },
+    "leaders": {
+     "headOfState": {
+      "title": "President",
+      "name": "Shavkat Mirziyoyev",
+      "source": "https://en.wikipedia.org/wiki/Uzbekistan"
+     },
+     "headOfGovernment": {
+      "title": "Prime Minister",
+      "name": "Abdulla Aripov",
+      "source": "https://en.wikipedia.org/wiki/Cabinet_of_Ministers_(Uzbekistan)"
+     }
+    },
+    "ruling": {
+     "value": "Uzbekistan Liberal Democratic Party (government coalition)",
+     "source": "https://en.wikipedia.org/wiki/Cabinet_of_Ministers_(Uzbekistan)"
+    },
+    "chambers": [
+     {
+      "name": "Senate of Uzbekistan",
+      "type": "upper",
+      "total": 100,
+      "source": "https://en.wikipedia.org/w/index.php?title=Senate_of_Uzbekistan&oldid=1388747715",
+      "sourceType": "wikipedia",
+      "asOf": "2026-12-21",
+      "parties": [
+       {
+        "name": "No party breakdown published",
+        "short": "No party breakdown",
+        "seats": 100,
+        "position": null,
+        "positionSource": null,
+        "side": null,
+        "sideSource": null
+       }
+      ]
+     },
+     {
+      "name": "Legislative Chamber of Uzbekistan",
+      "type": "lower",
+      "total": 150,
+      "source": "https://en.wikipedia.org/w/index.php?title=Legislative_Chamber_of_Uzbekistan&oldid=1388747711",
+      "sourceType": "wikipedia",
+      "asOf": "2026-12-21",
+      "parties": [
+       {
+        "name": "Uzbekistan Liberal Democratic Party",
+        "short": "UzLiDeP",
+        "seats": 64,
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=New_Uzbekistan_Party&oldid=1391628916",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Ministers_(Uzbekistan)"
+       },
+       {
+        "name": "Uzbekistan National Revival Democratic Party",
+        "short": "Milliy Tiklanish",
+        "seats": 29,
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Milliy_Tiklanish&oldid=1390649397",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Ministers_(Uzbekistan)"
+       },
+       {
+        "name": "Justice Social Democratic Party",
+        "short": "Adolat",
+        "seats": 21,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Justice_Social_Democratic_Party&oldid=1389317656",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Ministers_(Uzbekistan)"
+       },
+       {
+        "name": "People's Democratic Party of Uzbekistan",
+        "short": "People's Democratic Party",
+        "seats": 20,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_Democratic_Party_of_Uzbekistan&oldid=1388993781",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Ministers_(Uzbekistan)"
+       },
+       {
+        "name": "Ecological Party of Uzbekistan",
+        "short": "Ecological Party",
+        "seats": 16,
+        "position": null,
+        "positionSource": null,
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Ministers_(Uzbekistan)"
+       }
+      ]
+     }
+    ],
+    "cabinet": [
+     {
+      "role": "Foreign affairs",
+      "name": "Bakhtiyor Saidov",
+      "source": "https://en.wikipedia.org/wiki/Cabinet_of_Ministers_(Uzbekistan)",
+      "note": "Minister of Foreign Affairs"
+     },
+     {
+      "role": "Defence",
+      "name": "Botir Kudratkhodjaev",
+      "source": "https://en.wikipedia.org/wiki/Cabinet_of_Ministers_(Uzbekistan)",
+      "note": "Minister for Defence"
+     },
+     {
+      "role": "Finance",
+      "name": "Jamshid Qoʻchqorov",
+      "source": "https://en.wikipedia.org/wiki/Cabinet_of_Ministers_(Uzbekistan)",
+      "note": "Minister for Economy and Finance"
+     },
+     {
+      "role": "Interior",
+      "name": "Aziz Tashpulatov",
+      "source": "https://en.wikipedia.org/wiki/Cabinet_of_Ministers_(Uzbekistan)",
+      "note": "Minister of Internal Affairs (Lieutenant General)"
+     },
+     {
+      "role": "Labour",
+      "name": "Botir Zohidov",
+      "source": "https://en.wikipedia.org/wiki/Cabinet_of_Ministers_(Uzbekistan)",
+      "note": "Minister for Poverty Reduction and Employment"
+     },
+     {
+      "role": "Health",
+      "name": "Eldor Odilov",
+      "source": "https://en.wikipedia.org/wiki/Cabinet_of_Ministers_(Uzbekistan)",
+      "note": "Minister for Health"
+     },
+     {
+      "role": "Environment",
+      "name": "Aziz Abduxakimov",
+      "source": "https://en.wikipedia.org/wiki/Cabinet_of_Ministers_(Uzbekistan)",
+      "note": "Minister for Ecology, Environment Protection, Climate Change"
+     }
+    ],
+    "elections": {
+     "last": {
+      "date": "2024-10-27",
+      "what": "Legislative Chamber election",
+      "source": "https://en.wikipedia.org/w/index.php?title=Legislative_Chamber_of_Uzbekistan&oldid=1388747711"
+     },
+     "next": {
+      "date": "2029-10",
+      "what": "Legislative Chamber election (5-year term; Wikipedia gives October 2029)",
+      "source": "https://en.wikipedia.org/w/index.php?title=Legislative_Chamber_of_Uzbekistan&oldid=1388747711"
+     }
+    },
+    "notes": "Official pages tried: president.uz and gov.uz (curl 403, WebFetch 403); mfa.uz (curl 503); mf.uz, minzdrav.uz, mod.uz did not connect; senat.uz loaded (curl and WebFetch) but shows no party composition; parliament.gov.uz/en loaded (curl) with no composition figures. Cabinet, leaders and sides therefore rest on Wikipedia (Cabinet of Ministers (Uzbekistan) article, with its gazeta.uz citation for party membership of ministers). Labour post is the 'Minister for Poverty Reduction and Employment' (Botir Zohidov), matched as Labour per RESEARCH.md. Senate: the Wikipedia article gives no party breakdown (84 indirectly elected, 16 appointed by the president), so the one row has side null and no party. Legislative Chamber: the script's five parties kept; all five hold cabinet posts in the Wikipedia cabinet table, so all are gov. Wikipedia's infobox heading (Government coalition 93) differs from the cabinet table for Adolat, People's Democratic and Ecological; the cabinet table was used. Presidential election 2023 is earlier than the 2024 legislative election, so last is the legislative one. Head of state and government names are from Wikipedia (official sites blocked). Position null for the Senate's single row and for Ecological Party of Uzbekistan: no Political position in the Wikipedia infobox, so left null. Senate side null: no source gives a party split of the Senate, so the single row has no side (see the note above).",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Uzbekistan",
+     "https://en.wikipedia.org/wiki/Cabinet_of_Ministers_(Uzbekistan)",
+     "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Ministers_(Uzbekistan)&action=raw",
+     "https://en.wikipedia.org/w/index.php?title=Senate_of_Uzbekistan&oldid=1388747715",
+     "https://en.wikipedia.org/w/index.php?title=Legislative_Chamber_of_Uzbekistan&oldid=1388747711",
+     "https://en.wikipedia.org/w/index.php?title=New_Uzbekistan_Party&oldid=1391628916",
+     "https://en.wikipedia.org/w/index.php?title=Milliy_Tiklanish&oldid=1390649397",
+     "https://en.wikipedia.org/w/index.php?title=Justice_Social_Democratic_Party&oldid=1389317656",
+     "https://en.wikipedia.org/w/index.php?title=People%27s_Democratic_Party_of_Uzbekistan&oldid=1388993781",
+     "https://president.uz/en/",
+     "https://gov.uz/en",
+     "https://senat.uz/",
+     "https://parliament.gov.uz/en/"
+    ]
+   },
+   "issues": [
+    "Uzbekistan (P105): all Legislative Chamber parties set gov from cabinet posts, against the infobox headings for 3 parties: fix to the infobox sides or null; Senate no party split; cabinet all Wikipedia."
+   ]
+  },
+  {
+   "country": "Venezuela",
+   "current": {
+    "country": "Venezuela",
+    "territory": false,
+    "system": {
+     "value": "Federal presidential republic",
+     "source": "https://en.wikipedia.org/wiki/Venezuela"
+    },
+    "leaders": {
+     "headOfState": {
+      "title": "President (interim)",
+      "name": "Delcy Rodríguez",
+      "source": "https://en.wikipedia.org/wiki/Venezuela"
+     },
+     "headOfGovernment": {
+      "title": "None (presidential system; the president heads the government)",
+      "name": null,
+      "source": null
+     }
+    },
+    "ruling": {
+     "value": "United Socialist Party of Venezuela (PSUV) and allied Great Patriotic Pole",
+     "source": "https://en.wikipedia.org/wiki/Great_Patriotic_Pole"
+    },
+    "chambers": [
+     {
+      "name": "National Assembly of Venezuela",
+      "type": "unicameral",
+      "total": 285,
+      "source": "https://en.wikipedia.org/wiki/National_Assembly_of_Venezuela",
+      "sourceType": "wikipedia",
+      "asOf": "2026-12-21",
+      "parties": [
+       {
+        "name": "Great Patriotic Pole",
+        "short": "GPPSB",
+        "seats": 253,
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Great_Patriotic_Pole",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Great_Patriotic_Pole&oldid=1389013429"
+       },
+       {
+        "name": "Indigenous peoples in Venezuela",
+        "short": "Indigenous seats",
+        "seats": 3,
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_of_Venezuela",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Un Nuevo Tiempo",
+        "short": "UNT – UNICA",
+        "seats": 11,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_of_Venezuela",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Un_Nuevo_Tiempo&oldid=1389408032"
+       },
+       {
+        "name": "Democratic Action",
+        "short": "AD",
+        "seats": 7,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_of_Venezuela",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Action_%28Venezuela%29&oldid=1388976517"
+       },
+       {
+        "name": "Neighborhood Force",
+        "short": "FV",
+        "seats": 4,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_of_Venezuela",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Neighborhood_Force&oldid=1389032737"
+       },
+       {
+        "name": "Venezuela First",
+        "short": "PV",
+        "seats": 2,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_of_Venezuela",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Venezuela_First&oldid=1389033877"
+       },
+       {
+        "name": "Cambiemos Movimiento Ciudadano",
+        "short": "CMC",
+        "seats": 1,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_of_Venezuela",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Cambiemos_Movimiento_Ciudadano&oldid=1389028264"
+       },
+       {
+        "name": "Esperanza por El Cambio",
+        "short": "El Cambio",
+        "seats": 1,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_of_Venezuela",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Esperanza_por_El_Cambio&oldid=1389159201"
+       },
+       {
+        "name": "Copei",
+        "short": "Copei",
+        "seats": 1,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_of_Venezuela",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Copei&oldid=1388980906"
+       },
+       {
+        "name": "Pencil Alliance",
+        "short": "LÁPIZ",
+        "seats": 1,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_of_Venezuela",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Pencil_Alliance&oldid=1389039554"
+       }
+      ]
+     }
+    ],
+    "cabinet": [
+     {
+      "role": "Foreign affairs",
+      "name": "Félix Plasencia",
+      "source": "https://en.wikipedia.org/wiki/Cabinet_of_Venezuela",
+      "note": "Appointed 13 July 2026"
+     },
+     {
+      "role": "Defence",
+      "name": "Gustavo González López",
+      "source": "https://en.wikipedia.org/wiki/Cabinet_of_Venezuela",
+      "note": "Since March 2026"
+     },
+     {
+      "role": "Finance",
+      "name": null,
+      "source": null
+     },
+     {
+      "role": "Interior",
+      "name": "Diosdado Cabello",
+      "source": "https://en.wikipedia.org/wiki/Cabinet_of_Venezuela",
+      "note": "Interior minister"
+     },
+     {
+      "role": "Labour",
+      "name": null,
+      "source": null
+     },
+     {
+      "role": "Health",
+      "name": null,
+      "source": null
+     },
+     {
+      "role": "Environment",
+      "name": null,
+      "source": null
+     }
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-05-25",
+      "what": "Legislative election (National Assembly)",
+      "source": "https://en.wikipedia.org/wiki/2025_Venezuelan_parliamentary_election"
+     },
+     "next": {
+      "date": "2030",
+      "what": "Legislative election (year only, per Wikipedia)",
+      "source": "https://en.wikipedia.org/wiki/National_Assembly_of_Venezuela"
+     }
+    },
+    "notes": "Sides: the National Assembly infobox (en.wikipedia, raw wikitext) groups the rows under 'Majority (256)' (GPPSB 253 and the Indigenous seats 3) and 'Minority (28)' (UNT-UNICA, AD, FV, PV, CMC, El Cambio, Copei, LAPIZ). Those headings are used as the government/opposition side, so the eight minority rows are opp and the Indigenous block is gov (the infobox places it under Majority); this is the infobox's own grouping, not a judgement. Seats: the infobox has no vacant row and its groups add to 284 against a total of 285; the 2025 election article (en.wikipedia, raw wikitext) gives 285 (GPP 256 with the Indigenous seats, Democratic Alliance 13, UNT-UNICA 11, FV 4, LAPIZ 1), a different composition from the infobox. The script rows are kept; the total is not changed without a source that gives the missing seat. Cabinet: Finance, Labour, Health and Environment are null. Tried: mppef.gob.ve (homepage loads but gives no minister text); mpps.gob.ve (Health: page names Carlos Alvarado as Minister but also still calls Nicolas Maduro president, so it is stale and not used); mpppst.gob.ve (403); minec.gob.ve and bcv.org.ve (no response); Wikipedia raw for Ministry of Health (Venezuela) (not an article: error page), Ministry of Economy and Finance (Venezuela), Ministry of Labour and Ecosocialism (no usable article read). Head of government: null (presidential system). Official sites asambleanacional.gob.ve and presidencia.gob.ve returned nothing usable. Flags left: the Indigenous row (a reserved block counted as a party by the checker), the seat total 284 vs 285 (above), and the four empty posts.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Venezuela",
+     "https://en.wikipedia.org/wiki/National_Assembly_of_Venezuela",
+     "https://en.wikipedia.org/wiki/Cabinet_of_Venezuela",
+     "https://en.wikipedia.org/wiki/2025_Venezuelan_parliamentary_election",
+     "https://en.wikipedia.org/wiki/Great_Patriotic_Pole",
+     "https://www.asambleanacional.gob.ve"
+    ]
+   },
+   "issues": [
+    "Venezuela (P108): sent back for ministry-site tries; all values Wikipedia; seats 284 vs 285.",
+    "Venezuela (P108 retry): sides from the NA infobox Majority/Minority headings (gov/opp); Finance/Labour/Health/Environment still empty; mpps.gob.ve stale (names Maduro); seats 284 vs 285 (2025 election article differs from the infobox).",
+    "checker: National Assembly of Venezuela: seats add to 284, total 285"
+   ]
+  }
+ ]
+}

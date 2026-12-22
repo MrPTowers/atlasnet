@@ -1,0 +1,537 @@
+[
+ {
+  "country": "South Korea",
+  "territory": false,
+  "system": {
+   "value": "Unitary presidential constitutional republic",
+   "source": "https://en.wikipedia.org/wiki/Politics_of_South_Korea"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Lee Jae-myung",
+    "source": "https://www.president.go.kr/"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Han Seong-sook",
+    "source": "https://www.opm.go.kr/en/prime/greeting.do"
+   }
+  },
+  "ruling": {
+   "value": "Democratic Party of Korea (single-party cabinet)",
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_Lee_Jae_Myung"
+  },
+  "chambers": [
+   {
+    "name": "National Assembly",
+    "type": "unicameral",
+    "total": 300,
+    "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28South_Korea%29&oldid=1392693217",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Democratic Party",
+      "short": "Democratic",
+      "seats": 161,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Party_of_Korea&oldid=1392689993",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Lee_Jae_Myung"
+     },
+     {
+      "name": "People Power Party",
+      "short": "People Power",
+      "seats": 109,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=People_Power_Party&oldid=1390887056",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28South_Korea%29&oldid=1392693217"
+     },
+     {
+      "name": "Rebuilding Korea Party",
+      "short": "Rebuilding Korea",
+      "seats": 12,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Rebuilding_Korea_Party&oldid=1390566169",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28South_Korea%29&oldid=1392693217"
+     },
+     {
+      "name": "Progressive Party",
+      "short": "Progressive",
+      "seats": 4,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Progressive_Party_%28South_Korea%2C_2017%29&oldid=1389026165",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28South_Korea%29&oldid=1392693217"
+     },
+     {
+      "name": "Reform Party",
+      "short": "Reform",
+      "seats": 3,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Reform_Party_%28South_Korea%29&oldid=1389036770",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28South_Korea%29&oldid=1392693217"
+     },
+     {
+      "name": "Basic Income Party",
+      "short": "Basic Income",
+      "seats": 1,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Basic_Income_Party&oldid=1389029461",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28South_Korea%29&oldid=1392693217"
+     },
+     {
+      "name": "Social Democratic Party",
+      "short": "Social Democratic",
+      "seats": 1,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Social_Democratic_Party_%28South_Korea%29&oldid=1389037618",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28South_Korea%29&oldid=1392693217"
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 8,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": null
+     },
+     {
+      "name": "Vacant",
+      "short": "Vacant",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": null
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Lim Woong-soon",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Lee_Jae_Myung",
+    "note": "Minister of Foreign Affairs, since 17 December 2026"
+   },
+   {
+    "role": "Defence",
+    "name": "Kang Shin-chul",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Lee_Jae_Myung",
+    "note": "Minister of National Defense, since 22 September 2026"
+   },
+   {
+    "role": "Finance",
+    "name": "Lee Hyoung-il",
+    "source": "https://www.moef.go.kr/",
+    "note": "Deputy PM and Minister of Economy and Finance, since 22 September 2026"
+   },
+   {
+    "role": "Interior",
+    "name": "Han Jun-ho",
+    "source": "https://www.korea.kr/briefing/pressReleaseList.do",
+    "note": "Minister of the Interior and Safety, since 15 December 2026"
+   },
+   {
+    "role": "Labour",
+    "name": "Kim Young-hoon",
+    "source": "https://www.korea.kr/briefing/pressReleaseList.do",
+    "note": "Minister of Employment and Labor, since 21 July 2025"
+   },
+   {
+    "role": "Health",
+    "name": "Jeong Eun-kyeong",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Lee_Jae_Myung",
+    "note": "Minister of Health and Welfare, since 21 July 2025"
+   },
+   {
+    "role": "Environment",
+    "name": "Kim Sung-whan",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Lee_Jae_Myung",
+    "note": "Minister of Climate, Energy and Environment, since 21 July 2025"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-06-03",
+    "what": "Presidential election",
+    "source": "https://en.wikipedia.org/wiki/2025_South_Korean_presidential_election"
+   },
+   "next": {
+    "date": "2028-04-12",
+    "what": "National Assembly election (no later than 12 April 2028, legal deadline)",
+    "source": "https://en.wikipedia.org/wiki/Next_South_Korean_legislative_election"
+   }
+  },
+  "notes": "Official: president.go.kr (read 2026-12-21: President Lee Jae-myung). korea.kr press list (Interior Han Jun-ho, Labour Kim Young-hoon). moef.go.kr (Finance minister Lee Hyung-il). Official sites tried (opm.go.kr loaded with curl after redirect): assembly.go.kr (curl 400), mofa.go.kr (curl 307 loop, WebFetch too many redirects), mnd.go.kr, pmo.go.kr, me.go.kr (no response). Prime Minister Han Seong-sook (since 1 July 2026) is now confirmed on the Office for Government Policy Coordination (opm.go.kr/en/prime/greeting.do: 'I am Han Seongsook, the 50th Prime Minister'; profile.do also read), which wins over Wikipedia (Han Seong-sook article, raw wikitext, term start 1 July 2026). The cabinet list and the non-Interior/Labour minister names come from Wikipedia (Cabinet of Lee Jae Myung, raw wikitext, last edit 19 Dec 2026); not confirmed on an official page. Latest legislative election 10 April 2024 is older than the 3 June 2025 presidential election, so 'last' is the presidential one. Seats: script's composition kept (Wikipedia). Basic Income Party set to opp: its nominee for minister (Yong Hye-in) withdrew on 13 September 2026. Independents and vacant seat set to none. Leaders of the National Assembly not included.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Politics_of_South_Korea",
+   "https://www.president.go.kr/",
+   "https://en.wikipedia.org/wiki/Cabinet_of_Lee_Jae_Myung",
+   "https://www.korea.kr/briefing/pressReleaseList.do",
+   "https://www.moef.go.kr/",
+   "https://en.wikipedia.org/wiki/2025_South_Korean_presidential_election",
+   "https://en.wikipedia.org/wiki/Next_South_Korean_legislative_election",
+   "https://en.wikipedia.org/w/index.php?title=South_Korea&oldid=1392640979",
+   "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28South_Korea%29&oldid=1392693217",
+   "https://www.opm.go.kr/en/prime/greeting.do",
+   "https://www.opm.go.kr/en/prime/profile.do",
+   "https://en.wikipedia.org/wiki/Han_Seong-sook"
+  ]
+ },
+ {
+  "country": "Spain",
+  "system": {
+   "value": "Parliamentary monarchy",
+   "source": "https://en.wikipedia.org/wiki/Politics_of_Spain"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "King",
+    "name": "Felipe VI",
+    "source": "https://en.wikipedia.org/wiki/Felipe_VI"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister (caretaker)",
+    "name": "Pedro Sánchez",
+    "source": "https://www.lamoncloa.gob.es/gobierno/composiciondelgobierno/Paginas/index.aspx"
+   }
+  },
+  "ruling": {
+   "value": "PSOE–Sumar coalition (caretaker government since 29 Nov 2026)",
+   "source": "https://www.lamoncloa.gob.es/gobierno/composiciondelgobierno/Paginas/index.aspx"
+  },
+  "chambers": [
+   {
+    "name": "Congress of Deputies",
+    "type": "lower",
+    "total": 350,
+    "source": "https://en.wikipedia.org/w/index.php?title=Congress_of_Deputies&oldid=1392281227",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Spanish Socialist Workers' Party",
+      "short": "PSOE",
+      "seats": 121,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Spanish_Socialist_Workers%27_Party&oldid=1392197910",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Congress_of_Deputies"
+     },
+     {
+      "name": "Sumar",
+      "short": "Sumar",
+      "seats": 26,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Sumar_%28electoral_alliance%29&oldid=1392707793",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Congress_of_Deputies"
+     },
+     {
+      "name": "Republican Left of Catalonia",
+      "short": "ERC",
+      "seats": 7,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Republican_Left_of_Catalonia&oldid=1391219215",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/Congress_of_Deputies"
+     },
+     {
+      "name": "EH Bildu",
+      "short": "EH Bildu",
+      "seats": 6,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=EH_Bildu&oldid=1389933189",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/Congress_of_Deputies"
+     },
+     {
+      "name": "Basque Nationalist Party",
+      "short": "EAJ/PNV",
+      "seats": 5,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Basque_Nationalist_Party&oldid=1390223249",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/Congress_of_Deputies"
+     },
+     {
+      "name": "Mixed Group",
+      "short": "Mixed Group",
+      "seats": 6,
+      "position": null,
+      "positionSource": null,
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/Congress_of_Deputies"
+     },
+     {
+      "name": "People's Party",
+      "short": "PP",
+      "seats": 137,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_Party_%28Spain%29&oldid=1391591719",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Congress_of_Deputies"
+     },
+     {
+      "name": "Vox",
+      "short": "Vox",
+      "seats": 32,
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Vox_%28political_party%29&oldid=1392084702",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Congress_of_Deputies"
+     },
+     {
+      "name": "Together for Catalonia",
+      "short": "Junts",
+      "seats": 7,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Together_for_Catalonia_%282020%29&oldid=1391530033",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Congress_of_Deputies"
+     },
+     {
+      "name": "Mixed Group",
+      "short": "Mixed Group",
+      "seats": 3,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Congress_of_Deputies"
+     }
+    ],
+    "asOf": "2026-12-21"
+   },
+   {
+    "name": "Senate of Spain",
+    "type": "upper",
+    "total": 267,
+    "source": "https://en.wikipedia.org/w/index.php?title=Senate_of_Spain&oldid=1391446889",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Spanish Socialist Workers' Party",
+      "short": "PSOE",
+      "seats": 91,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Spanish_Socialist_Workers%27_Party&oldid=1392197910",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_Spain"
+     },
+     {
+      "name": "Más Madrid",
+      "short": "MM",
+      "seats": 1,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=M%C3%A1s_Madrid&oldid=1391913874",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_Spain"
+     },
+     {
+      "name": "Pacte Progressista",
+      "short": "EiFS",
+      "seats": 1,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Pacte_Progressista&oldid=1389025821",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_Spain"
+     },
+     {
+      "name": "Gomera Socialist Group",
+      "short": "ASG",
+      "seats": 1,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Gomera_Socialist_Group&oldid=1392490010",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_Spain"
+     },
+     {
+      "name": "Geroa Bai",
+      "short": "GBai",
+      "seats": 1,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Geroa_Bai&oldid=1389012706",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_Spain"
+     },
+     {
+      "name": "Left for Independence",
+      "short": "ERC-EH Bildu",
+      "seats": 9,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Left_for_Independence&oldid=1391354038",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_Spain"
+     },
+     {
+      "name": "Basque Nationalist Party",
+      "short": "PNV",
+      "seats": 5,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Basque_Nationalist_Party&oldid=1390223249",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_Spain"
+     },
+     {
+      "name": "Coalició Compromís",
+      "short": "Compromís",
+      "seats": 1,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Coalici%C3%B3_Comprom%C3%ADs&oldid=1392426015",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_Spain"
+     },
+     {
+      "name": "Galician Nationalist Bloc",
+      "short": "BNG",
+      "seats": 1,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Galician_Nationalist_Bloc&oldid=1392266406",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_Spain"
+     },
+     {
+      "name": "Canarian Coalition",
+      "short": "CCa",
+      "seats": 1,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Canarian_Coalition&oldid=1388969831",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Congress_of_Deputies"
+     },
+     {
+      "name": "People's Party",
+      "short": "PP",
+      "seats": 145,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_Party_%28Spain%29&oldid=1391591719",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_Spain"
+     },
+     {
+      "name": "Together for Catalonia",
+      "short": "Junts",
+      "seats": 4,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Together_for_Catalonia_%282020%29&oldid=1391530033",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_Spain"
+     },
+     {
+      "name": "Vox",
+      "short": "Vox",
+      "seats": 3,
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Vox_%28political_party%29&oldid=1392084702",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_Spain"
+     },
+     {
+      "name": "Independent Herrenian Group",
+      "short": "AHI",
+      "seats": 1,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Independent_Herrenian_Group&oldid=1389023515",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_Spain"
+     },
+     {
+      "name": "Navarrese People's Union",
+      "short": "UPN",
+      "seats": 1,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Navarrese_People%27s_Union&oldid=1388975820",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_Spain"
+     },
+     {
+      "name": "Vacant",
+      "short": "Vacant",
+      "seats": 1,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_Spain",
+      "position": null
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "José Manuel Albares",
+    "source": "https://www.lamoncloa.gob.es/gobierno/composiciondelgobierno/Paginas/index.aspx",
+    "note": "Minister of Foreign Affairs, EU and Cooperation (acting)"
+   },
+   {
+    "role": "Defence",
+    "name": "Margarita Robles",
+    "source": "https://www.lamoncloa.gob.es/gobierno/composiciondelgobierno/Paginas/index.aspx",
+    "note": "Minister of Defence (acting)"
+   },
+   {
+    "role": "Finance",
+    "name": "Arcadi España García",
+    "source": "https://www.lamoncloa.gob.es/gobierno/composiciondelgobierno/Paginas/index.aspx",
+    "note": "Minister of Finance (Hacienda) (acting)"
+   },
+   {
+    "role": "Interior",
+    "name": "Fernando Grande-Marlaska",
+    "source": "https://www.lamoncloa.gob.es/gobierno/composiciondelgobierno/Paginas/index.aspx",
+    "note": "Minister of the Interior (acting)"
+   },
+   {
+    "role": "Labour",
+    "name": "Yolanda Díaz",
+    "source": "https://www.lamoncloa.gob.es/gobierno/composiciondelgobierno/Paginas/index.aspx",
+    "note": "Deputy PM and Minister of Labour and Social Economy (acting)"
+   },
+   {
+    "role": "Health",
+    "name": "Mónica García",
+    "source": "https://www.lamoncloa.gob.es/gobierno/composiciondelgobierno/Paginas/index.aspx",
+    "note": "Minister of Health (Sanidad) (acting)"
+   },
+   {
+    "role": "Environment",
+    "name": "Sara Aagesen",
+    "source": "https://www.lamoncloa.gob.es/gobierno/composiciondelgobierno/Paginas/index.aspx",
+    "note": "Deputy PM and Minister for Ecological Transition and Demographic Challenge (acting)"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2026-11-29",
+    "what": "General election (Congress and Senate); results provisional, not yet certified",
+    "source": "https://www.ine.es/dyngs/Prensa/es/EG2026.htm"
+   },
+   "next": {
+    "date": "2030-11",
+    "what": "General election (legal deadline: Congress term ends four years after the 2026 election, Constitution art. 68; no date set)",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+   }
+  },
+  "notes": "Caretaker government: the Moncloa composition page says 'en funciones' for every minister and Wikipedia's Pedro Sánchez article says caretaker since 29 Nov 2026. Chambers: the 29 Nov 2026 general election is not certified (no proclamation found: JEC pages return 403; the Interior results site did not resolve; Wikipedia's 2026 article cites provisional Interior results only), so the 15th Cortes composition from the script is kept (asOf is the check date). Official pages tried: lamoncloa.gob.es (loaded, cabinet used), congreso.es and senado.es (403 to curl and WebFetch), juntaelectoralcentral.es (403), resultados.interior.gob.es (no DNS). INE press note used for the election date. Senate: the script's groups sum to 266 against the 267 seats in the infobox; one 'Vacant' seat row added (sourced to the Senate article, not an official vacancy list). Congress: 'Mixed Group' appears twice in the script's rows (6 supported, 3 opposition, per the outgoing box); they are different groups with the same name and no party infobox, so their positions are null. Canarian Coalition: opp in both chambers by the owner's decision (DECIDED: follow the Congress). The Congress article (raw wikitext) lists CCa (1) under Opposition; the Senate article's 'Supported by' reading is overridden. Sourced to the Congress article. Head of state and system: English Wikipedia (Felipe VI, Politics of Spain); the Moncloa page does not show the King. Cabinet posts are from the Moncloa composition page (official), all marked acting. Owner decisions applied: 29 Nov 2026 election kept uncertified with the 15th Cortes composition (congreso.es, senado.es, juntaelectoralcentral.es all 403 to curl; infoelectoral.interior.gob.es no response). Checker flags left on purpose: the two 'Mixed Group' rows (Congress, supported 6 / opposition 3) have no party infobox (position null) and the same name with different sides; the Senate Mixed group is not in the script.",
+  "sources": [
+   "https://www.lamoncloa.gob.es/gobierno/composiciondelgobierno/Paginas/index.aspx",
+   "https://www.ine.es/dyngs/Prensa/es/EG2026.htm",
+   "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+   "https://en.wikipedia.org/wiki/Politics_of_Spain",
+   "https://en.wikipedia.org/wiki/Felipe_VI",
+   "https://en.wikipedia.org/wiki/Pedro_S%C3%A1nchez",
+   "https://en.wikipedia.org/wiki/Congress_of_Deputies",
+   "https://en.wikipedia.org/wiki/Senate_of_Spain",
+   "https://en.wikipedia.org/wiki/2026_Spanish_general_election",
+   "https://en.wikipedia.org/wiki/Más_Madrid"
+  ]
+ }
+]

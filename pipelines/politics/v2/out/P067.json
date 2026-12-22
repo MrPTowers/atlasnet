@@ -1,0 +1,344 @@
+[
+ {
+  "country": "Eswatini",
+  "system": {
+   "value": "Unitary absolute monarchy (elective), no political parties",
+   "source": "https://en.wikipedia.org/wiki/Eswatini"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "King (Ngwenyama)",
+    "name": "Mswati III",
+    "source": "https://en.wikipedia.org/wiki/Eswatini"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Russell Dlamini",
+    "source": "https://en.wikipedia.org/wiki/Eswatini"
+   }
+  },
+  "ruling": {
+   "value": "Royal government; no parties (elections are non-partisan)",
+   "source": "https://en.wikipedia.org/wiki/House_of_Assembly_of_Eswatini"
+  },
+  "chambers": [
+   {
+    "name": "Senate of Eswatini",
+    "type": "upper",
+    "total": 31,
+    "source": "https://en.wikipedia.org/w/index.php?title=Senate_of_Eswatini&oldid=1388746673",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Appointed by the King",
+      "short": "Appointed by the King",
+      "seats": 20,
+      "position": null,
+      "positionSource": null,
+      "side": "none"
+     },
+     {
+      "name": "Indirectly elected (House of Assembly)",
+      "short": "Indirectly elected (House of Assembly)",
+      "seats": 10,
+      "position": null,
+      "positionSource": null,
+      "side": "none"
+     },
+     {
+      "name": "Vacant",
+      "short": "Vacant",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "none"
+     }
+    ]
+   },
+   {
+    "name": "House of Assembly of Eswatini",
+    "type": "lower",
+    "total": 76,
+    "source": "https://en.wikipedia.org/w/index.php?title=House_of_Assembly_of_Eswatini&oldid=1392128045",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Independents",
+      "short": "Independents",
+      "seats": 59,
+      "position": null,
+      "positionSource": null,
+      "side": "none"
+     },
+     {
+      "name": "Nominated",
+      "short": "Nominated",
+      "seats": 10,
+      "position": null,
+      "positionSource": null,
+      "side": "none"
+     },
+     {
+      "name": "Attorney general",
+      "short": "Attorney general",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "none"
+     },
+     {
+      "name": "Vacant or unreported",
+      "short": "Vacant or unreported",
+      "seats": 6,
+      "position": null,
+      "positionSource": null,
+      "side": "none"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Pholile Shakantu",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Eswatini",
+    "note": "Minister of Foreign Affairs and International Cooperation"
+   },
+   {
+    "role": "Defence",
+    "name": null,
+    "source": null,
+    "note": "No defence ministry in the cabinet list"
+   },
+   {
+    "role": "Finance",
+    "name": "Neal Rijkenberg",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Eswatini"
+   },
+   {
+    "role": "Interior",
+    "name": "Lindiwe Dlamini",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Eswatini",
+    "note": "Minister of Home Affairs; the Wikipedia list gives 'Princess Lindiwe', surname from CIA page https://www.cia.gov/resources/world-leaders/historical-data/2026-may/eswatini/"
+   },
+   {
+    "role": "Labour",
+    "name": "Phila Buthelezi",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Eswatini",
+    "note": "Labour & Social Security"
+   },
+   {
+    "role": "Health",
+    "name": "Mduduzi Matsebula",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Eswatini"
+   },
+   {
+    "role": "Environment",
+    "name": "Jane Mkhonta-Simelane",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Eswatini",
+    "note": "Minister of Tourism and Environmental Affairs"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2023-09-29",
+    "what": "House of Assembly (general) election",
+    "source": "https://en.wikipedia.org/wiki/House_of_Assembly_of_Eswatini"
+   },
+   "next": {
+    "date": "2028",
+    "what": "House of Assembly (general) election, five-year term; no date set",
+    "source": "https://en.wikipedia.org/wiki/House_of_Assembly_of_Eswatini"
+   }
+  },
+  "notes": "Official sites not reachable: gov.sz and parliament.gov.sz (curl: no response; WebFetch: timeout). Everything is from Wikipedia. Head of government: PM Russell Dlamini in the infobox (since 7 Nov 2023). Cabinet: the Wikipedia list dates from the 13 Nov 2023 cabinet; CIA page checked (last updated 2024) matches it, but no 2026 list was found, so ministers may have changed: verify on gov.sz. House: the infobox says 76 seats, currently 70 (groups 59+10+1); the article body says 'currently sixty-six', unresolved. The 6 difference is shown as 'Vacant or unreported'. Senate: infobox says 31 seats, currently 30; the 1 gap is shown as 'Vacant'. Neither chamber has parties, so all rows are side none. Attorney general and speaker: the Speaker (Jabulani Mabuza) is elected from outside the House and is not counted in the groups. Defence: no ministry in the list (null). Parliament: House 5-year terms, Senate 5-year terms.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eswatini",
+   "https://en.wikipedia.org/wiki/House_of_Assembly_of_Eswatini",
+   "https://en.wikipedia.org/wiki/Senate_of_Eswatini",
+   "https://en.wikipedia.org/wiki/Cabinet_of_Eswatini",
+   "https://www.cia.gov/resources/world-leaders/historical-data/2026-may/eswatini/"
+  ]
+ },
+ {
+  "country": "Slovakia",
+  "system": {
+   "value": "Unitary parliamentary republic",
+   "source": "https://en.wikipedia.org/wiki/Slovakia"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Peter Pellegrini",
+    "source": "https://en.wikipedia.org/wiki/Slovakia"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Robert Fico",
+    "source": "https://en.wikipedia.org/wiki/Fico%27s_Fourth_Cabinet"
+   }
+  },
+  "ruling": {
+   "value": "Smer, Hlas and SNS coalition (Fico's Fourth Cabinet), minority since Nov 2026",
+   "source": "https://en.wikipedia.org/wiki/Fico%27s_Fourth_Cabinet"
+  },
+  "chambers": [
+   {
+    "name": "National Council of Slovakia",
+    "type": "unicameral",
+    "total": 150,
+    "source": "https://en.wikipedia.org/w/index.php?title=National_Council_of_Slovakia&oldid=1388743157",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Direction – Social Democracy",
+      "short": "Smer",
+      "seats": 41,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Direction_%E2%80%93_Social_Democracy&oldid=1392322942",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Fico%27s_Fourth_Cabinet"
+     },
+     {
+      "name": "Voice – Social Democracy",
+      "short": "Hlas",
+      "seats": 25,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Voice_%E2%80%93_Social_Democracy&oldid=1391218048",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Fico%27s_Fourth_Cabinet"
+     },
+     {
+      "name": "Slovak National Party",
+      "short": "SNS",
+      "seats": 8,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Slovak_National_Party&oldid=1388977701",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Fico%27s_Fourth_Cabinet"
+     },
+     {
+      "name": "Non-affiliated",
+      "short": "Non-affiliated",
+      "seats": 4,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Council_of_Slovakia"
+     },
+     {
+      "name": "Progressive Slovakia",
+      "short": "PS",
+      "seats": 33,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Progressive_Slovakia&oldid=1391631969",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Council_of_Slovakia"
+     },
+     {
+      "name": "Slovakia",
+      "short": "S – ZĽ",
+      "seats": 12,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Slovakia_Movement&oldid=1392220165",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Council_of_Slovakia"
+     },
+     {
+      "name": "Christian Democratic Movement",
+      "short": "KDH",
+      "seats": 12,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Christian_Democratic_Movement&oldid=1391867706",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Council_of_Slovakia"
+     },
+     {
+      "name": "Freedom and Solidarity",
+      "short": "SaS",
+      "seats": 12,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Freedom_and_Solidarity&oldid=1389006778",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Council_of_Slovakia"
+     },
+     {
+      "name": "Non-affiliated",
+      "short": "Non-affiliated",
+      "seats": 3,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Council_of_Slovakia"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Juraj Blanár",
+    "source": "https://en.wikipedia.org/wiki/Fico%27s_Fourth_Cabinet",
+    "note": "Minister of Foreign and European Affairs"
+   },
+   {
+    "role": "Defence",
+    "name": "Robert Kaliňák",
+    "source": "https://en.wikipedia.org/wiki/Fico%27s_Fourth_Cabinet",
+    "note": "Deputy Prime Minister and Minister of Defence"
+   },
+   {
+    "role": "Finance",
+    "name": "Ladislav Kamenický",
+    "source": "https://en.wikipedia.org/wiki/Fico%27s_Fourth_Cabinet",
+    "note": "Minister of Finance"
+   },
+   {
+    "role": "Interior",
+    "name": "Matúš Šutaj Eštok",
+    "source": "https://en.wikipedia.org/wiki/Fico%27s_Fourth_Cabinet",
+    "note": "Minister of Interior"
+   },
+   {
+    "role": "Labour",
+    "name": "Erik Tomáš",
+    "source": "https://en.wikipedia.org/wiki/Fico%27s_Fourth_Cabinet",
+    "note": "Minister of Labour, Social Affairs and Family"
+   },
+   {
+    "role": "Health",
+    "name": "Kamil Šaško",
+    "source": "https://en.wikipedia.org/wiki/Fico%27s_Fourth_Cabinet",
+    "note": "Minister of Health"
+   },
+   {
+    "role": "Environment",
+    "name": "Robert Fico",
+    "source": "https://en.wikipedia.org/wiki/Fico%27s_Fourth_Cabinet",
+    "note": "Acting Minister of Environment since 30 Sep 2026, after Tomáš Taraba was dismissed by parliament"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2023-09-30",
+    "what": "Legislative election (National Council)",
+    "source": "https://en.wikipedia.org/wiki/National_Council_of_Slovakia"
+   },
+   "next": {
+    "date": "2027-09-25",
+    "what": "Legislative election; legal deadline (by 25 Sep 2027), no date set",
+    "source": "https://en.wikipedia.org/wiki/National_Council_of_Slovakia"
+   }
+  },
+  "notes": "Official sites: vlada.gov.sk loads with curl but shows only a maintenance notice (no cabinet or ministers); nrsr.sk returns 403 to both curl and WebFetch; gov.sk certificate is for another host. Everything is from Wikipedia (Fico's Fourth Cabinet, National Council, Slovakia). Seats are the script's (Wikipedia infobox 78/72, total 150, not changed). The same article's text says the government fell to 75 seats after Taraba's dismissal and a Hlas MP left; the infobox seat rows were not changed because no official composition could be read. Verify on nrsr.sk. Non-affiliated is listed twice (4 in government, 3 in opposition) as on the infobox; check_out.py treats it as a party (side must be one), so it is flagged for that reason. Its position is null because it is not a party. Cabinet: Environment is held by PM Fico in an acting capacity. Health: Šaško since 10 Oct 2024 (Dolinková before). Elections: 25 Sep 2027 is the constitutional deadline (4-year term), no date fixed. Checker flags left on purpose: Non-affiliated appears on both sides (4 government, 3 opposition, two separate infobox groups, not one party) and has null position (not a party).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Slovakia",
+   "https://en.wikipedia.org/wiki/Fico%27s_Fourth_Cabinet",
+   "https://en.wikipedia.org/wiki/National_Council_of_Slovakia",
+   "https://www.vlada.gov.sk/"
+  ]
+ }
+]

@@ -1,0 +1,306 @@
+[
+ {
+  "country": "Georgia",
+  "system": {
+   "value": "Unitary parliamentary republic",
+   "source": "https://en.wikipedia.org/wiki/Government_of_Georgia_(country)"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Mikheil Kavelashvili",
+    "source": "https://en.wikipedia.org/wiki/President_of_Georgia"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Irakli Kobakhidze",
+    "source": "https://en.wikipedia.org/wiki/Government_of_Georgia_(country)"
+   }
+  },
+  "ruling": {
+   "value": "Georgian Dream",
+   "source": "https://en.wikipedia.org/wiki/Government_of_Georgia_(country)"
+  },
+  "chambers": [
+   {
+    "name": "Parliament of Georgia",
+    "type": "unicameral",
+    "total": 150,
+    "source": "https://en.wikipedia.org/w/index.php?title=Parliament_of_Georgia&oldid=1388746406",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Georgian Dream",
+      "short": "Georgian Dream",
+      "seats": 78,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Government_of_Georgia_(country)",
+      "position": null,
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Georgian_Dream&oldid=1389044160"
+     },
+     {
+      "name": "For Georgia",
+      "short": "For Georgia",
+      "seats": 12,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Parliament_of_Georgia",
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=For_Georgia&oldid=1389046815"
+     },
+     {
+      "name": "People's Power",
+      "short": "People's Power",
+      "seats": 8,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Parliament_of_Georgia",
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_Power_%28Georgia%29&oldid=1389034624"
+     },
+     {
+      "name": "European Socialists",
+      "short": "European Socialists",
+      "seats": 3,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Parliament_of_Georgia",
+      "position": null,
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=European_Socialists_%28Georgia%29&oldid=1389032197"
+     },
+     {
+      "name": "Vacant",
+      "short": "Vacant",
+      "seats": 49,
+      "side": "none",
+      "sideSource": null,
+      "position": null,
+      "positionSource": null
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Maka Botchorishvili",
+    "source": "https://mfa.gov.ge/",
+    "note": "Vice Prime Minister and Minister of Foreign Affairs (title as on mfa.gov.ge, 17 Dec 2026 item); Wikipedia spells it Bochorishvili"
+   },
+   {
+    "role": "Defence",
+    "name": "Irakli Chikovani",
+    "source": "https://en.wikipedia.org/wiki/Government_of_Georgia_(country)",
+    "note": "Minister of Defence since 8 Feb 2024 (Wikipedia; ministry site blocked)"
+   },
+   {
+    "role": "Finance",
+    "name": "Lasha Khutsishvili",
+    "source": "https://en.wikipedia.org/wiki/Government_of_Georgia_(country)",
+    "note": "Minister of Finance since 1 Apr 2021 (Wikipedia; ministry site unreachable)"
+   },
+   {
+    "role": "Interior",
+    "name": "Gela Geladze",
+    "source": "https://en.wikipedia.org/wiki/Government_of_Georgia_(country)",
+    "note": "Minister of Internal Affairs since 28 May 2025"
+   },
+   {
+    "role": "Labour",
+    "name": "Mikheil Sarjveladze",
+    "source": "https://en.wikipedia.org/wiki/Government_of_Georgia_(country)",
+    "note": "Minister of IDPs from the Occupied Territories, Labour, Health and Social Affairs since 11 Mar 2024 (same post as Health)"
+   },
+   {
+    "role": "Health",
+    "name": "Mikheil Sarjveladze",
+    "source": "https://en.wikipedia.org/wiki/Government_of_Georgia_(country)",
+    "note": "Minister of IDPs from the Occupied Territories, Labour, Health and Social Affairs since 11 Mar 2024 (same post as Labour)"
+   },
+   {
+    "role": "Environment",
+    "name": "Davit Songhulashvili",
+    "source": "https://en.wikipedia.org/wiki/Government_of_Georgia_(country)",
+    "note": "Minister of Environmental Protection and Agriculture since 30 Nov 2024"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2024-12-14",
+    "what": "Presidential election (indirect, by Electoral College); parliamentary election 26 Oct 2024",
+    "source": "https://en.wikipedia.org/wiki/President_of_Georgia"
+   },
+   "next": {
+    "date": "2028",
+    "what": "Parliamentary election (due by 2028; no date set)",
+    "source": "https://en.wikipedia.org/wiki/Next_Georgian_parliamentary_election"
+   }
+  },
+  "notes": "Official pages tried: parliament.ge (403 to curl and WebFetch), cec.gov.ge (403), gov.ge and president.gov.ge (no connection), mfa.gov.ge (loads; used for Foreign Affairs), mod.gov.ge (403), finance/moia/moe.gov.ge (no connection). Leaders, system, ruling, defence, finance, interior, labour, health and environment rest on Wikipedia (fallback). Seats are the script's (Wikipedia, which shows For Georgia back in parliament since Oct 2025 and 49 vacant seats); not checked against parliament.ge. Sides: Georgian Dream holds all ministries (gov); other parties are opposition per Wikipedia's Parliament article. Position null for Georgian Dream and European Socialists: their Wikipedia infoboxes give no position value in the script's read. Presidential election on 14 Dec 2024 is the latest national election (later than the 26 Oct 2024 legislative); the presidency is contested by the opposition (see President of Georgia article).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Government_of_Georgia_(country)",
+   "https://en.wikipedia.org/wiki/President_of_Georgia",
+   "https://en.wikipedia.org/w/index.php?title=Parliament_of_Georgia&oldid=1388746406",
+   "https://en.wikipedia.org/wiki/Parliament_of_Georgia",
+   "https://en.wikipedia.org/wiki/2024_Georgian_parliamentary_election",
+   "https://en.wikipedia.org/wiki/Next_Georgian_parliamentary_election",
+   "https://mfa.gov.ge/",
+   "https://en.wikipedia.org/wiki/Georgian_Dream",
+   "https://en.wikipedia.org/wiki/For_Georgia",
+   "https://en.wikipedia.org/wiki/People%27s_Power_(Georgia)",
+   "https://en.wikipedia.org/wiki/European_Socialists_(Georgia)"
+  ]
+ },
+ {
+  "country": "St. Kitts and Nevis",
+  "system": {
+   "value": "Federal parliamentary constitutional monarchy",
+   "source": "https://en.wikipedia.org/wiki/Politics_of_Saint_Kitts_and_Nevis"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "King (represented by Governor-General Marcella Liburd, since 1 Feb 2023)",
+    "name": "Charles III",
+    "source": "https://en.wikipedia.org/wiki/Politics_of_Saint_Kitts_and_Nevis"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Terrance Drew",
+    "source": "https://www.gov.kn/"
+   }
+  },
+  "ruling": {
+   "value": "St Kitts and Nevis Labour Party",
+   "source": "https://www.gov.kn/"
+  },
+  "chambers": [
+   {
+    "name": "National Assembly",
+    "type": "unicameral",
+    "total": 15,
+    "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Saint_Kitts_and_Nevis%29&oldid=1388747411",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Saint Kitts and Nevis Labour Party",
+      "short": "SKNLP",
+      "seats": 6,
+      "side": "gov",
+      "sideSource": "https://www.gov.kn/",
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Saint_Kitts_and_Nevis_Labour_Party&oldid=1388979951"
+     },
+     {
+      "name": "Concerned Citizens' Movement",
+      "short": "CCM",
+      "seats": 3,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Saint_Kitts_and_Nevis)",
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Concerned_Citizens%27_Movement&oldid=1388979939"
+     },
+     {
+      "name": "People's Action Movement",
+      "short": "PAM",
+      "seats": 1,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Saint_Kitts_and_Nevis)",
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_Action_Movement&oldid=1388979949"
+     },
+     {
+      "name": "People's Labour Party",
+      "short": "PLP",
+      "seats": 1,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Saint_Kitts_and_Nevis)",
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_Labour_Party_%28Saint_Kitts_and_Nevis%29&oldid=1389020174"
+     },
+     {
+      "name": "Senators",
+      "short": "Senators",
+      "seats": 3,
+      "side": "none",
+      "sideSource": null,
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Ex officio",
+      "short": "Ex officio",
+      "seats": 1,
+      "side": "none",
+      "sideSource": null,
+      "position": null,
+      "positionSource": null
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Denzil Douglas",
+    "source": "https://www.gov.kn/",
+    "note": "Foreign Affairs, International Trade, Industry, Commerce and Consumer Affairs, Economic Development (gov.kn)"
+   },
+   {
+    "role": "Defence",
+    "name": "Terrance Drew",
+    "source": "https://www.gov.kn/",
+    "note": "Prime Minister; holds National Security (gov.kn); no separate defence ministry listed"
+   },
+   {
+    "role": "Finance",
+    "name": "Terrance Drew",
+    "source": "https://www.gov.kn/",
+    "note": "Prime Minister and Minister of Finance (gov.kn)"
+   },
+   {
+    "role": "Interior",
+    "name": null,
+    "source": null,
+    "note": "No interior ministry listed; Citizenship and Immigration sits with the Prime Minister (gov.kn)"
+   },
+   {
+    "role": "Labour",
+    "name": "Marsha Henderson",
+    "source": "https://www.gov.kn/",
+    "note": "Tourism, Civil Aviation, International Transport, Employment and Labour (gov.kn)"
+   },
+   {
+    "role": "Health",
+    "name": "Terrance Drew",
+    "source": "https://www.gov.kn/",
+    "note": "Prime Minister; Health and Social Security (gov.kn)"
+   },
+   {
+    "role": "Environment",
+    "name": "Joyelle Clarke",
+    "source": "https://www.gov.kn/",
+    "note": "Senator; Sustainable Development, Environment, Climate Action and Constituency Empowerment (gov.kn menu)"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2022-08-05",
+    "what": "Legislative election",
+    "source": "https://en.wikipedia.org/wiki/2022_Saint_Kitts_and_Nevis_general_election"
+   },
+   "next": {
+    "date": "2027",
+    "what": "Legislative election (due by 2027; five-year term from the first sitting, 6 Aug 2022; no date set)",
+    "source": "https://en.wikipedia.org/wiki/2022_Saint_Kitts_and_Nevis_general_election"
+   }
+  },
+  "notes": "Official pages: gov.kn loads (used for Prime Minister, Labour, Foreign Affairs, Environment and Health); sknis.gov.kn/cabinet loads but is dated 2021 (names Harris as PM, not used). ec.gov.kn and nationalassembly.gov.kn: no connection. Head of state is King Charles III, represented by Governor-General Dame Marcella Liburd (Wikipedia). The Drew ministry was sworn in 15 Aug 2022 (Wikipedia). Seats are the script's (Wikipedia): 11 elected, 3 appointed senators, 1 ex officio (Attorney General). Senators and Ex officio rows have side none: appointed or ex officio blocks, no party; no source states a party alignment for them. Gov.kn lists no Interior post and no defence post; Defence is recorded as the Prime Minister's National Security portfolio. Environment is listed on gov.kn's menu only, without a start date.",
+  "sources": [
+   "https://www.gov.kn/",
+   "https://www.sknis.gov.kn/cabinet",
+   "https://en.wikipedia.org/wiki/Drew_ministry_(Saint_Kitts_and_Nevis)",
+   "https://en.wikipedia.org/wiki/National_Assembly_(Saint_Kitts_and_Nevis)",
+   "https://en.wikipedia.org/wiki/2022_Saint_Kitts_and_Nevis_general_election",
+   "https://en.wikipedia.org/wiki/Politics_of_Saint_Kitts_and_Nevis"
+  ]
+ }
+]

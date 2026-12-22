@@ -1,0 +1,486 @@
+{
+ "job": "R040",
+ "countries": [
+  {
+   "country": "Senegal",
+   "current": {
+    "country": "Senegal",
+    "system": {
+     "value": "Presidential republic (Prime Minister appointed by the president)",
+     "source": "https://en.wikipedia.org/wiki/Politics_of_Senegal"
+    },
+    "leaders": {
+     "headOfState": {
+      "title": "President",
+      "name": "Bassirou Diomaye Faye",
+      "source": "https://www.presidence.sn/"
+     },
+     "headOfGovernment": {
+      "title": "Prime Minister",
+      "name": "Ahmadou Al Aminou Lo",
+      "source": "https://primature.sn/le-gouvernement"
+     }
+    },
+    "ruling": {
+     "value": "Government of PM Ahmadou Al Aminou Lo (formed 1 June 2026; PASTEF declined to join)",
+     "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Senegal%29&oldid=1388746646"
+    },
+    "chambers": [
+     {
+      "name": "National Assembly",
+      "type": "unicameral",
+      "total": 165,
+      "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Senegal%29&oldid=1388746646",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "PASTEF",
+        "short": "PASTEF",
+        "seats": 130,
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=PASTEF&oldid=1389033710",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/PASTEF"
+       },
+       {
+        "name": "Takku Wallu Sénégal",
+        "short": "Takku Wallu Sénégal",
+        "seats": 16,
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Takku_Wallu_S%C3%A9n%C3%A9gal&oldid=1389038695",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Senegal%29&oldid=1388746646"
+       },
+       {
+        "name": "Jàmm ak Njariñ",
+        "short": "Jàmm ak Njariñ",
+        "seats": 7,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=J%C3%A0mm_ak_Njari%C3%B1&oldid=1389038705",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Senegal%29&oldid=1388746646"
+       },
+       {
+        "name": "Sàmm Sa Kàddu",
+        "short": "Sàmm Sa Kàddu",
+        "seats": 3,
+        "position": "big-tent",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=S%C3%A0mm_Sa_K%C3%A0ddu&oldid=1389038698",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Senegal%29&oldid=1388746646"
+       },
+       {
+        "name": "The March of the Territories / Andu Nawlé",
+        "short": "Andu Nawlé",
+        "seats": 2,
+        "position": null,
+        "positionSource": null,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Senegal%29&oldid=1388746646"
+       },
+       {
+        "name": "Farlu",
+        "short": "Farlu",
+        "seats": 1,
+        "position": null,
+        "positionSource": null,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Senegal%29&oldid=1388746646"
+       },
+       {
+        "name": "The Nationalists / Jël Linu Moom",
+        "short": "Jël Linu Moom",
+        "seats": 1,
+        "position": null,
+        "positionSource": null,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Senegal%29&oldid=1388746646"
+       },
+       {
+        "name": "Kiraay ak Natangue",
+        "short": "Kiraay ak Natangue",
+        "seats": 1,
+        "position": null,
+        "positionSource": null,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Senegal%29&oldid=1388746646"
+       },
+       {
+        "name": "Sénégaal Kese",
+        "short": "Sénégaal Kese",
+        "seats": 1,
+        "position": null,
+        "positionSource": null,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Senegal%29&oldid=1388746646"
+       },
+       {
+        "name": "Sopi Senegal",
+        "short": "Sopi Senegal",
+        "seats": 1,
+        "position": null,
+        "positionSource": null,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Senegal%29&oldid=1388746646"
+       },
+       {
+        "name": "And Ci Koolutè Nguir Senegal",
+        "short": "And Ci Koolutè",
+        "seats": 1,
+        "position": null,
+        "positionSource": null,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Senegal%29&oldid=1388746646"
+       },
+       {
+        "name": "And Beesal Sénégal",
+        "short": "And Beesal Sénégal",
+        "seats": 1,
+        "position": null,
+        "positionSource": null,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Senegal%29&oldid=1388746646"
+       }
+      ],
+      "asOf": "2026-12-21"
+     }
+    ],
+    "cabinet": [
+     {
+      "role": "Foreign affairs",
+      "name": "Cheikh Niang",
+      "source": "https://primature.sn/le-gouvernement",
+      "note": "Ministre de l'Intégration africaine, des Affaires étrangères et des Sénégalais de l'extérieur"
+     },
+     {
+      "role": "Defence",
+      "name": "Yankoba Dieme",
+      "source": "https://primature.sn/le-gouvernement",
+      "note": "Ministre des Forces armées"
+     },
+     {
+      "role": "Finance",
+      "name": "Cheikh Diba",
+      "source": "https://primature.sn/le-gouvernement",
+      "note": "Ministre de l'Économie, des Finances et du Plan; Bassirou Sarr is minister attached for the Budget"
+     },
+     {
+      "role": "Interior",
+      "name": "Mouhamadou Makhtar Cissé",
+      "source": "https://primature.sn/le-gouvernement",
+      "note": "Ministre de l'Intérieur et de la Sécurité publique"
+     },
+     {
+      "role": "Labour",
+      "name": "Mamadou Lamine Diante",
+      "source": "https://www.presidence.sn/fr/institutions/le-gouvernement",
+      "note": "Ministre de la Fonction publique, du Travail et de la Réforme du Service public"
+     },
+     {
+      "role": "Health",
+      "name": "Ibrahima Sy",
+      "source": "https://primature.sn/le-gouvernement",
+      "note": "Ministre de la Santé et de l'Hygiène publique"
+     },
+     {
+      "role": "Environment",
+      "name": "Aliou Gori Diouf",
+      "source": "https://www.presidence.sn/fr/institutions/le-gouvernement",
+      "note": "Ministre de l'Environnement et de la Transition écologique"
+     }
+    ],
+    "elections": {
+     "last": {
+      "date": "2024-11-17",
+      "what": "Legislative election",
+      "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Senegal%29&oldid=1388746646"
+     },
+     "next": {
+      "date": "2029",
+      "what": "Legislative election (five-year term; no date set)",
+      "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Senegal%29&oldid=1388746646"
+     }
+    },
+    "notes": "Official pages read: primature.sn/le-gouvernement and presidence.sn/fr/institutions/le-gouvernement (cabinet, read by curl and WebFetch), presidence.sn (head of state), finances.gouv.sn, interieur.gouv.sn (titles confirm). assemblee-nationale.sn did not load (curl 000; an unrelated router page at another host); so the Assembly seat counts are the Wikipedia figures from the script (sourceType wikipedia), not official counts. PASTEF (130 seats) is shown as opp: Sonko, its leader and the Assembly president since 26 May 2026, said on 1 June 2026 the party would not join the government, though several members did join in personal capacity (Al Jazeera, 2 June 2026, cited via the PASTEF Wikipedia article). Minor parties are opp by the default rule; their ministers' party affiliations were not checked. Positions null for Andu Nawlé, Farlu, Jël Linu Moom, Kiraay ak Natangue, Sénégaal Kese, Sopi Senegal, And Ci Koolutè, And Beesal Sénégal: no position in their Wikipedia infoboxes. The next election year 2029 is from the Assembly article's next-election field; no official calendar date read. Government formed 1 June 2026 after Faye dismissed PM Sonko on 22 May 2026.",
+    "sources": [
+     "https://primature.sn/le-gouvernement",
+     "https://www.presidence.sn/fr/institutions/le-gouvernement",
+     "https://www.presidence.sn/",
+     "https://www.finances.gouv.sn/",
+     "https://www.interieur.gouv.sn/",
+     "https://en.wikipedia.org/wiki/Ahmadou_Al_Aminou_Lo",
+     "https://en.wikipedia.org/wiki/PASTEF",
+     "https://www.aljazeera.com/news/2026/6/2/senegal-president-names-government-boycotted-by-ally-turned-rival",
+     "https://en.wikipedia.org/wiki/Politics_of_Senegal",
+     "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Senegal%29&oldid=1388746646"
+    ]
+   },
+   "issues": [
+    "DECIDED Senegal (P061): PASTEF (130 of 165 seats) marked opp after Sonko's 1 June 2026 statement that it won't join the Lo government: verify carefully (president's own party); minor-party sides by default rule.",
+    "DECIDED: Senegal: verify PASTEF's side from an official or news source before setting it."
+   ]
+  },
+  {
+   "country": "Serbia",
+   "current": {
+    "country": "Serbia",
+    "system": {
+     "value": "Parliamentary republic",
+     "source": "https://en.wikipedia.org/wiki/Government_of_Serbia"
+    },
+    "leaders": {
+     "headOfState": {
+      "title": "Acting President",
+      "name": "Aleksandar Čupić",
+      "source": "https://en.wikipedia.org/wiki/2026_Serbian_presidential_election"
+     },
+     "headOfGovernment": {
+      "title": "Prime Minister (caretaker)",
+      "name": "Đuro Macut",
+      "source": "https://www.srbija.gov.rs/sastav/177/sastav-vlade.php"
+     }
+    },
+    "ruling": {
+     "value": "Caretaker SNS-led cabinet (Macut cabinet)",
+     "source": "https://en.wikipedia.org/wiki/Cabinet_of_%C4%90uro_Macut"
+    },
+    "chambers": [
+     {
+      "name": "National Assembly",
+      "type": "unicameral",
+      "total": 250,
+      "source": "https://en.wikipedia.org/wiki/National_Assembly_(Serbia)",
+      "sourceType": "wikipedia",
+      "asOf": "2026-12-21",
+      "parties": [
+       {
+        "name": "Student List",
+        "short": "SL",
+        "seats": 140,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/2026_Serbian_parliamentary_election",
+        "position": "big-tent",
+        "positionSource": "https://en.wikipedia.org/wiki/Student_List"
+       },
+       {
+        "name": "Serbian Progressive Party",
+        "short": "SNS",
+        "seats": 86,
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_%C4%90uro_Macut",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/wiki/Serbian_Progressive_Party"
+       },
+       {
+        "name": "Serbian Radical Party",
+        "short": "SRS",
+        "seats": 4,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_%C4%90uro_Macut",
+        "position": "far-right",
+        "positionSource": "https://en.wikipedia.org/wiki/Serbian_Radical_Party"
+       },
+       {
+        "name": "PUPS – Solidarity and Justice",
+        "short": "PUPS",
+        "seats": 3,
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_%C4%90uro_Macut",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Bosniak-Serb Alliance",
+        "short": "BOSS",
+        "seats": 1,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_%C4%90uro_Macut",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "People's Peasant Party",
+        "short": "NSS",
+        "seats": 1,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_%C4%90uro_Macut",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/wiki/People%27s_Peasant_Party"
+       },
+       {
+        "name": "Workers' Party",
+        "short": "RP",
+        "seats": 1,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_%C4%90uro_Macut",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Serbian Party Oathkeepers",
+        "short": "SSZ",
+        "seats": 1,
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_%C4%90uro_Macut",
+        "position": "far-right",
+        "positionSource": "https://en.wikipedia.org/wiki/Serbian_Party_Oathkeepers"
+       },
+       {
+        "name": "United Peasant Party",
+        "short": "USS",
+        "seats": 1,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_%C4%90uro_Macut",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/wiki/United_Peasant_Party"
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 4,
+        "side": "none",
+        "sideSource": "https://en.wikipedia.org/wiki/2026_Serbian_parliamentary_election",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Unaffiliated",
+        "short": "Unaffiliated",
+        "seats": 1,
+        "side": "none",
+        "sideSource": "https://en.wikipedia.org/wiki/2026_Serbian_parliamentary_election",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Alliance of Vojvodina Hungarians",
+        "short": "VMSZ/SVM",
+        "seats": 2,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_%C4%90uro_Macut",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/wiki/Alliance_of_Vojvodina_Hungarians"
+       },
+       {
+        "name": "Alternative for Changes",
+        "short": "APN",
+        "seats": 1,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_%C4%90uro_Macut",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Party for Democratic Action",
+        "short": "PDD",
+        "seats": 1,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_%C4%90uro_Macut",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Ljudski",
+        "short": "Ljudski",
+        "seats": 1,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_%C4%90uro_Macut",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/wiki/Sand%C5%BEak_Democratic_Party"
+       },
+       {
+        "name": "Party of Democratic Action of Sandžak",
+        "short": "SDAS",
+        "seats": 1,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_%C4%90uro_Macut",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/wiki/Party_of_Democratic_Action_of_Sand%C5%BEak"
+       },
+       {
+        "name": "Justice and Reconciliation Party",
+        "short": "SPP",
+        "seats": 1,
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_%C4%90uro_Macut",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/wiki/Justice_and_Reconciliation_Party"
+       }
+      ]
+     }
+    ],
+    "cabinet": [
+     {
+      "role": "Foreign affairs",
+      "name": "Marko Đurić",
+      "source": "https://www.srbija.gov.rs/sastav/177/sastav-vlade.php",
+      "note": "Minister of Foreign Affairs"
+     },
+     {
+      "role": "Defence",
+      "name": "Bratislav Gašić",
+      "source": "https://www.srbija.gov.rs/sastav/177/sastav-vlade.php",
+      "note": "Minister of Defence"
+     },
+     {
+      "role": "Finance",
+      "name": "Siniša Mali",
+      "source": "https://www.srbija.gov.rs/sastav/177/sastav-vlade.php",
+      "note": "First Deputy Prime Minister and Minister of Finance; also authorised to act as Minister of Economy since 25 Nov 2026"
+     },
+     {
+      "role": "Interior",
+      "name": "Ivica Dačić",
+      "source": "https://www.srbija.gov.rs/sastav/177/sastav-vlade.php",
+      "note": "Deputy Prime Minister and Minister of Internal Affairs"
+     },
+     {
+      "role": "Labour",
+      "name": "Milica Đurđević Stamenkovski",
+      "source": "https://www.srbija.gov.rs/sastav/177/sastav-vlade.php",
+      "note": "Minister of Labour, Employment, Veterans and Social Affairs"
+     },
+     {
+      "role": "Health",
+      "name": "Zlatibor Lončar",
+      "source": "https://www.srbija.gov.rs/sastav/177/sastav-vlade.php",
+      "note": "Minister of Health"
+     },
+     {
+      "role": "Environment",
+      "name": "Sara Pavkov",
+      "source": "https://www.srbija.gov.rs/sastav/177/sastav-vlade.php",
+      "note": "Minister of Environmental Protection"
+     }
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-10-25",
+      "what": "Parliamentary election (National Assembly)",
+      "source": "https://en.wikipedia.org/wiki/2026_Serbian_parliamentary_election"
+     },
+     "next": {
+      "date": "2026-12-27",
+      "what": "Presidential election (early, after Vučić resigned 27 Sept 2026)",
+      "source": "https://en.wikipedia.org/wiki/2026_Serbian_presidential_election"
+     }
+    },
+    "notes": "Official pages read: srbija.gov.rs cabinet list (names taken from each minister's biography link; ministers' titles from the page). parlament.gov.rs and its group pages still show the 6 Feb 2024 legislature, and the RIK mandate decision PDF (rik.parlament.gov.rs) could not be read here (no PDF text tool). Chamber: 15th National Assembly as elected 25 Oct 2026 (certified per RIK, decision 6 Nov 2026 cited on Wikipedia); list totals from the Wikipedia election article (SL 140, AV–US 103, VMSZ 2, KShLP 2 = PDD 1 + APN 1, Ljudski 1, SDAS 1, SPP 1). The script's party rows double-counted: 'United Serbia 102' is the AV–US list, which holds SNS 86 and the other affiliations; the list rows are replaced by party rows that add to 250 (the script's 212 flag). Sides: gov = parties in the cabinet per Wikipedia's Cabinet of Đuro Macut article (SNS, PUPS, SSZ, SPP); SPS, SDPS and SNP are in the cabinet but won no seats in this chamber. SRS, BOSS, NSS, RP, USS sit on the AV–US list but are not named as cabinet parties, so they are opp (judgement from that article; check if the cabinet changes). Independent and Unaffiliated: none. Acting president: Čupić per Wikipedia (NA president; acting since Nov 2026). Cabinet is caretaker since Sept 2026; Economy (Mali, acting) and Culture (Justice minister Nenad Vujić, acting; not in the cabinet list here) hold portfolios until new ministers are elected. Dačić and Mali names come from their bio links; no separate ministers' pages were opened. Positions: Student List 'big tent' from its Wikipedia infobox; null for PUPS, BOSS, RP, APN, PDD, Independent, Unaffiliated (no infobox position).",
+    "sources": [
+     "https://www.srbija.gov.rs/sastav/177/sastav-vlade.php",
+     "https://en.wikipedia.org/wiki/National_Assembly_(Serbia)",
+     "https://en.wikipedia.org/wiki/2026_Serbian_parliamentary_election",
+     "https://en.wikipedia.org/wiki/2026_Serbian_presidential_election",
+     "https://en.wikipedia.org/wiki/Government_of_Serbia",
+     "https://en.wikipedia.org/wiki/Cabinet_of_%C4%90uro_Macut",
+     "https://en.wikipedia.org/wiki/Student_List",
+     "https://www.parlament.gov.rs/",
+     "https://www.rik.parlament.gov.rs/"
+    ]
+   },
+   "issues": [
+    "Serbia (P062): Assembly rebuilt from the 25 Oct 2026 election (Wikipedia; RIK PDF unreadable): confirm certified; SRS, BOSS, NSS, RP, USS (on the ruling AV-US list, not in cabinet) set opp by judgement, likely 'support': needs a source; acting President Čupić, presidential election 27 Dec 2026."
+   ]
+  }
+ ]
+}

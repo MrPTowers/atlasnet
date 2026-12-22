@@ -1,0 +1,401 @@
+{
+ "job": "R032",
+ "countries": [
+  {
+   "country": "Nigeria",
+   "current": {
+    "country": "Nigeria",
+    "system": {
+     "value": "Federal presidential constitutional republic",
+     "source": "https://en.wikipedia.org/w/index.php?title=Politics_of_Nigeria&action=raw"
+    },
+    "leaders": {
+     "headOfState": {
+      "title": "President",
+      "name": "Bola Ahmed Tinubu",
+      "source": "https://www.statehouse.gov.ng/"
+     },
+     "headOfGovernment": {
+      "title": "President (also head of government)",
+      "name": "Bola Ahmed Tinubu",
+      "source": "https://www.statehouse.gov.ng/"
+     }
+    },
+    "ruling": {
+     "value": "All Progressives Congress (APC)",
+     "source": "https://en.wikipedia.org/w/index.php?title=Senate_of_Nigeria&action=raw"
+    },
+    "chambers": [
+     {
+      "name": "Senate of Nigeria",
+      "type": "upper",
+      "total": 109,
+      "source": "https://en.wikipedia.org/w/index.php?title=Senate_of_Nigeria&action=raw",
+      "sourceType": "wikipedia",
+      "asOf": "2026-12-21",
+      "parties": [
+       {
+        "name": "All Progressives Congress",
+        "short": "All Progressives Congress",
+        "seats": 88,
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=All_Progressives_Congress&oldid=1389910565",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Nigeria&action=raw"
+       },
+       {
+        "name": "African Democratic Congress",
+        "short": "African Democratic Congress",
+        "seats": 8,
+        "position": null,
+        "positionSource": null,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Nigeria&action=raw"
+       },
+       {
+        "name": "People's Democratic Party",
+        "short": "People's Democratic Party",
+        "seats": 4,
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Peoples_Democratic_Party_%28Nigeria%29&oldid=1388970051",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Nigeria&action=raw"
+       },
+       {
+        "name": "Nigeria Democratic Congress",
+        "short": "Nigeria Democratic Congress",
+        "seats": 3,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Nigeria_Democratic_Congress&oldid=1389041127",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Nigeria&action=raw"
+       },
+       {
+        "name": "All Progressives Grand Alliance",
+        "short": "All Progressives Grand Alliance",
+        "seats": 1,
+        "position": "big-tent",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=All_Progressives_Grand_Alliance&oldid=1388979856",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Nigeria&action=raw"
+       },
+       {
+        "name": "Accord",
+        "short": "Accord",
+        "seats": 1,
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Accord_%28Nigeria%29&oldid=1392422479",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Nigeria&action=raw"
+       },
+       {
+        "name": "Vacant",
+        "short": "Vacant",
+        "seats": 3,
+        "position": null,
+        "positionSource": null,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Nigeria&action=raw"
+       }
+      ]
+     },
+     {
+      "name": "House of Representatives",
+      "type": "lower",
+      "total": 360,
+      "source": "https://en.wikipedia.org/w/index.php?title=House_of_Representatives_(Nigeria)&action=raw",
+      "sourceType": "wikipedia",
+      "asOf": "2026-12-21",
+      "parties": [
+       {
+        "name": "All Progressives Congress",
+        "short": "APC",
+        "seats": 242,
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=All_Progressives_Congress&oldid=1389910565",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Nigeria&action=raw"
+       },
+       {
+        "name": "Peoples Democratic Party",
+        "short": "PDP",
+        "seats": 72,
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Peoples_Democratic_Party_%28Nigeria%29&oldid=1388970051",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=House_of_Representatives_(Nigeria)&action=raw"
+       },
+       {
+        "name": "Labour Party",
+        "short": "LP",
+        "seats": 22,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Labour_Party_%28Nigeria%29&oldid=1392419362",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=House_of_Representatives_(Nigeria)&action=raw"
+       },
+       {
+        "name": "New Nigeria People's Party",
+        "short": "NNPP",
+        "seats": 15,
+        "position": "big-tent",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=New_Nigeria_People%27s_Party&oldid=1389030291",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=House_of_Representatives_(Nigeria)&action=raw"
+       },
+       {
+        "name": "All Progressives Grand Alliance",
+        "short": "APGA",
+        "seats": 5,
+        "position": "big-tent",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=All_Progressives_Grand_Alliance&oldid=1388979856",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=House_of_Representatives_(Nigeria)&action=raw"
+       },
+       {
+        "name": "Social Democratic Party",
+        "short": "SDP",
+        "seats": 2,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Social_Democratic_Party_%28Nigeria%29&oldid=1390474516",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=House_of_Representatives_(Nigeria)&action=raw"
+       },
+       {
+        "name": "African Democratic Congress",
+        "short": "ADC",
+        "seats": 1,
+        "position": null,
+        "positionSource": null,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=House_of_Representatives_(Nigeria)&action=raw"
+       },
+       {
+        "name": "Young Progressives Party",
+        "short": "YPP",
+        "seats": 1,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Young_Progressives_Party&oldid=1389492652",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=House_of_Representatives_(Nigeria)&action=raw"
+       }
+      ]
+     }
+    ],
+    "cabinet": [
+     {
+      "role": "Foreign affairs",
+      "name": "Bianca Odumegwu-Ojukwu",
+      "source": "https://en.wikipedia.org/w/index.php?title=Ministry_of_Foreign_Affairs_(Nigeria)&action=raw",
+      "note": "Minister of Foreign Affairs; official site https://www.mfa.gov.ng loads but its leadership names are not in the page text read; Wikipedia fallback"
+     },
+     {
+      "role": "Defence",
+      "name": "Christopher Gwabin Musa",
+      "source": "https://www.defence.gov.ng",
+      "note": "Minister of Defence (General, rtd)"
+     },
+     {
+      "role": "Finance",
+      "name": "Taiwo Oyedele",
+      "source": "https://www.finance.gov.ng",
+      "note": "Minister of Finance and Coordinating Minister of the Economy"
+     },
+     {
+      "role": "Interior",
+      "name": "Olubunmi Ojo",
+      "source": "https://www.statehouse.gov.ng/",
+      "note": "Minister of Interior, per a State House news caption; interior.gov.ng returned HTTP 503 and did not connect"
+     },
+     {
+      "role": "Labour",
+      "name": "Muhammad Maigari Dingyadi",
+      "source": "https://www.labour.gov.ng",
+      "note": "Minister of Labour and Employment"
+     },
+     {
+      "role": "Health",
+      "name": "Muhammad Ali Pate",
+      "source": "https://www.health.gov.ng",
+      "note": "Coordinating Minister of Health and Social Welfare"
+     },
+     {
+      "role": "Environment",
+      "name": "Balarabe Abbas Lawal",
+      "source": "https://www.environment.gov.ng",
+      "note": "Minister of Environment (ministry news of 10 April 2026)"
+     }
+    ],
+    "elections": {
+     "last": {
+      "date": "2023-02-25",
+      "what": "Presidential and National Assembly elections",
+      "source": "https://en.wikipedia.org/w/index.php?title=House_of_Representatives_(Nigeria)&action=raw"
+     },
+     "next": {
+      "date": "2027-01-16",
+      "what": "Presidential and National Assembly elections (INEC date)",
+      "source": "https://inecnigeria.org"
+     }
+    },
+    "notes": "Official pages read: statehouse.gov.ng (homepage, VP office; President Tinubu and VP Shettima in news), nass.gov.ng (loads but no party table read; senate.gov.ng returned 503), mfa.gov.ng, defence.gov.ng, finance.gov.ng, health.gov.ng, labour.gov.ng, environment.gov.ng, inecnigeria.org (INEC homepage: presidential/National Assembly election January 16, 2027; Wikipedia says 27 February 2027, the official date is used). Interior: interior.gov.ng 503, the State House caption names the minister. Foreign: the mfa.gov.ng leadership names are not in the HTML read; Wikipedia used. Senate: script seats total 109 but the party rows in the Wikipedia infobox (APC 88, ADC 8, PDP 4, NDC 3, APGA 1, Accord 1, vacant 3) add to 108; the missing seat is not identified in any source read, so it is left unexplained (not filled). Sides: APC is gov (president's party). Other parties: no coalition or support deal found in the sources read, so opp, source the Wikipedia article. Accord, APGA and YPP positions per the script. Last election 25 February 2023 (Wikipedia). Next: INEC 16 January 2027. The House article infobox sums to 360 (APC 242, PDP 72, LP 22, NNPP 15, APGA 5, SDP 2, ADC 1, YPP 1). Flag explained: African Democratic Congress position null (the script read no position from its infobox; left null, not filled from memory).",
+    "sources": [
+     "https://www.statehouse.gov.ng/",
+     "https://statehouse.gov.ng/office-of-the-vice-president/",
+     "https://www.nass.gov.ng/senate",
+     "https://www.mfa.gov.ng",
+     "https://www.defence.gov.ng",
+     "https://www.finance.gov.ng",
+     "https://www.labour.gov.ng",
+     "https://www.health.gov.ng",
+     "https://www.environment.gov.ng",
+     "https://inecnigeria.org",
+     "https://en.wikipedia.org/w/index.php?title=Politics_of_Nigeria&action=raw",
+     "https://en.wikipedia.org/w/index.php?title=Senate_of_Nigeria&action=raw",
+     "https://en.wikipedia.org/w/index.php?title=House_of_Representatives_(Nigeria)&action=raw",
+     "https://en.wikipedia.org/w/index.php?title=Ministry_of_Foreign_Affairs_(Nigeria)&action=raw"
+    ]
+   },
+   "issues": [
+    "Nigeria (P035): Senate parties add to 108 of 109 (add Vacant if sourced).",
+    "checker: Senate of Nigeria: seats add to 108, total 109"
+   ]
+  },
+  {
+   "country": "North Korea",
+   "current": {
+    "country": "North Korea",
+    "system": {
+     "value": "Unitary one-party socialist republic",
+     "source": "https://en.wikipedia.org/w/index.php?title=North_Korea&action=raw"
+    },
+    "leaders": {
+     "headOfState": {
+      "title": "President of State Affairs (head of state)",
+      "name": "Kim Jong Un",
+      "source": "https://en.wikipedia.org/w/index.php?title=North_Korea&action=raw"
+     },
+     "headOfGovernment": {
+      "title": "Premier",
+      "name": "Pak Thae-song",
+      "source": "https://en.wikipedia.org/w/index.php?title=Premier_of_North_Korea&action=raw"
+     }
+    },
+    "ruling": {
+     "value": "Workers' Party of Korea (monopoly coalition with the Social Democratic Party and Chondoist Chongu Party)",
+     "source": "https://en.wikipedia.org/w/index.php?title=Supreme_People%27s_Assembly&action=raw"
+    },
+    "chambers": [
+     {
+      "name": "Supreme People's Assembly",
+      "type": "unicameral",
+      "total": 687,
+      "source": "https://en.wikipedia.org/w/index.php?title=Supreme_People%27s_Assembly&oldid=1392538342",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Workers' Party of Korea",
+        "short": "WPK",
+        "seats": 671,
+        "position": null,
+        "positionSource": null,
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=Supreme_People%27s_Assembly&action=raw"
+       },
+       {
+        "name": "Social organizations",
+        "short": "Social organizations",
+        "seats": 10,
+        "position": null,
+        "positionSource": null,
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=Supreme_People%27s_Assembly&action=raw"
+       },
+       {
+        "name": "Friendly parties and religious organizations",
+        "short": "Friendly parties and religious organizations",
+        "seats": 6,
+        "position": null,
+        "positionSource": null,
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=Supreme_People%27s_Assembly&action=raw"
+       }
+      ],
+      "asOf": "2026-12-21"
+     }
+    ],
+    "cabinet": [
+     {
+      "role": "Foreign affairs",
+      "name": "Choe Son-hui",
+      "source": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_North_Korea&action=raw",
+      "note": "Minister of Foreign Affairs since 8 June 2022 (table)"
+     },
+     {
+      "role": "Defence",
+      "name": "Kim Song-gi",
+      "source": "https://en.wikipedia.org/w/index.php?title=Ministry_of_National_Defence_(North_Korea)&action=raw",
+      "note": "Minister of National Defence; the ministry sits under the State Affairs Commission, not in the cabinet table"
+     },
+     {
+      "role": "Finance",
+      "name": "Ri Myong-guk",
+      "source": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_North_Korea&action=raw",
+      "note": "Minister of Finance (table, took office 1 July 2024)"
+     },
+     {
+      "role": "Interior",
+      "name": "Pang Tu-sop",
+      "source": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_North_Korea&action=raw",
+      "note": "Minister of Public Security (Ministry of Social Security)"
+     },
+     {
+      "role": "Labour",
+      "name": "Jin Kum-song",
+      "source": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_North_Korea&action=raw",
+      "note": "Minister of Labor"
+     },
+     {
+      "role": "Health",
+      "name": "Kim Tu-won",
+      "source": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_North_Korea&action=raw",
+      "note": "Minister of Public Health"
+     },
+     {
+      "role": "Environment",
+      "name": "Yang Yong-jin",
+      "source": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_North_Korea&action=raw",
+      "note": "Minister of Land and Environment Protection"
+     }
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-03-15",
+      "what": "Supreme People's Assembly election (15th)",
+      "source": "https://en.wikipedia.org/w/index.php?title=Supreme_People%27s_Assembly&action=raw"
+     },
+     "next": {
+      "date": "2031",
+      "what": "Supreme People's Assembly election (five-year term; no date set)",
+      "source": "https://en.wikipedia.org/w/index.php?title=Supreme_People%27s_Assembly&action=raw"
+     }
+    },
+    "notes": "Official pages tried: mfa.gov.kp (loads, no cabinet list), naenara.com.kp (loads, no cabinet list), kcnawatch.org (loads; cabinet article not readable by curl). Cabinet, premier and defence minister come from Wikipedia (Cabinet of North Korea table as of 22 March 2026, citing KCNA Watch; Premier of North Korea; Ministry of National Defence). Wikipedia fallback. Single party with allied parties: all seats in the SPA are in the monopoly coalition, so all three rows are gov. Position null for WPK, Social organizations and Friendly parties (no infobox position); a note, not guessed. Election: the SPA article's infobox lists 15 March 2026 as last_election1 and 22 June 2026 in election1 (unclear); the article text says the most recent election was in 2026. Kept 15 March 2026 as the last date, unverified against an official source. Next: five-year term, 2031. Premier article: Pak Thae-song since 29 December 2024 (KCNA Watch). Kim Jong Un is President of State Affairs (head of state since 2019).",
+    "sources": [
+     "http://www.mfa.gov.kp",
+     "http://www.naenara.com.kp",
+     "https://kcnawatch.org",
+     "https://en.wikipedia.org/w/index.php?title=Cabinet_of_North_Korea&action=raw",
+     "https://en.wikipedia.org/w/index.php?title=Supreme_People%27s_Assembly&action=raw",
+     "https://en.wikipedia.org/w/index.php?title=North_Korea&action=raw",
+     "https://en.wikipedia.org/w/index.php?title=Premier_of_North_Korea&action=raw",
+     "https://en.wikipedia.org/w/index.php?title=Ministry_of_National_Defence_(North_Korea)&action=raw",
+     "https://en.wikipedia.org/w/index.php?title=Choe_Son-hui&action=raw"
+    ]
+   },
+   "issues": [
+    "North Korea (P038): cabinet from Wikipedia; SPA election date conflict in infobox."
+   ]
+  }
+ ]
+}

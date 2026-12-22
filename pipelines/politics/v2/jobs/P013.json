@@ -1,0 +1,321 @@
+{
+ "job": "P013",
+ "countries": [
+  {
+   "country": "Argentina",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Argentina&oldid=1392618040",
+    "chambers": [
+     {
+      "name": "Argentine Senate",
+      "article": "Argentine Senate",
+      "type": "upper",
+      "total": 72,
+      "source": "https://en.wikipedia.org/w/index.php?title=Argentine_Senate&oldid=1392280221",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "La Libertad Avanza",
+        "short": "LLA",
+        "seats": 21,
+        "article": "La Libertad Avanza",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (21)",
+        "position": "far-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=La_Libertad_Avanza&oldid=1391135823"
+       },
+       {
+        "name": "Republican Proposal",
+        "short": "PRO",
+        "seats": 4,
+        "article": "Republican Proposal",
+        "wikiBloc": "none",
+        "wikiHeading": "Allies (5)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Republican_Proposal&oldid=1392102148"
+       },
+       {
+        "name": "Independencia",
+        "short": "Independencia",
+        "seats": 1,
+        "article": "Independence (legislative bloc)",
+        "wikiBloc": "none",
+        "wikiHeading": "Allies (5)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Radical Civic Union",
+        "short": "UCR",
+        "seats": 10,
+        "article": "Radical Civic Union",
+        "wikiBloc": "none",
+        "wikiHeading": "Independents (22)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Radical_Civic_Union&oldid=1388969027"
+       },
+       {
+        "name": "Front for the Renewal of Concord",
+        "short": "Federal Innovation",
+        "seats": 4,
+        "article": "Front for the Renewal of Concord",
+        "wikiBloc": "none",
+        "wikiHeading": "Independents (22)",
+        "position": "big-tent",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Front_for_the_Renewal_of_Concord&oldid=1388989387"
+       },
+       {
+        "name": "United Provinces",
+        "short": "United Provinces",
+        "seats": 3,
+        "article": "United Provinces (political coalition)",
+        "wikiBloc": "none",
+        "wikiHeading": "Independents (22)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=United_Provinces_%28political_coalition%29&oldid=1389040393"
+       },
+       {
+        "name": "Federal Conviction",
+        "short": "Federal Conviction",
+        "seats": 3,
+        "article": null,
+        "wikiBloc": "none",
+        "wikiHeading": "Independents (22)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "SER Santa Cruz",
+        "short": "For Santa Cruz",
+        "seats": 2,
+        "article": "SER Santa Cruz",
+        "wikiBloc": "none",
+        "wikiHeading": "Independents (22)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=SER_Santa_Cruz&oldid=1389036763"
+       },
+       {
+        "name": "Union for the Homeland",
+        "short": "UP",
+        "seats": 25,
+        "article": "Union for the Homeland",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (25)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Fuerza_Patria&oldid=1392428163"
+       }
+      ],
+      "flags": [
+       "groups add to 73, infobox seats 72"
+      ]
+     },
+     {
+      "name": "Argentine Chamber of Deputies",
+      "article": "Argentine Chamber of Deputies",
+      "type": "lower",
+      "total": 257,
+      "source": "https://en.wikipedia.org/w/index.php?title=Argentine_Chamber_of_Deputies&oldid=1389053446",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "La Libertad Avanza",
+        "short": "LLA",
+        "seats": 95,
+        "article": "La Libertad Avanza",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (95)",
+        "position": "far-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=La_Libertad_Avanza&oldid=1391135823"
+       },
+       {
+        "name": "Republican Proposal",
+        "short": "PRO",
+        "seats": 12,
+        "article": "Republican Proposal",
+        "wikiBloc": "none",
+        "wikiHeading": "Allies (24)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Republican_Proposal&oldid=1392102148"
+       },
+       {
+        "name": "Radical Civic Union",
+        "short": "UCR",
+        "seats": 6,
+        "article": "Radical Civic Union",
+        "wikiBloc": "none",
+        "wikiHeading": "Allies (24)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Radical_Civic_Union&oldid=1388969027"
+       },
+       {
+        "name": "Integration and Development Movement",
+        "short": "MID",
+        "seats": 2,
+        "article": "Integration and Development Movement",
+        "wikiBloc": "none",
+        "wikiHeading": "Allies (24)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Integration_and_Development_Movement&oldid=1392460411"
+       },
+       {
+        "name": "Production and Labour",
+        "short": "PyT",
+        "seats": 2,
+        "article": "Production and Labour",
+        "wikiBloc": "none",
+        "wikiHeading": "Allies (24)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Production_and_Labour&oldid=1388989372"
+       },
+       {
+        "name": "SER Santa Cruz",
+        "short": "Por Santa Cruz",
+        "seats": 1,
+        "article": "SER Santa Cruz",
+        "wikiBloc": "none",
+        "wikiHeading": "Allies (24)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=SER_Santa_Cruz&oldid=1389036763"
+       },
+       {
+        "name": "United Provinces",
+        "short": "United Provinces",
+        "seats": 18,
+        "article": "United Provinces (political coalition)",
+        "wikiBloc": "none",
+        "wikiHeading": "Independent (41)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=United_Provinces_%28political_coalition%29&oldid=1389040393"
+       },
+       {
+        "name": "Federal Peronism",
+        "short": "Innovación Federal",
+        "seats": 7,
+        "article": "Federal Peronism",
+        "wikiBloc": "none",
+        "wikiHeading": "Independent (41)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Federal_Peronism&oldid=1389011186"
+       },
+       {
+        "name": "Independencia",
+        "short": "Independencia",
+        "seats": 3,
+        "article": "Independence (legislative bloc)",
+        "wikiBloc": "none",
+        "wikiHeading": "Independent (41)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Elijo Catamarca",
+        "short": "Elijo Catamarca",
+        "seats": 3,
+        "article": null,
+        "wikiBloc": "none",
+        "wikiHeading": "Independent (41)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "País Federal",
+        "short": "País Federal",
+        "seats": 3,
+        "article": null,
+        "wikiBloc": "none",
+        "wikiHeading": "Independent (41)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Civic Coalition ARI",
+        "short": "CC-ARI",
+        "seats": 2,
+        "article": "Civic Coalition ARI",
+        "wikiBloc": "none",
+        "wikiHeading": "Independent (41)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Civic_Coalition_ARI&oldid=1391506705"
+       },
+       {
+        "name": "Defendamos Córdoba",
+        "short": "Defendamos Córdoba",
+        "seats": 1,
+        "article": null,
+        "wikiBloc": "none",
+        "wikiHeading": "Independent (41)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "La Neuquinidad",
+        "short": "La Neuquinidad",
+        "seats": 1,
+        "article": null,
+        "wikiBloc": "none",
+        "wikiHeading": "Independent (41)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Federal Commitment",
+        "short": "Primero San Luis",
+        "seats": 1,
+        "article": "Federal Commitment",
+        "wikiBloc": "none",
+        "wikiHeading": "Independent (41)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Federal_Commitment&oldid=1389021220"
+       },
+       {
+        "name": "Homeland Force",
+        "short": "FP",
+        "seats": 93,
+        "article": "Homeland Force",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (97)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Fuerza_Patria&oldid=1392428163"
+       },
+       {
+        "name": "Workers' Left Front",
+        "short": "FIT-U",
+        "seats": 4,
+        "article": "Workers' Left Front",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (97)",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Workers%27_Left_Front&oldid=1392211604"
+       }
+      ],
+      "flags": [
+       "groups add to 254, infobox seats 257"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "country": "Mali",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Mali&oldid=1392191045",
+    "chambers": [
+     {
+      "name": "National Transitional Council",
+      "article": "National Transitional Council (Mali)",
+      "type": "unicameral",
+      "total": 133,
+      "source": "https://en.wikipedia.org/w/index.php?title=National_Transitional_Council_%28Mali%29&oldid=1388777805",
+      "sourceType": "wikipedia",
+      "parties": [],
+      "flags": [
+       "no political groups in the infobox"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

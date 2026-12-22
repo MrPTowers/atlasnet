@@ -1,0 +1,425 @@
+[
+ {
+  "country": "Chile",
+  "system": {
+   "value": "Unitary presidential republic",
+   "source": "https://en.wikipedia.org/w/index.php?title=Chile&action=raw"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "José Antonio Kast",
+    "source": "https://en.wikipedia.org/w/index.php?title=Chile&action=raw"
+   },
+   "headOfGovernment": {
+    "title": "None (presidential system: the president heads the government)",
+    "name": null,
+    "source": null
+   }
+  },
+  "ruling": {
+   "value": "Kast government: Chile Grande y Unido and Change for Chile (right-wing coalition)",
+   "source": "https://en.wikipedia.org/w/index.php?title=Chile&action=raw"
+  },
+  "chambers": [
+   {
+    "name": "Senate of Chile",
+    "type": "upper",
+    "total": 50,
+    "source": "https://en.wikipedia.org/w/index.php?title=Senate_of_Chile&action=raw",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Chile Grande y Unido",
+      "short": "ChGU",
+      "seats": 17,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Chile_Grande_y_Unido&oldid=1389040445",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Chile&action=raw"
+     },
+     {
+      "name": "Change for Chile",
+      "short": "CpCh",
+      "seats": 7,
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Change_for_Chile&oldid=1389040006",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Chile&action=raw"
+     },
+     {
+      "name": "National Libertarian Party",
+      "short": "PNL",
+      "seats": 1,
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Libertarian_Party&oldid=1389039008",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Chile&action=raw"
+     },
+     {
+      "name": "Unidad por Chile",
+      "short": "UpCh",
+      "seats": 20,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Unidad_por_Chile&oldid=1389034807",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Chile&action=raw"
+     },
+     {
+      "name": "Social Green Regionalist Federation",
+      "short": "FREVS",
+      "seats": 3,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Social_Green_Regionalist_Federation&oldid=1389026035",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Chile&action=raw"
+     },
+     {
+      "name": "Independents",
+      "short": "Independents",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Chile&action=raw"
+     }
+    ],
+    "asOf": "2026-12-21"
+   },
+   {
+    "name": "Chamber of Deputies of Chile",
+    "type": "lower",
+    "total": 155,
+    "source": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_of_Chile&action=raw",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Republican Party",
+      "short": "Republican",
+      "seats": 30,
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Republican_Party_of_Chile&oldid=1389028453",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_of_Chile&action=raw"
+     },
+     {
+      "name": "Independent Democratic Union",
+      "short": "UDI",
+      "seats": 18,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Independent_Democratic_Union&oldid=1392475497",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_of_Chile&action=raw"
+     },
+     {
+      "name": "National Renewal",
+      "short": "RN",
+      "seats": 16,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Renewal_%28Chile%29&oldid=1388980642",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_of_Chile&action=raw"
+     },
+     {
+      "name": "Independents",
+      "short": "Independents",
+      "seats": 3,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_of_Chile&action=raw"
+     },
+     {
+      "name": "National Libertarian Party",
+      "short": "PNL",
+      "seats": 8,
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Libertarian_Party&oldid=1389039008",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_of_Chile&action=raw"
+     },
+     {
+      "name": "Party of the People",
+      "short": "PDG",
+      "seats": 15,
+      "position": "big-tent",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Party_of_the_People_%28Chile%29&oldid=1389032138",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_of_Chile&action=raw"
+     },
+     {
+      "name": "Broad Front",
+      "short": "Broad Front",
+      "seats": 18,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Frente_Amplio_%28Chilean_political_party%29&oldid=1389038001",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_of_Chile&action=raw"
+     },
+     {
+      "name": "Socialist Party of Chile",
+      "short": "Socialist",
+      "seats": 15,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Socialist_Party_of_Chile&oldid=1388968878",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_of_Chile&action=raw"
+     },
+     {
+      "name": "Communist Party of Chile",
+      "short": "Communist",
+      "seats": 12,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Communist_Party_of_Chile&oldid=1388978238",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_of_Chile&action=raw"
+     },
+     {
+      "name": "Party for Democracy",
+      "short": "PPD",
+      "seats": 10,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Party_for_Democracy_%28Chile%29&oldid=1388968854",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_of_Chile&action=raw"
+     },
+     {
+      "name": "Christian Democratic Party",
+      "short": "PDC",
+      "seats": 10,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Christian_Democratic_Party_%28Chile%29&oldid=1388968849",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_of_Chile&action=raw"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Francisco Pérez Mackenna",
+    "source": "https://en.wikipedia.org/w/index.php?title=List_of_ministries_of_Chile&action=raw"
+   },
+   {
+    "role": "Defence",
+    "name": "Fernando Barros",
+    "source": "https://en.wikipedia.org/w/index.php?title=List_of_ministries_of_Chile&action=raw"
+   },
+   {
+    "role": "Finance",
+    "name": "Jorge Quiroz",
+    "source": "https://en.wikipedia.org/w/index.php?title=List_of_ministries_of_Chile&action=raw"
+   },
+   {
+    "role": "Interior",
+    "name": "Claudio Alvarado",
+    "source": "https://en.wikipedia.org/w/index.php?title=List_of_ministries_of_Chile&action=raw",
+    "note": "Ministry of the Interior (2025-present); listed as 2026 holder"
+   },
+   {
+    "role": "Labour",
+    "name": "Fernando Rabat",
+    "source": "https://en.wikipedia.org/w/index.php?title=List_of_ministries_of_Chile&action=raw",
+    "note": "Ministry of Labor and Social Welfare"
+   },
+   {
+    "role": "Health",
+    "name": "May Chomalí",
+    "source": "https://en.wikipedia.org/w/index.php?title=List_of_ministries_of_Chile&action=raw"
+   },
+   {
+    "role": "Environment",
+    "name": "Ximena Rincón",
+    "source": "https://en.wikipedia.org/w/index.php?title=List_of_ministries_of_Chile&action=raw",
+    "note": "Ministry of the Environment"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-12-14",
+    "what": "Presidential election runoff (legislative and presidential first round held 2025-11-16)",
+    "source": "https://en.wikipedia.org/w/index.php?title=Chile&action=raw"
+   },
+   "next": {
+    "date": "2029",
+    "what": "Presidential and legislative elections (scheduled every four years; exact date not confirmed)",
+    "source": "https://en.wikipedia.org/w/index.php?title=Senate_of_Chile&action=raw"
+   }
+  },
+  "notes": "Official sites tried: gob.cl (curl 403, WebFetch 403), camara.cl and senado.cl (curl 403, WebFetch 403; senado.cl blocked by a Cloudflare challenge), servel.cl (loaded, no seat data), servelelecciones.cl (site unavailable notice). Cabinet and Interior from Wikipedia 'List of ministries of Chile' (2026 holders); not checked on gob.cl. Senate (third pass, 50th seat): the infobox's rows added to 49 and its Opposition heading says 25 while its rows give 24. The 2025 Chilean general election article (raw wikitext) gives the Greens, Regionalists and Humanists alliance a total of 3 senators (1 won in 2025, 2 not up) and no other party outside the infobox, so Social Green Regionalist Federation (FREVS) is set to 3 (was 2). Totals now: ChGU 17 + CpCh 7 + PNL 1 + UpCh 20 + FREVS 3 + Independents 2 = 50; Government 24, Support 1, Opposition 25, matching the infobox headings. This is Wikipedia-only (no official Senate page loaded); the Senate's own 'current composition' table in the same article is older (it still lists 2018-cycle senators) and was not used for counts. PNL is a separate support row per the script (listed in the infobox as part of Change for Chile). Chamber: seats add to 155. PDG (Party of the People) is not in government or the Wikipedia support heading: set opp per rule. Positions and seats are the script's values (Wikipedia infoboxes), except FREVS above. Senate 'Independents' (opp, 2) and Chamber 'Independents' (gov, 3) are different groups.",
+  "sources": [
+   "https://en.wikipedia.org/w/index.php?title=Chile&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=List_of_ministries_of_Chile&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Senate_of_Chile&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_of_Chile&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=2025_Chilean_general_election&action=raw",
+   "https://en.wikipedia.org/wiki/2025_Chilean_general_election"
+  ]
+ },
+ {
+  "country": "Mongolia",
+  "system": {
+   "value": "Unitary semi-presidential republic",
+   "source": "https://en.wikipedia.org/wiki/Politics_of_Mongolia"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "Acting President (Chairman of the State Great Khural)",
+    "name": "Sandagiin Byambatsogt",
+    "source": "https://www.mongoliaweekly.org/post/why-president-khurelsukh-resigned-and-what-happens-next"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Nyam-Osoryn Uchral",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Mongolia"
+   }
+  },
+  "ruling": {
+   "value": "Mongolian People's Party with the HUN Party and National Coalition (79 of 126 seats)",
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_Mongolia"
+  },
+  "chambers": [
+   {
+    "name": "State Great Khural",
+    "type": "unicameral",
+    "total": 126,
+    "source": "https://en.wikipedia.org/w/index.php?title=State_Great_Khural&oldid=1392659950",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Mongolian People's Party",
+      "short": "MPP",
+      "seats": 68,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Mongolian_People%27s_Party&oldid=1392434489",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Mongolia"
+     },
+     {
+      "name": "HUN Party",
+      "short": "HUN",
+      "seats": 7,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=HUN_Party&oldid=1389030698",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Mongolia"
+     },
+     {
+      "name": "National Coalition",
+      "short": "National Coalition",
+      "seats": 4,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Coalition_%28Mongolia%29&oldid=1389037741",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Mongolia"
+     },
+     {
+      "name": "Democratic Party",
+      "short": "Democratic",
+      "seats": 41,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Party_%28Mongolia%29&oldid=1392658688",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/2024_Mongolian_parliamentary_election"
+     },
+     {
+      "name": "Civil Will–Green Party",
+      "short": "Civil Will–Green",
+      "seats": 5,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Civil_Will%E2%80%93Green_Party&oldid=1392659127",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Civil_Will%E2%80%93Green_Party&action=raw"
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Politics_of_Mongolia"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Batmönkhiin Battsetseg",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Mongolia",
+    "note": "Renewed 4 April 2026"
+   },
+   {
+    "role": "Defence",
+    "name": "Dambyn Batlut",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Mongolia",
+    "note": "Since 18 June 2025, renewed 4 April 2026"
+   },
+   {
+    "role": "Finance",
+    "name": "Zagdjavyn Mendsaikhan",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Mongolia",
+    "note": "Since 4 April 2026"
+   },
+   {
+    "role": "Interior",
+    "name": "Ganzorigiin Temüülen",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Mongolia",
+    "note": "Justice and Internal Affairs; since 22 Sep 2026, succeeding Sainbuyangiin Amarsaikhan (dismissed 16 Sep 2026)"
+   },
+   {
+    "role": "Labour",
+    "name": "Telukhany Aubakir",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Mongolia",
+    "note": "Family, Labour and Social Protection; since 18 June 2025, renewed 4 April 2026"
+   },
+   {
+    "role": "Health",
+    "name": "Enkhbayaryn Batshugar",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Mongolia",
+    "note": "Since 4 April 2026"
+   },
+   {
+    "role": "Environment",
+    "name": "Tsendiin Sandag-Ochir",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Mongolia",
+    "note": "Environment and Climate Change; since 4 April 2026"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2024-06-28",
+    "what": "Legislative (State Great Khural) election",
+    "source": "https://en.wikipedia.org/wiki/2024_Mongolian_parliamentary_election"
+   },
+   "next": {
+    "date": "2027-03",
+    "what": "Presidential election, due within four months of the President's removal on 19 Nov 2026 (no date set yet)",
+    "source": "https://en.wikipedia.org/wiki/President_of_Mongolia"
+   }
+  },
+  "notes": "Head of state: Ukhnaagiin Khürelsükh was relieved of the presidency by the State Great Khural on 19 Nov 2026 after announcing his resignation on 17 Nov. Two sources: Mongolia Weekly (23 Nov 2026: parliament released him on 19 Nov, 96 of 104 MPs voting in favour; Speaker Sandagiin Byambatsogt exercises presidential powers until an election within four months) and the English Wikipedia article on Khürelsükh, which cites AP and ikon.mn. The vote figure differs by source (96-8 in Wikipedia's text, 96 of 104 in Mongolia Weekly, 92.3 per cent in a headline); the relief itself is not disputed. Official pages tried: gov.mn (curl 200, no ministers in fetched HTML), parliament.mn (curl 200 but a JavaScript app with no seat data in the HTML; the English page loads only the shell), gec.gov.mn (https: curl failed with a TLS error; http: 'Account Suspended' page), president.mn (curl 403). Seats (third pass): the 2024 certified result (Wikipedia 2024 election article, State Great Khural article 'the 9th' line) was MPP 68, DP 42, HUN 8, National Coalition 4, Civil Will-Green 4. Changes since, from sources read: (a) MP Sainkhüügiin Ganbaatar left the Democratic Party on 3 Dec 2026 and joined the Civil Will-Green Party on 10 Dec 2026 (news.mn, 10 Dec 2026, opened; also cited in the Civil Will-Green Party Wikipedia article): DP 42 to 41, CWGP 4 to 5. (b) HUN 8 to 7 and one Independent: Wikipedia's HUN Party infobox now shows 7 (its article text still says 8), and the Independent (1) appears in the State Great Khural infobox. No source read names the HUN MP who became independent, so HUN 7 and Independent 1 are kept from the infobox and remain OPEN: they need a Mongolian news report or the GEC/parliament member list. Totals: MPP 68 + DP 41 + HUN 7 + National Coalition 4 + CWGP 5 + Independent 1 = 126. Sides: Democratic Party as opposition is supported by Wikipedia's Khürelsükh article (DP minority caucus demanded his resignation; the DP is the opposition party), and the DP article says the DP did not join Uchral's cabinet (2026). Civil Will-Green as opposition: the Civil Will-Green Party article's coalition table says 'Opposition (since 2026)'. The Independent is 'none'. Cabinet from Wikipedia Cabinet of Mongolia (not checked against an official page in this pass). Next election: presidential, due within four months of 19 Nov 2026 (Wikipedia: early 2027); the next parliamentary election is 2028.",
+  "sources": [
+   "https://en.wikipedia.org/w/index.php?title=Mongolia&oldid=1391940682",
+   "https://en.wikipedia.org/w/index.php?title=State_Great_Khural&oldid=1392659950",
+   "https://en.wikipedia.org/wiki/2024_Mongolian_parliamentary_election",
+   "https://en.wikipedia.org/wiki/Cabinet_of_Mongolia",
+   "https://en.wikipedia.org/wiki/Kh%C3%BCrels%C3%BCkh",
+   "https://en.wikipedia.org/wiki/Politics_of_Mongolia",
+   "https://en.wikipedia.org/wiki/President_of_Mongolia",
+   "https://www.gov.mn/",
+   "https://www.parliament.mn/",
+   "https://www.mongoliaweekly.org/post/why-president-khurelsukh-resigned-and-what-happens-next",
+   "https://en.wikipedia.org/wiki/Ukhnaagiin_Kh%C3%BCrels%C3%BCkh",
+   "https://en.wikipedia.org/w/index.php?title=Civil_Will%E2%80%93Green_Party&action=raw",
+   "https://news.mn/r/2904244/",
+   "https://en.wikipedia.org/w/index.php?title=HUN_Party&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Democratic_Party_%28Mongolia%29&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=2024_Mongolian_parliamentary_election&action=raw"
+  ]
+ }
+]

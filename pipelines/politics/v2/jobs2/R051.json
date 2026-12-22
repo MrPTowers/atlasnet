@@ -1,0 +1,294 @@
+{
+ "job": "R051",
+ "countries": [
+  {
+   "country": "Vietnam",
+   "current": {
+    "country": "Vietnam",
+    "system": {
+     "value": "Unitary communist state",
+     "source": "https://en.wikipedia.org/wiki/Vietnam"
+    },
+    "leaders": {
+     "headOfState": {
+      "title": "President",
+      "name": "Tô Lâm",
+      "source": "https://chinhphu.vn/"
+     },
+     "headOfGovernment": {
+      "title": "Prime Minister",
+      "name": "Lê Minh Hưng",
+      "source": "https://chinhphu.vn/"
+     }
+    },
+    "ruling": {
+     "value": "Communist Party of Vietnam",
+     "source": "https://en.wikipedia.org/wiki/Vietnam"
+    },
+    "chambers": [
+     {
+      "name": "National Assembly of Vietnam",
+      "type": "unicameral",
+      "total": 500,
+      "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_of_Vietnam&oldid=1391935358",
+      "sourceType": "wikipedia",
+      "asOf": "2026-12-21",
+      "parties": [
+       {
+        "name": "Communist Party of Vietnam",
+        "short": "CPV",
+        "seats": 482,
+        "position": null,
+        "positionSource": null,
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Vietnam"
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 18,
+        "position": null,
+        "positionSource": null,
+        "side": "none",
+        "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_of_Vietnam"
+       }
+      ]
+     }
+    ],
+    "cabinet": [
+     {
+      "role": "Foreign affairs",
+      "name": "Lê Hoài Trung",
+      "source": "https://en.wikipedia.org/wiki/Ministry_of_Foreign_Affairs_(Vietnam)",
+      "note": "Wikipedia infobox; may predate the 2026 government, not confirmed on an official page"
+     },
+     {
+      "role": "Defence",
+      "name": "Phan Văn Giang",
+      "source": "https://en.wikipedia.org/wiki/Ministry_of_National_Defence_(Vietnam)",
+      "note": "Minister of National Defence (Gen.); Wikipedia infobox, may predate the 2026 government"
+     },
+     {
+      "role": "Finance",
+      "name": "Ngô Văn Tuấn",
+      "source": "https://en.wikipedia.org/wiki/Ministry_of_Finance_(Vietnam)",
+      "note": "Wikipedia infobox, may predate the 2026 government"
+     },
+     {
+      "role": "Interior",
+      "name": null,
+      "source": null,
+      "note": "Home Affairs ministry infobox has no minister name"
+     },
+     {
+      "role": "Labour",
+      "name": null,
+      "source": null,
+      "note": "Labour, Invalids and Social Affairs infobox has no minister name"
+     },
+     {
+      "role": "Health",
+      "name": null,
+      "source": null,
+      "note": "Health infobox has no minister name"
+     },
+     {
+      "role": "Environment",
+      "name": null,
+      "source": null,
+      "note": "Agriculture and Environment infobox has no minister name"
+     }
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-03-15",
+      "what": "Legislative election (National Assembly)",
+      "source": "https://en.wikipedia.org/wiki/National_Assembly_of_Vietnam"
+     },
+     "next": {
+      "date": "2031",
+      "what": "Legislative election (National Assembly)",
+      "source": "https://en.wikipedia.org/wiki/National_Assembly_of_Vietnam"
+     }
+    },
+    "notes": "chinhphu.vn loads with curl (homepage names the PM and the President, dated 21/12/2026); its government members page is a 404, and quochoi.vn and na.gov.vn did not load. The Wikipedia ministry infoboxes are read but not confirmed against official pages, and the ministry sites were not reachable, so cabinet names may predate the April 2026 government (President and PM took office 7 April 2026 per Wikipedia). Interior, Labour, Health and Environment have no name in the Wikipedia infobox. The Communist Party is the ruling party (Wikipedia Vietnam). The 18 independents are side none (no alignment given). Seats are from the script's Wikipedia read; the 2026 election result (15 March 2026) is the 'last' date from Wikipedia and was not checked against the official result. Position of the CPV is null: the script read no 'Political position' for it (Communist Party of Vietnam infobox not checked further). Kyrgyz party positions for Eldik, Ala-Too and Adilet Kyrgyzstan are null: no Wikipedia infobox position was read for them.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Vietnam",
+     "https://en.wikipedia.org/wiki/National_Assembly_of_Vietnam",
+     "https://chinhphu.vn/",
+     "https://en.wikipedia.org/wiki/President_of_Vietnam",
+     "https://en.wikipedia.org/wiki/Prime_Minister_of_Vietnam",
+     "https://en.wikipedia.org/wiki/Ministry_of_Foreign_Affairs_(Vietnam)",
+     "https://en.wikipedia.org/wiki/Ministry_of_National_Defence_(Vietnam)",
+     "https://en.wikipedia.org/wiki/Ministry_of_Finance_(Vietnam)"
+    ]
+   },
+   "issues": [
+    "Vietnam (P109): 4 posts empty; cabinet may predate the April 2026 government."
+   ]
+  },
+  {
+   "country": "Wallis and Futuna",
+   "current": {
+    "country": "Wallis and Futuna",
+    "territory": true,
+    "sovereign": "France",
+    "system": {
+     "value": "Devolved parliamentary dependency",
+     "source": "https://en.wikipedia.org/wiki/Wallis_and_Futuna"
+    },
+    "leaders": {
+     "headOfState": {
+      "title": "President of France",
+      "name": "Emmanuel Macron",
+      "source": "https://www.elysee.fr/"
+     },
+     "headOfGovernment": {
+      "title": "Administrator Superior (representative of the French state; Wikipedia fallback)",
+      "name": "Hervé Jonathan",
+      "source": "https://en.wikipedia.org/wiki/Administrator_Superior_of_Wallis_and_Futuna"
+     }
+    },
+    "ruling": {
+     "value": "Divers gauche (DVG) and Socialist Party majority in the Territorial Assembly (11 of 20)",
+     "source": "https://en.wikipedia.org/wiki/Territorial_Assembly_of_Wallis_and_Futuna"
+    },
+    "chambers": [
+     {
+      "name": "Territorial Assembly of Wallis and Futuna",
+      "type": "unicameral",
+      "total": 20,
+      "source": "https://en.wikipedia.org/wiki/2022_Wallis_and_Futuna_Territorial_Assembly_election",
+      "sourceType": "wikipedia",
+      "asOf": "2026-12-21",
+      "parties": [
+       {
+        "name": "Divers gauche",
+        "short": "DVG",
+        "seats": 10,
+        "position": null,
+        "positionSource": null,
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Territorial_Assembly_of_Wallis_and_Futuna"
+       },
+       {
+        "name": "Socialist Party",
+        "short": "PS",
+        "seats": 1,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Socialist_Party_%28France%29&oldid=1392403541",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Territorial_Assembly_of_Wallis_and_Futuna"
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 5,
+        "position": null,
+        "positionSource": null,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/Territorial_Assembly_of_Wallis_and_Futuna"
+       },
+       {
+        "name": "Miscellaneous centre",
+        "short": "DVC",
+        "seats": 2,
+        "position": null,
+        "positionSource": null,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/Territorial_Assembly_of_Wallis_and_Futuna"
+       },
+       {
+        "name": "Miscellaneous right",
+        "short": "DVD",
+        "seats": 1,
+        "position": null,
+        "positionSource": null,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/Territorial_Assembly_of_Wallis_and_Futuna"
+       },
+       {
+        "name": "The Republicans",
+        "short": "LR",
+        "seats": 1,
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=The_Republicans_%28France%29&oldid=1392363024",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/Territorial_Assembly_of_Wallis_and_Futuna"
+       }
+      ]
+     }
+    ],
+    "cabinet": [
+     {
+      "role": "Foreign affairs",
+      "name": null,
+      "source": null,
+      "note": "No cabinet: the territory has no government of its own; foreign affairs is a French state matter"
+     },
+     {
+      "role": "Defence",
+      "name": null,
+      "source": null,
+      "note": "No territorial cabinet; defence is a French state matter"
+     },
+     {
+      "role": "Finance",
+      "name": null,
+      "source": null,
+      "note": "No territorial cabinet; the territory's budget is voted by the Territorial Assembly"
+     },
+     {
+      "role": "Interior",
+      "name": null,
+      "source": null,
+      "note": "No territorial cabinet; the Administrator Superior represents the French state"
+     },
+     {
+      "role": "Labour",
+      "name": null,
+      "source": null,
+      "note": "No territorial cabinet"
+     },
+     {
+      "role": "Health",
+      "name": null,
+      "source": null,
+      "note": "No territorial cabinet"
+     },
+     {
+      "role": "Environment",
+      "name": null,
+      "source": null,
+      "note": "No territorial cabinet"
+     }
+    ],
+    "elections": {
+     "last": {
+      "date": "2022-03-20",
+      "what": "Territorial Assembly election",
+      "source": "https://en.wikipedia.org/wiki/2022_Wallis_and_Futuna_Territorial_Assembly_election"
+     },
+     "next": {
+      "date": "2027-03",
+      "what": "Territorial Assembly election (mandate ends March 2027); no day set",
+      "source": "https://www.assembleeterritoriale.wf/"
+     }
+    },
+    "notes": "Official pages tried: wallis-et-futuna.gouv.fr (curl 200 but a JavaScript error page; WebFetch: no Administrator Superior named, logo says prefect), assembleeterritoriale.wf (curl 403; WebFetch: President Munipoese Muliakaaka, mandate March 2022 to March 2027, but no group composition), elysee.fr (curl 200; Emmanuel Macron named as the 8th President). Composition: the 2022 election article infobox gives Miscellaneous centre 2 and sums to 20; the Territorial Assembly article infobox gives 3 (sum 21, opposition heading 9 for six rows). Used the election article (sums to total); Territorial Assembly article is the source of the sides. Sides: the Assembly article infobox headings 'Government (11)' (DVG, PS) and 'Opposition (9)' are the only sourced sides. The opposition heading total (9) does not match its rows (10), noted here. Administrator Superior Hervé Jonathan is from the Wikipedia article, which lists him in post since 11 January 2021 with no end date (last edited 2023); not confirmed on an official page. The territory has no cabinet, so the seven cabinet posts are null. The Wikipedia Assembly article infobox gives the head as the Assembly President (Munipoese Muliakaaka), not used as head of government. Position null for DVG, DVC, DVD and Independent: no position in their infoboxes.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Wallis_and_Futuna",
+     "https://www.elysee.fr/",
+     "https://en.wikipedia.org/wiki/Administrator_Superior_of_Wallis_and_Futuna",
+     "https://en.wikipedia.org/wiki/Territorial_Assembly_of_Wallis_and_Futuna",
+     "https://en.wikipedia.org/wiki/2022_Wallis_and_Futuna_Territorial_Assembly_election",
+     "https://www.assembleeterritoriale.wf/",
+     "https://www.wallis-et-futuna.gouv.fr/"
+    ]
+   },
+   "issues": [
+    "Wallis and Futuna (P110): no territorial cabinet (null by design); Misc. centre 2 vs 3 seats conflict between articles; Administrator Superior from a 2023 article."
+   ]
+  }
+ ]
+}

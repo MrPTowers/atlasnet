@@ -1,0 +1,97 @@
+{
+ "job": "P019",
+ "countries": [
+  {
+   "country": "Bahamas",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=The_Bahamas&oldid=1390516769",
+    "chambers": [
+     {
+      "name": "Parliament of the Bahamas",
+      "article": "Parliament of the Bahamas",
+      "type": "upper",
+      "total": 16,
+      "source": "https://en.wikipedia.org/w/index.php?title=Parliament_of_the_Bahamas&oldid=1391304214",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Progressive Liberal Party",
+        "short": "PLP",
+        "seats": 10,
+        "article": "Progressive Liberal Party (Bahamas)",
+        "wikiBloc": "gov",
+        "wikiHeading": "HM Government",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Progressive_Liberal_Party&oldid=1388969082"
+       },
+       {
+        "name": "Free National Movement",
+        "short": "FNM",
+        "seats": 6,
+        "article": "Free National Movement",
+        "wikiBloc": "opp",
+        "wikiHeading": "HM Most Loyal Opposition",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Free_National_Movement&oldid=1389593970"
+       }
+      ],
+      "flags": []
+     },
+     {
+      "name": "Parliament of the Bahamas",
+      "article": "Parliament of the Bahamas",
+      "type": "lower",
+      "total": 16,
+      "source": "https://en.wikipedia.org/w/index.php?title=Parliament_of_the_Bahamas&oldid=1391304214",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Progressive Liberal Party",
+        "short": "PLP",
+        "seats": 10,
+        "article": "Progressive Liberal Party (Bahamas)",
+        "wikiBloc": "gov",
+        "wikiHeading": "HM Government",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Progressive_Liberal_Party&oldid=1388969082"
+       },
+       {
+        "name": "Free National Movement",
+        "short": "FNM",
+        "seats": 6,
+        "article": "Free National Movement",
+        "wikiBloc": "opp",
+        "wikiHeading": "HM Most Loyal Opposition",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Free_National_Movement&oldid=1389593970"
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  },
+  {
+   "country": "Micronesia",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Federated_States_of_Micronesia&oldid=1392543868",
+    "chambers": [
+     {
+      "name": "Congress of the Federated States of Micronesia",
+      "article": "Congress of the Federated States of Micronesia",
+      "type": "unicameral",
+      "total": 14,
+      "source": "https://en.wikipedia.org/w/index.php?title=Congress_of_the_Federated_States_of_Micronesia&oldid=1388747390",
+      "sourceType": "wikipedia",
+      "parties": [],
+      "flags": [
+       "groups add to 0, infobox seats 14"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

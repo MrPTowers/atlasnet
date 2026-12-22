@@ -1,0 +1,206 @@
+{
+ "job": "P099",
+ "countries": [
+  {
+   "country": "Israel",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Israel&oldid=1392200593",
+    "chambers": [
+     {
+      "name": "Knesset",
+      "article": "Knesset",
+      "type": "unicameral",
+      "total": 120,
+      "source": "https://en.wikipedia.org/w/index.php?title=Knesset&oldid=1392702979",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Yashar",
+        "short": "Yashar",
+        "seats": 21,
+        "article": "Yashar (political party)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (52)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Yashar_%28political_party%29&oldid=1392174446"
+       },
+       {
+        "name": "B'Yachad",
+        "short": "B'Yachad",
+        "seats": 11,
+        "article": "B'Yachad (political alliance)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (52)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=B%27Yachad_%28political_alliance%29&oldid=1391896175"
+       },
+       {
+        "name": "The Democrats",
+        "short": "Democrats",
+        "seats": 8,
+        "article": "The Democrats (Israel)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (52)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=The_Democrats_%28Israel%29&oldid=1391575210"
+       },
+       {
+        "name": "Yisrael Beiteinu",
+        "short": "Yisrael Beiteinu",
+        "seats": 7,
+        "article": "Yisrael Beiteinu",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (52)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Yisrael_Beiteinu&oldid=1391527974"
+       },
+       {
+        "name": "United Torah Judaism",
+        "short": "United Torah Judaism",
+        "seats": 5,
+        "article": "United Torah Judaism",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (52)",
+        "position": null,
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=United_Torah_Judaism&oldid=1392463399"
+       },
+       {
+        "name": "Ra'am",
+        "short": "Ra'am",
+        "seats": 8,
+        "article": "Ra'am",
+        "wikiBloc": "support",
+        "wikiHeading": "Supported by (8)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Likud",
+        "short": "Likud",
+        "seats": 27,
+        "article": "Likud",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (60)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Likud&oldid=1392004469"
+       },
+       {
+        "name": "Joint List",
+        "short": "Joint List",
+        "seats": 11,
+        "article": "Joint List",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (60)",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Joint_List&oldid=1391558957"
+       },
+       {
+        "name": "Otzma Yehudit",
+        "short": "Otzma Yehudit",
+        "seats": 7,
+        "article": "Otzma Yehudit",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (60)",
+        "position": "far-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Otzma_Yehudit&oldid=1391811013"
+       },
+       {
+        "name": "Shas",
+        "short": "Shas",
+        "seats": 6,
+        "article": "Shas",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (60)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Shas&oldid=1391810818"
+       },
+       {
+        "name": "Religious Zionist Party",
+        "short": "Religious Zionist",
+        "seats": 5,
+        "article": "Religious Zionist Party",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (60)",
+        "position": "far-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Religious_Zionist_Party&oldid=1390783634"
+       },
+       {
+        "name": "Homat Torat Yisrael",
+        "short": "Homat Torat Yisrael",
+        "seats": 2,
+        "article": "Homat Torat Yisrael",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (60)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Homat_Torat_Yisrael&oldid=1392561756"
+       },
+       {
+        "name": "Bennett 2026",
+        "short": "Bennett 2026",
+        "seats": 1,
+        "article": "Bennett 2026",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (60)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Bennett_2026&oldid=1392664748"
+       },
+       {
+        "name": "Zehut",
+        "short": "Zehut",
+        "seats": 1,
+        "article": "Zehut",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (60)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Zehut&oldid=1391528409"
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  },
+  {
+   "country": "U.S. Virgin Islands",
+   "territory": true,
+   "sovereign": "United States",
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=United_States_Virgin_Islands&oldid=1392223579",
+    "chambers": [
+     {
+      "name": "Legislature of the Virgin Islands",
+      "article": "Legislature of the Virgin Islands",
+      "type": "unicameral",
+      "total": 15,
+      "source": "https://en.wikipedia.org/w/index.php?title=Legislature_of_the_Virgin_Islands&oldid=1391218303",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Democratic Party of the Virgin Islands",
+        "short": "Democratic",
+        "seats": 12,
+        "article": "Democratic Party of the Virgin Islands",
+        "wikiBloc": "gov",
+        "wikiHeading": "Majority",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Party_of_the_Virgin_Islands&oldid=1391468842"
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 3,
+        "article": "Independent politician",
+        "wikiBloc": "none",
+        "wikiHeading": "Minority",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  }
+ ]
+}

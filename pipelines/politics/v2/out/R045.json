@@ -1,0 +1,343 @@
+[
+  {
+    "country": "Sweden",
+    "system": {
+      "value": "Parliamentary constitutional monarchy",
+      "source": "https://en.wikipedia.org/wiki/Government_of_Sweden"
+    },
+    "leaders": {
+      "headOfState": {
+        "title": "King",
+        "name": "Carl XVI Gustaf",
+        "source": "https://www.kungahuset.se/"
+      },
+      "headOfGovernment": {
+        "title": "Prime Minister",
+        "name": "Ulf Kristersson",
+        "source": "https://www.regeringen.se/sveriges-regering/"
+      }
+    },
+    "ruling": {
+      "value": "Moderates, Centre, Christian Democrats and Liberals (Kristersson II cabinet, minority, since 4 Dec 2026)",
+      "source": "https://en.wikipedia.org/wiki/Kristersson_II_cabinet"
+    },
+    "chambers": [
+      {
+        "name": "Riksdag",
+        "type": "unicameral",
+        "total": 349,
+        "source": "https://www.val.se/valresultat-och-statistik/riksdags--region--och-kommunval/valresultat-2026",
+        "sourceType": "official",
+        "parties": [
+          {
+            "name": "Moderate Party",
+            "short": "Moderates",
+            "seats": 70,
+            "position": "centre-right",
+            "positionSource": "https://en.wikipedia.org/w/index.php?title=Moderate_Party&oldid=1390765791",
+            "side": "gov",
+            "sideSource": "https://en.wikipedia.org/wiki/Kristersson_II_cabinet"
+          },
+          {
+            "name": "Centre Party",
+            "short": "Centre Party",
+            "seats": 25,
+            "position": "centre",
+            "positionSource": "https://en.wikipedia.org/w/index.php?title=Centre_Party_%28Sweden%29&oldid=1390730802",
+            "side": "gov",
+            "sideSource": "https://en.wikipedia.org/wiki/Kristersson_II_cabinet"
+          },
+          {
+            "name": "Christian Democrats",
+            "short": "Christian Democrats",
+            "seats": 22,
+            "position": "right",
+            "positionSource": "https://en.wikipedia.org/w/index.php?title=Christian_Democrats_%28Sweden%29&oldid=1392395243",
+            "side": "gov",
+            "sideSource": "https://en.wikipedia.org/wiki/Kristersson_II_cabinet"
+          },
+          {
+            "name": "Liberals",
+            "short": "Liberals",
+            "seats": 19,
+            "position": "centre-right",
+            "positionSource": "https://en.wikipedia.org/w/index.php?title=Liberals_%28Sweden%29&oldid=1391163528",
+            "side": "gov",
+            "sideSource": "https://en.wikipedia.org/wiki/Kristersson_II_cabinet"
+          },
+          {
+            "name": "Swedish Social Democratic Party",
+            "short": "Social Democrats",
+            "seats": 99,
+            "position": "centre-left",
+            "positionSource": "https://en.wikipedia.org/w/index.php?title=Swedish_Social_Democratic_Party&oldid=1389526036",
+            "side": "opp",
+            "sideSource": "https://en.wikipedia.org/wiki/Kristersson_II_cabinet"
+          },
+          {
+            "name": "Sweden Democrats",
+            "short": "Sweden Democrats",
+            "seats": 62,
+            "position": "right",
+            "positionSource": "https://en.wikipedia.org/w/index.php?title=Sweden_Democrats&oldid=1392450329",
+            "side": "support",
+            "sideSource": "https://www.svt.se/nyheter/lokalt/blekinge/jimmie-akesson-sd-slapper-kravet-pa-att-sitta-i-regering"
+          },
+          {
+            "name": "Left Party",
+            "short": "Left Party",
+            "seats": 30,
+            "position": "left",
+            "positionSource": "https://en.wikipedia.org/w/index.php?title=Left_Party_%28Sweden%29&oldid=1392618936",
+            "side": "opp",
+            "sideSource": "https://en.wikipedia.org/wiki/Kristersson_II_cabinet"
+          },
+          {
+            "name": "Green Party",
+            "short": "Green Party",
+            "seats": 22,
+            "position": "centre-left",
+            "positionSource": "https://en.wikipedia.org/w/index.php?title=Green_Party_%28Sweden%29&oldid=1390530610",
+            "side": "opp",
+            "sideSource": "https://en.wikipedia.org/wiki/Kristersson_II_cabinet"
+          }
+        ],
+        "asOf": "2026-11-25"
+      }
+    ],
+    "cabinet": [
+      {
+        "role": "Foreign affairs",
+        "name": "Ebba Busch",
+        "source": "https://www.regeringen.se/sveriges-regering/",
+        "note": "Utrikesminister"
+      },
+      {
+        "role": "Defence",
+        "name": "Pål Jonson",
+        "source": "https://www.regeringen.se/sveriges-regering/",
+        "note": "Försvarsminister"
+      },
+      {
+        "role": "Finance",
+        "name": "Elisabeth Svantesson",
+        "source": "https://www.regeringen.se/sveriges-regering/",
+        "note": "Finansminister"
+      },
+      {
+        "role": "Interior",
+        "name": "Gunnar Strömmer",
+        "source": "https://www.regeringen.se/sveriges-regering/",
+        "note": "Justitieminister; Sweden has no interior ministry, police sit under Justice"
+      },
+      {
+        "role": "Labour",
+        "name": "Magnus Demervall",
+        "source": "https://www.regeringen.se/sveriges-regering/",
+        "note": "Arbetsmarknadsminister (Centre)"
+      },
+      {
+        "role": "Health",
+        "name": "Jakob Forssmed",
+        "source": "https://www.regeringen.se/sveriges-regering/",
+        "note": "Sjukvårds- och äldreminister (health care and older people); Lina Nordquist is Socialminister"
+      },
+      {
+        "role": "Environment",
+        "name": "Emma Ytterell",
+        "source": "https://www.regeringen.se/sveriges-regering/",
+        "note": "Miljö- och klimatminister (Centre)"
+      }
+    ],
+    "elections": {
+      "last": {
+        "date": "2026-09-13",
+        "what": "Riksdag general election",
+        "source": "https://www.val.se/valresultat-och-statistik/riksdags--region--och-kommunval/valresultat-2026"
+      },
+      "next": {
+        "date": "2030-09",
+        "what": "Riksdag general election (fixed four-year term; exact day not read)",
+        "source": "https://www.riksdagen.se/en/"
+      }
+    },
+    "notes": "Official pages read: val.se valresultat-2026 (final result, published 25 Nov 2026: seats 99/70/62/30/25/22/22/19 = 349, all seats taken from the script, now sourceType official); regeringen.se/sveriges-regering (cabinet list, Strömmer, Ytterell, Demervall etc.); kungahuset.se (King Carl XVI Gustaf is on the page). Head of state and PM names are confirmed on those pages; system wording is from Wikipedia (Government of Sweden). regeringen.se ministry pages and government.se: government.se returns 403 to both curl and WebFetch; regeringen.se works. Government: Kristersson II cabinet (M, C, KD, L, 136 seats) from 4 Dec 2026, per Wikipedia Kristersson II cabinet. Sweden Democrats (62) dropped the demand for cabinet seats and said it would tolerate or abstain (Wikipedia, citing SVT, 6 Nov 2026); DECIDED by the project owner: Sweden Democrats side = support. Source: SVT, 6 Nov 2026 (opened and read): SD 'beredda att tolerera' Kristersson as PM in a four-party bourgeois government and will abstain in the PM vote ('trycka avstå'), staying in full opposition otherwise; Wikipedia Kristersson II cabinet (opened) says SD 'was willing to tolerate' the M-C-KD-L government. Neither page states a written support agreement; the 'support' label rests on toleration and abstention, as the owner decided. Social Democrats, Left and Greens are opp per the cabinet article. Interior and Health are mapped to the nearest ministries (Justice; Health Care and Older People), see cabinet notes. Next election: the fixed four-year term gives September 2030; no exact day was read.",
+    "sources": [
+      "https://www.val.se/valresultat-och-statistik/riksdags--region--och-kommunval/valresultat-2026",
+      "https://www.regeringen.se/sveriges-regering/",
+      "https://www.regeringen.se/",
+      "https://www.kungahuset.se/",
+      "https://en.wikipedia.org/wiki/Kristersson_II_cabinet",
+      "https://en.wikipedia.org/wiki/2026_Swedish_general_election",
+      "https://en.wikipedia.org/wiki/Government_of_Sweden",
+      "https://en.wikipedia.org/wiki/Ulf_Kristersson",
+      "https://www.riksdagen.se/en/",
+      "https://www.svt.se/nyheter/lokalt/blekinge/jimmie-akesson-sd-slapper-kravet-pa-att-sitta-i-regering"
+    ]
+  },
+  {
+    "country": "Tajikistan",
+    "system": {
+      "value": "Unitary presidential republic",
+      "source": "https://en.wikipedia.org/wiki/Tajikistan"
+    },
+    "leaders": {
+      "headOfState": {
+        "title": "President",
+        "name": "Emomali Rahmon",
+        "source": "https://en.wikipedia.org/wiki/Government_of_Tajikistan"
+      },
+      "headOfGovernment": {
+        "title": "Prime Minister",
+        "name": "Qohir Rasulzoda",
+        "source": "https://en.wikipedia.org/wiki/Government_of_Tajikistan"
+      }
+    },
+    "ruling": {
+      "value": "People's Democratic Party of Tajikistan (dominant party; all 63 Assembly of Representatives seats in the Government group)",
+      "source": "https://en.wikipedia.org/wiki/Assembly_of_Representatives_(Tajikistan)"
+    },
+    "chambers": [
+      {
+        "name": "National Assembly of Tajikistan",
+        "type": "upper",
+        "total": 33,
+        "source": "https://en.wikipedia.org/wiki/National_Assembly_of_Tajikistan",
+        "sourceType": "wikipedia",
+        "asOf": "2026-12-21",
+        "parties": [
+          {
+            "name": "Independents",
+            "short": "Independents",
+            "seats": 33,
+            "side": "none",
+            "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_of_Tajikistan",
+            "position": null,
+            "positionSource": null
+          }
+        ]
+      },
+      {
+        "name": "Assembly of Representatives",
+        "type": "lower",
+        "total": 63,
+        "source": "https://en.wikipedia.org/wiki/Assembly_of_Representatives_(Tajikistan)",
+        "sourceType": "wikipedia",
+        "asOf": "2026-12-21",
+        "parties": [
+          {
+            "name": "People's Democratic Party of Tajikistan",
+            "short": "People's Democratic Party",
+            "seats": 49,
+            "position": "centre-right",
+            "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_Democratic_Party_of_Tajikistan&oldid=1388970306",
+            "side": "gov",
+            "sideSource": "https://en.wikipedia.org/wiki/Assembly_of_Representatives_(Tajikistan)"
+          },
+          {
+            "name": "Agrarian Party",
+            "short": "Agrarian Party",
+            "seats": 7,
+            "position": "centre",
+            "positionSource": "https://en.wikipedia.org/w/index.php?title=Agrarian_Party_of_Tajikistan&oldid=1389008681",
+            "side": "gov",
+            "sideSource": "https://en.wikipedia.org/wiki/Assembly_of_Representatives_(Tajikistan)"
+          },
+          {
+            "name": "Party of Economic Reforms of Tajikistan",
+            "short": "Party of Economic Reforms",
+            "seats": 5,
+            "position": "centre",
+            "positionSource": "https://en.wikipedia.org/w/index.php?title=Party_of_Economic_Reforms_of_Tajikistan&oldid=1389033036",
+            "side": "gov",
+            "sideSource": "https://en.wikipedia.org/wiki/Assembly_of_Representatives_(Tajikistan)"
+          },
+          {
+            "name": "Socialist Party of Tajikistan",
+            "short": "Socialist Party",
+            "seats": 1,
+            "position": "left",
+            "positionSource": "https://en.wikipedia.org/w/index.php?title=Socialist_Party_of_Tajikistan&oldid=1388985440",
+            "side": "gov",
+            "sideSource": "https://en.wikipedia.org/wiki/Assembly_of_Representatives_(Tajikistan)"
+          },
+          {
+            "name": "Democratic Party",
+            "short": "Democratic Party",
+            "seats": 1,
+            "position": "centre",
+            "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Party_of_Tajikistan&oldid=1388985433",
+            "side": "gov",
+            "sideSource": "https://en.wikipedia.org/wiki/Assembly_of_Representatives_(Tajikistan)"
+          }
+        ]
+      }
+    ],
+    "cabinet": [
+      {
+        "role": "Foreign affairs",
+        "name": "Sirojiddin Muhriddin",
+        "source": "https://en.wikipedia.org/wiki/Government_of_Tajikistan",
+        "note": "Minister of Foreign Affairs"
+      },
+      {
+        "role": "Defence",
+        "name": "Emomali Sobirzoda",
+        "source": "https://en.wikipedia.org/wiki/Government_of_Tajikistan",
+        "note": "Lieutenant General; Minister of Defense"
+      },
+      {
+        "role": "Finance",
+        "name": "Fayziddin Qahhorda",
+        "source": "https://en.wikipedia.org/wiki/Government_of_Tajikistan",
+        "note": "Minister of Finance"
+      },
+      {
+        "role": "Interior",
+        "name": "Ramazon Rahimov",
+        "source": "https://en.wikipedia.org/wiki/Government_of_Tajikistan",
+        "note": "Colonel General; Minister of Internal Affairs"
+      },
+      {
+        "role": "Labour",
+        "name": "Gulnara Kenja Hasanzoda",
+        "source": "https://en.wikipedia.org/wiki/Government_of_Tajikistan",
+        "note": "Minister of Labor, Migration, and Public Employment"
+      },
+      {
+        "role": "Health",
+        "name": "Jamoliddin Abdullozoda",
+        "source": "https://en.wikipedia.org/wiki/Government_of_Tajikistan",
+        "note": "Minister of Health and Social Protection"
+      },
+      {
+        "role": "Environment",
+        "name": null,
+        "source": null,
+        "note": "No environment ministry; the Committee for Environmental Protection is listed in the government but its chair is not named in the source read"
+      }
+    ],
+    "elections": {
+      "last": {
+        "date": "2025-03-02",
+        "what": "Legislative election (Assembly of Representatives)",
+        "source": "https://en.wikipedia.org/wiki/2025_Tajik_parliamentary_election"
+      },
+      "next": {
+        "date": "2030",
+        "what": "Legislative election (Assembly of Representatives), scheduled per Wikipedia (five-year term)",
+        "source": "https://en.wikipedia.org/wiki/2025_Tajik_parliamentary_election"
+      }
+    },
+    "notes": "Upper chamber: 25 members elected indirectly by regional councils and 8 appointed by the President (Wikipedia). The infobox gives 33 Independents; the article text says the total was 31 after the April appointments, quoting a 2020 moh.tj statement. Resolved for now: the article's own structure gives 25 elected + 8 appointed = 33 (lines 20-21 of the Wikipedia raw text), and the 31 figure comes from a 2020 moh.tj quote about the previous convocation, so the infobox 33 is kept. The official site majmilli.tj did not load (curl, no connection), so this stays Wikipedia-sourced. Lower chamber: the script's seats (PDP 49, Agrarian 7, Party of Economic Reforms 5, Socialist 1, Democratic 1 = 63) match the 2025 Wikipedia results table and the Wikipedia infobox. The official parliament site (parlament.tj) and the Election Commission were not reachable; the composition is Wikipedia-sourced. Sides: the lower house infobox lists all five parties under 'Government (49)', so all five are gov. The script's wikiBloc 'Others (14)' was an older revision. Official URLs tried: president.tj (JavaScript only, no content), gov.tj (no connection), mfa.tj, mdt.tj, minfin.tj (no connection), moh.tj (loads, Tajik-language homepage with no cabinet list), nazorat.tj (loads, agency page only). Cabinet names are from the Wikipedia Government of Tajikistan article (current table, not dated). Environment null (see its note).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tajikistan",
+      "https://en.wikipedia.org/wiki/Government_of_Tajikistan",
+      "https://en.wikipedia.org/wiki/2025_Tajik_parliamentary_election",
+      "https://en.wikipedia.org/wiki/Assembly_of_Representatives_(Tajikistan)",
+      "https://en.wikipedia.org/wiki/National_Assembly_of_Tajikistan",
+      "https://www.president.tj/en",
+      "https://www.moh.tj/"
+    ]
+  }
+]

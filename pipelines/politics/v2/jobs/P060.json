@@ -1,0 +1,286 @@
+{
+ "job": "P060",
+ "countries": [
+  {
+   "country": "Dominican Republic",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Dominican_Republic&oldid=1392111392",
+    "chambers": [
+     {
+      "name": "Senate of the Dominican Republic",
+      "article": "Senate of the Dominican Republic",
+      "type": "upper",
+      "total": 32,
+      "source": "https://en.wikipedia.org/w/index.php?title=Senate_of_the_Dominican_Republic&oldid=1391924187",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Modern Revolutionary Party",
+        "short": "PRM",
+        "seats": 26,
+        "article": "Modern Revolutionary Party",
+        "wikiBloc": "none",
+        "wikiHeading": "PRM and allies",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Modern_Revolutionary_Party&oldid=1391483274"
+       },
+       {
+        "name": "Social Christian Reformist Party",
+        "short": "PRSC",
+        "seats": 1,
+        "article": "Social Christian Reformist Party",
+        "wikiBloc": "none",
+        "wikiHeading": "PRM and allies",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Social_Christian_Reformist_Party&oldid=1388972895"
+       },
+       {
+        "name": "PPG",
+        "short": "PPG",
+        "seats": 1,
+        "article": null,
+        "wikiBloc": "none",
+        "wikiHeading": "PRM and allies",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "People's Force",
+        "short": "FP",
+        "seats": 3,
+        "article": "People's Force",
+        "wikiBloc": "none",
+        "wikiHeading": "4",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_Force&oldid=1392425125"
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 1,
+        "article": "Independent politician",
+        "wikiBloc": "none",
+        "wikiHeading": "4",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     },
+     {
+      "name": "Chamber of Deputies of the Dominican Republic",
+      "article": "Chamber of Deputies of the Dominican Republic",
+      "type": "lower",
+      "total": 190,
+      "source": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_of_the_Dominican_Republic&oldid=1391923979",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Modern Revolutionary Party",
+        "short": "PRM",
+        "seats": 140,
+        "article": "Modern Revolutionary Party",
+        "wikiBloc": "none",
+        "wikiHeading": "PRM and allies",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Modern_Revolutionary_Party&oldid=1391483274"
+       },
+       {
+        "name": "Social Christian Reformist Party",
+        "short": "PRSC",
+        "seats": 1,
+        "article": "Social Christian Reformist Party",
+        "wikiBloc": "none",
+        "wikiHeading": "PRM and allies",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Social_Christian_Reformist_Party&oldid=1388972895"
+       },
+       {
+        "name": "Dominicans for Change",
+        "short": "DxC",
+        "seats": 2,
+        "article": "Dominicans for Change",
+        "wikiBloc": "none",
+        "wikiHeading": "PRM and allies",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Dominicans_for_Change&oldid=1389033944"
+       },
+       {
+        "name": "Country Alliance",
+        "short": "ALPAÍS",
+        "seats": 1,
+        "article": "Country Alliance (Dominican Republic)",
+        "wikiBloc": "none",
+        "wikiHeading": "PRM and allies",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Country_Alliance_%28Dominican_Republic%29&oldid=1391483900"
+       },
+       {
+        "name": "Civic Renovation Party",
+        "short": "PCR",
+        "seats": 1,
+        "article": "Civic Renovation Party",
+        "wikiBloc": "none",
+        "wikiHeading": "PRM and allies",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Civic_Renovation_Party&oldid=1389020372"
+       },
+       {
+        "name": "Liberal Reformist Party",
+        "short": "PLR",
+        "seats": 1,
+        "article": "Liberal Reformist Party (Dominican Republic)",
+        "wikiBloc": "none",
+        "wikiHeading": "PRM and allies",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Liberal_Reformist_Party_%28Dominican_Republic%29&oldid=1388990868"
+       },
+       {
+        "name": "People's Force",
+        "short": "FP (28) (FP and allies)",
+        "seats": 28,
+        "article": "People's Force",
+        "wikiBloc": "none",
+        "wikiHeading": "44",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_Force&oldid=1392425125"
+       },
+       {
+        "name": "Dominican Liberation Party",
+        "short": "PLD (13) (PLD and allies)",
+        "seats": 13,
+        "article": "Dominican Liberation Party",
+        "wikiBloc": "none",
+        "wikiHeading": "44",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Dominican_Liberation_Party&oldid=1391483652"
+       },
+       {
+        "name": "Dominican Revolutionary Party",
+        "short": "PRD (1) (PRD and allies)",
+        "seats": 1,
+        "article": "Dominican Revolutionary Party",
+        "wikiBloc": "none",
+        "wikiHeading": "44",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Dominican_Revolutionary_Party&oldid=1391813930"
+       },
+       {
+        "name": "Quisqueyano Christian Democratic Party",
+        "short": "PQDC",
+        "seats": 1,
+        "article": "Quisqueyano Christian Democratic Party",
+        "wikiBloc": "none",
+        "wikiHeading": "44",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Quisqueyano_Christian_Democratic_Party&oldid=1388990976"
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 1,
+        "article": "Independent politician",
+        "wikiBloc": "none",
+        "wikiHeading": "44",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  },
+  {
+   "country": "San Marino",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=San_Marino&oldid=1390994130",
+    "chambers": [
+     {
+      "name": "Great and General Council",
+      "article": "Great and General Council",
+      "type": "unicameral",
+      "total": 60,
+      "source": "https://en.wikipedia.org/w/index.php?title=Great_and_General_Council&oldid=1392523220",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Sammarinese Christian Democratic Party",
+        "short": "PDCS",
+        "seats": 22,
+        "article": "Sammarinese Christian Democratic Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (44)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Sammarinese_Christian_Democratic_Party&oldid=1389594455"
+       },
+       {
+        "name": "Libera San Marino",
+        "short": "Libera - PS",
+        "seats": 10,
+        "article": "Libera San Marino",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (44)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Libera_San_Marino&oldid=1389031930"
+       },
+       {
+        "name": "Party of Socialists and Democrats",
+        "short": "PSD",
+        "seats": 8,
+        "article": "Party of Socialists and Democrats",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (44)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Party_of_Socialists_and_Democrats&oldid=1392522822"
+       },
+       {
+        "name": "AR",
+        "short": "AR",
+        "seats": 4,
+        "article": null,
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (44)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Future Republic",
+        "short": "RF",
+        "seats": 8,
+        "article": "Future Republic",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (16)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Future_Republic&oldid=1389025961"
+       },
+       {
+        "name": "Domani Motus Liberi",
+        "short": "DML",
+        "seats": 5,
+        "article": "Domani Motus Liberi",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (16)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Domani_Motus_Liberi&oldid=1389031923"
+       },
+       {
+        "name": "RETE Movement",
+        "short": "RETE",
+        "seats": 3,
+        "article": "RETE Movement",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (16)",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=RETE_Movement&oldid=1392272278"
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  }
+ ]
+}

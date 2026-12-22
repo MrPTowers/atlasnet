@@ -1,0 +1,698 @@
+[
+ {
+  "country": "Egypt",
+  "system": {
+   "value": "Semi-presidential republic (bicameral legislature)",
+   "source": "https://en.wikipedia.org/wiki/Politics_of_Egypt"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Abdel Fattah el-Sisi",
+    "source": "https://en.wikipedia.org/wiki/Abdel_Fattah_el-Sisi"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Mostafa Madbouly",
+    "source": "https://en.wikipedia.org/wiki/Mostafa_Madbouly"
+   }
+  },
+  "ruling": {
+   "value": "Nation's Future Party-led coalition (Madbouly Cabinet)",
+   "source": "https://en.wikipedia.org/wiki/Second_Madbouly_Cabinet"
+  },
+  "chambers": [
+   {
+    "name": "Senate",
+    "type": "upper",
+    "total": 300,
+    "source": "https://en.wikipedia.org/wiki/Senate_(Egypt)",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Nation's Future Party",
+      "short": "NFP",
+      "seats": 118,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Nation%27s_Future_Party&oldid=1389021339",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Madbouly_Cabinet"
+     },
+     {
+      "name": "Homeland Defenders Party",
+      "short": "HDP",
+      "seats": 72,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Madbouly_Cabinet"
+     },
+     {
+      "name": "National Front Party",
+      "short": "National Front",
+      "seats": 45,
+      "position": "big-tent",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Front_Party_%28Egypt%29&oldid=1389039285",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Madbouly_Cabinet"
+     },
+     {
+      "name": "Republican People's Party",
+      "short": "RPP",
+      "seats": 14,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Republican_People%27s_Party_%28Egypt%29&oldid=1389016190",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Madbouly_Cabinet"
+     },
+     {
+      "name": "Egyptian Wafd Party",
+      "short": "Wafd",
+      "seats": 6,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Egyptian_Wafd_Party&oldid=1388968885",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Madbouly_Cabinet"
+     },
+     {
+      "name": "Egyptian Congress Party",
+      "short": "Congress",
+      "seats": 3,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Egyptian_Congress_Party&oldid=1389014141",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Madbouly_Cabinet"
+     },
+     {
+      "name": "Egyptian Freedom Party",
+      "short": "Freedom",
+      "seats": 2,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Egyptian_Freedom_Party&oldid=1389013037",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Madbouly_Cabinet"
+     },
+     {
+      "name": "Al-Nour Party",
+      "short": "Al-Nour",
+      "seats": 2,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Al-Nour_Party&oldid=1389011884",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Madbouly_Cabinet"
+     },
+     {
+      "name": "Will of a Generation Party",
+      "short": "Eradet Geel",
+      "seats": 1,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Will_of_a_Generation_Party&oldid=1389040677",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Madbouly_Cabinet"
+     },
+     {
+      "name": "Free Egyptians Party",
+      "short": "FEP",
+      "seats": 1,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Free_Egyptians_Party&oldid=1389011389",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Madbouly_Cabinet"
+     },
+     {
+      "name": "Revolution Egypt Party",
+      "short": "REP",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Madbouly_Cabinet"
+     },
+     {
+      "name": "Sadat Democratic Party",
+      "short": "Sadat",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Madbouly_Cabinet"
+     },
+     {
+      "name": "Arab Democratic Nasserist Party",
+      "short": "ADNP",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Madbouly_Cabinet"
+     },
+     {
+      "name": "Democratic Generation Party",
+      "short": "DGP",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Madbouly_Cabinet"
+     },
+     {
+      "name": "Consciousness Party",
+      "short": "Wa'i",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Madbouly_Cabinet"
+     },
+     {
+      "name": "Egyptian Social Democratic Party",
+      "short": "ESDP",
+      "seats": 7,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Egyptian_Social_Democratic_Party&oldid=1389011845",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Madbouly_Cabinet"
+     },
+     {
+      "name": "Reform and Development Party",
+      "short": "RDP",
+      "seats": 5,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Reform_and_Development_Party_%28Egypt%29&oldid=1389012876",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Madbouly_Cabinet"
+     },
+     {
+      "name": "Justice Party",
+      "short": "Justice",
+      "seats": 5,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Justice_Party_%28Egypt%29&oldid=1389011527",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Madbouly_Cabinet"
+     },
+     {
+      "name": "National Progressive Unionist Party",
+      "short": "Tagammu",
+      "seats": 3,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Progressive_Unionist_Rally_Party&oldid=1388985500",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Madbouly_Cabinet"
+     },
+     {
+      "name": "Independents",
+      "short": "Independents",
+      "seats": 11,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Madbouly_Cabinet"
+     }
+    ]
+   },
+   {
+    "name": "House of Representatives",
+    "type": "lower",
+    "total": 596,
+    "source": "https://en.wikipedia.org/wiki/House_of_Representatives_(Egypt)",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Nation's Future Party",
+      "short": "Nation's Future",
+      "seats": 231,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Nation%27s_Future_Party&oldid=1389021339",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Madbouly_Cabinet"
+     },
+     {
+      "name": "Homeland Defenders Party",
+      "short": "Homeland Defenders",
+      "seats": 91,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Madbouly_Cabinet"
+     },
+     {
+      "name": "National Front Party",
+      "short": "National Front",
+      "seats": 70,
+      "position": "big-tent",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Front_Party_%28Egypt%29&oldid=1389039285",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Madbouly_Cabinet"
+     },
+     {
+      "name": "Republican People's Party",
+      "short": "Republican People’s",
+      "seats": 28,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Republican_People%27s_Party_%28Egypt%29&oldid=1389016190",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Madbouly_Cabinet"
+     },
+     {
+      "name": "Egyptian Wafd Party",
+      "short": "New Wafd",
+      "seats": 12,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Egyptian_Wafd_Party&oldid=1388968885",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Madbouly_Cabinet"
+     },
+     {
+      "name": "Al-Nour Party",
+      "short": "Al-Nour",
+      "seats": 6,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Al-Nour_Party&oldid=1389011884",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Madbouly_Cabinet"
+     },
+     {
+      "name": "Egyptian Congress Party",
+      "short": "Congress",
+      "seats": 4,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Egyptian_Congress_Party&oldid=1389014141",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Madbouly_Cabinet"
+     },
+     {
+      "name": "Will of a Generation Party",
+      "short": "Will of a Generation",
+      "seats": 2,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Will_of_a_Generation_Party&oldid=1389040677",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Madbouly_Cabinet"
+     },
+     {
+      "name": "Egyptian Freedom Party",
+      "short": "Freedom",
+      "seats": 2,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Egyptian_Freedom_Party&oldid=1389013037",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Madbouly_Cabinet"
+     },
+     {
+      "name": "Consciousness Party",
+      "short": "Consciousness",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Madbouly_Cabinet"
+     },
+     {
+      "name": "Egyptian Social Democratic Party",
+      "short": "Social Democratic",
+      "seats": 12,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Egyptian_Social_Democratic_Party&oldid=1389011845",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Madbouly_Cabinet"
+     },
+     {
+      "name": "Reform and Development Party",
+      "short": "Reform and Development",
+      "seats": 11,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Reform_and_Development_Party_%28Egypt%29&oldid=1389012876",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Madbouly_Cabinet"
+     },
+     {
+      "name": "Justice Party",
+      "short": "Justice",
+      "seats": 11,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Justice_Party_%28Egypt%29&oldid=1389011527",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Madbouly_Cabinet"
+     },
+     {
+      "name": "National Progressive Unionist Rally Party",
+      "short": "Tagammu",
+      "seats": 5,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Progressive_Unionist_Rally_Party&oldid=1388985500",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Madbouly_Cabinet"
+     },
+     {
+      "name": "Conservative Party",
+      "short": "Conservative",
+      "seats": 1,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Conservative_Party_%28Egypt%29&oldid=1389009123",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Madbouly_Cabinet"
+     },
+     {
+      "name": "Independents",
+      "short": "Independents",
+      "seats": 109,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Madbouly_Cabinet"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Badr Abdelatty",
+    "source": "https://manassa.news/en/news/30252",
+    "note": "Minister of Foreign Affairs and Expatriates (Feb 2026 reshuffle)"
+   },
+   {
+    "role": "Defence",
+    "name": "Ashraf Salem Zaher",
+    "source": "https://en.wikipedia.org/wiki/Ministry_of_Defense_(Egypt)",
+    "note": "Lieutenant general; Wikipedia infobox only, official page not reachable"
+   },
+   {
+    "role": "Finance",
+    "name": "Ahmed Kouchouk",
+    "source": "https://en.wikipedia.org/wiki/Ministry_of_Finance_(Egypt)",
+    "note": "Wikipedia infobox only; not named in the Feb 2026 reshuffle report"
+   },
+   {
+    "role": "Interior",
+    "name": "Mahmoud Tawfik",
+    "source": "https://en.wikipedia.org/wiki/Ministry_of_Interior_(Egypt)",
+    "note": "In office since June 2018 per Wikipedia; not named in the Feb 2026 reshuffle report"
+   },
+   {
+    "role": "Labour",
+    "name": "Hassan Raddad",
+    "source": "https://manassa.news/en/news/30252",
+    "note": "Minister of Labour (Feb 2026 reshuffle)"
+   },
+   {
+    "role": "Health",
+    "name": "Khaled Abdel Ghaffar",
+    "source": "https://manassa.news/en/news/30252",
+    "note": "Minister of Health and Population (Feb 2026 reshuffle)"
+   },
+   {
+    "role": "Environment",
+    "name": "Manal Awad",
+    "source": "https://manassa.news/en/news/30252",
+    "note": "Environment portfolio combined with local development (Feb 2026 reshuffle)"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-11-25",
+    "what": "Legislative election (House of Representatives, final round)",
+    "source": "https://en.wikipedia.org/wiki/House_of_Representatives_(Egypt)"
+   },
+   "next": {
+    "date": "2030",
+    "what": "Presidential election (six-year term from 2024); legislative due 2030",
+    "source": "https://en.wikipedia.org/wiki/Politics_of_Egypt"
+   }
+  },
+  "notes": "Official sites (presidency.eg returns 403; cabinet.gov.eg, ehouse.gov.eg, parliament.gov.eg and egypt.gov.eg did not connect with curl or WebFetch). Leaders, system, ruling, chamber composition and sides are from English Wikipedia (current articles read as raw wikitext, asOf 2026-12-21). Chambers kept at the script's seats: Senate 300 (269 government, 20 opposition, 11 independents) and House 596 (447 government, 40 opposition, 109 independents), both match the Wikipedia infobox sums. Party sides: every government-bloc party is gov per the Senate and House articles' 'Government (Madbouly Cabinet)' headings; the Second Madbouly Cabinet article is a stub, so the heading is the source. Positions null for Homeland Defenders, Revolution Egypt, Sadat, Arab Democratic Nasserist, Democratic Generation, Consciousness (no Wikipedia infobox position). Cabinet: the Feb 2026 reshuffle report (Manassa) names Foreign, Labour, Health and Environment; Defence, Finance and Interior come from Wikipedia ministry infoboxes and are not confirmed by the reshuffle report. Ahram's full lineup page returned 403 to WebFetch. Last election = House final round 25 Nov 2025; the Senate election was 27-28 Aug 2025 (Senate is not the latest).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Politics_of_Egypt",
+   "https://en.wikipedia.org/wiki/Abdel_Fattah_el-Sisi",
+   "https://en.wikipedia.org/wiki/Mostafa_Madbouly",
+   "https://en.wikipedia.org/wiki/Second_Madbouly_Cabinet",
+   "https://en.wikipedia.org/wiki/Senate_(Egypt)",
+   "https://en.wikipedia.org/wiki/House_of_Representatives_(Egypt)",
+   "https://manassa.news/en/news/30252",
+   "https://en.wikipedia.org/wiki/Ministry_of_Defense_(Egypt)",
+   "https://en.wikipedia.org/wiki/Ministry_of_Finance_(Egypt)",
+   "https://en.wikipedia.org/wiki/Ministry_of_Interior_(Egypt)",
+   "https://www.cabinet.gov.eg/",
+   "https://www.presidency.eg/en/"
+  ]
+ },
+ {
+  "country": "Serbia",
+  "system": {
+   "value": "Parliamentary republic",
+   "source": "https://en.wikipedia.org/wiki/Government_of_Serbia"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "Acting President",
+    "name": "Aleksandar Čupić",
+    "source": "https://en.wikipedia.org/wiki/2026_Serbian_presidential_election"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister (caretaker)",
+    "name": "Đuro Macut",
+    "source": "https://www.srbija.gov.rs/sastav/177/sastav-vlade.php"
+   }
+  },
+  "ruling": {
+   "value": "Caretaker SNS-led cabinet (Macut cabinet)",
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_%C4%90uro_Macut"
+  },
+  "chambers": [
+   {
+    "name": "National Assembly",
+    "type": "unicameral",
+    "total": 250,
+    "source": "https://en.wikipedia.org/wiki/National_Assembly_(Serbia)",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Student List",
+      "short": "SL",
+      "seats": 140,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/2026_Serbian_parliamentary_election",
+      "position": "big-tent",
+      "positionSource": "https://en.wikipedia.org/wiki/Student_List"
+     },
+     {
+      "name": "Serbian Progressive Party",
+      "short": "SNS",
+      "seats": 86,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_%C4%90uro_Macut",
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/wiki/Serbian_Progressive_Party"
+     },
+     {
+      "name": "Serbian Radical Party",
+      "short": "SRS",
+      "seats": 4,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_%C4%90uro_Macut",
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/wiki/Serbian_Radical_Party"
+     },
+     {
+      "name": "PUPS – Solidarity and Justice",
+      "short": "PUPS",
+      "seats": 3,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_%C4%90uro_Macut",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Bosniak-Serb Alliance",
+      "short": "BOSS",
+      "seats": 1,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_%C4%90uro_Macut",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "People's Peasant Party",
+      "short": "NSS",
+      "seats": 1,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_%C4%90uro_Macut",
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/wiki/People%27s_Peasant_Party"
+     },
+     {
+      "name": "Workers' Party",
+      "short": "RP",
+      "seats": 1,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_%C4%90uro_Macut",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Serbian Party Oathkeepers",
+      "short": "SSZ",
+      "seats": 1,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_%C4%90uro_Macut",
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/wiki/Serbian_Party_Oathkeepers"
+     },
+     {
+      "name": "United Peasant Party",
+      "short": "USS",
+      "seats": 1,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_%C4%90uro_Macut",
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/wiki/United_Peasant_Party"
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 4,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/2026_Serbian_parliamentary_election",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Unaffiliated",
+      "short": "Unaffiliated",
+      "seats": 1,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/2026_Serbian_parliamentary_election",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Alliance of Vojvodina Hungarians",
+      "short": "VMSZ/SVM",
+      "seats": 2,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_%C4%90uro_Macut",
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/wiki/Alliance_of_Vojvodina_Hungarians"
+     },
+     {
+      "name": "Alternative for Changes",
+      "short": "APN",
+      "seats": 1,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_%C4%90uro_Macut",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Party for Democratic Action",
+      "short": "PDD",
+      "seats": 1,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_%C4%90uro_Macut",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Ljudski",
+      "short": "Ljudski",
+      "seats": 1,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_%C4%90uro_Macut",
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/wiki/Sand%C5%BEak_Democratic_Party"
+     },
+     {
+      "name": "Party of Democratic Action of Sandžak",
+      "short": "SDAS",
+      "seats": 1,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_%C4%90uro_Macut",
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/wiki/Party_of_Democratic_Action_of_Sand%C5%BEak"
+     },
+     {
+      "name": "Justice and Reconciliation Party",
+      "short": "SPP",
+      "seats": 1,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_%C4%90uro_Macut",
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/wiki/Justice_and_Reconciliation_Party"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Marko Đurić",
+    "source": "https://www.srbija.gov.rs/sastav/177/sastav-vlade.php",
+    "note": "Minister of Foreign Affairs"
+   },
+   {
+    "role": "Defence",
+    "name": "Bratislav Gašić",
+    "source": "https://www.srbija.gov.rs/sastav/177/sastav-vlade.php",
+    "note": "Minister of Defence"
+   },
+   {
+    "role": "Finance",
+    "name": "Siniša Mali",
+    "source": "https://www.srbija.gov.rs/sastav/177/sastav-vlade.php",
+    "note": "First Deputy Prime Minister and Minister of Finance; also authorised to act as Minister of Economy since 25 Nov 2026"
+   },
+   {
+    "role": "Interior",
+    "name": "Ivica Dačić",
+    "source": "https://www.srbija.gov.rs/sastav/177/sastav-vlade.php",
+    "note": "Deputy Prime Minister and Minister of Internal Affairs"
+   },
+   {
+    "role": "Labour",
+    "name": "Milica Đurđević Stamenkovski",
+    "source": "https://www.srbija.gov.rs/sastav/177/sastav-vlade.php",
+    "note": "Minister of Labour, Employment, Veterans and Social Affairs"
+   },
+   {
+    "role": "Health",
+    "name": "Zlatibor Lončar",
+    "source": "https://www.srbija.gov.rs/sastav/177/sastav-vlade.php",
+    "note": "Minister of Health"
+   },
+   {
+    "role": "Environment",
+    "name": "Sara Pavkov",
+    "source": "https://www.srbija.gov.rs/sastav/177/sastav-vlade.php",
+    "note": "Minister of Environmental Protection"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2026-10-25",
+    "what": "Parliamentary election (National Assembly)",
+    "source": "https://en.wikipedia.org/wiki/2026_Serbian_parliamentary_election"
+   },
+   "next": {
+    "date": "2026-12-27",
+    "what": "Presidential election (early, after Vučić resigned 27 Sept 2026)",
+    "source": "https://en.wikipedia.org/wiki/2026_Serbian_presidential_election"
+   }
+  },
+  "notes": "Official pages read: srbija.gov.rs cabinet list (names taken from each minister's biography link; ministers' titles from the page). parlament.gov.rs and its group pages still show the 6 Feb 2024 legislature, and the RIK mandate decision PDF (rik.parlament.gov.rs) could not be read here (no PDF text tool). Chamber: 15th National Assembly as elected 25 Oct 2026 (certified per RIK, decision 6 Nov 2026 cited on Wikipedia); list totals from the Wikipedia election article (SL 140, AV–US 103, VMSZ 2, KShLP 2 = PDD 1 + APN 1, Ljudski 1, SDAS 1, SPP 1). The script's party rows double-counted: 'United Serbia 102' is the AV–US list, which holds SNS 86 and the other affiliations; the list rows are replaced by party rows that add to 250 (the script's 212 flag). Sides: gov = parties in the cabinet per Wikipedia's Cabinet of Đuro Macut article (SNS, PUPS, SSZ, SPP); SPS, SDPS and SNP are in the cabinet but won no seats in this chamber. SRS, BOSS, NSS, RP, USS sit on the AV–US list but are not named as cabinet parties, so they are opp (judgement from that article; check if the cabinet changes). Independent and Unaffiliated: none. Acting president: Čupić per Wikipedia (NA president; acting since Nov 2026). Cabinet is caretaker since Sept 2026; Economy (Mali, acting) and Culture (Justice minister Nenad Vujić, acting; not in the cabinet list here) hold portfolios until new ministers are elected. Dačić and Mali names come from their bio links; no separate ministers' pages were opened. Positions: Student List 'big tent' from its Wikipedia infobox; null for PUPS, BOSS, RP, APN, PDD, Independent, Unaffiliated (no infobox position).",
+  "sources": [
+   "https://www.srbija.gov.rs/sastav/177/sastav-vlade.php",
+   "https://en.wikipedia.org/wiki/National_Assembly_(Serbia)",
+   "https://en.wikipedia.org/wiki/2026_Serbian_parliamentary_election",
+   "https://en.wikipedia.org/wiki/2026_Serbian_presidential_election",
+   "https://en.wikipedia.org/wiki/Government_of_Serbia",
+   "https://en.wikipedia.org/wiki/Cabinet_of_%C4%90uro_Macut",
+   "https://en.wikipedia.org/wiki/Student_List",
+   "https://www.parlament.gov.rs/",
+   "https://www.rik.parlament.gov.rs/"
+  ]
+ }
+]

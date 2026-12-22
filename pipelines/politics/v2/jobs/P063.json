@@ -1,0 +1,115 @@
+{
+ "job": "P063",
+ "countries": [
+  {
+   "country": "El Salvador",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=El_Salvador&oldid=1392024974",
+    "chambers": [
+     {
+      "name": "Legislative Assembly of El Salvador",
+      "article": "Legislative Assembly of El Salvador",
+      "type": "unicameral",
+      "total": 60,
+      "source": "https://en.wikipedia.org/w/index.php?title=Legislative_Assembly_of_El_Salvador&oldid=1388744994",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Nuevas Ideas",
+        "short": "Nuevas Ideas",
+        "seats": 54,
+        "article": "Nuevas Ideas",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (57)",
+        "position": null,
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Nuevas_Ideas&oldid=1389777976"
+       },
+       {
+        "name": "National Coalition Party",
+        "short": "PCN",
+        "seats": 2,
+        "article": "National Coalition Party (El Salvador)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (57)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Coalition_Party_%28El_Salvador%29&oldid=1388982048"
+       },
+       {
+        "name": "Christian Democratic Party",
+        "short": "PDC",
+        "seats": 1,
+        "article": "Christian Democratic Party (El Salvador)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (57)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Christian_Democratic_Party_%28El_Salvador%29&oldid=1388983727"
+       },
+       {
+        "name": "Nationalist Republican Alliance",
+        "short": "ARENA",
+        "seats": 2,
+        "article": "Nationalist Republican Alliance",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (3)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Nationalist_Republican_Alliance&oldid=1388971615"
+       },
+       {
+        "name": "Vamos",
+        "short": "Vamos",
+        "seats": 1,
+        "article": "Vamos (El Salvador)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (3)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Vamos_%28El_Salvador%29&oldid=1389031230"
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  },
+  {
+   "country": "Seychelles",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Seychelles&oldid=1390980524",
+    "chambers": [
+     {
+      "name": "National Assembly",
+      "article": "National Assembly (Seychelles)",
+      "type": "unicameral",
+      "total": 34,
+      "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Seychelles%29&oldid=1388746559",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "United Seychelles",
+        "short": "US",
+        "seats": 19,
+        "article": "United Seychelles",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (19)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=United_Seychelles&oldid=1388972574"
+       },
+       {
+        "name": "Linyon Demokratik Seselwa",
+        "short": "LDS",
+        "seats": 15,
+        "article": "Linyon Demokratik Seselwa",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (15)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Linyon_Demokratik_Seselwa&oldid=1389026240"
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  }
+ ]
+}

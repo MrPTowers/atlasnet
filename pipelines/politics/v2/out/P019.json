@@ -1,0 +1,259 @@
+[
+ {
+  "country": "Bahamas",
+  "system": {
+   "value": "Parliamentary constitutional monarchy",
+   "source": "https://en.wikipedia.org/wiki/Politics_of_the_Bahamas"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "King",
+    "name": "Charles III",
+    "source": "https://en.wikipedia.org/wiki/Politics_of_the_Bahamas"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Philip Davis",
+    "source": "https://opm.gov.bs/"
+   }
+  },
+  "ruling": {
+   "value": "Progressive Liberal Party (single-party majority, 33 of 41 seats)",
+   "source": "https://en.wikipedia.org/wiki/2026_Bahamian_general_election"
+  },
+  "chambers": [
+   {
+    "name": "Senate of the Bahamas",
+    "type": "upper",
+    "total": 16,
+    "source": "https://en.wikipedia.org/w/index.php?title=Parliament_of_the_Bahamas&oldid=1391304214",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Progressive Liberal Party",
+      "short": "PLP",
+      "seats": 10,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_the_Bahamas",
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Progressive_Liberal_Party&oldid=1388969082"
+     },
+     {
+      "name": "Free National Movement",
+      "short": "FNM",
+      "seats": 6,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Politics_of_the_Bahamas",
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Free_National_Movement&oldid=1389593970"
+     }
+    ]
+   },
+   {
+    "name": "House of Assembly",
+    "type": "lower",
+    "total": 41,
+    "source": "https://en.wikipedia.org/wiki/2026_Bahamian_general_election",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Progressive Liberal Party",
+      "short": "PLP",
+      "seats": 33,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_the_Bahamas",
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Progressive_Liberal_Party&oldid=1388969082"
+     },
+     {
+      "name": "Free National Movement",
+      "short": "FNM",
+      "seats": 8,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Politics_of_the_Bahamas",
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Free_National_Movement&oldid=1389593970"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Fred Mitchell",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_the_Bahamas",
+    "note": "Minister of Foreign Affairs"
+   },
+   {
+    "role": "Defence",
+    "name": null,
+    "source": null,
+    "note": "No defence post; the armed forces fall under National Security"
+   },
+   {
+    "role": "Finance",
+    "name": "Michael Halkitis",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_the_Bahamas",
+    "note": "Minister of Finance"
+   },
+   {
+    "role": "Interior",
+    "name": "Myles LaRoda",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_the_Bahamas",
+    "note": "Minister of National Security (closest post to Interior)"
+   },
+   {
+    "role": "Labour",
+    "name": "Pia Glover-Rolle",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_the_Bahamas",
+    "note": "Minister of Labour, Public Service and National Insurance"
+   },
+   {
+    "role": "Health",
+    "name": "Michael Darville",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_the_Bahamas",
+    "note": "Minister of Health and Wellness"
+   },
+   {
+    "role": "Environment",
+    "name": "Zane Lightbourne",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_the_Bahamas",
+    "note": "Minister of Environment and Natural Resources"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2026-05-12",
+    "what": "General election (House of Assembly, 41 seats)",
+    "source": "https://en.wikipedia.org/wiki/2026_Bahamian_general_election"
+   },
+   "next": {
+    "date": "2031",
+    "what": "General election (no date set; House term is five years from first sitting, so due by 2031)",
+    "source": "https://en.wikipedia.org/wiki/Parliament_of_the_Bahamas"
+   }
+  },
+  "notes": "Chambers: script's 'Parliament of the Bahamas' lower-house rows were a copy of the Senate (16 seats) and were replaced: House of Assembly 41 seats from the 2026 result (PLP 33, FNM 8; Wikipedia 2026 election article, citing the official Parliamentary Registration Department results PDF at cdn.bahamas.gov.bs, which is about 48 MB and was not readable here). Senate: kept the script's Wikipedia figures (PLP 10, FNM 6); no official Senate composition found, and appointments may have changed after the 2026 election. Official URLs tried: opm.gov.bs (loads with curl and WebFetch; names PM Philip Davis, but no cabinet list); bahamas.gov.bs and bahamas.gov.bs/cabinet-ministers (HTTP 403 to curl and WebFetch); parliament.gov.bs (no response). Cabinet is from the Wikipedia Cabinet of the Bahamas article (as of 18 May 2026, citing bahamas.gov.bs). Governor-General: Cynthia A. Pratt since 1 Sept 2023 (Wikipedia). Defence: no such post, null. Interior mapped to National Security. Labour, Health and Environment matched by title. Next election: no date set; constitutional five-year term.",
+  "sources": [
+   "https://opm.gov.bs/",
+   "https://en.wikipedia.org/wiki/Politics_of_the_Bahamas",
+   "https://en.wikipedia.org/wiki/Parliament_of_the_Bahamas",
+   "https://en.wikipedia.org/wiki/2026_Bahamian_general_election",
+   "https://en.wikipedia.org/wiki/Cabinet_of_the_Bahamas",
+   "https://en.wikipedia.org/w/index.php?title=Parliament_of_the_Bahamas&oldid=1391304214",
+   "https://www.bahamas.gov.bs/cabinet-ministers",
+   "https://cdn.bahamas.gov.bs/tenant/tenantelection/documents/General%20Elections/2026/2026-Election-Results-20260623165407.pdf"
+  ]
+ },
+ {
+  "country": "Micronesia",
+  "system": {
+   "value": "Federal presidential republic (non-partisan, assembly-independent), in free association with the US",
+   "source": "https://en.wikipedia.org/wiki/Federated_States_of_Micronesia"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Wesley Simina",
+    "source": "https://gov.fm/executive/"
+   },
+   "headOfGovernment": {
+    "title": "President (also head of government)",
+    "name": "Wesley Simina",
+    "source": "https://gov.fm/executive/"
+   }
+  },
+  "ruling": {
+   "value": "None (no political parties; appointed cabinet under President Simina)",
+   "source": "https://gov.fm/executive/"
+  },
+  "chambers": [
+   {
+    "name": "Congress of the Federated States of Micronesia",
+    "type": "unicameral",
+    "total": 14,
+    "source": "https://en.wikipedia.org/wiki/Congress_of_the_Federated_States_of_Micronesia",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Independent",
+      "short": "Ind.",
+      "seats": 14,
+      "side": "none",
+      "sideSource": "https://gov.fm/executive/",
+      "position": null,
+      "positionSource": null
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "T.H. Ricky Cantero",
+    "source": "https://gov.fm/executive/",
+    "note": "Secretary, Department of Foreign Affairs"
+   },
+   {
+    "role": "Defence",
+    "name": null,
+    "source": null,
+    "note": "No defence department"
+   },
+   {
+    "role": "Finance",
+    "name": "Rose N. Nakanaga",
+    "source": "https://gov.fm/executive/",
+    "note": "Secretary, Department of Finance & Administration"
+   },
+   {
+    "role": "Interior",
+    "name": null,
+    "source": null,
+    "note": "No interior department listed; Justice (Leonito Bacalando Jr.) is not mapped"
+   },
+   {
+    "role": "Labour",
+    "name": null,
+    "source": null,
+    "note": "No labour department listed"
+   },
+   {
+    "role": "Health",
+    "name": "Marcus Samo",
+    "source": "https://gov.fm/executive/",
+    "note": "Secretary, Department of Health & Social Affairs"
+   },
+   {
+    "role": "Environment",
+    "name": "Florian J. Yatilman",
+    "source": "https://gov.fm/executive/",
+    "note": "Secretary, Department of Environment, Climate Change & Emergency Management"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-03-04",
+    "what": "Congress general election (10 single-seat senators)",
+    "source": "https://en.wikipedia.org/wiki/2025_Micronesian_general_election"
+   },
+   "next": {
+    "date": "2027-03-02",
+    "what": "Congress general election",
+    "source": "https://en.wikipedia.org/wiki/Congress_of_the_Federated_States_of_Micronesia"
+   }
+  },
+  "notes": "Chambers: script read 14 seats with no party rows (flag 'groups add to 0'); Congress is non-partisan, every senator is an independent (Congress Wikipedia, citing the IPU), so one 'Independent' row with 14 seats, side none, no position. Official: gov.fm/executive (loads with curl and WebFetch) lists the President, Vice President and secretaries, and is current as of Dec 2026. gov.fm executive page is the only department list; the Department of Justice (Leonito Bacalando Jr.) and Department of Education (Gardenia Aisek) are not mapped to any of the seven posts. fsmgov.org only redirects to gov.fm; fsmcongress.fm did not resolve. Next election date 2027-03-02 from the Congress Wikipedia infobox (not on an official page read here). Last election date from the 2025 Micronesian general election article (4 March 2025). Cabinet gaps: Defence, Interior and Labour are null because gov.fm/executive lists no such departments (checked the full page).",
+  "sources": [
+   "https://gov.fm/executive/",
+   "https://gov.fm/",
+   "https://www.fsmgov.org/",
+   "https://en.wikipedia.org/wiki/Congress_of_the_Federated_States_of_Micronesia",
+   "https://en.wikipedia.org/wiki/2025_Micronesian_general_election",
+   "https://en.wikipedia.org/wiki/Federated_States_of_Micronesia"
+  ]
+ }
+]

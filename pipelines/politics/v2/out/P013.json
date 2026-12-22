@@ -1,0 +1,505 @@
+[
+ {
+  "country": "Argentina",
+  "system": {
+   "value": "Federal presidential republic",
+   "source": "https://www.casarosada.gob.ar/"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Javier Milei",
+    "source": "https://www.casarosada.gob.ar/"
+   },
+   "headOfGovernment": {
+    "title": "Chief of Cabinet (Jefe de Gabinete de Ministros); the President also holds executive power",
+    "name": "Diego César Santilli",
+    "source": "https://www.argentina.gob.ar/jefatura"
+   }
+  },
+  "ruling": {
+   "value": "La Libertad Avanza (with allies)",
+   "source": "https://www.casarosada.gob.ar/"
+  },
+  "chambers": [
+   {
+    "name": "Argentine Senate",
+    "type": "upper",
+    "total": 72,
+    "source": "https://en.wikipedia.org/w/index.php?title=Argentine_Senate&action=raw",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "La Libertad Avanza",
+      "short": "LLA",
+      "seats": 21,
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=La_Libertad_Avanza&oldid=1391135823",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Argentine_Senate&action=raw"
+     },
+     {
+      "name": "Union for the Homeland",
+      "short": "UP",
+      "seats": 25,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Fuerza_Patria&oldid=1392428163",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Argentine_Senate&action=raw"
+     },
+     {
+      "name": "Radical Civic Union",
+      "short": "UCR",
+      "seats": 10,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Radical_Civic_Union&oldid=1388969027",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Argentine_Chamber_of_Deputies&action=raw"
+     },
+     {
+      "name": "Republican Proposal",
+      "short": "PRO",
+      "seats": 3,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Republican_Proposal&oldid=1392102148",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Argentine_Senate&action=raw"
+     },
+     {
+      "name": "Independencia",
+      "short": "Independencia",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Argentine_Chamber_of_Deputies&action=raw"
+     },
+     {
+      "name": "Federal Peronism (Federal Conviction)",
+      "short": "Federal Conviction",
+      "seats": 3,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Argentine_Senate&action=raw"
+     },
+     {
+      "name": "Front for the Renewal of Concord",
+      "short": "Federal Innovation",
+      "seats": 2,
+      "position": "big-tent",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Front_for_the_Renewal_of_Concord&oldid=1388989387",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Argentine_Senate&action=raw"
+     },
+     {
+      "name": "United Provinces",
+      "short": "United Provinces",
+      "seats": 2,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=United_Provinces_%28political_coalition%29&oldid=1389040393",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Argentine_Senate&action=raw"
+     },
+     {
+      "name": "SER Santa Cruz",
+      "short": "For Santa Cruz",
+      "seats": 2,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=SER_Santa_Cruz&oldid=1389036763",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Argentine_Chamber_of_Deputies&action=raw"
+     },
+     {
+      "name": "Salta Identity Party",
+      "short": "Salteños First",
+      "seats": 1,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Salta_Identity_Party&action=raw",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Argentine_Senate&action=raw"
+     },
+     {
+      "name": "Arise Chubut",
+      "short": "Arise Chubut",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Argentine_Senate&action=raw"
+     },
+     {
+      "name": "La Neuquinidad",
+      "short": "La Neuquinidad",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Argentine_Senate&action=raw"
+     }
+    ]
+   },
+   {
+    "name": "Argentine Chamber of Deputies",
+    "type": "lower",
+    "total": 257,
+    "source": "https://en.wikipedia.org/w/index.php?title=Argentine_Chamber_of_Deputies&action=raw",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "La Libertad Avanza",
+      "short": "LLA",
+      "seats": 95,
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=La_Libertad_Avanza&oldid=1391135823",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Argentine_Chamber_of_Deputies&action=raw"
+     },
+     {
+      "name": "Republican Proposal",
+      "short": "PRO",
+      "seats": 12,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Republican_Proposal&oldid=1392102148",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Argentine_Chamber_of_Deputies&action=raw"
+     },
+     {
+      "name": "Radical Civic Union",
+      "short": "UCR",
+      "seats": 6,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Radical_Civic_Union&oldid=1388969027",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Argentine_Chamber_of_Deputies&action=raw"
+     },
+     {
+      "name": "Integration and Development Movement",
+      "short": "MID",
+      "seats": 2,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Integration_and_Development_Movement&oldid=1392460411",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Argentine_Chamber_of_Deputies&action=raw"
+     },
+     {
+      "name": "Production and Labour",
+      "short": "PyT",
+      "seats": 2,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Production_and_Labour&oldid=1388989372",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Argentine_Chamber_of_Deputies&action=raw"
+     },
+     {
+      "name": "Adelante Buenos Aires",
+      "short": "Adelante Buenos Aires",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Argentine_Chamber_of_Deputies&action=raw"
+     },
+     {
+      "name": "SER Santa Cruz",
+      "short": "Por Santa Cruz",
+      "seats": 1,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=SER_Santa_Cruz&oldid=1389036763",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Argentine_Chamber_of_Deputies&action=raw"
+     },
+     {
+      "name": "United Provinces",
+      "short": "United Provinces",
+      "seats": 18,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=United_Provinces_%28political_coalition%29&oldid=1389040393",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Argentine_Chamber_of_Deputies&action=raw"
+     },
+     {
+      "name": "Federal Peronism",
+      "short": "Innovación Federal",
+      "seats": 7,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Federal_Peronism&oldid=1389011186",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Argentine_Chamber_of_Deputies&action=raw"
+     },
+     {
+      "name": "Independencia",
+      "short": "Independencia",
+      "seats": 3,
+      "position": null,
+      "positionSource": null,
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Argentine_Chamber_of_Deputies&action=raw"
+     },
+     {
+      "name": "Elijo Catamarca",
+      "short": "Elijo Catamarca",
+      "seats": 3,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Argentine_Chamber_of_Deputies&action=raw"
+     },
+     {
+      "name": "País Federal",
+      "short": "País Federal",
+      "seats": 3,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Argentine_Chamber_of_Deputies&action=raw"
+     },
+     {
+      "name": "Civic Coalition ARI",
+      "short": "CC-ARI",
+      "seats": 2,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Civic_Coalition_ARI&oldid=1391506705",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Argentine_Chamber_of_Deputies&action=raw"
+     },
+     {
+      "name": "Encuentro Federal",
+      "short": "Encuentro Federal",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Argentine_Chamber_of_Deputies&action=raw"
+     },
+     {
+      "name": "Defendamos Córdoba",
+      "short": "Defendamos Córdoba",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Argentine_Chamber_of_Deputies&action=raw"
+     },
+     {
+      "name": "La Neuquinidad",
+      "short": "La Neuquinidad",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Argentine_Chamber_of_Deputies&action=raw"
+     },
+     {
+      "name": "Federal Commitment",
+      "short": "Primero San Luis",
+      "seats": 1,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Federal_Commitment&oldid=1389021220",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Argentine_Chamber_of_Deputies&action=raw"
+     },
+     {
+      "name": "Homeland Force",
+      "short": "FP",
+      "seats": 93,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Fuerza_Patria&oldid=1392428163",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Argentine_Chamber_of_Deputies&action=raw"
+     },
+     {
+      "name": "Workers' Left Front",
+      "short": "FIT-U",
+      "seats": 4,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Workers%27_Left_Front&oldid=1392211604",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Argentine_Chamber_of_Deputies&action=raw"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Pablo Quirno",
+    "source": "https://www.argentina.gob.ar/cancilleria",
+    "note": "Ministro de Relaciones Exteriores"
+   },
+   {
+    "role": "Defence",
+    "name": "Carlos Alberto Presti",
+    "source": "https://www.argentina.gob.ar/defensa",
+    "note": "Ministro de Defensa"
+   },
+   {
+    "role": "Finance",
+    "name": "Luis Andrés Caputo",
+    "source": "https://www.argentina.gob.ar/economia",
+    "note": "Ministro de Economía"
+   },
+   {
+    "role": "Interior",
+    "name": "Gustavo Javier Coria",
+    "source": "https://www.argentina.gob.ar/interior",
+    "note": "Vicejefe de Gabinete del Interior. No separate Interior ministry: the Interior is run from the Chief of Cabinet's office (Diego César Santilli)."
+   },
+   {
+    "role": "Labour",
+    "name": "Sandra Pettovello",
+    "source": "https://www.argentina.gob.ar/capital-humano",
+    "note": "Ministra de Capital Humano; labour sits under this ministry (not separately verified)"
+   },
+   {
+    "role": "Health",
+    "name": "Mario Iván Lugones",
+    "source": "https://www.argentina.gob.ar/salud",
+    "note": "Ministro de Salud de la Nación"
+   },
+   {
+    "role": "Environment",
+    "name": null,
+    "source": null,
+    "note": "Environment (Ambiente) sits under the Chief of Cabinet's Turismo, Ambiente y Deportes area; the head is not named on https://www.argentina.gob.ar/ambiente"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-10-26",
+    "what": "Legislative election",
+    "source": "https://en.wikipedia.org/w/index.php?title=Argentine_Chamber_of_Deputies&action=raw"
+   },
+   "next": {
+    "date": "2027-10-24",
+    "what": "General election (legislative and presidential)",
+    "source": "https://en.wikipedia.org/w/index.php?title=Argentine_Chamber_of_Deputies&action=raw"
+   }
+  },
+  "notes": "Official pages read with curl: casarosada.gob.ar (President, Vice President, Chief of Cabinet), argentina.gob.ar ministry pages (cancillería, defensa, economía, salud, capital-humano, jefatura, interior). senado.gob.ar listing loads but gives names and parties only, no bloc totals, so the Senate figures come from the Wikipedia composition table (72 seats; the infobox's Independents block adds to 73 and was not used). hcdn.gob.ar refused curl (403) and WebFetch (403): Deputies figures are the Wikipedia infobox, which adds to 257 once Adelante Buenos Aires (1) and Encuentro Federal (2) are added. Positions: null for parties with no English Wikipedia article or no infobox position (Federal Conviction, Arise Chubut, La Neuquinidad, Adelante Buenos Aires, Elijo Catamarca, País Federal, Encuentro Federal, Defendamos Córdoba, La Neuquinidad in Deputies); Salta Identity Party position copied from its infobox. Side conflicts: UCR, Independencia and SER Santa Cruz are 'Allies' in the Deputies infobox but 'Independents' or 'Allies' differently in the Senate infobox; set to support, flagged for review. Next election date (24 Oct 2027) is the Wikipedia date; the official electoral calendar was not read. Environment head not found on official pages. Interior ministry was folded into the Chief of Cabinet's office.",
+  "sources": [
+   "https://www.casarosada.gob.ar/",
+   "https://www.argentina.gob.ar/jefatura",
+   "https://www.argentina.gob.ar/interior",
+   "https://www.argentina.gob.ar/economia",
+   "https://www.argentina.gob.ar/defensa",
+   "https://www.argentina.gob.ar/salud",
+   "https://www.argentina.gob.ar/capital-humano",
+   "https://www.argentina.gob.ar/cancilleria",
+   "https://www.argentina.gob.ar/ambiente",
+   "https://www.senado.gob.ar/senadores/listados/",
+   "https://en.wikipedia.org/w/index.php?title=Argentine_Senate&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Argentine_Chamber_of_Deputies&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=La_Libertad_Avanza&oldid=1391135823"
+  ]
+ },
+ {
+  "country": "Mali",
+  "system": {
+   "value": "Unitary presidential republic under a military junta",
+   "source": "https://en.wikipedia.org/w/index.php?title=Politics_of_Mali&action=raw"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President (transitional)",
+    "name": "Assimi Goïta",
+    "source": "https://en.wikipedia.org/w/index.php?title=Politics_of_Mali&action=raw"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister (interim)",
+    "name": "Abdoulaye Maïga",
+    "source": "https://en.wikipedia.org/w/index.php?title=Council_of_Ministers_of_Mali&action=raw"
+   }
+  },
+  "ruling": {
+   "value": "Military junta; all political parties dissolved (May 2025)",
+   "source": "https://en.wikipedia.org/w/index.php?title=Politics_of_Mali&action=raw"
+  },
+  "chambers": [
+   {
+    "name": "National Transitional Council",
+    "type": "unicameral",
+    "total": 133,
+    "source": "https://en.wikipedia.org/w/index.php?title=National_Transitional_Council_(Mali)&action=raw",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Appointed members (no parties)",
+      "short": "Appointed",
+      "seats": 133,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Transitional_Council_(Mali)&action=raw"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Abdoulaye Diop",
+    "source": "https://en.wikipedia.org/w/index.php?title=Council_of_Ministers_of_Mali&action=raw",
+    "note": "Minister of Foreign Affairs and International Cooperation"
+   },
+   {
+    "role": "Defence",
+    "name": "Assimi Goïta",
+    "source": "https://en.wikipedia.org/w/index.php?title=Council_of_Ministers_of_Mali&action=raw",
+    "note": "Minister of Defense and Veterans Affairs (also head of state)"
+   },
+   {
+    "role": "Finance",
+    "name": "Alousseni Sanou",
+    "source": "https://en.wikipedia.org/w/index.php?title=Council_of_Ministers_of_Mali&action=raw",
+    "note": "Minister of Economy and Finance"
+   },
+   {
+    "role": "Interior",
+    "name": "Issa Ousmane Coulibaly",
+    "source": "https://en.wikipedia.org/w/index.php?title=Council_of_Ministers_of_Mali&action=raw",
+    "note": "Minister of Territorial Administration and Decentralization (no interior ministry listed; closest post)"
+   },
+   {
+    "role": "Labour",
+    "name": "Fassoun Coulibaly",
+    "source": "https://en.wikipedia.org/w/index.php?title=Council_of_Ministers_of_Mali&action=raw",
+    "note": "Minister of Labor, Civil Service, and Social Dialogue"
+   },
+   {
+    "role": "Health",
+    "name": "Assa Badiallo Toure",
+    "source": "https://en.wikipedia.org/w/index.php?title=Council_of_Ministers_of_Mali&action=raw",
+    "note": "Minister of Health and Social Development"
+   },
+   {
+    "role": "Environment",
+    "name": "Doumbia Mariam Tangara",
+    "source": "https://en.wikipedia.org/w/index.php?title=Council_of_Ministers_of_Mali&action=raw",
+    "note": "Minister of Environment, Sanitation, and Sustainable Development"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2020-04-19",
+    "what": "Legislative election (second round; first round 29 March 2020)",
+    "source": "https://en.wikipedia.org/w/index.php?title=2020_Malian_parliamentary_election&action=raw"
+   },
+   "next": {
+    "date": null,
+    "what": "No election scheduled; Goïta's five-year term from 2025 is renewable without elections",
+    "source": "https://en.wikipedia.org/w/index.php?title=Politics_of_Mali&action=raw"
+   }
+  },
+  "notes": "Official site primature.gov.ml gave no response to curl (000); not reached via WebFetch. Cabinet is from the Wikipedia Council of Ministers article (as of February 2026, citing CIA World Leaders), so it is a marked fallback; ministers' titles are as Wikipedia gives them. National Transitional Council: appointed by the transitional president, no parties (the script's empty party list is replaced by one 'Appointed' row of 133). Last election is the 2020 legislative (later than the 2018 presidential). Next: no date; the junta's 2025 law removed the election requirement, so the date is null. Head of government is an interim prime minister.",
+  "sources": [
+   "https://en.wikipedia.org/w/index.php?title=Politics_of_Mali&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Council_of_Ministers_of_Mali&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=National_Transitional_Council_(Mali)&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=2020_Malian_parliamentary_election&action=raw"
+  ]
+ }
+]

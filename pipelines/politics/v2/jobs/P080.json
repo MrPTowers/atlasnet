@@ -1,0 +1,136 @@
+{
+ "job": "P080",
+ "countries": [
+  {
+   "country": "Greece",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Greece&oldid=1392638037",
+    "chambers": [
+     {
+      "name": "Hellenic Parliament",
+      "article": "Hellenic Parliament",
+      "type": "unicameral",
+      "total": 300,
+      "source": "https://en.wikipedia.org/w/index.php?title=Hellenic_Parliament&oldid=1392535271",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "New Democracy",
+        "short": "New Democracy",
+        "seats": 156,
+        "article": "New Democracy (Greece)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Mitsotakis cabinet) (156)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=New_Democracy_%28Greece%29&oldid=1391685472"
+       },
+       {
+        "name": "PASOK – Movement for Change",
+        "short": "PASOK-KINAL",
+        "seats": 38,
+        "article": "PASOK – Movement for Change",
+        "wikiBloc": "opp",
+        "wikiHeading": "Official Opposition (38)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=PASOK_%E2%80%93_Movement_for_Change&oldid=1392548729"
+       },
+       {
+        "name": "Independents",
+        "short": "Independents",
+        "seats": 43,
+        "article": "Independent politician",
+        "wikiBloc": "opp",
+        "wikiHeading": "Other Opposition (103)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Communist Party of Greece",
+        "short": "KKE",
+        "seats": 21,
+        "article": "Communist Party of Greece",
+        "wikiBloc": "opp",
+        "wikiHeading": "Other Opposition (103)",
+        "position": "far-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Communist_Party_of_Greece&oldid=1391921352"
+       },
+       {
+        "name": "Syriza",
+        "short": "Syriza",
+        "seats": 14,
+        "article": "Syriza",
+        "wikiBloc": "opp",
+        "wikiHeading": "Other Opposition (103)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Syriza&oldid=1392225686"
+       },
+       {
+        "name": "Greek Solution",
+        "short": "Greek Solution",
+        "seats": 11,
+        "article": "Greek Solution",
+        "wikiBloc": "opp",
+        "wikiHeading": "Other Opposition (103)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Greek_Solution&oldid=1389120475"
+       },
+       {
+        "name": "Niki",
+        "short": "Niki",
+        "seats": 8,
+        "article": "Niki (Greek political party)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Other Opposition (103)",
+        "position": "far-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Niki_%28Greek_political_party%29&oldid=1392548597"
+       },
+       {
+        "name": "Course of Freedom",
+        "short": "Course of Freedom",
+        "seats": 6,
+        "article": "Course of Freedom",
+        "wikiBloc": "opp",
+        "wikiHeading": "Other Opposition (103)",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Course_of_Freedom&oldid=1389023537"
+       },
+       {
+        "name": "Vacant",
+        "short": "Vacant",
+        "seats": 3,
+        "article": "Casual vacancy",
+        "wikiBloc": "none",
+        "wikiHeading": "Other Opposition (103)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  },
+  {
+   "country": "Sudan",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Sudan&oldid=1391143436",
+    "chambers": [
+     {
+      "name": "Transitional Legislative Council",
+      "article": "Transitional Legislative Council (Sudan)",
+      "type": "unicameral",
+      "total": 300,
+      "source": "https://en.wikipedia.org/w/index.php?title=Transitional_Legislative_Council_%28Sudan%29&oldid=1388765413",
+      "sourceType": "wikipedia",
+      "parties": [],
+      "flags": [
+       "no political groups in the infobox"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

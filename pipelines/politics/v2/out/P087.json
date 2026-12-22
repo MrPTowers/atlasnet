@@ -1,0 +1,277 @@
+[
+ {
+  "country": "Guinea-Bissau",
+  "system": {
+   "value": "Unitary semi-presidential republic under a military junta",
+   "source": "https://en.wikipedia.org/wiki/Guinea-Bissau"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "Chief of the High Command and Transitional President",
+    "name": "Horta Inta-A Na Man",
+    "source": "https://en.wikipedia.org/wiki/Guinea-Bissau"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Ilídio Vieira Té",
+    "source": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Guinea-Bissau"
+   }
+  },
+  "ruling": {
+   "value": "High Military Command for the Restoration of National Security and Public Order (military junta)",
+   "source": "https://en.wikipedia.org/wiki/Guinea-Bissau"
+  },
+  "chambers": [
+   {
+    "name": "National Transitional Council",
+    "type": "unicameral",
+    "total": 65,
+    "source": "https://en.wikipedia.org/wiki/National_Transitional_Council_(Guinea-Bissau)",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "High Military Command (military members)",
+      "short": "High Military Command",
+      "seats": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Guinea-Bissau",
+      "position": null,
+      "positionSource": null
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": null,
+    "source": null,
+    "note": "No minister list found in any source read"
+   },
+   {
+    "role": "Defence",
+    "name": null,
+    "source": null,
+    "note": "No minister list found in any source read"
+   },
+   {
+    "role": "Finance",
+    "name": null,
+    "source": null,
+    "note": "No minister list found in any source read"
+   },
+   {
+    "role": "Interior",
+    "name": null,
+    "source": null,
+    "note": "No minister list found in any source read"
+   },
+   {
+    "role": "Labour",
+    "name": null,
+    "source": null,
+    "note": "No minister list found in any source read"
+   },
+   {
+    "role": "Health",
+    "name": null,
+    "source": null,
+    "note": "No minister list found in any source read"
+   },
+   {
+    "role": "Environment",
+    "name": null,
+    "source": null,
+    "note": "No minister list found in any source read"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2023-06-04",
+    "what": "Legislative election (the 23 Nov 2025 presidential and legislative election was annulled after the coup, so it is not used)",
+    "source": "https://en.wikipedia.org/wiki/2023_Guinea-Bissau_parliamentary_election"
+   },
+   "next": {
+    "date": "2026-12-06",
+    "what": "Presidential and legislative elections, set by decree of 22 January 2026; date has passed and no certified result was found",
+    "source": "https://en.wikipedia.org/wiki/2025_Guinea-Bissau_coup_d%27%C3%A9tat"
+   }
+  },
+  "notes": "Chamber: the National Transitional Council (NTC) has no election and no published seat breakdown. Wikipedia's infobox gives 65 to 66 members, and one group, 'Military' (High Military Command), of 10 to 15 members; no exact figure was found, so seats are null and the chamber does not add up to 65 (the checker flags it). The National People's Assembly is suspended (infobox), so it is not listed. Leaders: Horta Inta-A Na Man (Transitional President, sworn in 27 Nov 2025) and Ilídio Vieira Té (Prime Minister since 28 Nov 2025) are from the Wikipedia infobox, politics article and PM list; the official presidency site (presidencia.gw) loads but shows Embaló-era content, so it is not current. Official URLs tried: gov.gw (no connection), presidencia.gw (loads, stale), ine.gw (statistics only), the Portuguese Wikipedia government page (not found). Cabinet: no ministers found, all seven posts null. Elections: the 23 Nov 2025 election was annulled; last certified legislative 4 June 2023 (Wikipedia). The 2026 date is from the Wikipedia coup article; no result or postponement notice was found.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Guinea-Bissau",
+   "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Guinea-Bissau",
+   "https://en.wikipedia.org/wiki/National_Transitional_Council_(Guinea-Bissau)",
+   "https://en.wikipedia.org/wiki/2025_Guinea-Bissau_coup_d%27%C3%A9tat",
+   "https://en.wikipedia.org/wiki/2023_Guinea-Bissau_parliamentary_election",
+   "https://www.presidencia.gw/",
+   "https://www.ine.gw/"
+  ]
+ },
+ {
+  "country": "Tajikistan",
+  "system": {
+   "value": "Unitary presidential republic",
+   "source": "https://en.wikipedia.org/wiki/Tajikistan"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Emomali Rahmon",
+    "source": "https://en.wikipedia.org/wiki/Government_of_Tajikistan"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Qohir Rasulzoda",
+    "source": "https://en.wikipedia.org/wiki/Government_of_Tajikistan"
+   }
+  },
+  "ruling": {
+   "value": "People's Democratic Party of Tajikistan (dominant party; all 63 Assembly of Representatives seats in the Government group)",
+   "source": "https://en.wikipedia.org/wiki/Assembly_of_Representatives_(Tajikistan)"
+  },
+  "chambers": [
+   {
+    "name": "National Assembly of Tajikistan",
+    "type": "upper",
+    "total": 33,
+    "source": "https://en.wikipedia.org/wiki/National_Assembly_of_Tajikistan",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Independents",
+      "short": "Independents",
+      "seats": 33,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_of_Tajikistan",
+      "position": null,
+      "positionSource": null
+     }
+    ]
+   },
+   {
+    "name": "Assembly of Representatives",
+    "type": "lower",
+    "total": 63,
+    "source": "https://en.wikipedia.org/wiki/Assembly_of_Representatives_(Tajikistan)",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "People's Democratic Party of Tajikistan",
+      "short": "People's Democratic Party",
+      "seats": 49,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_Democratic_Party_of_Tajikistan&oldid=1388970306",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Assembly_of_Representatives_(Tajikistan)"
+     },
+     {
+      "name": "Agrarian Party",
+      "short": "Agrarian Party",
+      "seats": 7,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Agrarian_Party_of_Tajikistan&oldid=1389008681",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Assembly_of_Representatives_(Tajikistan)"
+     },
+     {
+      "name": "Party of Economic Reforms of Tajikistan",
+      "short": "Party of Economic Reforms",
+      "seats": 5,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Party_of_Economic_Reforms_of_Tajikistan&oldid=1389033036",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Assembly_of_Representatives_(Tajikistan)"
+     },
+     {
+      "name": "Socialist Party of Tajikistan",
+      "short": "Socialist Party",
+      "seats": 1,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Socialist_Party_of_Tajikistan&oldid=1388985440",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Assembly_of_Representatives_(Tajikistan)"
+     },
+     {
+      "name": "Democratic Party",
+      "short": "Democratic Party",
+      "seats": 1,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Party_of_Tajikistan&oldid=1388985433",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Assembly_of_Representatives_(Tajikistan)"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Sirojiddin Muhriddin",
+    "source": "https://en.wikipedia.org/wiki/Government_of_Tajikistan",
+    "note": "Minister of Foreign Affairs"
+   },
+   {
+    "role": "Defence",
+    "name": "Emomali Sobirzoda",
+    "source": "https://en.wikipedia.org/wiki/Government_of_Tajikistan",
+    "note": "Lieutenant General; Minister of Defense"
+   },
+   {
+    "role": "Finance",
+    "name": "Fayziddin Qahhorda",
+    "source": "https://en.wikipedia.org/wiki/Government_of_Tajikistan",
+    "note": "Minister of Finance"
+   },
+   {
+    "role": "Interior",
+    "name": "Ramazon Rahimov",
+    "source": "https://en.wikipedia.org/wiki/Government_of_Tajikistan",
+    "note": "Colonel General; Minister of Internal Affairs"
+   },
+   {
+    "role": "Labour",
+    "name": "Gulnara Kenja Hasanzoda",
+    "source": "https://en.wikipedia.org/wiki/Government_of_Tajikistan",
+    "note": "Minister of Labor, Migration, and Public Employment"
+   },
+   {
+    "role": "Health",
+    "name": "Jamoliddin Abdullozoda",
+    "source": "https://en.wikipedia.org/wiki/Government_of_Tajikistan",
+    "note": "Minister of Health and Social Protection"
+   },
+   {
+    "role": "Environment",
+    "name": null,
+    "source": null,
+    "note": "No environment ministry; the Committee for Environmental Protection is listed in the government but its chair is not named in the source read"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-03-02",
+    "what": "Legislative election (Assembly of Representatives)",
+    "source": "https://en.wikipedia.org/wiki/2025_Tajik_parliamentary_election"
+   },
+   "next": {
+    "date": "2030",
+    "what": "Legislative election (Assembly of Representatives), scheduled per Wikipedia (five-year term)",
+    "source": "https://en.wikipedia.org/wiki/2025_Tajik_parliamentary_election"
+   }
+  },
+  "notes": "Upper chamber: 25 members elected indirectly by regional councils and 8 appointed by the President (Wikipedia). The infobox gives 33 Independents; the article text says the total was 31 after the April appointments, quoting a 2020 moh.tj statement. The infobox figure is kept and the difference is unresolved. Lower chamber: the script's seats (PDP 49, Agrarian 7, Party of Economic Reforms 5, Socialist 1, Democratic 1 = 63) match the 2025 Wikipedia results table and the Wikipedia infobox. The official parliament site (parlament.tj) and the Election Commission were not reachable; the composition is Wikipedia-sourced. Sides: the lower house infobox lists all five parties under 'Government (49)', so all five are gov. The script's wikiBloc 'Others (14)' was an older revision. Official URLs tried: president.tj (JavaScript only, no content), gov.tj (no connection), mfa.tj, mdt.tj, minfin.tj (no connection), moh.tj (loads, Tajik-language homepage with no cabinet list), nazorat.tj (loads, agency page only). Cabinet names are from the Wikipedia Government of Tajikistan article (current table, not dated). Environment null (see its note).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tajikistan",
+   "https://en.wikipedia.org/wiki/Government_of_Tajikistan",
+   "https://en.wikipedia.org/wiki/2025_Tajik_parliamentary_election",
+   "https://en.wikipedia.org/wiki/Assembly_of_Representatives_(Tajikistan)",
+   "https://en.wikipedia.org/wiki/National_Assembly_of_Tajikistan",
+   "https://www.president.tj/en",
+   "https://www.moh.tj/"
+  ]
+ }
+]

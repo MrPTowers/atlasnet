@@ -1,0 +1,448 @@
+{
+ "job": "P045",
+ "countries": [
+  {
+   "country": "Colombia",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Colombia&oldid=1389890713",
+    "chambers": [
+     {
+      "name": "Senate of Colombia",
+      "article": "Senate of Colombia",
+      "type": "upper",
+      "total": 103,
+      "source": "https://en.wikipedia.org/w/index.php?title=Senate_of_Colombia&oldid=1389653567",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Democratic Center",
+        "short": "Democratic Center",
+        "seats": 17,
+        "article": "Democratic Center (Colombia)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (63)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Centre_%28Colombia%29&oldid=1389017960"
+       },
+       {
+        "name": "Colombian Liberal Party",
+        "short": "Liberal",
+        "seats": 13,
+        "article": "Colombian Liberal Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (63)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Colombian_Liberal_Party&oldid=1391928668"
+       },
+       {
+        "name": "Colombian Conservative Party",
+        "short": "Conservative",
+        "seats": 10,
+        "article": "Colombian Conservative Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (63)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Colombian_Conservative_Party&oldid=1390803322"
+       },
+       {
+        "name": "Union Party for the People",
+        "short": "Union Party",
+        "seats": 8,
+        "article": "Union Party for the People",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (63)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Union_Party_for_the_People&oldid=1388989025"
+       },
+       {
+        "name": "Radical Change",
+        "short": "Radical Change",
+        "seats": 7,
+        "article": "Radical Change",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (63)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Radical_Change&oldid=1390833552"
+       },
+       {
+        "name": "National Salvation Movement",
+        "short": "National Salvation Movement",
+        "seats": 4,
+        "article": "National Salvation Movement",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (63)",
+        "position": "far-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Salvation_Movement&oldid=1388983462"
+       },
+       {
+        "name": "Independent Social Alliance",
+        "short": "ASI",
+        "seats": 3,
+        "article": "Independent Social Alliance",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (63)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Independent_Social_Alliance&oldid=1388983506"
+       },
+       {
+        "name": "Democratic Party",
+        "short": "Democratic Party",
+        "seats": 1,
+        "article": null,
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (63)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Green Alliance",
+        "short": "Green Alliance",
+        "seats": 6,
+        "article": "Green Alliance (Colombia)",
+        "wikiBloc": "none",
+        "wikiHeading": "Independents (12)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Green_Alliance_%28Colombia%29&oldid=1389891724"
+       },
+       {
+        "name": "Independent Movement of Absolute Renovation",
+        "short": "MIRA",
+        "seats": 3,
+        "article": "Independent Movement of Absolute Renovation",
+        "wikiBloc": "none",
+        "wikiHeading": "Independents (12)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Independent_Movement_of_Absolute_Renovation&oldid=1388983519"
+       },
+       {
+        "name": "Indigenous Authorities of Colombia",
+        "short": "AICO",
+        "seats": 1,
+        "article": "Indigenous Authorities of Colombia",
+        "wikiBloc": "none",
+        "wikiHeading": "Independents (12)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Indigenous_Authorities_of_Colombia&oldid=1388983495"
+       },
+       {
+        "name": "New Liberalism",
+        "short": "New Liberalism",
+        "seats": 1,
+        "article": "New Liberalism (Colombia)",
+        "wikiBloc": "none",
+        "wikiHeading": "Independents (12)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=New_Liberalism_%28Colombia%29&oldid=1388977032"
+       },
+       {
+        "name": "Dignity and Commitment",
+        "short": "Dignity and Commitment",
+        "seats": 1,
+        "article": null,
+        "wikiBloc": "none",
+        "wikiHeading": "Independents (12)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Historic Pact",
+        "short": "Historic Pact",
+        "seats": 26,
+        "article": "Historic Pact",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (28)",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Historic_Pact&oldid=1392513852"
+       },
+       {
+        "name": "En Marcha",
+        "short": "En Marcha",
+        "seats": 1,
+        "article": null,
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (28)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "MAIS",
+        "short": "MAIS",
+        "seats": 1,
+        "article": null,
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (28)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     },
+     {
+      "name": "Chamber of Representatives of Colombia",
+      "article": "Chamber of Representatives of Colombia",
+      "type": "lower",
+      "total": 183,
+      "source": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Representatives_of_Colombia&oldid=1391877134",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Democratic Center",
+        "short": "Democratic Center",
+        "seats": 30,
+        "article": "Democratic Center (Colombia)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (120)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Centre_%28Colombia%29&oldid=1389017960"
+       },
+       {
+        "name": "Colombian Liberal Party",
+        "short": "Liberal",
+        "seats": 24,
+        "article": "Colombian Liberal Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (120)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Colombian_Liberal_Party&oldid=1391928668"
+       },
+       {
+        "name": "Colombian Conservative Party",
+        "short": "Conservative",
+        "seats": 20,
+        "article": "Colombian Conservative Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (120)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Colombian_Conservative_Party&oldid=1390803322"
+       },
+       {
+        "name": "Union Party for the People",
+        "short": "Union Party",
+        "seats": 13,
+        "article": "Union Party for the People",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (120)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Union_Party_for_the_People&oldid=1388989025"
+       },
+       {
+        "name": "Radical Change",
+        "short": "Radical Change",
+        "seats": 12,
+        "article": "Radical Change",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (120)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Radical_Change&oldid=1390833552"
+       },
+       {
+        "name": "Civil Conflict Victims",
+        "short": "Civil Conflict Victims",
+        "seats": 11,
+        "article": null,
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (120)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Democratic",
+        "short": "Democratic",
+        "seats": 3,
+        "article": null,
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (120)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Independent Social Alliance",
+        "short": "Independent Social Alliance",
+        "seats": 2,
+        "article": "Independent Social Alliance",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (120)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Reborn Colombia",
+        "short": "Reborn Colombia",
+        "seats": 2,
+        "article": null,
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (120)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Creemos",
+        "short": "Creemos",
+        "seats": 2,
+        "article": null,
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (120)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "National Salvation Movement",
+        "short": "National Salvation Movement",
+        "seats": 1,
+        "article": "National Salvation Movement",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (120)",
+        "position": "far-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Salvation_Movement&oldid=1388983462"
+       },
+       {
+        "name": "Green Alliance",
+        "short": "Green Alliance",
+        "seats": 7,
+        "article": "Green Alliance (Colombia)",
+        "wikiBloc": "none",
+        "wikiHeading": "Independents (17)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Green_Alliance_%28Colombia%29&oldid=1389891724"
+       },
+       {
+        "name": "Civil Conflict Victims",
+        "short": "Civil Conflict Victims",
+        "seats": 5,
+        "article": null,
+        "wikiBloc": "none",
+        "wikiHeading": "Independents (17)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "New Liberalism",
+        "short": "New Liberalism",
+        "seats": 2,
+        "article": "New Liberalism (Colombia)",
+        "wikiBloc": "none",
+        "wikiHeading": "Independents (17)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=New_Liberalism_%28Colombia%29&oldid=1388977032"
+       },
+       {
+        "name": "Independent Movement of Absolute Renovation",
+        "short": "MIRA",
+        "seats": 1,
+        "article": "Independent Movement of Absolute Renovation",
+        "wikiBloc": "none",
+        "wikiHeading": "Independents (17)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Independent_Movement_of_Absolute_Renovation&oldid=1388983519"
+       },
+       {
+        "name": "La Fuerza",
+        "short": "La Fuerza",
+        "seats": 1,
+        "article": null,
+        "wikiBloc": "none",
+        "wikiHeading": "Independents (17)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Historic Pact",
+        "short": "Historic Pact",
+        "seats": 43,
+        "article": "Historic Pact",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (46)",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Historic_Pact&oldid=1392513852"
+       },
+       {
+        "name": "MAIS",
+        "short": "MAIS",
+        "seats": 1,
+        "article": null,
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (46)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": [
+       "groups add to 180, infobox seats 183"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "country": "Palestine",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Palestine&oldid=1392012922",
+    "chambers": [
+     {
+      "name": "Palestinian Legislative Council",
+      "article": "Palestinian Legislative Council",
+      "type": "unicameral",
+      "total": 132,
+      "source": "https://en.wikipedia.org/w/index.php?title=Palestinian_Legislative_Council&oldid=1388758200",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Hamas",
+        "short": "Hamas",
+        "seats": 74,
+        "article": "Hamas",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Hamas&oldid=1392598393"
+       },
+       {
+        "name": "Palestine Liberation Organization",
+        "short": "PLO",
+        "seats": 50,
+        "article": "Palestine Liberation Organization",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Palestinian National Initiative",
+        "short": "PNI",
+        "seats": 2,
+        "article": "Palestinian National Initiative",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Palestinian_National_Initiative&oldid=1388986529"
+       },
+       {
+        "name": "Third Way",
+        "short": "Third Way",
+        "seats": 2,
+        "article": "Third Way (Palestinian political party)",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Third_Way_%28Palestine%29&oldid=1392369112"
+       },
+       {
+        "name": "Independents",
+        "short": "Independents",
+        "seats": 4,
+        "article": "Independent politician",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  }
+ ]
+}

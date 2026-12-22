@@ -1,0 +1,466 @@
+{
+ "job": "P030",
+ "countries": [
+  {
+   "country": "Botswana",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Botswana&oldid=1392558182",
+    "chambers": [
+     {
+      "name": "Parliament of Botswana",
+      "article": "Parliament of Botswana",
+      "type": "unicameral",
+      "total": 69,
+      "source": "https://en.wikipedia.org/w/index.php?title=Parliament_of_Botswana&oldid=1388746288",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Umbrella for Democratic Change",
+        "short": "Umbrella for Democratic Change",
+        "seats": 36,
+        "article": "Umbrella for Democratic Change",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (49)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Umbrella_for_Democratic_Change&oldid=1389019293"
+       },
+       {
+        "name": "Botswana Patriotic Front",
+        "short": "Botswana Patriotic Front",
+        "seats": 5,
+        "article": "Botswana Patriotic Front",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (49)",
+        "position": "big-tent",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Botswana_Patriotic_Front&oldid=1389028862"
+       },
+       {
+        "name": "Specially-elected",
+        "short": "Specially-elected",
+        "seats": 6,
+        "article": null,
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (49)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 1,
+        "article": "Independent politician",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (49)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "President of Botswana",
+        "short": "President (ex-officio)",
+        "seats": 1,
+        "article": "President of Botswana",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (49)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Botswana Congress Party",
+        "short": "Botswana Congress Party",
+        "seats": 15,
+        "article": "Botswana Congress Party",
+        "wikiBloc": "opp",
+        "wikiHeading": "Official opposition",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Botswana_Congress_Party&oldid=1390036655"
+       },
+       {
+        "name": "Botswana Democratic Party",
+        "short": "Botswana Democratic Party",
+        "seats": 4,
+        "article": "Botswana Democratic Party",
+        "wikiBloc": "opp",
+        "wikiHeading": "Minority opposition",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Botswana_Democratic_Party&oldid=1392182758"
+       },
+       {
+        "name": "Speaker of the National Assembly of Botswana",
+        "short": "Speaker (ex-officio)",
+        "seats": 1,
+        "article": "Speaker of the National Assembly of Botswana",
+        "wikiBloc": "skip",
+        "wikiHeading": "Presiding officer",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  },
+  {
+   "country": "Netherlands",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Netherlands&oldid=1392515804",
+    "chambers": [
+     {
+      "name": "Senate",
+      "article": "Senate (Netherlands)",
+      "type": "upper",
+      "total": 75,
+      "source": "https://en.wikipedia.org/w/index.php?title=Senate_%28Netherlands%29&oldid=1388743538",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "People's Party for Freedom and Democracy",
+        "short": "VVD",
+        "seats": 9,
+        "article": "People's Party for Freedom and Democracy",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Jetten cabinet) (22)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_Party_for_Freedom_and_Democracy&oldid=1392515388"
+       },
+       {
+        "name": "Democrats 66",
+        "short": "D66",
+        "seats": 7,
+        "article": "Democrats 66",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Jetten cabinet) (22)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Democrats_66&oldid=1389991034"
+       },
+       {
+        "name": "Christian Democratic Appeal",
+        "short": "CDA",
+        "seats": 6,
+        "article": "Christian Democratic Appeal",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Jetten cabinet) (22)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Christian_Democratic_Appeal&oldid=1392601745"
+       },
+       {
+        "name": "Progressief Nederland",
+        "short": "PRO",
+        "seats": 14,
+        "article": "Progressief Nederland",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (53)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Progressief_Nederland&oldid=1390908769"
+       },
+       {
+        "name": "Farmer–Citizen Movement",
+        "short": "BBB",
+        "seats": 11,
+        "article": "Farmer–Citizen Movement",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (53)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Farmer%E2%80%93Citizen_Movement&oldid=1389113221"
+       },
+       {
+        "name": "Party for Freedom",
+        "short": "PVV",
+        "seats": 4,
+        "article": "Party for Freedom",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (53)",
+        "position": "far-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Party_for_Freedom&oldid=1392515530"
+       },
+       {
+        "name": "Socialist Party",
+        "short": "SP",
+        "seats": 3,
+        "article": "Socialist Party (Netherlands)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (53)",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Socialist_Party_%28Netherlands%29&oldid=1391907822"
+       },
+       {
+        "name": "Christian Union",
+        "short": "CU",
+        "seats": 3,
+        "article": "Christian Union (Netherlands)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (53)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Christian_Union_%28Netherlands%29&oldid=1388965938"
+       },
+       {
+        "name": "Forum for Democracy",
+        "short": "FvD",
+        "seats": 3,
+        "article": "Forum for Democracy",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (53)",
+        "position": "far-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Forum_for_Democracy&oldid=1392657514"
+       },
+       {
+        "name": "JA21",
+        "short": "JA21",
+        "seats": 2,
+        "article": "JA21",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (53)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=JA21&oldid=1390256001"
+       },
+       {
+        "name": "Reformed Political Party",
+        "short": "SGP",
+        "seats": 2,
+        "article": "Reformed Political Party",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (53)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Reformed_Political_Party&oldid=1392255786"
+       },
+       {
+        "name": "Volt Netherlands",
+        "short": "Volt",
+        "seats": 2,
+        "article": "Volt Netherlands",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (53)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Volt_Netherlands&oldid=1392234408"
+       },
+       {
+        "name": "50PLUS",
+        "short": "50PLUS",
+        "seats": 1,
+        "article": "50PLUS",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (53)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=50Plus&oldid=1389011603"
+       },
+       {
+        "name": "Independent Politics Netherlands",
+        "short": "OPNL",
+        "seats": 1,
+        "article": "Independent Politics Netherlands",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (53)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Party for the Animals",
+        "short": "PvdD",
+        "seats": 1,
+        "article": "Party for the Animals",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (53)",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Party_for_the_Animals&oldid=1388980303"
+       },
+       {
+        "name": "Independents",
+        "short": "Independents",
+        "seats": 6,
+        "article": null,
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (53)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     },
+     {
+      "name": "House of Representatives",
+      "article": "House of Representatives (Netherlands)",
+      "type": "lower",
+      "total": 150,
+      "source": "https://en.wikipedia.org/w/index.php?title=House_of_Representatives_%28Netherlands%29&oldid=1388741765",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Democrats 66",
+        "short": "D66",
+        "seats": 26,
+        "article": "Democrats 66",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Jetten cabinet) (66)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Democrats_66&oldid=1389991034"
+       },
+       {
+        "name": "People's Party for Freedom and Democracy",
+        "short": "VVD",
+        "seats": 22,
+        "article": "People's Party for Freedom and Democracy",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Jetten cabinet) (66)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_Party_for_Freedom_and_Democracy&oldid=1392515388"
+       },
+       {
+        "name": "Christian Democratic Appeal",
+        "short": "CDA",
+        "seats": 18,
+        "article": "Christian Democratic Appeal",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Jetten cabinet) (66)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Christian_Democratic_Appeal&oldid=1392601745"
+       },
+       {
+        "name": "Progressief Nederland",
+        "short": "PRO",
+        "seats": 20,
+        "article": "Progressief Nederland",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (84)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Progressief_Nederland&oldid=1390908769"
+       },
+       {
+        "name": "Party for Freedom",
+        "short": "PVV",
+        "seats": 19,
+        "article": "Party for Freedom",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (84)",
+        "position": "far-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Party_for_Freedom&oldid=1392515530"
+       },
+       {
+        "name": "JA21",
+        "short": "JA21",
+        "seats": 9,
+        "article": "JA21",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (84)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=JA21&oldid=1390256001"
+       },
+       {
+        "name": "Forum for Democracy",
+        "short": "FvD",
+        "seats": 7,
+        "article": "Forum for Democracy",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (84)",
+        "position": "far-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Forum_for_Democracy&oldid=1392657514"
+       },
+       {
+        "name": "Markuszower Group",
+        "short": "Markuszower Group",
+        "seats": 7,
+        "article": "Markuszower Group",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (84)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=De_Nederlandse_Alliantie&oldid=1392638875"
+       },
+       {
+        "name": "Socialist Party",
+        "short": "SP",
+        "seats": 3,
+        "article": "Socialist Party (Netherlands)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (84)",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Socialist_Party_%28Netherlands%29&oldid=1391907822"
+       },
+       {
+        "name": "Party for the Animals",
+        "short": "PvdD",
+        "seats": 3,
+        "article": "Party for the Animals",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (84)",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Party_for_the_Animals&oldid=1388980303"
+       },
+       {
+        "name": "Farmer–Citizen Movement",
+        "short": "BBB",
+        "seats": 3,
+        "article": "Farmer–Citizen Movement",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (84)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Farmer%E2%80%93Citizen_Movement&oldid=1389113221"
+       },
+       {
+        "name": "Christian Union",
+        "short": "CU",
+        "seats": 3,
+        "article": "Christian Union (Netherlands)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (84)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Christian_Union_%28Netherlands%29&oldid=1388965938"
+       },
+       {
+        "name": "Reformed Political Party",
+        "short": "SGP",
+        "seats": 3,
+        "article": "Reformed Political Party",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (84)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Reformed_Political_Party&oldid=1392255786"
+       },
+       {
+        "name": "DENK",
+        "short": "DENK",
+        "seats": 3,
+        "article": "DENK (political party)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (84)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Denk_%28political_party%29&oldid=1389025327"
+       },
+       {
+        "name": "50PLUS",
+        "short": "50PLUS",
+        "seats": 2,
+        "article": "50PLUS",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (84)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=50Plus&oldid=1389011603"
+       },
+       {
+        "name": "Volt Netherlands",
+        "short": "Volt",
+        "seats": 1,
+        "article": "Volt Netherlands",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (84)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Volt_Netherlands&oldid=1392234408"
+       },
+       {
+        "name": "Keijzer Group",
+        "short": "Keijzer Group",
+        "seats": 1,
+        "article": null,
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (84)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  }
+ ]
+}

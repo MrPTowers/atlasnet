@@ -1,0 +1,376 @@
+[
+ {
+  "country": "Costa Rica",
+  "system": {
+   "value": "Presidential representative democratic republic",
+   "source": "https://en.wikipedia.org/w/index.php?title=Politics_of_Costa_Rica&action=raw"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Laura Fernández Delgado",
+    "source": "https://www.presidencia.go.cr/"
+   },
+   "headOfGovernment": {
+    "title": "President (head of government, as the constitution makes the president head of government)",
+    "name": "Laura Fernández Delgado",
+    "source": "https://www.presidencia.go.cr/"
+   }
+  },
+  "ruling": {
+   "value": "Sovereign People's Party (PPSO)",
+   "source": "https://en.wikipedia.org/w/index.php?title=2026_Costa_Rican_general_election&action=raw"
+  },
+  "chambers": [
+   {
+    "name": "Legislative Assembly of Costa Rica",
+    "type": "unicameral",
+    "total": 57,
+    "source": "https://en.wikipedia.org/w/index.php?title=Legislative_Assembly_of_Costa_Rica&oldid=1388745124",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Sovereign People's Party",
+      "short": "PPSO",
+      "seats": 31,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Sovereign_People%27s_Party_%28Costa_Rica%29&oldid=1389040635",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=2026_Costa_Rican_general_election&action=raw"
+     },
+     {
+      "name": "National Liberation Party",
+      "short": "PLN",
+      "seats": 17,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Liberation_Party_%28Costa_Rica%29&oldid=1392224798",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Legislative_Assembly_of_Costa_Rica&action=raw"
+     },
+     {
+      "name": "Broad Front",
+      "short": "FA",
+      "seats": 7,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Broad_Front_%28Costa_Rica%29&oldid=1388989170",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Legislative_Assembly_of_Costa_Rica&action=raw"
+     },
+     {
+      "name": "Social Christian Unity Party",
+      "short": "PUSC",
+      "seats": 1,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Social_Christian_Unity_Party&oldid=1388983598",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Legislative_Assembly_of_Costa_Rica&action=raw"
+     },
+     {
+      "name": "Citizens' Action Party",
+      "short": "CAC",
+      "seats": 1,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Citizens%27_Action_Party_%28Costa_Rica%29&oldid=1388976738",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Legislative_Assembly_of_Costa_Rica&action=raw"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Ana Elena Pinto Lizano",
+    "source": "https://www.presidencia.go.cr/gabinete/ministerio-de-relaciones-exteriores-y-culto-mrec",
+    "note": "Minister of Foreign Affairs and Worship (MREC); career diplomat; in office since 15 Oct 2026 per the Wikipedia cabinet table, replacing Manuel Tovar Rivera (8 May to 24 Sep 2026)"
+   },
+   {
+    "role": "Defence",
+    "name": null,
+    "source": null,
+    "note": "No defence ministry in the Fernández cabinet list on the presidency site (the country has no army)"
+   },
+   {
+    "role": "Finance",
+    "name": "Rodrigo Chaves Robles",
+    "source": "https://www.presidencia.go.cr/gabinete/ministerio-de-la-presidencia-y-ministerio-de-hacienda",
+    "note": "Minister of the Presidency and Minister of Finance (Ministerio de la Presidencia y Ministerio de Hacienda), from May 2026"
+   },
+   {
+    "role": "Interior",
+    "name": "Gerald Campos Valverde",
+    "source": "https://www.presidencia.go.cr/gabinete/ministerio-de-gobernacion-policia-y-seguridad-publica",
+    "note": "Ministry of Government, Police and Public Security"
+   },
+   {
+    "role": "Labour",
+    "name": "Mercedes Flores Badilla",
+    "source": "https://www.presidencia.go.cr/gabinete/ministerio-de-trabajo-y-seguridad-social-mtss",
+    "note": "Minister of Labour and Social Security (MTSS)"
+   },
+   {
+    "role": "Health",
+    "name": "Alexander Sánchez Cabo",
+    "source": "https://www.presidencia.go.cr/gabinete/ministerio-de-salud",
+    "note": "Minister of Health, appointed May 2026"
+   },
+   {
+    "role": "Environment",
+    "name": "Mónica Navarro del Valle",
+    "source": "https://www.presidencia.go.cr/gabinete/ministerio-de-ambiente-y-energia-minae",
+    "note": "Minister of Environment and Energy (MINAE), appointed May 2026"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2026-02-01",
+    "what": "General election (presidential and legislative)",
+    "source": "https://en.wikipedia.org/w/index.php?title=2026_Costa_Rican_general_election&action=raw"
+   },
+   "next": {
+    "date": "2030",
+    "what": "General election (presidential and legislative); no day set yet, year only",
+    "source": "https://en.wikipedia.org/w/index.php?title=2026_Costa_Rican_general_election&action=raw"
+   }
+  },
+  "notes": "Leaders and cabinet from the presidency site (presidencia.go.cr), Fernández government pages. Official pages tried: presidencia.go.cr (home and /gabinete/ pages, curl and WebFetch), tse.go.cr (blocked by a captcha), asamblea.go.cr (no connection with curl). The presidency's /gabinete/ listing page still shows the 2023 Chaves cabinet, so the Fernández ministers come from the individual ministry pages. Defence is null: no such ministry. Foreign minister: the start date (15 Oct 2026) comes from Wikipedia only. Seats: script composition (PPSO 31, PLN 17, FA 7, PUSC 1, CAC 1) matches the Wikipedia 2026 results table, where the 1 seat CAC row is the Citizen Agenda Coalition (PAC and ADN); the row name is kept from the script. Wikipedia fallback used for seats (sourceType wikipedia), not verified against the TSE or the Assembly. No support party in the Assembly (no formal confidence/supply agreement read). Next election: year only (2030) from the Wikipedia infobox; exact day not read from an official calendar.",
+  "sources": [
+   "https://en.wikipedia.org/w/index.php?title=2026_Costa_Rican_general_election&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Legislative_Assembly_of_Costa_Rica&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Politics_of_Costa_Rica&action=raw",
+   "https://www.presidencia.go.cr/",
+   "https://www.presidencia.go.cr/gabinete/",
+   "https://www.presidencia.go.cr/gabinete/ministerio-de-ambiente-y-energia-minae",
+   "https://www.presidencia.go.cr/gabinete/ministerio-de-gobernacion-policia-y-seguridad-publica",
+   "https://www.presidencia.go.cr/gabinete/ministerio-de-la-presidencia-y-ministerio-de-hacienda",
+   "https://www.presidencia.go.cr/gabinete/ministerio-de-relaciones-exteriores-y-culto-mrec",
+   "https://www.presidencia.go.cr/gabinete/ministerio-de-salud",
+   "https://www.presidencia.go.cr/gabinete/ministerio-de-trabajo-y-seguridad-social-mtss"
+  ]
+ },
+ {
+  "country": "Peru",
+  "system": {
+   "value": "Unitary semi-presidential republic",
+   "source": "https://en.wikipedia.org/w/index.php?title=Peru&action=raw"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Keiko Fujimori",
+    "source": "https://www.gob.pe/presidencia"
+   },
+   "headOfGovernment": {
+    "title": "President of the Council of Ministers (Prime Minister)",
+    "name": "Luis Galarreta",
+    "source": "https://www.gob.pe/institucion/pcm/noticias"
+   }
+  },
+  "ruling": {
+   "value": "Popular Force (Fujimori government), supported by Popular Renewal",
+   "source": "https://www.gob.pe/institucion/pcm/noticias"
+  },
+  "chambers": [
+   {
+    "name": "Senate of Peru",
+    "type": "upper",
+    "total": 60,
+    "source": "https://en.wikipedia.org/w/index.php?title=Senate_of_Peru&action=raw",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Popular Force",
+      "short": "FP",
+      "seats": 22,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Popular_Force&oldid=1389165016",
+      "side": "gov",
+      "sideSource": "https://www.gob.pe/institucion/pcm/noticias"
+     },
+     {
+      "name": "Popular Renewal",
+      "short": "RP",
+      "seats": 8,
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Popular_Renewal&oldid=1389030742",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_(Peru)&action=raw"
+     },
+     {
+      "name": "Together for Peru",
+      "short": "JP",
+      "seats": 14,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Together_for_Peru&oldid=1389030299",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_(Peru)&action=raw"
+     },
+     {
+      "name": "Party of Good Government",
+      "short": "PBG",
+      "seats": 7,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Party_of_Good_Government&oldid=1389038190",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_(Peru)&action=raw"
+     },
+     {
+      "name": "Civic Party OBRAS",
+      "short": "OBRAS",
+      "seats": 5,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Civic_Party_OBRAS&oldid=1389041025",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_(Peru)&action=raw"
+     },
+     {
+      "name": "Ahora Nación",
+      "short": "AN",
+      "seats": 4,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Ahora_Naci%C3%B3n&oldid=1389040836",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_(Peru)&action=raw"
+     }
+    ],
+    "asOf": "2026-12-21"
+   },
+   {
+    "name": "Chamber of Deputies",
+    "type": "lower",
+    "total": 130,
+    "source": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_(Peru)&action=raw",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Popular Force",
+      "short": "FP",
+      "seats": 41,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Popular_Force&oldid=1389165016",
+      "side": "gov",
+      "sideSource": "https://www.gob.pe/institucion/pcm/noticias"
+     },
+     {
+      "name": "Popular Renewal",
+      "short": "RP",
+      "seats": 15,
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Popular_Renewal&oldid=1389030742",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_(Peru)&action=raw"
+     },
+     {
+      "name": "Together for Peru",
+      "short": "JP",
+      "seats": 32,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Together_for_Peru&oldid=1389030299",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_(Peru)&action=raw"
+     },
+     {
+      "name": "Party of Good Government",
+      "short": "PBG",
+      "seats": 18,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Party_of_Good_Government&oldid=1389038190",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_(Peru)&action=raw"
+     },
+     {
+      "name": "Civic Party OBRAS",
+      "short": "OBRAS",
+      "seats": 14,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Civic_Party_OBRAS&oldid=1389041025",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_(Peru)&action=raw"
+     },
+     {
+      "name": "Ahora Nación",
+      "short": "AN",
+      "seats": 10,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Ahora_Naci%C3%B3n&oldid=1389040836",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_(Peru)&action=raw"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Carlos Espá",
+    "source": "https://www.gob.pe/institucion/rree/noticias",
+    "note": "Canciller (Minister of Foreign Affairs), per the ministry news page of 10 Dec 2026"
+   },
+   {
+    "role": "Defence",
+    "name": "Rafael Belaúnde",
+    "source": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Peru&action=raw",
+    "note": "Minister of Defence. Wikipedia fallback: not named on the official ministry news page (mindef)"
+   },
+   {
+    "role": "Finance",
+    "name": "Elmer Cuba",
+    "source": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Peru&action=raw",
+    "note": "Minister of Economy and Finance. Wikipedia fallback: the MEF news page confirms the post but not the name"
+   },
+   {
+    "role": "Interior",
+    "name": "César Astudillo",
+    "source": "https://www.gob.pe/institucion/mininter/noticias",
+    "note": "Minister of the Interior, per the Mininter news page (Sept 2026)"
+   },
+   {
+    "role": "Labour",
+    "name": "Juan Sheput",
+    "source": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Peru&action=raw",
+    "note": "Minister of Labour and Promotion of Employment. Wikipedia fallback: no official ministry page read with the name (gob.pe/institucion/mintra is 404)"
+   },
+   {
+    "role": "Health",
+    "name": "Luis Dyer",
+    "source": "https://www.gob.pe/institucion/minsa/noticias",
+    "note": "Minister of Health; sworn in 28 Jul 2026 per the Minsa news page"
+   },
+   {
+    "role": "Environment",
+    "name": "Vladimiro Huaroc",
+    "source": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Peru&action=raw",
+    "note": "Minister of the Environment. Wikipedia fallback: no official name read (gob.pe/institucion/minam shows no names)"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2026-06-07",
+    "what": "Presidential election, second round (general elections of 12 April 2026 and runoff)",
+    "source": "https://en.wikipedia.org/w/index.php?title=2026_Peruvian_general_election&action=raw"
+   },
+   "next": {
+    "date": "2031",
+    "what": "General election (president and Congress); no day set in the Wikipedia infobox, year only",
+    "source": "https://en.wikipedia.org/w/index.php?title=2026_Peruvian_general_election&action=raw"
+   }
+  },
+  "notes": "Leaders from gob.pe (Presidencia, PCM news pages: 'Presidenta Keiko Fujimori', 'Premier Galarreta'). Official pages tried: gob.pe/presidencia, gob.pe/institucion/pcm, the ministry news pages (mef, mininter, mindef, minsa, minam, rree; curl), congreso.gob.pe (no composition on the static page), jne.gob.pe (no content), resultadoelectoral.onpe.gob.pe (403 to curl), presidencia.gob.pe and senado.gob.pe (no connection). Ministry news pages mostly show titles without names, so four ministers (Defence, Finance, Labour, Environment) come from the Wikipedia cabinet article (marked fallback in each row's note). Seats: script composition for both chambers (Senate 60: FP 22, JP 14, RP 8, PBG 7, OBRAS 5, AN 4; Chamber 130: FP 41, JP 32, PBG 18, RP 15, OBRAS 14, AN 10) matches the Wikipedia 2026 results tables; the Wikipedia sources are not checked against the official JNE/ONPE composition. RP is 'support': the Wikipedia chamber articles list it under 'Supported by', but no formal support agreement was read, so treat as provisional. Senate restored in 2026 (first sitting July 2026). Head of government is the Prime Minister (Council of Ministers). Next election: year only (2031) from the Wikipedia infobox.",
+  "sources": [
+   "https://en.wikipedia.org/w/index.php?title=2026_Peruvian_general_election&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Peru&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_(Peru)&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Peru&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Senate_of_Peru&action=raw",
+   "https://www.gob.pe/institucion/mef/noticias",
+   "https://www.gob.pe/institucion/mindef/noticias",
+   "https://www.gob.pe/institucion/mininter/noticias",
+   "https://www.gob.pe/institucion/minsa/noticias",
+   "https://www.gob.pe/institucion/pcm/noticias",
+   "https://www.gob.pe/institucion/rree/noticias",
+   "https://www.gob.pe/presidencia"
+  ]
+ }
+]

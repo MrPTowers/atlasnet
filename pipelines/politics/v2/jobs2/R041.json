@@ -1,0 +1,365 @@
+{
+ "job": "R041",
+ "countries": [
+  {
+   "country": "Sint Maarten",
+   "current": {
+    "country": "Sint Maarten",
+    "territory": true,
+    "sovereign": "Netherlands",
+    "system": {
+     "value": "Parliamentary constitutional monarchy, constituent country of the Kingdom of the Netherlands",
+     "source": "https://en.wikipedia.org/wiki/Sint_Maarten"
+    },
+    "leaders": {
+     "headOfState": {
+      "title": "King (represented locally by the Governor, Ajamu Baly)",
+      "name": "Willem-Alexander",
+      "source": "https://www.governorsintmaarten.com/governor-of-sint-maarten"
+     },
+     "headOfGovernment": {
+      "title": "Prime Minister",
+      "name": "Luc Mercelina",
+      "source": "https://en.wikipedia.org/wiki/Luc_Mercelina"
+     }
+    },
+    "ruling": {
+     "value": "Mercelina II coalition (URSM, DP, PFP, SAM)",
+     "source": "https://en.wikipedia.org/wiki/Parliament_of_Sint_Maarten"
+    },
+    "chambers": [
+     {
+      "name": "Parliament of Sint Maarten",
+      "type": "unicameral",
+      "total": 15,
+      "source": "https://www.sxmparliament.org/members",
+      "sourceType": "official",
+      "parties": [
+       {
+        "name": "Unified Resilient St. Maarten Movement",
+        "short": "URSM",
+        "seats": 3,
+        "position": null,
+        "positionSource": null,
+        "side": "gov",
+        "sideSource": "https://thedailyherald.sx/editorial/rise-to-the-occasion-2"
+       },
+       {
+        "name": "Democratic Party Sint Maarten",
+        "short": "DP",
+        "seats": 3,
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Party_Sint_Maarten&oldid=1388982127",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Parliament_of_Sint_Maarten"
+       },
+       {
+        "name": "PFP",
+        "short": "PFP",
+        "seats": 2,
+        "position": null,
+        "positionSource": null,
+        "side": "gov",
+        "sideSource": "https://thedailyherald.sx/editorial/rise-to-the-occasion-2"
+       },
+       {
+        "name": "SAM",
+        "short": "SAM",
+        "seats": 1,
+        "position": null,
+        "positionSource": null,
+        "side": "gov",
+        "sideSource": "https://thedailyherald.sx/editorial/rise-to-the-occasion-2"
+       },
+       {
+        "name": "National Alliance",
+        "short": "NA",
+        "seats": 3,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Alliance_%28Sint_Maarten%29&oldid=1388982149",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/Parliament_of_Sint_Maarten"
+       },
+       {
+        "name": "United People's Party",
+        "short": "UPP",
+        "seats": 2,
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=United_People%27s_Party_%28Sint_Maarten%29&oldid=1389018687",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/Parliament_of_Sint_Maarten"
+       },
+       {
+        "name": "N.O.W.",
+        "short": "N.O.W.",
+        "seats": 1,
+        "position": null,
+        "positionSource": null,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/Parliament_of_Sint_Maarten"
+       }
+      ],
+      "asOf": "2026-12-21"
+     }
+    ],
+    "cabinet": [
+     {
+      "role": "Foreign affairs",
+      "name": null,
+      "source": null,
+      "note": "No such post: foreign affairs and defence are Kingdom responsibilities"
+     },
+     {
+      "role": "Defence",
+      "name": null,
+      "source": null,
+      "note": "No such post: defence is a Kingdom responsibility"
+     },
+     {
+      "role": "Finance",
+      "name": null,
+      "source": null,
+      "note": "Not confirmed for Mercelina II: the 2024 list (Marinka Gumbs) is from the first Mercelina cabinet and the editorial says the other ministers are returning without naming them"
+     },
+     {
+      "role": "Interior",
+      "name": null,
+      "source": null,
+      "note": "No interior ministry found; the Prime Minister holds General Affairs"
+     },
+     {
+      "role": "Labour",
+      "name": "Richinel Brug",
+      "source": "https://thedailyherald.sx/editorial/rise-to-the-occasion-2",
+      "note": "Minister of Public Health, Social Development and Labor (VSA), named in the Daily Herald editorial of 26 Nov 2024; not confirmed on an official page"
+     },
+     {
+      "role": "Health",
+      "name": "Richinel Brug",
+      "source": "https://thedailyherald.sx/editorial/rise-to-the-occasion-2",
+      "note": "Minister of Public Health, Social Development and Labor (VSA), as Labour"
+     },
+     {
+      "role": "Environment",
+      "name": "Patrice Gumbs",
+      "source": "https://thedailyherald.sx/editorial/rise-to-the-occasion-2",
+      "note": "Public Housing, Spatial Development, Environment and Infrastructure (VROMI), per editorial of 26 Nov 2024; not confirmed on an official page"
+     }
+    ],
+    "elections": {
+     "last": {
+      "date": "2024-08-19",
+      "what": "General election (parliament)",
+      "source": "https://en.wikipedia.org/wiki/Parliament_of_Sint_Maarten"
+     },
+     "next": {
+      "date": "2028-08",
+      "what": "General election (parliament), legal deadline from the four-year term",
+      "source": "https://en.wikipedia.org/wiki/Parliament_of_Sint_Maarten"
+     }
+    },
+    "notes": "Parliament composition confirmed on sxmparliament.org/members (read with WebFetch; page undated, © 2025): NA 3, URSM 3, DP 3, UP 2, PFP 2, SAM 1, NOW 1, total 15; asOf set to today. Party sides from Wikipedia Parliament article (Government (9) = URSM, DP, PFP, SAM; Opposition (6) = NA, UPP, NOW), which is dated Jan–Aug 2024 and not confirmed on an official page; PFP and SAM sides also from the 26 Nov 2024 editorial. N.O.W. was in the January 2024 coalition agreement per Wikipedia (URSM article) but is opp here; needs a check. Official URLs tried: sintmaartengov.org (ministries, news, Council of Ministers page: no names), governorsintmaarten.com (Governor Ajamu Baly named; King Willem-Alexander is head of state), sxmparliament.org (members read; presidium not named). Cabinet: only four Mercelina II ministers are named anywhere read, in the 26 Nov 2024 editorial; the rest are null. Ministers of Foreign affairs and Defence do not exist locally. Election: 19 Aug 2024 per Wikipedia Parliament infobox; the Wikipedia article for that election was not retrievable (empty). Next date is the legal four-year deadline (2028-08), no date set. Positions null for URSM, PFP, SAM and N.O.W.: no Wikipedia infobox value (URSM infobox empty; no English article for the others).",
+    "sources": [
+     "https://www.sxmparliament.org/members",
+     "https://www.sintmaartengov.org/news/Pages/New-Council-of-Ministers-appointed-and-sworn-in.aspx",
+     "https://www.sintmaartengov.org/Ministries/Pages/Ministries.aspx",
+     "https://www.governorsintmaarten.com/governor-of-sint-maarten",
+     "https://www.governorsintmaarten.com/the-cabinet",
+     "https://thedailyherald.sx/editorial/rise-to-the-occasion-2",
+     "https://en.wikipedia.org/wiki/Parliament_of_Sint_Maarten",
+     "https://en.wikipedia.org/wiki/Sint_Maarten",
+     "https://en.wikipedia.org/wiki/Luc_Mercelina",
+     "https://en.wikipedia.org/wiki/First_Mercelina_cabinet"
+    ]
+   },
+   "issues": [
+    "Sint Maarten (P066): 4 cabinet posts empty; cabinet from a Nov 2024 editorial; N.O.W. side needs a check."
+   ]
+  },
+  {
+   "country": "Slovakia",
+   "current": {
+    "country": "Slovakia",
+    "system": {
+     "value": "Unitary parliamentary republic",
+     "source": "https://en.wikipedia.org/wiki/Slovakia"
+    },
+    "leaders": {
+     "headOfState": {
+      "title": "President",
+      "name": "Peter Pellegrini",
+      "source": "https://en.wikipedia.org/wiki/Slovakia"
+     },
+     "headOfGovernment": {
+      "title": "Prime Minister",
+      "name": "Robert Fico",
+      "source": "https://en.wikipedia.org/wiki/Fico%27s_Fourth_Cabinet"
+     }
+    },
+    "ruling": {
+     "value": "Smer, Hlas and SNS coalition (Fico's Fourth Cabinet), minority since Nov 2026",
+     "source": "https://en.wikipedia.org/wiki/Fico%27s_Fourth_Cabinet"
+    },
+    "chambers": [
+     {
+      "name": "National Council of Slovakia",
+      "type": "unicameral",
+      "total": 150,
+      "source": "https://en.wikipedia.org/w/index.php?title=National_Council_of_Slovakia&oldid=1388743157",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Direction – Social Democracy",
+        "short": "Smer",
+        "seats": 41,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Direction_%E2%80%93_Social_Democracy&oldid=1392322942",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Fico%27s_Fourth_Cabinet"
+       },
+       {
+        "name": "Voice – Social Democracy",
+        "short": "Hlas",
+        "seats": 25,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Voice_%E2%80%93_Social_Democracy&oldid=1391218048",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Fico%27s_Fourth_Cabinet"
+       },
+       {
+        "name": "Slovak National Party",
+        "short": "SNS",
+        "seats": 8,
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Slovak_National_Party&oldid=1388977701",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Fico%27s_Fourth_Cabinet"
+       },
+       {
+        "name": "Non-affiliated",
+        "short": "Non-affiliated",
+        "seats": 4,
+        "position": null,
+        "positionSource": null,
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/National_Council_of_Slovakia"
+       },
+       {
+        "name": "Progressive Slovakia",
+        "short": "PS",
+        "seats": 33,
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Progressive_Slovakia&oldid=1391631969",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/National_Council_of_Slovakia"
+       },
+       {
+        "name": "Slovakia",
+        "short": "S – ZĽ",
+        "seats": 12,
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Slovakia_Movement&oldid=1392220165",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/National_Council_of_Slovakia"
+       },
+       {
+        "name": "Christian Democratic Movement",
+        "short": "KDH",
+        "seats": 12,
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Christian_Democratic_Movement&oldid=1391867706",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/National_Council_of_Slovakia"
+       },
+       {
+        "name": "Freedom and Solidarity",
+        "short": "SaS",
+        "seats": 12,
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Freedom_and_Solidarity&oldid=1389006778",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/National_Council_of_Slovakia"
+       },
+       {
+        "name": "Non-affiliated",
+        "short": "Non-affiliated",
+        "seats": 3,
+        "position": null,
+        "positionSource": null,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/National_Council_of_Slovakia"
+       }
+      ],
+      "asOf": "2026-12-21"
+     }
+    ],
+    "cabinet": [
+     {
+      "role": "Foreign affairs",
+      "name": "Juraj Blanár",
+      "source": "https://en.wikipedia.org/wiki/Fico%27s_Fourth_Cabinet",
+      "note": "Minister of Foreign and European Affairs"
+     },
+     {
+      "role": "Defence",
+      "name": "Robert Kaliňák",
+      "source": "https://en.wikipedia.org/wiki/Fico%27s_Fourth_Cabinet",
+      "note": "Deputy Prime Minister and Minister of Defence"
+     },
+     {
+      "role": "Finance",
+      "name": "Ladislav Kamenický",
+      "source": "https://en.wikipedia.org/wiki/Fico%27s_Fourth_Cabinet",
+      "note": "Minister of Finance"
+     },
+     {
+      "role": "Interior",
+      "name": "Matúš Šutaj Eštok",
+      "source": "https://en.wikipedia.org/wiki/Fico%27s_Fourth_Cabinet",
+      "note": "Minister of Interior"
+     },
+     {
+      "role": "Labour",
+      "name": "Erik Tomáš",
+      "source": "https://en.wikipedia.org/wiki/Fico%27s_Fourth_Cabinet",
+      "note": "Minister of Labour, Social Affairs and Family"
+     },
+     {
+      "role": "Health",
+      "name": "Kamil Šaško",
+      "source": "https://en.wikipedia.org/wiki/Fico%27s_Fourth_Cabinet",
+      "note": "Minister of Health"
+     },
+     {
+      "role": "Environment",
+      "name": "Robert Fico",
+      "source": "https://en.wikipedia.org/wiki/Fico%27s_Fourth_Cabinet",
+      "note": "Acting Minister of Environment since 30 Sep 2026, after Tomáš Taraba was dismissed by parliament"
+     }
+    ],
+    "elections": {
+     "last": {
+      "date": "2023-09-30",
+      "what": "Legislative election (National Council)",
+      "source": "https://en.wikipedia.org/wiki/National_Council_of_Slovakia"
+     },
+     "next": {
+      "date": "2027-09-25",
+      "what": "Legislative election; legal deadline (by 25 Sep 2027), no date set",
+      "source": "https://en.wikipedia.org/wiki/National_Council_of_Slovakia"
+     }
+    },
+    "notes": "Official sites: vlada.gov.sk loads with curl but shows only a maintenance notice (no cabinet or ministers); nrsr.sk returns 403 to both curl and WebFetch; gov.sk certificate is for another host. Everything is from Wikipedia (Fico's Fourth Cabinet, National Council, Slovakia). Seats are the script's (Wikipedia infobox 78/72, total 150, not changed). The same article's text says the government fell to 75 seats after Taraba's dismissal and a Hlas MP left; the infobox seat rows were not changed because no official composition could be read. Verify on nrsr.sk. Non-affiliated is listed twice (4 in government, 3 in opposition) as on the infobox; check_out.py treats it as a party (side must be one), so it is flagged for that reason. Its position is null because it is not a party. Cabinet: Environment is held by PM Fico in an acting capacity. Health: Šaško since 10 Oct 2024 (Dolinková before). Elections: 25 Sep 2027 is the constitutional deadline (4-year term), no date fixed. Checker flags left on purpose: Non-affiliated appears on both sides (4 government, 3 opposition, two separate infobox groups, not one party) and has null position (not a party).",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Slovakia",
+     "https://en.wikipedia.org/wiki/Fico%27s_Fourth_Cabinet",
+     "https://en.wikipedia.org/wiki/National_Council_of_Slovakia",
+     "https://www.vlada.gov.sk/"
+    ]
+   },
+   "issues": [
+    "Slovakia (P067): NC seats 78/72 vs government at 75 after the Taraba dismissal (Fico cabinet article): verify; two 'Non-affiliated' rows (gov/opp) in one chamber: build must keep both."
+   ]
+  }
+ ]
+}

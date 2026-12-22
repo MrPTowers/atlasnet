@@ -1,0 +1,73 @@
+{
+ "job": "P005",
+ "countries": [
+  {
+   "country": "Afghanistan",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Afghanistan&oldid=1392418954",
+    "chambers": []
+   }
+  },
+  {
+   "country": "Liechtenstein",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Liechtenstein&oldid=1392544329",
+    "chambers": [
+     {
+      "name": "Landtag of Liechtenstein",
+      "article": "Landtag of Liechtenstein",
+      "type": "unicameral",
+      "total": 25,
+      "source": "https://en.wikipedia.org/w/index.php?title=Landtag_of_Liechtenstein&oldid=1388889968",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Patriotic Union",
+        "short": "VU",
+        "seats": 10,
+        "article": "Patriotic Union (Liechtenstein)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (17)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Patriotic_Union_%28Liechtenstein%29&oldid=1388970029"
+       },
+       {
+        "name": "Progressive Citizens' Party",
+        "short": "FBP",
+        "seats": 7,
+        "article": "Progressive Citizens' Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (17)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Progressive_Citizens%27_Party&oldid=1388970024"
+       },
+       {
+        "name": "Democrats for Liechtenstein",
+        "short": "DpL",
+        "seats": 6,
+        "article": "Democrats for Liechtenstein",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (8)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Democrats_for_Liechtenstein&oldid=1389030893"
+       },
+       {
+        "name": "Free List",
+        "short": "FL",
+        "seats": 2,
+        "article": "Free List (Liechtenstein)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (8)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Free_List_%28Liechtenstein%29&oldid=1392566116"
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  }
+ ]
+}

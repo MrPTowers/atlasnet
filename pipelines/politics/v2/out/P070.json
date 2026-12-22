@@ -1,0 +1,377 @@
+[
+ {
+  "country": "Faroe Islands",
+  "system": {
+   "value": "Self-governing territory of the Kingdom of Denmark; parliamentary representative democracy (constitutional monarchy)",
+   "source": "https://en.wikipedia.org/wiki/Politics_of_the_Faroe_Islands"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "King (of Denmark; head of state for the territory)",
+    "name": "Frederik X",
+    "source": "https://en.wikipedia.org/wiki/Politics_of_the_Faroe_Islands"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister (Løgmaður)",
+    "name": "Beinir Johannesen",
+    "source": "https://www.lms.fo/fo/kunning/tidindi/beinir-johannesen-nyggjur-loegmadur"
+   }
+  },
+  "ruling": {
+   "value": "Centre-left coalition: People's Party, Union Party and Social Democratic Party",
+   "source": "https://www.government.fo/en/the-government/ministers"
+  },
+  "chambers": [
+   {
+    "name": "Løgting",
+    "type": "unicameral",
+    "total": 33,
+    "source": "https://en.wikipedia.org/wiki/2026_Faroese_general_election",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "People's Party",
+      "short": "People's Party",
+      "seats": 9,
+      "side": "gov",
+      "sideSource": "https://www.government.fo/en/the-government/ministers",
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/wiki/2026_Faroese_general_election"
+     },
+     {
+      "name": "Union Party",
+      "short": "Union Party",
+      "seats": 7,
+      "side": "gov",
+      "sideSource": "https://www.government.fo/en/the-government/ministers",
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/wiki/2026_Faroese_general_election"
+     },
+     {
+      "name": "Social Democratic Party",
+      "short": "Social Democratic",
+      "seats": 6,
+      "side": "gov",
+      "sideSource": "https://www.government.fo/en/the-government/ministers",
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/wiki/2026_Faroese_general_election"
+     },
+     {
+      "name": "Republic",
+      "short": "Republic",
+      "seats": 6,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Politics_of_the_Faroe_Islands",
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/wiki/2026_Faroese_general_election"
+     },
+     {
+      "name": "Progress",
+      "short": "Progress",
+      "seats": 2,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Politics_of_the_Faroe_Islands",
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/wiki/2026_Faroese_general_election"
+     },
+     {
+      "name": "Centre Party",
+      "short": "Centre Party",
+      "seats": 2,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Politics_of_the_Faroe_Islands",
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/wiki/2026_Faroese_general_election"
+     },
+     {
+      "name": "Self-Government",
+      "short": "Sjálvstýri",
+      "seats": 1,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Politics_of_the_Faroe_Islands",
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/wiki/2026_Faroese_general_election"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Bárður á Steig Nielsen",
+    "source": "https://www.government.fo/en/the-government/ministers",
+    "note": "Deputy Prime Minister; Minister of Foreign Affairs and Fisheries"
+   },
+   {
+    "role": "Defence",
+    "name": null,
+    "source": null,
+    "note": "No defence post on the official ministers page (defence is handled within the Kingdom of Denmark)"
+   },
+   {
+    "role": "Finance",
+    "name": "Aksel V. Johannesen",
+    "source": "https://www.government.fo/en/the-government/ministers",
+    "note": "Minister of Finance"
+   },
+   {
+    "role": "Interior",
+    "name": null,
+    "source": null,
+    "note": "No interior post on the official ministers page"
+   },
+   {
+    "role": "Labour",
+    "name": null,
+    "source": null,
+    "note": "No labour post on the official ministers page; Social Affairs and Housing is held by Margit Stórá (not counted as Labour)"
+   },
+   {
+    "role": "Health",
+    "name": "Eyðdis Hartmann Niclasen",
+    "source": "https://www.government.fo/en/the-government/ministers",
+    "note": "Minister of Health and Energy"
+   },
+   {
+    "role": "Environment",
+    "name": null,
+    "source": null,
+    "note": "No environment post on the official ministers page"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2026-03-26",
+    "what": "Legislative election (Løgting)",
+    "source": "https://en.wikipedia.org/wiki/2026_Faroese_general_election"
+   },
+   "next": {
+    "date": "2030",
+    "what": "Løgting election (four-year term; no date set, so the legal deadline year)",
+    "source": "https://en.wikipedia.org/wiki/Politics_of_the_Faroe_Islands"
+   }
+  },
+  "notes": "Script's chamber 'Folketing' removed: it is Denmark's parliament (the Faroes elect 2 members to it), not the Faroese legislature. Løgting composition is the 26 March 2026 result as given in the 2026 Faroese general election article infobox (Wikipedia, read via curl); the official Løgting site (logting.fo) loaded but its seat totals were not parsed, and the government site (government.fo) returns 403 to curl but loaded via WebFetch. The results table in that article shows 2022 figures; the infobox figures are used. Positions for the parties are from the same article's party table (Wikipedia, not the infobox). Cabinet: government.fo/en/the-government/ministers lists 6 ministers (PM plus 5 ministers) via WebFetch; Trade and Industry (Jacob Vestergaard) and Children, Education, Research and Culture (Bárður á Lakjuni) are not among the 7 posts. Head of state is the King of Denmark (Frederik X) per the Wikipedia politics article; the High Commissioner (Lene Moyell Johansen) is a Danish appointee, not head of state. Next election: no date set in sources read; four-year term from 26 March 2026 gives 2030. Checker flag left on purpose: 4 of 7 cabinet posts empty (Defence, Interior, Labour, Environment) because the official ministers page has no such post.",
+  "sources": [
+   "https://www.government.fo/en/the-government/ministers",
+   "https://en.wikipedia.org/wiki/2026_Faroese_general_election",
+   "https://en.wikipedia.org/wiki/Politics_of_the_Faroe_Islands",
+   "https://www.lms.fo/fo/kunning/tidindi/beinir-johannesen-nyggjur-loegmadur",
+   "https://www.logting.fo/"
+  ]
+ },
+ {
+  "country": "Somalia",
+  "system": {
+   "value": "Federal parliamentary republic",
+   "source": "https://en.wikipedia.org/wiki/Politics_of_Somalia"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President (disputed)",
+    "name": "Hassan Sheikh Mohamud",
+    "source": "https://en.wikipedia.org/wiki/President_of_Somalia"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Hamza Abdi Barre",
+    "source": "https://opm.gov.so/"
+   }
+  },
+  "ruling": {
+   "value": "Government of Prime Minister Hamza Abdi Barre (Union for Peace and Development Party and independents)",
+   "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_of_Somalia"
+  },
+  "chambers": [
+   {
+    "name": "Senate of Somalia",
+    "type": "upper",
+    "total": 54,
+    "source": "https://en.wikipedia.org/wiki/Federal_Parliament_of_Somalia",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Galmudug",
+      "short": "Galmudug",
+      "seats": 8,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Federal_Parliament_of_Somalia",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Hirshabelle",
+      "short": "Hirshabelle",
+      "seats": 8,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Federal_Parliament_of_Somalia",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Jubaland",
+      "short": "Jubaland",
+      "seats": 8,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Federal_Parliament_of_Somalia",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Puntland",
+      "short": "Puntland",
+      "seats": 11,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Federal_Parliament_of_Somalia",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Somaliland",
+      "short": "Somaliland",
+      "seats": 11,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Federal_Parliament_of_Somalia",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "South West State",
+      "short": "South West",
+      "seats": 8,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Federal_Parliament_of_Somalia",
+      "position": null,
+      "positionSource": null
+     }
+    ]
+   },
+   {
+    "name": "House of the People",
+    "type": "lower",
+    "total": 275,
+    "source": "https://en.wikipedia.org/wiki/Federal_Parliament_of_Somalia",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Hawiye",
+      "short": "Hawiye",
+      "seats": 61,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Federal_Parliament_of_Somalia",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Dir",
+      "short": "Dir",
+      "seats": 61,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Federal_Parliament_of_Somalia",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Rahanweyn",
+      "short": "Rahanweyn",
+      "seats": 61,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Federal_Parliament_of_Somalia",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Darod",
+      "short": "Darod",
+      "seats": 61,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Federal_Parliament_of_Somalia",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Other",
+      "short": "Other",
+      "seats": 31,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Federal_Parliament_of_Somalia",
+      "position": null,
+      "positionSource": null
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Abdisalam Abdi Ali",
+    "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_of_Somalia",
+    "note": "Minister of Foreign Affairs and International Cooperation; from Wikipedia's list (7 Apr 2024), not confirmed on an official page"
+   },
+   {
+    "role": "Defence",
+    "name": null,
+    "source": null,
+    "note": "Wikipedia lists Ahmed Moalim Fiqi (2 Aug 2022), but opm.gov.so reports the defence post changed hands on 30 Nov 2026 and does not name the new holder"
+   },
+   {
+    "role": "Finance",
+    "name": "Bihi Iman Egeh",
+    "source": "https://mof.gov.so/",
+    "note": "Minister of Finance (ministry site, page dated Oct 2026)"
+   },
+   {
+    "role": "Interior",
+    "name": null,
+    "source": null,
+    "note": "Conflict: Wikipedia lists Ali Yusuf Hosh (7 Apr 2024) for Interior, while the Ministry of Planning Council of Ministers page lists Ahmed Moalim Fiqi (7 Aug 2022); left null until an official source settles it"
+   },
+   {
+    "role": "Labour",
+    "name": null,
+    "source": null,
+    "note": "Wikipedia lists Duran Ahmed Farah with a 2019 appointment, before the current government; not current, left null"
+   },
+   {
+    "role": "Health",
+    "name": "Ali Haji Adan",
+    "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_of_Somalia",
+    "note": "Minister of Health and Social Care; from Wikipedia's list (2 Aug 2022), not confirmed on an official page"
+   },
+   {
+    "role": "Environment",
+    "name": null,
+    "source": null,
+    "note": "No environment ministry in the sources read (Wikipedia lists Livestock, Forestry and Range; Energy and Water)"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2022-05-15",
+    "what": "Presidential election (indirect, by the Federal Parliament); legislative election ended 31 March 2022",
+    "source": "https://en.wikipedia.org/wiki/2021%E2%80%932022_Somali_parliamentary_election"
+   },
+   "next": {
+    "date": "2027-04-15",
+    "what": "Parliamentary elections for both houses (INEBC plan); presidential vote planned 15 May 2027",
+    "source": "https://www.aljazeera.com/news/2026/10/15/somalia-says-it-will-hold-elections-in-2027"
+   }
+  },
+  "notes": "Presidency disputed: Hassan Sheikh Mohamud says his term runs to 15 May 2027 under the 2024 amendments; the opposition says it expired 15 May 2026 (Wikipedia President article, which cites reporting). Chambers: the script's House of the People had no total and no groups; total 275 and the clan blocs (61/61/61/61/31, 'Other' = minority groups) come from Wikipedia's Federal Parliament infobox. Senate: six federal member states, 54 seats, from the same infobox; the official senate.gov.so composition page was fetched but returned compressed binary, so not parsed. Neither chamber has parties in this data: they are clan or state blocs, so each row has side none and no position; check_out flags on those rows are expected. Composition kept as is: the 2021–22 parliament; the IPU says its term runs to April 2027, other reports say it expired in April 2026; the House speaker post changed in June 2026 and the opposition contests it. Parliamentary elections are planned for 15 April 2027 (INEBC, Al Jazeera 15 Oct 2026); a 16 Dec 2026 joint sitting passed election law changes but no certified results exist. Official sources: opm.gov.so (PM Hamza Abdi Barre, news to 30 Nov 2026, deputy PM unnamed), mof.gov.so (finance minister). The Wikipedia Council of Ministers list is dated 2019–2025 and is the fallback for foreign affairs and health; mop.gov.so's Council page is a 2022-dated list; both conflict on Interior. Labour and Environment: no current post in the sources read. Checker flags left on purpose: 20 rows (Senate member states, House clan blocs) show 'party with side none' and 'position null' because they are not parties; 4 cabinet posts (Defence, Interior, Labour, Environment) are null for the reasons above.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Politics_of_Somalia",
+   "https://en.wikipedia.org/wiki/President_of_Somalia",
+   "https://opm.gov.so/",
+   "https://en.wikipedia.org/wiki/Federal_Parliament_of_Somalia",
+   "https://en.wikipedia.org/wiki/Council_of_Ministers_of_Somalia",
+   "https://en.wikipedia.org/wiki/2021%E2%80%932022_Somali_parliamentary_election",
+   "https://www.aljazeera.com/news/2026/10/15/somalia-says-it-will-hold-elections-in-2027",
+   "https://mof.gov.so/",
+   "https://mop.gov.so/council-of-ministers/",
+   "https://www.parliament.gov.so"
+  ]
+ }
+]

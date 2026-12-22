@@ -1,0 +1,108 @@
+{
+ "job": "P087",
+ "countries": [
+  {
+   "country": "Guinea-Bissau",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Guinea-Bissau&oldid=1392518628",
+    "chambers": [
+     {
+      "name": "National Transitional Council",
+      "article": "National Transitional Council (Guinea-Bissau)",
+      "type": "unicameral",
+      "total": 65,
+      "source": "https://en.wikipedia.org/w/index.php?title=National_Transitional_Council_%28Guinea-Bissau%29&oldid=1388778459",
+      "sourceType": "wikipedia",
+      "parties": [],
+      "flags": [
+       "groups add to 0, infobox seats 65"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "country": "Tajikistan",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Tajikistan&oldid=1390585609",
+    "chambers": [
+     {
+      "name": "National Assembly of Tajikistan",
+      "article": "National Assembly of Tajikistan",
+      "type": "upper",
+      "total": 33,
+      "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_of_Tajikistan&oldid=1388747467",
+      "sourceType": "wikipedia",
+      "parties": [],
+      "flags": [
+       "groups add to 0, infobox seats 33"
+      ]
+     },
+     {
+      "name": "Assembly of Representatives",
+      "article": "Assembly of Representatives (Tajikistan)",
+      "type": "lower",
+      "total": 63,
+      "source": "https://en.wikipedia.org/w/index.php?title=Assembly_of_Representatives_%28Tajikistan%29&oldid=1388762006",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "People's Democratic Party of Tajikistan",
+        "short": "People's Democratic Party",
+        "seats": 49,
+        "article": "People's Democratic Party of Tajikistan",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (49)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_Democratic_Party_of_Tajikistan&oldid=1388970306"
+       },
+       {
+        "name": "Agrarian Party",
+        "short": "Agrarian Party",
+        "seats": 7,
+        "article": "Agrarian Party (Tajikistan)",
+        "wikiBloc": "none",
+        "wikiHeading": "Others (14)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Agrarian_Party_of_Tajikistan&oldid=1389008681"
+       },
+       {
+        "name": "Party of Economic Reforms of Tajikistan",
+        "short": "Party of Economic Reforms",
+        "seats": 5,
+        "article": "Party of Economic Reforms of Tajikistan",
+        "wikiBloc": "none",
+        "wikiHeading": "Others (14)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Party_of_Economic_Reforms_of_Tajikistan&oldid=1389033036"
+       },
+       {
+        "name": "Socialist Party of Tajikistan",
+        "short": "Socialist Party",
+        "seats": 1,
+        "article": "Socialist Party of Tajikistan",
+        "wikiBloc": "none",
+        "wikiHeading": "Others (14)",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Socialist_Party_of_Tajikistan&oldid=1388985440"
+       },
+       {
+        "name": "Democratic Party",
+        "short": "Democratic Party",
+        "seats": 1,
+        "article": "Democratic Party (Tajikistan)",
+        "wikiBloc": "none",
+        "wikiHeading": "Others (14)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Party_of_Tajikistan&oldid=1388985433"
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  }
+ ]
+}

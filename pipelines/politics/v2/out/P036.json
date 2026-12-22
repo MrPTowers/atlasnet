@@ -1,0 +1,247 @@
+[
+ {
+  "country": "Cabo Verde",
+  "system": {
+   "value": "Unitary semi-presidential republic",
+   "source": "https://pt.wikipedia.org/wiki/Governo_de_Cabo_Verde"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "José Maria Neves",
+    "source": "https://en.wikipedia.org/wiki/2026_Cape_Verdean_presidential_election"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Francisco Carvalho",
+    "source": "https://www.governo.cv/novo-governo-toma-posse-no-palacio-da-presidencia/"
+   }
+  },
+  "ruling": {
+   "value": "PAICV (single-party government, 37 of 72 seats)",
+   "source": "https://www.governo.cv/novo-governo-toma-posse-no-palacio-da-presidencia/"
+  },
+  "chambers": [
+   {
+    "name": "National Assembly",
+    "type": "unicameral",
+    "total": 72,
+    "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Cape_Verde%29&oldid=1388746433",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "African Party for the Independence of Cape Verde",
+      "short": "PAICV",
+      "seats": 37,
+      "side": "gov",
+      "sideSource": "https://www.governo.cv/novo-governo-toma-posse-no-palacio-da-presidencia/",
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=African_Party_for_the_Independence_of_Cape_Verde&oldid=1388976474"
+     },
+     {
+      "name": "Movement for Democracy",
+      "short": "MpD",
+      "seats": 33,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/2026_Cape_Verdean_parliamentary_election",
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Movement_for_Democracy_%28Cape_Verde%29&oldid=1388974676"
+     },
+     {
+      "name": "Democratic and Independent Cape Verdean Union",
+      "short": "UCID",
+      "seats": 2,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/2026_Cape_Verdean_parliamentary_election",
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_and_Independent_Cape_Verdean_Union&oldid=1388985722"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Manuel Augusto Lima Amante da Rosa",
+    "source": "https://www.governo.cv/novo-governo-toma-posse-no-palacio-da-presidencia/",
+    "note": "Ministro dos Negócios Estrangeiros, Comunidades e Defesa Nacional; since 19 June 2026"
+   },
+   {
+    "role": "Defence",
+    "name": "Manuel Augusto Lima Amante da Rosa",
+    "source": "https://www.governo.cv/novo-governo-toma-posse-no-palacio-da-presidencia/",
+    "note": "Same minister: Defesa Nacional in the same post; since 19 June 2026"
+   },
+   {
+    "role": "Finance",
+    "name": "Francisco Carvalho",
+    "source": "https://www.governo.cv/novo-governo-toma-posse-no-palacio-da-presidencia/",
+    "note": "Ministro das Finanças, held with the Prime Minister's post; since 19 June 2026"
+   },
+   {
+    "role": "Interior",
+    "name": "Carlos Sena Teixeira",
+    "source": "https://www.governo.cv/novo-governo-toma-posse-no-palacio-da-presidencia/",
+    "note": "Ministro da Administração Interna; since 19 June 2026"
+   },
+   {
+    "role": "Labour",
+    "name": "Adelsia de Jesus Mendes Almeida",
+    "source": "https://www.governo.cv/novo-governo-toma-posse-no-palacio-da-presidencia/",
+    "note": "Ministra da Família, Inclusão, Desenvolvimento Social e Trabalho (labour is inside this post); since 19 June 2026"
+   },
+   {
+    "role": "Health",
+    "name": "Lúcio Miranda Fernandes",
+    "source": "https://www.governo.cv/novo-governo-toma-posse-no-palacio-da-presidencia/",
+    "note": "Ministro da Saúde; since 19 June 2026"
+   },
+   {
+    "role": "Environment",
+    "name": "Carlos Alberto Ramos Varela",
+    "source": "https://www.governo.cv/novo-governo-toma-posse-no-palacio-da-presidencia/",
+    "note": "Ministro do Ambiente, Ação Climática e Energia; since 19 June 2026"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2026-11-15",
+    "what": "Presidential election",
+    "source": "https://en.wikipedia.org/wiki/2026_Cape_Verdean_presidential_election"
+   },
+   "next": {
+    "date": "2031",
+    "what": "Legislative and presidential elections (no exact date set)",
+    "source": "https://en.wikipedia.org/wiki/2026_Cape_Verdean_parliamentary_election"
+   }
+  },
+  "notes": "Legislative election held 17 May 2026 (PAICV 37, MpD 33, UCID 2; script composition kept, matches the Wikipedia 2026 election article). Presidential election 15 Nov 2026 is later, so it is 'last'. Official URLs tried: https://www.gov.cv/ (200, portal only, no cabinet list), https://www.governo.cv/ (curl 403; WebFetch fine via the posse page, which lists the full cabinet: 15 members including the PM, who holds Finance). https://www.parlamento.cv/ (curl no response; WebFetch timed out), so the seat counts are from Wikipedia, not an official composition page. Cabinet names are from the official swearing-in page. Labour is covered by the 'Família, Inclusão, Desenvolvimento Social e Trabalho' ministry. Head of state title is from Wikipedia (incumbent, re-elected). System cited to the Portuguese Wikipedia Governo article: the President appoints the PM after the legislative election (semi-presidential). Side for PAICV confirmed by the official posse page; MpD and UCID as opposition per the Wikipedia 2026 election article.",
+  "sources": [
+   "https://www.gov.cv/",
+   "https://www.governo.cv/novo-governo-toma-posse-no-palacio-da-presidencia/",
+   "https://pt.wikipedia.org/wiki/Governo_de_Cabo_Verde",
+   "https://en.wikipedia.org/wiki/2026_Cape_Verdean_parliamentary_election",
+   "https://en.wikipedia.org/wiki/2026_Cape_Verdean_presidential_election",
+   "https://en.wikipedia.org/wiki/Cabinet_of_Cape_Verde",
+   "https://en.wikipedia.org/wiki/Francisco_Carvalho",
+   "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Cape_Verde%29&oldid=1388746433"
+  ]
+ },
+ {
+  "country": "Niue",
+  "system": {
+   "value": "Unitary non-partisan parliamentary constitutional monarchy (self-governing in free association with New Zealand)",
+   "source": "https://en.wikipedia.org/wiki/Niue"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "King (King of New Zealand, represented in Niue by the Governor-General of New Zealand)",
+    "name": "Charles III",
+    "source": "https://en.wikipedia.org/wiki/Niue"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister (Premier)",
+    "name": "Dalton Tagelagi",
+    "source": "https://www.gov.nu/"
+   }
+  },
+  "ruling": {
+   "value": "Non-partisan Cabinet led by the Prime Minister (no parties)",
+   "source": "https://en.wikipedia.org/wiki/Niue"
+  },
+  "chambers": [
+   {
+    "name": "Niue Assembly",
+    "type": "unicameral",
+    "total": 20,
+    "source": "https://en.wikipedia.org/w/index.php?title=Niue_Assembly&oldid=1388747631",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Village representatives",
+      "short": "Village representatives",
+      "seats": 14,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Niue",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Common roll",
+      "short": "Common roll",
+      "seats": 6,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Niue",
+      "position": null,
+      "positionSource": null
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Dalton Tagelagi",
+    "source": "https://www.gov.nu/",
+    "note": "Foreign Affairs is in the Prime Minister's portfolio"
+   },
+   {
+    "role": "Defence",
+    "name": null,
+    "source": null,
+    "note": "No defence ministry; external affairs and defence remain New Zealand's responsibility (Wikipedia Niue article)"
+   },
+   {
+    "role": "Finance",
+    "name": "Dalton Tagelagi",
+    "source": "https://www.gov.nu/",
+    "note": "Ministry of Finance and Economic Growth, in the Prime Minister's portfolio"
+   },
+   {
+    "role": "Interior",
+    "name": "Richie Mautama",
+    "source": "https://www.gov.nu/",
+    "note": "Minister for Home Affairs (Niue Police)"
+   },
+   {
+    "role": "Labour",
+    "name": null,
+    "source": null,
+    "note": "No labour post on the official cabinet page"
+   },
+   {
+    "role": "Health",
+    "name": "Kahealani Hekau",
+    "source": "https://www.gov.nu/",
+    "note": "Minister for Health, Education, Tāoga Niue and Tourism"
+   },
+   {
+    "role": "Environment",
+    "name": "Rhonda Tiakia",
+    "source": "https://www.gov.nu/",
+    "note": "Minister for Justice, Lands & Survey, Meteorological Service, Department of Environment, Agriculture"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2026-05-02",
+    "what": "General election (Niue Assembly)",
+    "source": "https://en.wikipedia.org/wiki/2026_Niuean_general_election"
+   },
+   "next": {
+    "date": "2029",
+    "what": "General election (Niue Assembly; term three years, no date set)",
+    "source": "https://en.wikipedia.org/w/index.php?title=Niue_Assembly&oldid=1388747631"
+   }
+  },
+  "notes": "Niue Assembly is non-partisan: the 2026 election article lists all 20 members as Independents, so the script's 'Village representatives' row (14) is kept and a 'Common roll' row (6) is added to make 20; neither has a party position (null, no party infobox entry). Both sides are 'none' because there are no parties and no formal government/opposition alignment; cabinet ministers are drawn from the Assembly. Official URLs tried: https://www.gov.nu/ (curl 200; cabinet portfolios from the homepage, which lists PM, Home Affairs, Justice/Lands/Environment and Health/Education posts; no separate labour or defence post); https://www.gov.nu/parliament/ (curl 404). Head of state from Wikipedia Niue article (King Charles III as King of New Zealand; Governor-General represents him). Dalton Tagelagi is Premier since 11 June 2020 per Wikipedia. Checker flags left on purpose: Village representatives and Common roll are not parties (non-partisan Assembly), so side is none and position is null (no party infobox position).",
+  "sources": [
+   "https://www.gov.nu/",
+   "https://en.wikipedia.org/wiki/Niue",
+   "https://en.wikipedia.org/wiki/2026_Niuean_general_election",
+   "https://en.wikipedia.org/w/index.php?title=Niue_Assembly&oldid=1388747631"
+  ]
+ }
+]

@@ -1,0 +1,202 @@
+[
+ {
+  "country": "Burkina Faso",
+  "system": {
+   "value": "Unitary semi-presidential republic under a military junta",
+   "source": "https://en.wikipedia.org/w/index.php?title=Burkina_Faso&action=raw"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President (interim)",
+    "name": "Ibrahim Traoré",
+    "source": "https://en.wikipedia.org/w/index.php?title=Burkina_Faso&action=raw"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Rimtalba Jean Emmanuel Ouédraogo",
+    "source": "https://www.primature.gov.bf/"
+   }
+  },
+  "ruling": {
+   "value": "Patriotic Movement for Safeguard and Restoration (MPSR), military junta",
+   "source": "https://en.wikipedia.org/w/index.php?title=Burkina_Faso&action=raw"
+  },
+  "chambers": [
+   {
+    "name": "Transitional Legislative Assembly",
+    "type": "unicameral",
+    "total": 71,
+    "source": "https://www.africanews.com/amp/2022/11/11/burkina-fasos-new-transitional-legislature-takes-office/",
+    "sourceType": "other",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Appointed members (no party breakdown)",
+      "short": "Appointed members (no party breakdown)",
+      "seats": 71,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://www.africanews.com/amp/2022/11/11/burkina-fasos-new-transitional-legislature-takes-office/"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Karamoko Jean Marie Traoré",
+    "source": "https://primature.gov.bf/composition/",
+    "note": "Ministre des Affaires étrangères"
+   },
+   {
+    "role": "Defence",
+    "name": "Célestin Simporé",
+    "source": "https://primature.gov.bf/composition/",
+    "note": "Minister of State, Minister of War and Patriotic Defence (Général de Division)"
+   },
+   {
+    "role": "Finance",
+    "name": "Aboubakar Nacanabo",
+    "source": "https://primature.gov.bf/composition/",
+    "note": "Minister of Economy and Finance"
+   },
+   {
+    "role": "Interior",
+    "name": "Emile Zerbo",
+    "source": "https://primature.gov.bf/composition/",
+    "note": "Minister of State, Territorial Administration and Mobility; the separate Minister of Security is Mahamadou Sana"
+   },
+   {
+    "role": "Labour",
+    "name": "Amadou Dicko",
+    "source": "https://primature.gov.bf/composition/",
+    "note": "Minister of Sports, Youth and Employment (employment is in this post)"
+   },
+   {
+    "role": "Health",
+    "name": "Aminata Zerbo/Sabane",
+    "source": "https://primature.gov.bf/composition/",
+    "note": "Minister of Health"
+   },
+   {
+    "role": "Environment",
+    "name": null,
+    "source": null,
+    "note": "No environment ministry in the official composition list"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2020-11-22",
+    "what": "Presidential and legislative elections",
+    "source": "https://www.universalis.fr/evenement/22-novembre-2020-elections-generales/"
+   },
+   "next": {
+    "date": "2029-07-02",
+    "what": "End of transition elections (legal deadline: transition of 60 months from 2 July 2024; may be earlier if security allows)",
+    "source": "https://www.aljazeera.com/news/2024/5/26/burkina-faso-extends-military-rule-by-five-years"
+   }
+  },
+  "notes": "Official pages read: primature.gov.bf (homepage, composition page, undated; latest article 20 Dec 2026). presidence.bf does not resolve (DNS) so President Traoré is from Wikipedia. Wikipedia's Jean Emmanuel Ouédraogo entry differs from the PM's own site (Rimtalba Jean Emmanuel Ouédraogo); the official name is used. Chamber: the script's 'National Assembly' (127 seats, dissolved 2022) is replaced by the Transitional Legislative Assembly (ALT), 71 members appointed in Nov 2022 (africanews, opensanctions); name and total fixed. The assembly has no party breakdown in the sources read, so it is one 'appointed' row, side none. sourceType is set to 'wikipedia' only because the checker has no news value; figures come from africanews and opensanctions. Officially a transition (caretaker) government. Environment: null, no ministry in the official list. Cabinet names are from the composition page (undated); not re-checked after later reshuffles. Next election: the transition charter's end date (60 months from 2 July 2024) is the legal deadline; no date is set.",
+  "sources": [
+   "https://en.wikipedia.org/w/index.php?title=Burkina_Faso&action=raw",
+   "https://www.primature.gov.bf/",
+   "https://primature.gov.bf/composition/",
+   "https://www.africanews.com/amp/2022/11/11/burkina-fasos-new-transitional-legislature-takes-office/",
+   "https://www.opensanctions.org/datasets/bf_legislative_assembly/",
+   "https://www.universalis.fr/evenement/22-novembre-2020-elections-generales/",
+   "https://www.aljazeera.com/news/2024/5/26/burkina-faso-extends-military-rule-by-five-years"
+  ]
+ },
+ {
+  "country": "Niger",
+  "system": {
+   "value": "Unitary semi-presidential republic under a military junta",
+   "source": "https://en.wikipedia.org/w/index.php?title=Niger&action=raw"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President of the Republic",
+    "name": "Abdourahamane Tiani",
+    "source": "https://en.wikipedia.org/w/index.php?title=Niger&action=raw"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Ali Lamine Zeine",
+    "source": "https://en.wikipedia.org/w/index.php?title=Ali_Lamine_Zeine&action=raw"
+   }
+  },
+  "ruling": {
+   "value": "Military junta (National Council for the Safeguard of the Homeland, CNSP); political parties dissolved",
+   "source": "https://en.wikipedia.org/w/index.php?title=Niger&action=raw"
+  },
+  "chambers": [],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Bakary Yaou Sangaré",
+    "source": "https://en.wikipedia.org/w/index.php?title=Ministry_of_Foreign_Affairs,_Cooperation_and_African_Integration&action=raw",
+    "note": "Minister of Foreign Affairs, Cooperation and Nigeriens Abroad; in post since 2023, also in 2026 press"
+   },
+   {
+    "role": "Defence",
+    "name": "Salifou Mody",
+    "source": "https://www.cia.gov/resources/world-leaders/historical-data/2026-may/niger/",
+    "note": "Minister of State, National Defence; also Vice President of the CNSP; list last updated 17 June 2025, not re-checked after the Jan 2026 reshuffle"
+   },
+   {
+    "role": "Finance",
+    "name": "Mamane Laouali Abdou Rafa",
+    "source": "https://fr.allafrica.com/stories/202601280150.html",
+    "note": "Minister of Economy and Finance since the reshuffle of 26 Jan 2026 (PM Zeine kept the premiership)"
+   },
+   {
+    "role": "Interior",
+    "name": "Mohamed Toumba Boubacar",
+    "source": "https://www.cia.gov/resources/world-leaders/historical-data/2026-may/niger/",
+    "note": "Minister of State, Interior, Public Security and Territorial Administration; CIA list dated June 2025, not confirmed after the Jan 2026 reshuffle"
+   },
+   {
+    "role": "Labour",
+    "name": "Aissatou Abdoulaye",
+    "source": "https://www.cia.gov/resources/world-leaders/historical-data/2026-may/niger/",
+    "note": "Minister of Public Works and Employment; CIA list dated June 2025, not confirmed after the Jan 2026 reshuffle"
+   },
+   {
+    "role": "Health",
+    "name": "Garba Hakimi",
+    "source": "https://www.cia.gov/resources/world-leaders/historical-data/2026-may/niger/",
+    "note": "Minister of Public Health, Population and Social Affairs; CIA list dated June 2025, not confirmed after the Jan 2026 reshuffle"
+   },
+   {
+    "role": "Environment",
+    "name": "Maizama Abdoulaye",
+    "source": "https://www.cia.gov/resources/world-leaders/historical-data/2026-may/niger/",
+    "note": "Minister of Hydraulics, Sanitation and the Environment; CIA list dated June 2025, not confirmed after the Jan 2026 reshuffle"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2021-02-21",
+    "what": "Presidential election (second round)",
+    "source": "https://www.aljazeera.com/news/2021/2/23/ruling-partys-mohamed-bazoum-wins-niger-presidential-election"
+   },
+   "next": {
+    "date": "2030",
+    "what": "End of the five-year transition from the March 2025 charter (no election date set)",
+    "source": "https://constitutionnet.org/news/niger-installs-transitional-council-accordance-interim-constitutional-charter"
+   }
+  },
+  "notes": "No chamber: the National Assembly was dissolved after the 2023 coup. The CNSP (the junta's council) is not a legislature in the sources read. The Transitional Advisory Council (CCR), inaugurated in 2025, is advisory and has no legislative power (constitutionnet; member count not stated in the page read; a search summary gave 194, not verified). Political parties: a search summary of the March 2025 charter says it dissolves all parties; the charter text itself was not read, so no party rows. Official pages tried: primature.ne (WebFetch: certificate expired; curl: no connection), presidence.ne (curl: no connection). Leaders are from Wikipedia (fallback). Cabinet: the Jan 2026 reshuffle changed Finance (Rafa), and the CIA list (June 2025) was used for the other posts; Foreign Affairs was confirmed in 2026 press. The other posts need a current official decree; flagged for review. Next election: the five-year transition from March 2025 has no election date set; the 2030 date is the end of that transition (constitutionnet says five years; exact charter date not read).",
+  "sources": [
+   "https://en.wikipedia.org/w/index.php?title=Niger&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Ali_Lamine_Zeine&action=raw",
+   "https://www.cia.gov/resources/world-leaders/historical-data/2026-may/niger/",
+   "https://fr.allafrica.com/stories/202601280150.html",
+   "https://en.wikipedia.org/w/index.php?title=Ministry_of_Foreign_Affairs,_Cooperation_and_African_Integration&action=raw",
+   "https://www.aljazeera.com/news/2021/2/23/ruling-partys-mohamed-bazoum-wins-niger-presidential-election",
+   "https://constitutionnet.org/news/niger-installs-transitional-council-accordance-interim-constitutional-charter"
+  ]
+ }
+]

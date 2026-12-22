@@ -1,0 +1,129 @@
+{
+ "job": "P075",
+ "countries": [
+  {
+   "country": "Gabon",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Gabon&oldid=1392511168",
+    "chambers": [
+     {
+      "name": "Senate of Gabon",
+      "article": "Senate of Gabon",
+      "type": "upper",
+      "total": null,
+      "source": "https://en.wikipedia.org/w/index.php?title=Senate_of_Gabon&oldid=1333918809",
+      "sourceType": "wikipedia",
+      "parties": [],
+      "flags": [
+       "no political groups in the infobox"
+      ]
+     },
+     {
+      "name": "National Assembly of Gabon",
+      "article": "National Assembly of Gabon",
+      "type": "lower",
+      "total": 145,
+      "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_of_Gabon&oldid=1388747357",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Democratic Union of Builders",
+        "short": "UDB",
+        "seats": 101,
+        "article": "Democratic Union of Builders",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (101)",
+        "position": "big-tent",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Union_of_Builders&oldid=1389039363"
+       },
+       {
+        "name": "Gabonese Democratic Party",
+        "short": "PDG",
+        "seats": 21,
+        "article": "Gabonese Democratic Party",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (41)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Gabonese_Democratic_Party&oldid=1388968953"
+       },
+       {
+        "name": "National Union",
+        "short": "UN",
+        "seats": 2,
+        "article": "National Union (Gabon)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (41)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Social Democratic Party",
+        "short": "PSD",
+        "seats": 1,
+        "article": "Social Democratic Party (Gabon)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (41)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Social_Democratic_Party_%28Gabon%29&oldid=1388986234"
+       },
+       {
+        "name": "Others",
+        "short": "Others",
+        "seats": 9,
+        "article": null,
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (41)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Independents",
+        "short": "Independents",
+        "seats": 8,
+        "article": "Independent politician",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (41)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Vacant",
+        "short": "Vacant",
+        "seats": 3,
+        "article": null,
+        "wikiBloc": "none",
+        "wikiHeading": "Vacant (3)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  },
+  {
+   "country": "St-Barthélemy",
+   "territory": true,
+   "sovereign": "France",
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Saint_Barth%C3%A9lemy&oldid=1391031712",
+    "chambers": [
+     {
+      "name": "Territorial Council of Saint Barthélemy",
+      "article": "Territorial Council of Saint Barthélemy",
+      "type": "unicameral",
+      "total": 19,
+      "source": "https://en.wikipedia.org/w/index.php?title=Territorial_Council_of_Saint_Barth%C3%A9lemy&oldid=1388759622",
+      "sourceType": "wikipedia",
+      "parties": [],
+      "flags": [
+       "groups add to 0, infobox seats 19"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

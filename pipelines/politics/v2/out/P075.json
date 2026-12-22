@@ -1,0 +1,336 @@
+[
+  {
+    "country": "Gabon",
+    "system": {
+      "value": "Unitary presidential republic",
+      "source": "https://en.wikipedia.org/wiki/Gabon"
+    },
+    "leaders": {
+      "headOfState": {
+        "title": "President",
+        "name": "Brice Clotaire Oligui Nguema",
+        "source": "https://www.presidence.ga/le-president-de-la-republique"
+      },
+      "headOfGovernment": {
+        "title": "President of the Republic, also Head of Government (no separate prime minister)",
+        "name": "Brice Clotaire Oligui Nguema",
+        "source": "https://www.gouvernement.ga/le-gouvernement"
+      }
+    },
+    "ruling": {
+      "value": "Democratic Union of Builders (UDB)",
+      "source": "https://en.wikipedia.org/wiki/National_Assembly_of_Gabon"
+    },
+    "chambers": [
+      {
+        "name": "Senate of Gabon",
+        "type": "upper",
+        "total": 70,
+        "source": "https://senat.ga/",
+        "sourceType": "official",
+        "asOf": "2026-12-21",
+        "parties": [
+          {
+            "name": "Democratic Union of Builders",
+            "short": "UDB",
+            "seats": 56,
+            "side": "gov",
+            "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_of_Gabon",
+            "position": "big-tent",
+            "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Union_of_Builders&oldid=1389039363"
+          },
+          {
+            "name": "Gabonese Democratic Party",
+            "short": "PDG",
+            "seats": 5,
+            "side": "opp",
+            "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_of_Gabon",
+            "position": "centre-right",
+            "positionSource": "https://en.wikipedia.org/w/index.php?title=Gabonese_Democratic_Party&oldid=1388968953"
+          },
+          {
+            "name": "National Union",
+            "short": "UN",
+            "seats": 3,
+            "side": "opp",
+            "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_of_Gabon",
+            "position": null,
+            "positionSource": null
+          },
+          {
+            "name": "Other or not stated by the official page",
+            "short": "Other",
+            "seats": 6,
+            "side": "none",
+            "sideSource": null,
+            "position": null,
+            "positionSource": null
+          }
+        ]
+      },
+      {
+        "name": "National Assembly of Gabon",
+        "type": "lower",
+        "total": 145,
+        "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_of_Gabon&oldid=1388747357",
+        "sourceType": "wikipedia",
+        "asOf": "2026-12-21",
+        "parties": [
+          {
+            "name": "Democratic Union of Builders",
+            "short": "UDB",
+            "seats": 101,
+            "side": "gov",
+            "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_of_Gabon",
+            "position": "big-tent",
+            "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Union_of_Builders&oldid=1389039363"
+          },
+          {
+            "name": "Gabonese Democratic Party",
+            "short": "PDG",
+            "seats": 21,
+            "side": "opp",
+            "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_of_Gabon",
+            "position": "centre-right",
+            "positionSource": "https://en.wikipedia.org/w/index.php?title=Gabonese_Democratic_Party&oldid=1388968953"
+          },
+          {
+            "name": "National Union",
+            "short": "UN",
+            "seats": 2,
+            "side": "opp",
+            "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_of_Gabon",
+            "position": null,
+            "positionSource": null
+          },
+          {
+            "name": "Social Democratic Party",
+            "short": "PSD",
+            "seats": 1,
+            "side": "opp",
+            "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_of_Gabon",
+            "position": "centre-left",
+            "positionSource": "https://en.wikipedia.org/w/index.php?title=Social_Democratic_Party_%28Gabon%29&oldid=1388986234"
+          },
+          {
+            "name": "Others",
+            "short": "Others",
+            "seats": 9,
+            "side": "none",
+            "sideSource": null,
+            "position": null,
+            "positionSource": null
+          },
+          {
+            "name": "Independents",
+            "short": "Independents",
+            "seats": 8,
+            "side": "none",
+            "sideSource": null,
+            "position": null,
+            "positionSource": null
+          },
+          {
+            "name": "Vacant",
+            "short": "Vacant",
+            "seats": 3,
+            "side": "none",
+            "sideSource": null,
+            "position": null,
+            "positionSource": null
+          }
+        ]
+      }
+    ],
+    "cabinet": [
+      {
+        "role": "Foreign affairs",
+        "name": "Marie-Edith Tassyla-Ye-Doumbeneny",
+        "source": "https://www.gouvernement.ga/le-gouvernement",
+        "note": "Minister of Foreign Affairs and Cooperation, in charge of Integration and Gabonese Abroad"
+      },
+      {
+        "role": "Defence",
+        "name": "Brigitte Onkanowa",
+        "source": "https://www.gouvernement.ga/le-gouvernement",
+        "note": "Minister of State, Minister of National Defence"
+      },
+      {
+        "role": "Finance",
+        "name": "Thierry Minko",
+        "source": "https://www.gouvernement.ga/le-gouvernement",
+        "note": "Minister of Economy, Finance, Debt and Participations, in charge of the fight against high cost of living"
+      },
+      {
+        "role": "Interior",
+        "name": "Edgard Moukoumbi",
+        "source": "https://www.interieur.gouv.ga/",
+        "note": "Minister of Interior, Security and Decentralisation (also on the government page)"
+      },
+      {
+        "role": "Labour",
+        "name": "Adrien Nguema Mba",
+        "source": "https://www.gouvernement.ga/le-gouvernement",
+        "note": "Minister of Labour, Full Employment and Social Dialogue"
+      },
+      {
+        "role": "Health",
+        "name": "Elsa Ayo épse Bivigou",
+        "source": "https://www.gouvernement.ga/le-gouvernement",
+        "note": "Minister of Health"
+      },
+      {
+        "role": "Environment",
+        "name": "Stephen Olouna Mouba",
+        "source": "https://www.gouvernement.ga/le-gouvernement",
+        "note": "Minister of Environment and Climate"
+      }
+    ],
+    "elections": {
+      "last": {
+        "date": "2025-09-27",
+        "what": "Legislative election (first round; runoffs and re-runs to 2 November 2025)",
+        "source": "https://en.wikipedia.org/wiki/2025_Gabonese_parliamentary_election"
+      },
+      "next": {
+        "date": "2030",
+        "what": "Legislative election (five-year term from 2025; no date set)",
+        "source": "https://en.wikipedia.org/wiki/National_Assembly_of_Gabon"
+      }
+    },
+    "notes": "Head of state and government are one post: Oligui Nguema is President, Chief of State and Chief of Government (gouvernement.ga, page dated 11 Oct 2026, the third government of the Fifth Republic). Vice-President of the Government: Hermann Immongault (same page). Official pages read: presidence.ga (president page), gouvernement.ga/le-gouvernement (full cabinet list), interieur.gouv.ga (Interior minister, read with curl), senat.ga (home page, read with curl and WebFetch), assemblee-nationale.ga (deputies and groups pages, read with curl). National Assembly: the script's seats and parties kept (Wikipedia). The official groups page (assemblee-nationale.ga/groupes-parlementaires) lists only three groups (PDG 99, Les Democrates 9, SDG 7, adding to 115 not 145) and is not a usable composition, so not used. Senate: the official senat.ga text says 70 senators, of whom 56 UDB, 5 PDG and 3 UN, then cuts off ('et ..'); the other 6 are kept as one row 'Other or not stated by the official page', side none. Wikipedia's Senate article (67 members, 'currently stands dissolved') is out of date against the official site, so it is not used for seats. Senate asOf is the date this was read (the page shows no date). Side: UDB gov (ruling party, per the Wikipedia infobox 'Government (101)'); the official cabinet page does not name party affiliations of ministers. PDG and UN, PSD opp (Wikipedia infobox 'Opposition'). Others, Independents and Vacant: none. UN position null (the Wikipedia infobox has none). Others and Independents have no position (groups, not parties). Chamber composition is Wikipedia, not a certified official count; the next legislative election is 2030 by the five-year term (no date set). The script's position of UDB big-tent is from Wikipedia. Official electoral commission (CENAP, cenap.ga) did not load (no response), so the election dates come from Wikipedia.",
+    "sources": [
+      "https://www.gouvernement.ga/le-gouvernement",
+      "https://www.presidence.ga/le-president-de-la-republique",
+      "https://www.interieur.gouv.ga/",
+      "https://www.assemblee-nationale.ga/groupes-parlementaires",
+      "https://senat.ga/",
+      "https://en.wikipedia.org/wiki/Gabon",
+      "https://en.wikipedia.org/wiki/National_Assembly_of_Gabon",
+      "https://en.wikipedia.org/wiki/2025_Gabonese_parliamentary_election",
+      "https://en.wikipedia.org/w/index.php?title=National_Assembly_of_Gabon&oldid=1388747357",
+      "https://en.wikipedia.org/w/index.php?title=Democratic_Union_of_Builders&oldid=1389039363",
+      "https://en.wikipedia.org/w/index.php?title=Gabonese_Democratic_Party&oldid=1388968953",
+      "https://en.wikipedia.org/w/index.php?title=Social_Democratic_Party_%28Gabon%29&oldid=1388986234"
+    ]
+  },
+  {
+    "country": "St-Barthélemy",
+    "system": {
+      "value": "Overseas collectivity of France with an elected unicameral Territorial Council",
+      "source": "https://en.wikipedia.org/wiki/Territorial_Council_of_Saint_Barth%C3%A9lemy"
+    },
+    "leaders": {
+      "headOfState": {
+        "title": "President of France (head of state of the sovereign)",
+        "name": "Emmanuel Macron",
+        "source": "https://www.elysee.fr/emmanuel-macron"
+      },
+      "headOfGovernment": {
+        "title": "President of the Territorial Council",
+        "name": "Xavier Lédée",
+        "source": "https://outremers360.com/bassin-atlantique-appli/saint-barthelemy-xavier-ledee-officialise-sa-candidature-a-sa-reelection-pour-les-territoriales-de-mars-2027"
+      }
+    },
+    "ruling": {
+      "value": "Unis pour Saint-Barthélemy (Union-équilibre list), led by Xavier Lédée",
+      "source": "https://outremers360.com/bassin-atlantique-appli/saint-barthelemy-xavier-ledee-officialise-sa-candidature-a-sa-reelection-pour-les-territoriales-de-mars-2027"
+    },
+    "chambers": [
+      {
+        "name": "Territorial Council of Saint Barthélemy",
+        "type": "unicameral",
+        "total": 19,
+        "source": "https://en.wikipedia.org/w/index.php?title=Territorial_Council_of_Saint_Barth%C3%A9lemy&oldid=1388759622",
+        "sourceType": "wikipedia",
+        "asOf": "2026-12-21",
+        "parties": [
+          {
+            "name": "Union-équilibre",
+            "short": "Union-équilibre",
+            "seats": 13,
+            "side": "gov",
+            "sideSource": "https://outremers360.com/bassin-atlantique-appli/saint-barthelemy-xavier-ledee-officialise-sa-candidature-a-sa-reelection-pour-les-territoriales-de-mars-2027",
+            "position": null,
+            "positionSource": null
+          },
+          {
+            "name": "Saint Barth First!",
+            "short": "SBF",
+            "seats": 6,
+            "side": "opp",
+            "sideSource": "https://en.wikipedia.org/wiki/Territorial_Council_of_Saint_Barth%C3%A9lemy",
+            "position": "centre-right",
+            "positionSource": "https://en.wikipedia.org/wiki/Saint_Barth_First%21"
+          }
+        ]
+      }
+    ],
+    "cabinet": [
+      {
+        "role": "Foreign affairs",
+        "name": null,
+        "source": null,
+        "note": "State competence of France (Ministry for Foreign Affairs), not a post of the territory; not researched"
+      },
+      {
+        "role": "Defence",
+        "name": null,
+        "source": null,
+        "note": "State competence of France (Ministry of the Armed Forces); not a post of the territory; not researched"
+      },
+      {
+        "role": "Finance",
+        "name": null,
+        "source": null,
+        "note": "No sourced territorial post found; Executive Council members not confirmed"
+      },
+      {
+        "role": "Interior",
+        "name": null,
+        "source": null,
+        "note": "French state (prefecture) post, not a territorial post; prefect not researched"
+      },
+      {
+        "role": "Labour",
+        "name": null,
+        "source": null,
+        "note": "No sourced territorial post found; Executive Council members not confirmed"
+      },
+      {
+        "role": "Health",
+        "name": null,
+        "source": null,
+        "note": "No sourced territorial post found; Executive Council members not confirmed"
+      },
+      {
+        "role": "Environment",
+        "name": null,
+        "source": null,
+        "note": "No sourced territorial post found; Executive Council members not confirmed"
+      }
+    ],
+    "elections": {
+      "last": {
+        "date": "2022-03-20",
+        "what": "Territorial Council election",
+        "source": "https://en.wikipedia.org/wiki/2022_Saint_Barth%C3%A9lemy_Territorial_Council_election"
+      },
+      "next": {
+        "date": "2027-03-14",
+        "what": "Territorial Council election",
+        "source": "https://outremers360.com/bassin-atlantique-appli/saint-barthelemy-xavier-ledee-officialise-sa-candidature-a-sa-reelection-pour-les-territoriales-de-mars-2027"
+      }
+    },
+    "notes": "Territory of France: head of state is the French president (elysee.fr, read with curl; Macron shown as President). Head of government is the President of the Territorial Council, Xavier Lédée (in office since 2022, per Outremers 360 of 17 Oct 2026, a news site, not official). Official pages tried: collectivite-saint-barthelemy.fr and saint-barthelemy.com (no response to curl), comstbarth.fr (a JavaScript app: curl and WebFetch returned no text), saint-barth-saint-martin.gouv.fr (prefecture, read with curl, no council data). The Territorial Council is the only chamber of the territory; the national Senate and the shared National Assembly seat belong to France and are not listed. Script's chamber kept (19 seats; Wikipedia 2022 results: Union-équilibre 13, Saint Barth First! 6). Union-équilibre is the 2022 joint list (Saint-Barth Action-Équilibre and Unis pour Saint-Barthélemy). Its position is null (no position in the Wikipedia infobox, which gives only the list name). Side gov: Lédée's list holds the council presidency; the executive members are not confirmed from a source read. Side opp for Saint Barth First! from the Wikipedia council article (2022 result: Magras's grouping lost the presidency). Cabinet: no territorial minister posts were found in a source read; defence, foreign affairs and interior are French state posts; Finance, Labour, Health and Environment are not confirmed (the Executive Council composition is not on any page read). Last election: 2022 (20 March per Wikipedia). Next election: 14 March 2027 (Outremers 360 citing the candidacy announcement; the official date).",
+    "sources": [
+      "https://www.elysee.fr/emmanuel-macron",
+      "https://outremers360.com/bassin-atlantique-appli/saint-barthelemy-xavier-ledee-officialise-sa-candidature-a-sa-reelection-pour-les-territoriales-de-mars-2027",
+      "https://en.wikipedia.org/wiki/Territorial_Council_of_Saint_Barth%C3%A9lemy",
+      "https://en.wikipedia.org/w/index.php?title=Territorial_Council_of_Saint_Barth%C3%A9lemy&oldid=1388759622",
+      "https://en.wikipedia.org/wiki/2022_Saint_Barth%C3%A9lemy_Territorial_Council_election",
+      "https://en.wikipedia.org/wiki/Saint_Barth_First%21",
+      "https://www.saint-barth-saint-martin.gouv.fr"
+    ]
+  }
+]

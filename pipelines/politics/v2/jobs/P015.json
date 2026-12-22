@@ -1,0 +1,87 @@
+{
+ "job": "P015",
+ "countries": [
+  {
+   "country": "Aruba",
+   "territory": true,
+   "sovereign": "Netherlands",
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Aruba&oldid=1392689863",
+    "chambers": [
+     {
+      "name": "Parliament of Aruba",
+      "article": "Parliament of Aruba",
+      "type": "unicameral",
+      "total": 21,
+      "source": "https://en.wikipedia.org/w/index.php?title=Parliament_of_Aruba&oldid=1388747151",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Aruban People's Party",
+        "short": "AVP",
+        "seats": 9,
+        "article": "Aruban People's Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (12)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Aruban_People%27s_Party&oldid=1388978950"
+       },
+       {
+        "name": "FUTURO",
+        "short": "FUTURO",
+        "seats": 3,
+        "article": "FUTURO",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (12)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "People's Electoral Movement",
+        "short": "MEP",
+        "seats": 8,
+        "article": "People's Electoral Movement (Aruba)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (9)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_Electoral_Movement_%28Aruba%29&oldid=1388978959"
+       },
+       {
+        "name": "Aruban Patriotic Party",
+        "short": "PPA",
+        "seats": 1,
+        "article": "Aruban Patriotic Party",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (9)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Aruban_Patriotic_Party&oldid=1389565816"
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  },
+  {
+   "country": "Marshall Islands",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Marshall_Islands&oldid=1392505580",
+    "chambers": [
+     {
+      "name": "Nitijela",
+      "article": "Nitijela",
+      "type": "unicameral",
+      "total": 33,
+      "source": "https://en.wikipedia.org/w/index.php?title=Nitijela&oldid=1388747383",
+      "sourceType": "wikipedia",
+      "parties": [],
+      "flags": [
+       "groups add to 0, infobox seats 33"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

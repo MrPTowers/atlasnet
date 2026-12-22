@@ -1,0 +1,177 @@
+{
+ "job": "P046",
+ "countries": [
+  {
+   "country": "Comoros",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Comoros&oldid=1392323756",
+    "chambers": [
+     {
+      "name": "Assembly of the Union of the Comoros",
+      "article": "Assembly of the Union of the Comoros",
+      "type": "unicameral",
+      "total": 33,
+      "source": "https://en.wikipedia.org/w/index.php?title=Assembly_of_the_Union_of_the_Comoros&oldid=1388746500",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Convention for the Renewal of the Comoros",
+        "short": "CRC",
+        "seats": 31,
+        "article": "Convention for the Renewal of the Comoros",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (31)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Convention_for_the_Renewal_of_the_Comoros&oldid=1390131252"
+       },
+       {
+        "name": "PARI",
+        "short": "PARI",
+        "seats": 1,
+        "article": null,
+        "wikiBloc": "none",
+        "wikiHeading": "Others (2)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 1,
+        "article": "Independent politician",
+        "wikiBloc": "none",
+        "wikiHeading": "Others (2)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  },
+  {
+   "country": "Panama",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Panama&oldid=1392428195",
+    "chambers": [
+     {
+      "name": "National Assembly",
+      "article": "National Assembly (Panama)",
+      "type": "unicameral",
+      "total": 71,
+      "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Panama%29&oldid=1388743622",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Realizing Goals",
+        "short": "Realizing Goals",
+        "seats": 15,
+        "article": "Realizing Goals",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (17)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Realizing_Goals&oldid=1389031964"
+       },
+       {
+        "name": "Alliance Party",
+        "short": "Alliance Party",
+        "seats": 2,
+        "article": "Alliance Party (Panama)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (17)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Alliance_Party_%28Panama%29&oldid=1389265704"
+       },
+       {
+        "name": "Democratic Revolutionary Party",
+        "short": "PRD",
+        "seats": 12,
+        "article": "Democratic Revolutionary Party",
+        "wikiBloc": "support",
+        "wikiHeading": "Support (25)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Revolutionary_Party&oldid=1388972661"
+       },
+       {
+        "name": "Democratic Change",
+        "short": "Democratic Change",
+        "seats": 8,
+        "article": "Democratic Change (Panama)",
+        "wikiBloc": "support",
+        "wikiHeading": "Support (25)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Change_%28Panama%29&oldid=1388985192"
+       },
+       {
+        "name": "Nationalist Republican Liberal Movement",
+        "short": "MOLIRENA",
+        "seats": 1,
+        "article": "Nationalist Republican Liberal Movement",
+        "wikiBloc": "support",
+        "wikiHeading": "Support (25)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Nationalist_Republican_Liberal_Movement&oldid=1388976344"
+       },
+       {
+        "name": "People's Party",
+        "short": "People's Party",
+        "seats": 1,
+        "article": "People's Party (Panama)",
+        "wikiBloc": "support",
+        "wikiHeading": "Support (25)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_Party_%28Panama%29&oldid=1388976486"
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 3,
+        "article": "Independent politician",
+        "wikiBloc": "support",
+        "wikiHeading": "Support (25)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Coalición Vamos",
+        "short": "Vamos Coalition",
+        "seats": 16,
+        "article": "Coalición Vamos",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (29)",
+        "position": "big-tent",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Coalici%C3%B3n_Vamos&oldid=1389038010"
+       },
+       {
+        "name": "Panameñista Party",
+        "short": "Panameñista Party",
+        "seats": 8,
+        "article": "Panameñista Party",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (29)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Paname%C3%B1ista_Party&oldid=1390120076"
+       },
+       {
+        "name": "Seguimos Group (4):",
+        "short": "Seguimos Group (4):",
+        "seats": 4,
+        "article": null,
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (29)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": [
+       "groups add to 70, infobox seats 71"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

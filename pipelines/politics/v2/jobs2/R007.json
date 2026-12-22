@@ -1,0 +1,392 @@
+{
+ "job": "R007",
+ "countries": [
+  {
+   "country": "Côte d'Ivoire",
+   "current": {
+    "country": "Côte d'Ivoire",
+    "system": {
+     "value": "Unitary presidential republic",
+     "source": "https://en.wikipedia.org/wiki/Politics_of_Ivory_Coast"
+    },
+    "leaders": {
+     "headOfState": {
+      "title": "President",
+      "name": "Alassane Ouattara",
+      "source": "https://www.presidence.ci/"
+     },
+     "headOfGovernment": {
+      "title": "Prime Minister",
+      "name": "Robert Beugré Mambé",
+      "source": "https://www.presidence.ci/communiques-presidence/communique-de-la-presidence-de-la-republique-8/"
+     }
+    },
+    "ruling": {
+     "value": "Rally of Houphouëtists for Democracy and Peace (RHDP)",
+     "source": "https://en.wikipedia.org/wiki/Cabinet_of_Ivory_Coast"
+    },
+    "chambers": [
+     {
+      "name": "National Assembly",
+      "type": "lower",
+      "total": 255,
+      "source": "https://en.wikipedia.org/wiki/National_Assembly_(Ivory_Coast)",
+      "sourceType": "wikipedia",
+      "asOf": "2026-12-21",
+      "parties": [
+       {
+        "name": "Rally of Houphouëtists for Democracy and Peace",
+        "short": "RHDP",
+        "seats": 196,
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Rally_of_Houphouëtists_for_Democracy_and_Peace&oldid=1389021718",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Ivory_Coast)"
+       },
+       {
+        "name": "Democratic Party of Ivory Coast – African Democratic Rally",
+        "short": "PDCI-RDA",
+        "seats": 32,
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Party_of_Ivory_Coast_%E2%80%93_African_Democratic_Rally&oldid=1391449706",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Ivory_Coast)"
+       },
+       {
+        "name": "Ivorian Popular Front",
+        "short": "FPI",
+        "seats": 1,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Ivorian_Popular_Front&oldid=1388977013",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Ivory_Coast)"
+       },
+       {
+        "name": "Union for the Republic",
+        "short": "Union for the Republic",
+        "seats": 1,
+        "position": null,
+        "positionSource": null,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Ivory_Coast)"
+       },
+       {
+        "name": "Le Buffle",
+        "short": "Le Buffle",
+        "seats": 1,
+        "position": null,
+        "positionSource": null,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Ivory_Coast)"
+       },
+       {
+        "name": "Independents",
+        "short": "Independents",
+        "seats": 24,
+        "position": null,
+        "positionSource": null,
+        "side": "none",
+        "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Ivory_Coast)"
+       }
+      ]
+     },
+     {
+      "name": "Senate",
+      "type": "upper",
+      "total": 99,
+      "source": "https://en.wikipedia.org/wiki/Senate_of_Ivory_Coast",
+      "sourceType": "wikipedia",
+      "asOf": "2026-12-21",
+      "parties": [
+       {
+        "name": "Rally of Houphouëtists for Democracy and Peace",
+        "short": "RHDP",
+        "seats": 58,
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Rally_of_Houphouëtists_for_Democracy_and_Peace&oldid=1389021718",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Senate_of_Ivory_Coast"
+       },
+       {
+        "name": "Democratic Party of Ivory Coast – African Democratic Rally",
+        "short": "PDCI-RDA",
+        "seats": 6,
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Party_of_Ivory_Coast_%E2%80%93_African_Democratic_Rally&oldid=1391449706",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/Senate_of_Ivory_Coast"
+       },
+       {
+        "name": "Independents",
+        "short": "Independents",
+        "seats": 2,
+        "position": null,
+        "positionSource": null,
+        "side": "none",
+        "sideSource": "https://en.wikipedia.org/wiki/Senate_of_Ivory_Coast"
+       },
+       {
+        "name": "Independent politician (appointed)",
+        "short": "Appointed",
+        "seats": 31,
+        "position": null,
+        "positionSource": null,
+        "side": "none",
+        "sideSource": "https://en.wikipedia.org/wiki/Senate_of_Ivory_Coast"
+       },
+       {
+        "name": "Other or vacant (not split in source)",
+        "short": "Other",
+        "seats": 2,
+        "position": null,
+        "positionSource": null,
+        "side": "none",
+        "sideSource": "https://en.wikipedia.org/wiki/Senate_of_Ivory_Coast"
+       }
+      ]
+     }
+    ],
+    "cabinet": [
+     {
+      "role": "Foreign affairs",
+      "name": "Nialé Kaba",
+      "source": "https://www.presidence.ci/communiques-presidence/communique-de-la-presidence-de-la-republique-8/",
+      "note": "Minister of State, Minister of Foreign Affairs and International Cooperation"
+     },
+     {
+      "role": "Defence",
+      "name": "Téné Birahima Ouattara",
+      "source": "https://www.presidence.ci/communiques-presidence/communique-de-la-presidence-de-la-republique-8/",
+      "note": "Vice Prime Minister, Minister of Defence"
+     },
+     {
+      "role": "Finance",
+      "name": "Adama Coulibaly",
+      "source": "https://www.presidence.ci/communiques-presidence/communique-de-la-presidence-de-la-republique-8/",
+      "note": "Minister of Economy, Finance and Budget"
+     },
+     {
+      "role": "Interior",
+      "name": "Vagondo Diomandé",
+      "source": "https://www.presidence.ci/communiques-presidence/communique-de-la-presidence-de-la-republique-8/",
+      "note": "Gen.; Minister of the Interior and Security"
+     },
+     {
+      "role": "Labour",
+      "name": "Adama Kamara",
+      "source": "https://www.presidence.ci/communiques-presidence/communique-de-la-presidence-de-la-republique-8/",
+      "note": "Minister of Employment, Social Protection and Vocational Training"
+     },
+     {
+      "role": "Health",
+      "name": "Pierre N'Gou Dimba",
+      "source": "https://www.presidence.ci/communiques-presidence/communique-de-la-presidence-de-la-republique-8/",
+      "note": "Minister of Health, Public Hygiene and Universal Health Coverage"
+     },
+     {
+      "role": "Environment",
+      "name": "Abou Bamba",
+      "source": "https://www.presidence.ci/communiques-presidence/communique-de-la-presidence-de-la-republique-8/",
+      "note": "Minister of Environment and Ecological Transition"
+     }
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-12-27",
+      "what": "Legislative election (National Assembly)",
+      "source": "https://en.wikipedia.org/wiki/National_Assembly_(Ivory_Coast)"
+     },
+     "next": {
+      "date": "2030",
+      "what": "Presidential election (five-year term, no date set; legal deadline 2030)",
+      "source": "https://en.wikipedia.org/wiki/2025_Ivorian_presidential_election"
+     }
+    },
+    "notes": "Leaders: presidence.ci homepage (Président section) and decree communique no. 2026-08 of 23 Jan 2026 (presidence.ci) name Mambé as PM and the cabinet; the page is the official communique. Cabinet names read from that communique (Labour and Environment titles too). Ruling party from the Cabinet article (Wikipedia). gouv.ci and assnat.ci returned 403 to WebFetch and curl (the assnat.ci homepage loaded with curl but shows no composition); senat.ci homepage loads (Présidente Kandia Kamissoko Camara) but no seat breakdown. National Assembly: 2025 results per Wikipedia (provisional CEI proclamation 29 Dec 2025, RHDP 196 / PDCI 32 / FPI 1 / UPR 1 / Le Buffle 1 / Independents 24, sums to 255). CEI re-runs: constituencies 021 Toumodi and 204 Dualla-Massala voted 21 Feb 2026; CEI final results (communique of 13 Mar 2026, cei.ci) name the winners ALLIALI Hervé Dominique and DOSSO Aboubacar Sidiky but the communique gives no party, so the party counts are NOT re-checked for those two seats (open gap). Union for the Republic and Le Buffle have no Wikipedia article or position, so position is null. Senate: infobox gives RHDP 58, PDCI-RDA 6, Independents 2, Appointed 31 = 97 of 99; the two unallocated seats are shown as 'Other or vacant' (source does not split them). Senate elected 2023 (indirect); no newer composition found. Elections: the 2025 presidential election (25 Oct 2025) is earlier than the legislative (27 Dec 2025), so the legislative is 'last'. Next: the constitution's five-year term gives a 2030 presidential election (no date set, per Wikipedia 2025 presidential article).",
+    "sources": [
+     "https://www.presidence.ci/communiques-presidence/communique-de-la-presidence-de-la-republique-8/",
+     "https://www.presidence.ci/",
+     "https://en.wikipedia.org/wiki/Politics_of_Ivory_Coast",
+     "https://en.wikipedia.org/wiki/Cabinet_of_Ivory_Coast",
+     "https://en.wikipedia.org/wiki/National_Assembly_(Ivory_Coast)",
+     "https://en.wikipedia.org/wiki/Senate_of_Ivory_Coast",
+     "https://en.wikipedia.org/wiki/2025_Ivorian_presidential_election",
+     "https://cei.ci/",
+     "https://www.presidence.ci/gouvernement/composition/",
+     "https://www.senat.ci/",
+     "https://www.assnat.ci/"
+    ]
+   },
+   "issues": [
+    "Côte d'Ivoire (P055): two re-run seats' parties not checked; Senate 2 'Other or vacant'."
+   ]
+  },
+  {
+   "country": "Dominica",
+   "current": {
+    "country": "Dominica",
+    "system": {
+     "value": "Unitary parliamentary republic (Westminster-style, with an elected President as head of state)",
+     "source": "https://dominica.gov.dm/about-dominica/head-of-state"
+    },
+    "leaders": {
+     "headOfState": {
+      "title": "President",
+      "name": "Sylvanie Burton",
+      "source": "https://dominica.gov.dm/about-dominica/head-of-state"
+     },
+     "headOfGovernment": {
+      "title": "Prime Minister",
+      "name": "Roosevelt Skerrit",
+      "source": "https://dominica.gov.dm/about-dominica/head-of-government"
+     }
+    },
+    "ruling": {
+     "value": "Dominica Labour Party (DLP)",
+     "source": "https://en.wikipedia.org/wiki/2026_Dominican_general_election"
+    },
+    "chambers": [
+     {
+      "name": "House of Assembly of Dominica",
+      "type": "unicameral",
+      "total": 32,
+      "source": "https://electoraloffice.gov.dm/news/general-elections-2026-final-results",
+      "sourceType": "official",
+      "asOf": "2026-12-21",
+      "parties": [
+       {
+        "name": "Dominica Labour Party",
+        "short": "DLP",
+        "seats": 16,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Dominica_Labour_Party&oldid=1392641151",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/2026_Dominican_general_election"
+       },
+       {
+        "name": "Government Senators",
+        "short": "Government Senators",
+        "seats": 5,
+        "position": null,
+        "positionSource": null,
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=House_of_Assembly_of_Dominica&action=raw"
+       },
+       {
+        "name": "United Workers' Party",
+        "short": "UWP",
+        "seats": 4,
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=United_Workers%27_Party_(Dominica)&action=raw",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/2026_Dominican_general_election"
+       },
+       {
+        "name": "Opposition Senators",
+        "short": "Opposition Senators",
+        "seats": 4,
+        "position": null,
+        "positionSource": null,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=House_of_Assembly_of_Dominica&action=raw"
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 1,
+        "position": null,
+        "positionSource": null,
+        "side": "none"
+       },
+       {
+        "name": "Attorney General",
+        "short": "Attorney General and Speaker (ex-officio)",
+        "seats": 2,
+        "position": null,
+        "positionSource": null,
+        "side": "none"
+       }
+      ]
+     }
+    ],
+    "cabinet": [
+     {
+      "role": "Foreign affairs",
+      "name": "Vince Henderson",
+      "source": "https://dominica.gov.dm/ministries/foreign-affairs-international-business-trade-and-energy",
+      "note": "Minister, Foreign Affairs, International Business, Trade and Energy (official ministry page)"
+     },
+     {
+      "role": "Defence",
+      "name": null,
+      "source": null,
+      "note": "No defence ministry; security portfolio below"
+     },
+     {
+      "role": "Finance",
+      "name": "Irving McIntyre",
+      "source": "http://finance.gov.dm/",
+      "note": "Minister for Finance, Economic Development, Climate Resilience and Social Security (official ministry site)"
+     },
+     {
+      "role": "Interior",
+      "name": "Rayburn Blackmoore",
+      "source": "http://nationalsecurity.gov.dm/",
+      "note": "Minister of National Security (official ministry site lists National Security and Legal Affairs; police under this ministry)"
+     },
+     {
+      "role": "Labour",
+      "name": "Miriam Blanchard",
+      "source": "https://labour.gov.dm/",
+      "note": "Minister, Labour (official ministry site)"
+     },
+     {
+      "role": "Health",
+      "name": "Cassanni Laville",
+      "source": "https://dominica.gov.dm/ministries/health-wellness-and-social-services",
+      "note": "Minister, Health, Wellness and Social Services (official ministry page; Wikipedia cabinet article differs)"
+     },
+     {
+      "role": "Environment",
+      "name": "Cozier Frederick",
+      "source": "https://dominica.gov.dm/ministries/environment-rural-modernisation-kalinago-upliftment-and-constituency-empowerment",
+      "note": "Minister, Environment, Rural Modernisation, Kalinago Upliftment and Constituency Empowerment"
+     }
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-12-16",
+      "what": "General election (House of Assembly)",
+      "source": "https://electoraloffice.gov.dm/news/general-elections-2026-final-results"
+     },
+     "next": {
+      "date": "2030",
+      "what": "General election (legal deadline per Wikipedia infobox; term length conflicts across sources)",
+      "source": "https://en.wikipedia.org/wiki/2026_Dominican_general_election"
+     }
+    },
+    "notes": "Chamber: the 16 Dec 2026 general election is official (Electoral Office final results, read via the results API at https://results2026.electoraloffice.gov.dm/api/public/results: DLP 16, UWP 4, Independent 1 (Mahaut), 21 of 21 constituencies declared). Replaces the script's 2022-era figures (DLP 19, Independent 2). The 9 senators (5 government, 4 opposition) are carried over from the previous composition: the new House has not yet elected or the President has not yet appointed senators as far as found; their numbers and sides are unverified for the new House. Cabinet: the list is from official ministry sites read on 2026-12-21 (dominica.gov.dm and ministry sites; the head-of-government page is the old text). No post-election cabinet announcement was found; Wikipedia's Cabinet of Dominica article is older and lists different ministers (e.g. Health: McIntyre, Public Works: Laville). Roland Royer is called Agriculture Minister by Antigua News (1 Dec 2026), not on the official list. Verify before publishing. Leaders: Skerrit confirmed as re-elected PM by Wikipedia 2026 article (Reuters cited there); official head-of-government page is older text. Sides for DLP follow the single-party government. Tried official URLs: dominica.gov.dm (home, ministries, government-directory, about-dominica/*), electoraloffice.gov.dm (news pages, past-general-elections), finance.gov.dm, labour.gov.dm, nationalsecurity.gov.dm, tourism.gov.dm, education.gov.dm (agriculture.gov.dm 403). Position is null for the government and opposition senator blocks and the Attorney General (ex-officio, not a party: no position in Wikipedia), and the side of the Attorney General/Speaker row is none, as an ex-officio office. Next election: legal deadline 2030 per Wikipedia infobox; check the Constitution.",
+    "sources": [
+     "https://electoraloffice.gov.dm/news/general-elections-2026-final-results",
+     "https://results2026.electoraloffice.gov.dm/api/public/results",
+     "https://en.wikipedia.org/wiki/2026_Dominican_general_election",
+     "https://en.wikipedia.org/w/index.php?title=Dominica_House_of_Assembly&action=raw",
+     "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Dominica&action=raw",
+     "https://dominica.gov.dm/about-dominica/head-of-state",
+     "https://dominica.gov.dm/about-dominica/head-of-government",
+     "https://dominica.gov.dm/ministries/health-wellness-and-social-services",
+     "https://dominica.gov.dm/ministries/environment-rural-modernisation-kalinago-upliftment-and-constituency-empowerment",
+     "https://dominica.gov.dm/ministries/foreign-affairs-international-business-trade-and-energy",
+     "http://finance.gov.dm/",
+     "https://labour.gov.dm/",
+     "http://nationalsecurity.gov.dm/",
+     "https://en.wikipedia.org/wiki/Roosevelt_Skerrit",
+     "https://en.wikipedia.org/w/index.php?title=Dominica_Labour_Party&oldid=1392641151"
+    ]
+   },
+   "issues": [
+    "Dominica (P059): House replaced with the 16 Dec 2026 election (Electoral Office final results, DLP 16/UWP 4/Ind 1): confirm these are the certified/declared results; post-election cabinet not announced, ministry-site names kept."
+   ]
+  }
+ ]
+}

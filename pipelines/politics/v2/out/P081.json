@@ -1,0 +1,338 @@
+[
+ {
+  "country": "Greenland",
+  "system": {
+   "value": "Devolved parliamentary government within a unitary constitutional monarchy (self-governing territory of Denmark)",
+   "source": "https://en.wikipedia.org/wiki/Greenland"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "Monarch",
+    "name": "Frederik X",
+    "source": "https://inatsisartut.gl/"
+   },
+   "headOfGovernment": {
+    "title": "Premier (Formand for Naalakkersuisut)",
+    "name": "Jens-Frederik Nielsen",
+    "source": "https://naalakkersuisut.gl/Naalakkersuisut?sc_lang=da"
+   }
+  },
+  "ruling": {
+   "value": "Demokraatit, Inuit Ataqatigiit, Siumut and Atassut coalition",
+   "source": "https://naalakkersuisut.gl/Naalakkersuisut?sc_lang=da"
+  },
+  "chambers": [
+   {
+    "name": "Inatsisartut",
+    "type": "unicameral",
+    "total": 31,
+    "source": "https://inatsisartut.gl/aaqqissuussaaneq/inatsisartunut-ilaasortat/",
+    "sourceType": "official",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Demokraatit",
+      "short": "Democrats",
+      "seats": 11,
+      "side": "gov",
+      "sideSource": "https://naalakkersuisut.gl/Naalakkersuisut?sc_lang=da",
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/wiki/Democrats_(Greenland)"
+     },
+     {
+      "name": "Inuit Ataqatigiit",
+      "short": "Inuit Ataqatigiit",
+      "seats": 8,
+      "side": "gov",
+      "sideSource": "https://naalakkersuisut.gl/Naalakkersuisut?sc_lang=da",
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/wiki/Inuit_Ataqatigiit"
+     },
+     {
+      "name": "Siumut",
+      "short": "Siumut",
+      "seats": 2,
+      "side": "gov",
+      "sideSource": "https://naalakkersuisut.gl/Naalakkersuisut?sc_lang=da",
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/wiki/Siumut"
+     },
+     {
+      "name": "Atassut",
+      "short": "Atassut",
+      "seats": 2,
+      "side": "gov",
+      "sideSource": "https://naalakkersuisut.gl/Naalakkersuisut?sc_lang=da",
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/wiki/Atassut"
+     },
+     {
+      "name": "Naleraq",
+      "short": "Naleraq",
+      "seats": 8,
+      "side": "opp",
+      "sideSource": "https://naalakkersuisut.gl/Naalakkersuisut?sc_lang=da",
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/wiki/Naleraq"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Múte Bourup Egede",
+    "source": "https://naalakkersuisut.gl/Naalakkersuisut?sc_lang=da",
+    "note": "Naalakkersuisoq for Foreign Affairs, Business and Mineral Resources"
+   },
+   {
+    "role": "Defence",
+    "name": null,
+    "source": null,
+    "note": "No Greenland defence minister; defence is a Danish Realm matter"
+   },
+   {
+    "role": "Finance",
+    "name": "Aqqaluaq B. Egede",
+    "source": "https://naalakkersuisut.gl/Naalakkersuisut?sc_lang=da",
+    "note": "Naalakkersuisoq for Finance"
+   },
+   {
+    "role": "Interior",
+    "name": "Stine Egede",
+    "source": "https://naalakkersuisut.gl/Naalakkersuisut?sc_lang=da",
+    "note": "Naalakkersuisoq for Social Affairs, Labour Market, Families and Interior Affairs"
+   },
+   {
+    "role": "Labour",
+    "name": "Stine Egede",
+    "source": "https://naalakkersuisut.gl/Naalakkersuisut?sc_lang=da",
+    "note": "Naalakkersuisoq for Social Affairs, Labour Market, Families and Interior Affairs"
+   },
+   {
+    "role": "Health",
+    "name": "Anna Wangenheim",
+    "source": "https://naalakkersuisut.gl/Naalakkersuisut?sc_lang=da",
+    "note": "Naalakkersuisoq for Health and Persons with Disabilities"
+   },
+   {
+    "role": "Environment",
+    "name": "Jens-Erik Kirkegaard",
+    "source": "https://naalakkersuisut.gl/Naalakkersuisut?sc_lang=da",
+    "note": "Naalakkersuisoq for Environment, Nature, Energy and Research"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-03-11",
+    "what": "Inatsisartut election",
+    "source": "https://en.wikipedia.org/wiki/Inatsisartut"
+   },
+   "next": {
+    "date": "2029",
+    "what": "Inatsisartut election (term up to four years; no date set)",
+    "source": "https://en.wikipedia.org/wiki/Inatsisartut"
+   }
+  },
+  "notes": "Official pages read with curl and WebFetch: naalakkersuisut.gl (government, Danish page), inatsisartut.gl (members list, parties page, homepage), valg.gl (results page, no date in static HTML). Seats: the official members list (inatsisartut.gl/aaqqissuussaaneq/inatsisartunut-ilaasortat/) shows 31 members: Demokraatit 11, Inuit Ataqatigiit 8, Naleraq 8, Atassut 2, Siumut 2. Wikipedia's 2025 election figures differ (Demokraatit 10, Siumut 4, Inuit Ataqatigiit 7, Naleraq 8, Atassut 2); the current official composition is used. The reason for the change was not verified. Replaces the script's Folketing (Danish parliament) with the Inatsisartut. Head of state: Frederik X is named as King on inatsisartut.gl (news item of 9 Dec 2026); no kongehuset.dk page with the name loaded. Coalition: the government page names Demokraatit, Inuit Ataqatigiit, Siumut and Atassut in the coalition agreement; Naleraq is opposition. Party positions from Wikipedia infoboxes (first value of a range). Defence: null, no Greenland minister. Labour and Interior are both held by Stine Egede.",
+  "sources": [
+   "https://naalakkersuisut.gl/Naalakkersuisut?sc_lang=da",
+   "https://naalakkersuisut.gl/",
+   "https://inatsisartut.gl/",
+   "https://inatsisartut.gl/aaqqissuussaaneq/inatsisartunut-ilaasortat/",
+   "https://inatsisartut.gl/inatsisartut-pillugit/oqartussaaqataaneq/partiit/",
+   "https://valg.gl/resultater",
+   "https://en.wikipedia.org/wiki/Inatsisartut",
+   "https://en.wikipedia.org/wiki/Greenland",
+   "https://en.wikipedia.org/wiki/Democrats_(Greenland)",
+   "https://en.wikipedia.org/wiki/Inuit_Ataqatigiit",
+   "https://en.wikipedia.org/wiki/Siumut",
+   "https://en.wikipedia.org/wiki/Atassut",
+   "https://en.wikipedia.org/wiki/Naleraq"
+  ]
+ },
+ {
+  "country": "Suriname",
+  "system": {
+   "value": "Presidential republic (assembly-independent)",
+   "source": "https://en.wikipedia.org/wiki/Politics_of_Suriname"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Jennifer Simons",
+    "source": "https://gov.sr/ministeries/kabinet-van-de-president/president-en-staf/"
+   },
+   "headOfGovernment": {
+    "title": "President (also head of government; no prime minister)",
+    "name": "Jennifer Simons",
+    "source": "https://gov.sr/ministeries/kabinet-van-de-president/president-en-staf/"
+   }
+  },
+  "ruling": {
+   "value": "NDP-led coalition (NDP, ABOP, NPS, PL, BEP, A20)",
+   "source": "https://en.wikipedia.org/wiki/2025_Surinamese_general_election"
+  },
+  "chambers": [
+   {
+    "name": "National Assembly",
+    "type": "unicameral",
+    "total": 51,
+    "source": "https://www.dna.sr/politiek-college/fracties/",
+    "sourceType": "official",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "National Democratic Party",
+      "short": "NDP",
+      "seats": 18,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/2025_Surinamese_general_election",
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/wiki/National_Democratic_Party_(Suriname)"
+     },
+     {
+      "name": "General Liberation and Development Party",
+      "short": "ABOP",
+      "seats": 6,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/2025_Surinamese_general_election",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "National Party of Suriname",
+      "short": "NPS",
+      "seats": 6,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/2025_Surinamese_general_election",
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/wiki/National_Party_of_Suriname"
+     },
+     {
+      "name": "Pertjajah Luhur",
+      "short": "PL",
+      "seats": 2,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/2025_Surinamese_general_election",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Brotherhood and Unity in Politics",
+      "short": "BEP",
+      "seats": 1,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/2025_Surinamese_general_election",
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/wiki/Brotherhood_and_Unity_in_Politics"
+     },
+     {
+      "name": "Alternative 2020",
+      "short": "A20",
+      "seats": 1,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/2025_Surinamese_general_election",
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/wiki/Alternative_2020"
+     },
+     {
+      "name": "Progressive Reform Party",
+      "short": "VHP",
+      "seats": 17,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/2025_Surinamese_general_election",
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/wiki/Progressive_Reform_Party_(Suriname)"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Melvin Bouva",
+    "source": "https://gov.sr/ministeries/ministerie-van-buitenlandse-zaken-internationale-handel-samenwerking/minister-en-staf/",
+    "note": "Minister of Foreign Affairs, International Trade and Cooperation"
+   },
+   {
+    "role": "Defence",
+    "name": "Uraiqit Hanafi Ramsaran",
+    "source": "https://gov.sr/ministeries/ministerie-van-defensie/minister-en-staf/",
+    "note": "Minister of Defence"
+   },
+   {
+    "role": "Finance",
+    "name": "Adelien Wijnerman",
+    "source": "https://gov.sr/ministeries/ministerie-van-financien-en-planning/minister-en-staf/",
+    "note": "Minister of Finance and Planning"
+   },
+   {
+    "role": "Interior",
+    "name": "Marinus Bee",
+    "source": "https://gov.sr/ministeries/ministerie-van-binnenlandse-zaken/minister-en-staf/",
+    "note": "Minister of Home Affairs"
+   },
+   {
+    "role": "Labour",
+    "name": "André Misiekaba",
+    "source": "https://gov.sr/ministeries/ministerie-van-volksgezondheid-welzijn-arbeid/minister-en-staf/",
+    "note": "Minister of Health, Welfare and Labour (labour sits in this ministry)"
+   },
+   {
+    "role": "Health",
+    "name": "André Misiekaba",
+    "source": "https://gov.sr/ministeries/ministerie-van-volksgezondheid-welzijn-arbeid/minister-en-staf/",
+    "note": "Minister of Health, Welfare and Labour"
+   },
+   {
+    "role": "Environment",
+    "name": "Patrick Brunings",
+    "source": "https://gov.sr/ministeries/ministerie-van-olie-gas-en-milieu/minister-en-staf/",
+    "note": "Minister of Oil, Gas and Environment"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-05-25",
+    "what": "General election (National Assembly)",
+    "source": "https://en.wikipedia.org/wiki/2025_Surinamese_general_election"
+   },
+   "next": {
+    "date": "2030",
+    "what": "General election (five-year term; no date set)",
+    "source": "https://en.wikipedia.org/wiki/National_Assembly_(Suriname)"
+   }
+  },
+  "notes": "Official pages read with curl and WebFetch: gov.sr (president and staff, vice president staff, ministry staff pages), dna.sr (faction pages for NDP, VHP, ABOP, NPS, PL, BEP, A20). Seats: the faction pages list 18+17+6+6+2+1+1 = 51 members, matching the script's party seats; sourceType official. Sides: the 2025 election article on Wikipedia names the NDP-led coalition (NDP, ABOP, NPS, PL, A20, BEP); no official page read states the coalition, so that article is the fallback source. VHP is opposition. Positions: ABOP and PL have no political position in their Wikipedia infoboxes (null). NDP and VHP are from their current infoboxes. Vice President: Gregory Rusland (NPS) per Wikipedia; not confirmed on an official page read (the vice president staff page shows no name). Conflict: the Wikipedia National Assembly article calls Marinus Bee the current chair, but gov.sr lists him as Minister of Home Affairs and the DNA homepage names Michael Adhin as chair. The ministry data is used. Labour and Health are both held by André Misiekaba in the combined Ministry of Health, Welfare and Labour. Environment is the Ministry of Oil, Gas and Environment. The 2025 results have 18 NDP and 17 VHP seats, matching the official composition. The 2030 date is a five-year term with no set date.",
+  "sources": [
+   "https://gov.sr/",
+   "https://gov.sr/ministeries/kabinet-van-de-president/president-en-staf/",
+   "https://gov.sr/ministeries/kabinet-van-de-vice-president/vice-president-en-staf/",
+   "https://gov.sr/ministeries/ministerie-van-buitenlandse-zaken-internationale-handel-samenwerking/minister-en-staf/",
+   "https://gov.sr/ministeries/ministerie-van-defensie/minister-en-staf/",
+   "https://gov.sr/ministeries/ministerie-van-financien-en-planning/minister-en-staf/",
+   "https://gov.sr/ministeries/ministerie-van-binnenlandse-zaken/minister-en-staf/",
+   "https://gov.sr/ministeries/ministerie-van-volksgezondheid-welzijn-arbeid/minister-en-staf/",
+   "https://gov.sr/ministeries/ministerie-van-olie-gas-en-milieu/minister-en-staf/",
+   "https://www.dna.sr/politiek-college/fracties/",
+   "https://www.dna.sr/politiek-college/fracties/ndp/",
+   "https://www.dna.sr/politiek-college/fracties/vhp/",
+   "https://www.dna.sr/politiek-college/fracties/abop/",
+   "https://www.dna.sr/politiek-college/fracties/nps/",
+   "https://www.dna.sr/politiek-college/fracties/pl/",
+   "https://www.dna.sr/politiek-college/fracties/bep/",
+   "https://www.dna.sr/politiek-college/fracties/a20/",
+   "https://en.wikipedia.org/wiki/2025_Surinamese_general_election",
+   "https://en.wikipedia.org/wiki/National_Assembly_(Suriname)",
+   "https://en.wikipedia.org/wiki/Politics_of_Suriname",
+   "https://en.wikipedia.org/wiki/Jennifer_Geerlings-Simons",
+   "https://en.wikipedia.org/wiki/Gregory_Rusland",
+   "https://en.wikipedia.org/wiki/National_Democratic_Party_(Suriname)",
+   "https://en.wikipedia.org/wiki/Progressive_Reform_Party_(Suriname)",
+   "https://en.wikipedia.org/wiki/National_Party_of_Suriname",
+   "https://en.wikipedia.org/wiki/Brotherhood_and_Unity_in_Politics",
+   "https://en.wikipedia.org/wiki/Alternative_2020"
+  ]
+ }
+]

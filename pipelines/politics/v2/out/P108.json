@@ -1,0 +1,282 @@
+[
+ {
+  "country": "Kuwait",
+  "territory": false,
+  "system": {
+   "value": "Unitary semi-constitutional monarchy",
+   "source": "https://en.wikipedia.org/wiki/Kuwait"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "Emir",
+    "name": "Mishal Al-Ahmad Al-Jaber Al-Sabah",
+    "source": "https://en.wikipedia.org/wiki/Kuwait"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Ahmad Abdullah Al-Ahmad Al-Sabah",
+    "source": "https://www.cmgs.gov.kw/CurrentMinisterialFormation"
+   }
+  },
+  "ruling": {
+   "value": "Royal cabinet of the Al Sabah family; political parties are illegal, so no party holds office",
+   "source": "https://en.wikipedia.org/wiki/Government_of_Kuwait"
+  },
+  "chambers": [],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Jarrah Jaber Al-Ahmad Al-Sabah",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Kuwait",
+    "note": "Minister of Foreign Affairs, since 1 February 2026 (Wikipedia; mofa.gov.kw not loaded)"
+   },
+   {
+    "role": "Defence",
+    "name": "Abdullah Ali Abdullah Al-Salem Al-Sabah",
+    "source": "https://www.cmgs.gov.kw/CurrentMinisterialFormation",
+    "note": "Minister of Defence, since 4 February 2025"
+   },
+   {
+    "role": "Finance",
+    "name": "Yakoub Al-Sayed Yousef Al-Refaei",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Kuwait",
+    "note": "Minister of Finance, since 1 February 2026 (Wikipedia; mof.gov.kw not loaded)"
+   },
+   {
+    "role": "Interior",
+    "name": "Fahad Yusuf Al-Sabah",
+    "source": "https://www.cmgs.gov.kw/CurrentMinisterialFormation",
+    "note": "First Deputy Prime Minister and Minister of Interior"
+   },
+   {
+    "role": "Labour",
+    "name": null,
+    "source": null,
+    "note": "No labour ministry in the cabinet list; labour is handled by the Public Authority for Manpower"
+   },
+   {
+    "role": "Health",
+    "name": "Ahmad Abdulwahab Al-Awadhi",
+    "source": "https://www.cmgs.gov.kw/CurrentMinisterialFormation",
+    "note": "Minister of Health (2024 formation; still listed in Wikipedia 2026)"
+   },
+   {
+    "role": "Environment",
+    "name": null,
+    "source": null,
+    "note": "No environment ministry in the cabinet list; Minister of State for Development and Sustainability Affairs (Reem Al-Fulaij) not used because the title does not match"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2024-04-04",
+    "what": "Legislative election (National Assembly)",
+    "source": "https://en.wikipedia.org/wiki/2024_Kuwaiti_general_election"
+   },
+   "next": {
+    "date": "2028-05",
+    "what": "Legislative election, due after the four-year suspension of the National Assembly (suspended 10 May 2024); no date set",
+    "source": "https://en.wikipedia.org/wiki/National_Assembly_of_Kuwait"
+   }
+  },
+  "notes": "National Assembly suspended since 10 May 2024 by Emir's decree for a four-year constitutional re-evaluation, so chambers is []. Official pages tried: kna.kw (loaded; shows the Emir decree dissolving the assembly, May 2024), cmgs.gov.kw (loaded but shows the 2024 formation as current), moi.gov.kw (loaded, no minister list), pm.gov.kw, mofa.gov.kw, mof.gov.kw, mod.gov.kw, manpower.gov.kw (no response or 403). KUNA reshuffle articles of 1 Feb 2026 loaded without text. Cabinet names for Foreign affairs and Finance come from Wikipedia (Cabinet of Kuwait, Sept 2026 revision), marked as fallback. Health is the only other post confirmed by the cmgs page; Wikipedia lists it unchanged. Venezuela-style gaps: none. Parties do not exist, so no chamber rows.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kuwait",
+   "https://en.wikipedia.org/wiki/National_Assembly_of_Kuwait",
+   "https://en.wikipedia.org/wiki/Cabinet_of_Kuwait",
+   "https://en.wikipedia.org/wiki/Government_of_Kuwait",
+   "https://www.kna.kw",
+   "https://www.cmgs.gov.kw/CurrentMinisterialFormation",
+   "https://www.moi.gov.kw",
+   "https://www.kuna.net.kw/ArticleDetails.aspx?id=3272898&Language=en",
+   "https://en.wikipedia.org/wiki/2024_Kuwaiti_general_election"
+  ]
+ },
+ {
+  "country": "Venezuela",
+  "territory": false,
+  "system": {
+   "value": "Federal presidential republic",
+   "source": "https://en.wikipedia.org/wiki/Venezuela"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President (interim)",
+    "name": "Delcy Rodríguez",
+    "source": "https://en.wikipedia.org/wiki/Venezuela"
+   },
+   "headOfGovernment": {
+    "title": "None (presidential system; the president heads the government)",
+    "name": null,
+    "source": null
+   }
+  },
+  "ruling": {
+   "value": "United Socialist Party of Venezuela (PSUV) and allied Great Patriotic Pole",
+   "source": "https://en.wikipedia.org/wiki/Great_Patriotic_Pole"
+  },
+  "chambers": [
+   {
+    "name": "National Assembly of Venezuela",
+    "type": "unicameral",
+    "total": 285,
+    "source": "https://en.wikipedia.org/wiki/National_Assembly_of_Venezuela",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Great Patriotic Pole",
+      "short": "GPPSB",
+      "seats": 253,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Great_Patriotic_Pole",
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Great_Patriotic_Pole&oldid=1389013429"
+     },
+     {
+      "name": "Indigenous peoples in Venezuela",
+      "short": "Indigenous seats",
+      "seats": 3,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_of_Venezuela",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Un Nuevo Tiempo",
+      "short": "UNT – UNICA",
+      "seats": 11,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_of_Venezuela",
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Un_Nuevo_Tiempo&oldid=1389408032"
+     },
+     {
+      "name": "Democratic Action",
+      "short": "AD",
+      "seats": 7,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_of_Venezuela",
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Action_%28Venezuela%29&oldid=1388976517"
+     },
+     {
+      "name": "Neighborhood Force",
+      "short": "FV",
+      "seats": 4,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_of_Venezuela",
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Neighborhood_Force&oldid=1389032737"
+     },
+     {
+      "name": "Venezuela First",
+      "short": "PV",
+      "seats": 2,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_of_Venezuela",
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Venezuela_First&oldid=1389033877"
+     },
+     {
+      "name": "Cambiemos Movimiento Ciudadano",
+      "short": "CMC",
+      "seats": 1,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_of_Venezuela",
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Cambiemos_Movimiento_Ciudadano&oldid=1389028264"
+     },
+     {
+      "name": "Esperanza por El Cambio",
+      "short": "El Cambio",
+      "seats": 1,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_of_Venezuela",
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Esperanza_por_El_Cambio&oldid=1389159201"
+     },
+     {
+      "name": "Copei",
+      "short": "Copei",
+      "seats": 1,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_of_Venezuela",
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Copei&oldid=1388980906"
+     },
+     {
+      "name": "Pencil Alliance",
+      "short": "LÁPIZ",
+      "seats": 1,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_of_Venezuela",
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Pencil_Alliance&oldid=1389039554"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Félix Plasencia",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Venezuela",
+    "note": "Appointed 13 July 2026"
+   },
+   {
+    "role": "Defence",
+    "name": "Gustavo González López",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Venezuela",
+    "note": "Since March 2026"
+   },
+   {
+    "role": "Finance",
+    "name": null,
+    "source": null
+   },
+   {
+    "role": "Interior",
+    "name": "Diosdado Cabello",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Venezuela",
+    "note": "Interior minister"
+   },
+   {
+    "role": "Labour",
+    "name": null,
+    "source": null
+   },
+   {
+    "role": "Health",
+    "name": null,
+    "source": null
+   },
+   {
+    "role": "Environment",
+    "name": null,
+    "source": null
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-05-25",
+    "what": "Legislative election (National Assembly)",
+    "source": "https://en.wikipedia.org/wiki/2025_Venezuelan_parliamentary_election"
+   },
+   "next": {
+    "date": "2030",
+    "what": "Legislative election (year only, per Wikipedia)",
+    "source": "https://en.wikipedia.org/wiki/National_Assembly_of_Venezuela"
+   }
+  },
+  "notes": "Sides: the National Assembly infobox (en.wikipedia, raw wikitext) groups the rows under 'Majority (256)' (GPPSB 253 and the Indigenous seats 3) and 'Minority (28)' (UNT-UNICA, AD, FV, PV, CMC, El Cambio, Copei, LAPIZ). Those headings are used as the government/opposition side, so the eight minority rows are opp and the Indigenous block is gov (the infobox places it under Majority); this is the infobox's own grouping, not a judgement. Seats: the infobox has no vacant row and its groups add to 284 against a total of 285; the 2025 election article (en.wikipedia, raw wikitext) gives 285 (GPP 256 with the Indigenous seats, Democratic Alliance 13, UNT-UNICA 11, FV 4, LAPIZ 1), a different composition from the infobox. The script rows are kept; the total is not changed without a source that gives the missing seat. Cabinet: Finance, Labour, Health and Environment are null. Tried: mppef.gob.ve (homepage loads but gives no minister text); mpps.gob.ve (Health: page names Carlos Alvarado as Minister but also still calls Nicolas Maduro president, so it is stale and not used); mpppst.gob.ve (403); minec.gob.ve and bcv.org.ve (no response); Wikipedia raw for Ministry of Health (Venezuela) (not an article: error page), Ministry of Economy and Finance (Venezuela), Ministry of Labour and Ecosocialism (no usable article read). Head of government: null (presidential system). Official sites asambleanacional.gob.ve and presidencia.gob.ve returned nothing usable. Flags left: the Indigenous row (a reserved block counted as a party by the checker), the seat total 284 vs 285 (above), and the four empty posts.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Venezuela",
+   "https://en.wikipedia.org/wiki/National_Assembly_of_Venezuela",
+   "https://en.wikipedia.org/wiki/Cabinet_of_Venezuela",
+   "https://en.wikipedia.org/wiki/2025_Venezuelan_parliamentary_election",
+   "https://en.wikipedia.org/wiki/Great_Patriotic_Pole",
+   "https://www.asambleanacional.gob.ve"
+  ]
+ }
+]

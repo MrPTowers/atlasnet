@@ -1,0 +1,308 @@
+[
+ {
+  "country": "British Virgin Islands",
+  "system": {
+   "value": "Parliamentary constitutional monarchy (British Overseas Territory)",
+   "source": "https://en.wikipedia.org/wiki/Government_of_the_British_Virgin_Islands"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "Monarch (represented by Governor John Rankin)",
+    "name": "King Charles III",
+    "source": "https://en.wikipedia.org/wiki/Government_of_the_British_Virgin_Islands"
+   },
+   "headOfGovernment": {
+    "title": "Premier",
+    "name": "Natalio Wheatley",
+    "source": "https://www.gov.vg/premiers-office"
+   }
+  },
+  "ruling": {
+   "value": "Virgin Islands Party-led coalition with Progressives United",
+   "source": "https://en.wikipedia.org/wiki/Progressives_United_(political_party)"
+  },
+  "chambers": [
+   {
+    "name": "House of Assembly of the British Virgin Islands",
+    "type": "unicameral",
+    "total": 15,
+    "source": "https://en.wikipedia.org/w/index.php?title=House_of_Assembly_of_the_British_Virgin_Islands&oldid=1389400053",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Virgin Islands Party",
+      "short": "VIP",
+      "seats": 7,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://www.gov.vg/premiers-office"
+     },
+     {
+      "name": "Progressive Virgin Islands Movement",
+      "short": "PVIM",
+      "seats": 3,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Government_of_the_British_Virgin_Islands"
+     },
+     {
+      "name": "National Democratic Party",
+      "short": "NDP",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Democratic_Party_(British_Virgin_Islands)"
+     },
+     {
+      "name": "Progressives United",
+      "short": "PU",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Progressives_United_(political_party)"
+     },
+     {
+      "name": "Ex officio member",
+      "short": "Ex officio",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Government_of_the_British_Virgin_Islands"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": null,
+    "source": null,
+    "note": "No ministry. Foreign affairs is a UK responsibility; the Constitution delegates some external matters to the Premier (Wikipedia Government article). Not sourced to a named minister."
+   },
+   {
+    "role": "Defence",
+    "name": null,
+    "source": null,
+    "note": "No ministry; defence is a UK responsibility."
+   },
+   {
+    "role": "Finance",
+    "name": "Natalio Wheatley",
+    "source": "https://www.gov.vg/ministry-finance",
+    "note": "Premier and Minister of Finance"
+   },
+   {
+    "role": "Interior",
+    "name": null,
+    "source": null,
+    "note": "No interior ministry on the gov.vg ministries list (https://www.gov.vg/ministries)."
+   },
+   {
+    "role": "Labour",
+    "name": null,
+    "source": null,
+    "note": "No labour ministry on the gov.vg ministries list; social development sits under Health and Social Development (Vincent Wheatley)."
+   },
+   {
+    "role": "Health",
+    "name": "Vincent Wheatley",
+    "source": "https://www.gov.vg/ministry-health-and-social-development",
+    "note": "Minister for Health and Social Development"
+   },
+   {
+    "role": "Environment",
+    "name": "Julian Fraser",
+    "source": "https://www.gov.vg/ministry-environment-natural-resources-and-climate-change",
+    "note": "Minister of Environment, Natural Resources and Climate Change"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2023-04-24",
+    "what": "General election",
+    "source": "https://en.wikipedia.org/wiki/2023_British_Virgin_Islands_general_election"
+   },
+   "next": {
+    "date": "2027",
+    "what": "General election (no date set; the House must be dissolved within four years of its first sitting)",
+    "source": "https://en.wikipedia.org/wiki/2023_British_Virgin_Islands_general_election"
+   }
+  },
+  "notes": "Official pages used: gov.vg premiers-office, ministry-finance, ministry-health-and-social-development, ministry-environment-natural-resources-and-climate-change, ministries list (curl and WebFetch both load). Not found on gov.vg: Deputy Premier, Governor, Labour, Interior. Deputy Premier is Julian Fraser (Progressives United) per the Progressives United Wikipedia article (returned to cabinet Oct 2024); the Government article's 'Deputy Premier Vincent Wheatley' is out of date. Governor: the Government article lead says John Rankin, its infobox says Daniel Pruce; unresolved, the lead was used. House seats: the script's numbers (VIP 7, PVIM 3, NDP 2, PU 1, ex officio 2) were kept because no official House page loaded. They differ from the 2023 result (VIP 6, PVIM 3, NDP 3, PU 1) and the VIP (6/13) and NDP (3/13) infoboxes; a mid-term change may explain it. Needs checking against the House. Positions: the VIP, PVIM, NDP and PU infoboxes have no political position field, so all are null. Sides: the Government article names the VIP as ruling and PVIM's Marlon Pennr as Leader of the Opposition. Head of State, system and cabinet posts come from the Wikipedia Government article and gov.vg. Elections: the next date is 2027 (year only; no date set). Cabinet nulls: Foreign affairs and Defence are UK responsibilities, and Interior and Labour have no ministry on the gov.vg list; each post's note gives the reason.",
+  "sources": [
+   "https://www.gov.vg/premiers-office",
+   "https://www.gov.vg/ministry-finance",
+   "https://www.gov.vg/ministry-health-and-social-development",
+   "https://www.gov.vg/ministry-environment-natural-resources-and-climate-change",
+   "https://www.gov.vg/ministries-and-departments",
+   "https://www.gov.vg/ministry-education-youth-affairs-and-sports",
+   "https://www.gov.vg/ministry-communications-and-works",
+   "https://en.wikipedia.org/wiki/Government_of_the_British_Virgin_Islands",
+   "https://en.wikipedia.org/wiki/Progressives_United_(political_party)",
+   "https://en.wikipedia.org/wiki/National_Democratic_Party_(British_Virgin_Islands)",
+   "https://en.wikipedia.org/wiki/Virgin_Islands_Party",
+   "https://en.wikipedia.org/wiki/Progressive_Virgin_Islands_Movement",
+   "https://en.wikipedia.org/wiki/2023_British_Virgin_Islands_general_election",
+   "https://en.wikipedia.org/w/index.php?title=House_of_Assembly_of_the_British_Virgin_Islands&oldid=1389400053"
+  ]
+ },
+ {
+  "country": "New Caledonia",
+  "system": {
+   "value": "Sui generis collectivity of France with a parliamentary territorial government",
+   "source": "https://en.wikipedia.org/wiki/Politics_of_New_Caledonia"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President of France",
+    "name": "Emmanuel Macron",
+    "source": "https://en.wikipedia.org/wiki/President_of_France"
+   },
+   "headOfGovernment": {
+    "title": "President of the Government",
+    "name": "Milakulo Tukumuli",
+    "source": "https://www.gouv.nc/gouvernement-et-institutions/les-membres-du-19e-gouvernement"
+   }
+  },
+  "ruling": {
+   "value": "Coalition of Les Loyalistes, The Rally, Oceanian Awakening, UC-FLNKS and UNI (governance pact of July 2026)",
+   "source": "https://www.rnz.co.nz/news/pacific/854646/kingmaker-candidate-elected-new-president-of-new-caledonia-s-government"
+  },
+  "chambers": [
+   {
+    "name": "Congress of New Caledonia",
+    "type": "unicameral",
+    "total": 54,
+    "source": "https://en.wikipedia.org/w/index.php?title=Congress_of_New_Caledonia&oldid=1388747628",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Les Loyalistes",
+      "short": "Les Loyalistes",
+      "seats": 18,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=The_Loyalists_%28New_Caledonia%29&oldid=1391130325",
+      "side": "gov",
+      "sideSource": "https://www.rnz.co.nz/news/pacific/854646/kingmaker-candidate-elected-new-president-of-new-caledonia-s-government"
+     },
+     {
+      "name": "The Rally",
+      "short": "LR",
+      "seats": 6,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=The_Rally_%28New_Caledonia%29&oldid=1388982708",
+      "side": "gov",
+      "sideSource": "https://www.rnz.co.nz/news/pacific/854646/kingmaker-candidate-elected-new-president-of-new-caledonia-s-government"
+     },
+     {
+      "name": "Non-Attached",
+      "short": "Non-Attached",
+      "seats": 4,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://www.rnz.co.nz/news/pacific/854646/kingmaker-candidate-elected-new-president-of-new-caledonia-s-government"
+     },
+     {
+      "name": "Kanaky NC (FLNKS and Caledonian Union)",
+      "short": "Kanaky NC",
+      "seats": 19,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/wiki/Kanak_and_Socialist_National_Liberation_Front",
+      "side": "gov",
+      "sideSource": "https://www.rnz.co.nz/news/pacific/854646/kingmaker-candidate-elected-new-president-of-new-caledonia-s-government"
+     },
+     {
+      "name": "National Union for Independence",
+      "short": "UNI",
+      "seats": 7,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/wiki/National_Union_for_Independence",
+      "side": "gov",
+      "sideSource": "https://www.rnz.co.nz/news/pacific/854646/kingmaker-candidate-elected-new-president-of-new-caledonia-s-government"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Milakulo Tukumuli",
+    "source": "https://www.gouv.nc/gouvernement-et-institutions/les-membres-du-19e-gouvernement",
+    "note": "External relations held by the President of the Government"
+   },
+   {
+    "role": "Defence",
+    "name": null,
+    "source": null,
+    "note": "No defence post; defence is a French state responsibility. Civil security sits with the President."
+   },
+   {
+    "role": "Finance",
+    "name": "Philippe Blaise",
+    "source": "https://www.gouv.nc/gouvernement-et-institutions/les-membres-du-19e-gouvernement",
+    "note": "Budget, finance and public service"
+   },
+   {
+    "role": "Interior",
+    "name": null,
+    "source": null,
+    "note": "No interior post on the 19th government list."
+   },
+   {
+    "role": "Labour",
+    "name": "Gilbert Tyuienon",
+    "source": "https://www.gouv.nc/gouvernement-et-institutions/les-membres-du-19e-gouvernement",
+    "note": "Labour, employment and vocational training"
+   },
+   {
+    "role": "Health",
+    "name": "Milakulo Tukumuli",
+    "source": "https://www.gouv.nc/gouvernement-et-institutions/les-membres-du-19e-gouvernement",
+    "note": "Health and social protection held by the President of the Government"
+   },
+   {
+    "role": "Environment",
+    "name": "Johanito Wamytan",
+    "source": "https://www.gouv.nc/gouvernement-et-institutions/les-membres-du-19e-gouvernement",
+    "note": "No environment post; fisheries, ocean, Coral Sea marine park, research and climate"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2026-06-28",
+    "what": "Legislative (Congress) election",
+    "source": "https://en.wikipedia.org/wiki/2026_New_Caledonian_legislative_election"
+   },
+   "next": {
+    "date": "2031",
+    "what": "Congress election (no date set; five-year terms from June 2026)",
+    "source": "https://en.wikipedia.org/w/index.php?title=Congress_of_New_Caledonia&oldid=1388747628"
+   }
+  },
+  "notes": "Official pages used: gouv.nc homepage and the 19th government members page (curl and WebFetch both load; gouv.nc/le-gouvernement is a 404). The 19th government was elected 31 July 2026 with 11 members and the President (Tukumuli); its members come from four lists. Congress seats: the script had 28 (Loyalistes 18, LR 6, Non-Attached 4). The Wikipedia infobox adds Kanaky NC 19 and UNI 7 (majority 28, minority 26). Those two rows were added; the total now reaches 54. The congres.nc composition page loads but shows no seat figures. The Non-Attached 4 row matches Oceanian Awakening's 4 seats in the 2026 results table, which is consistent with the RNZ report that EO is in government. It is left as Non-Attached with side gov, and the name should be checked. Sides: RNZ (named the parties in the government: EO, Loyalistes, Rally, UC-FLNKS, UNI; no opposition parties named). The Wikipedia infobox still shows a 28/26 majority/minority split from before the July 2026 pact; the sides follow the cabinet. Wikipedia's Politics article is out of date (Mapou). Positions: Rally and Loyalistes from script; FLNKS and UNI 'left' from their infoboxes; Non-Attached has no position. Defence and Interior have no posts. Health and Foreign affairs are held by the President. Environment is covered by Wamytan (ocean and climate). Elections: Congress five-year term from 28 June 2026 (year only). Cabinet nulls: Defence (French state) and Interior (none on the 19th government list) have no post; see each post's note.",
+  "sources": [
+   "https://www.gouv.nc/gouvernement-et-institutions/les-membres-du-19e-gouvernement",
+   "https://www.gouv.nc/",
+   "https://www.gouv.nc/gouvernement-et-institutions/le-congres",
+   "https://www.congres.nc/the-congress-of-new-caledonia-assembly/composition/",
+   "https://www.rnz.co.nz/news/pacific/854646/kingmaker-candidate-elected-new-president-of-new-caledonia-s-government",
+   "https://en.wikipedia.org/wiki/Politics_of_New_Caledonia",
+   "https://en.wikipedia.org/wiki/Milakulo_Tukumuli",
+   "https://en.wikipedia.org/wiki/2026_New_Caledonian_legislative_election",
+   "https://en.wikipedia.org/wiki/President_of_France",
+   "https://en.wikipedia.org/w/index.php?title=Congress_of_New_Caledonia&oldid=1388747628",
+   "https://en.wikipedia.org/wiki/Kanak_and_Socialist_National_Liberation_Front",
+   "https://en.wikipedia.org/wiki/National_Union_for_Independence",
+   "https://en.wikipedia.org/wiki/The_Rally_(New_Caledonia)",
+   "https://en.wikipedia.org/wiki/Oceanian_Awakening"
+  ]
+ }
+]

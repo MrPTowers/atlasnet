@@ -1,0 +1,541 @@
+{
+ "job": "R005",
+ "countries": [
+  {
+   "country": "Chile",
+   "current": {
+    "country": "Chile",
+    "system": {
+     "value": "Unitary presidential republic",
+     "source": "https://en.wikipedia.org/w/index.php?title=Chile&action=raw"
+    },
+    "leaders": {
+     "headOfState": {
+      "title": "President",
+      "name": "José Antonio Kast",
+      "source": "https://en.wikipedia.org/w/index.php?title=Chile&action=raw"
+     },
+     "headOfGovernment": {
+      "title": "None (presidential system: the president heads the government)",
+      "name": null,
+      "source": null
+     }
+    },
+    "ruling": {
+     "value": "Kast government: Chile Grande y Unido and Change for Chile (right-wing coalition)",
+     "source": "https://en.wikipedia.org/w/index.php?title=Chile&action=raw"
+    },
+    "chambers": [
+     {
+      "name": "Senate of Chile",
+      "type": "upper",
+      "total": 50,
+      "source": "https://en.wikipedia.org/w/index.php?title=Senate_of_Chile&action=raw",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Chile Grande y Unido",
+        "short": "ChGU",
+        "seats": 17,
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Chile_Grande_y_Unido&oldid=1389040445",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Chile&action=raw"
+       },
+       {
+        "name": "Change for Chile",
+        "short": "CpCh",
+        "seats": 7,
+        "position": "far-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Change_for_Chile&oldid=1389040006",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Chile&action=raw"
+       },
+       {
+        "name": "National Libertarian Party",
+        "short": "PNL",
+        "seats": 1,
+        "position": "far-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Libertarian_Party&oldid=1389039008",
+        "side": "support",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Chile&action=raw"
+       },
+       {
+        "name": "Unidad por Chile",
+        "short": "UpCh",
+        "seats": 20,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Unidad_por_Chile&oldid=1389034807",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Chile&action=raw"
+       },
+       {
+        "name": "Social Green Regionalist Federation",
+        "short": "FREVS",
+        "seats": 2,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Social_Green_Regionalist_Federation&oldid=1389026035",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Chile&action=raw"
+       },
+       {
+        "name": "Independents",
+        "short": "Independents",
+        "seats": 2,
+        "position": null,
+        "positionSource": null,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Chile&action=raw"
+       }
+      ],
+      "asOf": "2026-12-21"
+     },
+     {
+      "name": "Chamber of Deputies of Chile",
+      "type": "lower",
+      "total": 155,
+      "source": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_of_Chile&action=raw",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Republican Party",
+        "short": "Republican",
+        "seats": 30,
+        "position": "far-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Republican_Party_of_Chile&oldid=1389028453",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_of_Chile&action=raw"
+       },
+       {
+        "name": "Independent Democratic Union",
+        "short": "UDI",
+        "seats": 18,
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Independent_Democratic_Union&oldid=1392475497",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_of_Chile&action=raw"
+       },
+       {
+        "name": "National Renewal",
+        "short": "RN",
+        "seats": 16,
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Renewal_%28Chile%29&oldid=1388980642",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_of_Chile&action=raw"
+       },
+       {
+        "name": "Independents",
+        "short": "Independents",
+        "seats": 3,
+        "position": null,
+        "positionSource": null,
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_of_Chile&action=raw"
+       },
+       {
+        "name": "National Libertarian Party",
+        "short": "PNL",
+        "seats": 8,
+        "position": "far-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Libertarian_Party&oldid=1389039008",
+        "side": "support",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_of_Chile&action=raw"
+       },
+       {
+        "name": "Party of the People",
+        "short": "PDG",
+        "seats": 15,
+        "position": "big-tent",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Party_of_the_People_%28Chile%29&oldid=1389032138",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_of_Chile&action=raw"
+       },
+       {
+        "name": "Broad Front",
+        "short": "Broad Front",
+        "seats": 18,
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Frente_Amplio_%28Chilean_political_party%29&oldid=1389038001",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_of_Chile&action=raw"
+       },
+       {
+        "name": "Socialist Party of Chile",
+        "short": "Socialist",
+        "seats": 15,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Socialist_Party_of_Chile&oldid=1388968878",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_of_Chile&action=raw"
+       },
+       {
+        "name": "Communist Party of Chile",
+        "short": "Communist",
+        "seats": 12,
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Communist_Party_of_Chile&oldid=1388978238",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_of_Chile&action=raw"
+       },
+       {
+        "name": "Party for Democracy",
+        "short": "PPD",
+        "seats": 10,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Party_for_Democracy_%28Chile%29&oldid=1388968854",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_of_Chile&action=raw"
+       },
+       {
+        "name": "Christian Democratic Party",
+        "short": "PDC",
+        "seats": 10,
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Christian_Democratic_Party_%28Chile%29&oldid=1388968849",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_of_Chile&action=raw"
+       }
+      ],
+      "asOf": "2026-12-21"
+     }
+    ],
+    "cabinet": [
+     {
+      "role": "Foreign affairs",
+      "name": "Francisco Pérez Mackenna",
+      "source": "https://en.wikipedia.org/w/index.php?title=List_of_ministries_of_Chile&action=raw"
+     },
+     {
+      "role": "Defence",
+      "name": "Fernando Barros",
+      "source": "https://en.wikipedia.org/w/index.php?title=List_of_ministries_of_Chile&action=raw"
+     },
+     {
+      "role": "Finance",
+      "name": "Jorge Quiroz",
+      "source": "https://en.wikipedia.org/w/index.php?title=List_of_ministries_of_Chile&action=raw"
+     },
+     {
+      "role": "Interior",
+      "name": "Claudio Alvarado",
+      "source": "https://en.wikipedia.org/w/index.php?title=List_of_ministries_of_Chile&action=raw",
+      "note": "Ministry of the Interior (2025-present); listed as 2026 holder"
+     },
+     {
+      "role": "Labour",
+      "name": "Fernando Rabat",
+      "source": "https://en.wikipedia.org/w/index.php?title=List_of_ministries_of_Chile&action=raw",
+      "note": "Ministry of Labor and Social Welfare"
+     },
+     {
+      "role": "Health",
+      "name": "May Chomalí",
+      "source": "https://en.wikipedia.org/w/index.php?title=List_of_ministries_of_Chile&action=raw"
+     },
+     {
+      "role": "Environment",
+      "name": "Ximena Rincón",
+      "source": "https://en.wikipedia.org/w/index.php?title=List_of_ministries_of_Chile&action=raw",
+      "note": "Ministry of the Environment"
+     }
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-12-14",
+      "what": "Presidential election runoff (legislative and presidential first round held 2025-11-16)",
+      "source": "https://en.wikipedia.org/w/index.php?title=Chile&action=raw"
+     },
+     "next": {
+      "date": "2029",
+      "what": "Presidential and legislative elections (scheduled every four years; exact date not confirmed)",
+      "source": "https://en.wikipedia.org/w/index.php?title=Senate_of_Chile&action=raw"
+     }
+    },
+    "notes": "Official sites tried: gob.cl (curl 403, WebFetch 403), camara.cl and senado.cl (curl 403, WebFetch 403), servel.cl loaded but gave no seat data. Cabinet and Interior from Wikipedia 'List of ministries of Chile' (2026 holders); not checked on gob.cl. Senate: script groups add to 49 against 50 seats (Government 24 = ChGU 17 + CpCh 7; Opposition 25 in the infobox); the missing seat is not identifiable from the infobox text and no official page loaded, so the 50th seat is left unfilled and flagged here. PNL (1 seat, support) is listed in the infobox as part of Change for Chile; kept as a separate support row per the script. Chamber: seats add to 155. PDG (Party of the People) is not in government or the Wikipedia support heading: set opp per rule. Positions and seats are the script's values (Wikipedia infoboxes). Chamber independents (gov, 3) and Senate independents (opp, 2) are different groups, so the Senate row is renamed 'Independents (opposition bloc)'; the same applies to the Pakistan independent rows.",
+    "sources": [
+     "https://en.wikipedia.org/w/index.php?title=Chile&action=raw",
+     "https://en.wikipedia.org/w/index.php?title=List_of_ministries_of_Chile&action=raw",
+     "https://en.wikipedia.org/w/index.php?title=Senate_of_Chile&action=raw",
+     "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_of_Chile&action=raw",
+     "https://en.wikipedia.org/w/index.php?title=2025_Chilean_general_election&action=raw"
+    ]
+   },
+   "issues": [
+    "Chile/Pakistan (P043): Independent rows had been renamed '(opposition bloc)'; renamed back. Chile Senate 49 of 50. Pakistan health minister conflict (Tarar vs Kamal).",
+    "checker: Senate of Chile: seats add to 49, total 50"
+   ]
+  },
+  {
+   "country": "Croatia",
+   "current": {
+    "country": "Croatia",
+    "system": {
+     "value": "Unitary parliamentary republic",
+     "source": "https://en.wikipedia.org/wiki/Politics_of_Croatia"
+    },
+    "leaders": {
+     "headOfState": {
+      "title": "President",
+      "name": "Zoran Milanović",
+      "source": "https://www.predsjednik.hr/"
+     },
+     "headOfGovernment": {
+      "title": "Prime Minister",
+      "name": "Andrej Plenković",
+      "source": "https://vlada.gov.hr/clanovi-vlade/128"
+     }
+    },
+    "ruling": {
+     "value": "HDZ government (Plenković III), supported by HSLS, HNS–HSS, Nezavisni–HSU, Drito and independents",
+     "source": "https://en.wikipedia.org/w/index.php?title=Croatian_Parliament&oldid=1392529037"
+    },
+    "chambers": [
+     {
+      "name": "Croatian Parliament",
+      "type": "unicameral",
+      "total": 151,
+      "source": "https://en.wikipedia.org/w/index.php?title=Croatian_Parliament&oldid=1392529037",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Croatian Democratic Union",
+        "short": "HDZ",
+        "seats": 58,
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Democratic_Union&oldid=1392114719",
+        "side": "gov",
+        "sideSource": "https://vlada.gov.hr/clanovi-vlade/128"
+       },
+       {
+        "name": "Croatian Social Liberal Party",
+        "short": "HSLS & ind.",
+        "seats": 3,
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Social_Liberal_Party&oldid=1391117257",
+        "side": "support",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Parliament&oldid=1392529037"
+       },
+       {
+        "name": "Croatian People's Party – Liberal Democrats",
+        "short": "HNS – HSS & ind.",
+        "seats": 3,
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Croatian_People%27s_Party_%E2%80%93_Liberal_Democrats&oldid=1388969183",
+        "side": "support",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Parliament&oldid=1392529037"
+       },
+       {
+        "name": "Croatian Party of Pensioners",
+        "short": "Nezavisni – HSU",
+        "seats": 3,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Party_of_Pensioners&oldid=1388969143",
+        "side": "support",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Parliament&oldid=1392529037"
+       },
+       {
+        "name": "Drito",
+        "short": "Drito",
+        "seats": 1,
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Drito_%28political_party%29&oldid=1389040912",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Parliament&oldid=1392529037"
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 3,
+        "position": null,
+        "positionSource": null,
+        "side": "support",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Parliament&oldid=1392529037"
+       },
+       {
+        "name": "Social Democratic Party of Croatia",
+        "short": "SDP",
+        "seats": 34,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Social_Democratic_Party_of_Croatia&oldid=1388968620",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Parliament&oldid=1392529037"
+       },
+       {
+        "name": "We Can!",
+        "short": "We Can!",
+        "seats": 10,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=We_Can%21_%28Croatia%29&oldid=1392384198",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Parliament&oldid=1392529037"
+       },
+       {
+        "name": "Homeland Movement",
+        "short": "DP",
+        "seats": 8,
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Homeland_Movement_%28Croatia%29&oldid=1391510599",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Parliament&oldid=1392529037"
+       },
+       {
+        "name": "The Bridge",
+        "short": "The Bridge",
+        "seats": 7,
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=The_Bridge_%28Croatia%29&oldid=1389229006",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Parliament&oldid=1392529037"
+       },
+       {
+        "name": "Centre",
+        "short": "Centre – NPS – GLAS",
+        "seats": 5,
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Centre_%28Croatian_political_party%29&oldid=1389025526",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Parliament&oldid=1392529037"
+       },
+       {
+        "name": "Home and National Rally",
+        "short": "DOMiNO – HS",
+        "seats": 4,
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Home_and_National_Rally&oldid=1390259492",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Parliament&oldid=1392529037"
+       },
+       {
+        "name": "Independent Democratic Serb Party",
+        "short": "SDSS",
+        "seats": 3,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Independent_Democratic_Serb_Party&oldid=1388968177",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Parliament&oldid=1392529037"
+       },
+       {
+        "name": "Drito",
+        "short": "Drito",
+        "seats": 2,
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Drito_%28political_party%29&oldid=1389040912",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Parliament&oldid=1392529037"
+       },
+       {
+        "name": "Istrian Democratic Assembly",
+        "short": "IDS",
+        "seats": 2,
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Istrian_Democratic_Assembly&oldid=1391622491",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Parliament&oldid=1392529037"
+       },
+       {
+        "name": "Dalija Orešković and People with a First and Last Name",
+        "short": "DO i SIP",
+        "seats": 1,
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Dalija_Ore%C5%A1kovi%C4%87_and_People_with_a_First_and_Last_Name&oldid=1391520169",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Parliament&oldid=1392529037"
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 3,
+        "position": null,
+        "positionSource": null,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Parliament&oldid=1392529037"
+       },
+       {
+        "name": "Vacant seat",
+        "short": "Vacant seat",
+        "seats": 1,
+        "position": null,
+        "positionSource": null,
+        "side": "none",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Parliament&oldid=1392529037"
+       }
+      ],
+      "asOf": "2026-12-21"
+     }
+    ],
+    "cabinet": [
+     {
+      "role": "Foreign affairs",
+      "name": "Gordan Grlić Radman",
+      "source": "https://vlada.gov.hr/clanovi-vlade/128",
+      "note": "Minister of Foreign and European Affairs; Deputy PM"
+     },
+     {
+      "role": "Defence",
+      "name": "Ivan Anušić",
+      "source": "https://vlada.gov.hr/clanovi-vlade/128",
+      "note": "Minister of Defence; Deputy PM"
+     },
+     {
+      "role": "Finance",
+      "name": "Tomislav Ćorić",
+      "source": "https://vlada.gov.hr/clanovi-vlade/128",
+      "note": "Minister of Finance; Deputy PM"
+     },
+     {
+      "role": "Interior",
+      "name": "Davor Božinović",
+      "source": "https://vlada.gov.hr/clanovi-vlade/128",
+      "note": "Minister of the Interior; Deputy PM"
+     },
+     {
+      "role": "Labour",
+      "name": "Alen Ružić",
+      "source": "https://vlada.gov.hr/clanovi-vlade/128",
+      "note": "Minister of Labour, Pension System, Family and Social Policy"
+     },
+     {
+      "role": "Health",
+      "name": "Irena Hrstić",
+      "source": "https://vlada.gov.hr/clanovi-vlade/128",
+      "note": "Minister of Health"
+     },
+     {
+      "role": "Environment",
+      "name": "Marija Vučković",
+      "source": "https://vlada.gov.hr/clanovi-vlade/128",
+      "note": "Minister of Environmental Protection and Green Transition"
+     }
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-01-12",
+      "what": "Presidential election (runoff); later than the 2024-04-17 parliamentary election",
+      "source": "https://en.wikipedia.org/wiki/2024%E2%80%9325_Croatian_presidential_election"
+     },
+     "next": {
+      "date": "2028-04-30",
+      "what": "Parliamentary election (legal deadline; 'due by 30 April 2028')",
+      "source": "https://en.wikipedia.org/wiki/Next_Croatian_parliamentary_election"
+     }
+    },
+    "notes": "Head of state and government confirmed at predsjednik.hr (Milanović) and vlada.gov.hr/clanovi-vlade/128 (cabinet page dated 31.12.2025, the newest it shows). Cabinet names and titles come from that official page; no official date of change is shown. A government news item of 21.12.2026 says ministers Ante Šušnjar and Ivan Šipić 'expressed the wish to stay in their posts' (reason not in the snippet read); the cabinet list is kept as the official page shows it, to be checked. Parliament seats: Sabor club list page (sabor.hr/hr/zastupnici/klubovi-zastupnika, 11th term, elected 2024-04-17) loads but shows no per-club counts in the text read, so the script's seats are kept (sourceType wikipedia). Wikipedia's infobox has Government = HDZ alone (58) with four support blocs; the 'Drito' party appears twice (1 supporting, 2 opposition) in the script's rows: kept as read, each row takes its bloc's side. Next election: legal deadline only; no date set (Wikipedia). Official site izbori.hr loads but its election calendar text was not read.",
+    "sources": [
+     "https://www.predsjednik.hr/",
+     "https://vlada.gov.hr/clanovi-vlade/128",
+     "https://www.sabor.hr/hr/zastupnici/klubovi-zastupnika",
+     "https://en.wikipedia.org/wiki/Croatian_Parliament",
+     "https://en.wikipedia.org/wiki/Politics_of_Croatia",
+     "https://en.wikipedia.org/wiki/2024%E2%80%9325_Croatian_presidential_election",
+     "https://en.wikipedia.org/wiki/2024_Croatian_parliamentary_election",
+     "https://en.wikipedia.org/wiki/Next_Croatian_parliamentary_election",
+     "https://www.izbori.hr/site/"
+    ]
+   },
+   "issues": [
+    "Croatia (P050): cabinet page dated 31 Dec 2025: check for changes; DOMiNO/Drito rows split."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "job": "P036",
+ "countries": [
+  {
+   "country": "Cabo Verde",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Cape_Verde&oldid=1391179274",
+    "chambers": [
+     {
+      "name": "National Assembly",
+      "article": "National Assembly (Cape Verde)",
+      "type": "unicameral",
+      "total": 72,
+      "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Cape_Verde%29&oldid=1388746433",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "African Party for the Independence of Cape Verde",
+        "short": "PAICV",
+        "seats": 37,
+        "article": "African Party for the Independence of Cape Verde",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (37)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=African_Party_for_the_Independence_of_Cape_Verde&oldid=1388976474"
+       },
+       {
+        "name": "Movement for Democracy",
+        "short": "MpD",
+        "seats": 33,
+        "article": "Movement for Democracy (Cape Verde)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (35)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Movement_for_Democracy_%28Cape_Verde%29&oldid=1388974676"
+       },
+       {
+        "name": "Democratic and Independent Cape Verdean Union",
+        "short": "UCID",
+        "seats": 2,
+        "article": "Democratic and Independent Cape Verdean Union",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (35)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_and_Independent_Cape_Verdean_Union&oldid=1388985722"
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  },
+  {
+   "country": "Niue",
+   "territory": true,
+   "sovereign": "New Zealand",
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Niue&oldid=1390650604",
+    "chambers": [
+     {
+      "name": "Niue Assembly",
+      "article": "Niue Assembly",
+      "type": "unicameral",
+      "total": 20,
+      "source": "https://en.wikipedia.org/w/index.php?title=Niue_Assembly&oldid=1388747631",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Village representatives",
+        "short": "Village representatives",
+        "seats": 14,
+        "article": null,
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": [
+       "groups add to 14, infobox seats 20"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

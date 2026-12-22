@@ -1,0 +1,352 @@
+[
+ {
+  "country": "Antigua and Barbuda",
+  "system": {
+   "value": "Parliamentary constitutional monarchy (unitary, bicameral)",
+   "source": "https://en.wikipedia.org/w/index.php?title=Antigua_and_Barbuda&action=raw"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "Monarch, represented by Governor-General",
+    "name": "Charles III (Governor-General Rodney Williams)",
+    "source": "https://en.wikipedia.org/w/index.php?title=Antigua_and_Barbuda&action=raw"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Gaston Browne",
+    "source": "https://ab.gov.ag/detail_template.php?page=government_info/minister_finance"
+   }
+  },
+  "ruling": {
+   "value": "Antigua and Barbuda Labour Party (single-party government)",
+   "source": "https://en.wikipedia.org/w/index.php?title=2026_Antiguan_general_election&action=raw"
+  },
+  "chambers": [
+   {
+    "name": "House of Representatives",
+    "type": "lower",
+    "total": 19,
+    "sourceType": "wikipedia",
+    "source": "https://en.wikipedia.org/w/index.php?title=2026_Antiguan_general_election&action=raw",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Antigua and Barbuda Labour Party",
+      "short": "Labour",
+      "seats": 15,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Antigua_and_Barbuda_Labour_Party&oldid=1388969015",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Antigua_and_Barbuda&action=raw"
+     },
+     {
+      "name": "United Progressive Party",
+      "short": "UPP",
+      "seats": 1,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=United_Progressive_Party&oldid=1389039019",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=2026_Antiguan_general_election&action=raw"
+     },
+     {
+      "name": "Barbuda People's Movement",
+      "short": "BPM",
+      "seats": 1,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Barbuda_People%27s_Movement&oldid=1389523697",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=2026_Antiguan_general_election&action=raw"
+     },
+     {
+      "name": "Ex officio and Speaker (non-party)",
+      "short": "Ex officio",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://ab.gov.ag/detail_template.php?page=government_info/parliament"
+     }
+    ]
+   },
+   {
+    "name": "Senate",
+    "type": "upper",
+    "total": 17,
+    "sourceType": "wikipedia",
+    "source": "https://en.wikipedia.org/w/index.php?title=Senate_(Antigua_and_Barbuda)&action=raw",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Antigua and Barbuda Labour Party",
+      "short": "Labour",
+      "seats": 11,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Antigua_and_Barbuda_Labour_Party&oldid=1388969015",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_(Antigua_and_Barbuda)&action=raw"
+     },
+     {
+      "name": "United Progressive Party",
+      "short": "UPP",
+      "seats": 4,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=United_Progressive_Party&oldid=1389039019",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_(Antigua_and_Barbuda)&action=raw"
+     },
+     {
+      "name": "Barbuda People's Movement",
+      "short": "BPM",
+      "seats": 1,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Barbuda_People%27s_Movement&oldid=1389523697",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_(Antigua_and_Barbuda)&action=raw"
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_(Antigua_and_Barbuda)&action=raw"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Paul Chet Greene",
+    "source": "https://ab.gov.ag/detail_template.php?page=government_info/minister_foreign_affairs",
+    "note": "Ministry of Foreign Affairs, Trade & Immigration; full name Everly Paul Chet Greene"
+   },
+   {
+    "role": "Defence",
+    "name": null,
+    "source": null,
+    "note": "No defence ministry on ab.gov.ag ministries list"
+   },
+   {
+    "role": "Finance",
+    "name": "Gaston Browne",
+    "source": "https://ab.gov.ag/detail_template.php?page=government_info/minister_finance",
+    "note": "Prime Minister; Ministry of Finance, Corporate Governance & PPP"
+   },
+   {
+    "role": "Interior",
+    "name": "Steadroy Benjamin",
+    "source": "https://ab.gov.ag/detail_template.php?page=government_info/minister_legal",
+    "note": "Ministry of Legal Affairs, Public Safety, Information and Labour (public safety covers police; no separate Interior ministry)"
+   },
+   {
+    "role": "Labour",
+    "name": "Steadroy Benjamin",
+    "source": "https://ab.gov.ag/detail_template.php?page=government_info/minister_legal",
+    "note": "Ministry of Legal Affairs, Public Safety, Information and Labour"
+   },
+   {
+    "role": "Health",
+    "name": "Michael Joseph",
+    "source": "https://ab.gov.ag/detail_template.php?page=government_info/minister_health",
+    "note": "Ministry of Health, Wellness, Environment and Civil Service Affairs"
+   },
+   {
+    "role": "Environment",
+    "name": "Michael Joseph",
+    "source": "https://ab.gov.ag/detail_template.php?page=government_info/minister_health",
+    "note": "Environment is in the Ministry of Health, Wellness, Environment and Civil Service Affairs"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2026-04-30",
+    "what": "House of Representatives general election",
+    "source": "https://en.wikipedia.org/w/index.php?title=2026_Antiguan_general_election&action=raw"
+   },
+   "next": {
+    "date": "2031",
+    "what": "House of Representatives general election (five-year term; no date set)",
+    "source": "https://en.wikipedia.org/w/index.php?title=House_of_Representatives_(Antigua_and_Barbuda)&action=raw"
+   }
+  },
+  "notes": "Official pages read: ab.gov.ag homepage, government_info/ministers, /ministries, /parliament, and minister_finance, minister_legal, minister_health, minister_foreign_affairs (all loaded with curl and show names). House: Labour 15, UPP 1, BPM 1 from the 2026 election article; script seats kept. The official Parliament page says the House has 19 members (17 elected, 1 ex officio, 1 Speaker): total set to 19 with a non-party row of 2. Senate: 17 appointed after the 2026 election (Labour 11, UPP 4, BPM 1, Independent 1), from the current Senate article; the government's Senate list was not read on the official site. Head of state: Charles III, represented by Governor-General Rodney Williams (Wikipedia). Positions from script (Wikipedia infoboxes). Defence: no ministry. Interior and Labour both sit with the Legal Affairs/Public Safety/Labour minister. Sides for UPP and BPM: opposition per the Senate article's Opposition heading and the 2026 article; BPM is a Barbuda-based party. Wikipedia used as the fallback for composition and sides.",
+  "sources": [
+   "https://ab.gov.ag",
+   "https://ab.gov.ag/detail_template.php?page=government_info/ministers",
+   "https://ab.gov.ag/detail_template.php?page=government_info/ministries",
+   "https://ab.gov.ag/detail_template.php?page=government_info/parliament",
+   "https://ab.gov.ag/detail_template.php?page=government_info/minister_finance",
+   "https://ab.gov.ag/detail_template.php?page=government_info/minister_legal",
+   "https://ab.gov.ag/detail_template.php?page=government_info/minister_health",
+   "https://ab.gov.ag/detail_template.php?page=government_info/minister_foreign_affairs",
+   "https://en.wikipedia.org/w/index.php?title=Antigua_and_Barbuda&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=2026_Antiguan_general_election&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Senate_(Antigua_and_Barbuda)&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=House_of_Representatives_(Antigua_and_Barbuda)&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Antigua_and_Barbuda&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Governor-General_of_Antigua_and_Barbuda&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Antigua_and_Barbuda&action=raw"
+  ]
+ },
+ {
+  "country": "Maldives",
+  "system": {
+   "value": "Unitary presidential republic",
+   "source": "https://en.wikipedia.org/w/index.php?title=Maldives&action=raw"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Mohamed Muizzu",
+    "source": "https://presidency.gov.mv/"
+   },
+   "headOfGovernment": {
+    "title": "President (no separate prime minister; the President heads the government)",
+    "name": "Mohamed Muizzu",
+    "source": "https://presidency.gov.mv/"
+   }
+  },
+  "ruling": {
+   "value": "People's National Congress with the Progressive Party of Maldives (PPM)",
+   "source": "https://en.wikipedia.org/w/index.php?title=2024_Maldivian_parliamentary_election&action=raw"
+  },
+  "chambers": [
+   {
+    "name": "People's Majlis",
+    "type": "unicameral",
+    "total": 93,
+    "sourceType": "wikipedia",
+    "source": "https://en.wikipedia.org/w/index.php?title=People's_Majlis&action=raw",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "People's National Congress",
+      "short": "PNC",
+      "seats": 74,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_National_Congress_%28Maldives%29&oldid=1392652073",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=2024_Maldivian_parliamentary_election&action=raw"
+     },
+     {
+      "name": "Maldivian Democratic Party",
+      "short": "MDP",
+      "seats": 13,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Maldivian_Democratic_Party&oldid=1388973010",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=2024_Maldivian_parliamentary_election&action=raw"
+     },
+     {
+      "name": "Maldives Development Alliance",
+      "short": "MDA",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://presidency.gov.mv/Government/Cabinet/16"
+     },
+     {
+      "name": "Jumhooree Party",
+      "short": "JP",
+      "seats": 1,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Jumhooree_Party&oldid=1389003507",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=2024_Maldivian_parliamentary_election&action=raw"
+     },
+     {
+      "name": "Maldives National Party",
+      "short": "MNP",
+      "seats": 1,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Maldives_National_Party&oldid=1389032845",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=2024_Maldivian_parliamentary_election&action=raw"
+     },
+     {
+      "name": "Independent",
+      "short": "IND",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=People's_Majlis&action=raw"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Iruthisham Adam",
+    "source": "https://presidency.gov.mv/Government/Cabinet/16",
+    "note": "Minister of Foreign Affairs"
+   },
+   {
+    "role": "Defence",
+    "name": "Hassan Rasheed",
+    "source": "https://presidency.gov.mv/Government/Cabinet/16",
+    "note": "Minister of Defence and National Service"
+   },
+   {
+    "role": "Finance",
+    "name": "Hassan Zareer",
+    "source": "https://presidency.gov.mv/Government/Cabinet/16",
+    "note": "Minister of Finance and Public Enterprises"
+   },
+   {
+    "role": "Interior",
+    "name": "Ali Ihusaan",
+    "source": "https://presidency.gov.mv/Government/Cabinet/16",
+    "note": "Minister of Homeland Security, Labour and Technology"
+   },
+   {
+    "role": "Labour",
+    "name": "Ali Ihusaan",
+    "source": "https://presidency.gov.mv/Government/Cabinet/16",
+    "note": "Minister of Homeland Security, Labour and Technology"
+   },
+   {
+    "role": "Health",
+    "name": "Geela Ali",
+    "source": "https://presidency.gov.mv/Government/Cabinet/16",
+    "note": "Minister of Health, Family and Welfare"
+   },
+   {
+    "role": "Environment",
+    "name": "Ali Shareef",
+    "source": "https://presidency.gov.mv/Government/Cabinet/16",
+    "note": "Minister of Climate Change, Environment and Energy"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2024-04-21",
+    "what": "People's Majlis (parliamentary) election",
+    "source": "https://en.wikipedia.org/w/index.php?title=2024_Maldivian_parliamentary_election&action=raw"
+   },
+   "next": {
+    "date": "2028",
+    "what": "Presidential election (five-year term; the parliamentary election is due 2029)",
+    "source": "https://en.wikipedia.org/w/index.php?title=2023_Maldivian_presidential_election&action=raw"
+   }
+  },
+  "notes": "presidency.gov.mv loads with curl and shows the President, Vice President and the cabinet page (Cabinet/16, dated Dec 2026). majlis.gov.mv, elections.gov.mv and foreign.gov.mv return 403 to curl, so the People's Majlis seats and the sides come from Wikipedia (fallback). Sides: MDA is in the cabinet (Ahmed Shiyam, Minister of Fisheries, Agriculture and Ocean Resources). JP and MNP: support is inferred only from the 2024 PNC pact (the PNC stepped aside in Maamigili and North Maafannu for Qasim Ibrahim and Mohamed Nazim, per the 2024 election article), not a signed agreement; NOT CONFIRMED, check before publishing. MNP declared itself opposition to MDP in 2022. MDA position is null (no political position in its Wikipedia infobox). Independents: none. Interior and Labour share Ali Ihusaan's ministry. Environment: Ali Shareef (Climate Change, Environment and Energy). Last = the 2024 legislative election, which is later than the Sept 2023 presidential one.",
+  "sources": [
+   "https://presidency.gov.mv/",
+   "https://presidency.gov.mv/Government/Cabinet/16",
+   "https://en.wikipedia.org/w/index.php?title=Maldives&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Politics_of_the_Maldives&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=2024_Maldivian_parliamentary_election&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=2023_Maldivian_presidential_election&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=People's_Majlis&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=People's_National_Congress_(Maldives)&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Maldives_National_Party&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Maldives_Development_Alliance&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Jumhooree_Party&action=raw"
+  ]
+ }
+]

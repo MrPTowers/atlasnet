@@ -1,0 +1,385 @@
+[
+ {
+  "country": "Iraq",
+  "system": {
+   "value": "Federal parliamentary constitutional republic",
+   "source": "https://en.wikipedia.org/w/index.php?title=Politics_of_Iraq&action=raw"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Nizar Amidi",
+    "source": "https://en.wikipedia.org/wiki/President_of_Iraq"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Ali al-Zaidi",
+    "source": "https://en.wikipedia.org/wiki/Prime_Minister_of_Iraq"
+   }
+  },
+  "ruling": {
+   "value": "Al-Zaidi Government (multi-party coalition, see chamber sides)",
+   "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_(Iraq)"
+  },
+  "chambers": [
+   {
+    "name": "Council of Representatives",
+    "type": "unicameral",
+    "total": 329,
+    "source": "https://en.wikipedia.org/w/index.php?title=Council_of_Representatives_%28Iraq%29&oldid=1390484992",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Reconstruction and Development Coalition",
+      "short": "RDC",
+      "seats": 46,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Reconstruction_and_Development_Coalition&oldid=1389039925",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Council_of_Ministers_(Iraq)"
+     },
+     {
+      "name": "State of Law Coalition",
+      "short": "State of Law",
+      "seats": 29,
+      "position": "big-tent",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=State_of_Law_Coalition&oldid=1389005692",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Council_of_Ministers_(Iraq)"
+     },
+     {
+      "name": "Al Sadiqoun Bloc",
+      "short": "Al Sadiqoun",
+      "seats": 27,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Al-Sadiqoun_Bloc&oldid=1390494924",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Council_of_Ministers_(Iraq)"
+     },
+     {
+      "name": "Progress Party",
+      "short": "Takadum",
+      "seats": 27,
+      "position": "big-tent",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Progress_Party_%28Iraq%29&oldid=1389032442",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Council_of_Ministers_(Iraq)"
+     },
+     {
+      "name": "Kurdistan Democratic Party",
+      "short": "KDP",
+      "seats": 26,
+      "position": "big-tent",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Kurdistan_Democratic_Party&oldid=1389008219",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Council_of_Ministers_(Iraq)"
+     },
+     {
+      "name": "Badr Organisation",
+      "short": "Badr Organisation",
+      "seats": 18,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Badr_Organization&oldid=1388977910",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Council_of_Ministers_(Iraq)"
+     },
+     {
+      "name": "Patriotic Union of Kurdistan",
+      "short": "PUK",
+      "seats": 15,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Patriotic_Union_of_Kurdistan&oldid=1388966040",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Council_of_Ministers_(Iraq)"
+     },
+     {
+      "name": "Azem Alliance",
+      "short": "Azem Alliance",
+      "seats": 15,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Azem_Alliance&oldid=1389033621",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Council_of_Ministers_(Iraq)"
+     },
+     {
+      "name": "Babylon Movement",
+      "short": "Babylon Movement",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": null,
+      "sideSource": null
+     },
+     {
+      "name": "Alliance of Nation State Forces",
+      "short": "Alliance of Nation State Forces",
+      "seats": 18,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Alliance_of_Nation_State_Forces&oldid=1389040709",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Council_of_Representatives_(Iraq)&action=raw"
+     },
+     {
+      "name": "Al-Asas",
+      "short": "Al-Asas",
+      "seats": 8,
+      "position": null,
+      "positionSource": null,
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Council_of_Representatives_(Iraq)&action=raw"
+     },
+     {
+      "name": "Tasmim Alliance",
+      "short": "Tasmim Alliance",
+      "seats": 6,
+      "position": null,
+      "positionSource": null,
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Council_of_Representatives_(Iraq)&action=raw"
+     },
+     {
+      "name": "Kataib Hezbollah",
+      "short": "Huqouq Movement",
+      "seats": 6,
+      "position": null,
+      "positionSource": null,
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Council_of_Representatives_(Iraq)&action=raw"
+     },
+     {
+      "name": "Al-Siyadah",
+      "short": "Al-Siyadah",
+      "seats": 8,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Council_of_Representatives_(Iraq)&action=raw"
+     },
+     {
+      "name": "Ishraqat Kanoon",
+      "short": "Ishraqat Kanoon",
+      "seats": 8,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Ishraqat_Kanoon&oldid=1389035965",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Council_of_Representatives_(Iraq)&action=raw"
+     },
+     {
+      "name": "Other parties and reserved seats (not itemised in source)",
+      "short": "Others",
+      "seats": 70,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Council_of_Representatives_(Iraq)&action=raw"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Fuad Hussein",
+    "source": "https://mofa.gov.iq/",
+    "note": "Minister of Foreign Affairs; mofa.gov.iq news of 15 Dec 2026 also calls him acting Deputy Prime Minister"
+   },
+   {
+    "role": "Defence",
+    "name": "Nayif al-Shammari",
+    "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_(Iraq)",
+    "note": "Defense Minister (Wikipedia spelling)"
+   },
+   {
+    "role": "Finance",
+    "name": "Falih al-Sari",
+    "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_(Iraq)",
+    "note": "Finance Minister"
+   },
+   {
+    "role": "Interior",
+    "name": "Yassir al-Maliki",
+    "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_(Iraq)",
+    "note": "Interior Minister"
+   },
+   {
+    "role": "Labour",
+    "name": "Muhammad al-Musawi",
+    "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_(Iraq)",
+    "note": "Labour and Social Affairs Minister"
+   },
+   {
+    "role": "Health",
+    "name": "Abdul-Hussein al-Mousawi",
+    "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_(Iraq)",
+    "note": "Health Minister"
+   },
+   {
+    "role": "Environment",
+    "name": "Sarwa Abdulwahid",
+    "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_(Iraq)",
+    "note": "Environment Minister"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-11-11",
+    "what": "Legislative election (certified by the Federal Supreme Court on 14 Dec 2025)",
+    "source": "https://en.wikipedia.org/wiki/2025_Iraqi_parliamentary_election"
+   },
+   "next": {
+    "date": "2029",
+    "what": "Legislative election (legal deadline: by 2029)",
+    "source": "https://en.wikipedia.org/w/index.php?title=Council_of_Representatives_(Iraq)&action=raw"
+   }
+  },
+  "notes": "Official pages tried: mofa.gov.iq (read, names the Foreign Minister), mof.gov.iq/en (read, no minister name; ministercv.aspx has no text), cabinet.iq and cabinet.iq/en (JS shell only, no names), presidency.iq (403), parliament (403 / unresolved), mod/moi/moen/moe/moel (no response or 404/525). Leaders, cabinet and sides come from the Wikipedia pages cited (Council of Ministers table, 'since' dates 14 May and 15 Oct 2026). Babylon Movement is in the infobox Cabinet heading (205) but holds no post in the Council of Ministers table: side null. Chamber: Wikipedia infobox lists 259 seats from named parties; its 'Others' footnote (59) and 'Reserved' (10) do not reconcile with the 329 total, so the remaining 70 seats are one row with side none. Non-Cabinet parties (Alliance of Nation State Forces, Al-Asas, Tasmim, Kataib Hezbollah) are set to support from the infobox's State Administration Assembly grouping; no signed support agreement was read. Justice and Unity Party holds the Communications post but has no seats row in the script. Federation Council not constituted (de facto unicameral). Position null (no political position in the party's Wikipedia infobox, so none copied): Al-Asas, Tasmim Alliance, Kataib Hezbollah (Huqouq Movement), Al-Siyadah. Babylon Movement side null is explained above.",
+  "sources": [
+   "https://en.wikipedia.org/w/index.php?title=Council_of_Representatives_(Iraq)&action=raw",
+   "https://en.wikipedia.org/wiki/Council_of_Ministers_(Iraq)",
+   "https://en.wikipedia.org/w/index.php?title=Politics_of_Iraq&action=raw",
+   "https://en.wikipedia.org/wiki/President_of_Iraq",
+   "https://en.wikipedia.org/wiki/Prime_Minister_of_Iraq",
+   "https://en.wikipedia.org/wiki/2025_Iraqi_parliamentary_election",
+   "https://mofa.gov.iq/",
+   "https://mof.gov.iq/en",
+   "https://www.aljazeera.com/news/2026/10/16/iraq-parliament-approves-al-zaidis-cabinet-amid-growing-economic-concerns"
+  ]
+ },
+ {
+  "country": "Turkmenistan",
+  "system": {
+   "value": "presidential republic",
+   "source": "https://en.wikipedia.org/w/index.php?title=Politics_of_Turkmenistan&action=raw"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Serdar Berdimuhamedov",
+    "source": "https://www.turkmenistan.gov.tm/en"
+   },
+   "headOfGovernment": {
+    "title": "President (Chairman of the Cabinet of Ministers)",
+    "name": "Serdar Berdimuhamedov",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Ministers_(Turkmenistan)"
+   }
+  },
+  "ruling": {
+   "value": "Democratic Party of Turkmenistan",
+   "source": "https://en.wikipedia.org/wiki/Assembly_of_Turkmenistan"
+  },
+  "chambers": [
+   {
+    "name": "Assembly of Turkmenistan",
+    "type": "unicameral",
+    "total": 125,
+    "source": "https://en.wikipedia.org/w/index.php?title=Assembly_of_Turkmenistan&oldid=1388747568",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Democratic Party of Turkmenistan",
+      "short": "TDP",
+      "seats": 65,
+      "position": "big-tent",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Party_of_Turkmenistan&oldid=1390936620",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Assembly_of_Turkmenistan"
+     },
+     {
+      "name": "Agrarian Party of Turkmenistan",
+      "short": "TAP",
+      "seats": 24,
+      "position": null,
+      "positionSource": null,
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/Assembly_of_Turkmenistan"
+     },
+     {
+      "name": "Party of Industrialists and Entrepreneurs of Turkmenistan",
+      "short": "TSTP",
+      "seats": 18,
+      "position": null,
+      "positionSource": null,
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/Assembly_of_Turkmenistan"
+     },
+     {
+      "name": "Independents",
+      "short": "Independents",
+      "seats": 18,
+      "position": null,
+      "positionSource": null,
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/Assembly_of_Turkmenistan"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Raşit Meredow",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Ministers_(Turkmenistan)",
+    "note": "Minister of Foreign Affairs; also First Deputy Chairman of the Cabinet"
+   },
+   {
+    "role": "Defence",
+    "name": "Begenç Gundogdyev",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Ministers_(Turkmenistan)",
+    "note": "Minister of Defense"
+   },
+   {
+    "role": "Finance",
+    "name": "Mämmetguly Astanagulow",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Ministers_(Turkmenistan)",
+    "note": "Minister of Finance and Economics"
+   },
+   {
+    "role": "Interior",
+    "name": "Muhammet Hydyrow",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Ministers_(Turkmenistan)",
+    "note": "Minister of Internal Affairs"
+   },
+   {
+    "role": "Labour",
+    "name": "Muhammedseýit Silapow",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Ministers_(Turkmenistan)",
+    "note": "Minister of Labor and Social Protection"
+   },
+   {
+    "role": "Health",
+    "name": "Myratberdi Gaýypow",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Ministers_(Turkmenistan)",
+    "note": "Minister of Health and Medical Industry"
+   },
+   {
+    "role": "Environment",
+    "name": "Öwezgeldi Goşjanow",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Ministers_(Turkmenistan)",
+    "note": "Minister of Environment"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2023-03-26",
+    "what": "Legislative election (Mejlis)",
+    "source": "https://en.wikipedia.org/wiki/Assembly_of_Turkmenistan"
+   },
+   "next": {
+    "date": "2028",
+    "what": "Legislative election (Mejlis), next scheduled",
+    "source": "https://en.wikipedia.org/wiki/Assembly_of_Turkmenistan"
+   }
+  },
+  "notes": "Official pages tried: turkmenistan.gov.tm/en (read: names President Serdar Berdimuhamedov; no minister or chairman names), mfa.gov.tm/en (read: no minister name), mejlis.gov.tm/en (404), mejlis.gov.tm (Turkmen, names no chair). President Serdar Berdimuhamedov is also Chairman of the Cabinet of Ministers per the Wikipedia cabinet article (the official page does not name the chairman). Ministers, Assembly chair Dünýägözel Gulmanowa (6 Apr 2023) and sides come from Wikipedia (fallback, marked). Assembly seats 65+24+18+18 = 125 from the infobox; 'Supported by' parties set to support from the infobox grouping; Independents set to support on the same grouping (no individual alignment read). Position null for Agrarian Party and Party of Industrialists and Entrepreneurs: no political position in their Wikipedia infobox, so none copied. Only one legislature: the People's Council (restored 2018, chaired by the National Leader since Jan 2023) is not an elected chamber and is not listed.",
+  "sources": [
+   "https://en.wikipedia.org/w/index.php?title=Politics_of_Turkmenistan&action=raw",
+   "https://en.wikipedia.org/wiki/Assembly_of_Turkmenistan",
+   "https://en.wikipedia.org/wiki/Cabinet_of_Ministers_(Turkmenistan)",
+   "https://www.turkmenistan.gov.tm/en",
+   "https://mfa.gov.tm/en",
+   "https://mejlis.gov.tm/"
+  ]
+ }
+]

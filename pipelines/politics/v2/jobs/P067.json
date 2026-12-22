@@ -1,0 +1,179 @@
+{
+ "job": "P067",
+ "countries": [
+  {
+   "country": "Eswatini",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Eswatini&oldid=1392544908",
+    "chambers": [
+     {
+      "name": "Senate of Eswatini",
+      "article": "Senate of Eswatini",
+      "type": "upper",
+      "total": 31,
+      "source": "https://en.wikipedia.org/w/index.php?title=Senate_of_Eswatini&oldid=1388746673",
+      "sourceType": "wikipedia",
+      "parties": [],
+      "flags": [
+       "no political groups in the infobox"
+      ]
+     },
+     {
+      "name": "House of Assembly of Eswatini",
+      "article": "House of Assembly of Eswatini",
+      "type": "lower",
+      "total": 76,
+      "source": "https://en.wikipedia.org/w/index.php?title=House_of_Assembly_of_Eswatini&oldid=1392128045",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Independents",
+        "short": "Independents",
+        "seats": 59,
+        "article": "Independent politician",
+        "wikiBloc": "none",
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Nominated",
+        "short": "Nominated",
+        "seats": 10,
+        "article": null,
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Attorney general",
+        "short": "Attorney general",
+        "seats": 1,
+        "article": "Attorney general",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": [
+       "groups add to 70, infobox seats 76"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "country": "Slovakia",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Slovakia&oldid=1389521675",
+    "chambers": [
+     {
+      "name": "National Council of Slovakia",
+      "article": "National Council of Slovakia",
+      "type": "unicameral",
+      "total": 150,
+      "source": "https://en.wikipedia.org/w/index.php?title=National_Council_of_Slovakia&oldid=1388743157",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Direction – Social Democracy",
+        "short": "Smer",
+        "seats": 41,
+        "article": "Direction – Social Democracy",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Fico's Fourth Cabinet) (78)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Direction_%E2%80%93_Social_Democracy&oldid=1392322942"
+       },
+       {
+        "name": "Voice – Social Democracy",
+        "short": "Hlas",
+        "seats": 25,
+        "article": "Voice – Social Democracy",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Fico's Fourth Cabinet) (78)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Voice_%E2%80%93_Social_Democracy&oldid=1391218048"
+       },
+       {
+        "name": "Slovak National Party",
+        "short": "SNS",
+        "seats": 8,
+        "article": "Slovak National Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Fico's Fourth Cabinet) (78)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Slovak_National_Party&oldid=1388977701"
+       },
+       {
+        "name": "Non-affiliated",
+        "short": "Non-affiliated",
+        "seats": 4,
+        "article": null,
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Fico's Fourth Cabinet) (78)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Progressive Slovakia",
+        "short": "PS",
+        "seats": 33,
+        "article": "Progressive Slovakia",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (72)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Progressive_Slovakia&oldid=1391631969"
+       },
+       {
+        "name": "Slovakia",
+        "short": "S – ZĽ",
+        "seats": 12,
+        "article": "Slovakia (political movement)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (72)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Slovakia_Movement&oldid=1392220165"
+       },
+       {
+        "name": "Christian Democratic Movement",
+        "short": "KDH",
+        "seats": 12,
+        "article": "Christian Democratic Movement",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (72)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Christian_Democratic_Movement&oldid=1391867706"
+       },
+       {
+        "name": "Freedom and Solidarity",
+        "short": "SaS",
+        "seats": 12,
+        "article": "Freedom and Solidarity",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (72)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Freedom_and_Solidarity&oldid=1389006778"
+       },
+       {
+        "name": "Non-affiliated",
+        "short": "Non-affiliated",
+        "seats": 3,
+        "article": null,
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (72)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  }
+ ]
+}

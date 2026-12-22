@@ -1,0 +1,412 @@
+[
+ {
+  "country": "British Virgin Islands",
+  "system": {
+   "value": "Parliamentary constitutional monarchy (British Overseas Territory)",
+   "source": "https://en.wikipedia.org/wiki/Government_of_the_British_Virgin_Islands"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "Monarch (represented by Governor Daniel Pruce)",
+    "name": "King Charles III",
+    "source": "https://gov.vg/news/remarks-governor-daniel-pruce-press-conference-7th-may-2026"
+   },
+   "headOfGovernment": {
+    "title": "Premier",
+    "name": "Natalio Wheatley",
+    "source": "https://www.gov.vg/premiers-office"
+   }
+  },
+  "ruling": {
+   "value": "Virgin Islands Party-led coalition with Progressives United",
+   "source": "https://en.wikipedia.org/wiki/Progressives_United_(political_party)"
+  },
+  "chambers": [
+   {
+    "name": "House of Assembly of the British Virgin Islands",
+    "type": "unicameral",
+    "total": 15,
+    "source": "https://en.wikipedia.org/w/index.php?title=House_of_Assembly_of_the_British_Virgin_Islands&oldid=1389400053",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Virgin Islands Party",
+      "short": "VIP",
+      "seats": 7,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://www.gov.vg/premiers-office"
+     },
+     {
+      "name": "Progressive Virgin Islands Movement",
+      "short": "PVIM",
+      "seats": 3,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Government_of_the_British_Virgin_Islands"
+     },
+     {
+      "name": "National Democratic Party",
+      "short": "NDP",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Democratic_Party_(British_Virgin_Islands)"
+     },
+     {
+      "name": "Progressives United",
+      "short": "PU",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Progressives_United_(political_party)"
+     },
+     {
+      "name": "Ex officio member",
+      "short": "Ex officio",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Government_of_the_British_Virgin_Islands"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": null,
+    "source": null,
+    "note": "No ministry. Foreign affairs is a UK responsibility; the Constitution delegates some external matters to the Premier (Wikipedia Government article). Not sourced to a named minister."
+   },
+   {
+    "role": "Defence",
+    "name": null,
+    "source": null,
+    "note": "No ministry; defence is a UK responsibility."
+   },
+   {
+    "role": "Finance",
+    "name": "Natalio Wheatley",
+    "source": "https://www.gov.vg/ministry-finance",
+    "note": "Premier and Minister of Finance"
+   },
+   {
+    "role": "Interior",
+    "name": null,
+    "source": null,
+    "note": "No interior ministry on the gov.vg ministries list (https://www.gov.vg/ministries)."
+   },
+   {
+    "role": "Labour",
+    "name": null,
+    "source": null,
+    "note": "No labour ministry on the gov.vg ministries list; social development sits under Health and Social Development (Vincent Wheatley)."
+   },
+   {
+    "role": "Health",
+    "name": "Vincent Wheatley",
+    "source": "https://www.gov.vg/ministry-health-and-social-development",
+    "note": "Minister for Health and Social Development"
+   },
+   {
+    "role": "Environment",
+    "name": "Julian Fraser",
+    "source": "https://www.gov.vg/ministry-environment-natural-resources-and-climate-change",
+    "note": "Minister of Environment, Natural Resources and Climate Change"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2023-04-24",
+    "what": "General election",
+    "source": "https://en.wikipedia.org/wiki/2023_British_Virgin_Islands_general_election"
+   },
+   "next": {
+    "date": "2027",
+    "what": "General election (no date set; the House must be dissolved within four years of its first sitting)",
+    "source": "https://en.wikipedia.org/wiki/2023_British_Virgin_Islands_general_election"
+   }
+  },
+  "notes": "Governor resolved: Daniel Pruce is Governor (gov.vg remarks 7 May 2026; gov.uk 'Governor to the British Virgin Islands' lists Daniel Pruce; acting governors in 2026 named on gov.vg). The 'John Rankin' name in the first pass was not found in any source and is dropped. House seats: the script's figures (VIP 7, PVIM 3, NDP 2, PU 1, ex officio 2) were kept because they match the current Wikipedia House of Assembly infobox (fetched wikitext, 15 seats). The 2023 election table (VIP 6, PVIM 3, NDP 3, PU 1, plus Speaker/AG) differs: the VIP 7 / NDP 2 split likely reflects a mid-term change, but no source found says so, so this is still open. Official pages tried: legco.gov.vg (curl returned no response, 000); gov.vg premiers-office, ministries, government (load with curl). Deputy Premier: not confirmed on gov.vg; the Progressives United article says Julian Fraser (not verified here). Positions: VIP, PVIM, NDP and PU infoboxes have no political-position field, so all are null. Sides: VIP gov (ruling per Government article and gov.vg), PVIM opposition (Leader of the Opposition per House infobox), NDP and PU per their Wikipedia articles, as before. Cabinet nulls: Foreign affairs and Defence are UK responsibilities; Interior and Labour have no ministry on gov.vg's list.",
+  "sources": [
+   "https://www.gov.vg/premiers-office",
+   "https://www.gov.vg/ministry-finance",
+   "https://www.gov.vg/ministry-health-and-social-development",
+   "https://www.gov.vg/ministry-environment-natural-resources-and-climate-change",
+   "https://www.gov.vg/ministries-and-departments",
+   "https://www.gov.vg/ministry-education-youth-affairs-and-sports",
+   "https://www.gov.vg/ministry-communications-and-works",
+   "https://en.wikipedia.org/wiki/Government_of_the_British_Virgin_Islands",
+   "https://en.wikipedia.org/wiki/Progressives_United_(political_party)",
+   "https://en.wikipedia.org/wiki/National_Democratic_Party_(British_Virgin_Islands)",
+   "https://en.wikipedia.org/wiki/Virgin_Islands_Party",
+   "https://en.wikipedia.org/wiki/Progressive_Virgin_Islands_Movement",
+   "https://en.wikipedia.org/wiki/2023_British_Virgin_Islands_general_election",
+   "https://en.wikipedia.org/w/index.php?title=House_of_Assembly_of_the_British_Virgin_Islands&oldid=1389400053",
+   "https://gov.vg/news/remarks-governor-daniel-pruce-press-conference-7th-may-2026",
+   "https://www.gov.uk/government/people/daniel-pruce--2",
+   "https://en.wikipedia.org/w/index.php?title=House_of_Assembly_of_the_British_Virgin_Islands&action=raw"
+  ]
+ },
+ {
+  "country": "Cameroon",
+  "system": {
+   "value": "Unitary presidential republic (dominant-party, authoritarian)",
+   "source": "https://en.wikipedia.org/w/index.php?title=Cameroon&action=raw"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Paul Biya",
+    "source": "https://www.prc.cm"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Joseph Dion Ngute",
+    "source": "https://en.wikipedia.org/w/index.php?title=Prime_Minister_of_Cameroon&action=raw"
+   }
+  },
+  "ruling": {
+   "value": "Cameroon People's Democratic Movement (CPDM)",
+   "source": "https://en.wikipedia.org/w/index.php?title=Ngute_government&action=raw"
+  },
+  "chambers": [
+   {
+    "name": "Senate",
+    "type": "upper",
+    "total": 100,
+    "source": "https://en.wikipedia.org/w/index.php?title=Senate_%28Cameroon%29&oldid=1388757066",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Cameroon People's Democratic Movement",
+      "short": "CPDM",
+      "seats": 94,
+      "position": "big-tent",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Cameroon_People%27s_Democratic_Movement&oldid=1388968893",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Ngute_government&action=raw"
+     },
+     {
+      "name": "National Union for Democracy and Progress",
+      "short": "NUDP",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Ngute_government&action=raw"
+     },
+     {
+      "name": "Front for the National Salvation of Cameroon",
+      "short": "CNSF",
+      "seats": 1,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Cameroon_National_Salvation_Front&oldid=1389040334",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Ngute_government&action=raw"
+     },
+     {
+      "name": "Social Democratic Front",
+      "short": "SDF",
+      "seats": 1,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Social_Democratic_Front_%28Cameroon%29&oldid=1388969114",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Ngute_government&action=raw"
+     },
+     {
+      "name": "Movement for the Defence of the Republic",
+      "short": "MDR",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Ngute_government&action=raw"
+     },
+     {
+      "name": "Alliance for Democracy and Development",
+      "short": "NADP",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Ngute_government&action=raw"
+     },
+     {
+      "name": "Union of the Peoples of Cameroon",
+      "short": "UPC",
+      "seats": 1,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Union_of_the_Peoples_of_Cameroon&oldid=1392387823",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Ngute_government&action=raw"
+     }
+    ],
+    "asOf": "2026-12-21"
+   },
+   {
+    "name": "National Assembly",
+    "type": "lower",
+    "total": 180,
+    "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Cameroon%29&oldid=1388747252",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Cameroon People's Democratic Movement",
+      "short": "CPDM",
+      "seats": 152,
+      "position": "big-tent",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Cameroon_People%27s_Democratic_Movement&oldid=1388968893",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Ngute_government&action=raw"
+     },
+     {
+      "name": "National Union for Democracy and Progress",
+      "short": "UNDP",
+      "seats": 7,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Ngute_government&action=raw"
+     },
+     {
+      "name": "Social Democratic Front",
+      "short": "SDF",
+      "seats": 5,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Social_Democratic_Front_%28Cameroon%29&oldid=1388969114",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Ngute_government&action=raw"
+     },
+     {
+      "name": "Cameroonian Party for National Reconciliation",
+      "short": "CPNR",
+      "seats": 5,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Cameroonian_Party_for_National_Reconciliation&oldid=1391355468",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Ngute_government&action=raw"
+     },
+     {
+      "name": "Cameroon Democratic Union",
+      "short": "UDC",
+      "seats": 4,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Ngute_government&action=raw"
+     },
+     {
+      "name": "Front for the National Salvation of Cameroon",
+      "short": "FNSC",
+      "seats": 3,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Cameroon_National_Salvation_Front&oldid=1389040334",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Ngute_government&action=raw"
+     },
+     {
+      "name": "Movement for the Defence of the Republic",
+      "short": "MDR",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Ngute_government&action=raw"
+     },
+     {
+      "name": "Union of Socialist Movements",
+      "short": "USM",
+      "seats": 2,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Union_of_Socialist_Movements&oldid=1389040338",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Ngute_government&action=raw"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Lejeune Mbella Mbella",
+    "source": "https://en.wikipedia.org/w/index.php?title=Ngute_government&action=raw",
+    "note": "Minister of Foreign Affairs (Wikipedia table)"
+   },
+   {
+    "role": "Defence",
+    "name": "Joseph Beti Assomo",
+    "source": "https://en.wikipedia.org/w/index.php?title=Ngute_government&action=raw",
+    "note": "Minister Delegate to the Presidency in charge of Defence"
+   },
+   {
+    "role": "Finance",
+    "name": "Louis-Paul Motazé",
+    "source": "https://en.wikipedia.org/w/index.php?title=Ngute_government&action=raw",
+    "note": "title as listed in the table ('Minister of Finance'); unverified, see notes"
+   },
+   {
+    "role": "Interior",
+    "name": "Paul Atanga Nji",
+    "source": "https://en.wikipedia.org/w/index.php?title=Ngute_government&action=raw",
+    "note": "Minister for Territorial Administration (Interior equivalent)"
+   },
+   {
+    "role": "Labour",
+    "name": "Grégoire Owona",
+    "source": "https://en.wikipedia.org/w/index.php?title=Ngute_government&action=raw",
+    "note": "Minister of Labor and Social Security; Employment & Vocational Training: Moununa Foutsou (acting) since 24 June 2025"
+   },
+   {
+    "role": "Health",
+    "name": "Madeleine Tchuente",
+    "source": "https://en.wikipedia.org/w/index.php?title=Ngute_government&action=raw",
+    "note": "Minister of Public Health"
+   },
+   {
+    "role": "Environment",
+    "name": "Pierre Hélé",
+    "source": "https://en.wikipedia.org/w/index.php?title=Ngute_government&action=raw",
+    "note": "Minister of Environment, Nature Protection and Sustainable Development"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-10-12",
+    "what": "Presidential election",
+    "source": "https://en.wikipedia.org/w/index.php?title=2025_Cameroonian_presidential_election&action=raw"
+   },
+   "next": {
+    "date": "2027-02-07",
+    "what": "Legislative election (all 180 seats)",
+    "source": "https://en.wikipedia.org/wiki/2027_Cameroonian_parliamentary_election"
+   }
+  },
+  "notes": "Legislative election: the 2026 article redirects to '2027 Cameroonian parliamentary election' (wikitext), which gives 7 February 2027. The National Assembly infobox's '17 March 2026' is stale and was not used. No certified 2026 result, so the 2020 composition is kept (sourceType wikipedia). Government: no new cabinet found. A web search (late 2026 reports) says Joseph Dion Ngute still heads government, and a new team was still pending in January 2026. So the Ngute government table is kept as the current one. Still open: the table is undated and mixes 2019 entries with 2025 changes; Finance (Louis-Paul Motazé) is unverified. Official pages tried (curl): prc.cm, spm.gov.cm, assnat.cm, senat.cm, minsante.cm, elecam.cm; none gave a minister list. Side: UNDP and FSNC moved to opposition in 2025 per the Ngute government article. Positions null where no infobox position: NUDP/UNDP, MDR, NADP, UDC. ",
+  "sources": [
+   "https://www.prc.cm",
+   "https://www.spm.gov.cm",
+   "https://www.assnat.cm",
+   "https://www.senat.cm",
+   "https://www.minsante.cm",
+   "https://www.elecam.cm",
+   "https://en.wikipedia.org/w/index.php?title=Cameroon&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Ngute_government&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Prime_Minister_of_Cameroon&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Joseph_Ngute&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=2025_Cameroonian_presidential_election&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=2026_Cameroonian_parliamentary_election&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Senate_(Cameroon)&action=raw",
+   "https://en.wikipedia.org/wiki/2027_Cameroonian_parliamentary_election",
+   "https://en.wikipedia.org/w/index.php?title=2027_Cameroonian_parliamentary_election&action=raw"
+  ]
+ }
+]

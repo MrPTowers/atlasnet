@@ -1,0 +1,327 @@
+{
+ "job": "R048",
+ "countries": [
+  {
+   "country": "Tuvalu",
+   "current": {
+    "country": "Tuvalu",
+    "system": {
+     "value": "Constitutional monarchy",
+     "source": "https://en.wikipedia.org/wiki/Tuvalu"
+    },
+    "leaders": {
+     "headOfState": {
+      "title": "Monarch",
+      "name": "Charles III",
+      "source": "https://en.wikipedia.org/wiki/Tuvalu"
+     },
+     "headOfGovernment": {
+      "title": "Prime Minister",
+      "name": "Feleti Teo",
+      "source": "https://en.wikipedia.org/wiki/Teo_ministry"
+     }
+    },
+    "ruling": {
+     "value": "Teo Ministry (no formal parties)",
+     "source": "https://en.wikipedia.org/wiki/Parliament_of_Tuvalu"
+    },
+    "chambers": [
+     {
+      "name": "Parliament of Tuvalu",
+      "type": "unicameral",
+      "total": 16,
+      "source": "https://en.wikipedia.org/w/index.php?title=Parliament_of_Tuvalu&oldid=1388747282",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Teo Ministry",
+        "short": "Government",
+        "seats": 10,
+        "position": null,
+        "positionSource": null,
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Teo_ministry"
+       },
+       {
+        "name": "Opposition",
+        "short": "Opposition",
+        "seats": 6,
+        "position": null,
+        "positionSource": null,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/Parliament_of_Tuvalu"
+       }
+      ],
+      "asOf": "2026-12-21"
+     }
+    ],
+    "cabinet": [
+     {
+      "role": "Foreign affairs",
+      "name": "Paulson Panapa",
+      "source": "https://en.wikipedia.org/wiki/Teo_ministry",
+      "note": "Minister for Foreign Affairs, Labour, and Trade"
+     },
+     {
+      "role": "Defence",
+      "name": null,
+      "source": null,
+      "note": "no defence ministry in the Teo Ministry table"
+     },
+     {
+      "role": "Finance",
+      "name": "Panapasi Nelesoni",
+      "source": "https://en.wikipedia.org/wiki/Teo_ministry",
+      "note": "Deputy Prime Minister and Minister of Finance and Development"
+     },
+     {
+      "role": "Interior",
+      "name": "Maina Talia",
+      "source": "https://en.wikipedia.org/wiki/Teo_ministry",
+      "note": "Minister for Home Affairs, Climate Change, and Environment"
+     },
+     {
+      "role": "Labour",
+      "name": "Paulson Panapa",
+      "source": "https://en.wikipedia.org/wiki/Teo_ministry",
+      "note": "Minister for Foreign Affairs, Labour, and Trade"
+     },
+     {
+      "role": "Health",
+      "name": "Tuafafa Latasi",
+      "source": "https://en.wikipedia.org/wiki/Teo_ministry",
+      "note": "Minister for Health and Social Welfare"
+     },
+     {
+      "role": "Environment",
+      "name": "Maina Talia",
+      "source": "https://en.wikipedia.org/wiki/Teo_ministry",
+      "note": "Minister for Home Affairs, Climate Change, and Environment"
+     }
+    ],
+    "elections": {
+     "last": {
+      "date": "2024-01-26",
+      "what": "General election",
+      "source": "https://en.wikipedia.org/wiki/Parliament_of_Tuvalu"
+     },
+     "next": {
+      "date": "2028",
+      "what": "Legislative election (four-year term; no date set)",
+      "source": "https://en.wikipedia.org/wiki/Parliament_of_Tuvalu"
+     }
+    },
+    "notes": "No official government page loaded: tuvalu.tv is not a government site and gov.tv did not connect (curl 000); no official cabinet page was reachable. Cabinet and Prime Minister from the Wikipedia Teo ministry article (cabinet appointed 27 February 2024; not checked against later reshuffles). Seats kept from the script (Wikipedia). Tuvalu has no formal parties (Parliament of Tuvalu article), so 'Teo Ministry' (gov) and 'Opposition' (opp) are the script's groupings, not parties: position null, no positionSource. Head of state is the monarch; the Governor-General is Temukisa Auina Penehuro Hauma per the Tuvalu infobox (not separately verified). Defence: no post. Electoral date for 2028 is the four-year term from the 2024 parliament; no date set.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Parliament_of_Tuvalu",
+     "https://en.wikipedia.org/wiki/Teo_ministry",
+     "https://en.wikipedia.org/wiki/Tuvalu",
+     "https://www.tuvalu.tv/"
+    ]
+   },
+   "issues": [
+    "Tuvalu (P098): non-partisan; cabinet from a 2024 Wikipedia article (check for changes)."
+   ]
+  },
+  {
+   "country": "Ukraine",
+   "current": {
+    "country": "Ukraine",
+    "system": {
+     "value": "Unitary semi-presidential republic",
+     "source": "https://en.wikipedia.org/wiki/Ukraine"
+    },
+    "leaders": {
+     "headOfState": {
+      "title": "President",
+      "name": "Volodymyr Zelenskyy",
+      "source": "https://en.wikipedia.org/wiki/Ukraine"
+     },
+     "headOfGovernment": {
+      "title": "Prime Minister",
+      "name": "Serhii Koretskyi",
+      "source": "https://www.kmu.gov.ua/en"
+     }
+    },
+    "ruling": {
+     "value": "Servant of the People-led Koretskyi Government (formed 16 July 2026)",
+     "source": "https://en.wikipedia.org/wiki/Koretskyi_Government"
+    },
+    "chambers": [
+     {
+      "name": "Verkhovna Rada",
+      "type": "unicameral",
+      "total": 450,
+      "source": "https://en.wikipedia.org/wiki/Verkhovna_Rada",
+      "sourceType": "wikipedia",
+      "asOf": "2026-12-21",
+      "parties": [
+       {
+        "name": "Servant of the People",
+        "short": "Servant of the People",
+        "seats": 229,
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Koretskyi_Government",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Servant_of_the_People&oldid=1391787195"
+       },
+       {
+        "name": "Platform for Life and Peace",
+        "short": "Platform for Life and Peace",
+        "seats": 21,
+        "side": "support",
+        "sideSource": "https://en.wikipedia.org/wiki/Verkhovna_Rada",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Platform_for_Life_and_Peace&oldid=1392592111"
+       },
+       {
+        "name": "Dovira",
+        "short": "Dovira",
+        "seats": 19,
+        "side": "support",
+        "sideSource": "https://en.wikipedia.org/wiki/Verkhovna_Rada",
+        "position": "big-tent",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Dovira&oldid=1389030691"
+       },
+       {
+        "name": "Restoration of Ukraine",
+        "short": "Restoration of Ukraine",
+        "seats": 17,
+        "side": "support",
+        "sideSource": "https://en.wikipedia.org/wiki/Verkhovna_Rada",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "For the Future",
+        "short": "For the Future",
+        "seats": 18,
+        "side": "support",
+        "sideSource": "https://en.wikipedia.org/wiki/Verkhovna_Rada",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=For_the_Future_%28political_party%29&oldid=1389014182"
+       },
+       {
+        "name": "European Solidarity",
+        "short": "European Solidarity",
+        "seats": 26,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/Verkhovna_Rada",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=European_Solidarity&oldid=1388981247"
+       },
+       {
+        "name": "Batkivshchyna",
+        "short": "Batkivshchyna",
+        "seats": 24,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/Verkhovna_Rada",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Batkivshchyna&oldid=1392573341"
+       },
+       {
+        "name": "Holos",
+        "short": "Holos",
+        "seats": 20,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/Verkhovna_Rada",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Holos_%28Ukraine%29&oldid=1389028331"
+       },
+       {
+        "name": "Independents",
+        "short": "Independents",
+        "seats": 19,
+        "side": "none",
+        "sideSource": "https://en.wikipedia.org/wiki/Verkhovna_Rada",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Vacant",
+        "short": "Vacant",
+        "seats": 60,
+        "side": "none",
+        "sideSource": "https://en.wikipedia.org/wiki/Verkhovna_Rada",
+        "position": null,
+        "positionSource": null
+       }
+      ]
+     }
+    ],
+    "cabinet": [
+     {
+      "role": "Foreign affairs",
+      "name": "Andrii Sybiha",
+      "source": "https://en.wikipedia.org/wiki/Koretskyi_Government",
+      "note": "Minister of Foreign Affairs; mfa.gov.ua returns 403"
+     },
+     {
+      "role": "Defence",
+      "name": "Yevhenii Khmara",
+      "source": "https://en.wikipedia.org/wiki/Koretskyi_Government",
+      "note": "Minister of Defense; Wikipedia footnote says acting 20 Jul-19 Aug 2026; mod.gov.ua read, no names in text"
+     },
+     {
+      "role": "Finance",
+      "name": "Serhiy Marchenko",
+      "source": "https://en.wikipedia.org/wiki/Koretskyi_Government",
+      "note": "Minister of Finance; mof.gov.ua returns 403"
+     },
+     {
+      "role": "Interior",
+      "name": "Ivan Vyhivskyi",
+      "source": "https://mvs.gov.ua/",
+      "note": "Minister of Internal Affairs (official page names him in Ukrainian; spelling per Wikipedia)"
+     },
+     {
+      "role": "Labour",
+      "name": null,
+      "source": null,
+      "note": "No labour ministry in Wikipedia list; the Ministry of Social Policy, Family and Unity (Denys Uliutin) is the nearest post and was not matched; msp.gov.ua returns 403"
+     },
+     {
+      "role": "Health",
+      "name": "Viktor Liashko",
+      "source": "https://en.wikipedia.org/wiki/Koretskyi_Government",
+      "note": "Minister of Health; moz.gov.ua read, no names in text"
+     },
+     {
+      "role": "Environment",
+      "name": "Oleksandr Kravchenko",
+      "source": "https://en.wikipedia.org/wiki/Koretskyi_Government",
+      "note": "Minister of Economy and Environmental Protection (combined title per Wikipedia)"
+     }
+    ],
+    "elections": {
+     "last": {
+      "date": "2019-07-21",
+      "what": "Legislative election",
+      "source": "https://en.wikipedia.org/wiki/Verkhovna_Rada"
+     },
+     "next": {
+      "date": null,
+      "what": "Not scheduled (martial law)",
+      "source": "https://en.wikipedia.org/wiki/Verkhovna_Rada"
+     }
+    },
+    "notes": "rada.gov.ua unreachable (curl 000); president.gov.ua 403; kmu.gov.ua/en read (PM Serhii Koretskyi). Composition and cabinet from Wikipedia (Verkhovna Rada, Koretskyi Government, Jul 2026 article): no official list read. The script's 'Opposition (69)' row is a bloc heading and was dropped. Party rows sum to 453, not 450; Wikipedia's own headings sum to 452 (229 + 75 supported + 69 opposition + 19 others + 60 vacant), so seats were kept as given and this is unresolved. Restoration of Ukraine has no position in its Wikipedia infobox (null). Support = Wikipedia 'Supported by (75)' heading (Platform, Dovira, Restoration, For the Future). Labour null (see cabinet note). Next election: none scheduled under martial law, so no date. Last election = the 21 Jul 2019 legislative vote.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Verkhovna_Rada",
+     "https://en.wikipedia.org/wiki/Koretskyi_Government",
+     "https://en.wikipedia.org/wiki/Ukraine",
+     "https://www.kmu.gov.ua/en",
+     "https://mvs.gov.ua/",
+     "https://mod.gov.ua/",
+     "https://moz.gov.ua/",
+     "https://mepr.gov.ua/"
+    ]
+   },
+   "issues": [
+    "Ukraine (P101): Rada parties sum 453 vs 450 (Wikipedia headings say 452); cabinet from Wikipedia; Defence minister was acting Jul-Aug 2026: confirm current holder.",
+    "checker: Verkhovna Rada: seats add to 453, total 450",
+    "checker: election next: no date (use the legal deadline from the constitution or term length if none is set)"
+   ]
+  }
+ ]
+}

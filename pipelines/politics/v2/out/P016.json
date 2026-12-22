@@ -1,0 +1,524 @@
+[
+ {
+  "country": "Australia",
+  "system": {
+   "value": "Federal parliamentary constitutional monarchy (bicameral)",
+   "source": "https://en.wikipedia.org/w/index.php?action=raw&title=Governor-General_of_Australia"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "Governor-General (the King's representative; monarch Charles III)",
+    "name": "Sam Mostyn",
+    "source": "https://en.wikipedia.org/w/index.php?action=raw&title=Governor-General_of_Australia"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Anthony Albanese",
+    "source": "https://www.pm.gov.au/your-ministry"
+   }
+  },
+  "ruling": {
+   "value": "Australian Labor Party (majority government)",
+   "source": "https://en.wikipedia.org/w/index.php?action=raw&title=Albanese_government"
+  },
+  "chambers": [
+   {
+    "name": "Australian Senate",
+    "type": "upper",
+    "total": 76,
+    "source": "https://en.wikipedia.org/w/index.php?title=Australian_Senate&oldid=1389517197",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Australian Labor Party",
+      "short": "Labor",
+      "seats": 30,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Australian_Labor_Party&oldid=1392520668",
+      "side": "gov",
+      "sideSource": "https://www.pm.gov.au/your-ministry"
+     },
+     {
+      "name": "Liberal Party of Australia",
+      "short": "Liberal",
+      "seats": 22,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Liberal_Party_of_Australia&oldid=1390675580",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=48th_Parliament_of_Australia"
+     },
+     {
+      "name": "National Party of Australia",
+      "short": "National",
+      "seats": 4,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Party_of_Australia&oldid=1391491454",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=48th_Parliament_of_Australia"
+     },
+     {
+      "name": "Australian Greens",
+      "short": "Greens",
+      "seats": 10,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Australian_Greens&oldid=1392580075",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=48th_Parliament_of_Australia"
+     },
+     {
+      "name": "One Nation",
+      "short": "One Nation",
+      "seats": 5,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=One_Nation&oldid=1392245274",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=48th_Parliament_of_Australia"
+     },
+     {
+      "name": "Jacqui Lambie Network",
+      "short": "Lambie Network",
+      "seats": 1,
+      "position": "big-tent",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Jacqui_Lambie_Network&oldid=1389921796",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=48th_Parliament_of_Australia"
+     },
+     {
+      "name": "United Australia Party",
+      "short": "United Australia",
+      "seats": 1,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=United_Australia_Party_%282013%29&oldid=1390935541",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=48th_Parliament_of_Australia"
+     },
+     {
+      "name": "Australia's Voice",
+      "short": "Australia's Voice",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=48th_Parliament_of_Australia"
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=48th_Parliament_of_Australia"
+     }
+    ],
+    "asOf": "2026-12-21"
+   },
+   {
+    "name": "Australian House of Representatives",
+    "type": "lower",
+    "total": 150,
+    "source": "https://en.wikipedia.org/w/index.php?title=Australian_House_of_Representatives&oldid=1389346991",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Australian Labor Party",
+      "short": "Labor",
+      "seats": 94,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Australian_Labor_Party&oldid=1392520668",
+      "side": "gov",
+      "sideSource": "https://www.pm.gov.au/your-ministry"
+     },
+     {
+      "name": "Liberal Party of Australia",
+      "short": "Liberal",
+      "seats": 27,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Liberal_Party_of_Australia&oldid=1390675580",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=48th_Parliament_of_Australia"
+     },
+     {
+      "name": "National Party of Australia",
+      "short": "National",
+      "seats": 14,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Party_of_Australia&oldid=1391491454",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=48th_Parliament_of_Australia"
+     },
+     {
+      "name": "One Nation",
+      "short": "One Nation",
+      "seats": 2,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=One_Nation&oldid=1392245274",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=48th_Parliament_of_Australia"
+     },
+     {
+      "name": "Community Strong Australia",
+      "short": "Community Strong",
+      "seats": 2,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Community_Strong_Party&oldid=1392542589",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=48th_Parliament_of_Australia"
+     },
+     {
+      "name": "Australian Greens",
+      "short": "Greens",
+      "seats": 1,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Australian_Greens&oldid=1392580075",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=48th_Parliament_of_Australia"
+     },
+     {
+      "name": "Katter's Australian Party",
+      "short": "Katter's Australian",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=48th_Parliament_of_Australia"
+     },
+     {
+      "name": "Centre Alliance",
+      "short": "Centre Alliance",
+      "seats": 1,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Centre_Alliance&oldid=1389375474",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=48th_Parliament_of_Australia"
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 8,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=48th_Parliament_of_Australia"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Penny Wong",
+    "source": "https://www.pm.gov.au/your-ministry",
+    "note": "Minister for Foreign Affairs"
+   },
+   {
+    "role": "Defence",
+    "name": "Richard Marles",
+    "source": "https://www.pm.gov.au/your-ministry",
+    "note": "Deputy Prime Minister, Minister for Defence"
+   },
+   {
+    "role": "Finance",
+    "name": "Katy Gallagher",
+    "source": "https://www.pm.gov.au/your-ministry",
+    "note": "Minister for Finance (Treasurer is Jim Chalmers)"
+   },
+   {
+    "role": "Interior",
+    "name": "Tony Burke",
+    "source": "https://www.pm.gov.au/your-ministry",
+    "note": "Minister for Home Affairs"
+   },
+   {
+    "role": "Labour",
+    "name": "Amanda Rishworth",
+    "source": "https://www.pm.gov.au/your-ministry",
+    "note": "Minister for Employment and Workplace Relations"
+   },
+   {
+    "role": "Health",
+    "name": "Mark Butler",
+    "source": "https://www.pm.gov.au/your-ministry",
+    "note": "Minister for Health and Ageing"
+   },
+   {
+    "role": "Environment",
+    "name": "Murray Watt",
+    "source": "https://www.pm.gov.au/your-ministry",
+    "note": "Minister for the Environment and Water"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-05-03",
+    "what": "Federal election (House of Representatives and half Senate)",
+    "source": "https://www.aec.gov.au/Elections/federal_elections/2025/"
+   },
+   "next": {
+    "date": "2028",
+    "what": "Federal election; no date set. House of Representatives expires three years after its first sitting (22 July 2025), so by 21 July 2028 (Constitution s.28)",
+    "source": "https://en.wikipedia.org/w/index.php?action=raw&title=2025_Australian_federal_election"
+   }
+  },
+  "notes": "Official pages read: pm.gov.au/your-ministry (ministers, names and portfolios as listed on the page; PM and ministry list live), aec.gov.au 2025 federal election page (election date, results). gg.gov.au and aph.gov.au did not load (no connection / 403), so the Governor-General and the next-election date come from Wikipedia. Senate and House composition are the script's Wikipedia figures (not checked against aph.gov.au, which returned 403); the sides for opposition and crossbench parties are the Wikipedia chamber headings (Opposition / Crossbench); Australia has no formal confidence-and-supply agreement, so crossbench parties are 'opp' and independents 'none'. Positions with no Wikipedia infobox value and left null: Australia's Voice (Senate), Katter's Australian Party (House). Finance: the page lists Katy Gallagher as Minister for Finance; the Treasurer (Jim Chalmers) is the economic lead.",
+  "sources": [
+   "https://www.pm.gov.au/your-ministry",
+   "https://www.aec.gov.au/Elections/federal_elections/2025/",
+   "https://en.wikipedia.org/w/index.php?action=raw&title=Governor-General_of_Australia",
+   "https://en.wikipedia.org/w/index.php?action=raw&title=Albanese_government",
+   "https://en.wikipedia.org/w/index.php?action=raw&title=2025_Australian_federal_election",
+   "https://en.wikipedia.org/w/index.php?action=raw&title=48th_Parliament_of_Australia",
+   "https://en.wikipedia.org/w/index.php?title=Australia&oldid=1392245084",
+   "https://en.wikipedia.org/w/index.php?title=Australian_Senate&oldid=1389517197",
+   "https://en.wikipedia.org/w/index.php?title=Australian_House_of_Representatives&oldid=1389346991"
+  ]
+ },
+ {
+  "country": "Mauritania",
+  "system": {
+   "value": "Unitary presidential republic (unicameral legislature)",
+   "source": "https://en.wikipedia.org/w/index.php?action=raw&title=Politics_of_Mauritania"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Mohamed Ould Cheikh El Ghazouani",
+    "source": "https://www.primature.gov.mr/"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Mokhtar Ould Djay",
+    "source": "https://www.primature.gov.mr/fr"
+   }
+  },
+  "ruling": {
+   "value": "Equity Party (El Insaf) in coalition with AND, El Islah and UDP (UDP joined the cabinet on 18 Sep 2025)",
+   "source": "https://en.wikipedia.org/w/index.php?action=raw&title=Government_of_Mokhtar_Ould_Djay"
+  },
+  "chambers": [
+   {
+    "name": "National Assembly",
+    "type": "unicameral",
+    "total": 176,
+    "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Mauritania%29&oldid=1388746654",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Equity Party",
+      "short": "El Insaf",
+      "seats": 107,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=Government_of_Mokhtar_Ould_Djay"
+     },
+     {
+      "name": "Union for Democracy and Progress",
+      "short": "UDP",
+      "seats": 10,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Union_for_Democracy_and_Progress&oldid=1388982453",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=Government_of_Mokhtar_Ould_Djay"
+     },
+     {
+      "name": "National Democratic Alliance",
+      "short": "AND",
+      "seats": 6,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Democratic_Alliance_%28Mauritania%29&oldid=1389034998",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=Government_of_Mokhtar_Ould_Djay"
+     },
+     {
+      "name": "El Islah",
+      "short": "El Islah",
+      "seats": 6,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=Government_of_Mokhtar_Ould_Djay"
+     },
+     {
+      "name": "El Karama",
+      "short": "El Karama",
+      "seats": 5,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=El_Karama&oldid=1389018441",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=Coordination_of_Parties_of_the_Majority"
+     },
+     {
+      "name": "Mauritanian Party of Union and Change",
+      "short": "HATEM",
+      "seats": 3,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Mauritanian_Party_of_Union_and_Change&oldid=1389000381",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=Coordination_of_Parties_of_the_Majority"
+     },
+     {
+      "name": "El Vadila",
+      "short": "El Vadila",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=Coordination_of_Parties_of_the_Majority"
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Mauritania%29&oldid=1388746654"
+     },
+     {
+      "name": "Nida El Watan",
+      "short": "Nida El Watan",
+      "seats": 5,
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Nida_El_Watan&oldid=1389038003",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=Coordination_of_Parties_of_the_Majority"
+     },
+     {
+      "name": "HIWAR",
+      "short": "HIWAR",
+      "seats": 3,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=Government_of_Mokhtar_Ould_Djay"
+     },
+     {
+      "name": "National Rally for Reform and Development",
+      "short": "Tewassoul",
+      "seats": 11,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=Government_of_Mokhtar_Ould_Djay"
+     },
+     {
+      "name": "Democratic Alternation Pole",
+      "short": "Sawab–RAG",
+      "seats": 5,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=Government_of_Mokhtar_Ould_Djay"
+     },
+     {
+      "name": "Alliance for Justice and Democracy/Movement for Renewal",
+      "short": "AJD/MR+",
+      "seats": 4,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=Government_of_Mokhtar_Ould_Djay"
+     },
+     {
+      "name": "State of Justice Coalition",
+      "short": "State of Justice",
+      "seats": 1,
+      "position": "big-tent",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=State_of_Justice_Coalition&oldid=1389034691",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=Government_of_Mokhtar_Ould_Djay"
+     },
+     {
+      "name": "Hope Mauritania",
+      "short": "Hope Mauritania",
+      "seats": 5,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Hope_Mauritania&oldid=1389034845",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=Government_of_Mokhtar_Ould_Djay"
+     },
+     {
+      "name": "Alliance of People's Forces",
+      "short": "People's Forces",
+      "seats": 2,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Alliance_of_People%27s_Forces&oldid=1389038860",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=Government_of_Mokhtar_Ould_Djay"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Mohamed Salem Ould Merzoug",
+    "source": "https://en.wikipedia.org/w/index.php?action=raw&title=Government_of_Mokhtar_Ould_Djay",
+    "note": "Minister of Foreign Affairs, African Cooperation and Mauritanians Abroad"
+   },
+   {
+    "role": "Defence",
+    "name": "Hanena Ould Sidi",
+    "source": "https://en.wikipedia.org/w/index.php?action=raw&title=Government_of_Mokhtar_Ould_Djay",
+    "note": "Minister of Defense and Pensioners' Affairs and Sons of Martyrs"
+   },
+   {
+    "role": "Finance",
+    "name": "Codioro Moussa N'Guenore",
+    "source": "https://en.wikipedia.org/w/index.php?action=raw&title=Government_of_Mokhtar_Ould_Djay",
+    "note": "Minister of Finance (separate post since 18 Sep 2025; Economy and Finance split)"
+   },
+   {
+    "role": "Interior",
+    "name": "Mohamed Ahmed Ould Mohamed Lemine",
+    "source": "https://en.wikipedia.org/w/index.php?action=raw&title=Government_of_Mokhtar_Ould_Djay",
+    "note": "Minister of the Interior, Decentralization and Local Development"
+   },
+   {
+    "role": "Labour",
+    "name": "Mohamed Ould Soueidatt",
+    "source": "https://en.wikipedia.org/w/index.php?action=raw&title=Government_of_Mokhtar_Ould_Djay",
+    "note": "Minister of Public Service and Labour"
+   },
+   {
+    "role": "Health",
+    "name": "Abdallahi Ould Wedih",
+    "source": "https://en.wikipedia.org/w/index.php?action=raw&title=Government_of_Mokhtar_Ould_Djay",
+    "note": "Minister of Health"
+   },
+   {
+    "role": "Environment",
+    "name": "Messouda Mint Baham",
+    "source": "https://en.wikipedia.org/w/index.php?action=raw&title=Government_of_Mokhtar_Ould_Djay",
+    "note": "Minister of Environment and Sustainable Development"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2024-06-29",
+    "what": "Presidential election",
+    "source": "https://en.wikipedia.org/w/index.php?action=raw&title=2024_Mauritanian_presidential_election"
+   },
+   "next": {
+    "date": "2028",
+    "what": "Legislative election (National Assembly, five-year term from May 2023; no date set)",
+    "source": "https://en.wikipedia.org/w/index.php?action=raw&title=2023_Mauritanian_parliamentary_election"
+   }
+  },
+  "notes": "Official pages read: primature.gov.mr (French homepage and politique-gov page name the Prime Minister, Mokhtar Ould Diay, and the president, Mohamed Ould Cheikh El Ghazouani). presidence.mr loads but names no one on its homepage; ceni.mr and senat.mr were not used for composition or results; assembleenationale.mr and the individual ministry sites (gouvernement.mr, mf, sante, interieur, etc.) did not connect. Cabinet names come from the Wikipedia article 'Government of Mokhtar Ould Djay' (it is the only readable list), so all seven are Wikipedia-sourced. The Senate is not listed: Wikipedia's Senate of Mauritania article describes it as a 1992-2017 upper house, so the legislature is unicameral. Seats are the script's Wikipedia figures from the 2023 election; no certified official composition was readable. Sides: El Insaf, UDP, AND and El Islah hold cabinet posts (gov); El Karama, HATEM, El Vadila, Nida El Watan and HIWAR sit in the Coordination of Parties of the Majority / El Insaf group that backs the president (support, per Wikipedia CPM article); the independent is 'none'; the six listed opposition parties follow the Wikipedia government article's opposition list. Positions left null (no Wikipedia infobox position): Equity Party, El Islah, El Vadila, HIWAR, Tewassoul, Sawab-RAG, AJD/MR+. Elections: the presidential election (29 June 2024) is the last national vote; the next legislative election is due in 2028 (no date set, from the 2023 election's 'next election' entry). Note: all elections and the cabinet rest on Wikipedia, not on the CENI or the government's own pages.",
+  "sources": [
+   "https://www.primature.gov.mr/",
+   "https://www.primature.gov.mr/fr",
+   "https://en.wikipedia.org/w/index.php?action=raw&title=Politics_of_Mauritania",
+   "https://en.wikipedia.org/w/index.php?action=raw&title=Government_of_Mokhtar_Ould_Djay",
+   "https://en.wikipedia.org/w/index.php?action=raw&title=Coordination_of_Parties_of_the_Majority",
+   "https://en.wikipedia.org/w/index.php?action=raw&title=2024_Mauritanian_presidential_election",
+   "https://en.wikipedia.org/w/index.php?action=raw&title=2023_Mauritanian_parliamentary_election",
+   "https://en.wikipedia.org/w/index.php?title=Mauritania&oldid=1392145839",
+   "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Mauritania%29&oldid=1388746654"
+  ]
+ }
+]

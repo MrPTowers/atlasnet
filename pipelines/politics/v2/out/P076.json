@@ -1,0 +1,290 @@
+[
+ {
+  "country": "Gambia",
+  "system": {
+   "value": "Unitary presidential republic",
+   "source": "https://en.wikipedia.org/wiki/The_Gambia"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Adama Barrow",
+    "source": "https://op.gov.gm/cabinet"
+   },
+   "headOfGovernment": {
+    "title": "President (head of government; no separate prime minister)",
+    "name": "Adama Barrow",
+    "source": "https://op.gov.gm/cabinet"
+   }
+  },
+  "ruling": {
+   "value": "National People's Party-led coalition (NPP, NRP, APRC)",
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_Adama_Barrow"
+  },
+  "chambers": [
+   {
+    "name": "National Assembly of the Gambia",
+    "type": "unicameral",
+    "total": 58,
+    "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_of_the_Gambia&oldid=1388746182",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "National People's Party",
+      "short": "NPP",
+      "seats": 22,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=National_People%27s_Party_%28The_Gambia%29&oldid=1392699465",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Adama_Barrow"
+     },
+     {
+      "name": "National Reconciliation Party",
+      "short": "NRP",
+      "seats": 4,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Reconciliation_Party&oldid=1388979150",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Adama_Barrow"
+     },
+     {
+      "name": "Alliance for Patriotic Reorientation and Construction",
+      "short": "APRC",
+      "seats": 3,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Alliance_for_Patriotic_Reorientation_and_Construction&oldid=1388979147",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Adama_Barrow"
+     },
+     {
+      "name": "United Democratic Party",
+      "short": "UDP",
+      "seats": 15,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=United_Democratic_Party_%28The_Gambia%29&oldid=1390697937",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Adama_Barrow"
+     },
+     {
+      "name": "Independents",
+      "short": "Independents",
+      "seats": 12,
+      "position": null,
+      "positionSource": null,
+      "side": null,
+      "sideSource": null
+     },
+     {
+      "name": "People's Democratic Organisation for Independence and Socialism",
+      "short": "PDOIS",
+      "seats": 2,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_Democratic_Organisation_for_Independence_and_Socialism&oldid=1388979155",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Adama_Barrow"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Sering Modou Njie",
+    "source": "https://op.gov.gm/cabinet",
+    "note": "Minister of Foreign Affairs, International Cooperation and Gambians Abroad"
+   },
+   {
+    "role": "Defence",
+    "name": "Baboucarr Ousmaila Joof",
+    "source": "https://op.gov.gm/cabinet",
+    "note": "Minister of Defence (official page; Wikipedia's table lists Sheikh Omar Faye, see notes)"
+   },
+   {
+    "role": "Finance",
+    "name": "Seedy Keita",
+    "source": "https://op.gov.gm/cabinet",
+    "note": "Minister of Finance and Economic Affairs"
+   },
+   {
+    "role": "Interior",
+    "name": "Abdoulie Sanyang",
+    "source": "https://op.gov.gm/cabinet",
+    "note": "Minister of Interior"
+   },
+   {
+    "role": "Labour",
+    "name": "Mod K Ceesay",
+    "source": "https://op.gov.gm/cabinet",
+    "note": "Minister of Trade, Industry, Regional Integration and Employment (employment is in this post)"
+   },
+   {
+    "role": "Health",
+    "name": "Ahmadou Lamin Samateh",
+    "source": "https://op.gov.gm/cabinet",
+    "note": "Minister of Health"
+   },
+   {
+    "role": "Environment",
+    "name": "Rohey John Manjang",
+    "source": "https://op.gov.gm/cabinet",
+    "note": "Minister of Environment, Climate Change and Natural Resources"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2026-12-05",
+    "what": "Presidential election (IEC declared Barrow the winner on 6 Dec 2026; official certification not seen)",
+    "source": "https://en.wikipedia.org/wiki/2026_Gambian_presidential_election"
+   },
+   "next": {
+    "date": "2027-04-10",
+    "what": "National Assembly election (IEC calendar 2026-2027)",
+    "source": "https://en.wikipedia.org/wiki/2027_Gambian_parliamentary_election"
+   }
+  },
+  "notes": "Leaders, cabinet and VP from the Office of the President cabinet page (https://op.gov.gm/cabinet, read with curl -k: the site's TLS certificate fails verification, so the content is taken from an unverified connection; WebFetch and plain curl fail). State House (statehouse.gm) and gov.gm did not load. The official Assembly site (assembly.gm) loads and gives 53 elected and 5 nominated members and Speaker Fabakary Tombong Jatta, but no party breakdown, so the 58-seat party split is the script's (Wikipedia). Wikipedia's cabinet table (marked incomplete, January 2026) lists Sheikh Omar Faye as Defence; the official page lists Baboucarr Ousmaila Joof, which is used. Cabinet: no separate prime minister; Mod K Ceesay is the Labour post through the combined Trade, Industry, Regional Integration and Employment ministry. Sides: NPP, NRP and APRC as coalition/government and UDP and PDOIS as opposition, from the Wikipedia cabinet article (infobox), not the official site. Independents (12 seats) are left side null: no source says they are in or out of government. Presidential result: IEC announced on 6 Dec 2026 per news reports (Al Jazeera, 6 Dec 2026); certification not confirmed. Next legislative date 10 April 2027 from the IEC calendar as reported on Wikipedia (the IEC PDF was not opened).",
+  "sources": [
+   "https://op.gov.gm/cabinet",
+   "https://op.gov.gm/",
+   "https://www.assembly.gm/",
+   "https://www.iec.gm/",
+   "https://en.wikipedia.org/wiki/Cabinet_of_Adama_Barrow",
+   "https://en.wikipedia.org/wiki/The_Gambia",
+   "https://en.wikipedia.org/wiki/2026_Gambian_presidential_election",
+   "https://en.wikipedia.org/wiki/2027_Gambian_parliamentary_election",
+   "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term",
+   "https://en.wikipedia.org/w/index.php?title=National_Assembly_of_the_Gambia&oldid=1388746182"
+  ]
+ },
+ {
+  "country": "St-Martin",
+  "territory": true,
+  "sovereign": "France",
+  "system": {
+   "value": "Overseas collectivity of France (territorial council with a president)",
+   "source": "https://en.wikipedia.org/wiki/Collectivity_of_Saint_Martin"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President of France (sovereign head of state)",
+    "name": "Emmanuel Macron",
+    "source": "https://www.elysee.fr/"
+   },
+   "headOfGovernment": {
+    "title": "President of the Territorial Council (head of the collectivity)",
+    "name": "Louis Mussington",
+    "source": "https://www.com-saint-martin.fr/en/elus/president"
+   }
+  },
+  "ruling": {
+   "value": "Rassemblement Saint-Martinois (RSM) with Alternative, majority of 16 of 23 seats",
+   "source": "https://en.wikipedia.org/wiki/2022_Saint_Martin_Territorial_Council_election"
+  },
+  "chambers": [
+   {
+    "name": "Politics of the Collectivity of Saint Martin",
+    "type": "unicameral",
+    "total": 23,
+    "source": "https://en.wikipedia.org/wiki/2022_Saint_Martin_Territorial_Council_election",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Rassemblement Saint-Martinois",
+      "short": "RSM",
+      "seats": 16,
+      "side": "gov",
+      "sideSource": "https://www.com-saint-martin.fr/en/elus",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Union for Democracy",
+      "short": "UD",
+      "seats": 5,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/2022_Saint_Martin_Territorial_Council_election",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Generation Hope",
+      "short": "Generation Hope",
+      "seats": 2,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/2022_Saint_Martin_Territorial_Council_election",
+      "position": null,
+      "positionSource": null
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": null,
+    "source": null,
+    "note": "Sovereign French post; not a Saint-Martin cabinet post"
+   },
+   {
+    "role": "Defence",
+    "name": null,
+    "source": null,
+    "note": "Sovereign French post; not a Saint-Martin cabinet post"
+   },
+   {
+    "role": "Finance",
+    "name": null,
+    "source": null,
+    "note": "No Saint-Martin finance post listed on the official page"
+   },
+   {
+    "role": "Interior",
+    "name": null,
+    "source": null,
+    "note": "Sovereign French post (Prefect represents the state; not a Saint-Martin cabinet post)"
+   },
+   {
+    "role": "Labour",
+    "name": "Alain Richardson",
+    "source": "https://www.com-saint-martin.fr/en/elus",
+    "note": "1st Vice President, territorial: attractiveness, economy and employment (closest territorial post)"
+   },
+   {
+    "role": "Health",
+    "name": "Michel Petit",
+    "source": "https://www.com-saint-martin.fr/en/elus",
+    "note": "4th Vice President, territorial: solidarity, health and families (closest territorial post)"
+   },
+   {
+    "role": "Environment",
+    "name": "Bernadette Davis",
+    "source": "https://www.com-saint-martin.fr/en/elus",
+    "note": "2nd Vice President, territorial: living environment and ecological transition (closest territorial post)"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2022-03-20",
+    "what": "Territorial Council election (first round; runoff 27 March 2022)",
+    "source": "https://en.wikipedia.org/wiki/2022_Saint_Martin_Territorial_Council_election"
+   },
+   "next": {
+    "date": "2027-03-14",
+    "what": "Territorial Council election (runoff 21 March 2027)",
+    "source": "https://www.maire-info.com/outre-mer/conseils-territoriaux-dans-les-collectivites-doutre-mer-les-elections-auront-lieu-le-14-mars-article-31132"
+   }
+  },
+  "notes": "No Saint-Martin cabinet: the collectivity is run by the Territorial Council president with four vice-presidents (official page https://www.com-saint-martin.fr/en/elus); the three VP posts above are the closest territorial equivalents for Labour, Health and Environment, and the four sovereign or non-existent posts are null. Head of state is the French president (elysee.fr read with curl). Council seats are from Wikipedia's 2022 result table (3 lists, 23 seats); the official site gives no party or list breakdown. Alternative (merged into RSM for the runoff) holds no separate seats. No Wikipedia infobox position for RSM, Union for Democracy or Generation Hope was found in the raw wikitext, so positions are null. Sides come from the 2022 result article (RSM majority, others opposition) and the official site (RSM-led executive); the Wikipedia article says 'RSM-Alternative majority'. Mussington: the official page still says elected 3 April 2022; a Feb 2026 re-election mentioned in Wikipedia's infobox citations was not verified and is not used. Last election: the territorial council election is taken as the collectivity's legislature. The most recent French national legislative (2024) and senatorial (Sept 2026) elections are not used here and were not checked. Sovereign head of state: French president. Prefect (state representative) not verified.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Collectivity_of_Saint_Martin",
+   "https://www.elysee.fr/",
+   "https://www.com-saint-martin.fr/en/elus/president",
+   "https://www.com-saint-martin.fr/en/elus",
+   "https://en.wikipedia.org/wiki/2022_Saint_Martin_Territorial_Council_election",
+   "https://www.maire-info.com/outre-mer/conseils-territoriaux-dans-les-collectivites-doutre-mer-les-elections-auront-lieu-le-14-mars-article-31132",
+   "https://en.wikipedia.org/wiki/Politics_of_the_Collectivity_of_Saint_Martin"
+  ]
+ }
+]

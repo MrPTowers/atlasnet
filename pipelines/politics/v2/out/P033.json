@@ -1,0 +1,106 @@
+[
+  {
+    "country": "Bulgaria",
+    "system": {"value": "Unitary parliamentary republic", "source": "https://en.wikipedia.org/wiki/Bulgaria"},
+    "leaders": {
+      "headOfState": {"title": "President", "name": "Iliana Iotova", "source": "https://en.wikipedia.org/wiki/Bulgaria"},
+      "headOfGovernment": {"title": "Prime Minister", "name": "Rumen Radev", "source": "https://www.government.bg/en"}
+    },
+    "ruling": {"value": "Progressive Bulgaria (single-party majority)", "source": "https://en.wikipedia.org/wiki/Radev_Government"},
+    "chambers": [
+      {
+        "name": "National Assembly",
+        "type": "unicameral",
+        "total": 240,
+        "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Bulgaria%29&oldid=1388745389",
+        "sourceType": "wikipedia",
+        "asOf": "2026-12-21",
+        "parties": [
+          {"name": "Progressive Bulgaria", "short": "PB", "seats": 131, "position": "centre-left", "positionSource": "https://en.wikipedia.org/w/index.php?title=Progressive_Bulgaria&oldid=1389040855", "side": "gov", "sideSource": "https://en.wikipedia.org/wiki/Radev_Government"},
+          {"name": "GERB–SDS", "short": "GERB–SDS", "seats": 39, "position": "centre-right", "positionSource": "https://en.wikipedia.org/w/index.php?title=GERB%E2%80%93SDS&oldid=1389034649", "side": "opp", "sideSource": "https://en.wikipedia.org/wiki/Radev_Government"},
+          {"name": "Democratic Bulgaria", "short": "DB", "seats": 21, "position": "centre-right", "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Bulgaria&oldid=1389029144", "side": "opp", "sideSource": "https://en.wikipedia.org/wiki/Radev_Government"},
+          {"name": "Movement for Rights and Freedoms", "short": "DPS", "seats": 21, "position": "centre", "positionSource": "https://en.wikipedia.org/w/index.php?title=Movement_for_Rights_and_Freedoms&oldid=1390554148", "side": "opp", "sideSource": "https://en.wikipedia.org/wiki/Radev_Government"},
+          {"name": "We Continue the Change", "short": "PP", "seats": 16, "position": "centre", "positionSource": "https://en.wikipedia.org/w/index.php?title=We_Continue_the_Change&oldid=1389032237", "side": "opp", "sideSource": "https://en.wikipedia.org/wiki/Radev_Government"},
+          {"name": "Revival", "short": "Revival", "seats": 12, "position": "far-right", "positionSource": "https://en.wikipedia.org/w/index.php?title=Revival_%28Bulgaria%29&oldid=1392669550", "side": "opp", "sideSource": "https://en.wikipedia.org/wiki/Radev_Government"}
+        ]
+      }
+    ],
+    "cabinet": [
+      {"role": "Foreign affairs", "name": "Velislava Petrova-Chamova", "source": "https://en.wikipedia.org/wiki/Radev_Government", "note": "Minister of Foreign Affairs, independent; in office since 8 May 2026. mfa.bg blocked by a browser check (curl and WebFetch)."},
+      {"role": "Defence", "name": "Dimitar Stoyanov", "source": "https://www.mod.bg/en", "note": "Minister of Defence, since 8 May 2026 (ministry site news dated Nov 2026); party PB"},
+      {"role": "Finance", "name": "Galab Donev", "source": "https://en.wikipedia.org/wiki/Radev_Government", "note": "Deputy Prime Minister and Minister of Finance, since 8 May 2026; party PB. minfin.bg blocked by a browser check."},
+      {"role": "Interior", "name": "Ivan Demerdzhiev", "source": "https://www.mvr.bg/en", "note": "Minister of Interior, since 8 May 2026 (ministry site news dated 9 Dec 2026); party PB"},
+      {"role": "Labour", "name": "Nataliya Efremova", "source": "https://en.wikipedia.org/wiki/Radev_Government", "note": "Minister of Labour and Social Affairs, independent, since 8 May 2026. mlsp.government.bg returned 404."},
+      {"role": "Health", "name": "Katya Ivkova", "source": "https://en.wikipedia.org/wiki/Radev_Government", "note": "Minister of Healthcare, independent, since 8 May 2026. mh.government.bg loads but shows no minister name in the curl text."},
+      {"role": "Environment", "name": "Rositsa Karamfilova", "source": "https://en.wikipedia.org/wiki/Radev_Government", "note": "Minister of Environment and Water, PB, since 8 May 2026. moew.government.bg loads but shows no minister name in the curl text."}
+    ],
+    "elections": {
+      "last": {"date": "2026-11-01", "what": "Presidential election, second round (first round 25 Oct 2026); the 2026 parliamentary election was 19 Apr 2026", "source": "https://en.wikipedia.org/wiki/2026_Bulgarian_presidential_election"},
+      "next": {"date": "2030", "what": "Parliamentary election (legal deadline: four-year term from the 19 Apr 2026 election; no date set)", "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Bulgaria%29&oldid=1388745389"}
+    },
+    "notes": "Official pages read: government.bg/en (PM Radev, headline dated 30.10.2026; cabinet-members page is empty to curl and WebFetch), president.bg/en (curl loads, no Iotova text found), mod.bg/en and mvr.bg/en (ministers confirmed). Blocked or unusable: mfa.bg (browser check), minfin.bg (browser check), mlsp.government.bg (404), mh and moew (no names). Ministers for foreign affairs, finance, labour, health and environment are from the English Wikipedia Radev Government article, not an official page. Seats kept from the script (Wikipedia, 240 seats); parliament.bg/en loaded only 2.7 KB and showed no composition. Sides: PB is the only party in cabinet; the government is a single-party majority with no support partner. Side of DPS (Movement for Rights and Freedoms, DPS–NN) is opposition per the Radev Government article. Presidency: Iotova is head of state in office; her 2026 runoff outcome was not checked, the term runs to Jan 2027. Next election is a legal deadline, not a scheduled date. The script's 'Movement for Rights and Freedoms' row has no different seat count from the article.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bulgaria",
+      "https://www.government.bg/en",
+      "https://en.wikipedia.org/wiki/Radev_Government",
+      "https://www.mod.bg/en",
+      "https://www.mvr.bg/en",
+      "https://www.president.bg/en/",
+      "https://www.mh.government.bg/en",
+      "https://www.moew.government.bg/en",
+      "https://www.mlsp.government.bg/en",
+      "https://en.wikipedia.org/wiki/2026_Bulgarian_presidential_election",
+      "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Bulgaria%29&oldid=1388745389"
+    ]
+  },
+  {
+    "country": "Nicaragua",
+    "system": {"value": "Unitary presidential republic under a co-presidency (socialist state)", "source": "https://en.wikipedia.org/wiki/Nicaragua"},
+    "leaders": {
+      "headOfState": {"title": "Co-Presidents", "name": "Daniel Ortega and Rosario Murillo", "source": "https://en.wikipedia.org/wiki/Nicaragua"},
+      "headOfGovernment": {"title": "Co-Presidents (no separate head of government)", "name": "Daniel Ortega and Rosario Murillo", "source": "https://en.wikipedia.org/wiki/Government_of_Nicaragua"}
+    },
+    "ruling": {"value": "Sandinista National Liberation Front (FSLN)", "source": "https://en.wikipedia.org/wiki/Nicaragua"},
+    "chambers": [
+      {
+        "name": "National Assembly",
+        "type": "unicameral",
+        "total": 90,
+        "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Nicaragua%29&oldid=1389304118",
+        "sourceType": "wikipedia",
+        "asOf": "2026-12-21",
+        "parties": [
+          {"name": "Sandinista National Liberation Front", "short": "FSLN", "seats": 76, "position": "left", "positionSource": "https://en.wikipedia.org/w/index.php?title=Sandinista_National_Liberation_Front&oldid=1392225204", "side": "gov", "sideSource": "https://en.wikipedia.org/wiki/Government_of_Nicaragua"},
+          {"name": "Constitutionalist Liberal Party", "short": "PLC", "seats": 9, "position": "centre-right", "positionSource": "https://en.wikipedia.org/w/index.php?title=Constitutionalist_Liberal_Party&oldid=1388968492", "side": "opp", "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Nicaragua)"},
+          {"name": "Nicaraguan Liberal Alliance", "short": "ALN", "seats": 2, "position": "centre-right", "positionSource": "https://en.wikipedia.org/w/index.php?title=Nicaraguan_Liberal_Alliance&oldid=1388991765", "side": "opp", "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Nicaragua)"},
+          {"name": "Independent Liberal Party", "short": "PLI", "seats": 2, "position": "centre-right", "positionSource": "https://en.wikipedia.org/w/index.php?title=Independent_Liberal_Party_%28Nicaragua%29&oldid=1388993131", "side": "opp", "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Nicaragua)"},
+          {"name": "Alliance for the Republic", "short": "APRE", "seats": 1, "position": "centre-right", "positionSource": "https://en.wikipedia.org/w/index.php?title=Alliance_for_the_Republic_%28Nicaragua%29&oldid=1389285487", "side": "opp", "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Nicaragua)"}
+        ]
+      }
+    ],
+    "cabinet": [
+      {"role": "Foreign affairs", "name": "Denis Moncada Colindres", "source": "https://en.wikipedia.org/wiki/Government_of_Nicaragua", "note": "Minister of Foreign Affairs (Wikipedia cabinet list). mirex.gob.ni unreachable from curl."},
+      {"role": "Defence", "name": "Martha Elena Ruiz Sevilla", "source": "https://en.wikipedia.org/wiki/Government_of_Nicaragua", "note": "Minister of Defense (Wikipedia cabinet list)"},
+      {"role": "Finance", "name": "Iván Acosta Montalván", "source": "https://en.wikipedia.org/wiki/Government_of_Nicaragua", "note": "Minister of Finance and Public Credit (Wikipedia cabinet list). hacienda.gob.ni unreachable from curl."},
+      {"role": "Interior", "name": "Maria Amelia Coronel", "source": "https://en.wikipedia.org/wiki/Government_of_Nicaragua", "note": "Minister of Governance (the interior post; Wikipedia cabinet list). gobernacion.gob.ni unreachable from curl."},
+      {"role": "Labour", "name": "Alba Luz Torrez Briones", "source": "https://en.wikipedia.org/wiki/Government_of_Nicaragua", "note": "Minister of Labor (Wikipedia cabinet list). mitrab.gob.ni returned 403."},
+      {"role": "Health", "name": "Martha Reyes", "source": "https://en.wikipedia.org/wiki/Government_of_Nicaragua", "note": "Minister of Health (Wikipedia cabinet list). minsa.gob.ni loads but no minister name found in the curl text."},
+      {"role": "Environment", "name": "Juana Argenal", "source": "https://en.wikipedia.org/wiki/Government_of_Nicaragua", "note": "Minister of the Environment and Natural Resources (Wikipedia cabinet list). marena.gob.ni unreachable from curl."}
+    ],
+    "elections": {
+      "last": {"date": "2021-11-07", "what": "General election (president and National Assembly)", "source": "https://en.wikipedia.org/w/index.php?title=2021_Nicaraguan_general_election&action=raw"},
+      "next": {"date": "2027-11", "what": "General election (term extended by the Jan 2025 constitutional reform; due November 2027 per Wikipedia)", "source": "https://en.wikipedia.org/wiki/Nicaragua"}
+    },
+    "notes": "Official pages tried: presidencia/presidency.gob.ni (DNS fails), asamblea.gob.ni (403 to curl and WebFetch), mirex, marena, hacienda, gobernacion (unreachable), mitrab (403), minsa.gob.ni (loads, no minister name found), ejercito.mil.ni (212 bytes). No official page gave the cabinet, so all cabinet names come from the English Wikipedia Government of Nicaragua article, which lists the co-presidency and posts without a date; treat as unverified. Nicaragua has no defence ministry in the official sense beyond the list; the Wikipedia list gives a Minister of Defense. Seats kept from the script (Wikipedia, 90 seats); no official composition could be read. Sides: FSLN as ruling party; the four liberal and conservative parties are opposition per the script's Wikipedia heading (Opposition 14), not confirmed against an official source. Ruling and head of state are the co-presidency: Daniel Ortega and Rosario Murillo; there is no separate head of government post (headOfGovernment repeats the co-presidency).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nicaragua",
+      "https://en.wikipedia.org/wiki/Government_of_Nicaragua",
+      "https://en.wikipedia.org/wiki/National_Assembly_(Nicaragua)",
+      "https://en.wikipedia.org/w/index.php?title=2021_Nicaraguan_general_election&action=raw",
+      "https://www.asamblea.gob.ni/",
+      "https://www.minsa.gob.ni/",
+      "https://www.ejercito.mil.ni/",
+      "https://www.mitrab.gob.ni/"
+    ]
+  }
+]

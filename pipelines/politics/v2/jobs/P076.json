@@ -1,0 +1,107 @@
+{
+ "job": "P076",
+ "countries": [
+  {
+   "country": "Gambia",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=The_Gambia&oldid=1392543045",
+    "chambers": [
+     {
+      "name": "National Assembly of the Gambia",
+      "article": "National Assembly of the Gambia",
+      "type": "unicameral",
+      "total": 58,
+      "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_of_the_Gambia&oldid=1388746182",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "National People's Party",
+        "short": "NPP",
+        "seats": 22,
+        "article": "National People's Party (The Gambia)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (29)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=National_People%27s_Party_%28The_Gambia%29&oldid=1392699465"
+       },
+       {
+        "name": "National Reconciliation Party",
+        "short": "NRP",
+        "seats": 4,
+        "article": "National Reconciliation Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (29)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Reconciliation_Party&oldid=1388979150"
+       },
+       {
+        "name": "Alliance for Patriotic Reorientation and Construction",
+        "short": "APRC",
+        "seats": 3,
+        "article": "Alliance for Patriotic Reorientation and Construction",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (29)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Alliance_for_Patriotic_Reorientation_and_Construction&oldid=1388979147"
+       },
+       {
+        "name": "United Democratic Party",
+        "short": "UDP",
+        "seats": 15,
+        "article": "United Democratic Party (The Gambia)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (29)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=United_Democratic_Party_%28The_Gambia%29&oldid=1390697937"
+       },
+       {
+        "name": "Independents",
+        "short": "Independents",
+        "seats": 12,
+        "article": "Independent politician",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (29)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "People's Democratic Organisation for Independence and Socialism",
+        "short": "PDOIS",
+        "seats": 2,
+        "article": "People's Democratic Organisation for Independence and Socialism",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (29)",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_Democratic_Organisation_for_Independence_and_Socialism&oldid=1388979155"
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  },
+  {
+   "country": "St-Martin",
+   "territory": true,
+   "sovereign": "France",
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Collectivity_of_Saint_Martin&oldid=1391296169",
+    "chambers": [
+     {
+      "name": "Politics of the Collectivity of Saint Martin",
+      "article": "Politics of the Collectivity of Saint Martin",
+      "type": "unicameral",
+      "total": null,
+      "source": "https://en.wikipedia.org/w/index.php?title=Politics_of_the_Collectivity_of_Saint_Martin&oldid=1387585920",
+      "sourceType": "wikipedia",
+      "parties": [],
+      "flags": [
+       "no political groups in the infobox"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

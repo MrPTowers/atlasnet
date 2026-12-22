@@ -1,0 +1,307 @@
+{
+ "job": "P113",
+ "countries": [
+  {
+   "country": "Lesotho",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Lesotho&oldid=1392414487",
+    "chambers": [
+     {
+      "name": "Senate of Lesotho",
+      "article": "Senate of Lesotho",
+      "type": "upper",
+      "total": 33,
+      "source": "https://en.wikipedia.org/w/index.php?title=Senate_of_Lesotho&oldid=1388746576",
+      "sourceType": "wikipedia",
+      "parties": [],
+      "flags": [
+       "no political groups in the infobox"
+      ]
+     },
+     {
+      "name": "National Assembly",
+      "article": "National Assembly (Lesotho)",
+      "type": "lower",
+      "total": 120,
+      "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Lesotho%29&oldid=1388746570",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Revolution for Prosperity",
+        "short": "RFP",
+        "seats": 57,
+        "article": "Revolution for Prosperity",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (76)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Basotho Action Party",
+        "short": "BAP",
+        "seats": 6,
+        "article": "Basotho Action Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (76)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Basotho_Action_Party&oldid=1389034549"
+       },
+       {
+        "name": "Alliance of Democrats",
+        "short": "AD",
+        "seats": 4,
+        "article": "Alliance of Democrats (Lesotho)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (76)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Alliance_of_Democrats_%28Lesotho%29&oldid=1389288033"
+       },
+       {
+        "name": "Movement for Economic Change",
+        "short": "MEC",
+        "seats": 4,
+        "article": "Movement for Economic Change",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (76)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Lesotho Congress for Democracy",
+        "short": "LCD",
+        "seats": 3,
+        "article": "Lesotho Congress for Democracy",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (76)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Lesotho_Congress_for_Democracy&oldid=1388973949"
+       },
+       {
+        "name": "Lesotho People's Congress",
+        "short": "LPC",
+        "seats": 1,
+        "article": "Lesotho People's Congress",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (76)",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Lesotho_People%27s_Congress&oldid=1388979315"
+       },
+       {
+        "name": "HOPE – Mphatlalatsane",
+        "short": "HOPE",
+        "seats": 1,
+        "article": "HOPE – Mphatlalatsane",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (76)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Democratic Congress",
+        "short": "DC",
+        "seats": 26,
+        "article": "Democratic Congress",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (44)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Congress&oldid=1389013550"
+       },
+       {
+        "name": "All Basotho Convention",
+        "short": "ABC",
+        "seats": 8,
+        "article": "All Basotho Convention",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (44)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=All_Basotho_Convention&oldid=1388995184"
+       },
+       {
+        "name": "Socialist Revolutionaries",
+        "short": "SR",
+        "seats": 2,
+        "article": "Socialist Revolutionaries (Lesotho)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (44)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Basotho National Party",
+        "short": "BNP",
+        "seats": 2,
+        "article": "Basotho National Party",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (44)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Basotho_National_Party&oldid=1388979308"
+       },
+       {
+        "name": "Popular Front for Democracy",
+        "short": "PFD",
+        "seats": 1,
+        "article": "Popular Front for Democracy",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (44)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Popular_Front_for_Democracy&oldid=1388979329"
+       },
+       {
+        "name": "Basotho Covenant Movement",
+        "short": "BCM",
+        "seats": 1,
+        "article": "Basotho Covenant Movement",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (44)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Mpulule Political Summit",
+        "short": "MPS",
+        "seats": 1,
+        "article": "Mpulule Political Summit",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (44)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "National Independent Party",
+        "short": "NIP",
+        "seats": 1,
+        "article": "National Independent Party",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (44)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Independent_Party&oldid=1388979324"
+       },
+       {
+        "name": "United for Change",
+        "short": "UFC",
+        "seats": 1,
+        "article": "United for Change (Lesotho)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (44)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=United_for_Change_%28Lesotho%29&oldid=1389036036"
+       },
+       {
+        "name": "Basotho Patriotic Party",
+        "short": "BPP",
+        "seats": 1,
+        "article": "Basotho Patriotic Party",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (44)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  },
+  {
+   "country": "Zambia",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Zambia&oldid=1391157462",
+    "chambers": [
+     {
+      "name": "National Assembly of Zambia",
+      "article": "National Assembly of Zambia",
+      "type": "unicameral",
+      "total": 280,
+      "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_of_Zambia&oldid=1388746545",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "United Party for National Development",
+        "short": "UPND",
+        "seats": 171,
+        "article": "United Party for National Development",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (185)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=United_Party_for_National_Development&oldid=1388974544"
+       },
+       {
+        "name": "Nominated",
+        "short": "Nominated",
+        "seats": 11,
+        "article": null,
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (185)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Ex-officio",
+        "short": "Ex-officio",
+        "seats": 3,
+        "article": null,
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (185)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "National Reconciliation Party for Unity and Prosperity",
+        "short": "NRPUP",
+        "seats": 67,
+        "article": "National Reconciliation Party for Unity and Prosperity",
+        "wikiBloc": "opp",
+        "wikiHeading": "Official Opposition (67)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Independents",
+        "short": "Independents",
+        "seats": 20,
+        "article": "Independent politician",
+        "wikiBloc": "none",
+        "wikiHeading": "Others (28)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Resolute Party",
+        "short": "RP",
+        "seats": 5,
+        "article": "Resolute Party",
+        "wikiBloc": "none",
+        "wikiHeading": "Others (28)",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Resolute_Party&oldid=1389041502"
+       },
+       {
+        "name": "Citizens First",
+        "short": "CF",
+        "seats": 2,
+        "article": "Citizens First",
+        "wikiBloc": "none",
+        "wikiHeading": "Others (28)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Zambia Must Prosper",
+        "short": "ZMP",
+        "seats": 1,
+        "article": "Zambia Must Prosper",
+        "wikiBloc": "none",
+        "wikiHeading": "Others (28)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "job": "P078",
+ "countries": [
+  {
+   "country": "Germany",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Germany&oldid=1392558418",
+    "chambers": [
+     {
+      "name": "Bundestag",
+      "article": "Bundestag",
+      "type": "unicameral",
+      "total": 630,
+      "source": "https://en.wikipedia.org/w/index.php?title=Bundestag&oldid=1392389526",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "CDU/CSU",
+        "short": "CDU/CSU",
+        "seats": 208,
+        "article": "CDU/CSU",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Merz cabinet) (328)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=CDU/CSU&oldid=1388997826"
+       },
+       {
+        "name": "Social Democratic Party of Germany",
+        "short": "SPD",
+        "seats": 120,
+        "article": "Social Democratic Party of Germany",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Merz cabinet) (328)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Social_Democratic_Party_of_Germany&oldid=1392100104"
+       },
+       {
+        "name": "Alternative for Germany",
+        "short": "AfD",
+        "seats": 150,
+        "article": "Alternative for Germany",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (302)",
+        "position": "far-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Alternative_for_Germany&oldid=1392679019"
+       },
+       {
+        "name": "Alliance 90/The Greens",
+        "short": "The Greens",
+        "seats": 85,
+        "article": "Alliance 90/The Greens",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (302)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Alliance_90/The_Greens&oldid=1392525416"
+       },
+       {
+        "name": "Die Linke",
+        "short": "The Left",
+        "seats": 64,
+        "article": "Die Linke",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (302)",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Die_Linke&oldid=1392100884"
+       },
+       {
+        "name": "Non-attached",
+        "short": "Non-attached",
+        "seats": 3,
+        "article": null,
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (302)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  },
+  {
+   "country": "St. Pierre and Miquelon",
+   "territory": true,
+   "sovereign": "France",
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Saint_Pierre_and_Miquelon&oldid=1386642011",
+    "chambers": [
+     {
+      "name": "Territorial Council of Saint Pierre and Miquelon",
+      "article": "Territorial Council of Saint Pierre and Miquelon",
+      "type": "unicameral",
+      "total": 19,
+      "source": "https://en.wikipedia.org/w/index.php?title=Territorial_Council_of_Saint_Pierre_and_Miquelon&oldid=1388747647",
+      "sourceType": "wikipedia",
+      "parties": [],
+      "flags": [
+       "groups add to 0, infobox seats 19"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

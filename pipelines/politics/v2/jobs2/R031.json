@@ -1,0 +1,280 @@
+{
+ "job": "R031",
+ "countries": [
+  {
+   "country": "New Zealand",
+   "current": {
+    "country": "New Zealand",
+    "system": {
+     "value": "Independent unitary parliamentary democracy under a constitutional monarchy",
+     "source": "https://en.wikipedia.org/wiki/Politics_of_New_Zealand"
+    },
+    "leaders": {
+     "headOfState": {
+      "title": "Monarch (represented by Governor-General Cindy Kiro)",
+      "name": "King Charles III",
+      "source": "https://en.wikipedia.org/wiki/Sixth_National_Government_of_New_Zealand"
+     },
+     "headOfGovernment": {
+      "title": "Prime Minister (caretaker)",
+      "name": "Christopher Luxon",
+      "source": "https://en.wikipedia.org/wiki/Sixth_National_Government_of_New_Zealand"
+     }
+    },
+    "ruling": {
+     "value": "National–ACT–New Zealand First coalition, caretaker since the 7 Nov 2026 election (65 of 130 seats, one short of a majority; no new government sworn in)",
+     "source": "https://en.wikipedia.org/wiki/2026_New_Zealand_general_election"
+    },
+    "chambers": [
+     {
+      "name": "New Zealand Parliament",
+      "type": "unicameral",
+      "total": 130,
+      "source": "https://en.wikipedia.org/wiki/2026_New_Zealand_general_election",
+      "sourceType": "wikipedia",
+      "asOf": "2026-12-21",
+      "parties": [
+       {
+        "name": "New Zealand National Party",
+        "short": "National",
+        "seats": 40,
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/wiki/New_Zealand_National_Party",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Sixth_National_Government_of_New_Zealand"
+       },
+       {
+        "name": "ACT New Zealand",
+        "short": "ACT",
+        "seats": 13,
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/wiki/ACT_New_Zealand",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Sixth_National_Government_of_New_Zealand"
+       },
+       {
+        "name": "New Zealand First",
+        "short": "NZ First",
+        "seats": 12,
+        "position": null,
+        "positionSource": "https://en.wikipedia.org/wiki/New_Zealand_First",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Sixth_National_Government_of_New_Zealand"
+       },
+       {
+        "name": "New Zealand Labour Party",
+        "short": "Labour",
+        "seats": 36,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/wiki/New_Zealand_Labour_Party",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/2026_New_Zealand_general_election"
+       },
+       {
+        "name": "Green Party of Aotearoa New Zealand",
+        "short": "Greens",
+        "seats": 17,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/wiki/Green_Party_of_Aotearoa_New_Zealand",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/2026_New_Zealand_general_election"
+       },
+       {
+        "name": "Te Pāti Māori",
+        "short": "Te Pāti Māori",
+        "seats": 5,
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/wiki/Te_P%C4%81ti_M%C4%81ori",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/2026_New_Zealand_general_election"
+       },
+       {
+        "name": "Opportunity Party (New Zealand)",
+        "short": "Opportunity",
+        "seats": 7,
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/wiki/Opportunity_Party_(New_Zealand)",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/2026_New_Zealand_general_election"
+       }
+      ]
+     }
+    ],
+    "cabinet": [
+     {
+      "role": "Foreign affairs",
+      "name": "Winston Peters",
+      "source": "https://en.wikipedia.org/wiki/Sixth_National_Government_of_New_Zealand",
+      "note": "Minister of Foreign Affairs since 27 November 2023"
+     },
+     {
+      "role": "Defence",
+      "name": "Todd McClay",
+      "source": "https://1news.co.nz/2026/12/06/luxon-steps-in-as-acting-finance-minister-as-five-ministers-depart/",
+      "note": "Acting Minister of Defence from 9 December 2026 (Paul Goldsmith left 8 December)"
+     },
+     {
+      "role": "Finance",
+      "name": "Christopher Luxon",
+      "source": "https://1news.co.nz/2026/12/06/luxon-steps-in-as-acting-finance-minister-as-five-ministers-depart/",
+      "note": "Acting Minister of Finance from 9 December 2026 (Nicola Willis left 8 December)"
+     },
+     {
+      "role": "Interior",
+      "name": "Nicole McKee",
+      "source": "https://1news.co.nz/2026/12/06/luxon-steps-in-as-acting-finance-minister-as-five-ministers-depart/",
+      "note": "Acting Minister of Internal Affairs from 9 December 2026 (Brooke van Velden left 8 December)"
+     },
+     {
+      "role": "Labour",
+      "name": "David Seymour",
+      "source": "https://1news.co.nz/2026/12/06/luxon-steps-in-as-acting-finance-minister-as-five-ministers-depart/",
+      "note": "Acting Minister for Workplace Relations and Safety from 9 December 2026 (van Velden left 8 December)"
+     },
+     {
+      "role": "Health",
+      "name": "Simeon Brown",
+      "source": "https://en.wikipedia.org/wiki/Sixth_National_Government_of_New_Zealand",
+      "note": "Minister of Health since 24 January 2025 (Wikipedia; beehive.govt.nz returned no text)"
+     },
+     {
+      "role": "Environment",
+      "name": "Penny Simmonds",
+      "source": "https://1news.co.nz/2026/12/06/luxon-steps-in-as-acting-finance-minister-as-five-ministers-depart/",
+      "note": "Acting Minister for the Environment while Nicola Grigg is on medical leave"
+     }
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-11-07",
+      "what": "General election",
+      "source": "https://en.wikipedia.org/wiki/2026_New_Zealand_general_election"
+     },
+     "next": {
+      "date": "2030-01-19",
+      "what": "General election, legal deadline (no date set; Parliament must sit no later than this date; an earlier snap election is possible)",
+      "source": "https://en.wikipedia.org/wiki/Next_New_Zealand_general_election"
+     }
+    },
+    "notes": "Caretaker government since the 7 Nov 2026 election: the Sixth National Government stays in office until a new one is agreed (Wikipedia). Coalition talks with Opportunity were still open on 17 Dec 2026. Seats: final declared result 27 Nov 2026, writ returned 7 Dec 2026 after recounts in Wairarapa and Hamilton East changed nothing (RNZ, read in full). Party seats from Wikipedia 2026 election infobox, matching RNZ. Official sites: parliament.nz (home page only; MPs page blocked by a bot check), beehive.govt.nz (empty), elections.nz / vote.nz / electionresults.govt.nz (blocked or 403). Cabinet from Wikipedia ministers table plus the 1News article on the 9 Dec 2026 acting arrangements. NZ First has no Political position in its Wikipedia infobox: position null. Opportunity side is opp (not in government; talks unresolved). Head of state: King Charles III, represented by Governor-General Cindy Kiro. Next election: the legal deadline is 19 Jan 2030 (Wikipedia); no date set.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/2026_New_Zealand_general_election",
+     "https://en.wikipedia.org/wiki/Sixth_National_Government_of_New_Zealand",
+     "https://1news.co.nz/2026/12/06/luxon-steps-in-as-acting-finance-minister-as-five-ministers-depart/",
+     "https://www.rnz.co.nz/news/politics/3071065/return-of-the-writ-electoral-commission-signs-off-on-final-official-result",
+     "https://en.wikipedia.org/wiki/Politics_of_New_Zealand",
+     "https://en.wikipedia.org/wiki/Next_New_Zealand_general_election",
+     "https://en.wikipedia.org/wiki/54th_New_Zealand_Parliament",
+     "https://parliament.nz",
+     "https://elections.nz",
+     "https://en.wikipedia.org/wiki/New_Zealand_National_Party",
+     "https://en.wikipedia.org/wiki/ACT_New_Zealand",
+     "https://en.wikipedia.org/wiki/New_Zealand_First",
+     "https://en.wikipedia.org/wiki/New_Zealand_Labour_Party",
+     "https://en.wikipedia.org/wiki/Green_Party_of_Aotearoa_New_Zealand",
+     "https://en.wikipedia.org/wiki/Te_P%C4%81ti_M%C4%81ori",
+     "https://en.wikipedia.org/wiki/Opportunity_Party_(New_Zealand)"
+    ]
+   },
+   "issues": [
+    "New Zealand (P032): 7 Nov 2026 election result (writ returned 7 Dec per RNZ) from Wikipedia/RNZ; caretaker government, coalition talks open: confirm against elections.nz final results and recheck sides when a government forms."
+   ]
+  },
+  {
+   "country": "Niger",
+   "current": {
+    "country": "Niger",
+    "system": {
+     "value": "Unitary semi-presidential republic under a military junta",
+     "source": "https://en.wikipedia.org/w/index.php?title=Niger&action=raw"
+    },
+    "leaders": {
+     "headOfState": {
+      "title": "President of the Republic",
+      "name": "Abdourahamane Tiani",
+      "source": "https://en.wikipedia.org/w/index.php?title=Niger&action=raw"
+     },
+     "headOfGovernment": {
+      "title": "Prime Minister",
+      "name": "Ali Lamine Zeine",
+      "source": "https://en.wikipedia.org/w/index.php?title=Ali_Lamine_Zeine&action=raw"
+     }
+    },
+    "ruling": {
+     "value": "Military junta (National Council for the Safeguard of the Homeland, CNSP); political parties dissolved",
+     "source": "https://en.wikipedia.org/w/index.php?title=Niger&action=raw"
+    },
+    "chambers": [],
+    "cabinet": [
+     {
+      "role": "Foreign affairs",
+      "name": "Bakary Yaou Sangaré",
+      "source": "https://en.wikipedia.org/w/index.php?title=Ministry_of_Foreign_Affairs,_Cooperation_and_African_Integration&action=raw",
+      "note": "Minister of Foreign Affairs, Cooperation and Nigeriens Abroad; in post since 2023, also in 2026 press"
+     },
+     {
+      "role": "Defence",
+      "name": "Salifou Mody",
+      "source": "https://www.cia.gov/resources/world-leaders/historical-data/2026-may/niger/",
+      "note": "Minister of State, National Defence; also Vice President of the CNSP; list last updated 17 June 2025, not re-checked after the Jan 2026 reshuffle"
+     },
+     {
+      "role": "Finance",
+      "name": "Mamane Laouali Abdou Rafa",
+      "source": "https://fr.allafrica.com/stories/202601280150.html",
+      "note": "Minister of Economy and Finance since the reshuffle of 26 Jan 2026 (PM Zeine kept the premiership)"
+     },
+     {
+      "role": "Interior",
+      "name": "Mohamed Toumba Boubacar",
+      "source": "https://www.cia.gov/resources/world-leaders/historical-data/2026-may/niger/",
+      "note": "Minister of State, Interior, Public Security and Territorial Administration; CIA list dated June 2025, not confirmed after the Jan 2026 reshuffle"
+     },
+     {
+      "role": "Labour",
+      "name": "Aissatou Abdoulaye",
+      "source": "https://www.cia.gov/resources/world-leaders/historical-data/2026-may/niger/",
+      "note": "Minister of Public Works and Employment; CIA list dated June 2025, not confirmed after the Jan 2026 reshuffle"
+     },
+     {
+      "role": "Health",
+      "name": "Garba Hakimi",
+      "source": "https://www.cia.gov/resources/world-leaders/historical-data/2026-may/niger/",
+      "note": "Minister of Public Health, Population and Social Affairs; CIA list dated June 2025, not confirmed after the Jan 2026 reshuffle"
+     },
+     {
+      "role": "Environment",
+      "name": "Maizama Abdoulaye",
+      "source": "https://www.cia.gov/resources/world-leaders/historical-data/2026-may/niger/",
+      "note": "Minister of Hydraulics, Sanitation and the Environment; CIA list dated June 2025, not confirmed after the Jan 2026 reshuffle"
+     }
+    ],
+    "elections": {
+     "last": {
+      "date": "2021-02-21",
+      "what": "Presidential election (second round)",
+      "source": "https://www.aljazeera.com/news/2021/2/23/ruling-partys-mohamed-bazoum-wins-niger-presidential-election"
+     },
+     "next": {
+      "date": "2030",
+      "what": "End of the five-year transition from the March 2025 charter (no election date set)",
+      "source": "https://constitutionnet.org/news/niger-installs-transitional-council-accordance-interim-constitutional-charter"
+     }
+    },
+    "notes": "No chamber: the National Assembly was dissolved after the 2023 coup. The CNSP (the junta's council) is not a legislature in the sources read. The Transitional Advisory Council (CCR), inaugurated in 2025, is advisory and has no legislative power (constitutionnet; member count not stated in the page read; a search summary gave 194, not verified). Political parties: a search summary of the March 2025 charter says it dissolves all parties; the charter text itself was not read, so no party rows. Official pages tried: primature.ne (WebFetch: certificate expired; curl: no connection), presidence.ne (curl: no connection). Leaders are from Wikipedia (fallback). Cabinet: the Jan 2026 reshuffle changed Finance (Rafa), and the CIA list (June 2025) was used for the other posts; Foreign Affairs was confirmed in 2026 press. The other posts need a current official decree; flagged for review. Next election: the five-year transition from March 2025 has no election date set; the 2030 date is the end of that transition (constitutionnet says five years; exact charter date not read).",
+    "sources": [
+     "https://en.wikipedia.org/w/index.php?title=Niger&action=raw",
+     "https://en.wikipedia.org/w/index.php?title=Ali_Lamine_Zeine&action=raw",
+     "https://www.cia.gov/resources/world-leaders/historical-data/2026-may/niger/",
+     "https://fr.allafrica.com/stories/202601280150.html",
+     "https://en.wikipedia.org/w/index.php?title=Ministry_of_Foreign_Affairs,_Cooperation_and_African_Integration&action=raw",
+     "https://www.aljazeera.com/news/2021/2/23/ruling-partys-mohamed-bazoum-wins-niger-presidential-election",
+     "https://constitutionnet.org/news/niger-installs-transitional-council-accordance-interim-constitutional-charter"
+    ]
+   },
+   "issues": [
+    "Niger (P034): cabinet posts from a CIA list dated June 2025, not confirmed after the Jan 2026 reshuffle; no chamber (assembly dissolved)."
+   ]
+  }
+ ]
+}

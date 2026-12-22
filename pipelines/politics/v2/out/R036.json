@@ -1,0 +1,554 @@
+[
+ {
+  "country": "Peru",
+  "system": {
+   "value": "Unitary semi-presidential republic",
+   "source": "https://en.wikipedia.org/w/index.php?title=Peru&action=raw"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Keiko Fujimori",
+    "source": "https://www.gob.pe/presidencia"
+   },
+   "headOfGovernment": {
+    "title": "President of the Council of Ministers (Prime Minister)",
+    "name": "Luis Galarreta",
+    "source": "https://www.gob.pe/institucion/pcm/noticias"
+   }
+  },
+  "ruling": {
+   "value": "Popular Force (Fujimori government), supported by Popular Renewal",
+   "source": "https://www.gob.pe/institucion/pcm/noticias"
+  },
+  "chambers": [
+   {
+    "name": "Senate of Peru",
+    "type": "upper",
+    "total": 60,
+    "source": "https://en.wikipedia.org/w/index.php?title=Senate_of_Peru&action=raw",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Popular Force",
+      "short": "FP",
+      "seats": 22,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Popular_Force&oldid=1389165016",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Peru&action=raw"
+     },
+     {
+      "name": "Popular Renewal",
+      "short": "RP",
+      "seats": 8,
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Popular_Renewal&oldid=1389030742",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Peru&action=raw"
+     },
+     {
+      "name": "Together for Peru",
+      "short": "JP",
+      "seats": 14,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Together_for_Peru&oldid=1389030299",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_(Peru)&action=raw"
+     },
+     {
+      "name": "Party of Good Government",
+      "short": "PBG",
+      "seats": 7,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Party_of_Good_Government&oldid=1389038190",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_(Peru)&action=raw"
+     },
+     {
+      "name": "Civic Party OBRAS",
+      "short": "OBRAS",
+      "seats": 5,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Civic_Party_OBRAS&oldid=1389041025",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_(Peru)&action=raw"
+     },
+     {
+      "name": "Ahora Nación",
+      "short": "AN",
+      "seats": 4,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Ahora_Naci%C3%B3n&oldid=1389040836",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_(Peru)&action=raw"
+     }
+    ],
+    "asOf": "2026-12-21"
+   },
+   {
+    "name": "Chamber of Deputies",
+    "type": "lower",
+    "total": 130,
+    "source": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_(Peru)&action=raw",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Popular Force",
+      "short": "FP",
+      "seats": 41,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Popular_Force&oldid=1389165016",
+      "side": "gov",
+      "sideSource": "https://www.gob.pe/institucion/pcm/noticias"
+     },
+     {
+      "name": "Popular Renewal",
+      "short": "RP",
+      "seats": 15,
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Popular_Renewal&oldid=1389030742",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_(Peru)&action=raw"
+     },
+     {
+      "name": "Together for Peru",
+      "short": "JP",
+      "seats": 32,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Together_for_Peru&oldid=1389030299",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_(Peru)&action=raw"
+     },
+     {
+      "name": "Party of Good Government",
+      "short": "PBG",
+      "seats": 18,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Party_of_Good_Government&oldid=1389038190",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_(Peru)&action=raw"
+     },
+     {
+      "name": "Civic Party OBRAS",
+      "short": "OBRAS",
+      "seats": 14,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Civic_Party_OBRAS&oldid=1389041025",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_(Peru)&action=raw"
+     },
+     {
+      "name": "Ahora Nación",
+      "short": "AN",
+      "seats": 10,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Ahora_Naci%C3%B3n&oldid=1389040836",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_(Peru)&action=raw"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Carlos Espá",
+    "source": "https://www.gob.pe/institucion/rree/noticias",
+    "note": "Canciller (Minister of Foreign Affairs), per the ministry news page of 10 Dec 2026"
+   },
+   {
+    "role": "Defence",
+    "name": "Rafael Belaúnde",
+    "source": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Peru&action=raw",
+    "note": "Minister of Defence. Wikipedia fallback: not named on the official ministry news page (mindef)"
+   },
+   {
+    "role": "Finance",
+    "name": "Elmer Cuba",
+    "source": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Peru&action=raw",
+    "note": "Minister of Economy and Finance. Wikipedia fallback: the MEF news page confirms the post but not the name"
+   },
+   {
+    "role": "Interior",
+    "name": "César Astudillo",
+    "source": "https://www.gob.pe/institucion/mininter/noticias",
+    "note": "Minister of the Interior, per the Mininter news page (Sept 2026)"
+   },
+   {
+    "role": "Labour",
+    "name": "Juan Sheput",
+    "source": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Peru&action=raw",
+    "note": "Minister of Labour and Promotion of Employment. Wikipedia fallback: no official ministry page read with the name (gob.pe/institucion/mintra is 404)"
+   },
+   {
+    "role": "Health",
+    "name": "Luis Dyer",
+    "source": "https://www.gob.pe/institucion/minsa/noticias",
+    "note": "Minister of Health; sworn in 28 Jul 2026 per the Minsa news page"
+   },
+   {
+    "role": "Environment",
+    "name": "Vladimiro Huaroc",
+    "source": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Peru&action=raw",
+    "note": "Minister of the Environment. Wikipedia fallback: no official name read (gob.pe/institucion/minam shows no names)"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2026-06-07",
+    "what": "Presidential election, second round (general elections of 12 April 2026 and runoff)",
+    "source": "https://en.wikipedia.org/w/index.php?title=2026_Peruvian_general_election&action=raw"
+   },
+   "next": {
+    "date": "2031",
+    "what": "General election (president and Congress); no day set in the Wikipedia infobox, year only",
+    "source": "https://en.wikipedia.org/w/index.php?title=2026_Peruvian_general_election&action=raw"
+   }
+  },
+  "notes": "Leaders from gob.pe (Presidencia and PCM news pages: 'Presidenta Keiko Fujimori', 'Premier Galarreta'; gob.pe/presidencia page of 21 Dec 2026 names the President). Official pages tried (curl, WebFetch in first pass): gob.pe/presidencia, gob.pe/institucion/pcm, ministry news pages (mef, mininter, mindef, minsa, minam, rree), congreso.gob.pe (home page loads, no seat composition on it), jne.gob.pe (no content), resultadoelectoral.onpe.gob.pe (403 to curl). Second pass: congreso.gob.pe still gives no composition, so the seat figures stay on Wikipedia. Both chamber articles (Chamber of Deputies and Senate of Peru, action=raw, 2026 infobox) give the same figures as the script: Senate 60 (FP 22, JP 14, RP 8, PBG 7, OBRAS 5, AN 4); Chamber 130 (FP 41, JP 32, RP 15, PBG 18, OBRAS 14, AN 10); both sum to the totals. Still open: not checked against the JNE/ONPE official composition. Sides: Popular Renewal (RP) is 'support' because both Wikipedia chamber infoboxes list it under 'Supported by' (Senate: 8, Chamber: 15), and the other parties are opposition. No formal support agreement was read, so this rests on that Wikipedia heading only. Cabinet: four ministers (Defence, Finance, Labour, Environment) come from the Wikipedia cabinet article, marked as fallback in each row. Peru next election: year only (2031), from the Wikipedia infobox.",
+  "sources": [
+   "https://en.wikipedia.org/w/index.php?title=2026_Peruvian_general_election&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Peru&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_(Peru)&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Peru&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Senate_of_Peru&action=raw",
+   "https://en.wikipedia.org/wiki/Chamber_of_Deputies_(Peru)",
+   "https://www.gob.pe/institucion/mef/noticias",
+   "https://www.gob.pe/institucion/mindef/noticias",
+   "https://www.gob.pe/institucion/mininter/noticias",
+   "https://www.gob.pe/institucion/minsa/noticias",
+   "https://www.gob.pe/institucion/pcm/noticias",
+   "https://www.gob.pe/institucion/rree/noticias",
+   "https://www.gob.pe/presidencia"
+  ]
+ },
+ {
+  "country": "Philippines",
+  "system": {
+   "value": "Unitary presidential republic",
+   "source": "https://en.wikipedia.org/wiki/Politics_of_the_Philippines"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Bongbong Marcos",
+    "source": "https://en.wikipedia.org/wiki/Politics_of_the_Philippines"
+   },
+   "headOfGovernment": {
+    "title": "President (also head of government)",
+    "name": "Bongbong Marcos",
+    "source": "https://en.wikipedia.org/wiki/Politics_of_the_Philippines"
+   }
+  },
+  "ruling": {
+   "value": "Marcos administration; President's party PFP with the House majority coalition (Lakas, NUP, PFP, NPC and others)",
+   "source": "https://en.wikipedia.org/wiki/House_of_Representatives_of_the_Philippines"
+  },
+  "chambers": [
+   {
+    "name": "Senate of the Philippines",
+    "type": "upper",
+    "total": 24,
+    "source": "https://en.wikipedia.org/w/index.php?title=Senate_of_the_Philippines&action=raw",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Nationalist People's Coalition",
+      "short": "NPC",
+      "seats": 6,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Nationalist_People%27s_Coalition&oldid=1390093625",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_the_Philippines"
+     },
+     {
+      "name": "Akbayan",
+      "short": "Akbayan",
+      "seats": 1,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Akbayan&oldid=1392667988",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_the_Philippines"
+     },
+     {
+      "name": "Katipunan ng Nagkakaisang Pilipino",
+      "short": "KANP",
+      "seats": 1,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Katipunan_ng_Nagkakaisang_Pilipino&oldid=1389033133",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_the_Philippines"
+     },
+     {
+      "name": "Lakas–CMD",
+      "short": "Lakas",
+      "seats": 1,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Lakas%E2%80%93CMD&oldid=1392184626",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_the_Philippines"
+     },
+     {
+      "name": "Liberal Party",
+      "short": "Liberal",
+      "seats": 1,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Liberal_Party_%28Philippines%29&oldid=1392187872",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_the_Philippines"
+     },
+     {
+      "name": "Nacionalista Party",
+      "short": "Nacionalista",
+      "seats": 4,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Nacionalista_Party&oldid=1389895491",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_the_Philippines"
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 6,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_the_Philippines"
+     },
+     {
+      "name": "PDP–Laban",
+      "short": "PDP–Laban",
+      "seats": 3,
+      "position": "big-tent",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=PDP%E2%80%93Laban&oldid=1392697733",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_the_Philippines"
+     },
+     {
+      "name": "Pwersa ng Masang Pilipino",
+      "short": "PMP",
+      "seats": 1,
+      "position": "big-tent",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Pwersa_ng_Masang_Pilipino&oldid=1380715535",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_the_Philippines"
+     }
+    ],
+    "asOf": "2026-12-21"
+   },
+   {
+    "name": "House of Representatives of the Philippines",
+    "type": "lower",
+    "total": 318,
+    "source": "https://en.wikipedia.org/wiki/House_of_Representatives_of_the_Philippines",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Lakas–CMD",
+      "short": "Lakas",
+      "seats": 75,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Lakas%E2%80%93CMD&oldid=1392184626",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Representatives_of_the_Philippines"
+     },
+     {
+      "name": "National Unity Party",
+      "short": "NUP",
+      "seats": 56,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Unity_Party_%28Philippines%29&oldid=1390092863",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Representatives_of_the_Philippines"
+     },
+     {
+      "name": "Partido Federal ng Pilipinas",
+      "short": "PFP",
+      "seats": 52,
+      "position": "big-tent",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Partido_Federal_ng_Pilipinas&oldid=1391601877",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Representatives_of_the_Philippines"
+     },
+     {
+      "name": "Party-list representation in the House of Representatives of the Philippines",
+      "short": "Party-lists",
+      "seats": 64,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Representatives_of_the_Philippines"
+     },
+     {
+      "name": "Nationalist People's Coalition",
+      "short": "NPC",
+      "seats": 36,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Nationalist_People%27s_Coalition&oldid=1390093625",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Representatives_of_the_Philippines"
+     },
+     {
+      "name": "Nacionalista Party",
+      "short": "Nacionalista",
+      "seats": 18,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Nacionalista_Party&oldid=1389895491",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Representatives_of_the_Philippines"
+     },
+     {
+      "name": "Liberal Party",
+      "short": "Liberal",
+      "seats": 6,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Liberal_Party_%28Philippines%29&oldid=1392187872",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Representatives_of_the_Philippines"
+     },
+     {
+      "name": "Makatizens United Party",
+      "short": "MKTZNU",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Representatives_of_the_Philippines"
+     },
+     {
+      "name": "One Cebu",
+      "short": "1CEBU",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Representatives_of_the_Philippines"
+     },
+     {
+      "name": "Centrist Democratic Party of the Philippines",
+      "short": "CDP",
+      "seats": 1,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Centrist_Democratic_Party_of_the_Philippines&oldid=1344533932",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Representatives_of_the_Philippines"
+     },
+     {
+      "name": "Laban ng Demokratikong Pilipino",
+      "short": "LDP",
+      "seats": 1,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Laban_ng_Demokratikong_Pilipino&oldid=1380624117",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Representatives_of_the_Philippines"
+     },
+     {
+      "name": "Partido Navoteño",
+      "short": "Navoteño",
+      "seats": 1,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Partido_Navote%C3%B1o&oldid=1362373556",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Representatives_of_the_Philippines"
+     },
+     {
+      "name": "Partido Demokratiko Pilipino",
+      "short": "PDP",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Representatives_of_the_Philippines"
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Representatives_of_the_Philippines"
+     },
+     {
+      "name": "Hugpong sa Tawong Lungsod",
+      "short": "HTL",
+      "seats": 3,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Representatives_of_the_Philippines"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Tess Lazaro",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Bongbong_Marcos",
+    "note": "Secretary of Foreign Affairs, since 2025-07-01"
+   },
+   {
+    "role": "Defence",
+    "name": "Gilbert Teodoro",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Bongbong_Marcos",
+    "note": "Secretary of National Defense, since 2023-06-05"
+   },
+   {
+    "role": "Finance",
+    "name": "Frederick Go",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Bongbong_Marcos",
+    "note": "Secretary of Finance, since 2025-11-17"
+   },
+   {
+    "role": "Interior",
+    "name": "Jonvic Remulla",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Bongbong_Marcos",
+    "note": "Secretary of the Interior and Local Government, since 2024-10-08"
+   },
+   {
+    "role": "Labour",
+    "name": "Francis Tolentino",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Bongbong_Marcos",
+    "note": "Acting Secretary of Labor and Employment, since 2026-05-25"
+   },
+   {
+    "role": "Health",
+    "name": "Edwin Mercado",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Bongbong_Marcos",
+    "note": "Secretary of Health, ad interim, since 2026-08-10"
+   },
+   {
+    "role": "Environment",
+    "name": "Juan Miguel Cuna",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Bongbong_Marcos",
+    "note": "Acting Secretary of Environment and Natural Resources, since 2026-02-27"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-05-12",
+    "what": "General election (midterm: House, 12 Senate seats, local)",
+    "source": "https://en.wikipedia.org/wiki/2025_Philippine_general_election"
+   },
+   "next": {
+    "date": "2028-05",
+    "what": "General election (terms run to 2028-06-30; exact date not given in source)",
+    "source": "https://en.wikipedia.org/wiki/2025_Philippine_general_election"
+   }
+  },
+  "notes": "Official sites (malacanang.gov.ph, pco.gov.ph, senate.gov.ph, congress.gov.ph, dole.gov.ph, doh.gov.ph, denr.gov.ph, dfa.gov.ph) returned 403, timeout or no response to curl and WebFetch in the first pass; no official page was added in the second pass. Cabinet, leaders and elections come from Wikipedia (Cabinet of Bongbong Marcos, Politics of the Philippines, 2025 general election). Cabinet holders at DOLE, DOH and DENR are acting or ad interim per Wikipedia and need the official sites to confirm. Vice President is vacant per Politics of the Philippines (not a row here). House (second pass): the script's rows summed to 341 because each party was repeated under the majority, minority and independent groups. Rebuilt from the House infobox of the 20th Congress (Wikipedia, read 21 Dec 2026): Majority 286 + Minority 27 + Independent 5 = 318, one row per party with the bloc seats added (Lakas 73+1+1, NUP 54+2, Nacionalista 17+1, Liberal 3+3, Party-lists 43+20+1, HTL 3). Sides: Majority bloc = gov, Minority = opp, Independent = none (the Wikipedia infobox's own bloc labels). Liberal (3 majority, 3 minority) is a tie: set to gov from the majority listing, an open question for the owner. Party-lists is a category (side none), so its 43 majority and 20 minority seats are not split. HTL (3) is in the independent group, side none. Nacionalista has 17 majority and 1 minority seat in the House but is opposition in the Senate (3 of its 4 seats in the minority bloc): this is why the checker reports different sides in different chambers for Nacionalista. Senate: the script's rows were duplicated per bloc (NPC, Nacionalista, Independent); merged to one row per party with seats added (NPC 5+1 = 6, Nacionalista 1+3 = 4, Independent 4+2 = 6). Senate infobox (Wikipedia, 24 seats): Majority 14 (NPC 5, Akbayan 1, KANP 1, Lakas 1, Liberal 1, Nacionalista 1, Independent 4), Minority 10 (Nacionalista 3, PDP-Laban 3, NPC 1, PMP 1, Independent 2). Sides follow the bloc holding most seats: NPC gov, Nacionalista opp, PDP-Laban opp, PMP opp, Independent none. Position null (flagged, open): Makatizens United Party, One Cebu and Hugpong sa Tawong Lungsod (no Wikipedia infobox position), and Partido Demokratiko Pilipino (its old position came from the PDP–Laban article, a different party, so it was removed). Hugpong sa Tawong Lungsod is also side none (independent group), so the checker flags it as a party with side none. Speaker Bojie Dy (PFP), since 2025-09-17. House asOf = 2026-12-21 (Wikipedia read date; the infobox gives no composition date). Next election: 2028 general election, day not set in the source (terms run to 2028-06-30).",
+  "sources": [
+   "https://en.wikipedia.org/w/index.php?title=House_of_Representatives_of_the_Philippines&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Senate_of_the_Philippines&action=raw",
+   "https://en.wikipedia.org/wiki/2025_Philippine_general_election",
+   "https://en.wikipedia.org/wiki/Cabinet_of_Bongbong_Marcos",
+   "https://en.wikipedia.org/wiki/House_of_Representatives_of_the_Philippines",
+   "https://en.wikipedia.org/wiki/Politics_of_the_Philippines",
+   "https://en.wikipedia.org/wiki/Senate_of_the_Philippines"
+  ]
+ }
+]

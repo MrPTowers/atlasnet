@@ -1,0 +1,508 @@
+[
+ {
+  "country": "Italy",
+  "system": {
+   "value": "Unitary parliamentary republic",
+   "source": "https://en.wikipedia.org/wiki/Italy"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Sergio Mattarella",
+    "source": "https://en.wikipedia.org/wiki/Italy"
+   },
+   "headOfGovernment": {
+    "title": "Presidente del Consiglio dei Ministri",
+    "name": "Giorgia Meloni",
+    "source": "https://www.governo.it/it/governo/meloni/presidente-del-consiglio/giorgia-meloni"
+   }
+  },
+  "ruling": {
+   "value": "Centre-right coalition (Brothers of Italy, Lega, Forza Italia)",
+   "source": "https://en.wikipedia.org/wiki/Senate_of_the_Republic_(Italy)"
+  },
+  "chambers": [
+   {
+    "name": "Senate of the Republic",
+    "type": "upper",
+    "total": 205,
+    "source": "https://en.wikipedia.org/w/index.php?title=Senate_of_the_Republic_%28Italy%29&oldid=1388744181",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Brothers of Italy",
+      "short": "FdI",
+      "seats": 63,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Brothers_of_Italy&oldid=1392141582",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_the_Republic_(Italy)"
+     },
+     {
+      "name": "Lega",
+      "short": "LSP – PSd'Az",
+      "seats": 30,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Lega_%28political_party%29&oldid=1391911458",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_the_Republic_(Italy)"
+     },
+     {
+      "name": "Forza Italia",
+      "short": "FI–BP–PPE",
+      "seats": 18,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Forza_Italia_%282013%29&oldid=1392704959",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_the_Republic_(Italy)"
+     },
+     {
+      "name": "Civics of Italy",
+      "short": "CdI",
+      "seats": 8,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Civics_of_Italy&oldid=1391257845",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_the_Republic_(Italy)"
+     },
+     {
+      "name": "Mixed Group",
+      "short": "Mixed",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_the_Republic_(Italy)"
+     },
+     {
+      "name": "Democratic Party – Democratic and Progressive Italy",
+      "short": "PD–IDP",
+      "seats": 35,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Party_%E2%80%93_Democratic_and_Progressive_Italy&oldid=1389033963",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_the_Republic_(Italy)"
+     },
+     {
+      "name": "Five Star Movement",
+      "short": "M5S",
+      "seats": 25,
+      "position": "big-tent",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Five_Star_Movement&oldid=1391906430",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_the_Republic_(Italy)"
+     },
+     {
+      "name": "Italia Viva",
+      "short": "IV–CR",
+      "seats": 8,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Italia_Viva&oldid=1390539343",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_the_Republic_(Italy)"
+     },
+     {
+      "name": "For the Autonomies",
+      "short": "Aut. (SVP - PATT , CB)",
+      "seats": 7,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=For_the_Autonomies&oldid=1390718533",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_the_Republic_(Italy)"
+     },
+     {
+      "name": "Mixed Group",
+      "short": "Mixed",
+      "seats": 10,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_the_Republic_(Italy)"
+     }
+    ],
+    "asOf": "2026-12-21"
+   },
+   {
+    "name": "Chamber of Deputies",
+    "type": "lower",
+    "total": 400,
+    "source": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_%28Italy%29&oldid=1391773687",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Brothers of Italy",
+      "short": "FdI",
+      "seats": 116,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Brothers_of_Italy&oldid=1392141582",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Chamber_of_Deputies_(Italy)"
+     },
+     {
+      "name": "Lega",
+      "short": "Lega",
+      "seats": 55,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Lega_%28political_party%29&oldid=1391911458",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Chamber_of_Deputies_(Italy)"
+     },
+     {
+      "name": "Forza Italia",
+      "short": "FI–PPE",
+      "seats": 50,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Forza_Italia_%282013%29&oldid=1392704959",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Chamber_of_Deputies_(Italy)"
+     },
+     {
+      "name": "Us Moderates",
+      "short": "NM – MAIE – CP",
+      "seats": 8,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Us_Moderates&oldid=1389034080",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/Chamber_of_Deputies_(Italy)"
+     },
+     {
+      "name": "Mixed Group",
+      "short": "Mixed",
+      "seats": 8,
+      "position": null,
+      "positionSource": null,
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/Chamber_of_Deputies_(Italy)"
+     },
+     {
+      "name": "Democratic Party – Democratic and Progressive Italy",
+      "short": "PD–IDP",
+      "seats": 68,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Party_%E2%80%93_Democratic_and_Progressive_Italy&oldid=1389033963",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Chamber_of_Deputies_(Italy)"
+     },
+     {
+      "name": "Five Star Movement",
+      "short": "M5S",
+      "seats": 48,
+      "position": "big-tent",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Five_Star_Movement&oldid=1391906430",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Chamber_of_Deputies_(Italy)"
+     },
+     {
+      "name": "Action",
+      "short": "AZ–PER–RE",
+      "seats": 10,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Action_%28Italian_political_party%29&oldid=1391377197",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Chamber_of_Deputies_(Italy)"
+     },
+     {
+      "name": "Greens and Left Alliance",
+      "short": "AVS",
+      "seats": 9,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Greens_and_Left_Alliance&oldid=1389033887",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Chamber_of_Deputies_(Italy)"
+     },
+     {
+      "name": "Italia Viva",
+      "short": "IV–CR",
+      "seats": 7,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Italia_Viva&oldid=1390539343",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Chamber_of_Deputies_(Italy)"
+     },
+     {
+      "name": "Mixed Group",
+      "short": "Mixed",
+      "seats": 20,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Chamber_of_Deputies_(Italy)"
+     },
+     {
+      "name": "Vacant",
+      "short": "Vacant",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Chamber_of_Deputies_(Italy)"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Antonio Tajani",
+    "source": "https://www.governo.it/it/ministri-e-sottosegretari",
+    "note": "Ministro degli Affari Esteri e della Cooperazione Internazionale; also Vice President"
+   },
+   {
+    "role": "Defence",
+    "name": "Guido Crosetto",
+    "source": "https://www.governo.it/it/ministri-e-sottosegretari",
+    "note": "Ministro della Difesa"
+   },
+   {
+    "role": "Finance",
+    "name": "Giancarlo Giorgetti",
+    "source": "https://www.governo.it/it/ministri-e-sottosegretari",
+    "note": "Ministro dell'Economia e delle Finanze"
+   },
+   {
+    "role": "Interior",
+    "name": "Matteo Piantedosi",
+    "source": "https://www.governo.it/it/ministri-e-sottosegretari",
+    "note": "Ministro dell'Interno"
+   },
+   {
+    "role": "Labour",
+    "name": "Marina Elvira Calderone",
+    "source": "https://www.governo.it/it/ministri-e-sottosegretari",
+    "note": "Ministro del Lavoro e delle Politiche Sociali"
+   },
+   {
+    "role": "Health",
+    "name": "Orazio Schillaci",
+    "source": "https://www.governo.it/it/ministri-e-sottosegretari",
+    "note": "Ministro della Salute"
+   },
+   {
+    "role": "Environment",
+    "name": "Gilberto Pichetto Fratin",
+    "source": "https://www.governo.it/it/ministri-e-sottosegretari",
+    "note": "Ministro dell'Ambiente e della Sicurezza energetica"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2022-09-25",
+    "what": "General election (Chamber of Deputies and Senate)",
+    "source": "https://en.wikipedia.org/wiki/2022_Italian_general_election"
+   },
+   "next": {
+    "date": "2027-12-22",
+    "what": "General election, legal deadline (no date set)",
+    "source": "https://en.wikipedia.org/wiki/2027_Italian_general_election"
+   }
+  },
+  "notes": "Chambers and party positions from the script (Wikipedia infoboxes); Senate and Chamber compositions are Wikipedia, not certified official figures (sourceType wikipedia). Government ministers from governo.it (Ministri e sottosegretari page, also read with WebFetch; the Meloni page for the PM). Head of state: quirinale.it returned HTTP 403 to both curl and WebFetch, so Mattarella is cited to Wikipedia (Italy infobox; the governo.it Meloni biography also names him). Individual ministry sites were not read; the government's own ministry listing was used for all seven posts. 'Mixed Group' rows have no single party: side taken from Wikipedia's 'Supported by' / 'Opposition' headings for the row, not judged. Senate and Chamber 'Government' heading in Wikipedia confirms FdI, Lega and FI as gov. Senate sum 205, Chamber sum 400 (script totals). Next election: no date set; legal deadline 22 Dec 2027 per Wikipedia 2027 article.",
+  "sources": [
+   "https://www.governo.it/it/ministri-e-sottosegretari",
+   "https://www.governo.it/it/governo/meloni/presidente-del-consiglio/giorgia-meloni",
+   "https://www.governo.it/it/i-ministeri-0",
+   "https://en.wikipedia.org/wiki/Italy",
+   "https://en.wikipedia.org/wiki/Senate_of_the_Republic_(Italy)",
+   "https://en.wikipedia.org/wiki/Chamber_of_Deputies_(Italy)",
+   "https://en.wikipedia.org/wiki/2022_Italian_general_election",
+   "https://en.wikipedia.org/wiki/2027_Italian_general_election",
+   "https://en.wikipedia.org/wiki/Centre-right_coalition_(Italy)",
+   "https://en.wikipedia.org/wiki/Us_Moderates",
+   "https://en.wikipedia.org/wiki/Civics_of_Italy"
+  ]
+ },
+ {
+  "country": "Uganda",
+  "system": {
+   "value": "Unitary presidential republic under an authoritarian dictatorship",
+   "source": "https://en.wikipedia.org/wiki/Uganda"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Yoweri Museveni",
+    "source": "https://en.wikipedia.org/wiki/Uganda"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Robinah Nabbanja",
+    "source": "https://www.opm.go.ug/"
+   }
+  },
+  "ruling": {
+   "value": "National Resistance Movement (NRM)-led government",
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_Uganda"
+  },
+  "chambers": [
+   {
+    "name": "Parliament of Uganda",
+    "type": "unicameral",
+    "total": 529,
+    "source": "https://en.wikipedia.org/w/index.php?title=Parliament_of_Uganda&oldid=1391849656",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "National Resistance Movement",
+      "short": "NRM",
+      "seats": 359,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Resistance_Movement&oldid=1392516386",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Parliament_of_Uganda"
+     },
+     {
+      "name": "National Unity Platform",
+      "short": "NUP",
+      "seats": 48,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Unity_Platform&oldid=1389030014",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Parliament_of_Uganda"
+     },
+     {
+      "name": "Uganda People's Congress",
+      "short": "UPC",
+      "seats": 10,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Uganda_People%27s_Congress&oldid=1390593178",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Parliament_of_Uganda"
+     },
+     {
+      "name": "Forum for Democratic Change",
+      "short": "FDC",
+      "seats": 10,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Forum_for_Democratic_Change&oldid=1391101418",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Parliament_of_Uganda"
+     },
+     {
+      "name": "Democratic Party",
+      "short": "DP",
+      "seats": 6,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Party_%28Uganda%29&oldid=1389539912",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Parliament_of_Uganda"
+     },
+     {
+      "name": "People's Front for Freedom",
+      "short": "People's Front for Freedom",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Parliament_of_Uganda"
+     },
+     {
+      "name": "Alliance for National Transformation",
+      "short": "Alliance for National Transformation",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Parliament_of_Uganda"
+     },
+     {
+      "name": "Independents",
+      "short": "Independents",
+      "seats": 63,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Parliament_of_Uganda"
+     },
+     {
+      "name": "Ex officio member",
+      "short": "Ex officio members",
+      "seats": 20,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Parliament_of_Uganda"
+     },
+     {
+      "name": "Uganda People's Defence Force",
+      "short": "Military",
+      "seats": 10,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Parliament_of_Uganda"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Adonia Ayebare",
+    "source": "https://mofa.go.ug",
+    "note": "Minister of Foreign Affairs"
+   },
+   {
+    "role": "Defence",
+    "name": "Kiryowa Kiwanuka",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Uganda",
+    "note": "Minister of Defence and Veterans Affairs (Wikipedia fallback; mod.go.ug unreachable)"
+   },
+   {
+    "role": "Finance",
+    "name": "Henry Musasizi",
+    "source": "https://www.finance.go.ug/ministers",
+    "note": "Minister of Finance, Planning & Economic Development"
+   },
+   {
+    "role": "Interior",
+    "name": null,
+    "source": null,
+    "note": "No Interior post in the 2026 list (Cabinet of Uganda, 2026-2031). Internal Affairs ministry site (mia.go.ug) names Ephraim Kamuntu, undated; not used."
+   },
+   {
+    "role": "Labour",
+    "name": "Henry Tumukunde",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Uganda",
+    "note": "Minister of Gender, Labour and Social Development (Wikipedia fallback; mglsd.go.ug unreachable)"
+   },
+   {
+    "role": "Health",
+    "name": "Chris Baryomunsi",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Uganda",
+    "note": "Minister of Health (Wikipedia fallback; health.go.ug unreachable)"
+   },
+   {
+    "role": "Environment",
+    "name": "Kahinda Otafiire",
+    "source": "https://www.mwe.go.ug",
+    "note": "Minister of Water & Environment"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2026-01-15",
+    "what": "Presidential and parliamentary general election",
+    "source": "https://en.wikipedia.org/wiki/2026_Ugandan_general_election"
+   },
+   "next": {
+    "date": "2031",
+    "what": "General election (no date set)",
+    "source": "https://en.wikipedia.org/wiki/2026_Ugandan_general_election"
+   }
+  },
+  "notes": "Chamber composition and party positions from the script (Wikipedia). parliament.go.ug returned a webmail page, not the composition. opm.go.ug (official, dated 2026-11-27) names Robinah Nabbanja as Prime Minister; the president is cited to Wikipedia. Cabinet: Wikipedia's 2026-2031 list (citing Daily Monitor, 26 May 2026), with ministry sites read where they loaded (mofa, finance, mwe). Interior has no post in the list: left null. Environment mapped to Water & Environment. Side for opposition parties follows Wikipedia's 'Opposition (77)' heading; the Wikipedia Cabinet article gives the NRM as government. Ex officio, Military and Independents have no party alignment and are marked none (the checker flags Uganda People's Defence Force as a non-party side none: it is the armed forces block in the infobox, not a party). People's Front for Freedom and Alliance for National Transformation have no Wikipedia infobox position, so position stays null.",
+  "sources": [
+   "https://www.opm.go.ug/",
+   "https://mofa.go.ug",
+   "https://www.finance.go.ug/ministers",
+   "https://www.mwe.go.ug",
+   "https://parliament.go.ug",
+   "https://en.wikipedia.org/wiki/Uganda",
+   "https://en.wikipedia.org/wiki/Cabinet_of_Uganda",
+   "https://en.wikipedia.org/wiki/Parliament_of_Uganda",
+   "https://en.wikipedia.org/wiki/2026_Ugandan_general_election"
+  ]
+ }
+]

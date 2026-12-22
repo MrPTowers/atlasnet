@@ -1,0 +1,179 @@
+{
+ "job": "P101",
+ "countries": [
+  {
+   "country": "Jamaica",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Jamaica&oldid=1392616610",
+    "chambers": [
+     {
+      "name": "Parliament of Jamaica",
+      "article": "Parliament of Jamaica",
+      "type": "unicameral",
+      "total": 84,
+      "source": "https://en.wikipedia.org/w/index.php?title=Parliament_of_Jamaica&oldid=1389791579",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Jamaica Labour Party",
+        "short": "JLP",
+        "seats": 13,
+        "article": "Jamaica Labour Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "HM Government",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Jamaica_Labour_Party&oldid=1388969196"
+       },
+       {
+        "name": "People's National Party",
+        "short": "PNP",
+        "seats": 8,
+        "article": "People's National Party",
+        "wikiBloc": "opp",
+        "wikiHeading": "Official Opposition",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_National_Party&oldid=1388966559"
+       }
+      ],
+      "flags": [
+       "groups add to 21, infobox seats 84"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "country": "Ukraine",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Ukraine&oldid=1391023712",
+    "chambers": [
+     {
+      "name": "Verkhovna Rada",
+      "article": "Verkhovna Rada",
+      "type": "unicameral",
+      "total": 450,
+      "source": "https://en.wikipedia.org/w/index.php?title=Verkhovna_Rada&oldid=1391316605",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Servant of the People",
+        "short": "Servant of the People",
+        "seats": 229,
+        "article": "Servant of the People",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Koretskyi Government) (229)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Servant_of_the_People&oldid=1391787195"
+       },
+       {
+        "name": "Platform for Life and Peace",
+        "short": "Platform for Life and Peace",
+        "seats": 21,
+        "article": "Platform for Life and Peace",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Koretskyi Government) (229)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Platform_for_Life_and_Peace&oldid=1392592111"
+       },
+       {
+        "name": "Dovira",
+        "short": "Dovira",
+        "seats": 19,
+        "article": "Dovira",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Koretskyi Government) (229)",
+        "position": "big-tent",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Dovira&oldid=1389030691"
+       },
+       {
+        "name": "Restoration of Ukraine",
+        "short": "Restoration of Ukraine",
+        "seats": 17,
+        "article": "Restoration of Ukraine",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Koretskyi Government) (229)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "For the Future",
+        "short": "For the Future",
+        "seats": 18,
+        "article": "For the Future (political party)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Koretskyi Government) (229)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=For_the_Future_%28political_party%29&oldid=1389014182"
+       },
+       {
+        "name": "Opposition",
+        "short": "Opposition",
+        "seats": 69,
+        "article": null,
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Koretskyi Government) (229)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "European Solidarity",
+        "short": "European Solidarity",
+        "seats": 26,
+        "article": "European Solidarity",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Koretskyi Government) (229)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=European_Solidarity&oldid=1388981247"
+       },
+       {
+        "name": "Batkivshchyna",
+        "short": "Batkivshchyna",
+        "seats": 24,
+        "article": "Batkivshchyna",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Koretskyi Government) (229)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Batkivshchyna&oldid=1392573341"
+       },
+       {
+        "name": "Holos",
+        "short": "Holos",
+        "seats": 20,
+        "article": "Holos (political party)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Koretskyi Government) (229)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Holos_%28Ukraine%29&oldid=1389028331"
+       },
+       {
+        "name": "Independents",
+        "short": "Independents",
+        "seats": 19,
+        "article": "Independent politician",
+        "wikiBloc": "none",
+        "wikiHeading": "Others (19)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Vacant",
+        "short": "Vacant",
+        "seats": 60,
+        "article": "Casual vacancy",
+        "wikiBloc": "none",
+        "wikiHeading": "Vacant (60)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": [
+       "groups add to 522, infobox seats 450"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

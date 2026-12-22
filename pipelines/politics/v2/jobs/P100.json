@@ -1,0 +1,376 @@
+{
+ "job": "P100",
+ "countries": [
+  {
+   "country": "Italy",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Italy&oldid=1392111548",
+    "chambers": [
+     {
+      "name": "Senate of the Republic",
+      "article": "Senate of the Republic (Italy)",
+      "type": "upper",
+      "total": 205,
+      "source": "https://en.wikipedia.org/w/index.php?title=Senate_of_the_Republic_%28Italy%29&oldid=1388744181",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Brothers of Italy",
+        "short": "FdI",
+        "seats": 63,
+        "article": "Brothers of Italy",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (111)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Brothers_of_Italy&oldid=1392141582"
+       },
+       {
+        "name": "Lega",
+        "short": "LSP – PSd'Az",
+        "seats": 30,
+        "article": "Lega (political party)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (111)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Lega_%28political_party%29&oldid=1391911458"
+       },
+       {
+        "name": "Forza Italia",
+        "short": "FI–BP–PPE",
+        "seats": 18,
+        "article": "Forza Italia (2013)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (111)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Forza_Italia_%282013%29&oldid=1392704959"
+       },
+       {
+        "name": "Civics of Italy",
+        "short": "CdI",
+        "seats": 8,
+        "article": "Civics of Italy",
+        "wikiBloc": "support",
+        "wikiHeading": "Supported by (9)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Civics_of_Italy&oldid=1391257845"
+       },
+       {
+        "name": "Mixed Group",
+        "short": "Mixed",
+        "seats": 1,
+        "article": "Mixed Group",
+        "wikiBloc": "support",
+        "wikiHeading": "Supported by (9)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Democratic Party – Democratic and Progressive Italy",
+        "short": "PD–IDP",
+        "seats": 35,
+        "article": "Democratic Party – Democratic and Progressive Italy",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (85)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Party_%E2%80%93_Democratic_and_Progressive_Italy&oldid=1389033963"
+       },
+       {
+        "name": "Five Star Movement",
+        "short": "M5S",
+        "seats": 25,
+        "article": "Five Star Movement",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (85)",
+        "position": "big-tent",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Five_Star_Movement&oldid=1391906430"
+       },
+       {
+        "name": "Italia Viva",
+        "short": "IV–CR",
+        "seats": 8,
+        "article": "Italia Viva",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (85)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Italia_Viva&oldid=1390539343"
+       },
+       {
+        "name": "For the Autonomies",
+        "short": "Aut. (SVP - PATT , CB)",
+        "seats": 7,
+        "article": "For the Autonomies",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (85)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=For_the_Autonomies&oldid=1390718533"
+       },
+       {
+        "name": "Mixed Group",
+        "short": "Mixed",
+        "seats": 10,
+        "article": "Mixed Group",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (85)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     },
+     {
+      "name": "Chamber of Deputies",
+      "article": "Chamber of Deputies (Italy)",
+      "type": "lower",
+      "total": 400,
+      "source": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_%28Italy%29&oldid=1391773687",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Brothers of Italy",
+        "short": "FdI",
+        "seats": 116,
+        "article": "Brothers of Italy",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (221)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Brothers_of_Italy&oldid=1392141582"
+       },
+       {
+        "name": "Lega",
+        "short": "Lega",
+        "seats": 55,
+        "article": "Lega (political party)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (221)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Lega_%28political_party%29&oldid=1391911458"
+       },
+       {
+        "name": "Forza Italia",
+        "short": "FI–PPE",
+        "seats": 50,
+        "article": "Forza Italia (2013)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (221)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Forza_Italia_%282013%29&oldid=1392704959"
+       },
+       {
+        "name": "Us Moderates",
+        "short": "NM – MAIE – CP",
+        "seats": 8,
+        "article": "Us Moderates",
+        "wikiBloc": "support",
+        "wikiHeading": "Supported by (16)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Us_Moderates&oldid=1389034080"
+       },
+       {
+        "name": "Mixed Group",
+        "short": "Mixed",
+        "seats": 8,
+        "article": "Mixed Group",
+        "wikiBloc": "support",
+        "wikiHeading": "Supported by (16)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Democratic Party – Democratic and Progressive Italy",
+        "short": "PD–IDP",
+        "seats": 68,
+        "article": "Democratic Party – Democratic and Progressive Italy",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (162)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Party_%E2%80%93_Democratic_and_Progressive_Italy&oldid=1389033963"
+       },
+       {
+        "name": "Five Star Movement",
+        "short": "M5S",
+        "seats": 48,
+        "article": "Five Star Movement",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (162)",
+        "position": "big-tent",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Five_Star_Movement&oldid=1391906430"
+       },
+       {
+        "name": "Action",
+        "short": "AZ–PER–RE",
+        "seats": 10,
+        "article": "Action (Italian political party)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (162)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Action_%28Italian_political_party%29&oldid=1391377197"
+       },
+       {
+        "name": "Greens and Left Alliance",
+        "short": "AVS",
+        "seats": 9,
+        "article": "Greens and Left Alliance",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (162)",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Greens_and_Left_Alliance&oldid=1389033887"
+       },
+       {
+        "name": "Italia Viva",
+        "short": "IV–CR",
+        "seats": 7,
+        "article": "Italia Viva",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (162)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Italia_Viva&oldid=1390539343"
+       },
+       {
+        "name": "Mixed Group",
+        "short": "Mixed",
+        "seats": 20,
+        "article": "Mixed Group",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (162)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Vacant",
+        "short": "Vacant",
+        "seats": 1,
+        "article": null,
+        "wikiBloc": "none",
+        "wikiHeading": "Opposition (162)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  },
+  {
+   "country": "Uganda",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Uganda&oldid=1391988095",
+    "chambers": [
+     {
+      "name": "Parliament of Uganda",
+      "article": "Parliament of Uganda",
+      "type": "unicameral",
+      "total": 529,
+      "source": "https://en.wikipedia.org/w/index.php?title=Parliament_of_Uganda&oldid=1391849656",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "National Resistance Movement",
+        "short": "NRM",
+        "seats": 359,
+        "article": "National Resistance Movement",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (359)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Resistance_Movement&oldid=1392516386"
+       },
+       {
+        "name": "National Unity Platform",
+        "short": "NUP",
+        "seats": 48,
+        "article": "National Unity Platform",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (77)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Unity_Platform&oldid=1389030014"
+       },
+       {
+        "name": "Uganda People's Congress",
+        "short": "UPC",
+        "seats": 10,
+        "article": "Uganda People's Congress",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (77)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Uganda_People%27s_Congress&oldid=1390593178"
+       },
+       {
+        "name": "Forum for Democratic Change",
+        "short": "FDC",
+        "seats": 10,
+        "article": "Forum for Democratic Change",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (77)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Forum_for_Democratic_Change&oldid=1391101418"
+       },
+       {
+        "name": "Democratic Party",
+        "short": "DP",
+        "seats": 6,
+        "article": "Democratic Party (Uganda)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (77)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Party_%28Uganda%29&oldid=1389539912"
+       },
+       {
+        "name": "People's Front for Freedom",
+        "short": "People's Front for Freedom",
+        "seats": 2,
+        "article": null,
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (77)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Alliance for National Transformation",
+        "short": "Alliance for National Transformation",
+        "seats": 1,
+        "article": "Alliance for National Transformation",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (77)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Independents",
+        "short": "Independents",
+        "seats": 63,
+        "article": "Independent politician",
+        "wikiBloc": "none",
+        "wikiHeading": "Others",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Ex officio member",
+        "short": "Ex officio members",
+        "seats": 20,
+        "article": "Ex officio member",
+        "wikiBloc": "none",
+        "wikiHeading": "Others",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Uganda People's Defence Force",
+        "short": "Military",
+        "seats": 10,
+        "article": "Uganda People's Defence Force",
+        "wikiBloc": "none",
+        "wikiHeading": "Others",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  }
+ ]
+}

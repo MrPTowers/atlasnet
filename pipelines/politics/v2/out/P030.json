@@ -1,0 +1,583 @@
+[
+ {
+  "country": "Botswana",
+  "system": {
+   "value": "Unitary parliamentary republic (president is head of state and government)",
+   "source": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Botswana&action=raw"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Duma Boko",
+    "source": "https://en.wikipedia.org/w/index.php?title=Duma_Boko&action=raw"
+   },
+   "headOfGovernment": {
+    "title": "President (also head of government; no prime minister)",
+    "name": "Duma Boko",
+    "source": "https://en.wikipedia.org/w/index.php?title=Duma_Boko&action=raw"
+   }
+  },
+  "ruling": {
+   "value": "Umbrella for Democratic Change (UDC) coalition, led by the Botswana National Front",
+   "source": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Botswana&action=raw"
+  },
+  "chambers": [
+   {
+    "name": "Parliament of Botswana",
+    "type": "unicameral",
+    "total": 69,
+    "source": "https://en.wikipedia.org/w/index.php?title=Parliament_of_Botswana&oldid=1388746288",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Umbrella for Democratic Change",
+      "short": "Umbrella for Democratic Change",
+      "seats": 36,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Umbrella_for_Democratic_Change&oldid=1389019293",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Botswana&action=raw"
+     },
+     {
+      "name": "Botswana Patriotic Front",
+      "short": "Botswana Patriotic Front",
+      "seats": 5,
+      "position": "big-tent",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Botswana_Patriotic_Front&oldid=1389028862",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Botswana&action=raw"
+     },
+     {
+      "name": "Specially-elected",
+      "short": "Specially-elected",
+      "seats": 6,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Parliament_of_Botswana&oldid=1388746288"
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Parliament_of_Botswana&oldid=1388746288"
+     },
+     {
+      "name": "President of Botswana",
+      "short": "President (ex-officio)",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Parliament_of_Botswana&oldid=1388746288"
+     },
+     {
+      "name": "Botswana Congress Party",
+      "short": "Botswana Congress Party",
+      "seats": 15,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Botswana_Congress_Party&oldid=1390036655",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=2024_Botswana_general_election&action=raw"
+     },
+     {
+      "name": "Botswana Democratic Party",
+      "short": "Botswana Democratic Party",
+      "seats": 4,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Botswana_Democratic_Party&oldid=1392182758",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=2024_Botswana_general_election&action=raw"
+     },
+     {
+      "name": "Speaker of the National Assembly of Botswana",
+      "short": "Speaker (ex-officio)",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Parliament_of_Botswana&oldid=1388746288"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Phenyo Butale",
+    "source": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Botswana&action=raw",
+    "note": "Minister of International Relations"
+   },
+   {
+    "role": "Defence",
+    "name": null,
+    "source": null,
+    "note": "No defence post in the Wikipedia cabinet list; not checked on an official site"
+   },
+   {
+    "role": "Finance",
+    "name": "Ndaba Gaolathe",
+    "source": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Botswana&action=raw",
+    "note": "Minister of Finance; also Vice-President"
+   },
+   {
+    "role": "Interior",
+    "name": "Pius Mokgware",
+    "source": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Botswana&action=raw",
+    "note": "Minister of Labour and Home Affairs (home affairs portfolio)"
+   },
+   {
+    "role": "Labour",
+    "name": "Pius Mokgware",
+    "source": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Botswana&action=raw",
+    "note": "Minister of Labour and Home Affairs"
+   },
+   {
+    "role": "Health",
+    "name": "Stephen Modise",
+    "source": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Botswana&action=raw",
+    "note": "Minister of Health"
+   },
+   {
+    "role": "Environment",
+    "name": "Wynter Mmolotsi",
+    "source": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Botswana&action=raw",
+    "note": "Minister of Environment and Tourism"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2024-10-30",
+    "what": "General election (National Assembly)",
+    "source": "https://en.wikipedia.org/w/index.php?title=2024_Botswana_general_election&action=raw"
+   },
+   "next": {
+    "date": "2029-11",
+    "what": "General election (legal deadline: parliament dissolves five years after its first sitting on 7 Nov 2024)",
+    "source": "https://en.wikipedia.org/w/index.php?title=2024_Botswana_general_election&action=raw"
+   }
+  },
+  "notes": "Official sites not reachable from this network: gov.bw and op.gov.bw (curl 000; WebFetch on gov.bw: certificate expired), parliament.gov.bw, dailynews.gov.bw and iec.gov.bw (curl 000). Everything for Botswana is from the English Wikipedia cabinet and election articles and the script's chamber read (Wikipedia, marked). Cabinet: Wikipedia lists no Defence minister; the cabinet table uses 'Labour and Home Affairs' for both Labour and Interior. Side: BPF has a minister in cabinet; BCP and BDP are opposition; Specially-elected, Independent, the ex-officio President and the Speaker are 'none'. Seats kept from the script (69 seats incl. 6 specially elected, the Speaker and the President ex officio). Position for Specially-elected, Independent and ex-officio rows is null by design. Checker flags left on purpose: Specially-elected (6) and the ex-officio President row are 'none' with null position: they are presidential appointees and an office, not a party with a known alignment (the President is the UDC leader, but the seats are not a party bloc).",
+  "sources": [
+   "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Botswana&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=2024_Botswana_general_election&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Parliament_of_Botswana&oldid=1388746288",
+   "https://en.wikipedia.org/w/index.php?title=Duma_Boko&action=raw",
+   "https://www.gov.bw/"
+  ]
+ },
+ {
+  "country": "Netherlands",
+  "system": {
+   "value": "Unitary parliamentary constitutional monarchy",
+   "source": "https://www.rijksoverheid.nl/regering/bewindspersonen"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "King",
+    "name": "Willem-Alexander",
+    "source": "https://en.wikipedia.org/wiki/Willem-Alexander_of_the_Netherlands"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Rob Jetten",
+    "source": "https://www.rijksoverheid.nl/regering/bewindspersonen"
+   }
+  },
+  "ruling": {
+   "value": "Jetten cabinet: minority coalition of D66, VVD and CDA",
+   "source": "https://en.wikipedia.org/wiki/Jetten_cabinet"
+  },
+  "chambers": [
+   {
+    "name": "Senate",
+    "type": "upper",
+    "total": 75,
+    "source": "https://en.wikipedia.org/w/index.php?title=Senate_%28Netherlands%29&oldid=1388743538",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "People's Party for Freedom and Democracy",
+      "short": "VVD",
+      "seats": 9,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_Party_for_Freedom_and_Democracy&oldid=1392515388",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Jetten_cabinet"
+     },
+     {
+      "name": "Democrats 66",
+      "short": "D66",
+      "seats": 7,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Democrats_66&oldid=1389991034",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Jetten_cabinet"
+     },
+     {
+      "name": "Christian Democratic Appeal",
+      "short": "CDA",
+      "seats": 6,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Christian_Democratic_Appeal&oldid=1392601745",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Jetten_cabinet"
+     },
+     {
+      "name": "Progressief Nederland",
+      "short": "PRO",
+      "seats": 14,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Progressief_Nederland&oldid=1390908769",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Jetten_cabinet"
+     },
+     {
+      "name": "Farmer–Citizen Movement",
+      "short": "BBB",
+      "seats": 11,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Farmer%E2%80%93Citizen_Movement&oldid=1389113221",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Jetten_cabinet"
+     },
+     {
+      "name": "Party for Freedom",
+      "short": "PVV",
+      "seats": 4,
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Party_for_Freedom&oldid=1392515530",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Jetten_cabinet"
+     },
+     {
+      "name": "Socialist Party",
+      "short": "SP",
+      "seats": 3,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Socialist_Party_%28Netherlands%29&oldid=1391907822",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Jetten_cabinet"
+     },
+     {
+      "name": "Christian Union",
+      "short": "CU",
+      "seats": 3,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Christian_Union_%28Netherlands%29&oldid=1388965938",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Jetten_cabinet"
+     },
+     {
+      "name": "Forum for Democracy",
+      "short": "FvD",
+      "seats": 3,
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Forum_for_Democracy&oldid=1392657514",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Jetten_cabinet"
+     },
+     {
+      "name": "JA21",
+      "short": "JA21",
+      "seats": 2,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=JA21&oldid=1390256001",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Jetten_cabinet"
+     },
+     {
+      "name": "Reformed Political Party",
+      "short": "SGP",
+      "seats": 2,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Reformed_Political_Party&oldid=1392255786",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Jetten_cabinet"
+     },
+     {
+      "name": "Volt Netherlands",
+      "short": "Volt",
+      "seats": 2,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Volt_Netherlands&oldid=1392234408",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Jetten_cabinet"
+     },
+     {
+      "name": "50PLUS",
+      "short": "50PLUS",
+      "seats": 1,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=50Plus&oldid=1389011603",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Jetten_cabinet"
+     },
+     {
+      "name": "Independent Politics Netherlands",
+      "short": "OPNL",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Jetten_cabinet"
+     },
+     {
+      "name": "Party for the Animals",
+      "short": "PvdD",
+      "seats": 1,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Party_for_the_Animals&oldid=1388980303",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Jetten_cabinet"
+     },
+     {
+      "name": "Independents",
+      "short": "Independents",
+      "seats": 6,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Jetten_cabinet"
+     }
+    ],
+    "asOf": "2026-12-21"
+   },
+   {
+    "name": "House of Representatives",
+    "type": "lower",
+    "total": 150,
+    "source": "https://en.wikipedia.org/w/index.php?title=House_of_Representatives_%28Netherlands%29&oldid=1388741765",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Democrats 66",
+      "short": "D66",
+      "seats": 26,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Democrats_66&oldid=1389991034",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Jetten_cabinet"
+     },
+     {
+      "name": "People's Party for Freedom and Democracy",
+      "short": "VVD",
+      "seats": 22,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_Party_for_Freedom_and_Democracy&oldid=1392515388",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Jetten_cabinet"
+     },
+     {
+      "name": "Christian Democratic Appeal",
+      "short": "CDA",
+      "seats": 18,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Christian_Democratic_Appeal&oldid=1392601745",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Jetten_cabinet"
+     },
+     {
+      "name": "Progressief Nederland",
+      "short": "PRO",
+      "seats": 20,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Progressief_Nederland&oldid=1390908769",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Jetten_cabinet"
+     },
+     {
+      "name": "Party for Freedom",
+      "short": "PVV",
+      "seats": 19,
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Party_for_Freedom&oldid=1392515530",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Jetten_cabinet"
+     },
+     {
+      "name": "JA21",
+      "short": "JA21",
+      "seats": 9,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=JA21&oldid=1390256001",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Jetten_cabinet"
+     },
+     {
+      "name": "Forum for Democracy",
+      "short": "FvD",
+      "seats": 7,
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Forum_for_Democracy&oldid=1392657514",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Jetten_cabinet"
+     },
+     {
+      "name": "Markuszower Group",
+      "short": "Markuszower Group",
+      "seats": 7,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=De_Nederlandse_Alliantie&oldid=1392638875",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Jetten_cabinet"
+     },
+     {
+      "name": "Socialist Party",
+      "short": "SP",
+      "seats": 3,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Socialist_Party_%28Netherlands%29&oldid=1391907822",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Jetten_cabinet"
+     },
+     {
+      "name": "Party for the Animals",
+      "short": "PvdD",
+      "seats": 3,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Party_for_the_Animals&oldid=1388980303",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Jetten_cabinet"
+     },
+     {
+      "name": "Farmer–Citizen Movement",
+      "short": "BBB",
+      "seats": 3,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Farmer%E2%80%93Citizen_Movement&oldid=1389113221",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Jetten_cabinet"
+     },
+     {
+      "name": "Christian Union",
+      "short": "CU",
+      "seats": 3,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Christian_Union_%28Netherlands%29&oldid=1388965938",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Jetten_cabinet"
+     },
+     {
+      "name": "Reformed Political Party",
+      "short": "SGP",
+      "seats": 3,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Reformed_Political_Party&oldid=1392255786",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Jetten_cabinet"
+     },
+     {
+      "name": "DENK",
+      "short": "DENK",
+      "seats": 3,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Denk_%28political_party%29&oldid=1389025327",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Jetten_cabinet"
+     },
+     {
+      "name": "50PLUS",
+      "short": "50PLUS",
+      "seats": 2,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=50Plus&oldid=1389011603",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Jetten_cabinet"
+     },
+     {
+      "name": "Volt Netherlands",
+      "short": "Volt",
+      "seats": 1,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Volt_Netherlands&oldid=1392234408",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Jetten_cabinet"
+     },
+     {
+      "name": "Keijzer Group",
+      "short": "Keijzer Group",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Jetten_cabinet"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Tom Berendsen",
+    "source": "https://www.rijksoverheid.nl/regering/bewindspersonen",
+    "note": "Minister of Foreign Affairs"
+   },
+   {
+    "role": "Defence",
+    "name": "Dilan Yeşilgöz-Zegerius",
+    "source": "https://www.rijksoverheid.nl/regering/bewindspersonen",
+    "note": "Minister of Defence and First Deputy Prime Minister"
+   },
+   {
+    "role": "Finance",
+    "name": "Eelco Heinen",
+    "source": "https://www.rijksoverheid.nl/regering/bewindspersonen",
+    "note": "Minister of Finance"
+   },
+   {
+    "role": "Interior",
+    "name": "Pieter Heerma",
+    "source": "https://www.rijksoverheid.nl/regering/bewindspersonen",
+    "note": "Minister of the Interior and Kingdom Relations (Binnenlandse Zaken en Koninkrijksrelaties)"
+   },
+   {
+    "role": "Labour",
+    "name": "Hans Vijlbrief",
+    "source": "https://www.rijksoverheid.nl/regering/bewindspersonen",
+    "note": "Minister of Social Affairs and Employment (Thierry Aartsen is Minister of Work and Participation, not used here)"
+   },
+   {
+    "role": "Health",
+    "name": "Sophie Hermans",
+    "source": "https://www.rijksoverheid.nl/regering/bewindspersonen",
+    "note": "Minister of Health, Welfare and Sport (VWS)"
+   },
+   {
+    "role": "Environment",
+    "name": "Stientje van Veldhoven-van der Meer",
+    "source": "https://www.rijksoverheid.nl/regering/bewindspersonen",
+    "note": "Minister of Climate and Green Growth (no environment-named post; closest match)"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-10-29",
+    "what": "Tweede Kamer (House of Representatives) election",
+    "source": "https://www.kiesraad.nl/verkiezingen/tweede-kamer"
+   },
+   "next": {
+    "date": "2030-05-15",
+    "what": "Tweede Kamer election (regular, four-year cycle; earlier if the cabinet falls)",
+    "source": "https://www.kiesraad.nl/verkiezingen/tweede-kamer"
+   }
+  },
+  "notes": "Official pages read: rijksoverheid.nl/regering/bewindspersonen (ministers, PM) and kiesraad.nl (last and next election). The official Tweede Kamer seat PDF (zetelverdeling Juni 2026) is font-encoded: neither WebFetch nor a raw parse gave readable text, so the House seats are the script's Wikipedia figures (kept). The Eerste Kamer site loads (eerstekamer.nl) but its seat table was not read; Senate seats are the script's Wikipedia figures. Sides: D66, VVD and CDA are gov per the Jetten cabinet article (minority, no formal support party listed); every other party is opp; Independents are none. Keijzer Group and Markuszower Group are opp per Wikipedia's opposition heading, not checked elsewhere. Position null for Independents and for Independent Politics Netherlands (OPNL) and Keijzer Group (no Wikipedia infobox position). Environment: no post named environment; Climate and Green Growth used. Labour: Social Affairs and Employment used. Checker flag for Keijzer Group (position null) is explained above: no Wikipedia infobox position.",
+  "sources": [
+   "https://www.rijksoverheid.nl/regering/bewindspersonen",
+   "https://en.wikipedia.org/wiki/Jetten_cabinet",
+   "https://www.kiesraad.nl/verkiezingen/tweede-kamer",
+   "https://www.rijksoverheid.nl/regering",
+   "https://www.rijksoverheid.nl/ministeries",
+   "https://www.tweedekamer.nl/zetelverdeling",
+   "https://www.eerstekamer.nl/",
+   "https://www.tweedekamer.nl/sites/default/files/2026-06/zetelverdeling%20Juni%202026%20NL.pdf",
+   "https://en.wikipedia.org/wiki/Willem-Alexander_of_the_Netherlands"
+  ]
+ }
+]

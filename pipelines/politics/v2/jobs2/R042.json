@@ -1,0 +1,395 @@
+{
+ "job": "R042",
+ "countries": [
+  {
+   "country": "Solomon Islands",
+   "current": {
+    "country": "Solomon Islands",
+    "system": {
+     "value": "Unitary parliamentary constitutional monarchy (Westminster system)",
+     "source": "https://en.wikipedia.org/wiki/Prime_Minister_of_Solomon_Islands"
+    },
+    "leaders": {
+     "headOfState": {
+      "title": "Monarch (Charles III), represented by Governor-General",
+      "name": "Sir David Tiva Kapu (Governor-General); monarch Charles III",
+      "source": "https://en.wikipedia.org/wiki/Matthew_Wale"
+     },
+     "headOfGovernment": {
+      "title": "Prime Minister",
+      "name": "Matthew Wale",
+      "source": "https://en.wikipedia.org/wiki/Matthew_Wale"
+     }
+    },
+    "ruling": {
+     "value": "Wale government (GREAT Coalition, parties not named in sources read)",
+     "source": "https://www.rnz.co.nz/news/pacific/1244517/solomon-islands-pm-sacks-minister-accuses-rivals-of-opportunism-as-no-confidence-vote-looms"
+    },
+    "chambers": [
+     {
+      "name": "National Parliament of Solomon Islands",
+      "type": "unicameral",
+      "total": 50,
+      "source": "https://en.wikipedia.org/w/index.php?title=National_Parliament_of_Solomon_Islands&oldid=1388747399",
+      "sourceType": "wikipedia",
+      "asOf": "2026-12-21",
+      "parties": [
+       {
+        "name": "Solomon Islands Democratic Party",
+        "short": "SIDP",
+        "seats": 11,
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Solomon_Islands_Democratic_Party&oldid=1392519377",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Matthew_Wale"
+       },
+       {
+        "name": "Ownership, Unity and Responsibility Party",
+        "short": "OUR Party",
+        "seats": 15,
+        "position": null,
+        "side": null,
+        "sideSource": null
+       },
+       {
+        "name": "Solomon Islands United Party",
+        "short": "UP",
+        "seats": 6,
+        "position": null,
+        "side": null,
+        "sideSource": null
+       },
+       {
+        "name": "People First Party",
+        "short": "PFP",
+        "seats": 3,
+        "position": null,
+        "side": null,
+        "sideSource": null
+       },
+       {
+        "name": "Kadere Party",
+        "short": "Kadere",
+        "seats": 1,
+        "position": null,
+        "side": null,
+        "sideSource": null
+       },
+       {
+        "name": "Democratic Alliance Party",
+        "short": "DAP",
+        "seats": 1,
+        "position": null,
+        "side": null,
+        "sideSource": null
+       },
+       {
+        "name": "Umi for Change Party",
+        "short": "U4C",
+        "seats": 1,
+        "position": null,
+        "side": null,
+        "sideSource": null
+       },
+       {
+        "name": "Solomon Islands Party for Rural Advancement",
+        "short": "SIPRA",
+        "seats": 1,
+        "position": null,
+        "side": null,
+        "sideSource": null
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 11,
+        "position": null,
+        "side": "none",
+        "sideSource": null
+       }
+      ]
+     }
+    ],
+    "cabinet": [
+     {
+      "role": "Foreign affairs",
+      "name": "Ricky Nelson Houenipwela",
+      "source": "https://en.wikipedia.org/wiki/Cabinet_of_Solomon_Islands",
+      "note": "Minister for Foreign Affairs and External Trade, per Wikipedia table as of 2 June 2026; not re-checked after the Sept 2026 changes"
+     },
+     {
+      "role": "Defence",
+      "name": null,
+      "source": null,
+      "note": "No defence ministry; national security sits under Police, National Security and Correctional Services (John Tuhaika Jr., per Wikipedia table, not re-checked)"
+     },
+     {
+      "role": "Finance",
+      "name": "Rexon Ramofafia",
+      "source": "https://www.rnz.co.nz/news/pacific/1244517/solomon-islands-pm-sacks-minister-accuses-rivals-of-opportunism-as-no-confidence-vote-looms",
+      "note": "Minister of Finance and Treasury, replaced Gordon Darcy Lilo on 3 Sept 2026"
+     },
+     {
+      "role": "Interior",
+      "name": null,
+      "source": null,
+      "note": "Home Affairs: Manasseh Maelanga resigned Sept 2026 (RNZ/Asia Pacific Report, Aug-Sept 2026); successor not found"
+     },
+     {
+      "role": "Labour",
+      "name": null,
+      "source": null,
+      "note": "Commerce, Industry, Labour and Immigration: Harry Kuma resigned Sept 2026; successor not found"
+     },
+     {
+      "role": "Health",
+      "name": "Morris Toiraena",
+      "source": "https://www.solomonstarnews.com/new-health-minister-hon-morris-toiraena-meets-with-health-senior-executive-members/",
+      "note": "Minister of Health and Medical Services (Solomon Star News 19 May 2026)"
+     },
+     {
+      "role": "Environment",
+      "name": "Wayne Ghemu",
+      "source": "https://en.wikipedia.org/wiki/Cabinet_of_Solomon_Islands",
+      "note": "Minister of Environment, Climate Change, Disaster Management and Meteorology, per Wikipedia table as of 2 June 2026; not re-checked after Sept 2026"
+     }
+    ],
+    "elections": {
+     "last": {
+      "date": "2024-04-17",
+      "what": "General election (legislative)",
+      "source": "https://en.wikipedia.org/wiki/2024_Solomon_Islands_general_election"
+     },
+     "next": {
+      "date": null,
+      "what": "Next general election: no date found",
+      "source": "https://en.wikipedia.org/wiki/2024_Solomon_Islands_general_election"
+     }
+    },
+    "notes": "Official sites tried: solomons.gov.sb and pmo.gov.sb (redirect/JavaScript or 403 via curl and WebFetch; the cabinet news pages could not be read); parliament.gov.sb homepage loads but member and party pages 403/404. Wale elected PM by Parliament 15 May 2026 after Manele's no-confidence removal (7 May). Seats are the script's (infobox from 2024 election; not re-checked, party defections since May 2026 are not reflected). Party sides are NOT verified: only SIDP (Wale's party, per his Wikipedia infobox) is set gov; the GREAT Coalition membership and the government/opposition status of every other party were not found in sources read, so their side is null on purpose. The Wikipedia cabinet table (as of 2 June 2026) is stale: three ministers (Maelanga, Kuma, Rore) resigned Sept 2026 and Lilo was sacked; a no-confidence motion was set for 7 Sept 2026 and its outcome was not found. Next election: not set in sources read. Cabinet posts with null need a current official source."
+   },
+   "issues": [
+    "checker: election next: no date (use the legal deadline from the constitution or term length if none is set)"
+   ]
+  },
+  {
+   "country": "Somalia",
+   "current": {
+    "country": "Somalia",
+    "system": {
+     "value": "Federal parliamentary republic",
+     "source": "https://en.wikipedia.org/wiki/Politics_of_Somalia"
+    },
+    "leaders": {
+     "headOfState": {
+      "title": "President (disputed)",
+      "name": "Hassan Sheikh Mohamud",
+      "source": "https://en.wikipedia.org/wiki/President_of_Somalia"
+     },
+     "headOfGovernment": {
+      "title": "Prime Minister",
+      "name": "Hamza Abdi Barre",
+      "source": "https://opm.gov.so/"
+     }
+    },
+    "ruling": {
+     "value": "Government of Prime Minister Hamza Abdi Barre (Union for Peace and Development Party and independents)",
+     "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_of_Somalia"
+    },
+    "chambers": [
+     {
+      "name": "Senate of Somalia",
+      "type": "upper",
+      "total": 54,
+      "source": "https://en.wikipedia.org/wiki/Federal_Parliament_of_Somalia",
+      "sourceType": "wikipedia",
+      "asOf": "2026-12-21",
+      "parties": [
+       {
+        "name": "Galmudug",
+        "short": "Galmudug",
+        "seats": 8,
+        "side": "none",
+        "sideSource": "https://en.wikipedia.org/wiki/Federal_Parliament_of_Somalia",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Hirshabelle",
+        "short": "Hirshabelle",
+        "seats": 8,
+        "side": "none",
+        "sideSource": "https://en.wikipedia.org/wiki/Federal_Parliament_of_Somalia",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Jubaland",
+        "short": "Jubaland",
+        "seats": 8,
+        "side": "none",
+        "sideSource": "https://en.wikipedia.org/wiki/Federal_Parliament_of_Somalia",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Puntland",
+        "short": "Puntland",
+        "seats": 11,
+        "side": "none",
+        "sideSource": "https://en.wikipedia.org/wiki/Federal_Parliament_of_Somalia",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Somaliland",
+        "short": "Somaliland",
+        "seats": 11,
+        "side": "none",
+        "sideSource": "https://en.wikipedia.org/wiki/Federal_Parliament_of_Somalia",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "South West State",
+        "short": "South West",
+        "seats": 8,
+        "side": "none",
+        "sideSource": "https://en.wikipedia.org/wiki/Federal_Parliament_of_Somalia",
+        "position": null,
+        "positionSource": null
+       }
+      ]
+     },
+     {
+      "name": "House of the People",
+      "type": "lower",
+      "total": 275,
+      "source": "https://en.wikipedia.org/wiki/Federal_Parliament_of_Somalia",
+      "sourceType": "wikipedia",
+      "asOf": "2026-12-21",
+      "parties": [
+       {
+        "name": "Hawiye",
+        "short": "Hawiye",
+        "seats": 61,
+        "side": "none",
+        "sideSource": "https://en.wikipedia.org/wiki/Federal_Parliament_of_Somalia",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Dir",
+        "short": "Dir",
+        "seats": 61,
+        "side": "none",
+        "sideSource": "https://en.wikipedia.org/wiki/Federal_Parliament_of_Somalia",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Rahanweyn",
+        "short": "Rahanweyn",
+        "seats": 61,
+        "side": "none",
+        "sideSource": "https://en.wikipedia.org/wiki/Federal_Parliament_of_Somalia",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Darod",
+        "short": "Darod",
+        "seats": 61,
+        "side": "none",
+        "sideSource": "https://en.wikipedia.org/wiki/Federal_Parliament_of_Somalia",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Other",
+        "short": "Other",
+        "seats": 31,
+        "side": "none",
+        "sideSource": "https://en.wikipedia.org/wiki/Federal_Parliament_of_Somalia",
+        "position": null,
+        "positionSource": null
+       }
+      ]
+     }
+    ],
+    "cabinet": [
+     {
+      "role": "Foreign affairs",
+      "name": "Abdisalam Abdi Ali",
+      "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_of_Somalia",
+      "note": "Minister of Foreign Affairs and International Cooperation; from Wikipedia's list (7 Apr 2024), not confirmed on an official page"
+     },
+     {
+      "role": "Defence",
+      "name": null,
+      "source": null,
+      "note": "Wikipedia lists Ahmed Moalim Fiqi (2 Aug 2022), but opm.gov.so reports the defence post changed hands on 30 Nov 2026 and does not name the new holder"
+     },
+     {
+      "role": "Finance",
+      "name": "Bihi Iman Egeh",
+      "source": "https://mof.gov.so/",
+      "note": "Minister of Finance (ministry site, page dated Oct 2026)"
+     },
+     {
+      "role": "Interior",
+      "name": null,
+      "source": null,
+      "note": "Conflict: Wikipedia lists Ali Yusuf Hosh (7 Apr 2024) for Interior, while the Ministry of Planning Council of Ministers page lists Ahmed Moalim Fiqi (7 Aug 2022); left null until an official source settles it"
+     },
+     {
+      "role": "Labour",
+      "name": null,
+      "source": null,
+      "note": "Wikipedia lists Duran Ahmed Farah with a 2019 appointment, before the current government; not current, left null"
+     },
+     {
+      "role": "Health",
+      "name": "Ali Haji Adan",
+      "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_of_Somalia",
+      "note": "Minister of Health and Social Care; from Wikipedia's list (2 Aug 2022), not confirmed on an official page"
+     },
+     {
+      "role": "Environment",
+      "name": null,
+      "source": null,
+      "note": "No environment ministry in the sources read (Wikipedia lists Livestock, Forestry and Range; Energy and Water)"
+     }
+    ],
+    "elections": {
+     "last": {
+      "date": "2022-05-15",
+      "what": "Presidential election (indirect, by the Federal Parliament); legislative election ended 31 March 2022",
+      "source": "https://en.wikipedia.org/wiki/2021%E2%80%932022_Somali_parliamentary_election"
+     },
+     "next": {
+      "date": "2027-04-15",
+      "what": "Parliamentary elections for both houses (INEBC plan); presidential vote planned 15 May 2027",
+      "source": "https://www.aljazeera.com/news/2026/10/15/somalia-says-it-will-hold-elections-in-2027"
+     }
+    },
+    "notes": "Presidency disputed: Hassan Sheikh Mohamud says his term runs to 15 May 2027 under the 2024 amendments; the opposition says it expired 15 May 2026 (Wikipedia President article, which cites reporting). Chambers: the script's House of the People had no total and no groups; total 275 and the clan blocs (61/61/61/61/31, 'Other' = minority groups) come from Wikipedia's Federal Parliament infobox. Senate: six federal member states, 54 seats, from the same infobox; the official senate.gov.so composition page was fetched but returned compressed binary, so not parsed. Neither chamber has parties in this data: they are clan or state blocs, so each row has side none and no position; check_out flags on those rows are expected. Composition kept as is: the 2021–22 parliament; the IPU says its term runs to April 2027, other reports say it expired in April 2026; the House speaker post changed in June 2026 and the opposition contests it. Parliamentary elections are planned for 15 April 2027 (INEBC, Al Jazeera 15 Oct 2026); a 16 Dec 2026 joint sitting passed election law changes but no certified results exist. Official sources: opm.gov.so (PM Hamza Abdi Barre, news to 30 Nov 2026, deputy PM unnamed), mof.gov.so (finance minister). The Wikipedia Council of Ministers list is dated 2019–2025 and is the fallback for foreign affairs and health; mop.gov.so's Council page is a 2022-dated list; both conflict on Interior. Labour and Environment: no current post in the sources read. Checker flags left on purpose: 20 rows (Senate member states, House clan blocs) show 'party with side none' and 'position null' because they are not parties; 4 cabinet posts (Defence, Interior, Labour, Environment) are null for the reasons above.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Politics_of_Somalia",
+     "https://en.wikipedia.org/wiki/President_of_Somalia",
+     "https://opm.gov.so/",
+     "https://en.wikipedia.org/wiki/Federal_Parliament_of_Somalia",
+     "https://en.wikipedia.org/wiki/Council_of_Ministers_of_Somalia",
+     "https://en.wikipedia.org/wiki/2021%E2%80%932022_Somali_parliamentary_election",
+     "https://www.aljazeera.com/news/2026/10/15/somalia-says-it-will-hold-elections-in-2027",
+     "https://mof.gov.so/",
+     "https://mop.gov.so/council-of-ministers/",
+     "https://www.parliament.gov.so"
+    ]
+   },
+   "issues": [
+    "Somalia (P070): President's term disputed since 15 May 2026; Defence changed 30 Nov 2026 (no name); Interior conflict; chambers are 2022 figures."
+   ]
+  }
+ ]
+}

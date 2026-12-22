@@ -1,0 +1,105 @@
+{
+ "job": "P037",
+ "countries": [
+  {
+   "country": "Cambodia",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Cambodia&oldid=1392342802",
+    "chambers": [
+     {
+      "name": "Senate",
+      "article": "Senate (Cambodia)",
+      "type": "upper",
+      "total": 62,
+      "source": "https://en.wikipedia.org/w/index.php?title=Senate_%28Cambodia%29&oldid=1388747222",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Cambodian People's Party",
+        "short": "CPP",
+        "seats": 55,
+        "article": "Cambodian People's Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government",
+        "position": "big-tent",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Cambodian_People%27s_Party&oldid=1391995011"
+       },
+       {
+        "name": "Khmer Will Party",
+        "short": "KWP",
+        "seats": 3,
+        "article": "Khmer Will Party",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Khmer_Will_Party&oldid=1389027225"
+       },
+       {
+        "name": "Cambodian People's Party",
+        "short": "CPP",
+        "seats": 2,
+        "article": "Cambodian People's Party",
+        "wikiBloc": "none",
+        "wikiHeading": "Appointed members (4)",
+        "position": "big-tent",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Cambodian_People%27s_Party&oldid=1391995011"
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 2,
+        "article": "Independent politician",
+        "wikiBloc": "none",
+        "wikiHeading": "Appointed members (4)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     },
+     {
+      "name": "National Assembly",
+      "article": "National Assembly (Cambodia)",
+      "type": "lower",
+      "total": 125,
+      "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Cambodia%29&oldid=1390198181",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Cambodian People's Party",
+        "short": "CPP",
+        "seats": 120,
+        "article": "Cambodian People's Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (120)",
+        "position": "big-tent",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Cambodian_People%27s_Party&oldid=1391995011"
+       },
+       {
+        "name": "FUNCINPEC",
+        "short": "FUNCINPEC",
+        "seats": 5,
+        "article": "FUNCINPEC",
+        "wikiBloc": "support",
+        "wikiHeading": "Confidence and supply (5)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=FUNCINPEC&oldid=1388968859"
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  },
+  {
+   "country": "Norfolk Island",
+   "territory": true,
+   "sovereign": "Australia",
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Norfolk_Island&oldid=1390931943",
+    "chambers": []
+   }
+  }
+ ]
+}

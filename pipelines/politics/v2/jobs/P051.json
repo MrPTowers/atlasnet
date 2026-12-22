@@ -1,0 +1,48 @@
+{
+ "job": "P051",
+ "countries": [
+  {
+   "country": "Cuba",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Cuba&oldid=1391770561",
+    "chambers": [
+     {
+      "name": "National Assembly of People's Power",
+      "article": "National Assembly of People's Power",
+      "type": "unicameral",
+      "total": 470,
+      "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_of_People%27s_Power&oldid=1392641834",
+      "sourceType": "wikipedia",
+      "parties": [],
+      "flags": [
+       "groups add to 0, infobox seats 470"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "country": "Pitcairn Is.",
+   "territory": true,
+   "sovereign": "United Kingdom",
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Pitcairn_Islands&oldid=1390290764",
+    "chambers": [
+     {
+      "name": "Island Council",
+      "article": "Island Council (Pitcairn)",
+      "type": "unicameral",
+      "total": 7,
+      "source": "https://en.wikipedia.org/w/index.php?title=Island_Council_%28Pitcairn%29&oldid=1379616474",
+      "sourceType": "wikipedia",
+      "parties": [],
+      "flags": [
+       "no political groups in the infobox"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

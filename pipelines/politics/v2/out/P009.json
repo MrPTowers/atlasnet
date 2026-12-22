@@ -1,0 +1,350 @@
+[
+ {
+  "country": "Andorra",
+  "territory": false,
+  "system": {
+   "value": "Parliamentary co-principality (unitary, co-princes as heads of state, Head of Government leads the Executive Council)",
+   "source": "https://en.wikipedia.org/w/index.php?title=Politics_of_Andorra&action=raw"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "Co-princes",
+    "name": "Emmanuel Macron and Josep-Lluís Serrano Pentinat (Bishop of Urgell)",
+    "source": "https://en.wikipedia.org/w/index.php?title=Politics_of_Andorra&action=raw"
+   },
+   "headOfGovernment": {
+    "title": "Cap de Govern (Head of Government)",
+    "name": "Xavier Espot Zamora",
+    "source": "https://www.govern.ad/ca/govern/el-cap-del-govern"
+   }
+  },
+  "ruling": {
+   "value": "Democrats for Andorra (DA) with Committed Citizens (CC) and one independent",
+   "source": "https://en.wikipedia.org/w/index.php?title=General_Council_(Andorra)&action=raw"
+  },
+  "chambers": [
+   {
+    "name": "General Council",
+    "type": "unicameral",
+    "total": 28,
+    "source": "https://en.wikipedia.org/w/index.php?title=General_Council_%28Andorra%29&oldid=1388745353",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Democrats for Andorra",
+      "short": "DA",
+      "seats": 13,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Democrats_for_Andorra&oldid=1389011130",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=General_Council_(Andorra)&action=raw"
+     },
+     {
+      "name": "Committed Citizens",
+      "short": "CC",
+      "seats": 3,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Committed_Citizens&oldid=1389033006",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=General_Council_(Andorra)&action=raw"
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=General_Council_(Andorra)&action=raw"
+     },
+     {
+      "name": "Concord",
+      "short": "Concòrdia",
+      "seats": 5,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Concord_%28political_party%29&oldid=1389035262",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=General_Council_(Andorra)&action=raw"
+     },
+     {
+      "name": "Social Democratic Party",
+      "short": "PS",
+      "seats": 3,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Social_Democratic_Party_%28Andorra%29&oldid=1388969008",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=General_Council_(Andorra)&action=raw"
+     },
+     {
+      "name": "Andorra Forward",
+      "short": "Andorra Endavant",
+      "seats": 3,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Andorra_Forward&oldid=1389035311",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=General_Council_(Andorra)&action=raw"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Imma Tor Faus",
+    "source": "https://www.govern.ad/ca/ministeris-i-secretaries-d-estat/ministeri-d-afers-exteriors/el-ministeri/fitxa-ministre",
+    "note": "Ministra d'Afers Exteriors"
+   },
+   {
+    "role": "Defence",
+    "name": null,
+    "source": null,
+    "note": "No defence ministry in the government's list of ministries (https://www.govern.ad/ca/govern/els-ministres)"
+   },
+   {
+    "role": "Finance",
+    "name": "Ramon Lladós Bernaus",
+    "source": "https://www.govern.ad/ca/govern/els-ministres",
+    "note": "Ministeri de Finances"
+   },
+   {
+    "role": "Interior",
+    "name": "Ester Molné Soldevila",
+    "source": "https://www.govern.ad/ca/govern/els-ministres",
+    "note": "Ministra de Justícia i Interior"
+   },
+   {
+    "role": "Labour",
+    "name": "Conxita Marsol Riart",
+    "source": "https://www.govern.ad/ca/govern/els-ministres",
+    "note": "Ministra de Presidència, Economia, Treball i Habitatge"
+   },
+   {
+    "role": "Health",
+    "name": "Helena Mas Santuré",
+    "source": "https://www.govern.ad/ca/govern/els-ministres",
+    "note": "Ministra de Salut"
+   },
+   {
+    "role": "Environment",
+    "name": "Guillem Casal Font",
+    "source": "https://www.govern.ad/ca/govern/els-ministres",
+    "note": "Ministre de Medi Ambient, Agricultura i Ramaderia"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2023-04-02",
+    "what": "Legislative election",
+    "source": "https://en.wikipedia.org/w/index.php?title=General_Council_(Andorra)&action=raw"
+   },
+   "next": {
+    "date": "2027",
+    "what": "Legislative election (no day set)",
+    "source": "https://en.wikipedia.org/w/index.php?title=General_Council_(Andorra)&action=raw"
+   }
+  },
+  "notes": "Official: govern.ad (Cap de Govern page, ministers list, minister pages) read by curl. consellgeneral.ad/composicio returned a 'page not found'; the composition is from Wikipedia (General Council article, infobox and Government/Opposition lists), marked as Wikipedia. Co-princes from Wikipedia (Politics of Andorra); not read on an official page. Defence: no such ministry. Independent (1) is listed in the Government bloc by Wikipedia. Wikipedia footnote mentions L'A (1) under the Independent entry; it is not a separate seat row, so not added.",
+  "sources": [
+   "https://www.govern.ad/",
+   "https://www.govern.ad/ca/govern/el-cap-del-govern",
+   "https://www.govern.ad/ca/govern/els-ministres",
+   "https://www.govern.ad/ca/ministeris-i-secretaries-d-estat/ministeri-d-afers-exteriors/el-ministeri/fitxa-ministre",
+   "https://www.consellgeneral.ad/composicio",
+   "https://en.wikipedia.org/w/index.php?title=General_Council_(Andorra)&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Politics_of_Andorra&action=raw"
+  ]
+ },
+ {
+  "country": "Madagascar",
+  "territory": false,
+  "system": {
+   "value": "Presidential republic under a military-led transitional presidency (Council of the Presidency for the Re-Foundation); bicameral parliament, Senate suspended",
+   "source": "https://en.wikipedia.org/w/index.php?title=Politics_of_Madagascar&action=raw"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President (transitional, President of the Council of the Presidency for the Re-Foundation)",
+    "name": "Michael Randrianirina",
+    "source": "https://en.wikipedia.org/w/index.php?title=Politics_of_Madagascar&action=raw"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Mamitiana Rajaonarison",
+    "source": "https://en.wikipedia.org/w/index.php?title=Mamitiana_Rajaonarison&action=raw"
+   }
+  },
+  "ruling": {
+   "value": "No party government: transitional military-led Refondation government (no party side identified)",
+   "source": "https://en.wikipedia.org/w/index.php?title=2026_in_Madagascar&action=raw"
+  },
+  "chambers": [
+   {
+    "name": "Senate",
+    "type": "upper",
+    "total": 18,
+    "source": "https://en.wikipedia.org/w/index.php?title=Senate_(Madagascar)&action=raw",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Vacant",
+      "short": "Vacant",
+      "seats": 18,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_(Madagascar)&action=raw"
+     }
+    ]
+   },
+   {
+    "name": "National Assembly",
+    "type": "lower",
+    "total": 163,
+    "source": "https://assemblee-nationale.mg/groupes-parlementaires/",
+    "sourceType": "official",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "GPIF1",
+      "short": "GPIF1",
+      "seats": 46,
+      "position": null,
+      "positionSource": null,
+      "side": null,
+      "sideSource": null
+     },
+     {
+      "name": "GPIF2",
+      "short": "GPIF2",
+      "seats": 21,
+      "position": null,
+      "positionSource": null,
+      "side": null,
+      "sideSource": null
+     },
+     {
+      "name": "GPIF3",
+      "short": "GPIF3",
+      "seats": 22,
+      "position": null,
+      "positionSource": null,
+      "side": null,
+      "sideSource": null
+     },
+     {
+      "name": "GPIF4",
+      "short": "GPIF4",
+      "seats": 19,
+      "position": null,
+      "positionSource": null,
+      "side": null,
+      "sideSource": null
+     },
+     {
+      "name": "Isika Rehetra Miaraka amin'i Andry Rajoelina",
+      "short": "IRMAR",
+      "seats": 24,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Young_Malagasies_Determined&oldid=1390063299",
+      "side": null,
+      "sideSource": null
+     },
+     {
+      "name": "Firaisankina",
+      "short": "FIR",
+      "seats": 21,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Tiako_i_Madagasikara&oldid=1388970163",
+      "side": null,
+      "sideSource": null
+     },
+     {
+      "name": "Independent",
+      "short": "Non_Affilié",
+      "seats": 10,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://assemblee-nationale.mg/groupes-parlementaires/"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Alice N'Diaye",
+    "source": "https://www.lexpress.mg/2026/03/executif-treize-nouveaux-ministres.html",
+    "note": "Affaires étrangères"
+   },
+   {
+    "role": "Defence",
+    "name": null,
+    "source": null,
+    "note": "Not verified: a search summary names Gen. Maminirina Ely Razafitombo for Forces armées (AllAfrica), page not read"
+   },
+   {
+    "role": "Finance",
+    "name": "Herinjatovo Ramiarison",
+    "source": "https://fr.allafrica.com/stories/202603260422.html",
+    "note": "Économie et Finances"
+   },
+   {
+    "role": "Interior",
+    "name": null,
+    "source": null,
+    "note": "Not verified: a search summary names one minister, page not read"
+   },
+   {
+    "role": "Labour",
+    "name": "Denis Franconio Mac",
+    "source": "https://www.lexpress.mg/2026/03/executif-treize-nouveaux-ministres.html",
+    "note": "Travail, Emploi et Fonction publique"
+   },
+   {
+    "role": "Health",
+    "name": null,
+    "source": null,
+    "note": "Not verified: a search summary names one minister, page not read"
+   },
+   {
+    "role": "Environment",
+    "name": "Nolave Luck Aristide",
+    "source": "https://www.lexpress.mg/2026/03/executif-treize-nouveaux-ministres.html",
+    "note": "Environnement et Développement durable"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2024-05-29",
+    "what": "Legislative election",
+    "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_(Madagascar)&action=raw"
+   },
+   "next": {
+    "date": "2029",
+    "what": "Legislative election",
+    "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_(Madagascar)&action=raw"
+   }
+  },
+  "notes": "Official: presidence.gov.mg returns only a banner; primature, gouvernement and mg.gov.mg did not connect; assemblee-nationale.mg gave 403 to plain curl but loaded with a browser user agent (groupes-parlementaires page, read by curl, lists 11 groups, 163 members in total; Group A and Group B, GPRI and UPAD have 0 members and are left out, so 9 rows, summing to 163). Official groups page is used as the Assembly composition (sourceType official); the Wikipedia 2024 infobox (84/50/22/4/1/1/1) is older and is replaced. New groups GPIF1-4 (created Dec 2025 / Oct 2026) have no English Wikipedia article: position null. Sides: no source read for the coalition or the government's support, so sides left null (checker flags). Recent news (allafrica, Nov-Dec 2026) describes a reshuffle (VFM majority, Marco Tsaradia as Assembly president per the Assembly site); not verified against a primary page. Assembly president per official site: Tsaradia Marco; Wikipedia still shows Siteny Randrianasoloniaiko. Senate: Wikipedia says suspended since the coup and infobox shows 18 vacant seats; senat.mg (read by curl) still posts activity in 2026 with an 'interim president', so the status is unclear: kept as one Vacant row. Cabinet: Lexpress article (14 names of 30); Finance from AllAfrica; Defence, Interior and Health not verified (no page read names them) so null. Labour title per Lexpress. Head of state title per Wikipedia (transitional). Next legislative 2029 per Wikipedia infobox; no official calendar read.",
+  "sources": [
+   "https://www.presidence.gov.mg/",
+   "https://www.senat.mg/",
+   "https://senat.mg/structures/",
+   "https://senat.mg/activites-du-president/",
+   "https://assemblee-nationale.mg/",
+   "https://assemblee-nationale.mg/groupes-parlementaires/",
+   "https://assemblee-nationale.mg/deputes/",
+   "https://www.lexpress.mg/2026/03/executif-treize-nouveaux-ministres.html",
+   "https://fr.allafrica.com/stories/202603260422.html",
+   "https://en.wikipedia.org/w/index.php?title=Politics_of_Madagascar&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Mamitiana_Rajaonarison&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=2026_in_Madagascar&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Senate_(Madagascar)&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=National_Assembly_(Madagascar)&action=raw",
+   "https://fr.allafrica.com/stories/202611250421.html"
+  ]
+ }
+]

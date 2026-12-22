@@ -1,0 +1,378 @@
+{
+ "job": "P025",
+ "countries": [
+  {
+   "country": "Belize",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Belize&oldid=1391833328",
+    "chambers": [
+     {
+      "name": "Senate",
+      "article": "Senate (Belize)",
+      "type": "upper",
+      "total": 13,
+      "source": "https://en.wikipedia.org/w/index.php?title=Senate_%28Belize%29&oldid=1388747149",
+      "sourceType": "wikipedia",
+      "parties": [],
+      "flags": [
+       "groups add to 0, infobox seats 13"
+      ]
+     },
+     {
+      "name": "House of Representatives",
+      "article": "House of Representatives (Belize)",
+      "type": "lower",
+      "total": 31,
+      "source": "https://en.wikipedia.org/w/index.php?title=House_of_Representatives_%28Belize%29&oldid=1388745963",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "People's United Party",
+        "short": "People's United Party",
+        "seats": 26,
+        "article": "People's United Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "HM Government",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_United_Party&oldid=1392065784"
+       },
+       {
+        "name": "United Democratic Party",
+        "short": "United Democratic Party",
+        "seats": 5,
+        "article": "United Democratic Party (Belize)",
+        "wikiBloc": "opp",
+        "wikiHeading": "HM Most Loyal Opposition",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=United_Democratic_Party_%28Belize%29&oldid=1388969229"
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  },
+  {
+   "country": "Morocco",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Morocco&oldid=1392476427",
+    "chambers": [
+     {
+      "name": "House of Councillors",
+      "article": "House of Councillors (Morocco)",
+      "type": "upper",
+      "total": 120,
+      "source": "https://en.wikipedia.org/w/index.php?title=House_of_Councillors_%28Morocco%29&oldid=1388747488",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Authenticity and Modernity Party",
+        "short": "PAM",
+        "seats": 19,
+        "article": "Authenticity and Modernity Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (42)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Authenticity_and_Modernity_Party&oldid=1392461500"
+       },
+       {
+        "name": "Istiqlal Party",
+        "short": "PI",
+        "seats": 17,
+        "article": "Istiqlal Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (42)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Istiqlal_Party&oldid=1391073670"
+       },
+       {
+        "name": "Socialist Union of Popular Forces",
+        "short": "USFP",
+        "seats": 6,
+        "article": "Socialist Union of Popular Forces",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (42)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Socialist_Union_of_Popular_Forces&oldid=1388968537"
+       },
+       {
+        "name": "General Union of Moroccan Workers",
+        "short": "UGTM",
+        "seats": 7,
+        "article": "General Union of Moroccan Workers",
+        "wikiBloc": "support",
+        "wikiHeading": "Supported by (11)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Constitutional Union",
+        "short": "UC",
+        "seats": 2,
+        "article": "Constitutional Union (Morocco)",
+        "wikiBloc": "support",
+        "wikiHeading": "Supported by (11)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Constitutional_Union_%28Morocco%29&oldid=1388974985"
+       },
+       {
+        "name": "Democratic and Social Movement",
+        "short": "MDS",
+        "seats": 1,
+        "article": "Democratic and Social Movement (Morocco)",
+        "wikiBloc": "support",
+        "wikiHeading": "Supported by (11)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_and_Social_Movement_%28Morocco%29&oldid=1388985618"
+       },
+       {
+        "name": "Democratic Federation of Labour",
+        "short": "FDT",
+        "seats": 1,
+        "article": "Democratic Federation of Labour",
+        "wikiBloc": "support",
+        "wikiHeading": "Supported by (11)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "National rally of independents",
+        "short": "RNI",
+        "seats": 27,
+        "article": "National rally of independents",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (64)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Rally_of_Independents&oldid=1389102237"
+       },
+       {
+        "name": "Popular Movement",
+        "short": "MP",
+        "seats": 11,
+        "article": "Popular Movement (Morocco)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (64)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Popular_Movement_%28Morocco%29&oldid=1389102048"
+       },
+       {
+        "name": "CGEM",
+        "short": "CGEM",
+        "seats": 8,
+        "article": null,
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (64)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Moroccan Workers' Union",
+        "short": "UMT",
+        "seats": 7,
+        "article": "Moroccan Workers' Union",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (64)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Justice and Development Party",
+        "short": "PJD",
+        "seats": 3,
+        "article": "Justice and Development Party (Morocco)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (64)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Justice_and_Development_Party_%28Morocco%29&oldid=1388974533"
+       },
+       {
+        "name": "Democratic Confederation of Labour",
+        "short": "CDT",
+        "seats": 3,
+        "article": "Democratic Confederation of Labour (Morocco)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (64)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "National Labour Union of Morocco",
+        "short": "UNTM",
+        "seats": 2,
+        "article": "National Labour Union of Morocco",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (64)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Reform and Development Party",
+        "short": "PRD",
+        "seats": 1,
+        "article": "Reform and Development Party (Morocco)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (64)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Hope Party",
+        "short": "Al Amal",
+        "seats": 1,
+        "article": "Hope Party (Morocco)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (64)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 1,
+        "article": "Independent politician",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (64)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Vacant",
+        "short": "Vacant",
+        "seats": 3,
+        "article": null,
+        "wikiBloc": "none",
+        "wikiHeading": "Vacant (3)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     },
+     {
+      "name": "House of Representatives",
+      "article": "House of Representatives (Morocco)",
+      "type": "lower",
+      "total": 395,
+      "source": "https://en.wikipedia.org/w/index.php?title=House_of_Representatives_%28Morocco%29&oldid=1392664024",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Authenticity and Modernity Party",
+        "short": "PAM",
+        "seats": 97,
+        "article": "Authenticity and Modernity Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (210)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Authenticity_and_Modernity_Party&oldid=1392461500"
+       },
+       {
+        "name": "Istiqlal Party",
+        "short": "PI",
+        "seats": 65,
+        "article": "Istiqlal Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (210)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Istiqlal_Party&oldid=1391073670"
+       },
+       {
+        "name": "Socialist Union of Popular Forces",
+        "short": "USFP",
+        "seats": 26,
+        "article": "Socialist Union of Popular Forces",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (210)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Socialist_Union_of_Popular_Forces&oldid=1388968537"
+       },
+       {
+        "name": "PS group",
+        "short": "PS group",
+        "seats": 22,
+        "article": null,
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (210)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "CDS group",
+        "short": "CDS group",
+        "seats": 25,
+        "article": null,
+        "wikiBloc": "support",
+        "wikiHeading": "Critical support (25)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "National Rally of Independents",
+        "short": "RNI",
+        "seats": 66,
+        "article": "National Rally of Independents",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (160)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Rally_of_Independents&oldid=1389102237"
+       },
+       {
+        "name": "Justice and Development Party",
+        "short": "PJD",
+        "seats": 54,
+        "article": "Justice and Development Party (Morocco)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (160)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Justice_and_Development_Party_%28Morocco%29&oldid=1388974533"
+       },
+       {
+        "name": "Popular Movement",
+        "short": "MP",
+        "seats": 29,
+        "article": "Popular Movement (Morocco)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (160)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Popular_Movement_%28Morocco%29&oldid=1389102048"
+       },
+       {
+        "name": "Left Alliance",
+        "short": "AG",
+        "seats": 8,
+        "article": "Left Alliance (Morocco)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (160)",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Left_Alliance_%28Morocco%29&oldid=1389041202"
+       },
+       {
+        "name": "Party of Renewal and Equity",
+        "short": "PE",
+        "seats": 2,
+        "article": "Party of Renewal and Equity",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (160)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "PUD [ fr ; ar ]",
+        "short": "PUD [ fr ; ar ]",
+        "seats": 1,
+        "article": null,
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (160)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,136 @@
+[
+ {
+  "country": "Lesotho",
+  "system": {"value": "Unitary parliamentary constitutional monarchy", "source": "https://en.wikipedia.org/wiki/Lesotho"},
+  "leaders": {
+   "headOfState": {"title": "King", "name": "Letsie III", "source": "https://www.gov.ls/cabinet/"},
+   "headOfGovernment": {"title": "Prime Minister", "name": "Sam Matekane", "source": "https://www.gov.ls/cabinet/"}
+  },
+  "ruling": {"value": "Revolution for Prosperity (RFP) in coalition with Alliance of Democrats (AD) and Movement for Economic Change (MEC)", "source": "https://www.gov.ls/cabinet/"},
+  "chambers": [
+   {
+    "name": "Senate of Lesotho",
+    "type": "upper",
+    "total": 33,
+    "source": "https://en.wikipedia.org/wiki/Senate_of_Lesotho",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {"name": "Non-partisan", "short": "Non-partisan", "seats": 33, "side": "none", "sideSource": null, "position": null, "positionSource": null}
+    ]
+   },
+   {
+    "name": "National Assembly",
+    "type": "lower",
+    "total": 120,
+    "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Lesotho%29&oldid=1388746570",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {"name": "Revolution for Prosperity", "short": "RFP", "seats": 57, "side": "gov", "sideSource": "https://www.gov.ls/cabinet/", "position": null, "positionSource": null},
+     {"name": "Basotho Action Party", "short": "BAP", "seats": 6, "side": "gov", "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Lesotho)", "position": "centre-left", "positionSource": "https://en.wikipedia.org/w/index.php?title=Basotho_Action_Party&oldid=1389034549"},
+     {"name": "Alliance of Democrats", "short": "AD", "seats": 4, "side": "gov", "sideSource": "https://www.gov.ls/cabinet/", "position": "centre-left", "positionSource": "https://en.wikipedia.org/w/index.php?title=Alliance_of_Democrats_%28Lesotho%29&oldid=1389288033"},
+     {"name": "Movement for Economic Change", "short": "MEC", "seats": 4, "side": "gov", "sideSource": "https://www.gov.ls/cabinet/", "position": null, "positionSource": null},
+     {"name": "Lesotho Congress for Democracy", "short": "LCD", "seats": 3, "side": "gov", "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Lesotho)", "position": "centre-left", "positionSource": "https://en.wikipedia.org/w/index.php?title=Lesotho_Congress_for_Democracy&oldid=1388973949"},
+     {"name": "Lesotho People's Congress", "short": "LPC", "seats": 1, "side": "gov", "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Lesotho)", "position": "left", "positionSource": "https://en.wikipedia.org/w/index.php?title=Lesotho_People%27s_Congress&oldid=1388979315"},
+     {"name": "HOPE – Mphatlalatsane", "short": "HOPE", "seats": 1, "side": "gov", "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Lesotho)", "position": null, "positionSource": null},
+     {"name": "Democratic Congress", "short": "DC", "seats": 26, "side": "opp", "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Lesotho)", "position": "centre-left", "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Congress&oldid=1389013550"},
+     {"name": "All Basotho Convention", "short": "ABC", "seats": 8, "side": "opp", "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Lesotho)", "position": "centre", "positionSource": "https://en.wikipedia.org/w/index.php?title=All_Basotho_Convention&oldid=1388995184"},
+     {"name": "Socialist Revolutionaries", "short": "SR", "seats": 2, "side": "opp", "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Lesotho)", "position": null, "positionSource": null},
+     {"name": "Basotho National Party", "short": "BNP", "seats": 2, "side": "opp", "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Lesotho)", "position": "centre-right", "positionSource": "https://en.wikipedia.org/w/index.php?title=Basotho_National_Party&oldid=1388979308"},
+     {"name": "Popular Front for Democracy", "short": "PFD", "seats": 1, "side": "opp", "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Lesotho)", "position": "centre-left", "positionSource": "https://en.wikipedia.org/w/index.php?title=Popular_Front_for_Democracy&oldid=1388979329"},
+     {"name": "Basotho Covenant Movement", "short": "BCM", "seats": 1, "side": "opp", "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Lesotho)", "position": null, "positionSource": null},
+     {"name": "Mpulule Political Summit", "short": "MPS", "seats": 1, "side": "opp", "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Lesotho)", "position": null, "positionSource": null},
+     {"name": "National Independent Party", "short": "NIP", "seats": 1, "side": "opp", "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Lesotho)", "position": "centre-right", "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Independent_Party&oldid=1388979324"},
+     {"name": "United for Change", "short": "UFC", "seats": 1, "side": "opp", "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Lesotho)", "position": "centre-right", "positionSource": "https://en.wikipedia.org/w/index.php?title=United_for_Change_%28Lesotho%29&oldid=1389036036"},
+     {"name": "Basotho Patriotic Party", "short": "BPP", "seats": 1, "side": "opp", "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Lesotho)", "position": null, "positionSource": null}
+    ]
+   }
+  ],
+  "cabinet": [
+   {"role": "Foreign affairs", "name": "Limpho Tau", "source": "https://www.gov.ls/cabinet/", "note": "Minister of Foreign Affairs and International Relations"},
+   {"role": "Defence", "name": "Sam Matekane", "source": "https://www.gov.ls/cabinet/", "note": "Prime Minister and Minister of Defence and National Security"},
+   {"role": "Finance", "name": "Retselisitsoe Matlanyane", "source": "https://www.gov.ls/cabinet/", "note": "Minister of Finance and Development Planning"},
+   {"role": "Interior", "name": "Voeswa Tsheka", "source": "https://www.gov.ls/cabinet/", "note": "Minister of Home Affairs and Police"},
+   {"role": "Labour", "name": "Tseliso Mokhosi", "source": "https://www.gov.ls/cabinet/", "note": "Minister of Labour and Employment"},
+   {"role": "Health", "name": "Mamokete Ntsekhe", "source": "https://www.gov.ls/cabinet/", "note": "Minister of Health"},
+   {"role": "Environment", "name": "Thabo Mofosi", "source": "https://www.gov.ls/cabinet/", "note": "Minister of Environment and Forestry"}
+  ],
+  "elections": {
+   "last": {"date": "2022-10-07", "what": "General election (National Assembly)", "source": "https://en.wikipedia.org/wiki/2022_Lesotho_general_election"},
+   "next": {"date": "2027-10", "what": "General election (National Assembly); no date set, legal deadline five years after 7 October 2022", "source": "https://en.wikipedia.org/wiki/National_Assembly_(Lesotho)"}
+  },
+  "notes": "Official pages read: https://www.gov.ls/cabinet/ (King, PM, coalition wording, full cabinet list), https://www.gov.ls/the-national-assembly/ and https://www.gov.ls/the-senate/ (no party composition shown), https://www.gov.ls/office-of-the-prime-minister/ and https://www.gov.ls/directory/ (404). parliament.gov.ls did not resolve with curl. Cabinet page: the PM is also Minister of Defence and National Security, so Defence is the PM. Chamber seats kept from the script (Wikipedia infobox). Side gov for BAP, LCD, LPC and HOPE comes from the National Assembly Wikipedia infobox heading 'Government (76)' (cites a 2023 news item); the official cabinet page names only AD and MEC as coalition partners. Senate has no parties: one row 'Non-partisan' with all 33 seats (22 hereditary chiefs and 11 nominated by the King on the PM's advice, per Wikipedia). Positions null (no position in the party infobox per script): RFP, MEC, HOPE, SR, BCM, MPS, BPP.",
+  "sources": [
+   "https://www.gov.ls/cabinet/",
+   "https://www.gov.ls/the-national-assembly/",
+   "https://www.gov.ls/the-senate/",
+   "https://www.gov.ls/office-of-the-prime-minister/",
+   "https://en.wikipedia.org/wiki/Lesotho",
+   "https://en.wikipedia.org/wiki/Politics_of_Lesotho",
+   "https://en.wikipedia.org/wiki/National_Assembly_(Lesotho)",
+   "https://en.wikipedia.org/wiki/Senate_of_Lesotho",
+   "https://en.wikipedia.org/wiki/2022_Lesotho_general_election",
+   "https://en.wikipedia.org/w/index.php?title=Basotho_Action_Party&oldid=1389034549",
+   "https://en.wikipedia.org/w/index.php?title=Alliance_of_Democrats_%28Lesotho%29&oldid=1389288033",
+   "https://en.wikipedia.org/w/index.php?title=Lesotho_Congress_for_Democracy&oldid=1388973949",
+   "https://en.wikipedia.org/w/index.php?title=Lesotho_People%27s_Congress&oldid=1388979315",
+   "https://en.wikipedia.org/w/index.php?title=Democratic_Congress&oldid=1389013550",
+   "https://en.wikipedia.org/w/index.php?title=All_Basotho_Convention&oldid=1388995184",
+   "https://en.wikipedia.org/w/index.php?title=Basotho_National_Party&oldid=1388979308",
+   "https://en.wikipedia.org/w/index.php?title=Popular_Front_for_Democracy&oldid=1388979329",
+   "https://en.wikipedia.org/w/index.php?title=National_Independent_Party&oldid=1388979324",
+   "https://en.wikipedia.org/w/index.php?title=United_for_Change_%28Lesotho%29&oldid=1389036036"
+  ]
+ },
+ {
+  "country": "Zambia",
+  "system": {"value": "Unitary presidential republic", "source": "https://en.wikipedia.org/wiki/Zambia"},
+  "leaders": {
+   "headOfState": {"title": "President", "name": "Hakainde Hichilema", "source": "https://en.wikipedia.org/wiki/Second_cabinet_of_Hakainde_Hichilema"},
+   "headOfGovernment": {"title": "President", "name": "Hakainde Hichilema", "source": "https://en.wikipedia.org/wiki/Second_cabinet_of_Hakainde_Hichilema"}
+  },
+  "ruling": {"value": "UPND (UPND Alliance), majority government", "source": "https://en.wikipedia.org/wiki/Second_cabinet_of_Hakainde_Hichilema"},
+  "chambers": [
+   {
+    "name": "National Assembly of Zambia",
+    "type": "unicameral",
+    "total": 167,
+    "source": "https://en.wikipedia.org/wiki/2021_Zambian_general_election",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {"name": "United Party for National Development", "short": "UPND", "seats": 82, "side": "gov", "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_of_Zambia", "position": "centre-right", "positionSource": "https://en.wikipedia.org/w/index.php?title=United_Party_for_National_Development&oldid=1388974544"},
+     {"name": "Patriotic Front", "short": "PF", "seats": 60, "side": "opp", "sideSource": "https://en.wikipedia.org/wiki/2026_Zambian_general_election", "position": null, "positionSource": null},
+     {"name": "Party of National Unity and Progress", "short": "PNUP", "seats": 1, "side": null, "sideSource": null, "position": null, "positionSource": null},
+     {"name": "Independents", "short": "Independents", "seats": 13, "side": "none", "sideSource": null, "position": null, "positionSource": null},
+     {"name": "Appointed and ex-officio", "short": "Appointed", "seats": 11, "side": "none", "sideSource": null, "position": null, "positionSource": null}
+    ]
+   }
+  ],
+  "cabinet": [
+   {"role": "Foreign affairs", "name": "Mulambo Haimbe", "source": "https://en.wikipedia.org/wiki/Second_cabinet_of_Hakainde_Hichilema", "note": "Minister of Foreign Affairs and International Cooperation; took office 14 September 2026"},
+   {"role": "Defence", "name": "Ambrose Lufuma", "source": "https://en.wikipedia.org/wiki/Second_cabinet_of_Hakainde_Hichilema", "note": "Minister of Defence; took office 28 October 2026"},
+   {"role": "Finance", "name": "Situmbeko Musokotwane", "source": "https://en.wikipedia.org/wiki/Second_cabinet_of_Hakainde_Hichilema", "note": "Minister of Finance and National Planning; took office 14 September 2026"},
+   {"role": "Interior", "name": "Clement Andeleki", "source": "https://en.wikipedia.org/wiki/Second_cabinet_of_Hakainde_Hichilema", "note": "Minister of Home Affairs; took office 28 October 2026"},
+   {"role": "Labour", "name": "Misheck Nyambose", "source": "https://en.wikipedia.org/wiki/Second_cabinet_of_Hakainde_Hichilema", "note": "Minister of Labour and Social Security; took office 28 October 2026"},
+   {"role": "Health", "name": "Roma Chilengi", "source": "https://en.wikipedia.org/wiki/Second_cabinet_of_Hakainde_Hichilema", "note": "Minister of Health; took office 14 September 2026"},
+   {"role": "Environment", "name": "Gilbert Siame", "source": "https://en.wikipedia.org/wiki/Second_cabinet_of_Hakainde_Hichilema", "note": "Minister of Green Economy and Environment; took office 14 September 2026"}
+  ],
+  "elections": {
+   "last": {"date": "2026-08-13", "what": "General election (presidential and National Assembly)", "source": "https://en.wikipedia.org/wiki/2026_Zambian_general_election"},
+   "next": {"date": "2031-08", "what": "General election (presidential and National Assembly)", "source": "https://en.wikipedia.org/wiki/National_Assembly_of_Zambia"}
+  },
+  "notes": "Official pages tried: https://www.elections.org.zm/ (loads with curl; its post list ends 9 Aug 2026 and has no declaration or seat notice), https://zambiadecides.au/ (dress-rehearsal page, not results). Government sites (zambia.gov.zm, statehouse, mofa, mof, moh, mod, mha, mlss, mgee, parliament.gov.zm, ecz.org.zm) did not load with curl or WebFetch (timeouts); cabinet and leaders therefore come from Wikipedia (fallback). Seats: the 2026 National Assembly result is not confirmed final (the Wikipedia infobox says 264 of 266 elected seats filled and 'do not add seat changes until all seats are declared'; Wikipedia's 2026 article gives UPND 160 of 278 while the NA article gives UPND 169 of 266, and the script's figures differ again), so per the rules the previous composition is kept: the 2021 National Assembly election result (167 seats: 156 elected, 11 appointed and ex-officio). The 2021 figures are the election-night composition, not adjusted for by-elections or defections since 2021. The side of Party of National Unity and Progress (1 seat) is null: no source read says it is in or out of government or formally supports it (its leader endorsed the president during the campaign only). Positions null: PF and PNUP (no political position in their infobox; PF has ideology only). PF side opp from the 2026 election article, which describes the Patriotic Front as the former ruling party and part of the opposition Tonse Alliance. UPND gov from the NA article's 'Government' heading. Cabinet: Defence is 'Minister of Defence' per the Wikipedia table; the second cabinet article says 30 ministers are prescribed and the cabinet was still being constituted as of 14 September 2026, so later changes may exist. Constitutional term: National Assembly next election 'August 2031' per the NA infobox.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Zambia",
+   "https://en.wikipedia.org/wiki/Second_cabinet_of_Hakainde_Hichilema",
+   "https://en.wikipedia.org/wiki/2026_Zambian_general_election",
+   "https://en.wikipedia.org/wiki/National_Assembly_of_Zambia",
+   "https://en.wikipedia.org/wiki/2021_Zambian_general_election",
+   "https://en.wikipedia.org/w/index.php?title=United_Party_for_National_Development&oldid=1388974544",
+   "https://www.elections.org.zm/",
+   "https://zambiadecides.au/"
+  ]
+ }
+]

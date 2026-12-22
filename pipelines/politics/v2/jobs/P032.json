@@ -1,0 +1,66 @@
+{
+ "job": "P032",
+ "countries": [
+  {
+   "country": "Brunei",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Brunei&oldid=1391405585",
+    "chambers": [
+     {
+      "name": "Legislative Council of Brunei",
+      "article": "Legislative Council of Brunei",
+      "type": "unicameral",
+      "total": 34,
+      "source": "https://en.wikipedia.org/w/index.php?title=Legislative_Council_of_Brunei&oldid=1388745633",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Ex officio member",
+        "short": "Ex-officio",
+        "seats": 14,
+        "article": "Ex officio member",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (14)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Non-partisan",
+        "short": "Non-partisan",
+        "seats": 20,
+        "article": "Independent politician",
+        "wikiBloc": "none",
+        "wikiHeading": "Appointed (20)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  },
+  {
+   "country": "New Zealand",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=New_Zealand&oldid=1392501969",
+    "chambers": [
+     {
+      "name": "New Zealand Parliament",
+      "article": "New Zealand Parliament",
+      "type": "unicameral",
+      "total": null,
+      "source": "https://en.wikipedia.org/w/index.php?title=New_Zealand_Parliament&oldid=1388742163",
+      "sourceType": "wikipedia",
+      "parties": [],
+      "flags": [
+       "no political groups in the infobox"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

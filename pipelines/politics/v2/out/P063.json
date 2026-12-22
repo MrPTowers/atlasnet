@@ -1,0 +1,263 @@
+[
+ {
+  "country": "El Salvador",
+  "system": {
+   "value": "Unitary presidential republic",
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_El_Salvador"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Nayib Bukele",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_El_Salvador"
+   },
+   "headOfGovernment": {
+    "title": "President",
+    "name": "Nayib Bukele",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_El_Salvador"
+   }
+  },
+  "ruling": {
+   "value": "Nuevas Ideas",
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_El_Salvador"
+  },
+  "chambers": [
+   {
+    "name": "Legislative Assembly of El Salvador",
+    "type": "unicameral",
+    "total": 60,
+    "source": "https://en.wikipedia.org/wiki/Legislative_Assembly_of_El_Salvador",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Nuevas Ideas",
+      "short": "Nuevas Ideas",
+      "seats": 54,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/wiki/Nuevas_Ideas",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_El_Salvador"
+     },
+     {
+      "name": "National Coalition Party",
+      "short": "PCN",
+      "seats": 2,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Coalition_Party_%28El_Salvador%29&oldid=1388982048",
+      "side": "support",
+      "sideSource": "https://diario.elmundo.sv/politica/ernesto-castro-afirma-que-nuevas-ideas-buscara-60-diputados-y-descarta-fortaleza-de-la-oposicion"
+     },
+     {
+      "name": "Christian Democratic Party",
+      "short": "PDC",
+      "seats": 1,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Christian_Democratic_Party_%28El_Salvador%29&oldid=1388983727",
+      "side": "support",
+      "sideSource": "https://diario.elmundo.sv/politica/ernesto-castro-afirma-que-nuevas-ideas-buscara-60-diputados-y-descarta-fortaleza-de-la-oposicion"
+     },
+     {
+      "name": "Nationalist Republican Alliance",
+      "short": "ARENA",
+      "seats": 2,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Nationalist_Republican_Alliance&oldid=1388971615",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Legislative_Assembly_of_El_Salvador"
+     },
+     {
+      "name": "Vamos",
+      "short": "Vamos",
+      "seats": 1,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Vamos_%28El_Salvador%29&oldid=1389031230",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Legislative_Assembly_of_El_Salvador"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Juana Alexandra Hill Tinoco",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_El_Salvador",
+    "note": "Wikipedia table, undated; not confirmed on an official list"
+   },
+   {
+    "role": "Defence",
+    "name": "René Francis Merino Monroy",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_El_Salvador",
+    "note": "Wikipedia table, undated; not confirmed on an official list"
+   },
+   {
+    "role": "Finance",
+    "name": "Jerson Rogelio Posada Molina",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_El_Salvador",
+    "note": "since 18 July 2023 per Wikipedia; not confirmed on an official list"
+   },
+   {
+    "role": "Interior",
+    "name": "Juan Carlos Bidegain Hananía",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_El_Salvador",
+    "note": "Wikipedia table, undated; a Ministry of Justice and Public Security exists (unverified holder)"
+   },
+   {
+    "role": "Labour",
+    "name": "Óscar Rolando Castro",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_El_Salvador",
+    "note": "Wikipedia table, undated; not confirmed on an official list"
+   },
+   {
+    "role": "Health",
+    "name": "Francisco José Alabí Montoya",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_El_Salvador",
+    "note": "Wikipedia table, undated; not confirmed on an official list"
+   },
+   {
+    "role": "Environment",
+    "name": "Fernando Andrés López Larreynaga",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_El_Salvador",
+    "note": "Wikipedia table, undated; not confirmed on an official list"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2024-02-04",
+    "what": "Presidential and legislative elections",
+    "source": "https://en.wikipedia.org/wiki/Legislative_Assembly_of_El_Salvador"
+   },
+   "next": {
+    "date": "2027-02-28",
+    "what": "Presidential, legislative and municipal elections",
+    "source": "https://diario.elmundo.sv/politica/tse-acuerda-mantener-el-28-de-febrero-de-2027-como-fecha-de-elecciones"
+   }
+  },
+  "notes": "Official sites tried: presidencia.gob.sv (HTTP 403 to curl and WebFetch), asamblea.gob.sv (no connection), tse.gob.sv (loads; shows the 2027 countdown and a calendar PDF but no date text, so the date comes from El Mundo's report of the TSE decision). Government has not published an official cabinet list since June 2024 (per press reports); all cabinet rows are from the Wikipedia cabinet article, a fallback. Wikipedia wikitext returned HTTP 429 during this run, so Wikipedia was read through WebFetch. PCN and PDC are described as allies that vote with Nuevas Ideas but are not cabinet members, so side is support (Wikipedia's heading says Government). Chamber: 2024 result (Wikipedia article, certified results table), 60 seats; asOf is the date of the Wikipedia read. Nuevas Ideas position from its Wikipedia infobox (right-wing to far-right, 2022-present, first value of the range). Head of government is the President (no prime minister). Next election date is the TSE decision (28 Feb 2027).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cabinet_of_El_Salvador",
+   "https://en.wikipedia.org/wiki/Legislative_Assembly_of_El_Salvador",
+   "https://diario.elmundo.sv/politica/ernesto-castro-afirma-que-nuevas-ideas-buscara-60-diputados-y-descarta-fortaleza-de-la-oposicion",
+   "https://diario.elmundo.sv/politica/tse-acuerda-mantener-el-28-de-febrero-de-2027-como-fecha-de-elecciones",
+   "https://www.tse.gob.sv",
+   "https://en.wikipedia.org/wiki/Nuevas_Ideas"
+  ]
+ },
+ {
+  "country": "Seychelles",
+  "system": {
+   "value": "Unitary presidential republic",
+   "source": "https://www.statehouse.gov.sc/the-cabinet"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Patrick Herminie",
+    "source": "https://www.statehouse.gov.sc/the-cabinet"
+   },
+   "headOfGovernment": {
+    "title": "President",
+    "name": "Patrick Herminie",
+    "source": "https://www.statehouse.gov.sc/the-cabinet"
+   }
+  },
+  "ruling": {
+   "value": "United Seychelles",
+   "source": "https://www.statehouse.gov.sc/the-cabinet"
+  },
+  "chambers": [
+   {
+    "name": "National Assembly",
+    "type": "unicameral",
+    "total": 34,
+    "source": "https://en.wikipedia.org/wiki/2025_Seychellois_general_election",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "United Seychelles",
+      "short": "US",
+      "seats": 19,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=United_Seychelles&oldid=1388972574",
+      "side": "gov",
+      "sideSource": "https://www.statehouse.gov.sc/the-cabinet"
+     },
+     {
+      "name": "Linyon Demokratik Seselwa",
+      "short": "LDS",
+      "seats": 15,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Linyon_Demokratik_Seselwa&oldid=1389026240",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Seychelles"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Barry Faure",
+    "source": "https://www.statehouse.gov.sc/the-cabinet",
+    "note": "Minister for Foreign Affairs and Diaspora"
+   },
+   {
+    "role": "Defence",
+    "name": "Patrick Herminie",
+    "source": "https://www.statehouse.gov.sc/the-cabinet",
+    "note": "President holds the Department of Defence portfolio"
+   },
+   {
+    "role": "Finance",
+    "name": "Pierre Laporte",
+    "source": "https://www.statehouse.gov.sc/the-cabinet",
+    "note": "Minister for Finance, Economic Planning, Trade and Investment"
+   },
+   {
+    "role": "Interior",
+    "name": "James Camille",
+    "source": "https://www.statehouse.gov.sc/the-cabinet",
+    "note": "Minister of Homeland Security and Civil Affairs (internal affairs portfolio)"
+   },
+   {
+    "role": "Labour",
+    "name": "Idith Alexander",
+    "source": "https://www.statehouse.gov.sc/the-cabinet",
+    "note": "Minister for Employment and Human Resource Planning (labour relations portfolio)"
+   },
+   {
+    "role": "Health",
+    "name": "Marvin Fanny",
+    "source": "https://www.statehouse.gov.sc/the-cabinet",
+    "note": "Minister of Health"
+   },
+   {
+    "role": "Environment",
+    "name": "Marie-May Jeremie",
+    "source": "https://www.statehouse.gov.sc/the-cabinet",
+    "note": "Minister of Environment, Climate, Energy and Natural Resources"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-10-11",
+    "what": "Presidential election, second round (legislative election 25-27 September 2025)",
+    "source": "https://en.wikipedia.org/wiki/2025_Seychellois_general_election"
+   },
+   "next": {
+    "date": "2030-09",
+    "what": "National Assembly and presidential elections (not before 30 September 2030)",
+    "source": "https://en.wikipedia.org/wiki/2025_Seychellois_general_election"
+   }
+  },
+  "notes": "Official pages: statehouse.gov.sc/the-cabinet read with curl (President, cabinet portfolios). ecs.sc/2025-election-results/ loads but its seat table is not in the static HTML, so the 2025 seats (19 US, 15 LDS, total 34) come from the Wikipedia 2025 election article, which cites ECS; the script's 2020-era Wikipedia chamber was replaced because it still showed 2020 seats in its infobox. Second-round date 11 October 2025 from the Wikipedia 2025 election article. Cabinet posts were read from the State House cabinet page; the Defence portfolio sits with the President. Wikipedia cabinet page lists LDS as opposition party. Head of government is the President.",
+  "sources": [
+   "https://www.statehouse.gov.sc/the-cabinet",
+   "https://en.wikipedia.org/wiki/Cabinet_of_Seychelles",
+   "https://en.wikipedia.org/wiki/2025_Seychellois_general_election",
+   "https://ecs.sc/2025-election-results/"
+  ]
+ }
+]

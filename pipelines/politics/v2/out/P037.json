@@ -1,0 +1,248 @@
+[
+ {
+  "country": "Cambodia",
+  "system": {
+   "value": "Unitary parliamentary constitutional monarchy",
+   "source": "https://en.wikipedia.org/wiki/Politics_of_Cambodia"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "King",
+    "name": "Norodom Sihamoni",
+    "source": "https://en.wikipedia.org/wiki/Politics_of_Cambodia"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Hun Manet",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Cambodia"
+   }
+  },
+  "ruling": {
+   "value": "Cambodian People's Party (CPP) and its coalition",
+   "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Cambodia%29&oldid=1390198181"
+  },
+  "chambers": [
+   {
+    "name": "Senate",
+    "type": "upper",
+    "total": 62,
+    "source": "https://en.wikipedia.org/w/index.php?title=Senate_%28Cambodia%29&oldid=1388747222",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Cambodian People's Party",
+      "short": "CPP",
+      "seats": 55,
+      "position": "big-tent",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Cambodian_People%27s_Party&oldid=1391995011",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Cambodia"
+     },
+     {
+      "name": "Khmer Will Party",
+      "short": "KWP",
+      "seats": 3,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Khmer_Will_Party&oldid=1389027225",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_%28Cambodia%29&oldid=1388747222"
+     },
+     {
+      "name": "Cambodian People's Party",
+      "short": "CPP",
+      "seats": 2,
+      "position": "big-tent",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Cambodian_People%27s_Party&oldid=1391995011",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Cambodia"
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_%28Cambodia%29&oldid=1388747222"
+     }
+    ],
+    "asOf": "2026-12-21"
+   },
+   {
+    "name": "National Assembly",
+    "type": "lower",
+    "total": 125,
+    "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Cambodia%29&oldid=1390198181",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Cambodian People's Party",
+      "short": "CPP",
+      "seats": 120,
+      "position": "big-tent",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Cambodian_People%27s_Party&oldid=1391995011",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Cambodia"
+     },
+     {
+      "name": "FUNCINPEC",
+      "short": "FUNCINPEC",
+      "seats": 5,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=FUNCINPEC&oldid=1388968859",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Cambodia%29&oldid=1390198181"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Prak Sokhonn",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Cambodia",
+    "note": "since 20 November 2024 (Sok Chenda Sophea held it 22 Aug 2023 to 20 Nov 2024)"
+   },
+   {
+    "role": "Defence",
+    "name": "Tea Seiha",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Cambodia"
+   },
+   {
+    "role": "Finance",
+    "name": "Aun Pornmoniroth",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Cambodia",
+    "note": "Minister of Economy and Finance"
+   },
+   {
+    "role": "Interior",
+    "name": "Sar Sokha",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Cambodia"
+   },
+   {
+    "role": "Labour",
+    "name": "Heng Sour",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Cambodia",
+    "note": "Minister of Labour and Vocational Training"
+   },
+   {
+    "role": "Health",
+    "name": "Chheang Ra",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Cambodia"
+   },
+   {
+    "role": "Environment",
+    "name": "Eang Sophalleth",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Cambodia"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2023-07-23",
+    "what": "National Assembly (general) election",
+    "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Cambodia%29&oldid=1390198181"
+   },
+   "next": {
+    "date": "2028-07",
+    "what": "National Assembly election (constitution: fourth Sunday of July; infobox gives 23 or 30 July 2028)",
+    "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Cambodia%29&oldid=1390198181"
+   }
+  },
+  "notes": "Official sites tried: cambodia.gov.kh (curl 403), senate.gov.kh (curl and WebFetch: 'Rejected Request'), na.gov.kh and cabinet.gov.kh (no connection / DNS failure). Wikipedia is the fallback for all values; the cabinet names come from the Cabinet of Cambodia article as summarised by WebFetch (wikitext grep did not show the names), so check them against gov pages when reachable. Chambers: script kept; Senate CPP row (2 appointed) and Independent (2) as the script gave; Senate 62 seats, fifth Senate inaugurated 3 April 2024. FUNCINPEC support is from the National Assembly article footnote ('FUNCINPEC stated their support for the Government'). Khmer Will Party opposition from the Senate article's Opposition heading. Position values copied from the script's Wikipedia infobox readings. Head of government: Hun Manet since 22 Aug 2023. The Senate's president is Hun Sen (Senate article).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cabinet_of_Cambodia",
+   "https://en.wikipedia.org/wiki/Politics_of_Cambodia",
+   "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Cambodia%29&oldid=1390198181",
+   "https://en.wikipedia.org/w/index.php?title=Senate_%28Cambodia%29&oldid=1388747222",
+   "https://en.wikipedia.org/w/index.php?title=FUNCINPEC&oldid=1388968859"
+  ]
+ },
+ {
+  "country": "Norfolk Island",
+  "territory": true,
+  "sovereign": "Australia",
+  "system": {
+   "value": "Non-self-governing territory of Australia, administered by an appointed Administrator",
+   "source": "https://en.wikipedia.org/wiki/Norfolk_Island"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "King (as sovereign of Australia)",
+    "name": "Charles III",
+    "source": "https://en.wikipedia.org/wiki/Norfolk_Island"
+   },
+   "headOfGovernment": {
+    "title": "Administrator (appointed by the Australian government)",
+    "name": "Fiona McKergow",
+    "source": "https://en.wikipedia.org/wiki/Norfolk_Island",
+    "note": "start date not given in the article"
+   }
+  },
+  "ruling": {
+   "value": "None (no political parties; no territorial assembly)",
+   "source": "https://en.wikipedia.org/wiki/Norfolk_Island"
+  },
+  "chambers": [],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": null,
+    "source": null,
+    "note": "no ministers: administered by the Administrator under the Australian government"
+   },
+   {
+    "role": "Defence",
+    "name": null,
+    "source": null,
+    "note": "no ministers: administered by the Administrator under the Australian government"
+   },
+   {
+    "role": "Finance",
+    "name": null,
+    "source": null,
+    "note": "no ministers: administered by the Administrator under the Australian government"
+   },
+   {
+    "role": "Interior",
+    "name": null,
+    "source": null,
+    "note": "no ministers: administered by the Administrator under the Australian government"
+   },
+   {
+    "role": "Labour",
+    "name": null,
+    "source": null,
+    "note": "no ministers: administered by the Administrator under the Australian government"
+   },
+   {
+    "role": "Health",
+    "name": null,
+    "source": null,
+    "note": "no ministers: administered by the Administrator under the Australian government"
+   },
+   {
+    "role": "Environment",
+    "name": null,
+    "source": null,
+    "note": "no ministers: administered by the Administrator under the Australian government"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": null,
+    "what": "no national election held in the territory",
+    "source": null
+   },
+   "next": {
+    "date": null,
+    "what": "no national election",
+    "source": null
+   }
+  },
+  "notes": "No national election: the Norfolk Island Legislative Assembly was abolished in 2015 (Wikipedia text says 17 June 2015; the infobox says 18 June 2015) and the territory is run by an Administrator with an advisory council; the Norfolk Island Regional Council (elections 28 May 2016, in office 1 July 2016) is a local body and is not a national election. Cabinet: no ministers exist, all seven posts null. Chambers: none (legislature abolished, explained here). Official sites tried: norfolkisland.gov.au (no connection, curl), infrastructure.gov.au (curl no connection, WebFetch 403). Wikipedia was rate-limited for curl (429) so it was read with WebFetch. Administrator's start date is not in the article; next Regional Council date not given in the article either. Cabinet flag is explained: the territory has no ministers, so all seven posts are null by design.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Norfolk_Island"
+  ]
+ }
+]

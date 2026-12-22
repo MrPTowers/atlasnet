@@ -1,0 +1,461 @@
+[
+ {
+  "country": "Iran",
+  "territory": false,
+  "system": {
+   "value": "Unitary presidential theocratic Islamic republic under an authoritarian dictatorship",
+   "source": "https://en.wikipedia.org/wiki/Iran"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "Supreme Leader",
+    "name": "Mojtaba Khamenei",
+    "source": "https://en.wikipedia.org/wiki/Iran"
+   },
+   "headOfGovernment": {
+    "title": "President",
+    "name": "Masoud Pezeshkian",
+    "source": "https://www.president.ir/en/"
+   }
+  },
+  "ruling": {
+   "value": "No ruling party (non-partisan cabinet); Voice of the Nation is the government bloc in parliament",
+   "source": "https://en.wikipedia.org/wiki/Government_of_Masoud_Pezeshkian"
+  },
+  "chambers": [
+   {
+    "name": "Islamic Consultative Assembly",
+    "type": "unicameral",
+    "total": 290,
+    "source": "https://en.wikipedia.org/w/index.php?title=Islamic_Consultative_Assembly&oldid=1390406747",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Voice of the Nation",
+      "short": "VNC",
+      "seats": 43,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Voice_of_the_Nation&oldid=1389013119",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Islamic_Consultative_Assembly"
+     },
+     {
+      "name": "Coalition Council of Islamic Revolution Forces",
+      "short": "CCIRF",
+      "seats": 106,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Coalition_Council_of_Islamic_Revolution_Forces&oldid=1389029179",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/Islamic_Consultative_Assembly"
+     },
+     {
+      "name": "Combatant Clergy Association",
+      "short": "CCA (13) Opposition",
+      "seats": 13,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Combatant_Clergy_Association&oldid=1388986419",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/Islamic_Consultative_Assembly"
+     },
+     {
+      "name": "PAIRF (79) Independent",
+      "short": "PAIRF (79) Independent",
+      "seats": 79,
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Front_of_Islamic_Revolution_Stability&oldid=1391019662",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Islamic_Consultative_Assembly"
+     },
+     {
+      "name": "Independents",
+      "short": "Independents",
+      "seats": 44,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Islamic_Consultative_Assembly"
+     },
+     {
+      "name": "Vacant",
+      "short": "Vacant",
+      "seats": 5,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Islamic_Consultative_Assembly"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Abbas Araghchi",
+    "source": "https://en.wikipedia.org/wiki/Government_of_Masoud_Pezeshkian",
+    "note": "Foreign Affairs Minister, since 21 August 2024"
+   },
+   {
+    "role": "Defence",
+    "name": "Mehrdad Akhlaghi",
+    "source": "https://en.wikipedia.org/wiki/Government_of_Masoud_Pezeshkian",
+    "note": "Defence and Armed Forces Logistics Minister, since 18 October 2026"
+   },
+   {
+    "role": "Finance",
+    "name": "Seyed Ali Madanizadeh",
+    "source": "https://en.wikipedia.org/wiki/Government_of_Masoud_Pezeshkian",
+    "note": "Economic and Finance Affairs Minister, since 16 June 2025"
+   },
+   {
+    "role": "Interior",
+    "name": "Eskandar Momeni",
+    "source": "https://en.wikipedia.org/wiki/Government_of_Masoud_Pezeshkian",
+    "note": "Interior Minister, since 21 August 2024"
+   },
+   {
+    "role": "Labour",
+    "name": "Ahmad Meydari",
+    "source": "https://en.wikipedia.org/wiki/Government_of_Masoud_Pezeshkian",
+    "note": "Cooperatives, Labour, and Social Welfare Minister, since 21 August 2024"
+   },
+   {
+    "role": "Health",
+    "name": "Mohammad-Reza Zafarghandi",
+    "source": "https://en.wikipedia.org/wiki/Government_of_Masoud_Pezeshkian",
+    "note": "Health and Medical Education Minister, since 21 August 2024"
+   },
+   {
+    "role": "Environment",
+    "name": "Shina Ansari",
+    "source": "https://en.wikipedia.org/wiki/Government_of_Masoud_Pezeshkian",
+    "note": "Vice President for Environmental Protection Affairs (not a minister; the Department of Environment sits under the presidency), since 22 August 2024"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2024-07-05",
+    "what": "Presidential election (second round); legislative election 1 March 2024, second round 10 May 2024",
+    "source": "https://en.wikipedia.org/wiki/2024_Iranian_presidential_election"
+   },
+   "next": {
+    "date": "2028",
+    "what": "Presidential and legislative elections (year only; no date set)",
+    "source": "https://en.wikipedia.org/wiki/Islamic_Consultative_Assembly"
+   }
+  },
+  "notes": "Chamber: the script's party rows were wrong. Its \"By party\" list double counts (Independents 254 plus the sub-party rows) and it put the 79 PAIRF seats on the CCA row and 79 on a Confidence and supply row. Rebuilt on Wikipedia's \"By coalition\" headings, which sum to 290: VNC 43 (Government), CCIRF 106 and CCA 13 (confidence and supply), PAIRF 79 (Opposition), Independents 44, Vacant 5. The \"By faction\" headings (198/43/44/5) do not map onto government sides, so they were not used. Position for PAIRF uses the Front of Islamic Revolution Stability article (the same organisation) from the script. Majlis composition not confirmed officially: majlis.ir and en.majlis.ir did not connect to curl. Leaders: president.ir/en loaded and names President Pezeshkian; the Supreme Leader comes from Wikipedia (leader.ir/en returned 403). The Wikipedia Iran infobox and the government article say Ali Khamenei was assassinated and an Interim Leadership Council held the office before Mojtaba Khamenei; the page gives him as current holder. Cabinet: all posts are Wikipedia fallback (Government of Masoud Pezeshkian, wikitext read 2026-12-21). Official pages tried: president.ir/en/cabinet (empty shell), dolat.ir (JavaScript shell), mefa.ir (loaded, Persian, no minister names in static HTML), mfa.gov.ir (redirect not followed), moi.ir (403), mod.gov.ir, behdasht.gov.ir, mcls.gov.ir (no connection). There is no Environment minister: the post is the Vice President for Environmental Protection Affairs, shown with that title. Ruling: no party; the cabinet is listed as non-partisan in the Wikipedia article, and Voice of the Nation is the government bloc. Elections: last = presidential second round 5 July 2024 (later than the 1 March / 10 May 2024 legislative vote). Next: 2028 for both, year only (ICA infobox next_election 2028; 2024 presidential article next_election 2028). The Iranian Interior Ministry election calendar was not reachable. Second pass: the Majlis coalition headings were re-read in the English Wikipedia wikitext (Islamic Consultative Assembly, read 2026-12-21): \"Government (43)\" VNC, \"Confidence and supply (119)\" CCIRF 106 and CCA 13, \"Opposition (79)\" PAIRF, Independent 44, Vacant 5 = 290. Sides kept as in the first pass. The same article says the parliament was shut down in 2026 after the outbreak of the Iran war and had not reopened in its text; the seats shown are the last elected composition. PAIRF position: the Front of Islamic Revolution Stability infobox gives Far-right (its citation is marked old in the wikitext comment); kept. Checker flags (if any) are explained above.",
+  "sources": [
+   "https://en.wikipedia.org/w/index.php?title=Islamic_Consultative_Assembly&oldid=1390406747",
+   "https://en.wikipedia.org/wiki/2024_Iranian_presidential_election",
+   "https://en.wikipedia.org/wiki/Front_of_Islamic_Revolution_Stability",
+   "https://en.wikipedia.org/wiki/Government_of_Masoud_Pezeshkian",
+   "https://en.wikipedia.org/wiki/Iran",
+   "https://en.wikipedia.org/wiki/Islamic_Consultative_Assembly",
+   "https://www.president.ir/en/",
+   "https://www.president.ir/en/cabinet"
+  ]
+ },
+ {
+  "country": "Ireland",
+  "system": {
+   "value": "Unitary parliamentary republic",
+   "source": "https://en.wikipedia.org/wiki/Republic_of_Ireland"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Catherine Connolly",
+    "source": "https://en.wikipedia.org/wiki/President_of_Ireland"
+   },
+   "headOfGovernment": {
+    "title": "Taoiseach",
+    "name": "Micheál Martin",
+    "source": "https://en.wikipedia.org/wiki/Government_of_Ireland"
+   }
+  },
+  "ruling": {
+   "value": "Fianna Fáil–Fine Gael coalition with independent TDs (35th government)",
+   "source": "https://en.wikipedia.org/wiki/Government_of_Ireland"
+  },
+  "chambers": [
+   {
+    "name": "Seanad Éireann",
+    "type": "upper",
+    "total": 60,
+    "source": "https://en.wikipedia.org/wiki/27th_Seanad",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Fianna Fáil",
+      "short": "Fianna Fáil",
+      "seats": 19,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Government_of_Ireland",
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Fianna_F%C3%A1il&oldid=1391708607"
+     },
+     {
+      "name": "Fine Gael",
+      "short": "Fine Gael",
+      "seats": 18,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Government_of_Ireland",
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Fine_Gael&oldid=1388965367"
+     },
+     {
+      "name": "Sinn Féin",
+      "short": "Sinn Féin",
+      "seats": 6,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/27th_Seanad",
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Sinn_F%C3%A9in&oldid=1392165783"
+     },
+     {
+      "name": "Labour Party",
+      "short": "Labour Party",
+      "seats": 2,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/27th_Seanad",
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Labour_Party_%28Ireland%29&oldid=1392563738"
+     },
+     {
+      "name": "Aontú",
+      "short": "Aontú",
+      "seats": 1,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/27th_Seanad",
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Aont%C3%BA&oldid=1390339402"
+     },
+     {
+      "name": "Green Party",
+      "short": "Green Party",
+      "seats": 1,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/27th_Seanad",
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Green_Party_%28Ireland%29&oldid=1390529468"
+     },
+     {
+      "name": "Social Democrats",
+      "short": "Social Democrats",
+      "seats": 1,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/27th_Seanad",
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Social_Democrats_%28Ireland%29&oldid=1389020931"
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 12,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/27th_Seanad",
+      "position": null,
+      "positionSource": null
+     }
+    ]
+   },
+   {
+    "name": "Dáil Éireann",
+    "type": "lower",
+    "total": 174,
+    "source": "https://en.wikipedia.org/wiki/34th_D%C3%A1il",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Fianna Fáil",
+      "short": "Fianna Fáil",
+      "seats": 48,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Fianna_F%C3%A1il&oldid=1391708607",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Government_of_Ireland"
+     },
+     {
+      "name": "Fine Gael",
+      "short": "Fine Gael",
+      "seats": 38,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Fine_Gael&oldid=1388965367",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Government_of_Ireland"
+     },
+     {
+      "name": "Independent (ministers of state)",
+      "short": "Independent (min. of state)",
+      "seats": 4,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Government_of_Ireland"
+     },
+     {
+      "name": "Sinn Féin",
+      "short": "Sinn Féin",
+      "seats": 39,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Sinn_F%C3%A9in&oldid=1392165783",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/34th_D%C3%A1il"
+     },
+     {
+      "name": "Social Democrats",
+      "short": "Social Democrats",
+      "seats": 12,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Social_Democrats_%28Ireland%29&oldid=1389020931",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/34th_D%C3%A1il"
+     },
+     {
+      "name": "Labour Party",
+      "short": "Labour",
+      "seats": 11,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Labour_Party_%28Ireland%29&oldid=1392563738",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/34th_D%C3%A1il"
+     },
+     {
+      "name": "Independent Ireland",
+      "short": "Independent Ireland",
+      "seats": 4,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/wiki/Independent_Ireland",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/34th_D%C3%A1il"
+     },
+     {
+      "name": "People Before Profit–Solidarity",
+      "short": "PBP–Solidarity",
+      "seats": 3,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/wiki/People_Before_Profit%E2%80%93Solidarity",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Government_of_the_34th_D%C3%A1il"
+     },
+     {
+      "name": "Aontú",
+      "short": "Aontú",
+      "seats": 2,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Aont%C3%BA&oldid=1390339402",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/34th_D%C3%A1il"
+     },
+     {
+      "name": "Green Party",
+      "short": "Green Party",
+      "seats": 1,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Green_Party_%28Ireland%29&oldid=1390529468",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/34th_D%C3%A1il"
+     },
+     {
+      "name": "100% Redress",
+      "short": "100% Redress",
+      "seats": 1,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/wiki/100%25_Redress",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Government_of_the_34th_D%C3%A1il"
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 10,
+      "position": null,
+      "positionSource": null,
+      "side": null,
+      "sideSource": null
+     },
+     {
+      "name": "Ceann Comhairle",
+      "short": "Ceann Comhairle",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": null
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Helen McEntee",
+    "source": "https://en.wikipedia.org/wiki/Government_of_Ireland",
+    "note": "Minister for Foreign Affairs and Trade (also Defence)"
+   },
+   {
+    "role": "Defence",
+    "name": "Helen McEntee",
+    "source": "https://en.wikipedia.org/wiki/Government_of_Ireland",
+    "note": "Minister for Defence (also Foreign Affairs and Trade)"
+   },
+   {
+    "role": "Finance",
+    "name": "Simon Harris",
+    "source": "https://en.wikipedia.org/wiki/Government_of_Ireland",
+    "note": "Tánaiste and Minister for Finance"
+   },
+   {
+    "role": "Interior",
+    "name": "Jim O'Callaghan",
+    "source": "https://en.wikipedia.org/wiki/Government_of_Ireland",
+    "note": "Minister for Justice, Home Affairs and Migration"
+   },
+   {
+    "role": "Labour",
+    "name": "Peter Burke",
+    "source": "https://en.wikipedia.org/wiki/Government_of_Ireland",
+    "note": "Minister for Enterprise, Tourism and Employment"
+   },
+   {
+    "role": "Health",
+    "name": "Jennifer Carroll MacNeill",
+    "source": "https://en.wikipedia.org/wiki/Government_of_Ireland",
+    "note": "Minister for Health"
+   },
+   {
+    "role": "Environment",
+    "name": "Darragh O'Brien",
+    "source": "https://en.wikipedia.org/wiki/Government_of_Ireland",
+    "note": "Minister for Climate, Energy and the Environment (also Transport)"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-10-24",
+    "what": "Presidential election",
+    "source": "https://en.wikipedia.org/wiki/President_of_Ireland"
+   },
+   "next": {
+    "date": "2029",
+    "what": "Dáil general election (no date set; legal deadline: five years after the 34th Dáil first met on 18 December 2024)",
+    "source": "https://en.wikipedia.org/wiki/Government_of_Ireland"
+   }
+  },
+  "notes": "Second pass, Dáil rebuilt on the English Wikipedia 34th Dáil composition table (\"May. 2026\" column, after the Ennis and Kyne elections; read 2026-12-21): FF 48, FG 38, SF 39, SD 12, Labour 11, Independent Ireland 4, PBP–Solidarity 3, Aontú 2, Green 1, 100% Redress 1, Independents 14, Ceann Comhairle 1 = 174. The first pass rows (Independent Group 7, Inds. and Smaller Parties Group 7, and Independent 4/3/4) did not match this table and were dropped. Independents: 4 are ministers of state in the government (after Michael Healy-Rae resigned from government in April 2026, per the 34th Dáil table footnote), side gov. The other 10 Independents have side null: no source states their side in words (the 35th government article says the Regional Independent Group is 'supporting the government' informally, and 10 Independents voted Yes in the 23 January 2025 Taoiseach vote; neither is a formal support arrangement). Sides for SF, SD, Labour, Independent Ireland, Aontú and Green: the 34th Dáil article's Opposition section (leaders). PBP–Solidarity and 100% Redress: opposition by the 23 January 2025 Taoiseach vote table (Government of the 34th Dáil article), not restated since; flagged as weaker. Positions for Independent Ireland (right-wing), PBP–Solidarity (left-wing) and 100% Redress (left-wing) are the infobox 'Political position' values. Official sites (first pass, rechecked in this pass): gov.ie, president.ie 403 to curl and WebFetch; taoiseach.ie did not connect; oireachtas.ie loaded but its member pages show no party counts. Seanad (27th Seanad, Feb 2025 composition): unchanged; the Nov 2026 by-election (Ray McAdam, Fine Gael, 6 November 2026) replaced Seán Kyne of Fine Gael, so the party totals do not change. Dáil seat figures are the Wikipedia table, not official. Leaders, cabinet and government side unchanged from the first pass (Wikipedia Government of Ireland article; gov.ie returned 403). Checker: Ceann Comhairle is the Speaker, side none, position null is correct.",
+  "sources": [
+   "https://en.wikipedia.org/w/index.php?title=D%C3%A1il_%C3%89ireann&oldid=1391347204",
+   "https://en.wikipedia.org/wiki/100%25_Redress",
+   "https://en.wikipedia.org/wiki/27th_Seanad",
+   "https://en.wikipedia.org/wiki/34th_D%C3%A1il",
+   "https://en.wikipedia.org/wiki/Government_of_Ireland",
+   "https://en.wikipedia.org/wiki/Government_of_the_34th_D%C3%A1il",
+   "https://en.wikipedia.org/wiki/Independent_Ireland",
+   "https://en.wikipedia.org/wiki/President_of_Ireland",
+   "https://en.wikipedia.org/wiki/Republic_of_Ireland"
+  ]
+ }
+]

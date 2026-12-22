@@ -1,0 +1,313 @@
+[
+ {
+  "country": "American Samoa",
+  "system": {
+   "value": "Unincorporated organized territory of the United States with an elected governor and a non-partisan bicameral legislature (Fono)",
+   "source": "https://www.americansamoa.gov/"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Donald J. Trump",
+    "source": "https://www.whitehouse.gov/administration/"
+   },
+   "headOfGovernment": {
+    "title": "Governor",
+    "name": "Pulaali'i Nikolao Pula",
+    "source": "https://www.americansamoa.gov/"
+   }
+  },
+  "ruling": {
+   "value": "Non-partisan executive; no party government (Governor and Lieutenant Governor H.C. Pulu Ae Ae Jr.)",
+   "source": "https://www.americansamoa.gov/"
+  },
+  "chambers": [
+   {
+    "name": "American Samoa Senate",
+    "type": "upper",
+    "total": 18,
+    "source": "https://en.wikipedia.org/w/index.php?title=American_Samoa_Senate&oldid=1391611041",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Non-partisan",
+      "short": "Non-partisan",
+      "seats": 18,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": null
+     }
+    ],
+    "asOf": "2026-12-21"
+   },
+   {
+    "name": "American Samoa House of Representatives",
+    "type": "lower",
+    "total": 21,
+    "source": "https://en.wikipedia.org/w/index.php?title=American_Samoa_House_of_Representatives&oldid=1388747575",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Non-partisan",
+      "short": "Non-partisan",
+      "seats": 20,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": null
+     },
+     {
+      "name": "Swains Island delegate",
+      "short": "Swains Island delegate",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": null
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": null,
+    "source": null,
+    "note": "No such department: foreign affairs are handled by the United States"
+   },
+   {
+    "role": "Defence",
+    "name": null,
+    "source": null,
+    "note": "No such department: defence is a US federal responsibility"
+   },
+   {
+    "role": "Finance",
+    "name": "Frederick Unasa Ledoux",
+    "source": "https://www.americansamoa.gov/cabinet",
+    "note": "Acting Treasurer, Department of Treasury"
+   },
+   {
+    "role": "Interior",
+    "name": "Lauti Tautalaso'o Moliga",
+    "source": "https://www.americansamoa.gov/cabinet",
+    "note": "Acting Commissioner, Department of Public Safety (closest match: no Interior department listed)"
+   },
+   {
+    "role": "Labour",
+    "name": "Asenati I. Sa'au-Umi",
+    "source": "https://www.americansamoa.gov/cabinet",
+    "note": "Director, Department of Human Resources (no Labour department listed)"
+   },
+   {
+    "role": "Health",
+    "name": "Saipale Fuimaono",
+    "source": "https://www.americansamoa.gov/cabinet",
+    "note": "Director, Department of Public Health"
+   },
+   {
+    "role": "Environment",
+    "name": "Edna Noga",
+    "source": "https://www.americansamoa.gov/cabinet",
+    "note": "Director, American Samoa Environmental Protection Agency (ASEPA)"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2024-11-05",
+    "what": "Gubernatorial and legislative (Fono) general election, first round; runoff 19 Nov 2024",
+    "source": "https://en.wikipedia.org/wiki/2024_American_Samoan_general_election"
+   },
+   "next": {
+    "date": "2028",
+    "what": "General election (governor and Fono)",
+    "source": "https://en.wikipedia.org/wiki/2024_American_Samoan_general_election"
+   }
+  },
+  "notes": "Territory: head of state is the US President; head of government is the elected Governor. Official pages read: americansamoa.gov (home, cabinet, departments) by curl and WebFetch; whitehouse.gov/administration by WebFetch. Chambers and parties are from the script (Wikipedia, non-partisan, so side none); no official Fono composition page was read, so seats stay on Wikipedia (sourceType wikipedia). Swains Island delegate is a non-partisan seat, so side none (checker flags it as a party with side none; expected). Acting holders of Finance and Interior are marked in notes. Next election date is the year only (2028, no date set yet). Positions null are left for the position script.",
+  "sources": [
+   "https://www.americansamoa.gov/",
+   "https://www.americansamoa.gov/cabinet",
+   "https://www.americansamoa.gov/departments",
+   "https://www.whitehouse.gov/administration/",
+   "https://en.wikipedia.org/wiki/2024_American_Samoan_general_election",
+   "https://en.wikipedia.org/w/index.php?title=American_Samoa&oldid=1391198503",
+   "https://en.wikipedia.org/w/index.php?title=American_Samoa_Senate&oldid=1391611041",
+   "https://en.wikipedia.org/w/index.php?title=American_Samoa_House_of_Representatives&oldid=1388747575"
+  ]
+ },
+ {
+  "country": "Macao",
+  "system": {
+   "value": "Special administrative region of the People's Republic of China with a chief executive system and a unicameral Legislative Assembly; no party government",
+   "source": "https://www.gov.mo/en/government/chief-executive/"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President of the People's Republic of China",
+    "name": "Xi Jinping",
+    "source": "https://www.fmprc.gov.cn/eng/"
+   },
+   "headOfGovernment": {
+    "title": "Chief Executive",
+    "name": "Sam Hou Fai",
+    "source": "https://www.gov.mo/en/government/chief-executive/"
+   }
+  },
+  "ruling": {
+   "value": "Chief Executive Sam Hou Fai (appointed by Beijing; no ruling party)",
+   "source": "https://www.gov.mo/en/government/chief-executive/"
+  },
+  "chambers": [
+   {
+    "name": "Legislative Assembly of Macau",
+    "type": "unicameral",
+    "total": 33,
+    "source": "https://en.wikipedia.org/w/index.php?title=Legislative_Assembly_of_Macau&oldid=1388745016",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Macau United Citizens Association",
+      "short": "ACUM",
+      "seats": 3,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Macau_United_Citizens_Association&oldid=1388987004",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Legislative_Assembly_of_Macau&oldid=1388745016"
+     },
+     {
+      "name": "General Union of Neighbourhood Associations of Macau",
+      "short": "UNIPRO",
+      "seats": 2,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=General_Union_of_Neighbourhood_Associations_of_Macau&oldid=1389032646",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Legislative_Assembly_of_Macau&oldid=1388745016"
+     },
+     {
+      "name": "Macau Federation of Trade Unions",
+      "short": "UPD",
+      "seats": 2,
+      "position": "far-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Macau_Federation_of_Trade_Unions&oldid=1389034430",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Legislative_Assembly_of_Macau&oldid=1388745016"
+     },
+     {
+      "name": "Macau-Guangdong Union",
+      "short": "UGM",
+      "seats": 2,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Macau-Guangdong_Union&oldid=1389016366",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Legislative_Assembly_of_Macau&oldid=1388745016"
+     },
+     {
+      "name": "Women's General Association of Macau",
+      "short": "AGMM",
+      "seats": 2,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Women%27s_General_Association_of_Macau&oldid=1389032626",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Legislative_Assembly_of_Macau&oldid=1388745016"
+     },
+     {
+      "name": "Indirectly elected member",
+      "short": "Indirectly elected",
+      "seats": 12,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": null
+     },
+     {
+      "name": "Appointed members of the Legislative Assembly of Macau",
+      "short": "Appointed",
+      "seats": 7,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": null
+     },
+     {
+      "name": "New Hope",
+      "short": "NE",
+      "seats": 3,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=New_Hope_%28Macau%29&oldid=1388987006",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Legislative_Assembly_of_Macau&oldid=1388745016"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": null,
+    "source": null,
+    "note": "No such secretariat: foreign affairs are handled by the central government of the PRC"
+   },
+   {
+    "role": "Defence",
+    "name": null,
+    "source": null,
+    "note": "No such secretariat: defence is a central government responsibility"
+   },
+   {
+    "role": "Finance",
+    "name": "Ng Wai Han",
+    "source": "https://www.gov.mo/en/government/chief-executive/",
+    "note": "Secretary for Economy and Finance"
+   },
+   {
+    "role": "Interior",
+    "name": "Chan Tsz King",
+    "source": "https://www.gov.mo/en/government/chief-executive/",
+    "note": "Secretary for Security"
+   },
+   {
+    "role": "Labour",
+    "name": "Ng Wai Han",
+    "source": "https://www.gov.mo/en/government/departments-and-agencies/",
+    "note": "Secretary for Economy and Finance; Labour Affairs Bureau (DSAL) is listed under the economic affairs group, no separate labour secretary"
+   },
+   {
+    "role": "Health",
+    "name": "O Lam",
+    "source": "https://www.gov.mo/en/government/departments-and-agencies/",
+    "note": "Secretary for Social Affairs and Culture; Health Bureau listed under that office"
+   },
+   {
+    "role": "Environment",
+    "name": "Tam Vai Man",
+    "source": "https://www.gov.mo/en/government/departments-and-agencies/",
+    "note": "Secretary for Transport and Public Works; Environmental Protection Bureau listed under that office"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-09-14",
+    "what": "Legislative Assembly election",
+    "source": "https://en.wikipedia.org/wiki/2025_Macanese_legislative_election"
+   },
+   "next": {
+    "date": "2029",
+    "what": "Legislative Assembly election (year only; no date set on the source)",
+    "source": "https://en.wikipedia.org/wiki/2025_Macanese_legislative_election"
+   }
+  },
+  "notes": "Macao is an SAR: head of state is the PRC President (no own head of state). Official pages read: gov.mo chief-executive page, departments-and-agencies page (curl and WebFetch), fmprc.gov.cn (curl and WebFetch). The Legislative Assembly has no government/opposition split: the Chief Executive is not elected by it. Sides for the five pro-Beijing associations are 'support' based on the Wikipedia label 'Pro-Beijing camp' (no formal support agreement found); New Hope is 'opp' on the 'Pro-democracy camp' label. This is an unverified judgement, flagged for review. Indirectly elected and Appointed members are not parties: side none (checker flags 'Indirectly elected member' as a party with side none; expected). Ng Wai Han holds Finance and Labour (Labour via the economic affairs group). Positions null are left for the position script. Next election date is year only (2029).",
+  "sources": [
+   "https://www.gov.mo/en/government/chief-executive/",
+   "https://www.gov.mo/en/government/departments-and-agencies/",
+   "https://www.fmprc.gov.cn/eng/",
+   "https://en.wikipedia.org/wiki/2025_Macanese_legislative_election",
+   "https://en.wikipedia.org/w/index.php?title=Macau&oldid=1392448268",
+   "https://en.wikipedia.org/w/index.php?title=Legislative_Assembly_of_Macau&oldid=1388745016"
+  ]
+ }
+]

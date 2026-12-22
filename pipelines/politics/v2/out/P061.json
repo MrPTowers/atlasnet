@@ -1,0 +1,399 @@
+[
+ {
+  "country": "Ecuador",
+  "system": {
+   "value": "Unitary presidential constitutional republic",
+   "source": "https://en.wikipedia.org/wiki/Politics_of_Ecuador"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Daniel Noboa",
+    "source": "https://www.presidencia.gob.ec/presidente-de-la-republica-del-ecuador/"
+   },
+   "headOfGovernment": {
+    "title": "President (head of government)",
+    "name": "Daniel Noboa",
+    "source": "https://www.presidencia.gob.ec/presidente-de-la-republica-del-ecuador/"
+   }
+  },
+  "ruling": {
+   "value": "National Democratic Action (ADN), President Noboa's party",
+   "source": "https://en.wikipedia.org/wiki/Daniel_Noboa"
+  },
+  "chambers": [
+   {
+    "name": "National Assembly",
+    "type": "unicameral",
+    "total": 151,
+    "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Ecuador%29&oldid=1392569901",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "National Democratic Action",
+      "short": "ADN",
+      "seats": 66,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Democratic_Action_%28Ecuador%29&oldid=1389035916",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Daniel_Noboa"
+     },
+     {
+      "name": "Pachakutik",
+      "short": "MUPP",
+      "seats": 9,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Pachakutik&oldid=1388983413",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Ecuador%29&oldid=1392569901"
+     },
+     {
+      "name": "Christian Social Party",
+      "short": "PSC",
+      "seats": 4,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Christian_Social_Party_%28Ecuador%29&oldid=1388978726",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Ecuador%29&oldid=1392569901"
+     },
+     {
+      "name": "Provincial movements",
+      "short": "Provincial movements",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Ecuador%29&oldid=1392569901"
+     },
+     {
+      "name": "Patriotic Society Party",
+      "short": "PSP",
+      "seats": 1,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Patriotic_Society_Party&oldid=1388985045",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Ecuador%29&oldid=1392569901"
+     },
+     {
+      "name": "RETO Movement",
+      "short": "RETO",
+      "seats": 1,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=RETO_Movement&oldid=1389035690",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Ecuador%29&oldid=1392569901"
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Ecuador%29&oldid=1392569901"
+     },
+     {
+      "name": "Citizen Revolution Movement",
+      "short": "RC",
+      "seats": 65,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Citizen_Revolution_Movement&oldid=1389028347",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Ecuador%29&oldid=1392569901"
+     },
+     {
+      "name": "Popular Unity",
+      "short": "UP",
+      "seats": 1,
+      "position": "far-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Popular_Unity_%28Ecuador%29&oldid=1389025741",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Ecuador%29&oldid=1392569901"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": null,
+    "source": null,
+    "note": "Not verified: no official name found in the ministry pages read; Wikipedia names a 2025 minister, not checked as current"
+   },
+   {
+    "role": "Defence",
+    "name": null,
+    "source": null,
+    "note": "Official page https://www.defensa.gob.ec/autoridades/ shows the title only, no name"
+   },
+   {
+    "role": "Finance",
+    "name": "Sariha Moya",
+    "source": "https://en.wikipedia.org/wiki/Ministry_of_Economy_and_Finance_(Ecuador)",
+    "note": "Ministra de Economía y Finanzas (Wikipedia fallback; official ministry page did not show the name)"
+   },
+   {
+    "role": "Interior",
+    "name": null,
+    "source": null,
+    "note": "Official page https://www.ministeriodelinterior.gob.ec/autoridades/ shows the title only, no name"
+   },
+   {
+    "role": "Labour",
+    "name": null,
+    "source": null,
+    "note": "No current name verified; Wikipedia names a 2023 minister"
+   },
+   {
+    "role": "Health",
+    "name": null,
+    "source": null,
+    "note": "Official page https://www.salud.gob.ec/el-ministerio/ shows the title only, no name"
+   },
+   {
+    "role": "Environment",
+    "name": null,
+    "source": null,
+    "note": "Ministry site https://www.ambiente.gob.ec unreachable by curl; no name verified"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-04-13",
+    "what": "Presidential election runoff (general elections 2025; legislative first round 9 Feb 2025)",
+    "source": "https://en.wikipedia.org/wiki/2025_Ecuadorian_general_election"
+   },
+   "next": {
+    "date": "2029",
+    "what": "General election (legislative and presidential); no date set",
+    "source": "https://en.wikipedia.org/wiki/2025_Ecuadorian_general_election"
+   }
+  },
+  "notes": "Official URLs read: presidencia.gob.ec (head of state, 2026 bio), asambleanacional.gob.ec/es/pleno-asambleistas (151 members, 2025-2029; bios only, no party tally, so seats kept from Wikipedia), cne.gob.ec (loads, no result pages read), defensa.gob.ec/autoridades, ministeriodelinterior.gob.ec/autoridades, produccion.gob.ec, finanzas.gob.ec, salud.gob.ec: ministry pages show titles but not names in HTML and WebFetch shows no name for defence. cancilleria, ambiente and trabajo domains unreachable (curl 000). Cabinet posts left null except Finance (Wikipedia fallback). Sides for minor parties follow the default 'every other party' rule (opp); no source confirmed their alignment. Provincial movements have no Wikipedia position (null). PSC is shown as opp by default; its alignment with the government was not verified. Seats are Wikipedia (sourceType wikipedia), not certified official counts.",
+  "sources": [
+   "https://www.presidencia.gob.ec/presidente-de-la-republica-del-ecuador/",
+   "https://www.asambleanacional.gob.ec/es/pleno-asambleistas",
+   "https://www.defensa.gob.ec/autoridades/",
+   "https://www.ministeriodelinterior.gob.ec/autoridades/",
+   "https://www.salud.gob.ec/el-ministerio/",
+   "https://en.wikipedia.org/wiki/Politics_of_Ecuador",
+   "https://en.wikipedia.org/wiki/Daniel_Noboa",
+   "https://en.wikipedia.org/wiki/Ministry_of_Economy_and_Finance_(Ecuador)",
+   "https://en.wikipedia.org/wiki/2025_Ecuadorian_general_election",
+   "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Ecuador%29&oldid=1392569901"
+  ]
+ },
+ {
+  "country": "Senegal",
+  "system": {
+   "value": "Presidential republic (Prime Minister appointed by the president)",
+   "source": "https://en.wikipedia.org/wiki/Politics_of_Senegal"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Bassirou Diomaye Faye",
+    "source": "https://www.presidence.sn/"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Ahmadou Al Aminou Lo",
+    "source": "https://primature.sn/le-gouvernement"
+   }
+  },
+  "ruling": {
+   "value": "Government of PM Ahmadou Al Aminou Lo (formed 1 June 2026; PASTEF declined to join)",
+   "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Senegal%29&oldid=1388746646"
+  },
+  "chambers": [
+   {
+    "name": "National Assembly",
+    "type": "unicameral",
+    "total": 165,
+    "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Senegal%29&oldid=1388746646",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "PASTEF",
+      "short": "PASTEF",
+      "seats": 130,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=PASTEF&oldid=1389033710",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/PASTEF"
+     },
+     {
+      "name": "Takku Wallu Sénégal",
+      "short": "Takku Wallu Sénégal",
+      "seats": 16,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Takku_Wallu_S%C3%A9n%C3%A9gal&oldid=1389038695",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Senegal%29&oldid=1388746646"
+     },
+     {
+      "name": "Jàmm ak Njariñ",
+      "short": "Jàmm ak Njariñ",
+      "seats": 7,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=J%C3%A0mm_ak_Njari%C3%B1&oldid=1389038705",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Senegal%29&oldid=1388746646"
+     },
+     {
+      "name": "Sàmm Sa Kàddu",
+      "short": "Sàmm Sa Kàddu",
+      "seats": 3,
+      "position": "big-tent",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=S%C3%A0mm_Sa_K%C3%A0ddu&oldid=1389038698",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Senegal%29&oldid=1388746646"
+     },
+     {
+      "name": "The March of the Territories / Andu Nawlé",
+      "short": "Andu Nawlé",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Senegal%29&oldid=1388746646"
+     },
+     {
+      "name": "Farlu",
+      "short": "Farlu",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Senegal%29&oldid=1388746646"
+     },
+     {
+      "name": "The Nationalists / Jël Linu Moom",
+      "short": "Jël Linu Moom",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Senegal%29&oldid=1388746646"
+     },
+     {
+      "name": "Kiraay ak Natangue",
+      "short": "Kiraay ak Natangue",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Senegal%29&oldid=1388746646"
+     },
+     {
+      "name": "Sénégaal Kese",
+      "short": "Sénégaal Kese",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Senegal%29&oldid=1388746646"
+     },
+     {
+      "name": "Sopi Senegal",
+      "short": "Sopi Senegal",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Senegal%29&oldid=1388746646"
+     },
+     {
+      "name": "And Ci Koolutè Nguir Senegal",
+      "short": "And Ci Koolutè",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Senegal%29&oldid=1388746646"
+     },
+     {
+      "name": "And Beesal Sénégal",
+      "short": "And Beesal Sénégal",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Senegal%29&oldid=1388746646"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Cheikh Niang",
+    "source": "https://primature.sn/le-gouvernement",
+    "note": "Ministre de l'Intégration africaine, des Affaires étrangères et des Sénégalais de l'extérieur"
+   },
+   {
+    "role": "Defence",
+    "name": "Yankoba Dieme",
+    "source": "https://primature.sn/le-gouvernement",
+    "note": "Ministre des Forces armées"
+   },
+   {
+    "role": "Finance",
+    "name": "Cheikh Diba",
+    "source": "https://primature.sn/le-gouvernement",
+    "note": "Ministre de l'Économie, des Finances et du Plan; Bassirou Sarr is minister attached for the Budget"
+   },
+   {
+    "role": "Interior",
+    "name": "Mouhamadou Makhtar Cissé",
+    "source": "https://primature.sn/le-gouvernement",
+    "note": "Ministre de l'Intérieur et de la Sécurité publique"
+   },
+   {
+    "role": "Labour",
+    "name": "Mamadou Lamine Diante",
+    "source": "https://www.presidence.sn/fr/institutions/le-gouvernement",
+    "note": "Ministre de la Fonction publique, du Travail et de la Réforme du Service public"
+   },
+   {
+    "role": "Health",
+    "name": "Ibrahima Sy",
+    "source": "https://primature.sn/le-gouvernement",
+    "note": "Ministre de la Santé et de l'Hygiène publique"
+   },
+   {
+    "role": "Environment",
+    "name": "Aliou Gori Diouf",
+    "source": "https://www.presidence.sn/fr/institutions/le-gouvernement",
+    "note": "Ministre de l'Environnement et de la Transition écologique"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2024-11-17",
+    "what": "Legislative election",
+    "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Senegal%29&oldid=1388746646"
+   },
+   "next": {
+    "date": "2029",
+    "what": "Legislative election (five-year term; no date set)",
+    "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Senegal%29&oldid=1388746646"
+   }
+  },
+  "notes": "Official pages read: primature.sn/le-gouvernement and presidence.sn/fr/institutions/le-gouvernement (cabinet, read by curl and WebFetch), presidence.sn (head of state), finances.gouv.sn, interieur.gouv.sn (titles confirm). assemblee-nationale.sn did not load (curl 000; an unrelated router page at another host); so the Assembly seat counts are the Wikipedia figures from the script (sourceType wikipedia), not official counts. PASTEF (130 seats) is shown as opp: Sonko, its leader and the Assembly president since 26 May 2026, said on 1 June 2026 the party would not join the government, though several members did join in personal capacity (Al Jazeera, 2 June 2026, cited via the PASTEF Wikipedia article). Minor parties are opp by the default rule; their ministers' party affiliations were not checked. Positions null for Andu Nawlé, Farlu, Jël Linu Moom, Kiraay ak Natangue, Sénégaal Kese, Sopi Senegal, And Ci Koolutè, And Beesal Sénégal: no position in their Wikipedia infoboxes. The next election year 2029 is from the Assembly article's next-election field; no official calendar date read. Government formed 1 June 2026 after Faye dismissed PM Sonko on 22 May 2026.",
+  "sources": [
+   "https://primature.sn/le-gouvernement",
+   "https://www.presidence.sn/fr/institutions/le-gouvernement",
+   "https://www.presidence.sn/",
+   "https://www.finances.gouv.sn/",
+   "https://www.interieur.gouv.sn/",
+   "https://en.wikipedia.org/wiki/Ahmadou_Al_Aminou_Lo",
+   "https://en.wikipedia.org/wiki/PASTEF",
+   "https://www.aljazeera.com/news/2026/6/2/senegal-president-names-government-boycotted-by-ally-turned-rival",
+   "https://en.wikipedia.org/wiki/Politics_of_Senegal",
+   "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Senegal%29&oldid=1388746646"
+  ]
+ }
+]

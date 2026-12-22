@@ -1,0 +1,941 @@
+{
+ "job": "P002",
+ "countries": [
+  {
+   "country": "India",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=India&oldid=1392686131",
+    "chambers": [
+     {
+      "name": "Rajya Sabha",
+      "article": "Rajya Sabha",
+      "type": "upper",
+      "total": 245,
+      "source": "https://en.wikipedia.org/w/index.php?title=Rajya_Sabha&oldid=1391816511",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Bharatiya Janata Party",
+        "short": "BJP",
+        "seats": 117,
+        "article": "Bharatiya Janata Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (152)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Bharatiya_Janata_Party&oldid=1389030095"
+       },
+       {
+        "name": "All India Anna Dravida Munnetra Kazhagam",
+        "short": "AIADMK",
+        "seats": 4,
+        "article": "All India Anna Dravida Munnetra Kazhagam",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (152)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=All_India_Anna_Dravida_Munnetra_Kazhagam&oldid=1392430633"
+       },
+       {
+        "name": "Janata Dal",
+        "short": "JD(U)",
+        "seats": 4,
+        "article": "Janata Dal (United)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (152)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Janata_Dal_%28United%29&oldid=1392432926"
+       },
+       {
+        "name": "Nationalist Congress Party",
+        "short": "NCP",
+        "seats": 4,
+        "article": "Nationalist Congress Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (152)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Nationalist_Congress_Party&oldid=1392432240"
+       },
+       {
+        "name": "Telugu Desam Party",
+        "short": "TDP",
+        "seats": 4,
+        "article": "Telugu Desam Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (152)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Telugu_Desam_Party&oldid=1388353306"
+       },
+       {
+        "name": "Shiv Sena",
+        "short": "SHS",
+        "seats": 2,
+        "article": "Shiv Sena (2022–present)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (152)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Shiv_Sena_%28Eknath_Shinde%29&oldid=1391501658"
+       },
+       {
+        "name": "Asom Gana Parishad",
+        "short": "AGP",
+        "seats": 1,
+        "article": "Asom Gana Parishad",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (152)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Asom_Gana_Parishad&oldid=1388355085"
+       },
+       {
+        "name": "Janasena Party",
+        "short": "JSP",
+        "seats": 1,
+        "article": "Janasena Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (152)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Janasena_Party&oldid=1388733074"
+       },
+       {
+        "name": "National People's Party",
+        "short": "NPP",
+        "seats": 1,
+        "article": "National People's Party (India)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (152)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=National_People%27s_Party_%28India%29&oldid=1388145963"
+       },
+       {
+        "name": "Pattali Makkal Katchi",
+        "short": "PMK",
+        "seats": 1,
+        "article": "Pattali Makkal Katchi",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (152)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Pattali_Makkal_Katchi&oldid=1388149647"
+       },
+       {
+        "name": "Rashtriya Lok Dal",
+        "short": "RLD",
+        "seats": 1,
+        "article": "Rashtriya Lok Dal",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (152)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Rashtriya_Lok_Dal&oldid=1392429843"
+       },
+       {
+        "name": "Rashtriya Lok Morcha",
+        "short": "RLM",
+        "seats": 1,
+        "article": "Rashtriya Lok Morcha",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (152)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Republican Party of India",
+        "short": "RPI(A)",
+        "seats": 1,
+        "article": "Republican Party of India (Athawale)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (152)",
+        "position": "big-tent",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Republican_Party_of_India_%28Athawale%29&oldid=1388348419"
+       },
+       {
+        "name": "Independent politician",
+        "short": "IND",
+        "seats": 3,
+        "article": "Independent politician",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (152)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "List of nominated members of the Rajya Sabha",
+        "short": "NOM",
+        "seats": 7,
+        "article": "List of nominated members of the Rajya Sabha",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (152)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Indian National Congress",
+        "short": "INC",
+        "seats": 30,
+        "article": "Indian National Congress",
+        "wikiBloc": "opp",
+        "wikiHeading": "Official Opposition (64)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Indian_National_Congress&oldid=1392473073"
+       },
+       {
+        "name": "Mamata All India Trinamool Congress",
+        "short": "MAITC",
+        "seats": 9,
+        "article": "Mamata All India Trinamool Congress",
+        "wikiBloc": "opp",
+        "wikiHeading": "Official Opposition (64)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Samajwadi Party",
+        "short": "SP",
+        "seats": 5,
+        "article": "Samajwadi Party",
+        "wikiBloc": "opp",
+        "wikiHeading": "Official Opposition (64)",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Samajwadi_Party&oldid=1389091813"
+       },
+       {
+        "name": "Communist Party of India",
+        "short": "CPI(M)",
+        "seats": 3,
+        "article": "Communist Party of India (Marxist)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Official Opposition (64)",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Communist_Party_of_India_%28Marxist%29&oldid=1392434900"
+       },
+       {
+        "name": "Jammu & Kashmir National Conference",
+        "short": "JKNC",
+        "seats": 3,
+        "article": "Jammu & Kashmir National Conference",
+        "wikiBloc": "opp",
+        "wikiHeading": "Official Opposition (64)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Jammu_%26_Kashmir_National_Conference&oldid=1388576866"
+       },
+       {
+        "name": "Jharkhand Mukti Morcha",
+        "short": "JMM",
+        "seats": 3,
+        "article": "Jharkhand Mukti Morcha",
+        "wikiBloc": "opp",
+        "wikiHeading": "Official Opposition (64)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Jharkhand_Mukti_Morcha&oldid=1389532591"
+       },
+       {
+        "name": "Rashtriya Janata Dal",
+        "short": "RJD",
+        "seats": 3,
+        "article": "Rashtriya Janata Dal",
+        "wikiBloc": "opp",
+        "wikiHeading": "Official Opposition (64)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Rashtriya_Janata_Dal&oldid=1388730960"
+       },
+       {
+        "name": "Communist Party of India",
+        "short": "CPI",
+        "seats": 2,
+        "article": "Communist Party of India",
+        "wikiBloc": "opp",
+        "wikiHeading": "Official Opposition (64)",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Communist_Party_of_India&oldid=1388349226"
+       },
+       {
+        "name": "Indian Union Muslim League",
+        "short": "IUML",
+        "seats": 2,
+        "article": "Indian Union Muslim League",
+        "wikiBloc": "opp",
+        "wikiHeading": "Official Opposition (64)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Indian_Union_Muslim_League&oldid=1390804097"
+       },
+       {
+        "name": "Kerala Congress",
+        "short": "KC(M)",
+        "seats": 1,
+        "article": "Kerala Congress (M)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Official Opposition (64)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Kerala_Congress_%28M%29&oldid=1388358332"
+       },
+       {
+        "name": "Nationalist Congress Party – Sharadchandra Pawar",
+        "short": "NCP-SP",
+        "seats": 1,
+        "article": "Nationalist Congress Party – Sharadchandra Pawar",
+        "wikiBloc": "opp",
+        "wikiHeading": "Official Opposition (64)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Nationalist_Congress_Party_%E2%80%93_Sharadchandra_Pawar&oldid=1389907790"
+       },
+       {
+        "name": "Shiv Sena",
+        "short": "SS(UBT)",
+        "seats": 1,
+        "article": "Shiv Sena (Uddhav Balasaheb Thackeray)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Official Opposition (64)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Shiv_Sena_%28UBT%29&oldid=1392420402"
+       },
+       {
+        "name": "Independent politician",
+        "short": "IND",
+        "seats": 1,
+        "article": "Independent politician",
+        "wikiBloc": "opp",
+        "wikiHeading": "Official Opposition (64)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Dravida Munnetra Kazhagam",
+        "short": "DMK",
+        "seats": 8,
+        "article": "Dravida Munnetra Kazhagam",
+        "wikiBloc": "opp",
+        "wikiHeading": "Other opposition (28)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Dravida_Munnetra_Kazhagam&oldid=1388351438"
+       },
+       {
+        "name": "Biju Janata Dal",
+        "short": "BJD",
+        "seats": 5,
+        "article": "Biju Janata Dal",
+        "wikiBloc": "opp",
+        "wikiHeading": "Other opposition (28)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Biju_Janata_Dal&oldid=1391971981"
+       },
+       {
+        "name": "YSR Congress Party",
+        "short": "YSRCP",
+        "seats": 4,
+        "article": "YSR Congress Party",
+        "wikiBloc": "opp",
+        "wikiHeading": "Other opposition (28)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=YSR_Congress_Party&oldid=1388353519"
+       },
+       {
+        "name": "Aam Aadmi Party",
+        "short": "AAP",
+        "seats": 3,
+        "article": "Aam Aadmi Party",
+        "wikiBloc": "opp",
+        "wikiHeading": "Other opposition (28)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Aam_Aadmi_Party&oldid=1392510556"
+       },
+       {
+        "name": "Bharat Rashtra Samithi",
+        "short": "BRS",
+        "seats": 3,
+        "article": "Bharat Rashtra Samithi",
+        "wikiBloc": "opp",
+        "wikiHeading": "Other opposition (28)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Bharat_Rashtra_Samithi&oldid=1389569442"
+       },
+       {
+        "name": "United People's Party Liberal",
+        "short": "UPPL",
+        "seats": 2,
+        "article": "United People's Party Liberal",
+        "wikiBloc": "opp",
+        "wikiHeading": "Other opposition (28)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Desiya Murpokku Dravida Kazhagam",
+        "short": "DMDK",
+        "seats": 1,
+        "article": "Desiya Murpokku Dravida Kazhagam",
+        "wikiBloc": "opp",
+        "wikiHeading": "Other opposition (28)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Makkal Needhi Maiam",
+        "short": "MNM",
+        "seats": 1,
+        "article": "Makkal Needhi Maiam",
+        "wikiBloc": "opp",
+        "wikiHeading": "Other opposition (28)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Makkal_Needhi_Maiam&oldid=1387446392"
+       },
+       {
+        "name": "Zoram People's Movement",
+        "short": "ZPM",
+        "seats": 1,
+        "article": "Zoram People's Movement",
+        "wikiBloc": "opp",
+        "wikiHeading": "Other opposition (28)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Zoram_People%27s_Movement&oldid=1388362254"
+       },
+       {
+        "name": "Vacant",
+        "short": "Vacant",
+        "seats": 1,
+        "article": "Casual vacancy",
+        "wikiBloc": "none",
+        "wikiHeading": "Vacant (1)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     },
+     {
+      "name": "Lok Sabha",
+      "article": "Lok Sabha",
+      "type": "lower",
+      "total": 543,
+      "source": "https://en.wikipedia.org/w/index.php?title=Lok_Sabha&oldid=1391456541",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Bharatiya Janata Party",
+        "short": "BJP",
+        "seats": 240,
+        "article": "Bharatiya Janata Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (319)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Bharatiya_Janata_Party&oldid=1389030095"
+       },
+       {
+        "name": "Nationalist Citizens Party of India",
+        "short": "NCPI",
+        "seats": 20,
+        "article": "Nationalist Citizens Party of India",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (319)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Nationalist_Citizens_Party_of_India&oldid=1392419449"
+       },
+       {
+        "name": "Telugu Desam Party",
+        "short": "TDP",
+        "seats": 16,
+        "article": "Telugu Desam Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (319)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Telugu_Desam_Party&oldid=1388353306"
+       },
+       {
+        "name": "Shiv Sena",
+        "short": "SHS",
+        "seats": 13,
+        "article": "Shiv Sena (2022–present)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (319)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Shiv_Sena_%28Eknath_Shinde%29&oldid=1391501658"
+       },
+       {
+        "name": "Janata Dal",
+        "short": "JD(U)",
+        "seats": 12,
+        "article": "Janata Dal (United)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (319)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Janata_Dal_%28United%29&oldid=1392432926"
+       },
+       {
+        "name": "Lok Janshakti Party",
+        "short": "LJP(RV)",
+        "seats": 5,
+        "article": "Lok Janshakti Party (Ram Vilas)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (319)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Lok_Janshakti_Party_%28Ram_Vilas%29&oldid=1388732738"
+       },
+       {
+        "name": "Janata Dal",
+        "short": "JD(S)",
+        "seats": 2,
+        "article": "Janata Dal (Secular)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (319)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Janata_Dal_%28Secular%29&oldid=1392685140"
+       },
+       {
+        "name": "Janasena Party",
+        "short": "JSP",
+        "seats": 2,
+        "article": "Janasena Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (319)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Janasena_Party&oldid=1388733074"
+       },
+       {
+        "name": "Rashtriya Lok Dal",
+        "short": "RLD",
+        "seats": 2,
+        "article": "Rashtriya Lok Dal",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (319)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Rashtriya_Lok_Dal&oldid=1392429843"
+       },
+       {
+        "name": "Apna Dal",
+        "short": "AD(S)",
+        "seats": 1,
+        "article": "Apna Dal (Sonelal)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (319)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Asom Gana Parishad",
+        "short": "AGP",
+        "seats": 1,
+        "article": "Asom Gana Parishad",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (319)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Asom_Gana_Parishad&oldid=1388355085"
+       },
+       {
+        "name": "All Jharkhand Students Union",
+        "short": "AJSU",
+        "seats": 1,
+        "article": "All Jharkhand Students Union",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (319)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Hindustani Awam Morcha",
+        "short": "HAM(S)",
+        "seats": 1,
+        "article": "Hindustani Awam Morcha",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (319)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Nationalist Congress Party",
+        "short": "NCP",
+        "seats": 1,
+        "article": "Nationalist Congress Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (319)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Nationalist_Congress_Party&oldid=1392432240"
+       },
+       {
+        "name": "Shiromani Akali Dal",
+        "short": "SAD",
+        "seats": 1,
+        "article": "Shiromani Akali Dal",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (319)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Shiromani_Akali_Dal&oldid=1389374737"
+       },
+       {
+        "name": "Sikkim Krantikari Morcha",
+        "short": "SKM",
+        "seats": 1,
+        "article": "Sikkim Krantikari Morcha",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (319)",
+        "position": "big-tent",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Sikkim_Krantikari_Morcha&oldid=1392684331"
+       },
+       {
+        "name": "Indian National Congress",
+        "short": "INC",
+        "seats": 98,
+        "article": "Indian National Congress",
+        "wikiBloc": "opp",
+        "wikiHeading": "Official Opposition (183)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Indian_National_Congress&oldid=1392473073"
+       },
+       {
+        "name": "Samajwadi Party",
+        "short": "SP",
+        "seats": 37,
+        "article": "Samajwadi Party",
+        "wikiBloc": "opp",
+        "wikiHeading": "Official Opposition (183)",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Samajwadi_Party&oldid=1389091813"
+       },
+       {
+        "name": "Mamata All India Trinamool Congress",
+        "short": "MAITC",
+        "seats": 8,
+        "article": "Mamata All India Trinamool Congress",
+        "wikiBloc": "opp",
+        "wikiHeading": "Official Opposition (183)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Nationalist Congress Party – Sharadchandra Pawar",
+        "short": "NCP-SP",
+        "seats": 8,
+        "article": "Nationalist Congress Party – Sharadchandra Pawar",
+        "wikiBloc": "opp",
+        "wikiHeading": "Official Opposition (183)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Nationalist_Congress_Party_%E2%80%93_Sharadchandra_Pawar&oldid=1389907790"
+       },
+       {
+        "name": "Communist Party of India",
+        "short": "CPI(M)",
+        "seats": 4,
+        "article": "Communist Party of India (Marxist)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Official Opposition (183)",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Communist_Party_of_India_%28Marxist%29&oldid=1392434900"
+       },
+       {
+        "name": "Rashtriya Janata Dal",
+        "short": "RJD",
+        "seats": 4,
+        "article": "Rashtriya Janata Dal",
+        "wikiBloc": "opp",
+        "wikiHeading": "Official Opposition (183)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Rashtriya_Janata_Dal&oldid=1388730960"
+       },
+       {
+        "name": "Indian Union Muslim League",
+        "short": "IUML",
+        "seats": 3,
+        "article": "Indian Union Muslim League",
+        "wikiBloc": "opp",
+        "wikiHeading": "Official Opposition (183)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Indian_Union_Muslim_League&oldid=1390804097"
+       },
+       {
+        "name": "Jharkhand Mukti Morcha",
+        "short": "JMM",
+        "seats": 3,
+        "article": "Jharkhand Mukti Morcha",
+        "wikiBloc": "opp",
+        "wikiHeading": "Official Opposition (183)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Jharkhand_Mukti_Morcha&oldid=1389532591"
+       },
+       {
+        "name": "Shiv Sena",
+        "short": "SS(UBT)",
+        "seats": 3,
+        "article": "Shiv Sena (UBT)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Official Opposition (183)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Shiv_Sena_%28UBT%29&oldid=1392420402"
+       },
+       {
+        "name": "Communist Party of India",
+        "short": "CPI",
+        "seats": 2,
+        "article": "Communist Party of India",
+        "wikiBloc": "opp",
+        "wikiHeading": "Official Opposition (183)",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Communist_Party_of_India&oldid=1388349226"
+       },
+       {
+        "name": "Communist Party of India (Marxist–Leninist) Liberation",
+        "short": "CPI(ML)L",
+        "seats": 2,
+        "article": "Communist Party of India (Marxist–Leninist) Liberation",
+        "wikiBloc": "opp",
+        "wikiHeading": "Official Opposition (183)",
+        "position": "far-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Communist_Party_of_India_%28Marxist%E2%80%93Leninist%29_Liberation&oldid=1391469968"
+       },
+       {
+        "name": "Viduthalai Chiruthaigal Katchi",
+        "short": "VCK",
+        "seats": 2,
+        "article": "Viduthalai Chiruthaigal Katchi",
+        "wikiBloc": "opp",
+        "wikiHeading": "Official Opposition (183)",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Viduthalai_Chiruthaigal_Katchi&oldid=1388361997"
+       },
+       {
+        "name": "Bharat Adivasi Party",
+        "short": "BAP",
+        "seats": 1,
+        "article": "Bharat Adivasi Party",
+        "wikiBloc": "opp",
+        "wikiHeading": "Official Opposition (183)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Jammu & Kashmir National Conference",
+        "short": "JKNC",
+        "seats": 1,
+        "article": "Jammu & Kashmir National Conference",
+        "wikiBloc": "opp",
+        "wikiHeading": "Official Opposition (183)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Jammu_%26_Kashmir_National_Conference&oldid=1388576866"
+       },
+       {
+        "name": "Kerala Congress",
+        "short": "KEC",
+        "seats": 1,
+        "article": "Kerala Congress",
+        "wikiBloc": "opp",
+        "wikiHeading": "Official Opposition (183)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Kerala_Congress&oldid=1388358167"
+       },
+       {
+        "name": "Marumalarchi Dravida Munnetra Kazhagam",
+        "short": "MDMK",
+        "seats": 1,
+        "article": "Marumalarchi Dravida Munnetra Kazhagam",
+        "wikiBloc": "opp",
+        "wikiHeading": "Official Opposition (183)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Marumalarchi_Dravida_Munnetra_Kazhagam&oldid=1387721311"
+       },
+       {
+        "name": "Revolutionary Socialist Party",
+        "short": "RSP",
+        "seats": 1,
+        "article": "Revolutionary Socialist Party (India)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Official Opposition (183)",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Revolutionary_Socialist_Party_%28India%29&oldid=1391483568"
+       },
+       {
+        "name": "Rashtriya Loktantrik Party",
+        "short": "RLP",
+        "seats": 1,
+        "article": "Rashtriya Loktantrik Party",
+        "wikiBloc": "opp",
+        "wikiHeading": "Official Opposition (183)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Independent politician",
+        "short": "IND",
+        "seats": 3,
+        "article": "Independent politician",
+        "wikiBloc": "opp",
+        "wikiHeading": "Official Opposition (183)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Dravida Munnetra Kazhagam",
+        "short": "DMK",
+        "seats": 22,
+        "article": "Dravida Munnetra Kazhagam",
+        "wikiBloc": "opp",
+        "wikiHeading": "Other Opposition (37)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Dravida_Munnetra_Kazhagam&oldid=1388351438"
+       },
+       {
+        "name": "YSR Congress Party",
+        "short": "YSRCP",
+        "seats": 4,
+        "article": "YSR Congress Party",
+        "wikiBloc": "opp",
+        "wikiHeading": "Other Opposition (37)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=YSR_Congress_Party&oldid=1388353519"
+       },
+       {
+        "name": "Aam Aadmi Party",
+        "short": "AAP",
+        "seats": 2,
+        "article": "Aam Aadmi Party",
+        "wikiBloc": "opp",
+        "wikiHeading": "Other Opposition (37)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Aam_Aadmi_Party&oldid=1392510556"
+       },
+       {
+        "name": "Akali Dal",
+        "short": "AD(WPD)",
+        "seats": 1,
+        "article": "Akali Dal (Waris Punjab De)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Other Opposition (37)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Akali_Dal_%28Waris_Punjab_De%29&oldid=1391369756"
+       },
+       {
+        "name": "All India Majlis-e-Ittehadul Muslimeen",
+        "short": "AIMIM",
+        "seats": 1,
+        "article": "All India Majlis-e-Ittehadul Muslimeen",
+        "wikiBloc": "opp",
+        "wikiHeading": "Other Opposition (37)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=All_India_Majlis-e-Ittehadul_Muslimeen&oldid=1388924547"
+       },
+       {
+        "name": "Aazad Samaj Party",
+        "short": "ASP(KR)",
+        "seats": 1,
+        "article": "Aazad Samaj Party (Kanshi Ram)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Other Opposition (37)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Aazad_Samaj_Party_%28Kanshi_Ram%29&oldid=1389724252"
+       },
+       {
+        "name": "Jammu and Kashmir Awami Ittehad Party",
+        "short": "JKAIP",
+        "seats": 1,
+        "article": "Jammu and Kashmir Awami Ittehad Party",
+        "wikiBloc": "opp",
+        "wikiHeading": "Other Opposition (37)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "United People's Party Liberal",
+        "short": "UPPL",
+        "seats": 1,
+        "article": "United People's Party Liberal",
+        "wikiBloc": "opp",
+        "wikiHeading": "Other Opposition (37)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Zoram People's Movement",
+        "short": "ZPM",
+        "seats": 1,
+        "article": "Zoram People's Movement",
+        "wikiBloc": "opp",
+        "wikiHeading": "Other Opposition (37)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Zoram_People%27s_Movement&oldid=1388362254"
+       },
+       {
+        "name": "Vacant",
+        "short": "Vacant",
+        "seats": 4,
+        "article": "Casual vacancy",
+        "wikiBloc": "none",
+        "wikiHeading": "Vacant (4)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": [
+       "groups add to 540, infobox seats 543"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "country": "Puerto Rico",
+   "territory": true,
+   "sovereign": "United States",
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Puerto_Rico&oldid=1392653662",
+    "chambers": [
+     {
+      "name": "Senate of Puerto Rico",
+      "article": "Senate of Puerto Rico",
+      "type": "upper",
+      "total": 28,
+      "source": "https://en.wikipedia.org/w/index.php?title=Senate_of_Puerto_Rico&oldid=1391804843",
+      "sourceType": "wikipedia",
+      "parties": [],
+      "flags": [
+       "groups add to 0, infobox seats 28"
+      ]
+     },
+     {
+      "name": "House of Representatives of Puerto Rico",
+      "article": "House of Representatives of Puerto Rico",
+      "type": "lower",
+      "total": 53,
+      "source": "https://en.wikipedia.org/w/index.php?title=House_of_Representatives_of_Puerto_Rico&oldid=1391723036",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Partido Nuevo Progresista",
+        "short": "PNP",
+        "seats": 36,
+        "article": "Partido Nuevo Progresista",
+        "wikiBloc": "gov",
+        "wikiHeading": "Majority (36)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=New_Progressive_Party_%28Puerto_Rico%29&oldid=1392379885"
+       },
+       {
+        "name": "Popular Democratic Party",
+        "short": "PPD",
+        "seats": 13,
+        "article": "Popular Democratic Party (Puerto Rico)",
+        "wikiBloc": "none",
+        "wikiHeading": "Minority (17)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Popular_Democratic_Party_%28Puerto_Rico%29&oldid=1392379747"
+       },
+       {
+        "name": "Partido Independentista Puertorriqueño",
+        "short": "PIP",
+        "seats": 3,
+        "article": "Partido Independentista Puertorriqueño",
+        "wikiBloc": "none",
+        "wikiHeading": "Minority (17)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Puerto_Rican_Independence_Party&oldid=1388969593"
+       },
+       {
+        "name": "Proyecto Dignidad",
+        "short": "PD",
+        "seats": 1,
+        "article": "Proyecto Dignidad",
+        "wikiBloc": "none",
+        "wikiHeading": "Minority (17)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Proyecto_Dignidad&oldid=1389029786"
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  }
+ ]
+}

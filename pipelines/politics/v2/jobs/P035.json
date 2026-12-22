@@ -1,0 +1,261 @@
+{
+ "job": "P035",
+ "countries": [
+  {
+   "country": "Burundi",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Burundi&oldid=1392681805",
+    "chambers": [
+     {
+      "name": "Senate",
+      "article": "Senate (Burundi)",
+      "type": "upper",
+      "total": 13,
+      "source": "https://en.wikipedia.org/w/index.php?title=Senate_%28Burundi%29&oldid=1391504270",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "National Council for the Defense of Democracy-Forces for the Defense of Democracy",
+        "short": "CNDD–FDD",
+        "seats": 10,
+        "article": "National Council for the Defense of Democracy-Forces for the Defense of Democracy",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": "far-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Council_for_the_Defense_of_Democracy_%E2%80%93_Forces_for_the_Defense_of_Democracy&oldid=1388977452"
+       },
+       {
+        "name": "Great Lakes Twa",
+        "short": "Twa",
+        "seats": 3,
+        "article": "Great Lakes Twa",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     },
+     {
+      "name": "National Assembly",
+      "article": "National Assembly (Burundi)",
+      "type": "lower",
+      "total": 100,
+      "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Burundi%29&oldid=1391504100",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "National Council for the Defense of Democracy – Forces for the Defense of Democracy",
+        "short": "CNDD–FDD",
+        "seats": 108,
+        "article": "National Council for the Defense of Democracy – Forces for the Defense of Democracy",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": "far-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Council_for_the_Defense_of_Democracy_%E2%80%93_Forces_for_the_Defense_of_Democracy&oldid=1388977452"
+       },
+       {
+        "name": "Great Lakes Twa",
+        "short": "Twa",
+        "seats": 3,
+        "article": "Great Lakes Twa",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": [
+       "groups add to 111, infobox seats 100"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "country": "Nigeria",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Nigeria&oldid=1392398305",
+    "chambers": [
+     {
+      "name": "Senate of Nigeria",
+      "article": "Senate of Nigeria",
+      "type": "upper",
+      "total": 109,
+      "source": "https://en.wikipedia.org/w/index.php?title=Senate_of_Nigeria&oldid=1392422211",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "All Progressives Congress",
+        "short": "All Progressives Congress",
+        "seats": 88,
+        "article": "All Progressives Congress (Nigeria)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Majority (88)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=All_Progressives_Congress&oldid=1389910565"
+       },
+       {
+        "name": "African Democratic Congress",
+        "short": "African Democratic Congress",
+        "seats": 8,
+        "article": "African Democratic Congress",
+        "wikiBloc": "none",
+        "wikiHeading": "Minority (8)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "People's Democratic Party",
+        "short": "People's Democratic Party",
+        "seats": 4,
+        "article": "People's Democratic Party (Nigeria)",
+        "wikiBloc": "none",
+        "wikiHeading": "Others (10)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Peoples_Democratic_Party_%28Nigeria%29&oldid=1388970051"
+       },
+       {
+        "name": "Nigeria Democratic Congress",
+        "short": "Nigeria Democratic Congress",
+        "seats": 3,
+        "article": "Nigeria Democratic Congress",
+        "wikiBloc": "none",
+        "wikiHeading": "Others (10)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Nigeria_Democratic_Congress&oldid=1389041127"
+       },
+       {
+        "name": "All Progressives Grand Alliance",
+        "short": "All Progressives Grand Alliance",
+        "seats": 1,
+        "article": "All Progressives Grand Alliance",
+        "wikiBloc": "none",
+        "wikiHeading": "Others (10)",
+        "position": "big-tent",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=All_Progressives_Grand_Alliance&oldid=1388979856"
+       },
+       {
+        "name": "Accord",
+        "short": "Accord",
+        "seats": 1,
+        "article": "Accord (Nigeria)",
+        "wikiBloc": "none",
+        "wikiHeading": "Others (10)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Accord_%28Nigeria%29&oldid=1392422479"
+       },
+       {
+        "name": "Vacant",
+        "short": "Vacant",
+        "seats": 3,
+        "article": "Casual vacancy",
+        "wikiBloc": "none",
+        "wikiHeading": "Vacant (3)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": [
+       "groups add to 108, infobox seats 109"
+      ]
+     },
+     {
+      "name": "House of Representatives",
+      "article": "House of Representatives (Nigeria)",
+      "type": "lower",
+      "total": 360,
+      "source": "https://en.wikipedia.org/w/index.php?title=House_of_Representatives_%28Nigeria%29&oldid=1392428736",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "All Progressives Congress",
+        "short": "APC",
+        "seats": 242,
+        "article": "All Progressives Congress",
+        "wikiBloc": "gov",
+        "wikiHeading": "Majority (242)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=All_Progressives_Congress&oldid=1389910565"
+       },
+       {
+        "name": "Peoples Democratic Party",
+        "short": "PDP",
+        "seats": 72,
+        "article": "Peoples Democratic Party (Nigeria)",
+        "wikiBloc": "none",
+        "wikiHeading": "Minority (72)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Peoples_Democratic_Party_%28Nigeria%29&oldid=1388970051"
+       },
+       {
+        "name": "Labour Party",
+        "short": "LP",
+        "seats": 22,
+        "article": "Labour Party (Nigeria)",
+        "wikiBloc": "none",
+        "wikiHeading": "Others (46)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Labour_Party_%28Nigeria%29&oldid=1392419362"
+       },
+       {
+        "name": "New Nigeria People's Party",
+        "short": "NNPP",
+        "seats": 15,
+        "article": "New Nigeria People's Party",
+        "wikiBloc": "none",
+        "wikiHeading": "Others (46)",
+        "position": "big-tent",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=New_Nigeria_People%27s_Party&oldid=1389030291"
+       },
+       {
+        "name": "All Progressives Grand Alliance",
+        "short": "APGA",
+        "seats": 5,
+        "article": "All Progressives Grand Alliance",
+        "wikiBloc": "none",
+        "wikiHeading": "Others (46)",
+        "position": "big-tent",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=All_Progressives_Grand_Alliance&oldid=1388979856"
+       },
+       {
+        "name": "Social Democratic Party",
+        "short": "SDP",
+        "seats": 2,
+        "article": "Social Democratic Party (Nigeria)",
+        "wikiBloc": "none",
+        "wikiHeading": "Others (46)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Social_Democratic_Party_%28Nigeria%29&oldid=1390474516"
+       },
+       {
+        "name": "African Democratic Congress",
+        "short": "ADC",
+        "seats": 1,
+        "article": "African Democratic Congress",
+        "wikiBloc": "none",
+        "wikiHeading": "Others (46)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Young Progressives Party",
+        "short": "YPP",
+        "seats": 1,
+        "article": "Young Progressives Party",
+        "wikiBloc": "none",
+        "wikiHeading": "Others (46)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Young_Progressives_Party&oldid=1389492652"
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  }
+ ]
+}

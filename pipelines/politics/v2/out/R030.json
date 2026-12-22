@@ -1,0 +1,849 @@
+[
+ {
+  "country": "Morocco",
+  "system": {
+   "value": "Unitary parliamentary constitutional monarchy (bicameral Parliament)",
+   "source": "https://en.wikipedia.org/wiki/Government_of_Morocco"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "King",
+    "name": "Mohammed VI",
+    "source": "https://en.wikipedia.org/wiki/El_Mansouri_government"
+   },
+   "headOfGovernment": {
+    "title": "Head of Government (Prime Minister)",
+    "name": "Fatima Ezzahra El Mansouri",
+    "source": "https://en.wikipedia.org/wiki/El_Mansouri_government"
+   }
+  },
+  "ruling": {
+   "value": "Coalition of PAM, Istiqlal, USFP and PPS (207 of 395 seats)",
+   "source": "https://en.wikipedia.org/wiki/El_Mansouri_government"
+  },
+  "chambers": [
+   {
+    "name": "House of Representatives",
+    "type": "lower",
+    "total": 395,
+    "source": "https://www.maroc.ma/en/news/2026-elections-final-results-perfectly-match-previously-announced-preliminary-results-interior",
+    "sourceType": "official",
+    "asOf": "2026-09-25",
+    "parties": [
+     {
+      "name": "Authenticity and Modernity Party",
+      "short": "PAM",
+      "seats": 97,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/El_Mansouri_government",
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Authenticity_and_Modernity_Party&oldid=1392461500"
+     },
+     {
+      "name": "National Rally of Independents",
+      "short": "RNI",
+      "seats": 66,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/El_Mansouri_government",
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Rally_of_Independents&oldid=1389102237"
+     },
+     {
+      "name": "Istiqlal Party",
+      "short": "PI",
+      "seats": 65,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/El_Mansouri_government",
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Istiqlal_Party&oldid=1391073670"
+     },
+     {
+      "name": "Justice and Development Party",
+      "short": "PJD",
+      "seats": 54,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/El_Mansouri_government",
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Justice_and_Development_Party_%28Morocco%29&oldid=1388974533"
+     },
+     {
+      "name": "Popular Movement",
+      "short": "MP",
+      "seats": 29,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/El_Mansouri_government",
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Popular_Movement_%28Morocco%29&oldid=1389102048"
+     },
+     {
+      "name": "Socialist Union of Popular Forces",
+      "short": "USFP",
+      "seats": 26,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/El_Mansouri_government",
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Socialist_Union_of_Popular_Forces&oldid=1388968537"
+     },
+     {
+      "name": "Party of Progress and Socialism",
+      "short": "PPS",
+      "seats": 19,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/El_Mansouri_government",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Constitutional Union",
+      "short": "UC",
+      "seats": 17,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/2026_Moroccan_general_election",
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Constitutional_Union_%28Morocco%29&oldid=1388974985"
+     },
+     {
+      "name": "Left Alliance",
+      "short": "AG",
+      "seats": 8,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/El_Mansouri_government",
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Left_Alliance_%28Morocco%29&oldid=1389041202"
+     },
+     {
+      "name": "Democratic and Social Movement",
+      "short": "MDS",
+      "seats": 8,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/2026_Moroccan_general_election",
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_and_Social_Movement_%28Morocco%29&oldid=1388985618"
+     },
+     {
+      "name": "Front of Democratic Forces",
+      "short": "FFD",
+      "seats": 2,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/2026_Moroccan_general_election",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Party of Renewal and Equity",
+      "short": "PE",
+      "seats": 2,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/2026_Moroccan_general_election",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "New Democrats Party",
+      "short": "PND",
+      "seats": 1,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/2026_Moroccan_general_election",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Unity and Democracy Party",
+      "short": "PUD",
+      "seats": 1,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/2026_Moroccan_general_election",
+      "position": null,
+      "positionSource": null
+     }
+    ]
+   },
+   {
+    "name": "House of Councillors",
+    "type": "upper",
+    "total": 120,
+    "source": "https://en.wikipedia.org/wiki/House_of_Councillors_(Morocco)",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Authenticity and Modernity Party",
+      "short": "PAM",
+      "seats": 19,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/El_Mansouri_government",
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Authenticity_and_Modernity_Party&oldid=1392461500"
+     },
+     {
+      "name": "Istiqlal Party",
+      "short": "PI",
+      "seats": 17,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/El_Mansouri_government",
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Istiqlal_Party&oldid=1391073670"
+     },
+     {
+      "name": "Socialist Union of Popular Forces",
+      "short": "USFP",
+      "seats": 6,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/El_Mansouri_government",
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Socialist_Union_of_Popular_Forces&oldid=1388968537"
+     },
+     {
+      "name": "General Union of Moroccan Workers",
+      "short": "UGTM",
+      "seats": 7,
+      "side": null,
+      "sideSource": null,
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Constitutional Union",
+      "short": "UC",
+      "seats": 2,
+      "side": null,
+      "sideSource": null,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Constitutional_Union_%28Morocco%29&oldid=1388974985"
+     },
+     {
+      "name": "Democratic and Social Movement",
+      "short": "MDS",
+      "seats": 1,
+      "side": null,
+      "sideSource": null,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_and_Social_Movement_%28Morocco%29&oldid=1388985618"
+     },
+     {
+      "name": "Democratic Federation of Labour",
+      "short": "FDT",
+      "seats": 1,
+      "side": null,
+      "sideSource": null,
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "National Rally of Independents",
+      "short": "RNI",
+      "seats": 27,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/El_Mansouri_government",
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Rally_of_Independents&oldid=1389102237"
+     },
+     {
+      "name": "Popular Movement",
+      "short": "MP",
+      "seats": 11,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/El_Mansouri_government",
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Popular_Movement_%28Morocco%29&oldid=1389102048"
+     },
+     {
+      "name": "CGEM",
+      "short": "CGEM",
+      "seats": 8,
+      "side": null,
+      "sideSource": null,
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Moroccan Workers' Union",
+      "short": "UMT",
+      "seats": 7,
+      "side": null,
+      "sideSource": null,
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Justice and Development Party",
+      "short": "PJD",
+      "seats": 3,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/El_Mansouri_government",
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Justice_and_Development_Party_%28Morocco%29&oldid=1388974533"
+     },
+     {
+      "name": "Democratic Confederation of Labour",
+      "short": "CDT",
+      "seats": 3,
+      "side": null,
+      "sideSource": null,
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "National Labour Union of Morocco",
+      "short": "UNTM",
+      "seats": 2,
+      "side": null,
+      "sideSource": null,
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Reform and Development Party",
+      "short": "PRD",
+      "seats": 1,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Councillors_(Morocco)",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Hope Party",
+      "short": "Al Amal",
+      "seats": 1,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Councillors_(Morocco)",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 1,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Councillors_(Morocco)",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Vacant",
+      "short": "Vacant",
+      "seats": 3,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Councillors_(Morocco)",
+      "position": null,
+      "positionSource": null
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Nasser Bourita",
+    "source": "https://en.wikipedia.org/wiki/El_Mansouri_government",
+    "note": "Minister of Foreign Affairs, African Cooperation and Moroccan Expatriates"
+   },
+   {
+    "role": "Defence",
+    "name": "Abdellatif Loudiyi",
+    "source": "https://en.wikipedia.org/wiki/El_Mansouri_government",
+    "note": "Minister Delegate to the Head of Government in charge of the National Defense Administration"
+   },
+   {
+    "role": "Finance",
+    "name": "Fouzi Lekjaa",
+    "source": "https://en.wikipedia.org/wiki/El_Mansouri_government",
+    "note": "Minister of Economy and Finance and Public Performance"
+   },
+   {
+    "role": "Interior",
+    "name": "Abdelouafi Laftit",
+    "source": "https://en.wikipedia.org/wiki/El_Mansouri_government",
+    "note": "Minister of Interior"
+   },
+   {
+    "role": "Labour",
+    "name": "Abderrahim Chahid",
+    "source": "https://en.wikipedia.org/wiki/El_Mansouri_government",
+    "note": "Minister of Employment and Social Dialogue"
+   },
+   {
+    "role": "Health",
+    "name": "Youns Bjijoy",
+    "source": "https://en.wikipedia.org/wiki/El_Mansouri_government",
+    "note": "Minister of Health & Social Protection"
+   },
+   {
+    "role": "Environment",
+    "name": "Charafat Afailal",
+    "source": "https://en.wikipedia.org/wiki/El_Mansouri_government",
+    "note": "Minister of Energy, Mines and Sustainable Development (no separate environment ministry; closest portfolio)"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2026-09-23",
+    "what": "Legislative election",
+    "source": "https://www.maroc.ma/en/news/2026-elections-final-results-perfectly-match-previously-announced-preliminary-results-interior"
+   },
+   "next": {
+    "date": "2031",
+    "what": "Legislative election (5-year term; no date set)",
+    "source": "https://en.wikipedia.org/wiki/2026_Moroccan_general_election"
+   }
+  },
+  "notes": "LOWER HOUSE, certified: the Interior Ministry statement on maroc.ma (25 Sep 2026) says the final results proclaimed by the commissions match the provisional results, and that the official reports were filed with the Constitutional Court; seats per party are those in that statement (PAM 97, RNI 66, PI 65, PJD 54, MP 29, USFP 26, PPS 19, UC 17, AG 8, MDS 8, FFD 2, PE 2, PND 1, PUD 1; total 395). Official pages: maroc.ma (statement read; the page does not use the word 'official'), sgg.gov.ma (no ministers read), chambredesrepresentants.ma (HTTP 403 to curl and WebFetch), elections.ma (Cloudflare block). Government (El Mansouri, appointed 16 Oct 2026) rests on Wikipedia 'El_Mansouri_government'; lower-house sides gov = PAM, PI, USFP, PPS per that article; every other party opp (no support agreement read). UPPER HOUSE: script composition kept (renewed 2021, no 2026 change). Sides for UGTM, UC, MDS, FDT, CGEM, UMT, CDT, UNTM were set to null: no source states them, so no default opp was applied (the earlier default was a rule breach). Upper-house positions null for UGTM, FDT, CGEM, UMT, CDT, UNTM: the Wikipedia infobox has no political-position field for these parties. Vacant 3 and Independent kept as 'none'. Environment role maps to the Energy, Mines and Sustainable Development ministry. Madiha Khayr (Minister Delegate, National Education) was dismissed 18 Oct 2026 and is not listed. Next election: 2031 from the five-year term; no date set.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Moroccan_general_election",
+   "https://en.wikipedia.org/wiki/El_Mansouri_government",
+   "https://en.wikipedia.org/wiki/Government_of_Morocco",
+   "https://en.wikipedia.org/wiki/House_of_Councillors_(Morocco)",
+   "https://www.chambredesrepresentants.ma",
+   "https://www.maroc.ma",
+   "https://www.maroc.ma/en/news/2026-elections-final-results-perfectly-match-previously-announced-preliminary-results-interior",
+   "https://www.sgg.gov.ma"
+  ]
+ },
+ {
+  "country": "Myanmar",
+  "system": {
+   "value": "Unitary republic under the 2008 constitution (military-dominated since 2021)",
+   "source": "https://en.wikipedia.org/wiki/Government_of_Myanmar"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Min Aung Hlaing",
+    "source": "https://en.wikipedia.org/wiki/President_of_Myanmar"
+   },
+   "headOfGovernment": {
+    "title": "President (head of government)",
+    "name": "Min Aung Hlaing",
+    "source": "https://en.wikipedia.org/wiki/President_of_Myanmar"
+   }
+  },
+  "ruling": {
+   "value": "USDP-led government with Tatmadaw appointees (military-backed)",
+   "source": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+  },
+  "chambers": [
+   {
+    "name": "Amyotha Hluttaw",
+    "type": "upper",
+    "total": 224,
+    "source": "https://en.wikipedia.org/w/index.php?title=Amyotha_Hluttaw&oldid=1392515200",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Union Solidarity and Development Party",
+      "short": "USDP",
+      "seats": 108,
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Union_Solidarity_and_Development_Party&oldid=1392518455",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "Tatmadaw",
+      "short": "Tatmadaw",
+      "seats": 56,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "National Unity Party",
+      "short": "NUP",
+      "seats": 16,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "People's Party",
+      "short": "PP",
+      "seats": 5,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "Mon Unity Party",
+      "short": "MUP",
+      "seats": 5,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "KNDP",
+      "short": "KNDP",
+      "seats": 3,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "Arakan Front Party",
+      "short": "AFP",
+      "seats": 3,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Arakan_Front_Party&oldid=1389030552",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "ZNP",
+      "short": "ZNP",
+      "seats": 3,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "Pa-O National Organisation",
+      "short": "PNO",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "People's Pioneer Party",
+      "short": "PPP",
+      "seats": 1,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_Pioneer_Party&oldid=1389032066",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "Shan and Nationalities Democratic Party",
+      "short": "SNDP",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "DNDP",
+      "short": "DNDP",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "NIDP",
+      "short": "NIDP",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "Phalon-Sawaw Democratic Party",
+      "short": "PSDP",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "Tai-Leng Nationalities Development Party",
+      "short": "TLNDP",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "KSPP (Kachin)",
+      "short": "KSPP",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "RNP",
+      "short": "RNP",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "PNUP",
+      "short": "PNUP",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "KSPP (Kayin)",
+      "short": "KSPP",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "NNP",
+      "short": "NNP",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "WNP",
+      "short": "WNP",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "Vacant",
+      "short": "Vacant",
+      "seats": 11,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     }
+    ],
+    "asOf": "2026-12-21"
+   },
+   {
+    "name": "Pyithu Hluttaw",
+    "type": "lower",
+    "total": 440,
+    "source": "https://en.wikipedia.org/w/index.php?title=Pyithu_Hluttaw&oldid=1392664482",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Union Solidarity and Development Party",
+      "short": "USDP",
+      "seats": 231,
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Union_Solidarity_and_Development_Party&oldid=1392518455",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "Tatmadaw",
+      "short": "Tatmadaw",
+      "seats": 110,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "Shan and Nationalities Democratic Party",
+      "short": "SNDP",
+      "seats": 7,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "Pa-O National Organisation",
+      "short": "PNO",
+      "seats": 5,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "Mon Unity Party",
+      "short": "MUP",
+      "seats": 5,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "National Unity Party",
+      "short": "NUP",
+      "seats": 4,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "NNP",
+      "short": "NNP",
+      "seats": 4,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "DNDP",
+      "short": "DNDP",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "KNDP",
+      "short": "KNDP",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "INLP",
+      "short": "INLP",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "KSPP",
+      "short": "KSPP",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "SSP",
+      "short": "SSP",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "RNP",
+      "short": "RNP",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "Vacant",
+      "short": "Vacant",
+      "seats": 67,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Tin Maung Swe",
+    "source": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet",
+    "note": "Minister of Foreign Affairs"
+   },
+   {
+    "role": "Defence",
+    "name": "Yar Pyae",
+    "source": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/10/15/myanmar-announces-changes-to-ministerial-appointments-and-duties-in-three-ministries",
+    "note": "Lieutenant General; Union Minister for Defence from 14 Oct 2026 (Order 82/2026); Tun Aung moved to Digital Development"
+   },
+   {
+    "role": "Finance",
+    "name": "Kan Zaw",
+    "source": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet",
+    "note": "Minister of Finance and Revenue (National Planning is a separate ministry: Aung Kyaw Hoe)"
+   },
+   {
+    "role": "Interior",
+    "name": "Ko Ko Oo",
+    "source": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet",
+    "note": "Minister of Home Affairs (General)"
+   },
+   {
+    "role": "Labour",
+    "name": "Maung Myint",
+    "source": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet",
+    "note": "Minister of Labour"
+   },
+   {
+    "role": "Health",
+    "name": "Soe Win",
+    "source": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet",
+    "note": "Minister of Health (Dr)"
+   },
+   {
+    "role": "Environment",
+    "name": "San Oo",
+    "source": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet",
+    "note": "Minister of Natural Resources and Environmental Conservation"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2026-01-25",
+    "what": "General election (third and final phase; phases 28 Dec 2025, 11 Jan 2026)",
+    "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Myanmar_general_election"
+   },
+   "next": {
+    "date": "2031",
+    "what": "General election (five-year term from the 2026 session; no date set)",
+    "source": "https://en.wikipedia.org/wiki/Pyithu_Hluttaw"
+   }
+  },
+  "notes": "Official sites tried: pyidaungsu.hluttaw.mm (curl gives the shell page only; WebFetch got no composition), gov.mm (curl: no connection). Everything Myanmar is from Wikipedia, marked as such. Head of state: Min Aung Hlaing, President since 10 April 2026 (President of Myanmar article; the Government of Myanmar article is older and still lists Nyo Saw as Prime Minister since July 2025; Nyo Saw is now First Vice-President, so no Prime Minister is listed). Cabinet: Second Min Aung Hlaing cabinet (formed 10 Apr 2026, reshuffled 14 Oct 2026 per The Star). The Star is a news source for the Defence change. Chambers: script composition kept (no official composition readable). Amyotha: infobox party seats (216) plus 11 vacant = 227, against the infobox total of 224; the mismatch is in the source, so the total is kept at 224 (checker flags it). KSPP appears twice in the infobox (Kachin and Kayin); the rows are named apart. Positions are null where the infobox has none. Sides: USDP and Tatmadaw (cabinet posts held by former generals) are gov; other parties are opp only by the rule (no cabinet post, no sourced coalition); the parliament has no effective opposition per the 2026 reports, so those sides are weak. Elections: last is the final polling phase (25 Jan 2026); next is 2031 from the five-year term, not a set date. AMYOTHA FIX: the infobox gives Naga National Party 4 seats, but the Amyotha table in the 2025–26 election article (source: Union Election Commission results) gives NNP 1 seat in Amyotha; the other 3 NNP seats are state/region Pyithu-level seats. With NNP at 1 the listed parties (including the 56 military appointees) add to 213, plus 11 Vacant (cancelled) = 224 = the total. Amyotha is sourced to the Wikipedia results table (citing UEC) and UEC release reporting (elevenmyanmar); the UEC site returns Cloudflare 403 and the Amyotha members page is JavaScript-only, so no official composition was read. The Vacant 11 row is the constituencies cancelled in the 2025–26 election (kept as 'Vacant'). Pyithu Hluttaw kept as in the script (official composition not readable).",
+  "sources": [
+   "https://elevenmyanmar.com/node/309669",
+   "https://en.wikipedia.org/w/index.php?title=2025%E2%80%9326_Myanmar_general_election&action=raw",
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_Myanmar_general_election",
+   "https://en.wikipedia.org/wiki/Amyotha_Hluttaw",
+   "https://en.wikipedia.org/wiki/Government_of_Myanmar",
+   "https://en.wikipedia.org/wiki/President_of_Myanmar",
+   "https://en.wikipedia.org/wiki/Pyithu_Hluttaw",
+   "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet",
+   "https://www.amyothahluttaw.hluttaw.mm/en",
+   "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/10/15/myanmar-announces-changes-to-ministerial-appointments-and-duties-in-three-ministries"
+  ]
+ }
+]

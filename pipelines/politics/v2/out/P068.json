@@ -1,0 +1,544 @@
+[
+ {
+  "country": "Ethiopia",
+  "territory": false,
+  "system": {
+   "value": "Federal parliamentary republic",
+   "source": "https://en.wikipedia.org/wiki/Ethiopia"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Taye Atske Selassie",
+    "source": "https://en.wikipedia.org/wiki/Taye_Atske_Selassie"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Abiy Ahmed",
+    "source": "https://www.riotimesonline.com/list-of-ministers-in-ethiopia-2026/"
+   }
+  },
+  "ruling": {
+   "value": "Prosperity Party government (EZEMA holds Education, see notes)",
+   "source": "https://allafrica.com/stories/202610090098.html"
+  },
+  "chambers": [
+   {
+    "name": "House of Federation",
+    "type": "upper",
+    "total": 112,
+    "source": "https://en.wikipedia.org/wiki/House_of_Federation",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Other (no party breakdown published)",
+      "short": "Other",
+      "seats": 112,
+      "side": "none",
+      "sideSource": null,
+      "position": null,
+      "positionSource": null
+     }
+    ]
+   },
+   {
+    "name": "House of Peoples' Representatives",
+    "type": "lower",
+    "total": 547,
+    "source": "https://en.wikipedia.org/wiki/2026_Ethiopian_general_election",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Prosperity Party",
+      "short": "Prosperity",
+      "seats": 438,
+      "side": "gov",
+      "sideSource": "https://allafrica.com/stories/202610090098.html",
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Prosperity_Party&oldid=1389029110"
+     },
+     {
+      "name": "Ethiopian Citizens for Social Justice",
+      "short": "EZEMA",
+      "seats": 13,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Ethiopian_Citizens_for_Social_Justice",
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Ethiopian_Citizens_for_Social_Justice&oldid=1389028818"
+     },
+     {
+      "name": "National Movement of Amhara",
+      "short": "NaMA",
+      "seats": 6,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/2026_Ethiopian_general_election",
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Movement_of_Amhara&oldid=1389030744"
+     },
+     {
+      "name": "Amhara Democratic Force Movement",
+      "short": "ADFM",
+      "seats": 3,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/2026_Ethiopian_general_election",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Medrek",
+      "short": "Medrek",
+      "seats": 3,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/2026_Ethiopian_general_election",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Freedom and Equality Party",
+      "short": "FEP",
+      "seats": 3,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/2026_Ethiopian_general_election",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Coalition for Unity and Democracy",
+      "short": "CUD",
+      "seats": 2,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/2026_Ethiopian_general_election",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Afar People's Party",
+      "short": "APP",
+      "seats": 1,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/2026_Ethiopian_general_election",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Argoba Nationality Democratic Organization",
+      "short": "ANDO",
+      "seats": 1,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/2026_Ethiopian_general_election",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Gedeo People's Democratic Party",
+      "short": "GPDO",
+      "seats": 1,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/2026_Ethiopian_general_election",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Gumuz National Movement",
+      "short": "GNM",
+      "seats": 1,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/2026_Ethiopian_general_election",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "New Generation Party",
+      "short": "NGP",
+      "seats": 1,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/2026_Ethiopian_general_election",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Ogaden National Liberation Front",
+      "short": "ONLF",
+      "seats": 1,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/2026_Ethiopian_general_election",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Peace for Ethiopia Coalition",
+      "short": "PEC",
+      "seats": 1,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/2026_Ethiopian_general_election",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Somali Federalist Party",
+      "short": "SFP",
+      "seats": 1,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/2026_Ethiopian_general_election",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Unity for Democracy and Justice",
+      "short": "UDJ",
+      "seats": 1,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/2026_Ethiopian_general_election",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Wolaita People's Democratic Movement",
+      "short": "WPDM",
+      "seats": 1,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/2026_Ethiopian_general_election",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 8,
+      "side": "none",
+      "sideSource": null,
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Vacant",
+      "short": "Vacant",
+      "seats": 61,
+      "side": "none",
+      "sideSource": null,
+      "position": null,
+      "positionSource": null
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Gedion Timothewos",
+    "source": "https://www.riotimesonline.com/list-of-ministers-in-ethiopia-2026/",
+    "note": "Minister of Foreign Affairs; approved by parliament 8 Oct 2026"
+   },
+   {
+    "role": "Defence",
+    "name": "Mohammed Idris",
+    "source": "https://allafrica.com/stories/202610090098.html",
+    "note": "Minister of Defence; moved from the Ministry of Peace"
+   },
+   {
+    "role": "Finance",
+    "name": "Fitsum Assefa",
+    "source": "https://allafrica.com/stories/202610090098.html",
+    "note": "Minister of Finance; replaced Ahmed Shide (elected Speaker 5 Oct 2026)"
+   },
+   {
+    "role": "Interior",
+    "name": null,
+    "source": null,
+    "note": "No Interior ministry in the Oct 2026 list; the Ministry of Peace (Musa Adem, per the list at source) oversees police, not used here"
+   },
+   {
+    "role": "Labour",
+    "name": "Awelu Abdi",
+    "source": "https://allafrica.com/stories/202610090098.html",
+    "note": "Minister of Labour and Skills"
+   },
+   {
+    "role": "Health",
+    "name": "Mekdes Daba",
+    "source": "https://www.moh.gov.et",
+    "note": "Minister of Health (moh.gov.et news, Aug 2026); confirmed in Oct 2026 list"
+   },
+   {
+    "role": "Environment",
+    "name": null,
+    "source": null,
+    "note": "No environment ministry in the Oct 2026 list (23 posts incl. the Deputy PM)"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2026-06-01",
+    "what": "General election (House of Peoples' Representatives)",
+    "source": "https://www.fanamc.com/english/ethiopias-ruling-prosperity-party-wins-438-seats-as-nebe-announces-final-results-of-the-7th-general-election/"
+   },
+   "next": {
+    "date": "2031",
+    "what": "General election (House of Peoples' Representatives), term of five years",
+    "source": "https://en.wikipedia.org/wiki/2026_Ethiopian_general_election"
+   }
+  },
+  "notes": "Official pages tried: ethiopia.gov.et (no officials named), pmo.gov.et (name not in text), mofed.gov.et (minister pages have no names in the text read), moh.gov.et (Health minister named in news), nebe.org.et (2026 results summary: Amharic, no seat table in text read); parliament and presidency sites did not load (curl 000, WebFetch failed). Chamber: the script's 457/74-vacant figures are the 2021 result; the 1 June 2026 election (486 of 547 seats contested, 61 vacant incl. Tigray) replaces them. Final results announced by NEBE 21 June 2026 (Fana, state broadcaster reporting NEBE): PP 438, EZEMA 13, NaMA 6, Sidama-based party 3. That Fana line does not match any party row in the Wikipedia table, so the party rows for the smaller parties come from the Wikipedia 2026 article and are unverified against NEBE; check the NEBE table. House of Federation: no party breakdown is published in the sources read (members designated by state councils); the single 'Other' row carries the 112 total only. Prime Minister Abiy Ahmed: cabinet approved 8 Oct 2026 (riotimes and allafrica). A constitutional change approved Dec 2026 makes Abiy the first executive president, sworn in 9 April 2027 (Al Jazeera 3 Dec 2026); the President, Taye Atske Selassie, remains in office until then. Ruling side: EZEMA is marked gov because the Wikipedia EZEMA article says its leader serves as Minister of Education and riotimes lists Birhanu Nega as Education minister; this conflicts with the article's note that Berhanu Nega stepped away as leader in March 2026, so confirm before publishing. Positions null for the parties whose Wikipedia articles have no 'Political position' field or no article (ADFM, Medrek, FEP, CUD, APP, ANDO, GNM, NGP, ONLF, PEC, SFP, UDJ, WPDM, GPDO kept null from the script); Independent and Vacant are not parties. Cabinet has 23 posts (Deputy PM Temesgen Tiruneh not in the seven); Interior and Environment are null (no such ministry in the list).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Ethiopian_general_election",
+   "https://www.fanamc.com/english/ethiopias-ruling-prosperity-party-wins-438-seats-as-nebe-announces-final-results-of-the-7th-general-election/",
+   "https://nebe.org.et/am/7th-general-election-result-summary",
+   "https://www.riotimesonline.com/list-of-ministers-in-ethiopia-2026/",
+   "https://allafrica.com/stories/202610090098.html",
+   "https://aljazeera.com/news/2026/12/3/ethiopias-pm-abiy-ahmed-to-become-president-amid-constitutional-overhaul",
+   "https://www.moh.gov.et",
+   "https://www.mofed.gov.et",
+   "https://www.pmo.gov.et",
+   "https://www.ethiopia.gov.et",
+   "https://en.wikipedia.org/wiki/Taye_Atske_Selassie",
+   "https://en.wikipedia.org/wiki/Abiy_Ahmed",
+   "https://en.wikipedia.org/wiki/Ethiopia",
+   "https://en.wikipedia.org/wiki/House_of_Federation",
+   "https://en.wikipedia.org/wiki/Ethiopian_Citizens_for_Social_Justice"
+  ]
+ },
+ {
+  "country": "Slovenia",
+  "territory": false,
+  "system": {
+   "value": "Unitary parliamentary republic",
+   "source": "https://en.wikipedia.org/wiki/Slovenia"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Nataša Pirc Musar",
+    "source": "https://www.up-rs.si/"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Janez Janša",
+    "source": "https://www.gov.si/en/state-administration/prime-minister/"
+   }
+  },
+  "ruling": {
+   "value": "SDS, SA and Democrats (Janša's 16th Government, appointed 4 June 2026); Resni.ca and minority MPs support",
+   "source": "https://www.gov.si/en/state-administration/government/about-the-government/"
+  },
+  "chambers": [
+   {
+    "name": "National Council",
+    "type": "upper",
+    "total": 40,
+    "source": "https://en.wikipedia.org/w/index.php?title=National_Council_%28Slovenia%29&oldid=1392499792",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Local interests",
+      "short": "Local interests",
+      "seats": 22,
+      "side": "none",
+      "sideSource": null,
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Non-commercial activities",
+      "short": "Non-commercial activities",
+      "seats": 6,
+      "side": "none",
+      "sideSource": null,
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Employers",
+      "short": "Employers",
+      "seats": 4,
+      "side": "none",
+      "sideSource": null,
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Employees",
+      "short": "Employees",
+      "seats": 4,
+      "side": "none",
+      "sideSource": null,
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Farmers, Crafts, Trades and Independent professionals",
+      "short": "Farmers, Crafts, Trades and Independent professionals",
+      "seats": 4,
+      "side": "none",
+      "sideSource": null,
+      "position": null,
+      "positionSource": null
+     }
+    ]
+   },
+   {
+    "name": "National Assembly",
+    "type": "lower",
+    "total": 90,
+    "source": "https://en.wikipedia.org/wiki/National_Assembly_(Slovenia)",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Slovenian Democratic Party",
+      "short": "SDS",
+      "seats": 29,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Slovenia)",
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Slovenian_Democratic_Party&oldid=1391885124"
+     },
+     {
+      "name": "Skupaj v Akcijo",
+      "short": "SA",
+      "seats": 9,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Slovenia)",
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Skupaj_v_Akcijo&oldid=1392520876"
+     },
+     {
+      "name": "Democrats. of Anže Logar",
+      "short": "Democrats",
+      "seats": 6,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Slovenia)",
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Democrats_%28Slovenia%29&oldid=1392416963"
+     },
+     {
+      "name": "Resni.ca",
+      "short": "Resni.ca",
+      "seats": 3,
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Slovenia)",
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Resni.ca&oldid=1389032546"
+     },
+     {
+      "name": "Hungarian and Italian national minorities",
+      "short": "Minorities",
+      "seats": 2,
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Slovenia)",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Independent (Aleksander Štorek)",
+      "short": "Štorek",
+      "seats": 1,
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Slovenia)",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Freedom Movement",
+      "short": "GS",
+      "seats": 29,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Slovenia)",
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Freedom_Movement_%28Slovenia%29&oldid=1389031820"
+     },
+     {
+      "name": "Social Democrats",
+      "short": "SD",
+      "seats": 6,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Slovenia)",
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Social_Democrats_%28Slovenia%29&oldid=1388973272"
+     },
+     {
+      "name": "The Left",
+      "short": "The Left",
+      "seats": 5,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Slovenia)",
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=The_Left_%28Slovenia%29&oldid=1392417523"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Tone Kajzer",
+    "source": "https://www.gov.si/en/state-administration/government/about-the-government/",
+    "note": "Minister of Foreign and European Affairs"
+   },
+   {
+    "role": "Defence",
+    "name": "Valentin Hajdinjak",
+    "source": "https://www.gov.si/en/state-administration/government/about-the-government/",
+    "note": "Minister of Defence"
+   },
+   {
+    "role": "Finance",
+    "name": "Andrej Šircelj",
+    "source": "https://www.gov.si/en/state-administration/government/about-the-government/",
+    "note": "Minister of Finance"
+   },
+   {
+    "role": "Interior",
+    "name": "Franci Matoz",
+    "source": "https://www.gov.si/en/state-administration/government/about-the-government/",
+    "note": "Minister of the Interior and Public Administration"
+   },
+   {
+    "role": "Labour",
+    "name": "Anže Logar",
+    "source": "https://www.gov.si/en/state-administration/government/about-the-government/",
+    "note": "Deputy PM, Minister of Economy, Labour and Sport"
+   },
+   {
+    "role": "Health",
+    "name": "Tadej Ostrc",
+    "source": "https://www.gov.si/en/state-administration/government/about-the-government/",
+    "note": "Minister of Health"
+   },
+   {
+    "role": "Environment",
+    "name": "Polona Rifelj",
+    "source": "https://www.gov.si/en/state-administration/government/about-the-government/",
+    "note": "Minister of the Environment and Spatial Planning"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2026-03-22",
+    "what": "Parliamentary election (National Assembly)",
+    "source": "https://en.wikipedia.org/wiki/2026_Slovenian_parliamentary_election"
+   },
+   "next": {
+    "date": "2030-03-22",
+    "what": "Parliamentary election (legal deadline; no date set)",
+    "source": "https://en.wikipedia.org/wiki/National_Assembly_(Slovenia)"
+   }
+  },
+  "notes": "Official pages read: gov.si government and about-the-government pages (names, posts, appointment 4 June 2026), gov.si Prime Minister page, up-rs.si (President's office, Predsednica Republike Slovenije; name taken from the same site's content), dvk-rs.si homepage (no seat table in text). dz-rs.si did not load (curl 000); the National Assembly composition is from the current Wikipedia infobox, which lists SDS 29 (the 2026 election article gives 28 at election) and adds the independent Aleksander Štorek (support) that the script missed. Party sides: the infobox's government (44) is SDS, SA and Democrats; SA's 9 include NSi 7, SLS 1 and FOKUS 1 (Wikipedia note), and Resni.ca and minorities plus Štorek are confidence-and-supply. National Council: 40 seats are indirectly elected interest blocks, not parties, so side none (checker flags them as parties; they are not). Its 'Local interests' etc. carry no position. Position null for the minorities row (not a party). Štorek: independent. Cabinet: gov.si lists each minister as name then title; labour is mapped to Anže Logar's Economy, Labour and Sport ministry. Next election: the constitutional maximum from the 2026 vote (4 years), no date set.",
+  "sources": [
+   "https://www.gov.si/en/state-administration/government/about-the-government/",
+   "https://www.gov.si/en/state-administration/prime-minister/",
+   "https://www.gov.si/en/news/",
+   "https://www.up-rs.si/",
+   "https://www.dvk-rs.si/",
+   "https://en.wikipedia.org/wiki/2026_Slovenian_parliamentary_election",
+   "https://en.wikipedia.org/wiki/National_Assembly_(Slovenia)",
+   "https://en.wikipedia.org/wiki/Politics_of_Slovenia",
+   "https://en.wikipedia.org/wiki/Slovenia",
+   "https://en.wikipedia.org/w/index.php?title=National_Council_%28Slovenia%29&oldid=1392499792",
+   "https://www.gov.si/en/state-administration/government/"
+  ]
+ }
+]

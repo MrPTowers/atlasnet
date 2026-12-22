@@ -1,0 +1,308 @@
+{
+ "job": "P023",
+ "countries": [
+  {
+   "country": "Belarus",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Belarus&oldid=1389542337",
+    "chambers": [
+     {
+      "name": "Council of the Republic",
+      "article": "Council of the Republic (Belarus)",
+      "type": "upper",
+      "total": 64,
+      "source": "https://en.wikipedia.org/w/index.php?title=Council_of_the_Republic_%28Belarus%29&oldid=1388747019",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Belaya Rus",
+        "short": "Belaya Rus",
+        "seats": 16,
+        "article": "Belaya Rus",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (64)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Belaya_Rus&oldid=1392429824"
+       },
+       {
+        "name": "Communist Party of Belarus",
+        "short": "Communist Party",
+        "seats": 1,
+        "article": "Communist Party of Belarus",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (64)",
+        "position": "far-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Communist_Party_of_Belarus&oldid=1388969106"
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 47,
+        "article": "Independent politician",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (64)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     },
+     {
+      "name": "House of Representatives",
+      "article": "House of Representatives (Belarus)",
+      "type": "lower",
+      "total": 110,
+      "source": "https://en.wikipedia.org/w/index.php?title=House_of_Representatives_%28Belarus%29&oldid=1392664277",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Belaya Rus",
+        "short": "Belaya Rus",
+        "seats": 51,
+        "article": "Belaya Rus",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (91)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Belaya_Rus&oldid=1392429824"
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 40,
+        "article": "Independent politician",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (91)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Republican Party of Labour and Justice",
+        "short": "RPTS",
+        "seats": 8,
+        "article": "Republican Party of Labour and Justice",
+        "wikiBloc": "support",
+        "wikiHeading": "Support (19)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Republican_Party_of_Labour_and_Justice&oldid=1388981861"
+       },
+       {
+        "name": "Communist Party of Belarus",
+        "short": "Communist Party",
+        "seats": 7,
+        "article": "Communist Party of Belarus",
+        "wikiBloc": "support",
+        "wikiHeading": "Support (19)",
+        "position": "far-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Communist_Party_of_Belarus&oldid=1388969106"
+       },
+       {
+        "name": "Liberal Democratic Party of Belarus",
+        "short": "LDPB",
+        "seats": 4,
+        "article": "Liberal Democratic Party of Belarus",
+        "wikiBloc": "support",
+        "wikiHeading": "Support (19)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Liberal_Democratic_Party_of_Belarus&oldid=1388981849"
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  },
+  {
+   "country": "Montenegro",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Montenegro&oldid=1391297905",
+    "chambers": [
+     {
+      "name": "Parliament of Montenegro",
+      "article": "Parliament of Montenegro",
+      "type": "unicameral",
+      "total": 81,
+      "source": "https://en.wikipedia.org/w/index.php?title=Parliament_of_Montenegro&oldid=1392521228",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Europe Now!",
+        "short": "PES",
+        "seats": 19,
+        "article": "Europe Now!",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Spajić Cabinet) (46)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Europe_Now%21&oldid=1392384837"
+       },
+       {
+        "name": "For the Future of Montenegro",
+        "short": "ZBCG",
+        "seats": 9,
+        "article": "For the Future of Montenegro",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Spajić Cabinet) (46)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=For_the_Future_of_Montenegro&oldid=1392559696"
+       },
+       {
+        "name": "Democratic Montenegro",
+        "short": "DCG",
+        "seats": 7,
+        "article": "Democratic Montenegro",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Spajić Cabinet) (46)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Montenegro&oldid=1392431767"
+       },
+       {
+        "name": "Bosniak Party",
+        "short": "BS",
+        "seats": 6,
+        "article": "Bosniak Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Spajić Cabinet) (46)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Bosniak_Party&oldid=1392405922"
+       },
+       {
+        "name": "Socialist People's Party of Montenegro",
+        "short": "SNP",
+        "seats": 2,
+        "article": "Socialist People's Party of Montenegro",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Spajić Cabinet) (46)",
+        "position": null,
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Socialist_People%27s_Party_of_Montenegro&oldid=1388969816"
+       },
+       {
+        "name": "Albanian Forum",
+        "short": "FSH",
+        "seats": 2,
+        "article": "Albanian Forum",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Spajić Cabinet) (46)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Albanian_Forum&oldid=1392505848"
+       },
+       {
+        "name": "United Montenegro",
+        "short": "UCG",
+        "seats": 1,
+        "article": "United Montenegro",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Spajić Cabinet) (46)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=United_Montenegro&oldid=1389026137"
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 1,
+        "article": "Independent politician",
+        "wikiBloc": "support",
+        "wikiHeading": "Supported by (4)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Civis",
+        "short": "Civis",
+        "seats": 1,
+        "article": "Civis (Montenegro)",
+        "wikiBloc": "support",
+        "wikiHeading": "Supported by (4)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Civis_%28Montenegro%29&oldid=1389032000"
+       },
+       {
+        "name": "New Democratic Force",
+        "short": "FORCA",
+        "seats": 1,
+        "article": "New Democratic Force (Montenegro)",
+        "wikiBloc": "support",
+        "wikiHeading": "Supported by (4)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=New_Democratic_Force_%28Montenegro%29&oldid=1389000339"
+       },
+       {
+        "name": "Democratic Union of Albanians",
+        "short": "UDSh",
+        "seats": 1,
+        "article": "Democratic Union of Albanians",
+        "wikiBloc": "support",
+        "wikiHeading": "Supported by (4)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Union_of_Albanians&oldid=1388981528"
+       },
+       {
+        "name": "Democratic Party of Socialists of Montenegro",
+        "short": "DPS",
+        "seats": 16,
+        "article": "Democratic Party of Socialists of Montenegro",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (30)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Party_of_Socialists_of_Montenegro&oldid=1392530075"
+       },
+       {
+        "name": "United Reform Action",
+        "short": "URA",
+        "seats": 4,
+        "article": "United Reform Action",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (30)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=United_Reform_Action&oldid=1390530664"
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 3,
+        "article": "Independent politician",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (30)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "For the Future of Montenegro",
+        "short": "ZBCG",
+        "seats": 3,
+        "article": "For the Future of Montenegro",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (30)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=For_the_Future_of_Montenegro&oldid=1392559696"
+       },
+       {
+        "name": "Social Democrats of Montenegro",
+        "short": "SD",
+        "seats": 3,
+        "article": "Social Democrats of Montenegro",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (30)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Social_Democrats_of_Montenegro&oldid=1392267012"
+       },
+       {
+        "name": "Croatian Civic Initiative",
+        "short": "HGI",
+        "seats": 1,
+        "article": "Croatian Civic Initiative",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (30)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Civic_Initiative&oldid=1388991986"
+       }
+      ],
+      "flags": [
+       "groups add to 80, infobox seats 81"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "job": "P090",
+ "countries": [
+  {
+   "country": "Honduras",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Honduras&oldid=1391498860",
+    "chambers": [
+     {
+      "name": "National Congress of Honduras",
+      "article": "National Congress of Honduras",
+      "type": "unicameral",
+      "total": 128,
+      "source": "https://en.wikipedia.org/w/index.php?title=National_Congress_of_Honduras&oldid=1388744988",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "National Party of Honduras",
+        "short": "National",
+        "seats": 49,
+        "article": "National Party of Honduras",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (49)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Party_of_Honduras&oldid=1388978421"
+       },
+       {
+        "name": "Liberal Party of Honduras",
+        "short": "Liberal",
+        "seats": 41,
+        "article": "Liberal Party of Honduras",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (79)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Liberal_Party_of_Honduras&oldid=1388974858"
+       },
+       {
+        "name": "Liberty and Refoundation",
+        "short": "Libre",
+        "seats": 35,
+        "article": "Liberty and Refoundation",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (79)",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Liberty_and_Refoundation&oldid=1389013815"
+       },
+       {
+        "name": "Innovation and Unity Party",
+        "short": "PINU",
+        "seats": 2,
+        "article": "Innovation and Unity Party",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (79)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Innovation_and_Unity_Party&oldid=1388983738"
+       },
+       {
+        "name": "Christian Democratic Party of Honduras",
+        "short": "Christian Democratic",
+        "seats": 1,
+        "article": "Christian Democratic Party of Honduras",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (79)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Christian_Democratic_Party_of_Honduras&oldid=1388983731"
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  },
+  {
+   "country": "Timor-Leste",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Timor-Leste&oldid=1389419859",
+    "chambers": [
+     {
+      "name": "National Parliament of Timor-Leste",
+      "article": "National Parliament of Timor-Leste",
+      "type": "unicameral",
+      "total": 65,
+      "source": "https://en.wikipedia.org/w/index.php?title=National_Parliament_of_Timor-Leste&oldid=1388746353",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "National Congress for Timorese Reconstruction",
+        "short": "CNRT",
+        "seats": 31,
+        "article": "National Congress for Timorese Reconstruction",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (37)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Congress_for_Timorese_Reconstruction&oldid=1389827159"
+       },
+       {
+        "name": "Democratic Party",
+        "short": "PD",
+        "seats": 6,
+        "article": "Democratic Party (Timor-Leste)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (37)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Party_%28Timor-Leste%29&oldid=1389827462"
+       },
+       {
+        "name": "Fretilin",
+        "short": "FRETILIN",
+        "seats": 19,
+        "article": "Fretilin",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (28)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Fretilin&oldid=1389827095"
+       },
+       {
+        "name": "Kmanek Haburas Unidade Nasional Timor Oan",
+        "short": "KHUNTO",
+        "seats": 5,
+        "article": "Kmanek Haburas Unidade Nasional Timor Oan",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (28)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "People's Liberation Party",
+        "short": "PLP",
+        "seats": 4,
+        "article": "People's Liberation Party (Timor-Leste)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (28)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_Liberation_Party_%28Timor-Leste%29&oldid=1389025955"
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  }
+ ]
+}

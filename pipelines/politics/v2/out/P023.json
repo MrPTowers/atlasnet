@@ -1,0 +1,442 @@
+[
+ {
+  "country": "Belarus",
+  "system": {
+   "value": "Presidential republic with a bicameral parliament",
+   "source": "https://en.wikipedia.org/wiki/Politics_of_Belarus"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Alexander Lukashenko",
+    "source": "https://en.wikipedia.org/w/index.php?action=raw&title=Alexander_Lukashenko"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Alexander Turchin",
+    "source": "https://en.wikipedia.org/w/index.php?action=raw&title=Alexander_Turchin"
+   }
+  },
+  "ruling": {
+   "value": "Belaya Rus (pro-presidential) and allies",
+   "source": "https://en.wikipedia.org/wiki/2024_Belarusian_parliamentary_election"
+  },
+  "chambers": [
+   {
+    "name": "Council of the Republic",
+    "type": "upper",
+    "total": 64,
+    "source": "https://en.wikipedia.org/w/index.php?title=Council_of_the_Republic_%28Belarus%29&oldid=1388747019",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Belaya Rus",
+      "short": "Belaya Rus",
+      "seats": 16,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Belaya_Rus&oldid=1392429824",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=2024_Belarusian_parliamentary_election"
+     },
+     {
+      "name": "Communist Party of Belarus",
+      "short": "Communist Party",
+      "seats": 1,
+      "position": "far-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Communist_Party_of_Belarus&oldid=1388969106",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=2024_Belarusian_parliamentary_election"
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 47,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=2024_Belarusian_parliamentary_election"
+     }
+    ],
+    "asOf": "2026-12-21"
+   },
+   {
+    "name": "House of Representatives",
+    "type": "lower",
+    "total": 110,
+    "source": "https://en.wikipedia.org/w/index.php?title=House_of_Representatives_%28Belarus%29&oldid=1392664277",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Belaya Rus",
+      "short": "Belaya Rus",
+      "seats": 51,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Belaya_Rus&oldid=1392429824",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=2024_Belarusian_parliamentary_election"
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 40,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=2024_Belarusian_parliamentary_election"
+     },
+     {
+      "name": "Republican Party of Labour and Justice",
+      "short": "RPTS",
+      "seats": 8,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Republican_Party_of_Labour_and_Justice&oldid=1388981861",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=2024_Belarusian_parliamentary_election"
+     },
+     {
+      "name": "Communist Party of Belarus",
+      "short": "Communist Party",
+      "seats": 7,
+      "position": "far-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Communist_Party_of_Belarus&oldid=1388969106",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=2024_Belarusian_parliamentary_election"
+     },
+     {
+      "name": "Liberal Democratic Party of Belarus",
+      "short": "LDPB",
+      "seats": 4,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Liberal_Democratic_Party_of_Belarus&oldid=1388981849",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=2024_Belarusian_parliamentary_election"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Maxim Ryzhenkov",
+    "source": "https://mfa.gov.by/en/"
+   },
+   {
+    "role": "Defence",
+    "name": null,
+    "source": null,
+    "note": "not read: government.by and mod.mil.by unreachable"
+   },
+   {
+    "role": "Finance",
+    "name": "Yuri Seliverstov",
+    "source": "https://en.wikipedia.org/wiki/Ministry_of_Finance_(Belarus)",
+    "note": "Wikipedia fallback, undated; minfin.gov.by unreachable"
+   },
+   {
+    "role": "Interior",
+    "name": null,
+    "source": null,
+    "note": "not read: mvd.gov.by unreachable"
+   },
+   {
+    "role": "Labour",
+    "name": null,
+    "source": null,
+    "note": "not read: mintrud.gov.by unreachable"
+   },
+   {
+    "role": "Health",
+    "name": null,
+    "source": null,
+    "note": "not read: mzdrav.gov.by unreachable"
+   },
+   {
+    "role": "Environment",
+    "name": null,
+    "source": null,
+    "note": "not read: minpriroda.gov.by unreachable"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-01-26",
+    "what": "Presidential election",
+    "source": "https://en.wikipedia.org/wiki/2025_Belarusian_presidential_election"
+   },
+   "next": {
+    "date": null,
+    "what": "Parliamentary election (no date found; term length conflicts, see notes)",
+    "source": null
+   }
+  },
+  "notes": "Official sites tried: government.by (403 to curl and WebFetch), president.gov.by (WebFetch reset; curl redirects to president.gov.by root with no content), house.gov.by, council.gov.by, pravo.by (unreachable or 403), mfa.gov.by (read: Ryzhenkov). Wikipedia used for leaders and parties. Wikipedia Council_of_the_Republic and House infobox give composition; House article text says four-year terms, infobox says 5 years, so next parliamentary date is unset. Cabinet: only Foreign affairs confirmed from an official page; Finance from Wikipedia (undated); the other five posts null because the Wikipedia cabinet list is from 2020 and the ministry sites did not load. Sides: Belaya Rus gov; Communist Party, RPTS and LDPB support (Wikipedia headings place them differently by chamber; kept one side per party); Independents set to none (no formal alignment; Wikipedia headings had them as gov).",
+  "sources": [
+   "https://mfa.gov.by/en/",
+   "https://en.wikipedia.org/wiki/Politics_of_Belarus",
+   "https://en.wikipedia.org/wiki/Alexander_Turchin",
+   "https://en.wikipedia.org/wiki/2025_Belarusian_presidential_election",
+   "https://en.wikipedia.org/wiki/2024_Belarusian_parliamentary_election",
+   "https://en.wikipedia.org/wiki/Ministry_of_Finance_(Belarus)"
+  ]
+ },
+ {
+  "country": "Montenegro",
+  "system": {
+   "value": "Unitary parliamentary republic",
+   "source": "https://en.wikipedia.org/w/index.php?action=raw&title=Montenegro"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Jakov Milatović",
+    "source": "https://en.wikipedia.org/w/index.php?action=raw&title=Montenegro"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Milojko Spajić",
+    "source": "https://www.gov.me/en/prime-minister"
+   }
+  },
+  "ruling": {
+   "value": "Europe Now (PES)-led coalition (PES, DCG, ZBCG, BS, SNP, FSH)",
+   "source": "https://en.wikipedia.org/w/index.php?action=raw&title=Spaji%C4%87_Cabinet"
+  },
+  "chambers": [
+   {
+    "name": "Parliament of Montenegro",
+    "type": "unicameral",
+    "total": 81,
+    "source": "https://en.wikipedia.org/w/index.php?title=Parliament_of_Montenegro&oldid=1392521228",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Europe Now!",
+      "short": "PES",
+      "seats": 19,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Europe_Now%21&oldid=1392384837",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=Spaji%C4%87_Cabinet"
+     },
+     {
+      "name": "For the Future of Montenegro",
+      "short": "ZBCG",
+      "seats": 9,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=For_the_Future_of_Montenegro&oldid=1392559696",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=Spaji%C4%87_Cabinet"
+     },
+     {
+      "name": "Democratic Montenegro",
+      "short": "DCG",
+      "seats": 7,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Montenegro&oldid=1392431767",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=Spaji%C4%87_Cabinet"
+     },
+     {
+      "name": "Bosniak Party",
+      "short": "BS",
+      "seats": 6,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Bosniak_Party&oldid=1392405922",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=Spaji%C4%87_Cabinet"
+     },
+     {
+      "name": "Socialist People's Party of Montenegro",
+      "short": "SNP",
+      "seats": 2,
+      "position": null,
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Socialist_People%27s_Party_of_Montenegro&oldid=1388969816",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=Spaji%C4%87_Cabinet"
+     },
+     {
+      "name": "Albanian Forum",
+      "short": "FSH",
+      "seats": 2,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Albanian_Forum&oldid=1392505848",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=Spaji%C4%87_Cabinet"
+     },
+     {
+      "name": "United Montenegro",
+      "short": "UCG",
+      "seats": 1,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=United_Montenegro&oldid=1389026137",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=Spaji%C4%87_Cabinet"
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=Parliament_of_Montenegro"
+     },
+     {
+      "name": "Civis",
+      "short": "Civis",
+      "seats": 1,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Civis_%28Montenegro%29&oldid=1389032000",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=Parliament_of_Montenegro"
+     },
+     {
+      "name": "New Democratic Force",
+      "short": "FORCA",
+      "seats": 1,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=New_Democratic_Force_%28Montenegro%29&oldid=1389000339",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=Parliament_of_Montenegro"
+     },
+     {
+      "name": "Democratic Union of Albanians",
+      "short": "UDSh",
+      "seats": 1,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Union_of_Albanians&oldid=1388981528",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=Parliament_of_Montenegro"
+     },
+     {
+      "name": "Democratic Party of Socialists of Montenegro",
+      "short": "DPS",
+      "seats": 16,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Party_of_Socialists_of_Montenegro&oldid=1392530075",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=Parliament_of_Montenegro"
+     },
+     {
+      "name": "United Reform Action",
+      "short": "URA",
+      "seats": 4,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=United_Reform_Action&oldid=1390530664",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=Parliament_of_Montenegro"
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 3,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=Parliament_of_Montenegro"
+     },
+     {
+      "name": "Democratic People's Party",
+      "short": "DNP",
+      "seats": 3,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=For_the_Future_of_Montenegro&oldid=1392559696",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=Parliament_of_Montenegro"
+     },
+     {
+      "name": "Social Democrats of Montenegro",
+      "short": "SD",
+      "seats": 3,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Social_Democrats_of_Montenegro&oldid=1392267012",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=Parliament_of_Montenegro"
+     },
+     {
+      "name": "Croatian Civic Initiative",
+      "short": "HGI",
+      "seats": 1,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Civic_Initiative&oldid=1388991986",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=Parliament_of_Montenegro"
+     },
+     {
+      "name": "Unallocated (infobox total 81, party rows sum to 80)",
+      "short": "Unallocated",
+      "seats": 1,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=Parliament_of_Montenegro",
+      "position": null,
+      "positionSource": null
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Ervin Ibrahimović",
+    "source": "https://www.gov.me/en/article/the-reshuffled-44th-government-of-montenegro-2",
+    "note": "Deputy PM and Minister of Foreign Affairs"
+   },
+   {
+    "role": "Defence",
+    "name": "Dragan Krapović",
+    "source": "https://www.gov.me/en/article/the-reshuffled-44th-government-of-montenegro-2"
+   },
+   {
+    "role": "Finance",
+    "name": "Novica Vuković",
+    "source": "https://www.gov.me/en/article/the-reshuffled-44th-government-of-montenegro-2"
+   },
+   {
+    "role": "Interior",
+    "name": "Danilo Šaranović",
+    "source": "https://www.gov.me/en/article/the-reshuffled-44th-government-of-montenegro-2",
+    "note": "Minister of the Interior"
+   },
+   {
+    "role": "Labour",
+    "name": "Naida Nišić",
+    "source": "https://www.gov.me/en/article/the-reshuffled-44th-government-of-montenegro-2",
+    "note": "Minister of Labour, Employment and Social Dialogue"
+   },
+   {
+    "role": "Health",
+    "name": "Vojislav Šimun",
+    "source": "https://www.gov.me/en/article/the-reshuffled-44th-government-of-montenegro-2",
+    "note": "Minister of Health (the Deputy PM for Health and Social Welfare is Jelena Borovinić Bojović)"
+   },
+   {
+    "role": "Environment",
+    "name": "Damjan Ćulafić",
+    "source": "https://www.gov.me/en/article/the-reshuffled-44th-government-of-montenegro-2",
+    "note": "Minister of Ecology, Sustainable Development and Northern Region Development"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2023-06-11",
+    "what": "Legislative election",
+    "source": "https://en.wikipedia.org/w/index.php?action=raw&title=Parliament_of_Montenegro"
+   },
+   "next": {
+    "date": "2027-06-30",
+    "what": "Legislative election (legal deadline, no date set)",
+    "source": "https://en.wikipedia.org/w/index.php?action=raw&title=Parliament_of_Montenegro"
+   }
+  },
+  "notes": "Official: gov.me reshuffle article of 23 July 2026 (cabinet, names only, parties not stated there) and gov.me PM page. Parliament site skupstina.me is a script-rendered page with no readable composition. Wikipedia used for seats, sides and party positions. The Wikipedia infobox sums to 80 against 81 seats; a 1-seat 'Unallocated' row keeps the total. The infobox's For the Future of Montenegro (3 opposition) is the Democratic People's Party (DNP), which left the cabinet in January 2026; its 3 seats are shown as DNP in opposition. Sides: party sides from the Wikipedia Spajić Cabinet and parliament infobox headings; United Montenegro is gov in the infobox but not named in the cabinet article, so confirm. Head of state from Wikipedia; predsjednik.me not reachable. Health: the Health minister named by the reshuffle article is Vojislav Šimun. Last election: parliamentary 11 June 2023 (later than the April 2023 presidential). The two independents keep their Wikipedia headings (one support, three opposition). Both Independent rows are set to none (two unaffiliated individuals with different Wikipedia headings; no formal alignment found). The Unallocated 1-seat row is none; the Wikipedia infobox total is 81 and the party rows sum to 80. Socialist People's Party of Montenegro has no position in its Wikipedia infobox (null, see positionSource). Belarus cabinet: five of seven posts are not read because the ministry sites did not load and Wikipedia has no current list; Belarus next parliamentary date is null because the House's term is given as four years in the article and five in the infobox.",
+  "sources": [
+   "https://www.gov.me/en/article/the-reshuffled-44th-government-of-montenegro-2",
+   "https://www.gov.me/en/prime-minister",
+   "https://en.wikipedia.org/w/index.php?action=raw&title=Montenegro",
+   "https://en.wikipedia.org/w/index.php?action=raw&title=Parliament_of_Montenegro",
+   "https://en.wikipedia.org/w/index.php?action=raw&title=Spaji%C4%87_Cabinet"
+  ]
+ }
+]

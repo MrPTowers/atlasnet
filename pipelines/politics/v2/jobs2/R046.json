@@ -1,0 +1,468 @@
+{
+ "job": "R046",
+ "countries": [
+  {
+   "country": "Thailand",
+   "current": {
+    "country": "Thailand",
+    "territory": false,
+    "system": {
+     "value": "Unitary parliamentary constitutional monarchy",
+     "source": "https://en.wikipedia.org/wiki/Thailand"
+    },
+    "leaders": {
+     "headOfState": {
+      "title": "Monarch",
+      "name": "Vajiralongkorn (Rama X)",
+      "source": "https://en.wikipedia.org/wiki/Thailand"
+     },
+     "headOfGovernment": {
+      "title": "Prime Minister",
+      "name": "Anutin Charnvirakul",
+      "source": "https://en.wikipedia.org/wiki/Second_Anutin_cabinet"
+     }
+    },
+    "ruling": {
+     "value": "Bhumjaithai-led coalition (Second Anutin cabinet); Kla Tham gives confidence and supply",
+     "source": "https://en.wikipedia.org/wiki/Second_Anutin_cabinet"
+    },
+    "chambers": [
+     {
+      "name": "Senate of Thailand",
+      "type": "upper",
+      "total": 200,
+      "source": "https://en.wikipedia.org/w/index.php?title=Senate_of_Thailand&oldid=1388747050",
+      "sourceType": "wikipedia",
+      "asOf": "2026-12-21",
+      "parties": [
+       {
+        "name": "Nonpartisan senators",
+        "short": "Nonpartisan",
+        "seats": 200,
+        "position": null,
+        "positionSource": null,
+        "side": "none",
+        "sideSource": null
+       }
+      ]
+     },
+     {
+      "name": "House of Representatives",
+      "type": "lower",
+      "total": 500,
+      "source": "https://en.wikipedia.org/w/index.php?title=House_of_Representatives_%28Thailand%29&oldid=1392234416",
+      "sourceType": "wikipedia",
+      "asOf": "2026-12-21",
+      "parties": [
+       {
+        "name": "Bhumjaithai Party",
+        "short": "Bhumjaithai",
+        "seats": 192,
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Bhumjaithai_Party&oldid=1392180791",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Second_Anutin_cabinet"
+       },
+       {
+        "name": "Pheu Thai Party",
+        "short": "Pheu Thai",
+        "seats": 75,
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Pheu_Thai_Party&oldid=1389005232",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Second_Anutin_cabinet"
+       },
+       {
+        "name": "Palang Pracharath Party",
+        "short": "Palang Pracharath",
+        "seats": 5,
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Palang_Pracharath_Party&oldid=1389027108",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Second_Anutin_cabinet"
+       },
+       {
+        "name": "Economic Party",
+        "short": "Economic",
+        "seats": 3,
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Economic_Party_%28Thailand%29&oldid=1389310464",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Second_Anutin_cabinet"
+       },
+       {
+        "name": "Pheu Chart Thai",
+        "short": "Pheu Chart Thai",
+        "seats": 2,
+        "position": null,
+        "positionSource": null,
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Second_Anutin_cabinet"
+       },
+       {
+        "name": "Thai Sang Thai Party",
+        "short": "Thai Sang Thai",
+        "seats": 2,
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Thai_Sang_Thai_Party&oldid=1392235170",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Second_Anutin_cabinet"
+       },
+       {
+        "name": "New Party",
+        "short": "New",
+        "seats": 1,
+        "position": null,
+        "positionSource": null,
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Second_Anutin_cabinet"
+       },
+       {
+        "name": "New Alternative Party",
+        "short": "New Alternative",
+        "seats": 1,
+        "position": null,
+        "positionSource": null,
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Second_Anutin_cabinet"
+       },
+       {
+        "name": "New Democracy Party",
+        "short": "New Democracy",
+        "seats": 1,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=New_Democracy_Party_%28Thailand%29&oldid=1389026870",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Second_Anutin_cabinet"
+       },
+       {
+        "name": "New Dimension",
+        "short": "New Dimension",
+        "seats": 1,
+        "position": null,
+        "positionSource": null,
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Second_Anutin_cabinet"
+       },
+       {
+        "name": "New Opportunity Party",
+        "short": "New Opportunity",
+        "seats": 1,
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=New_Opportunity_Party&oldid=1389040656",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Second_Anutin_cabinet"
+       },
+       {
+        "name": "Ruam Jai Thai",
+        "short": "Ruam Jai Thai",
+        "seats": 1,
+        "position": null,
+        "positionSource": null,
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Second_Anutin_cabinet"
+       },
+       {
+        "name": "Thai Sub Thawee",
+        "short": "Thai Sub Thawee",
+        "seats": 1,
+        "position": null,
+        "positionSource": null,
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Second_Anutin_cabinet"
+       },
+       {
+        "name": "People's Power",
+        "short": "People's Power",
+        "seats": 1,
+        "position": null,
+        "positionSource": null,
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Second_Anutin_cabinet"
+       },
+       {
+        "name": "Kla Tham",
+        "short": "Kla Tham",
+        "seats": 57,
+        "position": null,
+        "positionSource": null,
+        "side": "support",
+        "sideSource": "https://en.wikipedia.org/wiki/Second_Anutin_cabinet"
+       },
+       {
+        "name": "People's Party",
+        "short": "People's",
+        "seats": 120,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_Party_%28Thailand%29&oldid=1389038121",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/House_of_Representatives_(Thailand)"
+       },
+       {
+        "name": "Democrat Party",
+        "short": "Democrat",
+        "seats": 21,
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Democrat_Party_%28Thailand%29&oldid=1392020029",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/House_of_Representatives_(Thailand)"
+       },
+       {
+        "name": "Thai Ruam Palang Party",
+        "short": "Thai Ruam Palang",
+        "seats": 6,
+        "position": null,
+        "positionSource": null,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/House_of_Representatives_(Thailand)"
+       },
+       {
+        "name": "Prachachat Party",
+        "short": "Prachachat",
+        "seats": 5,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Prachachat_Party&oldid=1392179451",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Second_Anutin_cabinet"
+       },
+       {
+        "name": "United Thai Nation Party",
+        "short": "United Thai Nation",
+        "seats": 2,
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=United_Thai_Nation_Party&oldid=1390928181",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/House_of_Representatives_(Thailand)"
+       },
+       {
+        "name": "Thai Liberal Party",
+        "short": "Thai Liberal Party",
+        "seats": 1,
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Thai_Liberal_Party&oldid=1389026826",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/House_of_Representatives_(Thailand)"
+       },
+       {
+        "name": "Thai Pakdee Party",
+        "short": "Thai Pakdee",
+        "seats": 1,
+        "position": "far-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Thai_Pakdee_Party&oldid=1390759585",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/House_of_Representatives_(Thailand)"
+       }
+      ]
+     }
+    ],
+    "cabinet": [
+     {
+      "role": "Foreign affairs",
+      "name": "Sihasak Phuangketkeow",
+      "source": "https://en.wikipedia.org/wiki/Second_Anutin_cabinet",
+      "note": "took office 30 Mar 2026 (Wikipedia)"
+     },
+     {
+      "role": "Defence",
+      "name": "Adul Boonthamcharoen",
+      "source": "https://en.wikipedia.org/wiki/Second_Anutin_cabinet",
+      "note": "took office 30 Mar 2026; listed as Independent (Wikipedia)"
+     },
+     {
+      "role": "Finance",
+      "name": "Ekniti Nitithanprapas",
+      "source": "https://en.wikipedia.org/wiki/Second_Anutin_cabinet",
+      "note": "took office 30 Mar 2026 (Wikipedia)"
+     },
+     {
+      "role": "Interior",
+      "name": "Anutin Charnvirakul",
+      "source": "https://en.wikipedia.org/wiki/Second_Anutin_cabinet",
+      "note": "also Prime Minister; took office 30 Mar 2026 (Wikipedia)"
+     },
+     {
+      "role": "Labour",
+      "name": "Rutthaphon Naowarat",
+      "source": "https://en.wikipedia.org/wiki/Second_Anutin_cabinet",
+      "note": "took office 30 Mar 2026 (Wikipedia)"
+     },
+     {
+      "role": "Health",
+      "name": "Akkharanan Kannakittinan",
+      "source": "https://en.wikipedia.org/wiki/Second_Anutin_cabinet",
+      "note": "Public Health; took office 30 Mar 2026 (Wikipedia)"
+     },
+     {
+      "role": "Environment",
+      "name": "Suchart Chomklin",
+      "source": "https://en.wikipedia.org/wiki/Second_Anutin_cabinet",
+      "note": "Natural Resources and Environment; took office 30 Mar 2026 (Wikipedia)"
+     }
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-02-08",
+      "what": "House of Representatives (general) election",
+      "source": "https://en.wikipedia.org/wiki/2026_Thai_general_election"
+     },
+     "next": {
+      "date": "2030-03-25",
+      "what": "House of Representatives election (legal deadline: 'By 25 March 2030')",
+      "source": "https://en.wikipedia.org/wiki/House_of_Representatives_(Thailand)"
+     }
+    },
+    "notes": "Seats: kept the script's numbers (Wikipedia infobox). Discrepancy: the 2026 Thai general election article text gives Pheu Thai 74 and Kla Tham 58 (certified House of 500 completed 8 Apr 2026), the infobox gives 75 and 57; not changed: both are Wikipedia, neither is official, and the script's infobox numbers are kept; the conflict needs an official House or Election Commission figure before the monthly refresh. Certification: 2026 Thai general election article says the Election Commission certified 396 constituency seats on 25 Feb, 3 more on 4 Mar, all 100 party-list seats, and Suphan Buri constituency 2 on 8 Apr 2026 (full 500). Senate: appointed, non-partisan (13th Senate, 2024 selection); parties row 'Nonpartisan senators' with side none. Official sites tried: thaigov.go.th (curl and WebFetch: 403, Cloudflare), parliament.go.th (curl loads a shell page with no composition), senate.go.th (curl loads, Thai-only, no party list), ect.go.th (403). Ministers and PM come from the Wikipedia 'Second Anutin cabinet' article (fallback, official cabinet page blocked); the Wikipedia text says the cabinet was sworn in 6 Apr 2026. Positions null with no infobox value (no note needed beyond this): Pheu Chart Thai, New, New Alternative, New Dimension, Ruam Jai Thai, Thai Sub Thawee, People's Power (gov), Kla Tham (support), Thai Ruam Palang (opp). Sides: Prachachat Party is listed in the Second Anutin cabinet coalition, so gov (the House article's heading still says opposition); United Thai Nation was in the coalition 'until 2026' and is listed as opp from the House article heading. Next election date: the House article infobox gives 'By 25 March 2030' as the legal deadline, so date set to that deadline.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Thailand",
+     "https://en.wikipedia.org/wiki/Second_Anutin_cabinet",
+     "https://en.wikipedia.org/wiki/House_of_Representatives_(Thailand)",
+     "https://en.wikipedia.org/wiki/Senate_of_Thailand",
+     "https://en.wikipedia.org/wiki/2026_Thai_general_election",
+     "https://en.wikipedia.org/wiki/Anutin_Charnvirakul",
+     "https://www.parliament.go.th/"
+    ]
+   },
+   "issues": [
+    "Thailand (P089): Pheu Thai/Kla Tham 75/57 vs 74/58; Prachachat gov per the cabinet list (House article says opposition); ministers from Wikipedia."
+   ]
+  },
+  {
+   "country": "Tonga",
+   "current": {
+    "country": "Tonga",
+    "system": {
+     "value": "Unitary semi-constitutional monarchy",
+     "source": "https://en.wikipedia.org/wiki/Tonga"
+    },
+    "leaders": {
+     "headOfState": {
+      "title": "Monarch",
+      "name": "Tupou VI",
+      "source": "https://en.wikipedia.org/wiki/Tonga"
+     },
+     "headOfGovernment": {
+      "title": "Prime Minister",
+      "name": "Fatafehi Fakafānua",
+      "source": "https://parliament.gov.to/en/members/cabinet-ministers-1/lord-fakafanua"
+     }
+    },
+    "ruling": {
+     "value": "No party (independent members; cabinet under Prime Minister Fatafehi Fakafānua)",
+     "source": "https://en.wikipedia.org/wiki/Legislative_Assembly_of_Tonga"
+    },
+    "chambers": [
+     {
+      "name": "Legislative Assembly of Tonga",
+      "type": "unicameral",
+      "total": 29,
+      "source": "https://en.wikipedia.org/wiki/Legislative_Assembly_of_Tonga",
+      "sourceType": "wikipedia",
+      "asOf": "2026-12-21",
+      "parties": [
+       {
+        "name": "People's Representatives",
+        "short": "People's Representatives",
+        "seats": 17,
+        "position": null,
+        "positionSource": null,
+        "side": "none",
+        "sideSource": "https://en.wikipedia.org/wiki/Legislative_Assembly_of_Tonga"
+       },
+       {
+        "name": "Ex officio",
+        "short": "Ex officio members",
+        "seats": 3,
+        "position": null,
+        "positionSource": null,
+        "side": "none",
+        "sideSource": "https://en.wikipedia.org/wiki/Legislative_Assembly_of_Tonga"
+       },
+       {
+        "name": "Nobles' Representatives",
+        "short": "Nobles' Representatives",
+        "seats": 9,
+        "position": null,
+        "positionSource": null,
+        "side": "none",
+        "sideSource": "https://en.wikipedia.org/wiki/Legislative_Assembly_of_Tonga"
+       }
+      ]
+     }
+    ],
+    "cabinet": [
+     {
+      "role": "Foreign affairs",
+      "name": "Tupouto'a 'Ulukalala",
+      "source": "https://parliament.gov.to/en/members/cabinet-ministers-1/hrh-crown-prince-tupouto-a-ulukalala",
+      "note": "HRH Crown Prince; Minister for His Majesty's Diplomatic Services"
+     },
+     {
+      "role": "Defence",
+      "name": "Tupouto'a 'Ulukalala",
+      "source": "https://parliament.gov.to/en/members/cabinet-ministers-1/hrh-crown-prince-tupouto-a-ulukalala",
+      "note": "HRH Crown Prince; Minister for His Majesty's Armed Forces (listed as the defence post)"
+     },
+     {
+      "role": "Finance",
+      "name": "Vika Sivoki Lavemaau",
+      "source": "https://parliament.gov.to/en/members/cabinet-ministers-1/hon-vika-sivoki-lavemaau",
+      "note": "Minister for Finance & National Planning; appointed 2026"
+     },
+     {
+      "role": "Interior",
+      "name": "Fane Fotu Fituafe",
+      "source": "https://parliament.gov.to/en/members/cabinet-ministers-1/hon-fane-fotu-fituafe",
+      "note": "Minister for Internal Affairs, Employment, Women, Social Protection, Youth and Sports"
+     },
+     {
+      "role": "Labour",
+      "name": "Fane Fotu Fituafe",
+      "source": "https://parliament.gov.to/en/members/cabinet-ministers-1/hon-fane-fotu-fituafe",
+      "note": "Minister for Employment (same minister as Internal Affairs)"
+     },
+     {
+      "role": "Health",
+      "name": "Siale 'Akau'ola",
+      "source": "https://parliament.gov.to/en/members/cabinet-ministers-1/hon-siale-akauola",
+      "note": "Minister for Health; first appointed 2026"
+     },
+     {
+      "role": "Environment",
+      "name": "Fatafehi Fakafānua",
+      "source": "https://parliament.gov.to/en/members/cabinet-ministers-1/lord-fakafanua",
+      "note": "Prime Minister, also Minister for Meteorology, Energy, Information, Disaster Management, Environment, Communications and Climate Change (MEIDECC)"
+     }
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-11-20",
+      "what": "Legislative election",
+      "source": "https://en.wikipedia.org/wiki/2025_Tongan_general_election"
+     },
+     "next": {
+      "date": "2029",
+      "what": "Legislative election (legal deadline: by 2029)",
+      "source": "https://en.wikipedia.org/wiki/Legislative_Assembly_of_Tonga"
+     }
+    },
+    "notes": "Script chamber had 3 groups (People's Representatives 17, Ex officio 3, Nobles' Representatives 9; all independents, no parties), kept. Sides 'none': Wikipedia lists all 29 as independents and no source given states an alignment. Official Legislative Assembly site (parliament.gov.to) read: Cabinet Ministers list and each minister's profile (portfolio lines), used for the cabinet and the Prime Minister. The Wikipedia Cabinet of Tonga article is out of date (its table still shows Aisake Eke as PM), so it was not used for posts. Ministry sites (pmo.gov.to 403; mic.gov.to, health.gov.to, mof.gov.to, mfa.gov.to unreachable or under maintenance) not usable. Palace site unreachable, so the monarch comes from the Wikipedia Tonga infobox. Seat counts are the Wikipedia composition; official member pages were read but did not give a seat count, so not confirmed. The Crown Prince holds both Diplomatic Services and Armed Forces; the same minister's name is given for Foreign affairs and Defence. Fituafe holds Internal Affairs and Employment (Labour). Lord Fakafanua holds Prime Minister and MEIDECC (Environment). Checker flags left on purpose: the three rows are Tonga's independent blocs (members elected as individuals, not parties), so side 'none' and position null are correct; no party exists to position. Their chamber rows keep the Wikipedia labels.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Tonga",
+     "https://en.wikipedia.org/wiki/Legislative_Assembly_of_Tonga",
+     "https://parliament.gov.to/",
+     "https://parliament.gov.to/en/members/cabinet-ministers-1",
+     "https://parliament.gov.to/en/members/cabinet-ministers-1/lord-fakafanua",
+     "https://parliament.gov.to/en/members/cabinet-ministers-1/hrh-crown-prince-tupouto-a-ulukalala",
+     "https://parliament.gov.to/en/members/cabinet-ministers-1/hon-vika-sivoki-lavemaau",
+     "https://parliament.gov.to/en/members/cabinet-ministers-1/hon-fane-fotu-fituafe",
+     "https://parliament.gov.to/en/members/cabinet-ministers-1/hon-siale-akauola",
+     "https://en.wikipedia.org/wiki/2025_Tongan_general_election",
+     "https://en.wikipedia.org/wiki/Cabinet_of_Tonga"
+    ]
+   },
+   "issues": [
+    "Tonga (P092): ministers from parliament.gov.to profiles; seat counts unconfirmed officially."
+   ]
+  }
+ ]
+}

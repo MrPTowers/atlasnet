@@ -1,0 +1,137 @@
+{
+ "job": "P069",
+ "countries": [
+  {
+   "country": "Falkland Islands",
+   "territory": true,
+   "sovereign": "United Kingdom",
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Falkland_Islands&oldid=1392638109",
+    "chambers": [
+     {
+      "name": "Legislative Assembly of the Falkland Islands",
+      "article": "Legislative Assembly of the Falkland Islands",
+      "type": "unicameral",
+      "total": 12,
+      "source": "https://en.wikipedia.org/w/index.php?title=Legislative_Assembly_of_the_Falkland_Islands&oldid=1388821051",
+      "sourceType": "wikipedia",
+      "parties": [],
+      "flags": [
+       "groups add to 0, infobox seats 12"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "country": "Solomon Islands",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Solomon_Islands&oldid=1392564843",
+    "chambers": [
+     {
+      "name": "National Parliament of Solomon Islands",
+      "article": "National Parliament of Solomon Islands",
+      "type": "unicameral",
+      "total": 50,
+      "source": "https://en.wikipedia.org/w/index.php?title=National_Parliament_of_Solomon_Islands&oldid=1388747399",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Solomon Islands Democratic Party",
+        "short": "SIDP",
+        "seats": 11,
+        "article": "Solomon Islands Democratic Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (11)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Solomon_Islands_Democratic_Party&oldid=1392519377"
+       },
+       {
+        "name": "Ownership, Unity and Responsibility Party",
+        "short": "OUR Party",
+        "seats": 15,
+        "article": "Ownership, Unity and Responsibility Party",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (28)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Solomon Islands United Party",
+        "short": "UP",
+        "seats": 6,
+        "article": "Solomon Islands United Party",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (28)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "People First Party",
+        "short": "PFP",
+        "seats": 3,
+        "article": "People First Party (Solomon Islands)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (28)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Kadere Party",
+        "short": "Kadere",
+        "seats": 1,
+        "article": "Kadere Party",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (28)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Democratic Alliance Party",
+        "short": "DAP",
+        "seats": 1,
+        "article": "Democratic Alliance Party (Solomon Islands)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (28)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Umi for Change Party",
+        "short": "U4C",
+        "seats": 1,
+        "article": "Umi for Change Party",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (28)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Solomon Islands Party for Rural Advancement",
+        "short": "SIPRA",
+        "seats": 1,
+        "article": "Solomon Islands Party for Rural Advancement",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (28)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 11,
+        "article": "Independent politician",
+        "wikiBloc": "none",
+        "wikiHeading": "Independent (11)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  }
+ ]
+}

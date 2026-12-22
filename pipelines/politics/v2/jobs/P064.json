@@ -1,0 +1,106 @@
+{
+ "job": "P064",
+ "countries": [
+  {
+   "country": "Equatorial Guinea",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Equatorial_Guinea&oldid=1392670450",
+    "chambers": [
+     {
+      "name": "Senate",
+      "article": "Senate (Equatorial Guinea)",
+      "type": "upper",
+      "total": 55,
+      "source": "https://en.wikipedia.org/w/index.php?title=Senate_%28Equatorial_Guinea%29&oldid=1388757483",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Democratic Party of Equatorial Guinea",
+        "short": "Democratic Party of Equatorial Guinea",
+        "seats": 55,
+        "article": "Democratic Party of Equatorial Guinea",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (55)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Party_of_Equatorial_Guinea&oldid=1390770565"
+       }
+      ],
+      "flags": []
+     },
+     {
+      "name": "Chamber of Deputies",
+      "article": "Chamber of Deputies (Equatorial Guinea)",
+      "type": "lower",
+      "total": 100,
+      "source": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_%28Equatorial_Guinea%29&oldid=1388746603",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Democratic Party of Equatorial Guinea",
+        "short": "Democratic Party of Equatorial Guinea",
+        "seats": 100,
+        "article": "Democratic Party of Equatorial Guinea",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (100)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Party_of_Equatorial_Guinea&oldid=1390770565"
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  },
+  {
+   "country": "Sierra Leone",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Sierra_Leone&oldid=1391288902",
+    "chambers": [
+     {
+      "name": "Parliament of Sierra Leone",
+      "article": "Parliament of Sierra Leone",
+      "type": "unicameral",
+      "total": 149,
+      "source": "https://en.wikipedia.org/w/index.php?title=Parliament_of_Sierra_Leone&oldid=1388746644",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Sierra Leone People's Party",
+        "short": "Sierra Leone People's Party",
+        "seats": 81,
+        "article": "Sierra Leone People's Party",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Sierra_Leone_People%27s_Party&oldid=1389898792"
+       },
+       {
+        "name": "All People's Congress",
+        "short": "All People's Congress",
+        "seats": 54,
+        "article": "All People's Congress",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=All_People%27s_Congress&oldid=1388976625"
+       },
+       {
+        "name": "Paramount chief",
+        "short": "Paramount chiefs",
+        "seats": 14,
+        "article": "Paramount chief",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  }
+ ]
+}

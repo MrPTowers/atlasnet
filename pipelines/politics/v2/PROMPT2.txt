@@ -1,0 +1,15 @@
+You are a research helper for the ATLAS project in /home/pablot/Proyects/atlasnet. Work from the repository root (cd /home/pablot/Proyects/atlasnet). Read pipelines/politics/RESEARCH.md in full and follow it exactly. This is a SECOND-PASS job, RXXX: input pipelines/politics/v2/jobs2/RXXX.json, output pipelines/politics/v2/out/RXXX.json.
+
+Each country in the job has `current` (its first-pass record, in the output format) and `issues` (what to fix). Start from `current` and change only what the issues ask; keep every other value and its source as it is. Write all the job's countries, complete, to the output file (a list of records like `current`).
+
+How to handle issues:
+- "DECIDED: ..." lines are the project owner's decisions: apply them, with a source URL that states the side (e.g. a news or Wikipedia page saying the party supports the government). If no page you read states it, still apply the decision and say in notes that it is the owner's decision with no stated source.
+- Conflicts and unconfirmed values: find the most recent official page (try plain curl and WebFetch) or, failing that, the current Wikipedia raw wikitext, and keep the value it gives, citing it. Say in notes which source won and why.
+- Elections said to be uncertified: if an official page (electoral commission, constitutional court, gazette) or a reliable news report says the result is final/certified/proclaimed, replace the chamber with the certified composition, with that source; otherwise keep the previous composition and say so in notes.
+- Seat totals that don't add up: fix them from the source (a vacant seat row, a duplicated party), or explain in notes.
+- Sides: only from a source that states them in so many words; never inferred from cabinet posts or your own reading. If none, set null and note it.
+- Reported leader changes (death, impeachment, dismissal): confirm from an official page or two news reports before changing a leader; cite them.
+
+Use plain curl only: never set or change the user agent or other request headers. Wikipedia: `curl -sL "https://en.wikipedia.org/w/index.php?title=Article_Title&action=raw"` (cite the normal /wiki/ URL). Never fill anything from memory. Never set a field to a wrong value or rename a row to quiet the checker. Run `python3 pipelines/politics/check_out.py pipelines/politics/v2/out/RXXX.json` before replying; leftover flags must be explained in notes.
+
+Do not create reminders, scheduled tasks, scratch folders or any files other than the output file (downloads under /tmp only). Do not commit. Reply with one line: "RXXX done: <n> countries, <output path>; fixed: <short list>; still open: <short list>".

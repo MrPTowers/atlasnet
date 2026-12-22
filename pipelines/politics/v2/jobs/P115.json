@@ -1,0 +1,107 @@
+{
+ "job": "P115",
+ "countries": [
+  {
+   "country": "Libya",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Libya&oldid=1392544054",
+    "chambers": [
+     {
+      "name": "High Council of State",
+      "article": "High Council of State (Libya)",
+      "type": "unicameral",
+      "total": 145,
+      "source": "https://en.wikipedia.org/w/index.php?title=High_Council_of_State_%28Libya%29&oldid=1388761341",
+      "sourceType": "wikipedia",
+      "parties": [],
+      "flags": [
+       "groups add to 0, infobox seats 145"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "country": "Åland",
+   "territory": true,
+   "sovereign": "Finland",
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=%C3%85land&oldid=1391204531",
+    "chambers": [
+     {
+      "name": "Parliament of Åland",
+      "article": "Parliament of Åland",
+      "type": "unicameral",
+      "total": 30,
+      "source": "https://en.wikipedia.org/w/index.php?title=Parliament_of_%C3%85land&oldid=1388743532",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Liberals for Åland",
+        "short": "Liberals for Åland",
+        "seats": 9,
+        "article": "Liberals for Åland",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (20)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Åland Centre",
+        "short": "Åland Centre",
+        "seats": 7,
+        "article": "Åland Centre",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (20)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=%C3%85land_Centre&oldid=1388978628"
+       },
+       {
+        "name": "Åland Social Democrats",
+        "short": "Åland Social Democrats",
+        "seats": 4,
+        "article": "Åland Social Democrats",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (20)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=%C3%85land_Social_Democrats&oldid=1388978636"
+       },
+       {
+        "name": "Non-aligned Coalition",
+        "short": "Non-aligned Coalition",
+        "seats": 5,
+        "article": "Non-aligned Coalition",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (10)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Non-aligned_Coalition&oldid=1388978646"
+       },
+       {
+        "name": "Moderate Coalition for Åland",
+        "short": "Moderate Coalition for Åland",
+        "seats": 4,
+        "article": "Moderate Coalition for Åland",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (10)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Moderate_Coalition_for_%C3%85land&oldid=1389021982"
+       },
+       {
+        "name": "Sustainable Initiative",
+        "short": "Sustainable Initiative",
+        "seats": 1,
+        "article": "Sustainable Initiative",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (10)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  }
+ ]
+}

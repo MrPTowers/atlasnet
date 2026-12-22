@@ -1,0 +1,105 @@
+{
+ "job": "P065",
+ "countries": [
+  {
+   "country": "Eritrea",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Eritrea&oldid=1391535212",
+    "chambers": [
+     {
+      "name": "National Assembly",
+      "article": "National Assembly (Eritrea)",
+      "type": "unicameral",
+      "total": 150,
+      "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Eritrea%29&oldid=1392533874",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "People's Front for Democracy and Justice",
+        "short": "People's Front for Democracy and Justice",
+        "seats": 75,
+        "article": "People's Front for Democracy and Justice",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_Front_for_Democracy_and_Justice&oldid=1388968628"
+       },
+       {
+        "name": "Appointed",
+        "short": "Appointed",
+        "seats": 75,
+        "article": null,
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  },
+  {
+   "country": "Singapore",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Singapore&oldid=1392656697",
+    "chambers": [
+     {
+      "name": "Parliament of Singapore",
+      "article": "Parliament of Singapore",
+      "type": "unicameral",
+      "total": 108,
+      "source": "https://en.wikipedia.org/w/index.php?title=Parliament_of_Singapore&oldid=1390918894",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "People's Action Party",
+        "short": "PAP",
+        "seats": 86,
+        "article": "People's Action Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_Action_Party&oldid=1390286020"
+       },
+       {
+        "name": "Workers' Party",
+        "short": "WP",
+        "seats": 12,
+        "article": "Workers' Party (Singapore)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Workers%27_Party_%28Singapore%29&oldid=1388969365"
+       },
+       {
+        "name": "NMPs",
+        "short": "NMPs",
+        "seats": 9,
+        "article": null,
+        "wikiBloc": "none",
+        "wikiHeading": "Nominated",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Vacant",
+        "short": "Vacant",
+        "seats": 1,
+        "article": null,
+        "wikiBloc": "none",
+        "wikiHeading": "Vacant",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  }
+ ]
+}

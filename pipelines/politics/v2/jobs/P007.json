@@ -1,0 +1,476 @@
+{
+ "job": "P007",
+ "countries": [
+  {
+   "country": "Algeria",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Algeria&oldid=1392531985",
+    "chambers": [
+     {
+      "name": "Council of the Nation",
+      "article": "Council of the Nation",
+      "type": "upper",
+      "total": 174,
+      "source": "https://en.wikipedia.org/w/index.php?title=Council_of_the_Nation&oldid=1388746974",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "National Liberation Front",
+        "short": "FLN",
+        "seats": 41,
+        "article": "National Liberation Front (Algeria)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (66)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Liberation_Front_%28Algeria%29&oldid=1388968563"
+       },
+       {
+        "name": "National Rally for Democracy",
+        "short": "RND",
+        "seats": 25,
+        "article": "National Rally for Democracy (Algeria)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (66)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_National_Rally&oldid=1388968397"
+       },
+       {
+        "name": "Future Front",
+        "short": "FM",
+        "seats": 15,
+        "article": "Future Front",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (35)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Future_Front&oldid=1389029831"
+       },
+       {
+        "name": "National Construction Movement",
+        "short": "Binaa",
+        "seats": 7,
+        "article": "National Construction Movement",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (35)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Construction_Movement&oldid=1389031813"
+       },
+       {
+        "name": "Socialist Forces Front",
+        "short": "FFS",
+        "seats": 4,
+        "article": "Socialist Forces Front",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (35)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Socialist_Forces_Front&oldid=1388976595"
+       },
+       {
+        "name": "Movement of Society for Peace",
+        "short": "MSP",
+        "seats": 4,
+        "article": "Movement of Society for Peace",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (35)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Movement_of_Society_for_Peace&oldid=1388968517"
+       },
+       {
+        "name": "Voice of the People",
+        "short": "PVP",
+        "seats": 2,
+        "article": "Voice of the People (Algeria)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (35)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Voice_of_the_People_%28Algeria%29&oldid=1389034091"
+       },
+       {
+        "name": "Rally for Hope for Algeria",
+        "short": "TAJ",
+        "seats": 2,
+        "article": "Rally for Hope for Algeria",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (35)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Rally_for_Hope_for_Algeria&oldid=1389029832"
+       },
+       {
+        "name": "New Dawn",
+        "short": "PFJ",
+        "seats": 1,
+        "article": "New Dawn (Algeria)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (35)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=New_Dawn_%28Algeria%29&oldid=1389017591"
+       },
+       {
+        "name": "Appointed Members",
+        "short": "Appointed Members",
+        "seats": 58,
+        "article": null,
+        "wikiBloc": "none",
+        "wikiHeading": "Others (73)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 15,
+        "article": "Independent politician",
+        "wikiBloc": "none",
+        "wikiHeading": "Others (73)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     },
+     {
+      "name": "People's National Assembly",
+      "article": "People's National Assembly",
+      "type": "lower",
+      "total": 407,
+      "source": "https://en.wikipedia.org/w/index.php?title=People%27s_National_Assembly&oldid=1388745872",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "National Liberation Front",
+        "short": "FLN",
+        "seats": 90,
+        "article": "National Liberation Front (Algeria)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (164)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Liberation_Front_%28Algeria%29&oldid=1388968563"
+       },
+       {
+        "name": "Democratic National Rally",
+        "short": "RND",
+        "seats": 74,
+        "article": "Democratic National Rally",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (164)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_National_Rally&oldid=1388968397"
+       },
+       {
+        "name": "Future Front",
+        "short": "FM",
+        "seats": 56,
+        "article": "Future Front",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (208)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Future_Front&oldid=1389029831"
+       },
+       {
+        "name": "Movement of Society for Peace",
+        "short": "MSP",
+        "seats": 43,
+        "article": "Movement of Society for Peace",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (208)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Movement_of_Society_for_Peace&oldid=1388968517"
+       },
+       {
+        "name": "National Construction Movement",
+        "short": "El Binaa",
+        "seats": 40,
+        "article": "National Construction Movement",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (208)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Construction_Movement&oldid=1389031813"
+       },
+       {
+        "name": "Voice of the People",
+        "short": "PVP",
+        "seats": 15,
+        "article": "Voice of the People (Algeria)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (208)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Voice_of_the_People_%28Algeria%29&oldid=1389034091"
+       },
+       {
+        "name": "Socialist Forces Front",
+        "short": "FFS",
+        "seats": 12,
+        "article": "Socialist Forces Front",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (208)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Socialist_Forces_Front&oldid=1388976595"
+       },
+       {
+        "name": "New Dawn",
+        "short": "PFD",
+        "seats": 6,
+        "article": "New Dawn (Algeria)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (208)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=New_Dawn_%28Algeria%29&oldid=1389017591"
+       },
+       {
+        "name": "Freedom and Justice Party",
+        "short": "PLJ",
+        "seats": 6,
+        "article": "Freedom and Justice Party (Algeria)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (208)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Freedom_and_Justice_Party_%28Algeria%29&oldid=1389041417"
+       },
+       {
+        "name": "Dignity Party",
+        "short": "El Karama",
+        "seats": 5,
+        "article": "Dignity Party (Algeria)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (208)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Dignity_Party_%28Algeria%29&oldid=1389041419"
+       },
+       {
+        "name": "Justice and Development Front",
+        "short": "FJD",
+        "seats": 4,
+        "article": "Justice and Development Front",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (208)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Justice_and_Development_Front&oldid=1389022412"
+       },
+       {
+        "name": "Rally for Culture and Democracy",
+        "short": "RCD",
+        "seats": 4,
+        "article": "Rally for Culture and Democracy",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (208)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Rally_for_Culture_and_Democracy&oldid=1388968533"
+       },
+       {
+        "name": "Jil Jadid",
+        "short": "Jil Jadid",
+        "seats": 3,
+        "article": "Jil Jadid",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (208)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Jil_Jadid&oldid=1389040954"
+       },
+       {
+        "name": "Workers' Party",
+        "short": "PT",
+        "seats": 3,
+        "article": "Workers' Party (Algeria)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (208)",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Workers%27_Party_%28Algeria%29&oldid=1388968521"
+       },
+       {
+        "name": "Rally for Hope for Algeria",
+        "short": "TAJ",
+        "seats": 3,
+        "article": "Rally for Hope for Algeria",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (208)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Rally_for_Hope_for_Algeria&oldid=1389029832"
+       },
+       {
+        "name": "Islamic Renaissance Movement",
+        "short": "MRI",
+        "seats": 2,
+        "article": "Islamic Renaissance Movement",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (208)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Islamic_Renaissance_Movement&oldid=1388968524"
+       },
+       {
+        "name": "National Unity and Development Party",
+        "short": "PUND",
+        "seats": 1,
+        "article": "National Unity and Development Party",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (208)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Unity_and_Development_Party&oldid=1389041427"
+       },
+       {
+        "name": "New Algeria Front",
+        "short": "FAN",
+        "seats": 1,
+        "article": "New Algeria Front",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (208)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=New_Algeria_Front&oldid=1389041432"
+       },
+       {
+        "name": "Good Governance Front",
+        "short": "FBG",
+        "seats": 1,
+        "article": "Good Governance Front",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (208)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Good_Governance_Front&oldid=1389041437"
+       },
+       {
+        "name": "Party of Algerian Renewal",
+        "short": "PRA",
+        "seats": 1,
+        "article": "Party of Algerian Renewal",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (208)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "National Republican Alliance",
+        "short": "ANR",
+        "seats": 1,
+        "article": "National Republican Alliance",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (208)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Free Citizens' Front",
+        "short": "FCL",
+        "seats": 1,
+        "article": "Free Citizens' Front",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (208)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Free_Citizens%27_Front&oldid=1389041440"
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 33,
+        "article": "Independent politician",
+        "wikiBloc": "none",
+        "wikiHeading": "Others (35)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Vacant",
+        "short": "Vacant",
+        "seats": 2,
+        "article": null,
+        "wikiBloc": "none",
+        "wikiHeading": "Others (35)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  },
+  {
+   "country": "Luxembourg",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Luxembourg&oldid=1391975841",
+    "chambers": [
+     {
+      "name": "Chamber of Deputies",
+      "article": "Chamber of Deputies (Luxembourg)",
+      "type": "unicameral",
+      "total": 60,
+      "source": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_%28Luxembourg%29&oldid=1392053825",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Christian Social People's Party",
+        "short": "CSV",
+        "seats": 21,
+        "article": "Christian Social People's Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Frieden-Bettel Cabinet) (35)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Christian_Social_People%27s_Party&oldid=1388969750"
+       },
+       {
+        "name": "Democratic Party",
+        "short": "DP",
+        "seats": 14,
+        "article": "Democratic Party (Luxembourg)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Frieden-Bettel Cabinet) (35)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Party_%28Luxembourg%29&oldid=1390119749"
+       },
+       {
+        "name": "Luxembourg Socialist Workers' Party",
+        "short": "LSAP",
+        "seats": 12,
+        "article": "Luxembourg Socialist Workers' Party",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (25)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Luxembourg_Socialist_Workers%27_Party&oldid=1388969950"
+       },
+       {
+        "name": "Alternative Democratic Reform Party",
+        "short": "ADR",
+        "seats": 5,
+        "article": "Alternative Democratic Reform Party",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (25)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Alternative_Democratic_Reform_Party&oldid=1392647425"
+       },
+       {
+        "name": "The Greens",
+        "short": "Greens",
+        "seats": 4,
+        "article": "The Greens (Luxembourg)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (25)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=The_Greens_%28Luxembourg%29&oldid=1390529936"
+       },
+       {
+        "name": "Pirate Party Luxembourg",
+        "short": "Pirates",
+        "seats": 2,
+        "article": "Pirate Party Luxembourg",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (25)",
+        "position": "big-tent",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Pirate_Party_Luxembourg&oldid=1389008233"
+       },
+       {
+        "name": "The Left",
+        "short": "The Left",
+        "seats": 2,
+        "article": "The Left (Luxembourg)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (25)",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=The_Left_%28Luxembourg%29&oldid=1391970015"
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "job": "P053",
+ "countries": [
+  {
+   "country": "Cyprus",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Cyprus&oldid=1392563872",
+    "chambers": [
+     {
+      "name": "House of Representatives",
+      "article": "House of Representatives (Cyprus)",
+      "type": "unicameral",
+      "total": 56,
+      "source": "https://en.wikipedia.org/w/index.php?title=House_of_Representatives_%28Cyprus%29&oldid=1391994592",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Democratic Party",
+        "short": "DIKO",
+        "seats": 8,
+        "article": "Democratic Party (Cyprus)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (8)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Party_%28Cyprus%29&oldid=1391930055"
+       },
+       {
+        "name": "Democratic Rally",
+        "short": "DISY",
+        "seats": 17,
+        "article": "Democratic Rally",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (48)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Rally&oldid=1391930307"
+       },
+       {
+        "name": "Progressive Party of Working People",
+        "short": "AKEL",
+        "seats": 15,
+        "article": "Progressive Party of Working People",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (48)",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Progressive_Party_of_Working_People&oldid=1391932504"
+       },
+       {
+        "name": "ELAM",
+        "short": "ELAM",
+        "seats": 8,
+        "article": "ELAM (Cyprus)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (48)",
+        "position": "far-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=ELAM_%28Cyprus%29&oldid=1389011329"
+       },
+       {
+        "name": "ALMA – Citizens for Cyprus",
+        "short": "ALMA",
+        "seats": 4,
+        "article": "ALMA – Citizens for Cyprus",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (48)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=ALMA_%E2%80%93_Citizens_for_Cyprus&oldid=1389041095"
+       },
+       {
+        "name": "Direct Democracy Cyprus",
+        "short": "ADK",
+        "seats": 3,
+        "article": "Direct Democracy Cyprus",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (48)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": [
+       "groups add to 55, infobox seats 56"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "country": "Qatar",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Qatar&oldid=1391461041",
+    "chambers": [
+     {
+      "name": "Shura Council of Qatar",
+      "article": "Shura Council of Qatar",
+      "type": "unicameral",
+      "total": 45,
+      "source": "https://en.wikipedia.org/w/index.php?title=Shura_Council_of_Qatar&oldid=1388747416",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Appointed by Emir",
+        "short": "Appointed by Emir",
+        "seats": 45,
+        "article": null,
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  }
+ ]
+}

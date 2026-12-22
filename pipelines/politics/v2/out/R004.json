@@ -1,0 +1,595 @@
+[
+ {
+  "country": "Central African Republic",
+  "system": {
+   "value": "Semi-presidential republic",
+   "source": "https://en.wikipedia.org/w/index.php?title=Politics_of_the_Central_African_Republic&action=raw"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Faustin-Archange Touadéra",
+    "source": "https://www.aljazeera.com/news/2026/1/5/central-african-republics-touadera-wins-third-presidential-term"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Félix Moloua",
+    "source": "https://fr.apanews.net/news/rca-felix-moloua-reprend-les-renes-du-gouvernement-de-la-septieme-republique/",
+    "note": "reappointed by decree 15 May 2026"
+   }
+  },
+  "ruling": {
+   "value": "United Hearts Movement (MCU) and the presidential camp",
+   "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_(Central_African_Republic)&action=raw"
+  },
+  "chambers": [
+   {
+    "name": "National Assembly of the Central African Republic",
+    "type": "lower",
+    "total": 140,
+    "source": "https://en.wikipedia.org/w/index.php?title=2020%E2%80%9321_Central_African_general_election&action=raw",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "United Hearts Movement",
+      "short": "MCU",
+      "seats": 41,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Politics_of_the_Central_African_Republic"
+     },
+     {
+      "name": "National Convergence \"Kwa Na Kwa\"",
+      "short": "KNK",
+      "seats": 10,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Central_African_general_election"
+     },
+     {
+      "name": "Movement for the Liberation of the Central African People",
+      "short": "MLPC",
+      "seats": 8,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/wiki/Movement_for_the_Liberation_of_the_Central_African_People",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Central_African_general_election"
+     },
+     {
+      "name": "Union for Central African Renewal",
+      "short": "URCA",
+      "seats": 7,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/wiki/Union_for_Central_African_Renewal",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Central_African_Republic)"
+     },
+     {
+      "name": "National Movement of Independents",
+      "short": "National Movement of Independents",
+      "seats": 7,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Central_African_general_election"
+     },
+     {
+      "name": "Central African Democratic Rally",
+      "short": "Central African Democratic Rally",
+      "seats": 5,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/wiki/Central_African_Democratic_Rally",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Central_African_general_election"
+     },
+     {
+      "name": "Path of Hope",
+      "short": "Path of Hope",
+      "seats": 3,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Central_African_general_election"
+     },
+     {
+      "name": "African Party for Radical Transformation and Integration of States",
+      "short": "PATRIE",
+      "seats": 3,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Central_African_general_election"
+     },
+     {
+      "name": "Renaissance for Sustainable Development",
+      "short": "Renaissance for Sustainable Development",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Central_African_general_election"
+     },
+     {
+      "name": "New Impetus for Central Africa",
+      "short": "New Impetus for Central Africa",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Central_African_general_election"
+     },
+     {
+      "name": "Movement for Democracy and Development",
+      "short": "Movement for Democracy and Development",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Central_African_general_election"
+     },
+     {
+      "name": "Party for Democratic Governance",
+      "short": "Party for Democratic Governance",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Central_African_general_election"
+     },
+     {
+      "name": "Action Party for Development",
+      "short": "PAD",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Central_African_general_election"
+     },
+     {
+      "name": "National Union of Republican Democrats",
+      "short": "National Union of Republican Democrats",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Central_African_general_election"
+     },
+     {
+      "name": "Central Africa for Us All",
+      "short": "Central Africa for Us All",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Central_African_general_election"
+     },
+     {
+      "name": "Transformation through Action Initiative",
+      "short": "Transformation through Action Initiative",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Central_African_general_election"
+     },
+     {
+      "name": "Party for Democracy and Solidarity–Kélémba",
+      "short": "PDSK",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Central_African_general_election"
+     },
+     {
+      "name": "Alliance for Democracy and Progress",
+      "short": "Alliance for Democracy and Progress",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Central_African_general_election"
+     },
+     {
+      "name": "Central African Party for Integrated Development",
+      "short": "Central African Party for Integrated Development",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Central_African_general_election"
+     },
+     {
+      "name": "National Union for Democracy and Progress",
+      "short": "UNDP",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Central_African_general_election"
+     },
+     {
+      "name": "Democratic Movement for the Renaissance and Evolution of Central Africa",
+      "short": "Democratic Movement for the Renaissance and Evolution of Central Africa",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Central_African_general_election"
+     },
+     {
+      "name": "Union for Renaissance and Development",
+      "short": "Union for Renaissance and Development",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Central_African_general_election"
+     },
+     {
+      "name": "Socialist Party",
+      "short": "PS",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Central_African_general_election"
+     },
+     {
+      "name": "Kodro Ti Mo Kozo Si Movement",
+      "short": "Kodro Ti Mo Kozo Si Movement",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Central_African_general_election"
+     },
+     {
+      "name": "Independents",
+      "short": "Independents",
+      "seats": 35,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": null
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Sylvie Baïpo-Temon",
+    "source": "https://www.afrique-sur7.fr/centrafrique-nouveau-gouvernement-la-liste-est-connue-depuis-jeudi",
+    "note": "Minister of Foreign Affairs and Central Africans Abroad; retained in May 2026 government"
+   },
+   {
+    "role": "Defence",
+    "name": "Claude Rameaux Bireau",
+    "source": "https://www.afrique-sur7.fr/centrafrique-nouveau-gouvernement-la-liste-est-connue-depuis-jeudi",
+    "note": "Minister of National Defence and Army Reconstruction; retained (per news summary)"
+   },
+   {
+    "role": "Finance",
+    "name": "Hervé Ndoba",
+    "source": "https://www.afrique-sur7.fr/centrafrique-nouveau-gouvernement-la-liste-est-connue-depuis-jeudi",
+    "note": "Minister of Finance and Budget; retained (per news summary)"
+   },
+   {
+    "role": "Interior",
+    "name": "Bienvenu Nzokoue",
+    "source": "https://www.afrique-sur7.fr/centrafrique-nouveau-gouvernement-la-liste-est-connue-depuis-jeudi",
+    "note": "Minister of the Interior and Public Security (per news summary)"
+   },
+   {
+    "role": "Labour",
+    "name": null,
+    "source": null,
+    "note": "Not found: the 2026 list names no labour minister in any source read (gouv.cf lists are 2016-2024; Wikipedia council page is as of 2022)"
+   },
+   {
+    "role": "Health",
+    "name": null,
+    "source": null,
+    "note": "Not found in any source read for the 2026 government (gouv.cf lists are old)"
+   },
+   {
+    "role": "Environment",
+    "name": null,
+    "source": null,
+    "note": "Not found in any source read for the 2026 government (gouv.cf lists are old)"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-12-28",
+    "what": "Presidential and legislative elections",
+    "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_(Central_African_Republic)&action=raw"
+   },
+   "next": {
+    "date": "2032",
+    "what": "Next presidential and legislative elections (seven-year terms from the Dec 2025 vote; no date set)",
+    "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Central_African_general_election"
+   }
+  },
+  "notes": "Chamber restored from the last certified composition: the 2021 National Assembly result (140 seats, 25 rows, sum checked) from the 2020-21 Central African general election article, since the 26 April 2026 runoff results were delayed for 70 constituencies (ANE strike, Africanews 6 May 2026) and no proclamation of final legislative results was found. The Dec 2025 IPU count (MCU 50, 68 of 140) is not used as it is provisional. Sides: MCU gov as ruling party (Politics article); URCA opp (leader of the opposition named in the assembly article); every other party opp by the default rule, which the 2021 sources do not state one by one; Independents none. Positions: copied from the English infobox only where a party's infobox gives one (MLPC left-wing as left, URCA centre, CAD centre-left to left-wing as centre-left); other parties null. Labour, Health and Environment: no 2026 holder found in the sources read (official gouv.cf pages list 2016-2024 ministers; the Wikipedia council page is as of 2022, so not used). Next election: 2032 from the seven-year terms of the president and members (Wikipedia election and assembly articles). Official URLs tried: gouv.cf/article/62/les-ministres (curl, old 2016-2024 list). Earlier notes still apply: the PM, Foreign, Defence, Finance and Interior posts come from May 2026 news reports.",
+  "sources": [
+   "https://en.wikipedia.org/w/index.php?title=Politics_of_the_Central_African_Republic&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=National_Assembly_(Central_African_Republic)&action=raw",
+   "https://fr.apanews.net/news/rca-felix-moloua-reprend-les-renes-du-gouvernement-de-la-septieme-republique/",
+   "https://www.afrique-sur7.fr/centrafrique-nouveau-gouvernement-la-liste-est-connue-depuis-jeudi",
+   "https://www.gouv.cf/article/62/les-ministres",
+   "https://www.gouv.cf/article/57/composition-du-gouvernement",
+   "https://www.aljazeera.com/news/2026/1/5/central-african-republics-touadera-wins-third-presidential-term",
+   "https://www.cia.gov/resources/world-leaders/historical-data/2026-july/central-african-republic/",
+   "https://en.wikipedia.org/w/index.php?title=2020%E2%80%9321_Central_African_general_election&action=raw",
+   "https://en.wikipedia.org/wiki/2020%E2%80%9321_Central_African_general_election",
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_Central_African_general_election",
+   "https://en.wikipedia.org/wiki/National_Assembly_(Central_African_Republic)",
+   "https://www.africanews.com/2026/05/06/strike-delays-release-of-election-results-in-central-african-republic/"
+  ]
+ },
+ {
+  "country": "Chad",
+  "system": {
+   "value": "Presidential republic (2023 constitution)",
+   "source": "https://en.wikipedia.org/wiki/Chad"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Mahamat Idriss Déby Itno",
+    "source": "https://presidence.td/"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Allah-Maye Halina",
+    "source": "https://presidence.td/gouvernement-allah-maye-iii-premier-conseil-des-ministres-au-tour-du-chef-de-letat/25255/"
+   }
+  },
+  "ruling": {
+   "value": "Patriotic Salvation Movement (MPS)-led government (Halina III, from 1 Apr 2026)",
+   "source": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III"
+  },
+  "chambers": [
+   {
+    "name": "Senate of Chad",
+    "type": "upper",
+    "total": 69,
+    "source": "https://en.wikipedia.org/w/index.php?title=Senate_of_Chad&oldid=1388775206",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Patriotic Salvation Movement",
+      "short": "MPS",
+      "seats": 63,
+      "position": "big-tent",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Patriotic_Salvation_Movement&oldid=1388968896",
+      "side": "gov",
+      "sideSource": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III"
+     },
+     {
+      "name": "National Rally of Chadian Democrats",
+      "short": "RDNT",
+      "seats": 2,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Rally_of_Chadian_Democrats&oldid=1388986140",
+      "side": "opp",
+      "sideSource": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III"
+     },
+     {
+      "name": "Union for Renewal and Democracy",
+      "short": "URD",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III"
+     },
+     {
+      "name": "Chadian Democratic Union",
+      "short": "UDT",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III"
+     },
+     {
+      "name": "PRET",
+      "short": "PRET",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III"
+     },
+     {
+      "name": "PDI",
+      "short": "PDI",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III"
+     }
+    ],
+    "asOf": "2026-12-21"
+   },
+   {
+    "name": "National Assembly of Chad",
+    "type": "lower",
+    "total": 188,
+    "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_of_Chad&oldid=1388747263",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Patriotic Salvation Movement",
+      "short": "MPS",
+      "seats": 124,
+      "position": "big-tent",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Patriotic_Salvation_Movement&oldid=1388968896",
+      "side": "gov",
+      "sideSource": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III"
+     },
+     {
+      "name": "National Rally of Chadian Democrats",
+      "short": "RDNT",
+      "seats": 11,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Rally_of_Chadian_Democrats&oldid=1388986140",
+      "side": "opp",
+      "sideSource": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III"
+     },
+     {
+      "name": "Rally for Democracy and Progress",
+      "short": "RDP",
+      "seats": 8,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III"
+     },
+     {
+      "name": "National Union for Democracy and Renewal",
+      "short": "UNDR",
+      "seats": 7,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Union_for_Democracy_and_Renewal&oldid=1388977002",
+      "side": "gov",
+      "sideSource": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III"
+     },
+     {
+      "name": "Party for Liberty and Development",
+      "short": "PLD",
+      "seats": 3,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III"
+     },
+     {
+      "name": "Chadian Democratic Union",
+      "short": "UDT",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III"
+     },
+     {
+      "name": "Union for Renewal and Democracy",
+      "short": "URD",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III"
+     },
+     {
+      "name": "National Rally for Development and Progress",
+      "short": "VIVA",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III"
+     },
+     {
+      "name": "National Democratic and Social Convention",
+      "short": "CNDS",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III"
+     },
+     {
+      "name": "Others",
+      "short": "Others",
+      "seats": 30,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": null
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Abdoulaye Sabre Fadoul",
+    "source": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III",
+    "note": "Ministre d'État, Foreign Affairs, African Integration and Chadians Abroad"
+   },
+   {
+    "role": "Defence",
+    "name": "Issakha Malloua Djamous",
+    "source": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III",
+    "note": "Minister of the Armed Forces and Veterans (Armées, Anciens combattants)"
+   },
+   {
+    "role": "Finance",
+    "name": "Tahir Hamid Nguilin",
+    "source": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III",
+    "note": "Ministre d'État, Finance, Budget, Economy, Plan and International Cooperation"
+   },
+   {
+    "role": "Interior",
+    "name": "Ali Ahmat Akhabach",
+    "source": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III",
+    "note": "Minister of Public Security and Immigration"
+   },
+   {
+    "role": "Labour",
+    "name": "Abdoulaye Mbodou Mbami",
+    "source": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III",
+    "note": "Minister of Civil Service and Social Dialogue (Fonction publique et Concertation sociale): closest post to labour; no labour ministry listed"
+   },
+   {
+    "role": "Health",
+    "name": "Abdelmadjid Abderahim",
+    "source": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III",
+    "note": "Minister of Public Health and Prevention"
+   },
+   {
+    "role": "Environment",
+    "name": "Hassan Bakhit Djamous",
+    "source": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III",
+    "note": "Minister of Environment, Fisheries and Sustainable Development"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2024-12-29",
+    "what": "Legislative election",
+    "source": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_tchadiennes_de_2024"
+   },
+   "next": {
+    "date": "2029",
+    "what": "Legislative election (five-year term; no date set)",
+    "source": "https://en.wikipedia.org/wiki/National_Assembly_of_Chad"
+   }
+  },
+  "notes": "Official URLs tried: presidence.td (homepage, government page, Allah-Maye III article of 9 Apr 2026, 1 Feb 2025 council page) loaded with curl; presidence.td/le-gouvernement/ still lists the May 2024 government, so the cabinet comes from the French Wikipedia article 'Gouvernement Halina III' (citing Alwihda, 1 Apr 2026), marked as Wikipedia. The 1 Apr 2026 decree (presidence.td gallery) loads but its text was not readable. Ministers' own sites not reached. Chambers: Senate and National Assembly seats kept from the script (Wikipedia, asOf today); no official composition read. Sides: MPS gov; UNDR and RDP gov because the Halina III cabinet table lists a UNDR minister and an RDP secretary of state (fr.wikipedia); everyone else opp; Others none. Positions null for URD, UDT, PRET, PDI, RDP, PLD, CNDS, VIVA and Others: the Wikipedia infobox gives no position for these parties, so the script's null is kept (no guess). Next legislative date not set: 2029 from the five-year term in the National Assembly article. Official 2024 legislative date (29 Dec) is from fr.wikipedia; the English infobox shows 4 Feb 2025 as election1 (probably the seating/second stage), not used. Certification checked: the Constitutional Council proclaimed the final results of the 29 Dec 2024 legislative elections on 21 Jan 2025 (APA News, https://apanews.net/chad-final-results-of-legislative-elections-announced/; the final count matches the provisional one except one Lac Léré seat), so the National Assembly composition (MPS 124 of 188) is final. Where sources differ on RNDT (11 in Wikipedia and AFP, 12 in another report), the Wikipedia figure of 11 is kept.",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III",
+   "https://presidence.td/",
+   "https://presidence.td/gouvernement-allah-maye-iii-premier-conseil-des-ministres-au-tour-du-chef-de-letat/25255/",
+   "https://presidence.td/le-gouvernement/",
+   "https://presidence.td/gouvernement-du-6-fevrier-1er-conseil-ordinaire-des-ministres/23705/",
+   "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_tchadiennes_de_2024",
+   "https://en.wikipedia.org/wiki/National_Assembly_of_Chad",
+   "https://en.wikipedia.org/wiki/Chad",
+   "https://en.wikipedia.org/wiki/Allamaye_Halina",
+   "https://en.wikipedia.org/wiki/Senate_of_Chad",
+   "https://en.wikipedia.org/w/index.php?title=Chad&action=raw",
+   "https://apanews.net/chad-final-results-of-legislative-elections-announced/"
+  ]
+ }
+]

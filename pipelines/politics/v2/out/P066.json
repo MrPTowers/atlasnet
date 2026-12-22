@@ -1,0 +1,352 @@
+[
+ {
+  "country": "Estonia",
+  "system": {
+   "value": "Unitary parliamentary republic",
+   "source": "https://en.wikipedia.org/wiki/Government_of_Estonia"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Ülle Madise",
+    "source": "https://www.president.ee/en/"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Kristen Michal",
+    "source": "https://www.valitsus.ee/en/"
+   }
+  },
+  "ruling": {
+   "value": "Reform–Estonia 200 coalition",
+   "source": "https://en.wikipedia.org/wiki/Government_of_Estonia"
+  },
+  "chambers": [
+   {
+    "name": "Riigikogu",
+    "type": "unicameral",
+    "total": 101,
+    "source": "https://en.wikipedia.org/w/index.php?title=Riigikogu&oldid=1390627076",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Estonian Reform Party",
+      "short": "Reform",
+      "seats": 38,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Estonian_Reform_Party&oldid=1390147574",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Government_of_Estonia"
+     },
+     {
+      "name": "Estonia 200",
+      "short": "E200",
+      "seats": 11,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Estonia_200&oldid=1389027319",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Government_of_Estonia"
+     },
+     {
+      "name": "Social Democratic Party",
+      "short": "SDE",
+      "seats": 15,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Social_Democratic_Party_%28Estonia%29&oldid=1389932833",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Government_of_Estonia"
+     },
+     {
+      "name": "Isamaa",
+      "short": "Isamaa",
+      "seats": 12,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Isamaa&oldid=1388990567",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Government_of_Estonia"
+     },
+     {
+      "name": "Estonian Centre Party",
+      "short": "Centre",
+      "seats": 10,
+      "position": null,
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Estonian_Centre_Party&oldid=1388968126",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Government_of_Estonia"
+     },
+     {
+      "name": "Conservative People's Party of Estonia",
+      "short": "EKRE",
+      "seats": 9,
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Conservative_People%27s_Party_of_Estonia&oldid=1389244827",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Government_of_Estonia"
+     },
+     {
+      "name": "Parempoolsed",
+      "short": "PP",
+      "seats": 1,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Parempoolsed&oldid=1389395385",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Government_of_Estonia"
+     },
+     {
+      "name": "ERK Party",
+      "short": "EERK",
+      "seats": 1,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=ERK_Party&oldid=1390136272",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Government_of_Estonia"
+     },
+     {
+      "name": "Independents",
+      "short": "Independents",
+      "seats": 4,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Government_of_Estonia"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Margus Tsahkna",
+    "source": "https://www.valitsus.ee/en/"
+   },
+   {
+    "role": "Defence",
+    "name": "Martin Herem",
+    "source": "https://www.valitsus.ee/en/"
+   },
+   {
+    "role": "Finance",
+    "name": "Jürgen Ligi",
+    "source": "https://www.valitsus.ee/en/"
+   },
+   {
+    "role": "Interior",
+    "name": "Igor Taro",
+    "source": "https://www.valitsus.ee/en/",
+    "note": "Minister of the Interior"
+   },
+   {
+    "role": "Labour",
+    "name": null,
+    "source": null,
+    "note": "Not confirmed: valitsus.ee lists Romet Kosenkranius as Minister of Social Affairs, but sm.ee news (curl and WebFetch) names Karmen Joller as the minister. Needs a check."
+   },
+   {
+    "role": "Health",
+    "name": null,
+    "source": null,
+    "note": "Same conflict as Labour: Ministry of Social Affairs minister (Kosenkranius on valitsus.ee, Joller on sm.ee)."
+   },
+   {
+    "role": "Environment",
+    "name": "Erkki Keldo",
+    "source": "https://www.valitsus.ee/en/",
+    "note": "Minister of Energy and the Environment"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2026-09-02",
+    "what": "Presidential election (by the Riigikogu), first round; Ülle Madise elected",
+    "source": "https://www.valimised.ee/en/archive/president-republic-estonia-elections/election-president-republic-2026"
+   },
+   "next": {
+    "date": "2027-03-07",
+    "what": "Riigikogu (parliamentary) election",
+    "source": "https://www.valimised.ee/en/"
+   }
+  },
+  "notes": "Head of state Ülle Madise: president.ee front page calls her President; valimised.ee 2026 page says the Riigikogu elected her on 2 Sep 2026 (71 votes). Government composition and PM from valitsus.ee/en (read with curl and WebFetch). Coalition Reform + Estonia 200 per Wikipedia Government of Estonia (SDE expelled March 2025, 13 ministers: 8 Reform, 5 E200); the official government site does not state party membership. Labour and Health left null: valitsus.ee lists Romet Kosenkranius as Minister of Social Affairs while sm.ee news names Karmen Joller; unresolved. Chamber seats kept from the Wikipedia infobox (script; oldid cited); riigikogu.ee/en/factions only shows the current groups without seat counts, and its faction list page is from 2015. Centre position null: Wikipedia infobox gives centre-left economically and centre-right socially, no single value. Parempoolsed, ERK and Independents positions per script. Foreign affairs, defence, finance, interior, environment from valitsus.ee. Next election 7 Mar 2027 per valimised.ee (Estonian text on the page). Official URLs tried: valitsus.ee/en, riigikogu.ee/en, valimised.ee/en, president.ee/en (curl; all loaded).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Government_of_Estonia",
+   "https://www.valitsus.ee/en/",
+   "https://www.president.ee/en/",
+   "https://www.valimised.ee/en/archive/president-republic-estonia-elections/election-president-republic-2026",
+   "https://www.valimised.ee/en/",
+   "https://www.riigikogu.ee/en/",
+   "https://www.riigikogu.ee/en/factions/",
+   "https://www.sm.ee/en",
+   "https://en.wikipedia.org/wiki/Riigikogu"
+  ]
+ },
+ {
+  "country": "Sint Maarten",
+  "territory": true,
+  "sovereign": "Netherlands",
+  "system": {
+   "value": "Parliamentary constitutional monarchy, constituent country of the Kingdom of the Netherlands",
+   "source": "https://en.wikipedia.org/wiki/Sint_Maarten"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "King (represented locally by the Governor, Ajamu Baly)",
+    "name": "Willem-Alexander",
+    "source": "https://www.governorsintmaarten.com/governor-of-sint-maarten"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Luc Mercelina",
+    "source": "https://en.wikipedia.org/wiki/Luc_Mercelina"
+   }
+  },
+  "ruling": {
+   "value": "Mercelina II coalition (URSM, DP, PFP, SAM)",
+   "source": "https://en.wikipedia.org/wiki/Parliament_of_Sint_Maarten"
+  },
+  "chambers": [
+   {
+    "name": "Parliament of Sint Maarten",
+    "type": "unicameral",
+    "total": 15,
+    "source": "https://www.sxmparliament.org/members",
+    "sourceType": "official",
+    "parties": [
+     {
+      "name": "Unified Resilient St. Maarten Movement",
+      "short": "URSM",
+      "seats": 3,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://thedailyherald.sx/editorial/rise-to-the-occasion-2"
+     },
+     {
+      "name": "Democratic Party Sint Maarten",
+      "short": "DP",
+      "seats": 3,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Party_Sint_Maarten&oldid=1388982127",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Parliament_of_Sint_Maarten"
+     },
+     {
+      "name": "PFP",
+      "short": "PFP",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://thedailyherald.sx/editorial/rise-to-the-occasion-2"
+     },
+     {
+      "name": "SAM",
+      "short": "SAM",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://thedailyherald.sx/editorial/rise-to-the-occasion-2"
+     },
+     {
+      "name": "National Alliance",
+      "short": "NA",
+      "seats": 3,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Alliance_%28Sint_Maarten%29&oldid=1388982149",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Parliament_of_Sint_Maarten"
+     },
+     {
+      "name": "United People's Party",
+      "short": "UPP",
+      "seats": 2,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=United_People%27s_Party_%28Sint_Maarten%29&oldid=1389018687",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Parliament_of_Sint_Maarten"
+     },
+     {
+      "name": "N.O.W.",
+      "short": "N.O.W.",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Parliament_of_Sint_Maarten"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": null,
+    "source": null,
+    "note": "No such post: foreign affairs and defence are Kingdom responsibilities"
+   },
+   {
+    "role": "Defence",
+    "name": null,
+    "source": null,
+    "note": "No such post: defence is a Kingdom responsibility"
+   },
+   {
+    "role": "Finance",
+    "name": null,
+    "source": null,
+    "note": "Not confirmed for Mercelina II: the 2024 list (Marinka Gumbs) is from the first Mercelina cabinet and the editorial says the other ministers are returning without naming them"
+   },
+   {
+    "role": "Interior",
+    "name": null,
+    "source": null,
+    "note": "No interior ministry found; the Prime Minister holds General Affairs"
+   },
+   {
+    "role": "Labour",
+    "name": "Richinel Brug",
+    "source": "https://thedailyherald.sx/editorial/rise-to-the-occasion-2",
+    "note": "Minister of Public Health, Social Development and Labor (VSA), named in the Daily Herald editorial of 26 Nov 2024; not confirmed on an official page"
+   },
+   {
+    "role": "Health",
+    "name": "Richinel Brug",
+    "source": "https://thedailyherald.sx/editorial/rise-to-the-occasion-2",
+    "note": "Minister of Public Health, Social Development and Labor (VSA), as Labour"
+   },
+   {
+    "role": "Environment",
+    "name": "Patrice Gumbs",
+    "source": "https://thedailyherald.sx/editorial/rise-to-the-occasion-2",
+    "note": "Public Housing, Spatial Development, Environment and Infrastructure (VROMI), per editorial of 26 Nov 2024; not confirmed on an official page"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2024-08-19",
+    "what": "General election (parliament)",
+    "source": "https://en.wikipedia.org/wiki/Parliament_of_Sint_Maarten"
+   },
+   "next": {
+    "date": "2028-08",
+    "what": "General election (parliament), legal deadline from the four-year term",
+    "source": "https://en.wikipedia.org/wiki/Parliament_of_Sint_Maarten"
+   }
+  },
+  "notes": "Parliament composition confirmed on sxmparliament.org/members (read with WebFetch; page undated, © 2025): NA 3, URSM 3, DP 3, UP 2, PFP 2, SAM 1, NOW 1, total 15; asOf set to today. Party sides from Wikipedia Parliament article (Government (9) = URSM, DP, PFP, SAM; Opposition (6) = NA, UPP, NOW), which is dated Jan–Aug 2024 and not confirmed on an official page; PFP and SAM sides also from the 26 Nov 2024 editorial. N.O.W. was in the January 2024 coalition agreement per Wikipedia (URSM article) but is opp here; needs a check. Official URLs tried: sintmaartengov.org (ministries, news, Council of Ministers page: no names), governorsintmaarten.com (Governor Ajamu Baly named; King Willem-Alexander is head of state), sxmparliament.org (members read; presidium not named). Cabinet: only four Mercelina II ministers are named anywhere read, in the 26 Nov 2024 editorial; the rest are null. Ministers of Foreign affairs and Defence do not exist locally. Election: 19 Aug 2024 per Wikipedia Parliament infobox; the Wikipedia article for that election was not retrievable (empty). Next date is the legal four-year deadline (2028-08), no date set. Positions null for URSM, PFP, SAM and N.O.W.: no Wikipedia infobox value (URSM infobox empty; no English article for the others).",
+  "sources": [
+   "https://www.sxmparliament.org/members",
+   "https://www.sintmaartengov.org/news/Pages/New-Council-of-Ministers-appointed-and-sworn-in.aspx",
+   "https://www.sintmaartengov.org/Ministries/Pages/Ministries.aspx",
+   "https://www.governorsintmaarten.com/governor-of-sint-maarten",
+   "https://www.governorsintmaarten.com/the-cabinet",
+   "https://thedailyherald.sx/editorial/rise-to-the-occasion-2",
+   "https://en.wikipedia.org/wiki/Parliament_of_Sint_Maarten",
+   "https://en.wikipedia.org/wiki/Sint_Maarten",
+   "https://en.wikipedia.org/wiki/Luc_Mercelina",
+   "https://en.wikipedia.org/wiki/First_Mercelina_cabinet"
+  ]
+ }
+]

@@ -1,0 +1,447 @@
+{
+ "job": "P095",
+ "countries": [
+  {
+   "country": "Iran",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Iran&oldid=1392642974",
+    "chambers": [
+     {
+      "name": "Islamic Consultative Assembly",
+      "article": "Islamic Consultative Assembly",
+      "type": "unicameral",
+      "total": 290,
+      "source": "https://en.wikipedia.org/w/index.php?title=Islamic_Consultative_Assembly&oldid=1390406747",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Iranian principlists",
+        "short": "Principlists",
+        "seats": 198,
+        "article": "Iranian principlists",
+        "wikiBloc": "none",
+        "wikiHeading": "By faction",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Iranian_principlists&oldid=1389020276"
+       },
+       {
+        "name": "Iranian reformists",
+        "short": "Reformists",
+        "seats": 43,
+        "article": "Iranian reformists",
+        "wikiBloc": "none",
+        "wikiHeading": "By faction",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Iranian_reformists&oldid=1389921092"
+       },
+       {
+        "name": "Independents",
+        "short": "Independents",
+        "seats": 44,
+        "article": "Independent Politician",
+        "wikiBloc": "none",
+        "wikiHeading": "By faction",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Vacant",
+        "short": "Vacant",
+        "seats": 5,
+        "article": null,
+        "wikiBloc": "none",
+        "wikiHeading": "By faction",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Voice of the Nation",
+        "short": "VNC",
+        "seats": 43,
+        "article": "Voice of the Nation",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (43)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Voice_of_the_Nation&oldid=1389013119"
+       },
+       {
+        "name": "Coalition Council of Islamic Revolution Forces",
+        "short": "CCIRF",
+        "seats": 106,
+        "article": "Coalition Council of Islamic Revolution Forces",
+        "wikiBloc": "support",
+        "wikiHeading": "Confidence and supply (119)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Coalition_Council_of_Islamic_Revolution_Forces&oldid=1389029179"
+       },
+       {
+        "name": "Combatant Clergy Association",
+        "short": "CCA (13) Opposition",
+        "seats": 79,
+        "article": "Combatant Clergy Association",
+        "wikiBloc": "support",
+        "wikiHeading": "Confidence and supply (119)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Combatant_Clergy_Association&oldid=1388986419"
+       },
+       {
+        "name": "PAIRF (79) Independent",
+        "short": "PAIRF (79) Independent",
+        "seats": 44,
+        "article": "Front of Islamic Revolution Stability",
+        "wikiBloc": "support",
+        "wikiHeading": "Confidence and supply (119)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "IND (44) Vacant",
+        "short": "IND (44) Vacant",
+        "seats": 5,
+        "article": "Independent Politician",
+        "wikiBloc": "none",
+        "wikiHeading": "Confidence and supply (119)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Front of Islamic Revolution Stability",
+        "short": "FIRS",
+        "seats": 15,
+        "article": "Front of Islamic Revolution Stability",
+        "wikiBloc": "none",
+        "wikiHeading": "By party",
+        "position": "far-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Front_of_Islamic_Revolution_Stability&oldid=1391019662"
+       },
+       {
+        "name": "Islamic Coalition Party",
+        "short": "ICP",
+        "seats": 3,
+        "article": "Islamic Coalition Party",
+        "wikiBloc": "none",
+        "wikiHeading": "By party",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Islamic_Coalition_Party&oldid=1390889796"
+       },
+       {
+        "name": "Progress and Justice Population of Islamic Iran",
+        "short": "PJPII",
+        "seats": 2,
+        "article": "Progress and Justice Population of Islamic Iran",
+        "wikiBloc": "none",
+        "wikiHeading": "By party",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Society of Pathseekers of the Islamic Revolution",
+        "short": "SPIR",
+        "seats": 2,
+        "article": "Society of Pathseekers of the Islamic Revolution",
+        "wikiBloc": "none",
+        "wikiHeading": "By party",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Society of Devotees of the Islamic Revolution",
+        "short": "SDIR",
+        "seats": 1,
+        "article": "Society of Devotees of the Islamic Revolution",
+        "wikiBloc": "none",
+        "wikiHeading": "By party",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Society_of_Devotees_of_the_Islamic_Revolution&oldid=1389008848"
+       },
+       {
+        "name": "Development and Justice Party",
+        "short": "DJP",
+        "seats": 1,
+        "article": "Development and Justice Party",
+        "wikiBloc": "none",
+        "wikiHeading": "By party",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "YEKTA Front",
+        "short": "YEKTA",
+        "seats": 1,
+        "article": "YEKTA Front",
+        "wikiBloc": "none",
+        "wikiHeading": "By party",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Islamic Society of Engineers",
+        "short": "ISE",
+        "seats": 1,
+        "article": "Islamic Society of Engineers",
+        "wikiBloc": "none",
+        "wikiHeading": "By party",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Islamic_Society_of_Engineers&oldid=1388984350"
+       },
+       {
+        "name": "Islamic Association of Physicians of Iran",
+        "short": "IAPI",
+        "seats": 1,
+        "article": "Islamic Association of Physicians of Iran",
+        "wikiBloc": "none",
+        "wikiHeading": "By party",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Islamic_Association_of_Physicians_of_Iran&oldid=1389023730"
+       },
+       {
+        "name": "Executives of Construction Party",
+        "short": "ECP",
+        "seats": 1,
+        "article": "Executives of Construction Party",
+        "wikiBloc": "none",
+        "wikiHeading": "By party",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Executives_of_Construction_Party&oldid=1388983031"
+       },
+       {
+        "name": "Moderation and Development Party",
+        "short": "MDP",
+        "seats": 1,
+        "article": "Moderation and Development Party",
+        "wikiBloc": "none",
+        "wikiHeading": "By party",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Moderation_and_Development_Party&oldid=1389008705"
+       },
+       {
+        "name": "Union of Islamic Iran People Party",
+        "short": "UIIPP",
+        "seats": 1,
+        "article": "Union of Islamic Iran People Party",
+        "wikiBloc": "none",
+        "wikiHeading": "By party",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Assembly of the Forces of Imam's Line",
+        "short": "AFIL",
+        "seats": 1,
+        "article": "Assembly of the Forces of Imam's Line",
+        "wikiBloc": "none",
+        "wikiHeading": "By party",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Assembly_of_the_Forces_of_Imam%27s_Line&oldid=1389021400"
+       },
+       {
+        "name": "Independents",
+        "short": "Independents",
+        "seats": 254,
+        "article": "Independent Politician",
+        "wikiBloc": "none",
+        "wikiHeading": "By party",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": [
+       "groups add to 852, infobox seats 290"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "country": "Turkey",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Turkey&oldid=1391109118",
+    "chambers": [
+     {
+      "name": "Grand National Assembly of Turkey",
+      "article": "Grand National Assembly of Turkey",
+      "type": "unicameral",
+      "total": 600,
+      "source": "https://en.wikipedia.org/w/index.php?title=Grand_National_Assembly_of_Turkey&oldid=1390973797",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Justice and Development Party",
+        "short": "AK Party",
+        "seats": 280,
+        "article": "Justice and Development Party (Turkey)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (67th cabinet of Turkey) (280)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Justice_and_Development_Party&oldid=1391907616"
+       },
+       {
+        "name": "Nationalist Movement Party",
+        "short": "MHP",
+        "seats": 46,
+        "article": "Nationalist Movement Party",
+        "wikiBloc": "support",
+        "wikiHeading": "Supported by (51)",
+        "position": "far-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Nationalist_Movement_Party&oldid=1388981051"
+       },
+       {
+        "name": "Free Cause Party",
+        "short": "HÜDA PAR",
+        "seats": 4,
+        "article": "Free Cause Party",
+        "wikiBloc": "support",
+        "wikiHeading": "Supported by (51)",
+        "position": "far-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Free_Cause_Party&oldid=1389015703"
+       },
+       {
+        "name": "Democratic Left Party",
+        "short": "DSP",
+        "seats": 1,
+        "article": "Democratic Left Party (Turkey)",
+        "wikiBloc": "support",
+        "wikiHeading": "Supported by (51)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Left_Party_%28Turkey%29&oldid=1388977146"
+       },
+       {
+        "name": "New Party",
+        "short": "YENİ Party",
+        "seats": 89,
+        "article": "New Party (Turkey, 2026)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Main Opposition (89)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=New_Party_%28Turkey%2C_2026%29&oldid=1392677230"
+       },
+       {
+        "name": "Peoples' Equality and Democracy Party",
+        "short": "DEM Party",
+        "seats": 56,
+        "article": "Peoples' Equality and Democracy Party",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (157)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Peoples%27_Equality_and_Democracy_Party&oldid=1389379582"
+       },
+       {
+        "name": "Republican People's Party",
+        "short": "CHP",
+        "seats": 43,
+        "article": "Republican People's Party",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (157)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Republican_People%27s_Party&oldid=1391690074"
+       },
+       {
+        "name": "Good Party",
+        "short": "İYİ Party",
+        "seats": 26,
+        "article": "Good Party",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (157)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Good_Party&oldid=1391549027"
+       },
+       {
+        "name": "New Path",
+        "short": "New Path",
+        "seats": 20,
+        "article": "New Path",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (157)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=New_Path&oldid=1389038955"
+       },
+       {
+        "name": "Workers' Party of Turkey",
+        "short": "TİP",
+        "seats": 3,
+        "article": "Workers' Party of Turkey (2017)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (157)",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Workers%27_Party_of_Turkey_%282017%29&oldid=1389028477"
+       },
+       {
+        "name": "New Welfare Party",
+        "short": "YRP",
+        "seats": 3,
+        "article": "New Welfare Party",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (157)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=New_Welfare_Party&oldid=1389030925"
+       },
+       {
+        "name": "Democratic Regions Party",
+        "short": "DBP",
+        "seats": 2,
+        "article": "Democratic Regions Party",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (157)",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Regions_Party&oldid=1389019420"
+       },
+       {
+        "name": "Labour Party",
+        "short": "EMEP",
+        "seats": 2,
+        "article": "Labour Party (Turkey)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (157)",
+        "position": "far-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Labour_Party_%28Turkey%29&oldid=1388991590"
+       },
+       {
+        "name": "Democrat Party",
+        "short": "DP",
+        "seats": 1,
+        "article": "Democrat Party (Turkey, 2007)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (157)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Democrat_Party_%28Turkey%2C_2007%29&oldid=1388976649"
+       },
+       {
+        "name": "Felicity Party",
+        "short": "SAADET",
+        "seats": 1,
+        "article": "Felicity Party",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (157)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Felicity_Party&oldid=1388974292"
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 14,
+        "article": "Independent politician",
+        "wikiBloc": "none",
+        "wikiHeading": "Independent (14)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Vacant",
+        "short": "Vacant",
+        "seats": 9,
+        "article": null,
+        "wikiBloc": "none",
+        "wikiHeading": "Vacant (9)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,168 @@
+{
+ "job": "P008",
+ "countries": [
+  {
+   "country": "American Samoa",
+   "territory": true,
+   "sovereign": "United States",
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=American_Samoa&oldid=1391198503",
+    "chambers": [
+     {
+      "name": "American Samoa Senate",
+      "article": "American Samoa Senate",
+      "type": "upper",
+      "total": 18,
+      "source": "https://en.wikipedia.org/w/index.php?title=American_Samoa_Senate&oldid=1391611041",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Non-partisan",
+        "short": "Non-partisan",
+        "seats": 18,
+        "article": "Non-partisan democracy",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     },
+     {
+      "name": "American Samoa House of Representatives",
+      "article": "American Samoa House of Representatives",
+      "type": "lower",
+      "total": 21,
+      "source": "https://en.wikipedia.org/w/index.php?title=American_Samoa_House_of_Representatives&oldid=1388747575",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Non-partisan",
+        "short": "Non-partisan",
+        "seats": 20,
+        "article": "Non-partisan democracy",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Swains Island delegate",
+        "short": "Swains Island delegate",
+        "seats": 1,
+        "article": null,
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  },
+  {
+   "country": "Macao",
+   "territory": true,
+   "sovereign": "China",
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Macau&oldid=1392448268",
+    "chambers": [
+     {
+      "name": "Legislative Assembly of Macau",
+      "article": "Legislative Assembly of Macau",
+      "type": "unicameral",
+      "total": 33,
+      "source": "https://en.wikipedia.org/w/index.php?title=Legislative_Assembly_of_Macau&oldid=1388745016",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Macau United Citizens Association",
+        "short": "ACUM",
+        "seats": 3,
+        "article": "Macau United Citizens Association",
+        "wikiBloc": "none",
+        "wikiHeading": "Pro-Beijing (30)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Macau_United_Citizens_Association&oldid=1388987004"
+       },
+       {
+        "name": "General Union of Neighbourhood Associations of Macau",
+        "short": "UNIPRO",
+        "seats": 2,
+        "article": "General Union of Neighbourhood Associations of Macau",
+        "wikiBloc": "none",
+        "wikiHeading": "Pro-Beijing (30)",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=General_Union_of_Neighbourhood_Associations_of_Macau&oldid=1389032646"
+       },
+       {
+        "name": "Macau Federation of Trade Unions",
+        "short": "UPD",
+        "seats": 2,
+        "article": "Macau Federation of Trade Unions",
+        "wikiBloc": "none",
+        "wikiHeading": "Pro-Beijing (30)",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Macau_Federation_of_Trade_Unions&oldid=1389034430"
+       },
+       {
+        "name": "Macau-Guangdong Union",
+        "short": "UGM",
+        "seats": 2,
+        "article": "Macau-Guangdong Union",
+        "wikiBloc": "none",
+        "wikiHeading": "Pro-Beijing (30)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Macau-Guangdong_Union&oldid=1389016366"
+       },
+       {
+        "name": "Women's General Association of Macau",
+        "short": "AGMM",
+        "seats": 2,
+        "article": "Women's General Association of Macau",
+        "wikiBloc": "none",
+        "wikiHeading": "Pro-Beijing (30)",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Women%27s_General_Association_of_Macau&oldid=1389032626"
+       },
+       {
+        "name": "Indirectly elected member",
+        "short": "Indirectly elected",
+        "seats": 12,
+        "article": "Indirectly elected member",
+        "wikiBloc": "none",
+        "wikiHeading": "Pro-Beijing (30)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Appointed members of the Legislative Assembly of Macau",
+        "short": "Appointed",
+        "seats": 7,
+        "article": "Appointed members of the Legislative Assembly of Macau",
+        "wikiBloc": "none",
+        "wikiHeading": "Pro-Beijing (30)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "New Hope",
+        "short": "NE",
+        "seats": 3,
+        "article": "New Hope (Macau)",
+        "wikiBloc": "none",
+        "wikiHeading": "Pro-democracy (3)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=New_Hope_%28Macau%29&oldid=1388987006"
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  }
+ ]
+}

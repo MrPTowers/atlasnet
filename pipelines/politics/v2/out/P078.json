@@ -1,0 +1,281 @@
+[
+ {
+  "country": "Germany",
+  "system": {
+   "value": "Federal parliamentary republic",
+   "source": "https://en.wikipedia.org/wiki/Merz_cabinet"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Frank-Walter Steinmeier",
+    "source": "https://www.bundespraesident.de/EN/Home/home_node.html"
+   },
+   "headOfGovernment": {
+    "title": "Chancellor",
+    "name": "Friedrich Merz",
+    "source": "https://www.bundeskanzler.de"
+   }
+  },
+  "ruling": {
+   "value": "CDU/CSU-SPD grand coalition",
+   "source": "https://en.wikipedia.org/wiki/Merz_cabinet"
+  },
+  "chambers": [
+   {
+    "name": "Bundestag",
+    "type": "unicameral",
+    "total": 630,
+    "source": "https://en.wikipedia.org/wiki/Bundestag",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "CDU/CSU",
+      "short": "CDU/CSU",
+      "seats": 208,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=CDU/CSU&oldid=1388997826",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Merz_cabinet"
+     },
+     {
+      "name": "Social Democratic Party of Germany",
+      "short": "SPD",
+      "seats": 120,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Social_Democratic_Party_of_Germany&oldid=1392100104",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Merz_cabinet"
+     },
+     {
+      "name": "Alternative for Germany",
+      "short": "AfD",
+      "seats": 150,
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Alternative_for_Germany&oldid=1392679019",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Merz_cabinet"
+     },
+     {
+      "name": "Alliance 90/The Greens",
+      "short": "The Greens",
+      "seats": 85,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Alliance_90/The_Greens&oldid=1392525416",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Merz_cabinet"
+     },
+     {
+      "name": "Die Linke",
+      "short": "The Left",
+      "seats": 64,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Die_Linke&oldid=1392100884",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Merz_cabinet"
+     },
+     {
+      "name": "Non-attached",
+      "short": "Non-attached",
+      "seats": 3,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Bundestag"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Johann Wadephul",
+    "source": "https://www.bundesregierung.de/breg-en/federal-government/federal-cabinet",
+    "note": "Federal Foreign Minister"
+   },
+   {
+    "role": "Defence",
+    "name": "Boris Pistorius",
+    "source": "https://www.bundesregierung.de/breg-en/federal-government/federal-cabinet",
+    "note": "Federal Minister of Defence"
+   },
+   {
+    "role": "Finance",
+    "name": "Lars Klingbeil",
+    "source": "https://www.bundesregierung.de/breg-en/federal-government/federal-cabinet",
+    "note": "Federal Minister of Finance; also Vice Chancellor"
+   },
+   {
+    "role": "Interior",
+    "name": "Alexander Dobrindt",
+    "source": "https://www.bundesregierung.de/breg-en/federal-government/federal-cabinet",
+    "note": "Federal Minister of the Interior"
+   },
+   {
+    "role": "Labour",
+    "name": "Alexander Schweitzer",
+    "source": "https://www.bundesregierung.de/breg-en/federal-government/federal-cabinet",
+    "note": "Federal Minister of Labour and Social Affairs"
+   },
+   {
+    "role": "Health",
+    "name": "Carsten Linnemann",
+    "source": "https://www.bmg.bund.de",
+    "note": "Federal Minister of Health (ministry page lists him as Bundesgesundheitsminister)"
+   },
+   {
+    "role": "Environment",
+    "name": "Carsten Schneider",
+    "source": "https://www.bundesregierung.de/breg-en/federal-government/federal-cabinet",
+    "note": "Federal Minister for the Environment, Climate Action, Nature Conservation and Nuclear Safety"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-02-23",
+    "what": "Federal election (Bundestag)",
+    "source": "https://www.bundeswahlleiterin.de/en/bundestagswahlen/2025.html"
+   },
+   "next": {
+    "date": "2029",
+    "what": "Federal election: term is four years; election due 46 to 48 months after the term began (Basic Law Art. 39(1)), i.e. early 2029, no date set",
+    "source": "https://www.gesetze-im-internet.de/gg/art_39.html"
+   }
+  },
+  "notes": "Official URLs read: bundesregierung.de federal-cabinet (EN and DE, curl and WebFetch agree), bundespraesident.de (EN home, curl), bundeskanzler.de (curl and WebFetch), bundeswahlleiterin.de 2025 page (lists final results, curl), bmg.bund.de (curl), gesetze-im-internet.de art. 39 (curl). Bundestag seats: the official Sitzverteilung page (bundestag.de/parlament/plenum/sitzverteilung) loads but its seat figures are not in the static HTML, so the script's numbers (checked against the current Wikipedia Bundestag wikitext: CDU 164 + CSU 44 = 208, SPD 120, AfD 150, Greens 85, Left 64, non-attached 3; total 630) are kept, sourcetype wikipedia. Non-attached (3) is a group of independent members (per the Bundestag article note: an SSW member, a former AfD member and a member who left both group and party), not a party with a side; side set to none from that note. The checker flags it as a party with side none: this is the intended reading, not a fix. Sides for CDU/CSU and SPD (coalition) and the opposition parties: sourced to the Merz cabinet Wikipedia article (fallback). Positions from the parties' English Wikipedia infoboxes (script). Cabinet posts from the official cabinet page (no party listed there). Coalition, system and ruling are Wikipedia fallbacks; the official Bundesregierung page does not state the party of each minister. Non-attached row: position null (no party infobox; it is a group of independents).",
+  "sources": [
+   "https://www.bundesregierung.de/breg-en/federal-government/federal-cabinet",
+   "https://www.bundespraesident.de/EN/Home/home_node.html",
+   "https://www.bundeskanzler.de",
+   "https://www.bundeswahlleiterin.de/en/bundestagswahlen/2025.html",
+   "https://www.bundestag.de/parlament/plenum/sitzverteilung",
+   "https://www.bmg.bund.de",
+   "https://www.gesetze-im-internet.de/gg/art_39.html",
+   "https://en.wikipedia.org/wiki/Merz_cabinet",
+   "https://en.wikipedia.org/wiki/Bundestag",
+   "https://en.wikipedia.org/w/index.php?title=CDU/CSU&oldid=1388997826",
+   "https://en.wikipedia.org/w/index.php?title=Social_Democratic_Party_of_Germany&oldid=1392100104",
+   "https://en.wikipedia.org/w/index.php?title=Alternative_for_Germany&oldid=1392679019",
+   "https://en.wikipedia.org/w/index.php?title=Alliance_90/The_Greens&oldid=1392525416",
+   "https://en.wikipedia.org/w/index.php?title=Die_Linke&oldid=1392100884"
+  ]
+ },
+ {
+  "country": "St. Pierre and Miquelon",
+  "system": {
+   "value": "Overseas collectivity of France with a unicameral territorial council",
+   "source": "https://fr.wikipedia.org/wiki/Conseil_territorial_de_Saint-Pierre-et-Miquelon"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President of France (sovereign)",
+    "name": "Emmanuel Macron",
+    "source": "https://www.elysee.fr/emmanuel-macron"
+   },
+   "headOfGovernment": {
+    "title": "President of the Territorial Council (heads the executive council)",
+    "name": "Bernard Briand",
+    "source": "https://fr.wikipedia.org/wiki/Conseil_territorial_de_Saint-Pierre-et-Miquelon"
+   }
+  },
+  "ruling": {
+   "value": "Archipel demain (Archipelago Tomorrow), majority of the Territorial Council",
+   "source": "https://fr.wikipedia.org/wiki/Conseil_territorial_de_Saint-Pierre-et-Miquelon"
+  },
+  "chambers": [
+   {
+    "name": "Territorial Council of Saint Pierre and Miquelon",
+    "type": "unicameral",
+    "total": 19,
+    "source": "https://fr.wikipedia.org/wiki/Conseil_territorial_de_Saint-Pierre-et-Miquelon",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Archipelago Tomorrow",
+      "short": "AD",
+      "seats": 15,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/wiki/Archipelago_Tomorrow",
+      "side": "gov",
+      "sideSource": "https://fr.wikipedia.org/wiki/Conseil_territorial_de_Saint-Pierre-et-Miquelon"
+     },
+     {
+      "name": "Focus on the Future",
+      "short": "CSA",
+      "seats": 4,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://fr.wikipedia.org/wiki/Conseil_territorial_de_Saint-Pierre-et-Miquelon"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": null,
+    "source": null,
+    "note": "No equivalent post: the territory's executive council is the Territorial Council president (Bernard Briand) and five vice-presidents plus two councillors; foreign affairs and defence are state powers"
+   },
+   {
+    "role": "Defence",
+    "name": null,
+    "source": null,
+    "note": "No equivalent post: the territory's executive council is the Territorial Council president (Bernard Briand) and five vice-presidents plus two councillors; foreign affairs and defence are state powers"
+   },
+   {
+    "role": "Finance",
+    "name": null,
+    "source": null,
+    "note": "No equivalent post: the territory's executive council is the Territorial Council president (Bernard Briand) and five vice-presidents plus two councillors; foreign affairs and defence are state powers"
+   },
+   {
+    "role": "Interior",
+    "name": null,
+    "source": null,
+    "note": "No equivalent post: the territory's executive council is the Territorial Council president (Bernard Briand) and five vice-presidents plus two councillors; foreign affairs and defence are state powers"
+   },
+   {
+    "role": "Labour",
+    "name": null,
+    "source": null,
+    "note": "No equivalent post: the territory's executive council is the Territorial Council president (Bernard Briand) and five vice-presidents plus two councillors; foreign affairs and defence are state powers"
+   },
+   {
+    "role": "Health",
+    "name": null,
+    "source": null,
+    "note": "No equivalent post: the territory's executive council is the Territorial Council president (Bernard Briand) and five vice-presidents plus two councillors; foreign affairs and defence are state powers"
+   },
+   {
+    "role": "Environment",
+    "name": null,
+    "source": null,
+    "note": "No equivalent post: the territory's executive council is the Territorial Council president (Bernard Briand) and five vice-presidents plus two councillors; foreign affairs and defence are state powers"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2022-03-27",
+    "what": "Territorial council election (second round; first round 20 March 2022)",
+    "source": "https://www.saint-pierre-et-miquelon.gouv.fr/Actions-de-l-Etat/Elections/Archives/Elections-territoriales-2022"
+   },
+   "next": {
+    "date": "2027",
+    "what": "Territorial council election (five-year term)",
+    "source": "https://fr.wikipedia.org/wiki/Conseil_territorial_de_Saint-Pierre-et-Miquelon"
+   }
+  },
+  "notes": "Official pages read: saint-pierre-et-miquelon.gouv.fr (prefecture: 2022 election decree page, curl; collectivities page, curl), elysee.fr (curl). The Territorial Council's own site (spm-ct975.fr) answers with an anti-bot challenge to curl and was not readable; WebFetch was not tried on it. Composition (15 Archipel demain, 4 Cap sur l'avenir), president Bernard Briand and the majority/opposition split come from the French Wikipedia article (fallback, sourceType wikipedia); the 2022 round dates come from the official decree page. The English Wikipedia article for the council still shows 2022 figures and a six-year term; the French article says five years, so 2027 is used. Focus on the Future: the English name redirects to Annick Girardin, so there is no English infobox; its position is null. Its French party name is Cap sur l'avenir. Cabinet: all seven national posts are null (no equivalent in a territory; see per-post notes). Head of state is the sovereign, France's President. Cabinet: the checker flags the seven empty posts; this is intended, each post is explained per row.",
+  "sources": [
+   "https://www.saint-pierre-et-miquelon.gouv.fr/Actions-de-l-Etat/Elections/Archives/Elections-territoriales-2022",
+   "https://www.elysee.fr/emmanuel-macron",
+   "https://fr.wikipedia.org/wiki/Conseil_territorial_de_Saint-Pierre-et-Miquelon",
+   "https://en.wikipedia.org/wiki/Archipelago_Tomorrow",
+   "https://fr.wikipedia.org/wiki/%C3%89lections_territoriales_de_2022_%C3%A0_Saint-Pierre-et-Miquelon"
+  ]
+ }
+]

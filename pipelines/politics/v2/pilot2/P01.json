@@ -1,0 +1,821 @@
+[
+ {
+  "country": "United States",
+  "system": {
+   "value": "Federal presidential constitutional republic",
+   "source": "https://www.whitehouse.gov/administration/"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Donald J. Trump",
+    "source": "https://www.whitehouse.gov/administration/"
+   },
+   "headOfGovernment": {
+    "title": "President (head of government)",
+    "name": "Donald J. Trump",
+    "source": "https://www.whitehouse.gov/administration/"
+   }
+  },
+  "ruling": {
+   "value": "Republican Party (Trump administration); Congress: Republican majority in both chambers",
+   "source": "https://clerk.house.gov/Members"
+  },
+  "chambers": [
+   {
+    "name": "House of Representatives",
+    "type": "lower",
+    "total": 435,
+    "asOf": "2026-12-21",
+    "source": "https://clerk.house.gov/Members",
+    "sourceType": "official",
+    "parties": [
+     {
+      "name": "Republican Party",
+      "short": "R",
+      "seats": 218,
+      "side": "gov",
+      "sideSource": "https://www.whitehouse.gov/administration/",
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/wiki/Republican_Party_(United_States)"
+     },
+     {
+      "name": "Democratic Party",
+      "short": "D",
+      "seats": 213,
+      "side": "opp",
+      "sideSource": "https://www.whitehouse.gov/administration/",
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/wiki/Democratic_Party_(United_States)"
+     },
+     {
+      "name": "Independent (Kevin Kiley, CA-3)",
+      "short": "I",
+      "seats": 1,
+      "side": "none",
+      "sideSource": "https://clerk.house.gov/Members",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Vacant",
+      "short": "Vacant",
+      "seats": 3,
+      "side": "none",
+      "sideSource": "https://clerk.house.gov/Members",
+      "position": null,
+      "positionSource": null
+     }
+    ]
+   },
+   {
+    "name": "Senate",
+    "type": "upper",
+    "total": 100,
+    "asOf": "2026-12-21",
+    "source": "https://www.senate.gov/senators/index.htm",
+    "sourceType": "official",
+    "parties": [
+     {
+      "name": "Republican Party",
+      "short": "R",
+      "seats": 52,
+      "side": "gov",
+      "sideSource": "https://www.whitehouse.gov/administration/",
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/wiki/Republican_Party_(United_States)"
+     },
+     {
+      "name": "Democratic Party",
+      "short": "D",
+      "seats": 46,
+      "side": "opp",
+      "sideSource": "https://www.whitehouse.gov/administration/",
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/wiki/Democratic_Party_(United_States)"
+     },
+     {
+      "name": "Independent (Bernie Sanders, Angus King; caucus with Democrats)",
+      "short": "I",
+      "seats": 2,
+      "side": "none",
+      "sideSource": "https://www.senate.gov/senators/index.htm",
+      "position": null,
+      "positionSource": null
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Marco Rubio",
+    "source": "https://www.whitehouse.gov/administration/cabinet/",
+    "note": "Secretary of State"
+   },
+   {
+    "role": "Defence",
+    "name": "Pete Hegseth",
+    "source": "https://www.whitehouse.gov/administration/cabinet/",
+    "note": "Secretary of War (Department of War)"
+   },
+   {
+    "role": "Finance",
+    "name": "Scott Bessent",
+    "source": "https://www.whitehouse.gov/administration/cabinet/",
+    "note": "Secretary of the Treasury"
+   },
+   {
+    "role": "Interior",
+    "name": "Doug Burgum",
+    "source": "https://www.whitehouse.gov/administration/cabinet/",
+    "note": "Secretary of the Interior"
+   },
+   {
+    "role": "Labour",
+    "name": "Keith Sonderling",
+    "source": "https://www.dol.gov/agencies/osec",
+    "note": "Secretary of Labor, confirmed 30 Sep 2026, sworn in 2 Oct 2026"
+   },
+   {
+    "role": "Health",
+    "name": "Robert F. Kennedy Jr.",
+    "source": "https://www.whitehouse.gov/administration/cabinet/",
+    "note": "Secretary of Health and Human Services"
+   },
+   {
+    "role": "Environment",
+    "name": "Lee Zeldin",
+    "source": "https://www.epa.gov/aboutepa/epa-administrator",
+    "note": "EPA Administrator (cabinet-level; no environment secretary)"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": null,
+    "what": "Midterm elections 2026: not verified",
+    "source": null
+   },
+   "next": {
+    "date": null,
+    "what": "Not verified",
+    "source": null
+   }
+  },
+  "notes": "House seats from the Clerk's current counts (R 218, D 213, I 1, vacancies 3 = 435); vacancies listed on clerk.house.gov/Members/ViewVacancies. Senate counts (R 52, D 46, I 2 = 100) counted from the senate.gov senator list; the party-division page was not read. Independents: Kevin Kiley (House, CA-3); Sanders and King in the Senate, no side set (they caucus with Democrats; kept as none). Election dates were not verified, so elections are null. Cabinet posts: Labour from dol.gov (Sonderling); Environment is the EPA administrator (cabinet-level). Positions from the English Wikipedia infoboxes (Republican: right to far-right, mapped to right; Democratic: center to center-left, mapped to centre). System, ruling and leader sources are whitehouse.gov. Elections null: the 2026 midterm date and certification were not read (FEC site loaded but no result page was read).",
+  "sources": [
+   "https://clerk.house.gov/Members",
+   "https://clerk.house.gov/Members/ViewVacancies",
+   "https://www.senate.gov/senators/index.htm",
+   "https://www.senate.gov/about/parties-leadership/party-division.htm",
+   "https://www.whitehouse.gov/administration/",
+   "https://www.whitehouse.gov/administration/cabinet/",
+   "https://www.dol.gov/agencies/osec",
+   "https://www.epa.gov/aboutepa/epa-administrator",
+   "https://en.wikipedia.org/wiki/Republican_Party_(United_States)",
+   "https://en.wikipedia.org/wiki/Democratic_Party_(United_States)"
+  ]
+ },
+ {
+  "country": "Brazil",
+  "system": {
+   "value": "Federal presidential constitutional republic",
+   "source": "https://en.wikipedia.org/wiki/Second_cabinet_of_Lula_da_Silva"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Luiz Inácio Lula da Silva",
+    "source": "https://en.wikipedia.org/wiki/Second_cabinet_of_Lula_da_Silva"
+   },
+   "headOfGovernment": {
+    "title": "President (head of government)",
+    "name": "Luiz Inácio Lula da Silva",
+    "source": "https://en.wikipedia.org/wiki/Second_cabinet_of_Lula_da_Silva"
+   }
+  },
+  "ruling": {
+   "value": "PT-led minority coalition (2023 composition, unconfirmed for 2026)",
+   "source": "https://en.wikipedia.org/wiki/Second_cabinet_of_Lula_da_Silva"
+  },
+  "chambers": [
+   {
+    "name": "Chamber of Deputies",
+    "type": "lower",
+    "total": 513,
+    "asOf": "2026-12-21",
+    "source": "https://dadosabertos.camara.leg.br/api/v2/deputados?itens=600&ordem=ASC&ordenarPor=nome",
+    "sourceType": "official",
+    "parties": [
+     {
+      "name": "PL",
+      "short": "PL",
+      "seats": 98,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_cabinet_of_Lula_da_Silva",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "PT",
+      "short": "PT",
+      "seats": 67,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_cabinet_of_Lula_da_Silva",
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/wiki/Workers%27_Party_(Brazil)"
+     },
+     {
+      "name": "UNIÃO",
+      "short": "UNIÃO",
+      "seats": 50,
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_cabinet_of_Lula_da_Silva",
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/wiki/Brazil_Union"
+     },
+     {
+      "name": "PSD",
+      "short": "PSD",
+      "seats": 48,
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_cabinet_of_Lula_da_Silva",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "PP",
+      "short": "PP",
+      "seats": 47,
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_cabinet_of_Lula_da_Silva",
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/wiki/Progressistas"
+     },
+     {
+      "name": "REPUBLICANOS",
+      "short": "REPUBLICANOS",
+      "seats": 43,
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_cabinet_of_Lula_da_Silva",
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/wiki/Republicans_(Brazil)"
+     },
+     {
+      "name": "MDB",
+      "short": "MDB",
+      "seats": 38,
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_cabinet_of_Lula_da_Silva",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "PODE",
+      "short": "PODE",
+      "seats": 29,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_cabinet_of_Lula_da_Silva",
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/wiki/Podemos_(Brazil)"
+     },
+     {
+      "name": "PSDB",
+      "short": "PSDB",
+      "seats": 17,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_cabinet_of_Lula_da_Silva",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "PSB",
+      "short": "PSB",
+      "seats": 17,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_cabinet_of_Lula_da_Silva",
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/wiki/Brazilian_Socialist_Party"
+     },
+     {
+      "name": "PSOL",
+      "short": "PSOL",
+      "seats": 13,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_cabinet_of_Lula_da_Silva",
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/wiki/Socialism_and_Liberty_Party"
+     },
+     {
+      "name": "PCdoB",
+      "short": "PCdoB",
+      "seats": 11,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_cabinet_of_Lula_da_Silva",
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/wiki/Communist_Party_of_Brazil"
+     },
+     {
+      "name": "PDT",
+      "short": "PDT",
+      "seats": 8,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_cabinet_of_Lula_da_Silva",
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/wiki/Democratic_Labour_Party_(Brazil)"
+     },
+     {
+      "name": "PV",
+      "short": "PV",
+      "seats": 6,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_cabinet_of_Lula_da_Silva",
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/wiki/Green_Party_(Brazil)"
+     },
+     {
+      "name": "NOVO",
+      "short": "NOVO",
+      "seats": 5,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_cabinet_of_Lula_da_Silva",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "SOLIDARIEDADE",
+      "short": "SOLIDARIEDADE",
+      "seats": 4,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_cabinet_of_Lula_da_Silva",
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/wiki/Solidarity_(Brazil)"
+     },
+     {
+      "name": "AVANTE",
+      "short": "AVANTE",
+      "seats": 4,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_cabinet_of_Lula_da_Silva",
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/wiki/Avante_(political_party)"
+     },
+     {
+      "name": "REDE",
+      "short": "REDE",
+      "seats": 3,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_cabinet_of_Lula_da_Silva",
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/wiki/Sustainability_Network"
+     },
+     {
+      "name": "CIDADANIA",
+      "short": "CIDADANIA",
+      "seats": 2,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_cabinet_of_Lula_da_Silva",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "PRD",
+      "short": "PRD",
+      "seats": 2,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_cabinet_of_Lula_da_Silva",
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/wiki/Democratic_Renewal_Party_(Brazil)"
+     },
+     {
+      "name": "MISSÃO",
+      "short": "MISSÃO",
+      "seats": 1,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_cabinet_of_Lula_da_Silva",
+      "position": null,
+      "positionSource": null
+     }
+    ]
+   },
+   {
+    "name": "Federal Senate",
+    "type": "upper",
+    "total": 81,
+    "asOf": "2026-12-21",
+    "source": "https://www25.senado.leg.br/web/senadores/em-exercicio/-/e/por-partido",
+    "sourceType": "official",
+    "parties": [
+     {
+      "name": "PL",
+      "short": "PL",
+      "seats": 15,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_cabinet_of_Lula_da_Silva",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "PSD",
+      "short": "PSD",
+      "seats": 14,
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_cabinet_of_Lula_da_Silva",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "MDB",
+      "short": "MDB",
+      "seats": 9,
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_cabinet_of_Lula_da_Silva",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "PT",
+      "short": "PT",
+      "seats": 9,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_cabinet_of_Lula_da_Silva",
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/wiki/Workers%27_Party_(Brazil)"
+     },
+     {
+      "name": "PP",
+      "short": "PP",
+      "seats": 8,
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_cabinet_of_Lula_da_Silva",
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/wiki/Progressistas"
+     },
+     {
+      "name": "PSB",
+      "short": "PSB",
+      "seats": 7,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_cabinet_of_Lula_da_Silva",
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/wiki/Brazilian_Socialist_Party"
+     },
+     {
+      "name": "REPUBLICANOS",
+      "short": "REPUBLICANOS",
+      "seats": 6,
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_cabinet_of_Lula_da_Silva",
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/wiki/Republicans_(Brazil)"
+     },
+     {
+      "name": "PODE",
+      "short": "PODE",
+      "seats": 3,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_cabinet_of_Lula_da_Silva",
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/wiki/Podemos_(Brazil)"
+     },
+     {
+      "name": "PSDB",
+      "short": "PSDB",
+      "seats": 3,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_cabinet_of_Lula_da_Silva",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "UNIÃO",
+      "short": "UNIÃO",
+      "seats": 3,
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_cabinet_of_Lula_da_Silva",
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/wiki/Brazil_Union"
+     },
+     {
+      "name": "AVANTE",
+      "short": "AVANTE",
+      "seats": 1,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_cabinet_of_Lula_da_Silva",
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/wiki/Avante_(political_party)"
+     },
+     {
+      "name": "NOVO",
+      "short": "NOVO",
+      "seats": 1,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_cabinet_of_Lula_da_Silva",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "PDT",
+      "short": "PDT",
+      "seats": 1,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_cabinet_of_Lula_da_Silva",
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/wiki/Democratic_Labour_Party_(Brazil)"
+     },
+     {
+      "name": "S/Partido",
+      "short": "S/Partido",
+      "seats": 1,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_cabinet_of_Lula_da_Silva",
+      "position": null,
+      "positionSource": null
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": null,
+    "source": null
+   },
+   {
+    "role": "Defence",
+    "name": null,
+    "source": null
+   },
+   {
+    "role": "Finance",
+    "name": null,
+    "source": null
+   },
+   {
+    "role": "Interior",
+    "name": null,
+    "source": null
+   },
+   {
+    "role": "Labour",
+    "name": null,
+    "source": null
+   },
+   {
+    "role": "Health",
+    "name": null,
+    "source": null
+   },
+   {
+    "role": "Environment",
+    "name": null,
+    "source": null
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": null,
+    "what": null,
+    "source": null
+   },
+   "next": {
+    "date": null,
+    "what": null,
+    "source": null
+   }
+  },
+  "notes": "Official sites tried: planalto.gov.br and gov.br ministry pages (blocked: WebFetch human-verification challenge, curl 313 bytes); camara.leg.br and senado.leg.br (loaded; used for chamber counts). Chamber counts: Câmara open-data API (513, sums checked) and Senate by-party list (81). Sides and cabinet come from English Wikipedia 'Second cabinet of Lula da Silva' (2023 article, table of government/support/opposition parties); the December 2026 reshuffle (MDB back in government, PSD with Cities, Boulos's party split) was seen only in news headlines and not read, so sides are unconfirmed for 2026. Positions from English Wikipedia party infoboxes; PL, PSD, MDB, PSDB, Cidadania, Missão, NOVO have no readable position field, so null. Cabinet: 7 posts null; the 2023 article names are not confirmed as current. Elections: the 2026 general election is pending certification; TSE (tse.jus.br) returned 403, so dates are null. Lula is President until 31 Dec 2026 (VP Geraldo Alckmin).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Second_cabinet_of_Lula_da_Silva",
+   "https://dadosabertos.camara.leg.br/api/v2/deputados?itens=600&ordem=ASC&ordenarPor=nome",
+   "https://www25.senado.leg.br/web/senadores/em-exercicio/-/e/por-partido",
+   "https://www.camara.leg.br/deputados/liderancas-e-bancadas-partidarias",
+   "https://en.wikipedia.org/wiki/Workers%27_Party_(Brazil)"
+  ]
+ },
+ {
+  "country": "Saudi Arabia",
+  "system": {
+   "value": null,
+   "source": null
+  },
+  "leaders": {
+   "headOfState": {
+    "title": null,
+    "name": null,
+    "source": null
+   },
+   "headOfGovernment": {
+    "title": null,
+    "name": null,
+    "source": null
+   }
+  },
+  "ruling": {
+   "value": null,
+   "source": null
+  },
+  "chambers": [],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": null,
+    "source": null
+   },
+   {
+    "role": "Defence",
+    "name": null,
+    "source": null
+   },
+   {
+    "role": "Finance",
+    "name": null,
+    "source": null
+   },
+   {
+    "role": "Interior",
+    "name": null,
+    "source": null
+   },
+   {
+    "role": "Labour",
+    "name": null,
+    "source": null
+   },
+   {
+    "role": "Health",
+    "name": null,
+    "source": null
+   },
+   {
+    "role": "Environment",
+    "name": null,
+    "source": null
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": null,
+    "what": null,
+    "source": null
+   },
+   "next": {
+    "date": null,
+    "what": null,
+    "source": null
+   }
+  },
+  "notes": "Not researched in this run: no chamber, leader, cabinet or election data read. Saudi Arabia has no elected national legislature (Consultative Assembly is appointed), so chambers should be [] or an appointed row once sourced.",
+  "sources": []
+ },
+ {
+  "country": "Bolivia",
+  "system": {
+   "value": null,
+   "source": null
+  },
+  "leaders": {
+   "headOfState": {
+    "title": null,
+    "name": null,
+    "source": null
+   },
+   "headOfGovernment": {
+    "title": null,
+    "name": null,
+    "source": null
+   }
+  },
+  "ruling": {
+   "value": null,
+   "source": null
+  },
+  "chambers": [],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": null,
+    "source": null
+   },
+   {
+    "role": "Defence",
+    "name": null,
+    "source": null
+   },
+   {
+    "role": "Finance",
+    "name": null,
+    "source": null
+   },
+   {
+    "role": "Interior",
+    "name": null,
+    "source": null
+   },
+   {
+    "role": "Labour",
+    "name": null,
+    "source": null
+   },
+   {
+    "role": "Health",
+    "name": null,
+    "source": null
+   },
+   {
+    "role": "Environment",
+    "name": null,
+    "source": null
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": null,
+    "what": null,
+    "source": null
+   },
+   "next": {
+    "date": null,
+    "what": null,
+    "source": null
+   }
+  },
+  "notes": "Not researched in this run. Needs chamber composition (Chamber of Deputies, Senate), leaders and the 2025 election result sources.",
+  "sources": []
+ },
+ {
+  "country": "Nepal",
+  "system": {
+   "value": null,
+   "source": null
+  },
+  "leaders": {
+   "headOfState": {
+    "title": null,
+    "name": null,
+    "source": null
+   },
+   "headOfGovernment": {
+    "title": null,
+    "name": null,
+    "source": null
+   }
+  },
+  "ruling": {
+   "value": null,
+   "source": null
+  },
+  "chambers": [],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": null,
+    "source": null
+   },
+   {
+    "role": "Defence",
+    "name": null,
+    "source": null
+   },
+   {
+    "role": "Finance",
+    "name": null,
+    "source": null
+   },
+   {
+    "role": "Interior",
+    "name": null,
+    "source": null
+   },
+   {
+    "role": "Labour",
+    "name": null,
+    "source": null
+   },
+   {
+    "role": "Health",
+    "name": null,
+    "source": null
+   },
+   {
+    "role": "Environment",
+    "name": null,
+    "source": null
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": null,
+    "what": null,
+    "source": null
+   },
+   "next": {
+    "date": null,
+    "what": null,
+    "source": null
+   }
+  },
+  "notes": "Not researched in this run. Needs the two federal chambers (House of Representatives, National Assembly), leaders and the latest election sources.",
+  "sources": []
+ }
+]

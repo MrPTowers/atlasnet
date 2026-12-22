@@ -1,0 +1,235 @@
+[
+ {
+  "country": "Western Sahara",
+  "system": {
+   "value": null,
+   "source": null
+  },
+  "leaders": {
+   "headOfState": {
+    "title": null,
+    "name": null,
+    "source": null
+   },
+   "headOfGovernment": {
+    "title": null,
+    "name": null,
+    "source": null
+   }
+  },
+  "ruling": {
+   "value": null,
+   "source": null
+  },
+  "chambers": [],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": null,
+    "source": null,
+    "note": "No government of the territory with cabinet posts (disputed territory)"
+   },
+   {
+    "role": "Defence",
+    "name": null,
+    "source": null,
+    "note": "No government of the territory with cabinet posts (disputed territory)"
+   },
+   {
+    "role": "Finance",
+    "name": null,
+    "source": null,
+    "note": "No government of the territory with cabinet posts (disputed territory)"
+   },
+   {
+    "role": "Interior",
+    "name": null,
+    "source": null,
+    "note": "No government of the territory with cabinet posts (disputed territory)"
+   },
+   {
+    "role": "Labour",
+    "name": null,
+    "source": null,
+    "note": "No government of the territory with cabinet posts (disputed territory)"
+   },
+   {
+    "role": "Health",
+    "name": null,
+    "source": null,
+    "note": "No government of the territory with cabinet posts (disputed territory)"
+   },
+   {
+    "role": "Environment",
+    "name": null,
+    "source": null,
+    "note": "No government of the territory with cabinet posts (disputed territory)"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": null,
+    "what": null,
+    "source": null
+   },
+   "next": {
+    "date": null,
+    "what": null,
+    "source": null
+   }
+  },
+  "notes": "Disputed territory: Morocco administers about 70% (most of the coast); the Polisario Front / SADR administers the Free Zone. No government of the territory with cabinet posts, leaders, legislature or elections exists for the territory, so the checker flags for system, ruling, headOfState, the seven cabinet posts and the next election are left open on purpose. Second pass: the Wikipedia article (raw wikitext, fetched 2026-12-21) leaves the infobox government type, legislature and elections blank; its government section describes the SADR as a government in exile, a partially recognised state that is not the territory's government, and Morocco's parliament as the national legislature of the administering state. Official pages tried: https://www.spsrasd.info/en (SADR site, loads with curl and was read, but it is the claimant government's site, not a government of the territory, so it was not used for the record) and https://www.gov.ma/ and https://www.sgg.gov.ma/ (did not load with curl, timeout). No legal election deadline for the territory is set in any source read, so next election date stays null. Sides and seats: no chambers, so none. Nothing filled from memory.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Western_Sahara",
+   "https://en.wikipedia.org/w/index.php?title=Western_Sahara&action=raw",
+   "https://www.spsrasd.info/en"
+  ]
+ },
+ {
+  "country": "Zambia",
+  "system": {
+   "value": "Unitary presidential republic",
+   "source": "https://en.wikipedia.org/wiki/Zambia"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Hakainde Hichilema",
+    "source": "https://en.wikipedia.org/wiki/Second_cabinet_of_Hakainde_Hichilema"
+   },
+   "headOfGovernment": {
+    "title": "President",
+    "name": "Hakainde Hichilema",
+    "source": "https://en.wikipedia.org/wiki/Second_cabinet_of_Hakainde_Hichilema"
+   }
+  },
+  "ruling": {
+   "value": "UPND (UPND Alliance), majority government",
+   "source": "https://en.wikipedia.org/wiki/Second_cabinet_of_Hakainde_Hichilema"
+  },
+  "chambers": [
+   {
+    "name": "National Assembly of Zambia",
+    "type": "unicameral",
+    "total": 167,
+    "source": "https://en.wikipedia.org/wiki/2021_Zambian_general_election",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "United Party for National Development",
+      "short": "UPND",
+      "seats": 82,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_of_Zambia",
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=United_Party_for_National_Development&oldid=1388974544"
+     },
+     {
+      "name": "Patriotic Front",
+      "short": "PF",
+      "seats": 60,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/2026_Zambian_general_election",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Party of National Unity and Progress",
+      "short": "PNUP",
+      "seats": 1,
+      "side": null,
+      "sideSource": null,
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Independents",
+      "short": "Independents",
+      "seats": 13,
+      "side": "none",
+      "sideSource": null,
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Appointed and ex-officio",
+      "short": "Appointed",
+      "seats": 11,
+      "side": "none",
+      "sideSource": null,
+      "position": null,
+      "positionSource": null
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Mulambo Haimbe",
+    "source": "https://en.wikipedia.org/wiki/Second_cabinet_of_Hakainde_Hichilema",
+    "note": "Minister of Foreign Affairs and International Cooperation; took office 14 September 2026"
+   },
+   {
+    "role": "Defence",
+    "name": "Ambrose Lufuma",
+    "source": "https://en.wikipedia.org/wiki/Second_cabinet_of_Hakainde_Hichilema",
+    "note": "Minister of Defence; took office 28 October 2026"
+   },
+   {
+    "role": "Finance",
+    "name": "Situmbeko Musokotwane",
+    "source": "https://en.wikipedia.org/wiki/Second_cabinet_of_Hakainde_Hichilema",
+    "note": "Minister of Finance and National Planning; took office 14 September 2026"
+   },
+   {
+    "role": "Interior",
+    "name": "Clement Andeleki",
+    "source": "https://en.wikipedia.org/wiki/Second_cabinet_of_Hakainde_Hichilema",
+    "note": "Minister of Home Affairs; took office 28 October 2026"
+   },
+   {
+    "role": "Labour",
+    "name": "Misheck Nyambose",
+    "source": "https://en.wikipedia.org/wiki/Second_cabinet_of_Hakainde_Hichilema",
+    "note": "Minister of Labour and Social Security; took office 28 October 2026"
+   },
+   {
+    "role": "Health",
+    "name": "Roma Chilengi",
+    "source": "https://en.wikipedia.org/wiki/Second_cabinet_of_Hakainde_Hichilema",
+    "note": "Minister of Health; took office 14 September 2026"
+   },
+   {
+    "role": "Environment",
+    "name": "Gilbert Siame",
+    "source": "https://en.wikipedia.org/wiki/Second_cabinet_of_Hakainde_Hichilema",
+    "note": "Minister of Green Economy and Environment; took office 14 September 2026"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2026-08-13",
+    "what": "General election (presidential and National Assembly)",
+    "source": "https://en.wikipedia.org/wiki/2026_Zambian_general_election"
+   },
+   "next": {
+    "date": "2031-08",
+    "what": "General election (presidential and National Assembly)",
+    "source": "https://en.wikipedia.org/wiki/National_Assembly_of_Zambia"
+   }
+  },
+  "notes": "Official pages tried: https://www.elections.org.zm/ (loads with curl; the cached homepage lists only 2026 nomination notices and a 2026-05-08 listing PDF, no National Assembly declaration or seat notice; ECZ news and results URLs returned HTTP 500), https://zambiadecides.au/ (dress-rehearsal page, not results). Government sites statehouse.gov.zm, mofa.gov.zm, parliament.gov.zm and cabinet.gov.zm did not connect with curl (timeout), so cabinet and leaders come from Wikipedia (fallback). Seats (second pass): the National Assembly 2026 result is not confirmed final. Wikipedia's 2026 article (raw wikitext, fetched 2026-12-21) gives UPND 169 (137 constituency + 32 proportional), NRPUP 67, Resolute 5, Citizens First 2, Zambia Must Prosper 1, Independents 20, appointed 14, with 264 of 266 elected seats filled, and its own comment says not to change seats until all are declared; the National Assembly article (same day) shows the same UPND 169 with the same caveat. Those figures do not sum to a final certified composition and the ECZ page loaded has no declaration, so per the rule the previous composition is kept: the 2021 election result (167 seats: UPND 82, PF 60, PNUP 1, Independents 13, appointed and ex-officio 11). The earlier conflicting UPND totals (160 and 169) are superseded by this fetch: both current Wikipedia pages give 169 with the not-final caveat. Sides: PF opp from the 2026 election article (former ruling party, part of the Tonse Alliance opposition); UPND gov from the National Assembly article's Government heading. PNUP side null: no source read says it is in or out of government or formally backs it (its leader endorsed the president during the campaign only). Positions null for PF and PNUP (no political position in their infoboxes). Cabinet: from the Wikipedia second cabinet article; the cabinet was still being constituted as of 14 September 2026 and later changes may exist. Next National Assembly election August 2031 from the NA infobox.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Zambia",
+   "https://en.wikipedia.org/wiki/Second_cabinet_of_Hakainde_Hichilema",
+   "https://en.wikipedia.org/wiki/2026_Zambian_general_election",
+   "https://en.wikipedia.org/wiki/National_Assembly_of_Zambia",
+   "https://en.wikipedia.org/wiki/2021_Zambian_general_election",
+   "https://en.wikipedia.org/w/index.php?title=United_Party_for_National_Development&oldid=1388974544",
+   "https://www.elections.org.zm/",
+   "https://zambiadecides.au/"
+  ]
+ }
+]

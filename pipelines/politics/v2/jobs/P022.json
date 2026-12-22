@@ -1,0 +1,166 @@
+{
+ "job": "P022",
+ "countries": [
+  {
+   "country": "Barbados",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Barbados&oldid=1392242177",
+    "chambers": [
+     {
+      "name": "Senate of Barbados",
+      "article": "Senate of Barbados",
+      "type": "upper",
+      "total": 21,
+      "source": "https://en.wikipedia.org/w/index.php?title=Senate_of_Barbados&oldid=1388745720",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Barbados Labour Party",
+        "short": "BLP",
+        "seats": 12,
+        "article": "Barbados Labour Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Barbados_Labour_Party&oldid=1389591700"
+       },
+       {
+        "name": "Independents",
+        "short": "Independents",
+        "seats": 7,
+        "article": "Independent politician",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Democratic Labour Party",
+        "short": "DLP",
+        "seats": 1,
+        "article": "Democratic Labour Party (Barbados)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Labour_Party_%28Barbados%29&oldid=1389596374"
+       },
+       {
+        "name": "Friends of Democracy",
+        "short": "FOD",
+        "seats": 1,
+        "article": "Friends of Democracy",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Friends_of_Democracy&oldid=1389598383"
+       }
+      ],
+      "flags": []
+     },
+     {
+      "name": "House of Assembly of Barbados",
+      "article": "House of Assembly of Barbados",
+      "type": "lower",
+      "total": 30,
+      "source": "https://en.wikipedia.org/w/index.php?title=House_of_Assembly_of_Barbados&oldid=1388746598",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Barbados Labour Party",
+        "short": "BLP",
+        "seats": 30,
+        "article": "Barbados Labour Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (30)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Barbados_Labour_Party&oldid=1389591700"
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  },
+  {
+   "country": "Mongolia",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Mongolia&oldid=1391940682",
+    "chambers": [
+     {
+      "name": "State Great Khural",
+      "article": "State Great Khural",
+      "type": "unicameral",
+      "total": 126,
+      "source": "https://en.wikipedia.org/w/index.php?title=State_Great_Khural&oldid=1392659950",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Mongolian People's Party",
+        "short": "MPP",
+        "seats": 68,
+        "article": "Mongolian People's Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (79)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Mongolian_People%27s_Party&oldid=1392434489"
+       },
+       {
+        "name": "HUN Party",
+        "short": "HUN",
+        "seats": 7,
+        "article": "HUN Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (79)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=HUN_Party&oldid=1389030698"
+       },
+       {
+        "name": "National Coalition",
+        "short": "National Coalition",
+        "seats": 4,
+        "article": "National Coalition (Mongolia)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (79)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Coalition_%28Mongolia%29&oldid=1389037741"
+       },
+       {
+        "name": "Democratic Party",
+        "short": "Democratic",
+        "seats": 41,
+        "article": "Democratic Party (Mongolia)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (47)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Party_%28Mongolia%29&oldid=1392658688"
+       },
+       {
+        "name": "Civil Will–Green Party",
+        "short": "Civil Will–Green",
+        "seats": 5,
+        "article": "Civil Will–Green Party",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (47)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Civil_Will%E2%80%93Green_Party&oldid=1392659127"
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 1,
+        "article": "Independent politician",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (47)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  }
+ ]
+}

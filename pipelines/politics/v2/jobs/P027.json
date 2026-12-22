@@ -1,0 +1,490 @@
+{
+ "job": "P027",
+ "countries": [
+  {
+   "country": "Bermuda",
+   "territory": true,
+   "sovereign": "United Kingdom",
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Bermuda&oldid=1392558071",
+    "chambers": [
+     {
+      "name": "Senate of Bermuda",
+      "article": "Senate of Bermuda",
+      "type": "upper",
+      "total": 11,
+      "source": "https://en.wikipedia.org/w/index.php?title=Senate_of_Bermuda&oldid=1388747582",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Progressive Labour Party",
+        "short": "Progressive Labour Party",
+        "seats": 5,
+        "article": "Progressive Labour Party (Bermuda)",
+        "wikiBloc": "gov",
+        "wikiHeading": "His Majesty's Government",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Progressive_Labour_Party_%28Bermuda%29&oldid=1388979043"
+       },
+       {
+        "name": "One Bermuda Alliance",
+        "short": "One Bermuda Alliance",
+        "seats": 3,
+        "article": "One Bermuda Alliance",
+        "wikiBloc": "opp",
+        "wikiHeading": "His Majesty's Loyal Opposition",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=One_Bermuda_Alliance&oldid=1391498794"
+       },
+       {
+        "name": "Appointed by Governor",
+        "short": "Appointed by Governor",
+        "seats": 3,
+        "article": null,
+        "wikiBloc": "opp",
+        "wikiHeading": "His Majesty's Loyal Opposition",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     },
+     {
+      "name": "House of Assembly of Bermuda",
+      "article": "House of Assembly of Bermuda",
+      "type": "lower",
+      "total": 36,
+      "source": "https://en.wikipedia.org/w/index.php?title=House_of_Assembly_of_Bermuda&oldid=1388747588",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Progressive Labour Party",
+        "short": "Progressive Labour Party (PLP)",
+        "seats": 25,
+        "article": "Progressive Labour Party (Bermuda)",
+        "wikiBloc": "gov",
+        "wikiHeading": "His Majesty's Government",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Progressive_Labour_Party_%28Bermuda%29&oldid=1388979043"
+       },
+       {
+        "name": "One Bermuda Alliance",
+        "short": "One Bermuda Alliance (OBA)",
+        "seats": 11,
+        "article": "One Bermuda Alliance",
+        "wikiBloc": "opp",
+        "wikiHeading": "His Majesty's Loyal Opposition",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=One_Bermuda_Alliance&oldid=1391498794"
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  },
+  {
+   "country": "Myanmar",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Myanmar&oldid=1392123868",
+    "chambers": [
+     {
+      "name": "Amyotha Hluttaw",
+      "article": "Amyotha Hluttaw",
+      "type": "upper",
+      "total": 224,
+      "source": "https://en.wikipedia.org/w/index.php?title=Amyotha_Hluttaw&oldid=1392515200",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Union Solidarity and Development Party",
+        "short": "USDP",
+        "seats": 108,
+        "article": "Union Solidarity and Development Party",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": "far-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Union_Solidarity_and_Development_Party&oldid=1392518455"
+       },
+       {
+        "name": "Tatmadaw",
+        "short": "Tatmadaw",
+        "seats": 56,
+        "article": "Tatmadaw",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "National Unity Party",
+        "short": "NUP",
+        "seats": 16,
+        "article": "National Unity Party (Myanmar)",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "People's Party",
+        "short": "PP",
+        "seats": 5,
+        "article": "People's Party (Myanmar)",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Mon Unity Party",
+        "short": "MUP",
+        "seats": 5,
+        "article": "Mon Unity Party",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "KNDP",
+        "short": "KNDP",
+        "seats": 3,
+        "article": null,
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Arakan Front Party",
+        "short": "AFP",
+        "seats": 3,
+        "article": "Arakan Front Party",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Arakan_Front_Party&oldid=1389030552"
+       },
+       {
+        "name": "ZNP",
+        "short": "ZNP",
+        "seats": 3,
+        "article": null,
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Pa-O National Organisation",
+        "short": "PNO",
+        "seats": 2,
+        "article": "Pa-O National Organisation",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "People's Pioneer Party",
+        "short": "PPP",
+        "seats": 1,
+        "article": "People's Pioneer Party",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_Pioneer_Party&oldid=1389032066"
+       },
+       {
+        "name": "Shan and Nationalities Democratic Party",
+        "short": "SNDP",
+        "seats": 1,
+        "article": "Shan and Nationalities Democratic Party",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "DNDP",
+        "short": "DNDP",
+        "seats": 1,
+        "article": null,
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "NIDP",
+        "short": "NIDP",
+        "seats": 1,
+        "article": null,
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Phalon-Sawaw Democratic Party",
+        "short": "PSDP",
+        "seats": 1,
+        "article": "Phalon-Sawaw Democratic Party",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Tai-Leng Nationalities Development Party",
+        "short": "TLNDP",
+        "seats": 1,
+        "article": "Tai-Leng Nationalities Development Party",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "KSPP",
+        "short": "KSPP",
+        "seats": 1,
+        "article": null,
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "RNP",
+        "short": "RNP",
+        "seats": 1,
+        "article": null,
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "PNUP",
+        "short": "PNUP",
+        "seats": 1,
+        "article": null,
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "KSPP",
+        "short": "KSPP",
+        "seats": 1,
+        "article": null,
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "NNP",
+        "short": "NNP",
+        "seats": 4,
+        "article": null,
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "WNP",
+        "short": "WNP",
+        "seats": 1,
+        "article": null,
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Vacant",
+        "short": "Vacant",
+        "seats": 11,
+        "article": null,
+        "wikiBloc": "none",
+        "wikiHeading": "Vacant (11)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": [
+       "groups add to 227, infobox seats 224"
+      ]
+     },
+     {
+      "name": "Pyithu Hluttaw",
+      "article": "Pyithu Hluttaw",
+      "type": "lower",
+      "total": 440,
+      "source": "https://en.wikipedia.org/w/index.php?title=Pyithu_Hluttaw&oldid=1392664482",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Union Solidarity and Development Party",
+        "short": "USDP",
+        "seats": 231,
+        "article": "Union Solidarity and Development Party",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": "far-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Union_Solidarity_and_Development_Party&oldid=1392518455"
+       },
+       {
+        "name": "Tatmadaw",
+        "short": "Tatmadaw",
+        "seats": 110,
+        "article": "Tatmadaw",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Shan and Nationalities Democratic Party",
+        "short": "SNDP",
+        "seats": 7,
+        "article": "Shan and Nationalities Democratic Party",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Pa-O National Organisation",
+        "short": "PNO",
+        "seats": 5,
+        "article": "Pa-O National Organisation",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Mon Unity Party",
+        "short": "MUP",
+        "seats": 5,
+        "article": "Mon Unity Party",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "National Unity Party",
+        "short": "NUP",
+        "seats": 4,
+        "article": "National Unity Party (Myanmar)",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "NNP",
+        "short": "NNP",
+        "seats": 4,
+        "article": null,
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "DNDP",
+        "short": "DNDP",
+        "seats": 1,
+        "article": null,
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "KNDP",
+        "short": "KNDP",
+        "seats": 1,
+        "article": null,
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "INLP",
+        "short": "INLP",
+        "seats": 1,
+        "article": null,
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "KSPP",
+        "short": "KSPP",
+        "seats": 1,
+        "article": null,
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "SSP",
+        "short": "SSP",
+        "seats": 1,
+        "article": null,
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "RNP",
+        "short": "RNP",
+        "seats": 1,
+        "article": null,
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 1,
+        "article": "Independent politician",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Vacant",
+        "short": "Vacant",
+        "seats": 67,
+        "article": null,
+        "wikiBloc": "none",
+        "wikiHeading": "Vacant (67)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  }
+ ]
+}

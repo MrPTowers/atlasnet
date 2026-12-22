@@ -1,0 +1,369 @@
+{
+ "job": "R004",
+ "countries": [
+  {
+   "country": "Central African Republic",
+   "current": {
+    "country": "Central African Republic",
+    "system": {
+     "value": "Semi-presidential republic",
+     "source": "https://en.wikipedia.org/w/index.php?title=Politics_of_the_Central_African_Republic&action=raw"
+    },
+    "leaders": {
+     "headOfState": {
+      "title": "President",
+      "name": "Faustin-Archange Touadéra",
+      "source": "https://www.aljazeera.com/news/2026/1/5/central-african-republics-touadera-wins-third-presidential-term"
+     },
+     "headOfGovernment": {
+      "title": "Prime Minister",
+      "name": "Félix Moloua",
+      "source": "https://fr.apanews.net/news/rca-felix-moloua-reprend-les-renes-du-gouvernement-de-la-septieme-republique/",
+      "note": "reappointed by decree 15 May 2026"
+     }
+    },
+    "ruling": {
+     "value": "United Hearts Movement (MCU) and the presidential camp",
+     "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_(Central_African_Republic)&action=raw"
+    },
+    "chambers": [],
+    "cabinet": [
+     {
+      "role": "Foreign affairs",
+      "name": "Sylvie Baïpo-Temon",
+      "source": "https://www.afrique-sur7.fr/centrafrique-nouveau-gouvernement-la-liste-est-connue-depuis-jeudi",
+      "note": "Minister of Foreign Affairs and Central Africans Abroad; retained in May 2026 government"
+     },
+     {
+      "role": "Defence",
+      "name": "Claude Rameaux Bireau",
+      "source": "https://www.afrique-sur7.fr/centrafrique-nouveau-gouvernement-la-liste-est-connue-depuis-jeudi",
+      "note": "Minister of National Defence and Army Reconstruction; retained (per news summary)"
+     },
+     {
+      "role": "Finance",
+      "name": "Hervé Ndoba",
+      "source": "https://www.afrique-sur7.fr/centrafrique-nouveau-gouvernement-la-liste-est-connue-depuis-jeudi",
+      "note": "Minister of Finance and Budget; retained (per news summary)"
+     },
+     {
+      "role": "Interior",
+      "name": "Bienvenu Nzokoue",
+      "source": "https://www.afrique-sur7.fr/centrafrique-nouveau-gouvernement-la-liste-est-connue-depuis-jeudi",
+      "note": "Minister of the Interior and Public Security (per news summary)"
+     },
+     {
+      "role": "Labour",
+      "name": null,
+      "source": null,
+      "note": "Not found in any source read"
+     },
+     {
+      "role": "Health",
+      "name": null,
+      "source": null,
+      "note": "Not found in any source read"
+     },
+     {
+      "role": "Environment",
+      "name": null,
+      "source": null,
+      "note": "Not found; a CIA list (July 2026) names Sylla Simbala, unverified and not used"
+     }
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-12-28",
+      "what": "Presidential and legislative elections",
+      "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_(Central_African_Republic)&action=raw"
+     },
+     "next": {
+      "date": null,
+      "what": "Next presidential/legislative election: date not found",
+      "source": null
+     }
+    },
+    "notes": "Official gouv.cf pages are old (2016-2024 lists) and not usable; presidence.cf does not resolve. The 2026 cabinet list is not readable from official sites. PM and four posts come from May 2026 news reports (WebSearch summaries; afrique-sur7 page itself returned 403, so posts are from search summaries). Legislature: results are provisional (about 74 of 144 seats declared, 67 seats to a second round later in 2026); the Constitutional Court validated only the presidential vote (19 Jan 2026). No certified composition exists, so chambers is left empty rather than use the provisional tally; the 2021 composition could not be found. The script's National Assembly chamber (50 MCU, 15 independents; sums to 68 of 140) was dropped for that reason. Next election date not found. Labour, Health and Environment ministers not found.",
+    "sources": [
+     "https://en.wikipedia.org/w/index.php?title=Politics_of_the_Central_African_Republic&action=raw",
+     "https://en.wikipedia.org/w/index.php?title=National_Assembly_(Central_African_Republic)&action=raw",
+     "https://fr.apanews.net/news/rca-felix-moloua-reprend-les-renes-du-gouvernement-de-la-septieme-republique/",
+     "https://www.afrique-sur7.fr/centrafrique-nouveau-gouvernement-la-liste-est-connue-depuis-jeudi",
+     "https://www.gouv.cf/article/62/les-ministres",
+     "https://www.gouv.cf/article/57/composition-du-gouvernement",
+     "https://www.aljazeera.com/news/2026/1/5/central-african-republics-touadera-wins-third-presidential-term",
+     "https://www.cia.gov/resources/world-leaders/historical-data/2026-july/central-african-republic/"
+    ]
+   },
+   "issues": [
+    "Central African Republic (P041): chamber dropped because Dec 2025 legislative count is provisional; rules say keep the previous (2021) composition instead: refill; Labour, Health, Environment and next election missing.",
+    "checker: election next: no date (use the legal deadline from the constitution or term length if none is set)"
+   ]
+  },
+  {
+   "country": "Chad",
+   "current": {
+    "country": "Chad",
+    "system": {
+     "value": "Presidential republic (2023 constitution)",
+     "source": "https://en.wikipedia.org/wiki/Chad"
+    },
+    "leaders": {
+     "headOfState": {
+      "title": "President",
+      "name": "Mahamat Idriss Déby Itno",
+      "source": "https://presidence.td/"
+     },
+     "headOfGovernment": {
+      "title": "Prime Minister",
+      "name": "Allah-Maye Halina",
+      "source": "https://presidence.td/gouvernement-allah-maye-iii-premier-conseil-des-ministres-au-tour-du-chef-de-letat/25255/"
+     }
+    },
+    "ruling": {
+     "value": "Patriotic Salvation Movement (MPS)-led government (Halina III, from 1 Apr 2026)",
+     "source": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III"
+    },
+    "chambers": [
+     {
+      "name": "Senate of Chad",
+      "type": "upper",
+      "total": 69,
+      "source": "https://en.wikipedia.org/w/index.php?title=Senate_of_Chad&oldid=1388775206",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Patriotic Salvation Movement",
+        "short": "MPS",
+        "seats": 63,
+        "position": "big-tent",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Patriotic_Salvation_Movement&oldid=1388968896",
+        "side": "gov",
+        "sideSource": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III"
+       },
+       {
+        "name": "National Rally of Chadian Democrats",
+        "short": "RDNT",
+        "seats": 2,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Rally_of_Chadian_Democrats&oldid=1388986140",
+        "side": "opp",
+        "sideSource": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III"
+       },
+       {
+        "name": "Union for Renewal and Democracy",
+        "short": "URD",
+        "seats": 1,
+        "position": null,
+        "positionSource": null,
+        "side": "opp",
+        "sideSource": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III"
+       },
+       {
+        "name": "Chadian Democratic Union",
+        "short": "UDT",
+        "seats": 1,
+        "position": null,
+        "positionSource": null,
+        "side": "opp",
+        "sideSource": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III"
+       },
+       {
+        "name": "PRET",
+        "short": "PRET",
+        "seats": 1,
+        "position": null,
+        "positionSource": null,
+        "side": "opp",
+        "sideSource": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III"
+       },
+       {
+        "name": "PDI",
+        "short": "PDI",
+        "seats": 1,
+        "position": null,
+        "positionSource": null,
+        "side": "opp",
+        "sideSource": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III"
+       }
+      ],
+      "asOf": "2026-12-21"
+     },
+     {
+      "name": "National Assembly of Chad",
+      "type": "lower",
+      "total": 188,
+      "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_of_Chad&oldid=1388747263",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Patriotic Salvation Movement",
+        "short": "MPS",
+        "seats": 124,
+        "position": "big-tent",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Patriotic_Salvation_Movement&oldid=1388968896",
+        "side": "gov",
+        "sideSource": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III"
+       },
+       {
+        "name": "National Rally of Chadian Democrats",
+        "short": "RDNT",
+        "seats": 11,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Rally_of_Chadian_Democrats&oldid=1388986140",
+        "side": "opp",
+        "sideSource": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III"
+       },
+       {
+        "name": "Rally for Democracy and Progress",
+        "short": "RDP",
+        "seats": 8,
+        "position": null,
+        "positionSource": null,
+        "side": "gov",
+        "sideSource": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III"
+       },
+       {
+        "name": "National Union for Democracy and Renewal",
+        "short": "UNDR",
+        "seats": 7,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Union_for_Democracy_and_Renewal&oldid=1388977002",
+        "side": "gov",
+        "sideSource": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III"
+       },
+       {
+        "name": "Party for Liberty and Development",
+        "short": "PLD",
+        "seats": 3,
+        "position": null,
+        "positionSource": null,
+        "side": "opp",
+        "sideSource": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III"
+       },
+       {
+        "name": "Chadian Democratic Union",
+        "short": "UDT",
+        "seats": 1,
+        "position": null,
+        "positionSource": null,
+        "side": "opp",
+        "sideSource": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III"
+       },
+       {
+        "name": "Union for Renewal and Democracy",
+        "short": "URD",
+        "seats": 2,
+        "position": null,
+        "positionSource": null,
+        "side": "opp",
+        "sideSource": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III"
+       },
+       {
+        "name": "National Rally for Development and Progress",
+        "short": "VIVA",
+        "seats": 1,
+        "position": null,
+        "positionSource": null,
+        "side": "opp",
+        "sideSource": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III"
+       },
+       {
+        "name": "National Democratic and Social Convention",
+        "short": "CNDS",
+        "seats": 1,
+        "position": null,
+        "positionSource": null,
+        "side": "opp",
+        "sideSource": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III"
+       },
+       {
+        "name": "Others",
+        "short": "Others",
+        "seats": 30,
+        "position": null,
+        "positionSource": null,
+        "side": "none",
+        "sideSource": null
+       }
+      ],
+      "asOf": "2026-12-21"
+     }
+    ],
+    "cabinet": [
+     {
+      "role": "Foreign affairs",
+      "name": "Abdoulaye Sabre Fadoul",
+      "source": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III",
+      "note": "Ministre d'État, Foreign Affairs, African Integration and Chadians Abroad"
+     },
+     {
+      "role": "Defence",
+      "name": "Issakha Malloua Djamous",
+      "source": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III",
+      "note": "Minister of the Armed Forces and Veterans (Armées, Anciens combattants)"
+     },
+     {
+      "role": "Finance",
+      "name": "Tahir Hamid Nguilin",
+      "source": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III",
+      "note": "Ministre d'État, Finance, Budget, Economy, Plan and International Cooperation"
+     },
+     {
+      "role": "Interior",
+      "name": "Ali Ahmat Akhabach",
+      "source": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III",
+      "note": "Minister of Public Security and Immigration"
+     },
+     {
+      "role": "Labour",
+      "name": "Abdoulaye Mbodou Mbami",
+      "source": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III",
+      "note": "Minister of Civil Service and Social Dialogue (Fonction publique et Concertation sociale): closest post to labour; no labour ministry listed"
+     },
+     {
+      "role": "Health",
+      "name": "Abdelmadjid Abderahim",
+      "source": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III",
+      "note": "Minister of Public Health and Prevention"
+     },
+     {
+      "role": "Environment",
+      "name": "Hassan Bakhit Djamous",
+      "source": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III",
+      "note": "Minister of Environment, Fisheries and Sustainable Development"
+     }
+    ],
+    "elections": {
+     "last": {
+      "date": "2024-12-29",
+      "what": "Legislative election",
+      "source": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_tchadiennes_de_2024"
+     },
+     "next": {
+      "date": "2029",
+      "what": "Legislative election (five-year term; no date set)",
+      "source": "https://en.wikipedia.org/wiki/National_Assembly_of_Chad"
+     }
+    },
+    "notes": "Official URLs tried: presidence.td (homepage, government page, Allah-Maye III article of 9 Apr 2026, 1 Feb 2025 council page) loaded with curl; presidence.td/le-gouvernement/ still lists the May 2024 government, so the cabinet comes from the French Wikipedia article 'Gouvernement Halina III' (citing Alwihda, 1 Apr 2026), marked as Wikipedia. The 1 Apr 2026 decree (presidence.td gallery) loads but its text was not readable. Ministers' own sites not reached. Chambers: Senate and National Assembly seats kept from the script (Wikipedia, asOf today); no official composition read. Sides: MPS gov; UNDR and RDP gov because the Halina III cabinet table lists a UNDR minister and an RDP secretary of state (fr.wikipedia); everyone else opp; Others none. Positions null for URD, UDT, PRET, PDI, RDP, PLD, CNDS, VIVA and Others: the Wikipedia infobox gives no position for these parties, so the script's null is kept (no guess). Next legislative date not set: 2029 from the five-year term in the National Assembly article. Official 2024 legislative date (29 Dec) is from fr.wikipedia; the English infobox shows 4 Feb 2025 as election1 (probably the seating/second stage), not used.",
+    "sources": [
+     "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III",
+     "https://presidence.td/",
+     "https://presidence.td/gouvernement-allah-maye-iii-premier-conseil-des-ministres-au-tour-du-chef-de-letat/25255/",
+     "https://presidence.td/le-gouvernement/",
+     "https://presidence.td/gouvernement-du-6-fevrier-1er-conseil-ordinaire-des-ministres/23705/",
+     "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_tchadiennes_de_2024",
+     "https://en.wikipedia.org/wiki/National_Assembly_of_Chad",
+     "https://en.wikipedia.org/wiki/Chad",
+     "https://en.wikipedia.org/wiki/Allamaye_Halina",
+     "https://en.wikipedia.org/wiki/Senate_of_Chad",
+     "https://en.wikipedia.org/w/index.php?title=Chad&action=raw"
+    ]
+   },
+   "issues": [
+    "Chad (P042): cabinet from fr.wikipedia (Halina III); UNDR and RDP gov from that table; Assembly seats from Wikipedia while the project's elections data treats the Chad legislative count as provisional only: check certification (election 29 Dec 2024, final results 2025)."
+   ]
+  }
+ ]
+}

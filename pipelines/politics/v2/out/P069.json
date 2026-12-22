@@ -1,0 +1,283 @@
+[
+ {
+  "country": "Falkland Islands",
+  "system": {
+   "value": "Overseas territory with self-government; unitary, non-party Legislative Assembly under a British monarch (no parties)",
+   "source": "https://en.wikipedia.org/wiki/Falkland_Islands"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "King (UK monarch, sovereign's representative: Governor)",
+    "name": "Charles III",
+    "source": "https://en.wikipedia.org/wiki/Falkland_Islands"
+   },
+   "headOfGovernment": {
+    "title": "Chief Executive (with the Governor as head of government)",
+    "name": "Andrea Clausen",
+    "source": "https://en.wikipedia.org/wiki/Falkland_Islands"
+   }
+  },
+  "ruling": {
+   "value": "No political parties; independent MLAs (Executive Council: Jack Ford, Cheryl Roberts)",
+   "source": "https://assembly.gov.fk/legislative-assembly/about"
+  },
+  "chambers": [
+   {
+    "name": "Legislative Assembly of the Falkland Islands",
+    "type": "unicameral",
+    "total": 12,
+    "source": "https://en.wikipedia.org/wiki/Legislative_Assembly_of_the_Falkland_Islands",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Independent (elected members)",
+      "short": "Independent",
+      "seats": 8,
+      "position": null,
+      "side": "none",
+      "sideSource": "https://assembly.gov.fk/legislative-assembly/about"
+     },
+     {
+      "name": "Speaker",
+      "short": "Speaker",
+      "seats": 1,
+      "position": null,
+      "side": "none",
+      "sideSource": "https://assembly.gov.fk/legislative-assembly/about"
+     },
+     {
+      "name": "Ex officio members (non-voting)",
+      "short": "Ex officio",
+      "seats": 3,
+      "position": null,
+      "side": "none",
+      "sideSource": "https://assembly.gov.fk/legislative-assembly/about"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": null,
+    "source": null,
+    "note": "No Falklands minister: National and International Relations is a shared responsibility of all MLAs (MercoPress 15 Jan 2026); foreign affairs is a UK responsibility"
+   },
+   {
+    "role": "Defence",
+    "name": null,
+    "source": null,
+    "note": "No Falklands defence post; defence is a UK responsibility (Commander British Forces)"
+   },
+   {
+    "role": "Finance",
+    "name": null,
+    "source": null,
+    "note": "No MLA holds finance; the Director of Finance is an official, not a minister"
+   },
+   {
+    "role": "Interior",
+    "name": "Lewis Clifton",
+    "source": "https://en.mercopress.com/2026/01/15/falklands-legislative-assembly-portfolio-assignments",
+    "note": "Lead holder, Emergency Services and Island Security (Corporate Services deputy)"
+   },
+   {
+    "role": "Labour",
+    "name": null,
+    "source": null,
+    "note": "No labour portfolio in the 2025-2029 MLA portfolios"
+   },
+   {
+    "role": "Health",
+    "name": "Dot Gould",
+    "source": "https://en.mercopress.com/2026/01/15/falklands-legislative-assembly-portfolio-assignments",
+    "note": "Lead holder, Health and Social Services"
+   },
+   {
+    "role": "Environment",
+    "name": "Michael Goss",
+    "source": "https://en.mercopress.com/2026/01/15/falklands-legislative-assembly-portfolio-assignments",
+    "note": "Lead holder, Natural Resources (covers environment, fisheries, agriculture)"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-12-11",
+    "what": "General election (legislative, 8 of 8 elected seats)",
+    "source": "https://www.gov.fk/press/announcement-of-general-election-results/"
+   },
+   "next": {
+    "date": "2030-01-24",
+    "what": "General election: legal deadline (no date set), per Wikipedia infobox 'before 24 January 2030'",
+    "source": "https://en.wikipedia.org/wiki/2025_Falkland_Islands_general_election"
+   }
+  },
+  "notes": "Official pages tried: gov.fk (press results, home), assembly.gov.fk (about, home, MLA portfolios) via curl and WebFetch; gov.fk and assembly.gov.fk fetched. Official portfolio PDF 404. Governor (Colin Martin-Reynolds, appointed July 2025) and Chief Executive (Andrea Clausen, since 1 April 2025) are NOT confirmed on an official page (gov.fk leader pages 404); head of state and both leaders come from the Wikipedia Falkland Islands article (fallback). Seats: the Wikipedia infobox gives 12 (8 elected, 3 non-voting ex officio, 1 speaker); the assembly.gov.fk about page says the ex officio members are two (Chief Executive, Financial Secretary) plus Speaker and Clerk: the 3 ex officio count is unresolved, row kept as the infobox figure. Elected MLAs sworn in 15 Dec 2025; portfolio holders from MercoPress 15 Jan 2026 (the official portfolio PDF was not reachable). Next election: legal deadline only, no date set."
+ },
+ {
+  "country": "Solomon Islands",
+  "system": {
+   "value": "Unitary parliamentary constitutional monarchy (Westminster system)",
+   "source": "https://en.wikipedia.org/wiki/Prime_Minister_of_Solomon_Islands"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "Monarch (Charles III), represented by Governor-General",
+    "name": "Sir David Tiva Kapu (Governor-General); monarch Charles III",
+    "source": "https://en.wikipedia.org/wiki/Matthew_Wale"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Matthew Wale",
+    "source": "https://en.wikipedia.org/wiki/Matthew_Wale"
+   }
+  },
+  "ruling": {
+   "value": "Wale government (GREAT Coalition, parties not named in sources read)",
+   "source": "https://www.rnz.co.nz/news/pacific/1244517/solomon-islands-pm-sacks-minister-accuses-rivals-of-opportunism-as-no-confidence-vote-looms"
+  },
+  "chambers": [
+   {
+    "name": "National Parliament of Solomon Islands",
+    "type": "unicameral",
+    "total": 50,
+    "source": "https://en.wikipedia.org/w/index.php?title=National_Parliament_of_Solomon_Islands&oldid=1388747399",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Solomon Islands Democratic Party",
+      "short": "SIDP",
+      "seats": 11,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Solomon_Islands_Democratic_Party&oldid=1392519377",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Matthew_Wale"
+     },
+     {
+      "name": "Ownership, Unity and Responsibility Party",
+      "short": "OUR Party",
+      "seats": 15,
+      "position": null,
+      "side": null,
+      "sideSource": null
+     },
+     {
+      "name": "Solomon Islands United Party",
+      "short": "UP",
+      "seats": 6,
+      "position": null,
+      "side": null,
+      "sideSource": null
+     },
+     {
+      "name": "People First Party",
+      "short": "PFP",
+      "seats": 3,
+      "position": null,
+      "side": null,
+      "sideSource": null
+     },
+     {
+      "name": "Kadere Party",
+      "short": "Kadere",
+      "seats": 1,
+      "position": null,
+      "side": null,
+      "sideSource": null
+     },
+     {
+      "name": "Democratic Alliance Party",
+      "short": "DAP",
+      "seats": 1,
+      "position": null,
+      "side": null,
+      "sideSource": null
+     },
+     {
+      "name": "Umi for Change Party",
+      "short": "U4C",
+      "seats": 1,
+      "position": null,
+      "side": null,
+      "sideSource": null
+     },
+     {
+      "name": "Solomon Islands Party for Rural Advancement",
+      "short": "SIPRA",
+      "seats": 1,
+      "position": null,
+      "side": null,
+      "sideSource": null
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 11,
+      "position": null,
+      "side": "none",
+      "sideSource": null
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Ricky Nelson Houenipwela",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Solomon_Islands",
+    "note": "Minister for Foreign Affairs and External Trade, per Wikipedia table as of 2 June 2026; not re-checked after the Sept 2026 changes"
+   },
+   {
+    "role": "Defence",
+    "name": null,
+    "source": null,
+    "note": "No defence ministry; national security sits under Police, National Security and Correctional Services (John Tuhaika Jr., per Wikipedia table, not re-checked)"
+   },
+   {
+    "role": "Finance",
+    "name": "Rexon Ramofafia",
+    "source": "https://www.rnz.co.nz/news/pacific/1244517/solomon-islands-pm-sacks-minister-accuses-rivals-of-opportunism-as-no-confidence-vote-looms",
+    "note": "Minister of Finance and Treasury, replaced Gordon Darcy Lilo on 3 Sept 2026"
+   },
+   {
+    "role": "Interior",
+    "name": null,
+    "source": null,
+    "note": "Home Affairs: Manasseh Maelanga resigned Sept 2026 (RNZ/Asia Pacific Report, Aug-Sept 2026); successor not found"
+   },
+   {
+    "role": "Labour",
+    "name": null,
+    "source": null,
+    "note": "Commerce, Industry, Labour and Immigration: Harry Kuma resigned Sept 2026; successor not found"
+   },
+   {
+    "role": "Health",
+    "name": "Morris Toiraena",
+    "source": "https://www.solomonstarnews.com/new-health-minister-hon-morris-toiraena-meets-with-health-senior-executive-members/",
+    "note": "Minister of Health and Medical Services (Solomon Star News 19 May 2026)"
+   },
+   {
+    "role": "Environment",
+    "name": "Wayne Ghemu",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Solomon_Islands",
+    "note": "Minister of Environment, Climate Change, Disaster Management and Meteorology, per Wikipedia table as of 2 June 2026; not re-checked after Sept 2026"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2024-04-17",
+    "what": "General election (legislative)",
+    "source": "https://en.wikipedia.org/wiki/2024_Solomon_Islands_general_election"
+   },
+   "next": {
+    "date": null,
+    "what": "Next general election: no date found",
+    "source": "https://en.wikipedia.org/wiki/2024_Solomon_Islands_general_election"
+   }
+  },
+  "notes": "Official sites tried: solomons.gov.sb and pmo.gov.sb (redirect/JavaScript or 403 via curl and WebFetch; the cabinet news pages could not be read); parliament.gov.sb homepage loads but member and party pages 403/404. Wale elected PM by Parliament 15 May 2026 after Manele's no-confidence removal (7 May). Seats are the script's (infobox from 2024 election; not re-checked, party defections since May 2026 are not reflected). Party sides are NOT verified: only SIDP (Wale's party, per his Wikipedia infobox) is set gov; the GREAT Coalition membership and the government/opposition status of every other party were not found in sources read, so their side is null on purpose. The Wikipedia cabinet table (as of 2 June 2026) is stale: three ministers (Maelanga, Kuma, Rore) resigned Sept 2026 and Lilo was sacked; a no-confidence motion was set for 7 Sept 2026 and its outcome was not found. Next election: not set in sources read. Cabinet posts with null need a current official source."
+ }
+]

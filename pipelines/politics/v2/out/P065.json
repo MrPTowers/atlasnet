@@ -1,0 +1,258 @@
+[
+ {
+  "country": "Eritrea",
+  "system": {
+   "value": "Unitary one-party presidential republic",
+   "source": "https://en.wikipedia.org/wiki/Eritrea"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Isaias Afwerki",
+    "source": "https://www.cia.gov/resources/world-leaders/foreign-governments/eritrea/"
+   },
+   "headOfGovernment": {
+    "title": "None (the President heads the government; no prime minister)",
+    "name": null,
+    "source": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Ministers_of_Eritrea&action=raw"
+   }
+  },
+  "ruling": {
+   "value": "People's Front for Democracy and Justice (PFDJ), the only legal party",
+   "source": "https://en.wikipedia.org/wiki/Eritrea"
+  },
+  "chambers": [
+   {
+    "name": "National Assembly",
+    "type": "unicameral",
+    "total": 150,
+    "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Eritrea%29&oldid=1392533874",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "People's Front for Democracy and Justice",
+      "short": "People's Front for Democracy and Justice",
+      "seats": 75,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_Front_for_Democracy_and_Justice&oldid=1388968628",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Eritrea"
+     },
+     {
+      "name": "Appointed",
+      "short": "Appointed",
+      "seats": 75,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": null
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Osman Saleh Mohammed",
+    "source": "https://media.un.org/avlibrary/en/asset/d363/d3636179",
+    "note": "Minister for Foreign Affairs; UN General Assembly statement, 28 Sep 2026"
+   },
+   {
+    "role": "Defence",
+    "name": null,
+    "source": null,
+    "note": "CIA list (updated 7 Oct 2024) leaves Minister of Defense blank; Wikipedia's named ministers date from 2007-2014"
+   },
+   {
+    "role": "Finance",
+    "name": "Gergis Teklemicael",
+    "source": "https://www.cia.gov/resources/world-leaders/foreign-governments/eritrea/",
+    "note": "Minister of Finance and National Development (CIA list, 7 Oct 2024)"
+   },
+   {
+    "role": "Interior",
+    "name": null,
+    "source": null,
+    "note": "No interior ministry in the CIA list or Wikipedia's cabinet article; left null"
+   },
+   {
+    "role": "Labour",
+    "name": "Luul Gebreab",
+    "source": "https://www.cia.gov/resources/world-leaders/foreign-governments/eritrea/",
+    "note": "Minister of Labor and Social Welfare (CIA list, 7 Oct 2024)"
+   },
+   {
+    "role": "Health",
+    "name": "Amina Nurhussein",
+    "source": "https://www.cia.gov/resources/world-leaders/foreign-governments/eritrea/",
+    "note": "Minister of Health (CIA list, 7 Oct 2024)"
+   },
+   {
+    "role": "Environment",
+    "name": "Tesfai Ghebreselassie",
+    "source": "https://www.cia.gov/resources/world-leaders/foreign-governments/eritrea/",
+    "note": "Minister of Land, Water and Environment (CIA list, 7 Oct 2024)"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": null,
+    "what": "No national legislative or presidential election has ever been held",
+    "source": "https://en.wikipedia.org/wiki/Eritrea"
+   },
+   "next": {
+    "date": null,
+    "what": "No election scheduled; no legal deadline set",
+    "source": "https://en.wikipedia.org/wiki/Eritrea"
+   }
+  },
+  "notes": "No national election has ever been held: the National Assembly (150 seats) had 75 elected in 1993 and 75 appointed; the 1993 seats are shown as the composition, which Wikipedia says has not changed since. Isaias Afwerki was elected president by the National Assembly in 1993 and has been in office since. Eritrea has no prime minister. Cabinet: CIA list (last updated 7 Oct 2024) used for names; Wikipedia's Cabinet of Ministers article says the cabinet rarely meets and many posts are held by 1993-era officials; defence and interior are null. Official sites tried: shabait.com (government news service, loads, state media, not used for any fact); ecs.gov.er did not connect (curl). The Eritrean ministry sites did not load. Information minister Yemane Gebremeskel is not one of the seven posts. Positions for PFDJ copied from the script (Wikipedia infobox).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eritrea",
+   "https://www.cia.gov/resources/world-leaders/foreign-governments/eritrea/",
+   "https://media.un.org/avlibrary/en/asset/d363/d3636179",
+   "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Ministers_of_Eritrea&action=raw",
+   "https://www.shabait.com/",
+   "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Eritrea%29&oldid=1392533874"
+  ]
+ },
+ {
+  "country": "Singapore",
+  "system": {
+   "value": "Unitary parliamentary republic (Westminster system)",
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_Singapore"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Tharman Shanmugaratnam",
+    "source": "https://www.istana.gov.sg/"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Lawrence Wong",
+    "source": "https://www.pmo.gov.sg/about-us/the-cabinet/"
+   }
+  },
+  "ruling": {
+   "value": "People's Action Party (PAP)",
+   "source": "https://www.pmo.gov.sg/about-us/the-cabinet/"
+  },
+  "chambers": [
+   {
+    "name": "Parliament of Singapore",
+    "type": "unicameral",
+    "total": 108,
+    "source": "https://en.wikipedia.org/w/index.php?title=Parliament_of_Singapore&oldid=1390918894",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "People's Action Party",
+      "short": "PAP",
+      "seats": 86,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_Action_Party&oldid=1390286020",
+      "side": "gov",
+      "sideSource": "https://www.pmo.gov.sg/about-us/the-cabinet/"
+     },
+     {
+      "name": "Workers' Party",
+      "short": "WP",
+      "seats": 12,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Workers%27_Party_%28Singapore%29&oldid=1388969365",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Second_Lawrence_Wong_Cabinet&action=raw"
+     },
+     {
+      "name": "NMPs",
+      "short": "NMPs",
+      "seats": 9,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": null
+     },
+     {
+      "name": "Vacant",
+      "short": "Vacant",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": null
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Vivian Balakrishnan",
+    "source": "https://www.pmo.gov.sg/about-us/the-cabinet/",
+    "note": "Minister for Foreign Affairs"
+   },
+   {
+    "role": "Defence",
+    "name": "Chan Chun Sing",
+    "source": "https://www.pmo.gov.sg/about-us/the-cabinet/",
+    "note": "Coordinating Minister for Public Services and Minister for Defence"
+   },
+   {
+    "role": "Finance",
+    "name": "Lawrence Wong",
+    "source": "https://www.pmo.gov.sg/about-us/the-cabinet/",
+    "note": "Prime Minister and Minister for Finance"
+   },
+   {
+    "role": "Interior",
+    "name": "K Shanmugam",
+    "source": "https://www.pmo.gov.sg/about-us/the-cabinet/",
+    "note": "Coordinating Minister for National Security and Minister for Home Affairs (PMO lists both; Senior Minister)"
+   },
+   {
+    "role": "Labour",
+    "name": "Jasmin Lau",
+    "source": "https://www.pmo.gov.sg/about-us/the-cabinet/",
+    "note": "Acting Minister for Manpower"
+   },
+   {
+    "role": "Health",
+    "name": "Ong Ye Kung",
+    "source": "https://www.pmo.gov.sg/about-us/the-cabinet/",
+    "note": "Coordinating Minister for Social Policies and Minister for Health"
+   },
+   {
+    "role": "Environment",
+    "name": "Grace Fu",
+    "source": "https://www.pmo.gov.sg/about-us/the-cabinet/",
+    "note": "Minister for Sustainability and the Environment"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-05-03",
+    "what": "Parliamentary general election",
+    "source": "https://www.eld.gov.sg/elections_past_parliamentary.html"
+   },
+   "next": {
+    "date": "2030-09",
+    "what": "General election: Parliament's five-year maximum term ends about Sept 2030 (first sitting 5 Sep 2025); an election must follow within three months",
+    "source": "https://en.wikipedia.org/wiki/Parliament_of_Singapore"
+   }
+  },
+  "notes": "Head of state and government confirmed from the istana.gov.sg and PMO cabinet pages. The PMO cabinet page dates itself 27 July 2026 while its footer says 18 Dec 2026; the list used is the page as read. Cabinet names from the PMO page. Manpower is held by an acting minister (Jasmin Lau), per PMO. Official pages tried: istana.gov.sg, pmo.gov.sg (both loaded only through WebFetch; curl gets 403), parliament.gov.sg (404 on the MP list URL), eld.gov.sg (loads). Seats kept from the script (Wikipedia 15th Parliament infobox): 86 PAP, 12 WP, 9 NMPs, 1 vacant; the official ELD page used has no seat tally, so no official override. The Wikipedia 2025 election article gives 87 PAP seats at the election; the infobox figure (86 plus one vacancy) is the current composition kept. Parliament dissolves at five years (Wikipedia: maximum term five years, election within three months); the 2030 date is the end of that term, not a set date. Checker flags left on purpose: NMPs is a block of appointed members, not a party, so side none and no position (the checker's party regex does not match 'NMPs').",
+  "sources": [
+   "https://www.istana.gov.sg/",
+   "https://www.pmo.gov.sg/about-us/the-cabinet/",
+   "https://www.eld.gov.sg/elections_past_parliamentary.html",
+   "https://en.wikipedia.org/wiki/Parliament_of_Singapore",
+   "https://en.wikipedia.org/w/index.php?title=2025_Singaporean_general_election&action=raw",
+   "https://en.wikipedia.org/wiki/Cabinet_of_Singapore",
+   "https://en.wikipedia.org/w/index.php?title=Parliament_of_Singapore&oldid=1390918894",
+   "https://en.wikipedia.org/w/index.php?title=Second_Lawrence_Wong_Cabinet&action=raw"
+  ]
+ }
+]

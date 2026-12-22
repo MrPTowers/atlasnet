@@ -1,0 +1,155 @@
+{
+ "job": "P033",
+ "countries": [
+  {
+   "country": "Bulgaria",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Bulgaria&oldid=1392026992",
+    "chambers": [
+     {
+      "name": "National Assembly",
+      "article": "National Assembly (Bulgaria)",
+      "type": "unicameral",
+      "total": 240,
+      "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Bulgaria%29&oldid=1388745389",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Progressive Bulgaria",
+        "short": "PB",
+        "seats": 131,
+        "article": "Progressive Bulgaria",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (131)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Progressive_Bulgaria&oldid=1389040855"
+       },
+       {
+        "name": "GERB–SDS",
+        "short": "GERB–SDS",
+        "seats": 39,
+        "article": "GERB–SDS",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (109)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=GERB%E2%80%93SDS&oldid=1389034649"
+       },
+       {
+        "name": "Democratic Bulgaria",
+        "short": "DB",
+        "seats": 21,
+        "article": "Democratic Bulgaria",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (109)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Bulgaria&oldid=1389029144"
+       },
+       {
+        "name": "Movement for Rights and Freedoms",
+        "short": "DPS",
+        "seats": 21,
+        "article": "Movement for Rights and Freedoms",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (109)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Movement_for_Rights_and_Freedoms&oldid=1390554148"
+       },
+       {
+        "name": "We Continue the Change",
+        "short": "PP",
+        "seats": 16,
+        "article": "We Continue the Change",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (109)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=We_Continue_the_Change&oldid=1389032237"
+       },
+       {
+        "name": "Revival",
+        "short": "Revival",
+        "seats": 12,
+        "article": "Revival (Bulgaria)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (109)",
+        "position": "far-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Revival_%28Bulgaria%29&oldid=1392669550"
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  },
+  {
+   "country": "Nicaragua",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Nicaragua&oldid=1392701677",
+    "chambers": [
+     {
+      "name": "National Assembly",
+      "article": "National Assembly (Nicaragua)",
+      "type": "unicameral",
+      "total": 90,
+      "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Nicaragua%29&oldid=1389304118",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Sandinista National Liberation Front",
+        "short": "FSLN",
+        "seats": 76,
+        "article": "Sandinista National Liberation Front",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (76)",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Sandinista_National_Liberation_Front&oldid=1392225204"
+       },
+       {
+        "name": "Constitutionalist Liberal Party",
+        "short": "PLC",
+        "seats": 9,
+        "article": "Constitutionalist Liberal Party",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (14)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Constitutionalist_Liberal_Party&oldid=1388968492"
+       },
+       {
+        "name": "Nicaraguan Liberal Alliance",
+        "short": "ALN",
+        "seats": 2,
+        "article": "Nicaraguan Liberal Alliance",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (14)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Nicaraguan_Liberal_Alliance&oldid=1388991765"
+       },
+       {
+        "name": "Independent Liberal Party",
+        "short": "PLI",
+        "seats": 2,
+        "article": "Independent Liberal Party (Nicaragua)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (14)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Independent_Liberal_Party_%28Nicaragua%29&oldid=1388993131"
+       },
+       {
+        "name": "Alliance for the Republic",
+        "short": "APRE",
+        "seats": 1,
+        "article": "Alliance for the Republic (Nicaragua)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (14)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Alliance_for_the_Republic_%28Nicaragua%29&oldid=1389285487"
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  }
+ ]
+}

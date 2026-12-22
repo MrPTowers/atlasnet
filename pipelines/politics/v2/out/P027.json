@@ -1,0 +1,601 @@
+[
+ {
+  "country": "Bermuda",
+  "system": {
+   "value": "Parliamentary constitutional monarchy (British Overseas Territory)",
+   "source": "https://en.wikipedia.org/wiki/Government_of_Bermuda"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "Monarch (represented by Governor)",
+    "name": "King Charles III",
+    "source": "https://en.wikipedia.org/wiki/Government_of_Bermuda"
+   },
+   "headOfGovernment": {
+    "title": "Premier",
+    "name": "David Burt",
+    "source": "https://en.wikipedia.org/wiki/Premier_of_Bermuda"
+   }
+  },
+  "ruling": {
+   "value": "Progressive Labour Party government",
+   "source": "https://en.wikipedia.org/wiki/Premier_of_Bermuda"
+  },
+  "chambers": [
+   {
+    "name": "Senate of Bermuda",
+    "type": "upper",
+    "total": 11,
+    "source": "https://en.wikipedia.org/w/index.php?title=Senate_of_Bermuda&oldid=1388747582",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Progressive Labour Party",
+      "short": "Progressive Labour Party",
+      "seats": 5,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Progressive_Labour_Party_%28Bermuda%29&oldid=1388979043",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Premier_of_Bermuda"
+     },
+     {
+      "name": "One Bermuda Alliance",
+      "short": "One Bermuda Alliance",
+      "seats": 3,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=One_Bermuda_Alliance&oldid=1391498794",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Government_of_Bermuda"
+     },
+     {
+      "name": "Appointed by Governor",
+      "short": "Appointed by Governor",
+      "seats": 3,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Government_of_Bermuda"
+     }
+    ],
+    "asOf": "2026-12-21"
+   },
+   {
+    "name": "House of Assembly of Bermuda",
+    "type": "lower",
+    "total": 36,
+    "source": "https://en.wikipedia.org/w/index.php?title=House_of_Assembly_of_Bermuda&oldid=1388747588",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Progressive Labour Party",
+      "short": "Progressive Labour Party (PLP)",
+      "seats": 25,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Progressive_Labour_Party_%28Bermuda%29&oldid=1388979043",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Premier_of_Bermuda"
+     },
+     {
+      "name": "One Bermuda Alliance",
+      "short": "One Bermuda Alliance (OBA)",
+      "seats": 11,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=One_Bermuda_Alliance&oldid=1391498794",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Government_of_Bermuda"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": null,
+    "source": null,
+    "note": "No ministry: foreign affairs is a UK responsibility. Bermuda has no Foreign minister."
+   },
+   {
+    "role": "Defence",
+    "name": null,
+    "source": null,
+    "note": "No ministry: defence is a UK responsibility. National Security (Ryan Robinson Perinchief) covers police and internal security, not defence."
+   },
+   {
+    "role": "Finance",
+    "name": "E. David Burt",
+    "source": "https://www.gov.bm/government-directory",
+    "note": "Minister of Finance (also Premier)"
+   },
+   {
+    "role": "Interior",
+    "name": "Alexa Lightbourne",
+    "source": "https://www.gov.bm/government-directory",
+    "note": "Minister of Home Affairs"
+   },
+   {
+    "role": "Labour",
+    "name": "Jason Hayward",
+    "source": "https://www.gov.bm/government-directory",
+    "note": "Minister of Economy and Labour"
+   },
+   {
+    "role": "Health",
+    "name": "Kim Wilson",
+    "source": "https://www.gov.bm/government-directory",
+    "note": "Minister of Health"
+   },
+   {
+    "role": "Environment",
+    "name": "Jache Adams",
+    "source": "https://www.gov.bm/government-directory",
+    "note": "Minister of Public Works and Environment"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-02-18",
+    "what": "House of Assembly general election",
+    "source": "https://en.wikipedia.org/wiki/Elections_in_Bermuda"
+   },
+   "next": {
+    "date": "2030-02",
+    "what": "House of Assembly general election (legal deadline: five-year maximum term from the 2025 election; no fixed date)",
+    "source": "https://en.wikipedia.org/wiki/Elections_in_Bermuda"
+   }
+  },
+  "notes": "Official sites tried: gov.bm/cabinet (curl and WebFetch) gives no minister names; gov.bm/government-directory (curl) gives the ministers' names per ministry and was used for the cabinet. Leaders: Premier from the Wikipedia Premier article (incumbent since 19 July 2017); Governor Andrew Murdoch (since 23 January 2025) per Government of Bermuda Wikipedia. Senate: 11 members appointed by the Governor (5 on the Premier's advice, 3 after consulting the Leader of the Opposition, 3 at the Governor's discretion); the script's party split is kept, with the appointed block as side none. Ministry names are the directory's; the Cabinet Office minister is not a listed post. Foreign and defence null by design. The next election date is the five-year cap counted from the 2025 election, not a set date.",
+  "sources": [
+   "https://www.gov.bm/cabinet",
+   "https://www.gov.bm/government-directory",
+   "https://en.wikipedia.org/wiki/Premier_of_Bermuda",
+   "https://en.wikipedia.org/wiki/Government_of_Bermuda",
+   "https://en.wikipedia.org/wiki/Elections_in_Bermuda",
+   "https://en.wikipedia.org/w/index.php?title=Senate_of_Bermuda&oldid=1388747583"
+  ]
+ },
+ {
+  "country": "Myanmar",
+  "system": {
+   "value": "Unitary republic under the 2008 constitution (military-dominated since 2021)",
+   "source": "https://en.wikipedia.org/wiki/Government_of_Myanmar"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Min Aung Hlaing",
+    "source": "https://en.wikipedia.org/wiki/President_of_Myanmar"
+   },
+   "headOfGovernment": {
+    "title": "President (head of government)",
+    "name": "Min Aung Hlaing",
+    "source": "https://en.wikipedia.org/wiki/President_of_Myanmar"
+   }
+  },
+  "ruling": {
+   "value": "USDP-led government with Tatmadaw appointees (military-backed)",
+   "source": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+  },
+  "chambers": [
+   {
+    "name": "Amyotha Hluttaw",
+    "type": "upper",
+    "total": 224,
+    "source": "https://en.wikipedia.org/w/index.php?title=Amyotha_Hluttaw&oldid=1392515200",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Union Solidarity and Development Party",
+      "short": "USDP",
+      "seats": 108,
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Union_Solidarity_and_Development_Party&oldid=1392518455",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "Tatmadaw",
+      "short": "Tatmadaw",
+      "seats": 56,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "National Unity Party",
+      "short": "NUP",
+      "seats": 16,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "People's Party",
+      "short": "PP",
+      "seats": 5,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "Mon Unity Party",
+      "short": "MUP",
+      "seats": 5,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "KNDP",
+      "short": "KNDP",
+      "seats": 3,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "Arakan Front Party",
+      "short": "AFP",
+      "seats": 3,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Arakan_Front_Party&oldid=1389030552",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "ZNP",
+      "short": "ZNP",
+      "seats": 3,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "Pa-O National Organisation",
+      "short": "PNO",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "People's Pioneer Party",
+      "short": "PPP",
+      "seats": 1,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_Pioneer_Party&oldid=1389032066",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "Shan and Nationalities Democratic Party",
+      "short": "SNDP",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "DNDP",
+      "short": "DNDP",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "NIDP",
+      "short": "NIDP",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "Phalon-Sawaw Democratic Party",
+      "short": "PSDP",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "Tai-Leng Nationalities Development Party",
+      "short": "TLNDP",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "KSPP (Kachin)",
+      "short": "KSPP",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "RNP",
+      "short": "RNP",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "PNUP",
+      "short": "PNUP",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "KSPP (Kayin)",
+      "short": "KSPP",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "NNP",
+      "short": "NNP",
+      "seats": 4,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "WNP",
+      "short": "WNP",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "Vacant",
+      "short": "Vacant",
+      "seats": 11,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     }
+    ],
+    "asOf": "2026-12-21"
+   },
+   {
+    "name": "Pyithu Hluttaw",
+    "type": "lower",
+    "total": 440,
+    "source": "https://en.wikipedia.org/w/index.php?title=Pyithu_Hluttaw&oldid=1392664482",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Union Solidarity and Development Party",
+      "short": "USDP",
+      "seats": 231,
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Union_Solidarity_and_Development_Party&oldid=1392518455",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "Tatmadaw",
+      "short": "Tatmadaw",
+      "seats": 110,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "Shan and Nationalities Democratic Party",
+      "short": "SNDP",
+      "seats": 7,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "Pa-O National Organisation",
+      "short": "PNO",
+      "seats": 5,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "Mon Unity Party",
+      "short": "MUP",
+      "seats": 5,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "National Unity Party",
+      "short": "NUP",
+      "seats": 4,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "NNP",
+      "short": "NNP",
+      "seats": 4,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "DNDP",
+      "short": "DNDP",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "KNDP",
+      "short": "KNDP",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "INLP",
+      "short": "INLP",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "KSPP",
+      "short": "KSPP",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "SSP",
+      "short": "SSP",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "RNP",
+      "short": "RNP",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     },
+     {
+      "name": "Vacant",
+      "short": "Vacant",
+      "seats": 67,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Tin Maung Swe",
+    "source": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet",
+    "note": "Minister of Foreign Affairs"
+   },
+   {
+    "role": "Defence",
+    "name": "Yar Pyae",
+    "source": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/10/15/myanmar-announces-changes-to-ministerial-appointments-and-duties-in-three-ministries",
+    "note": "Lieutenant General; Union Minister for Defence from 14 Oct 2026 (Order 82/2026); Tun Aung moved to Digital Development"
+   },
+   {
+    "role": "Finance",
+    "name": "Kan Zaw",
+    "source": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet",
+    "note": "Minister of Finance and Revenue (National Planning is a separate ministry: Aung Kyaw Hoe)"
+   },
+   {
+    "role": "Interior",
+    "name": "Ko Ko Oo",
+    "source": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet",
+    "note": "Minister of Home Affairs (General)"
+   },
+   {
+    "role": "Labour",
+    "name": "Maung Myint",
+    "source": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet",
+    "note": "Minister of Labour"
+   },
+   {
+    "role": "Health",
+    "name": "Soe Win",
+    "source": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet",
+    "note": "Minister of Health (Dr)"
+   },
+   {
+    "role": "Environment",
+    "name": "San Oo",
+    "source": "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet",
+    "note": "Minister of Natural Resources and Environmental Conservation"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2026-01-25",
+    "what": "General election (third and final phase; phases 28 Dec 2025, 11 Jan 2026)",
+    "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Myanmar_general_election"
+   },
+   "next": {
+    "date": "2031",
+    "what": "General election (five-year term from the 2026 session; no date set)",
+    "source": "https://en.wikipedia.org/wiki/Pyithu_Hluttaw"
+   }
+  },
+  "notes": "Official sites tried: pyidaungsu.hluttaw.mm (curl gives the shell page only; WebFetch got no composition), gov.mm (curl: no connection). Everything Myanmar is from Wikipedia, marked as such. Head of state: Min Aung Hlaing, President since 10 April 2026 (President of Myanmar article; the Government of Myanmar article is older and still lists Nyo Saw as Prime Minister since July 2025; Nyo Saw is now First Vice-President, so no Prime Minister is listed). Cabinet: Second Min Aung Hlaing cabinet (formed 10 Apr 2026, reshuffled 14 Oct 2026 per The Star). The Star is a news source for the Defence change. Chambers: script composition kept (no official composition readable). Amyotha: infobox party seats (216) plus 11 vacant = 227, against the infobox total of 224; the mismatch is in the source, so the total is kept at 224 (checker flags it). KSPP appears twice in the infobox (Kachin and Kayin); the rows are named apart. Positions are null where the infobox has none. Sides: USDP and Tatmadaw (cabinet posts held by former generals) are gov; other parties are opp only by the rule (no cabinet post, no sourced coalition); the parliament has no effective opposition per the 2026 reports, so those sides are weak. Elections: last is the final polling phase (25 Jan 2026); next is 2031 from the five-year term, not a set date.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Second_Min_Aung_Hlaing_cabinet",
+   "https://en.wikipedia.org/wiki/President_of_Myanmar",
+   "https://en.wikipedia.org/wiki/Government_of_Myanmar",
+   "https://en.wikipedia.org/wiki/Pyithu_Hluttaw",
+   "https://en.wikipedia.org/wiki/Amyotha_Hluttaw",
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_Myanmar_general_election",
+   "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/10/15/myanmar-announces-changes-to-ministerial-appointments-and-duties-in-three-ministries"
+  ]
+ }
+]

@@ -1,0 +1,178 @@
+{
+ "job": "P105",
+ "countries": [
+  {
+   "country": "Kenya",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Kenya&oldid=1392507889",
+    "chambers": [
+     {
+      "name": "Senate of Kenya",
+      "article": "Senate of Kenya",
+      "type": "upper",
+      "total": 67,
+      "source": "https://en.wikipedia.org/w/index.php?title=Senate_of_Kenya&oldid=1392072525",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Kenya Kwanza",
+        "short": "Kenya Kwanza",
+        "seats": 33,
+        "article": "Kenya Kwanza",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (66)",
+        "position": "big-tent",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Kenya_Kwanza&oldid=1389033396"
+       },
+       {
+        "name": "Azimio la Umoja",
+        "short": "Azimio la Umoja",
+        "seats": 33,
+        "article": "Azimio la Umoja",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (66)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Vacant",
+        "short": "Vacant",
+        "seats": 1,
+        "article": null,
+        "wikiBloc": "none",
+        "wikiHeading": "Vacant (1)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     },
+     {
+      "name": "National Assembly",
+      "article": "National Assembly (Kenya)",
+      "type": "lower",
+      "total": 349,
+      "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Kenya%29&oldid=1392072246",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Kenya Kwanza",
+        "short": "Kenya Kwanza",
+        "seats": 179,
+        "article": "Kenya Kwanza",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (337)",
+        "position": "big-tent",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Kenya_Kwanza&oldid=1389033396"
+       },
+       {
+        "name": "Azimio la Umoja",
+        "short": "Azimio la Umoja",
+        "seats": 158,
+        "article": "Azimio la Umoja",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (337)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Independents",
+        "short": "Independents",
+        "seats": 12,
+        "article": "Independent (politician)",
+        "wikiBloc": "none",
+        "wikiHeading": "Independents (12)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  },
+  {
+   "country": "Uzbekistan",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Uzbekistan&oldid=1392669436",
+    "chambers": [
+     {
+      "name": "Senate of Uzbekistan",
+      "article": "Senate of Uzbekistan",
+      "type": "upper",
+      "total": 100,
+      "source": "https://en.wikipedia.org/w/index.php?title=Senate_of_Uzbekistan&oldid=1388747715",
+      "sourceType": "wikipedia",
+      "parties": [],
+      "flags": [
+       "no political groups in the infobox"
+      ]
+     },
+     {
+      "name": "Legislative Chamber of Uzbekistan",
+      "article": "Legislative Chamber of Uzbekistan",
+      "type": "lower",
+      "total": 150,
+      "source": "https://en.wikipedia.org/w/index.php?title=Legislative_Chamber_of_Uzbekistan&oldid=1388747711",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Uzbekistan Liberal Democratic Party",
+        "short": "UzLiDeP",
+        "seats": 64,
+        "article": "Uzbekistan Liberal Democratic Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government coalition (93)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=New_Uzbekistan_Party&oldid=1391628916"
+       },
+       {
+        "name": "Uzbekistan National Revival Democratic Party",
+        "short": "Milliy Tiklanish",
+        "seats": 29,
+        "article": "Uzbekistan National Revival Democratic Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government coalition (93)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Milliy_Tiklanish&oldid=1390649397"
+       },
+       {
+        "name": "Justice Social Democratic Party",
+        "short": "Adolat",
+        "seats": 21,
+        "article": "Justice Social Democratic Party",
+        "wikiBloc": "none",
+        "wikiHeading": "Others (57)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Justice_Social_Democratic_Party&oldid=1389317656"
+       },
+       {
+        "name": "People's Democratic Party of Uzbekistan",
+        "short": "People's Democratic Party",
+        "seats": 20,
+        "article": "People's Democratic Party of Uzbekistan",
+        "wikiBloc": "none",
+        "wikiHeading": "Others (57)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_Democratic_Party_of_Uzbekistan&oldid=1388993781"
+       },
+       {
+        "name": "Ecological Party of Uzbekistan",
+        "short": "Ecological Party",
+        "seats": 16,
+        "article": "Ecological Party of Uzbekistan",
+        "wikiBloc": "none",
+        "wikiHeading": "Others (57)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  }
+ ]
+}

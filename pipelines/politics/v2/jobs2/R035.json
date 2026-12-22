@@ -1,0 +1,628 @@
+{
+ "job": "R035",
+ "countries": [
+  {
+   "country": "Papua New Guinea",
+   "current": {
+    "country": "Papua New Guinea",
+    "system": {
+     "value": "Parliamentary constitutional monarchy (Commonwealth realm)",
+     "source": "https://en.wikipedia.org/wiki/Politics_of_Papua_New_Guinea"
+    },
+    "leaders": {
+     "headOfState": {
+      "title": "Monarch (King, represented by the Governor-General Sir Bob Dadae)",
+      "name": "Charles III",
+      "source": "https://en.wikipedia.org/wiki/Politics_of_Papua_New_Guinea"
+     },
+     "headOfGovernment": {
+      "title": "Prime Minister",
+      "name": "James Marape",
+      "source": "https://www.pmnec.gov.pg/"
+     }
+    },
+    "ruling": {
+     "value": "Pangu Pati-led government coalition (102 seats)",
+     "source": "https://en.wikipedia.org/wiki/National_Parliament_of_Papua_New_Guinea"
+    },
+    "chambers": [
+     {
+      "name": "National Parliament of Papua New Guinea",
+      "type": "unicameral",
+      "total": 118,
+      "source": "https://en.wikipedia.org/wiki/National_Parliament_of_Papua_New_Guinea",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Pangu Pati",
+        "short": "Pangu Pati",
+        "seats": 42,
+        "position": null,
+        "positionSource": null,
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso%27s_government"
+       },
+       {
+        "name": "United Resources Party",
+        "short": "United Resources",
+        "seats": 12,
+        "position": null,
+        "positionSource": null,
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso%27s_government"
+       },
+       {
+        "name": "Independents",
+        "short": "Independents",
+        "seats": 8,
+        "position": null,
+        "positionSource": null,
+        "side": "none"
+       },
+       {
+        "name": "National Alliance Party",
+        "short": "National Alliance",
+        "seats": 4,
+        "position": null,
+        "positionSource": null,
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso%27s_government"
+       },
+       {
+        "name": "People's Party",
+        "short": "People's Party",
+        "seats": 4,
+        "position": null,
+        "positionSource": null,
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso%27s_government"
+       },
+       {
+        "name": "Social Democratic Party",
+        "short": "Social Democratic",
+        "seats": 4,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Social_Democratic_Party_%28Papua_New_Guinea%29&oldid=1389009618",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso%27s_government"
+       },
+       {
+        "name": "People's First Party",
+        "short": "People's First",
+        "seats": 4,
+        "position": null,
+        "positionSource": null,
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso%27s_government"
+       },
+       {
+        "name": "National Party",
+        "short": "National Party",
+        "seats": 3,
+        "position": null,
+        "positionSource": null,
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso%27s_government"
+       },
+       {
+        "name": "Papua New Guinea Party",
+        "short": "PNG Party",
+        "seats": 3,
+        "position": null,
+        "positionSource": null,
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso%27s_government"
+       },
+       {
+        "name": "United Labour Party",
+        "short": "United Labour",
+        "seats": 3,
+        "position": null,
+        "positionSource": null,
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso%27s_government"
+       },
+       {
+        "name": "Advance PNG",
+        "short": "Advance PNG",
+        "seats": 2,
+        "position": null,
+        "positionSource": null,
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso%27s_government"
+       },
+       {
+        "name": "Liberal Party",
+        "short": "Liberal Party",
+        "seats": 2,
+        "position": null,
+        "positionSource": null,
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso%27s_government"
+       },
+       {
+        "name": "Allegiance Party",
+        "short": "Allegiance Party",
+        "seats": 1,
+        "position": null,
+        "positionSource": null,
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso%27s_government"
+       },
+       {
+        "name": "Papua New Guinea Greens",
+        "short": "Green Party",
+        "seats": 1,
+        "position": null,
+        "positionSource": null,
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso%27s_government"
+       },
+       {
+        "name": "Melanesian Alliance Party",
+        "short": "Melanesian Alliance",
+        "seats": 1,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Melanesian_Alliance_Party&oldid=1388979956",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso%27s_government"
+       },
+       {
+        "name": "New Generation Party",
+        "short": "New Generation",
+        "seats": 1,
+        "position": null,
+        "positionSource": null,
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso%27s_government"
+       },
+       {
+        "name": "Our Development Party",
+        "short": "Our Development",
+        "seats": 1,
+        "position": null,
+        "positionSource": null,
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso%27s_government"
+       },
+       {
+        "name": "People's Labour Party",
+        "short": "People's Labour",
+        "seats": 1,
+        "position": null,
+        "positionSource": null,
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso%27s_government"
+       },
+       {
+        "name": "People's Movement for Change",
+        "short": "PMC Party",
+        "seats": 1,
+        "position": null,
+        "positionSource": null,
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso%27s_government"
+       },
+       {
+        "name": "People's National Congress",
+        "short": "PNC Party",
+        "seats": 1,
+        "position": null,
+        "positionSource": null,
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/National_Parliament_of_Papua_New_Guinea"
+       },
+       {
+        "name": "People's Progress Party",
+        "short": "People's Progress",
+        "seats": 1,
+        "position": null,
+        "positionSource": null,
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso%27s_government"
+       },
+       {
+        "name": "People's Reform",
+        "short": "People's Reform",
+        "seats": 1,
+        "position": null,
+        "positionSource": null,
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso%27s_government"
+       },
+       {
+        "name": "Destiny Party",
+        "short": "Destiny Party",
+        "seats": 1,
+        "position": null,
+        "positionSource": null,
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso%27s_government"
+       },
+       {
+        "name": "Triumph Heritage Empowerment Party",
+        "short": "T.H.E. Party",
+        "seats": 1,
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Triumph_Heritage_Empowerment_Party&oldid=1389012949",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso%27s_government"
+       },
+       {
+        "name": "People's National Congress",
+        "short": "PNC Party",
+        "seats": 13,
+        "position": null,
+        "positionSource": null,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/National_Parliament_of_Papua_New_Guinea"
+       },
+       {
+        "name": "Vacant Seats",
+        "short": "Vacant Seats",
+        "seats": 3,
+        "position": null,
+        "positionSource": null,
+        "side": "none"
+       }
+      ],
+      "asOf": "2026-12-21"
+     }
+    ],
+    "cabinet": [
+     {
+      "role": "Foreign affairs",
+      "name": "Justin Tkatchenko",
+      "source": "https://www.dfa.gov.pg/minister/",
+      "note": "Minister for Foreign Affairs"
+     },
+     {
+      "role": "Defence",
+      "name": "Billy Joseph",
+      "source": "https://en.wikipedia.org/wiki/National_Executive_Council",
+      "note": "Minister for Defence since 18 Jan 2024 (Wikipedia cabinet table; defence.gov.pg does not name the minister)"
+     },
+     {
+      "role": "Finance",
+      "name": "Thomas Opa",
+      "source": "https://www.finance.gov.pg/about-us-2/ministers-address/",
+      "note": "Minister for Finance. Treasury is separate: Minister for Treasury Joseph Lelang (https://www.treasury.gov.pg/the-department/our-minister/)"
+     },
+     {
+      "role": "Interior",
+      "name": null,
+      "source": null,
+      "note": "No Interior post in the cabinet; Inter-Government Relations (Soroi Eoe) is not mapped to Interior"
+     },
+     {
+      "role": "Labour",
+      "name": "Kessy Sawang",
+      "source": "https://en.wikipedia.org/wiki/National_Executive_Council",
+      "note": "Minister for Labour and Industrial Relations since 18 Jan 2024 (Wikipedia cabinet table)"
+     },
+     {
+      "role": "Health",
+      "name": "Lino Tom",
+      "source": "https://en.wikipedia.org/wiki/National_Executive_Council",
+      "note": "Minister for Health and HIV/AIDS (Wikipedia cabinet table; health.gov.pg does not name the minister)"
+     },
+     {
+      "role": "Environment",
+      "name": "Simon Kilepa",
+      "source": "https://en.wikipedia.org/wiki/National_Executive_Council",
+      "note": "Minister for Environmental Conservation and Climate Change (Wikipedia cabinet table)"
+     }
+    ],
+    "elections": {
+     "last": {
+      "date": "2022-07",
+      "what": "General election (polling 4 to 22 July 2022 per the election article; infobox says 9 to 22 July)",
+      "source": "https://en.wikipedia.org/wiki/2022_Papua_New_Guinean_general_election"
+     },
+     "next": {
+      "date": "2027",
+      "what": "General election (five-year term from 2022; no date set)",
+      "source": "https://en.wikipedia.org/wiki/National_Parliament_of_Papua_New_Guinea"
+     }
+    },
+    "notes": "Official sites loaded: pmnec.gov.pg (PM James Marape, Dec 2026 news), dfa.gov.pg (Foreign Minister Tkatchenko), finance.gov.pg (Minister Thomas Opa), treasury.gov.pg (Treasury minister Joseph Lelang). parliament.gov.pg members page is JavaScript-rendered: no party counts. gg.gov.pg is a JavaScript shell; Sir Bob Dadae (Governor-General since 28 Feb 2017) is from Wikipedia. Head of state: monarch Charles III, represented by the Governor-General. Defence, Labour, Health and Environment names come from the Wikipedia NEC table (Aug 2022 cabinet with the Jan 2024 changes); the ministry sites do not name them, so they may be stale. CHAMBER FLAG NOT FIXED: the Wikipedia infobox says the government group is 102 seats but its rows add to 103; the rows are kept as the script read them, so the chamber adds to 119 against total 118. PNC appears twice (1 seat in Government, 13 in Opposition, as in the infobox); each row takes its bloc's side, which breaks the one-side-per-party rule. Needs a decision. Positions null where the infobox has no 'Political position' field (not checked party by party). Interior: no such post (null). Last election 2022 (polling 4 to 22 July; sources differ). Next 2027, no date set.",
+    "sources": [
+     "https://www.pmnec.gov.pg/",
+     "https://www.parliament.gov.pg/members",
+     "https://www.dfa.gov.pg/minister/",
+     "https://www.finance.gov.pg/about-us-2/ministers-address/",
+     "https://www.treasury.gov.pg/the-department/our-minister/",
+     "https://www.health.gov.pg/",
+     "https://www.labour.gov.pg/",
+     "https://www.defence.gov.pg/",
+     "https://pmnec.gov.pg/national-executive-council/",
+     "https://en.wikipedia.org/wiki/National_Executive_Council",
+     "https://en.wikipedia.org/wiki/National_Parliament_of_Papua_New_Guinea",
+     "https://en.wikipedia.org/wiki/Politics_of_Papua_New_Guinea",
+     "https://en.wikipedia.org/wiki/2022_Papua_New_Guinean_general_election",
+     "https://en.wikipedia.org/wiki/Governor-General_of_Papua_New_Guinea"
+    ]
+   },
+   "issues": [
+    "Papua New Guinea (P047): Parliament rows 119 vs total 118; PNC listed twice with different sides (merge, fix total); 4 ministers from Wikipedia.",
+    "checker: National Parliament of Papua New Guinea: seats add to 119, total 118",
+    "checker: People's National Congress: different sides in different chambers ['gov', 'opp']"
+   ]
+  },
+  {
+   "country": "Paraguay",
+   "current": {
+    "country": "Paraguay",
+    "territory": false,
+    "system": {
+     "value": "Presidential constitutional republic (unitary)",
+     "source": "https://en.wikipedia.org/w/index.php?title=President_of_Paraguay&action=raw"
+    },
+    "leaders": {
+     "headOfState": {
+      "title": "President",
+      "name": "Pedro Alliana",
+      "source": "https://www.presidencia.gov.py/"
+     },
+     "headOfGovernment": {
+      "title": "President (also head of government)",
+      "name": "Pedro Alliana",
+      "source": "https://en.wikipedia.org/w/index.php?title=President_of_Paraguay&action=raw"
+     }
+    },
+    "ruling": {
+     "value": "Colorado Party (ANR)",
+     "source": "https://en.wikipedia.org/w/index.php?title=Pedro_Alliana&action=raw"
+    },
+    "chambers": [
+     {
+      "name": "Senate of Paraguay",
+      "type": "upper",
+      "total": 45,
+      "source": "https://www.senado.gov.py/index.php/menu-senadores/sub-menu-nomina-por-partido-movimiento.html",
+      "sourceType": "official",
+      "asOf": "2026-12-21",
+      "parties": [
+       {
+        "name": "Colorado Party",
+        "short": "ANR-PC",
+        "seats": 23,
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Colorado_Party_%28Paraguay%29&oldid=1388972235",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=Pedro_Alliana&action=raw"
+       },
+       {
+        "name": "Authentic Radical Liberal Party",
+        "short": "PLRA",
+        "seats": 10,
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Authentic_Radical_Liberal_Party&oldid=1388975013",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=President_of_Paraguay&action=raw"
+       },
+       {
+        "name": "National Crusade Movement",
+        "short": "PCN",
+        "seats": 4,
+        "position": "far-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Crusade_Party&oldid=1389035094",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=President_of_Paraguay&action=raw"
+       },
+       {
+        "name": "Movimiento Conciencia Democrática Nacional",
+        "short": "MCDN",
+        "seats": 2,
+        "position": null,
+        "positionSource": null,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=President_of_Paraguay&action=raw"
+       },
+       {
+        "name": "Progressive Democratic Party",
+        "short": "PDP",
+        "seats": 1,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Progressive_Democratic_Party_%28Paraguay%29&oldid=1389013693",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=President_of_Paraguay&action=raw"
+       },
+       {
+        "name": "National Encounter Party",
+        "short": "PEN",
+        "seats": 1,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Encounter_Party&oldid=1388985218",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=President_of_Paraguay&action=raw"
+       },
+       {
+        "name": "Participación Ciudadana",
+        "short": "PC",
+        "seats": 1,
+        "position": null,
+        "positionSource": null,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=President_of_Paraguay&action=raw"
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 1,
+        "position": null,
+        "positionSource": null,
+        "side": "none",
+        "sideSource": "https://www.senado.gov.py/index.php/menu-senadores/sub-menu-nomina-por-partido-movimiento.html"
+       },
+       {
+        "name": "Other (not on the official list)",
+        "short": "Other",
+        "seats": 2,
+        "position": null,
+        "positionSource": null,
+        "side": "none",
+        "sideSource": "https://www.senado.gov.py/index.php/menu-senadores/sub-menu-nomina-por-partido-movimiento.html"
+       }
+      ]
+     },
+     {
+      "name": "Chamber of Deputies of Paraguay",
+      "type": "lower",
+      "total": 80,
+      "source": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_of_Paraguay&oldid=1388743807",
+      "sourceType": "wikipedia",
+      "asOf": "2026-12-21",
+      "parties": [
+       {
+        "name": "Colorado Party",
+        "short": "ANR-PC",
+        "seats": 48,
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Colorado_Party_%28Paraguay%29&oldid=1388972235",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=Pedro_Alliana&action=raw"
+       },
+       {
+        "name": "Authentic Radical Liberal Party",
+        "short": "PLRA",
+        "seats": 22,
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Authentic_Radical_Liberal_Party&oldid=1388975013",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=President_of_Paraguay&action=raw"
+       },
+       {
+        "name": "National Crusade Party",
+        "short": "PCN",
+        "seats": 4,
+        "position": "far-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Crusade_Party&oldid=1389035094",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=President_of_Paraguay&action=raw"
+       },
+       {
+        "name": "CDN",
+        "short": "CDN",
+        "seats": 2,
+        "position": null,
+        "positionSource": null,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=President_of_Paraguay&action=raw"
+       },
+       {
+        "name": "National Encounter Party",
+        "short": "PEN",
+        "seats": 1,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Encounter_Party&oldid=1388985218",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=President_of_Paraguay&action=raw"
+       },
+       {
+        "name": "Hagamos Political Party",
+        "short": "PPH",
+        "seats": 1,
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Hagamos_Political_Party&oldid=1389034748",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=President_of_Paraguay&action=raw"
+       },
+       {
+        "name": "Beloved Fatherland Party",
+        "short": "PPQ",
+        "seats": 1,
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Beloved_Fatherland_Party&oldid=1389015185",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=President_of_Paraguay&action=raw"
+       },
+       {
+        "name": "Party for a Country of Solidarity",
+        "short": "PPS",
+        "seats": 1,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Party_for_a_Country_of_Solidarity&oldid=1388985208",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=President_of_Paraguay&action=raw"
+       }
+      ]
+     }
+    ],
+    "cabinet": [
+     {
+      "role": "Foreign affairs",
+      "name": null,
+      "source": null,
+      "note": "not confirmed: mre.gov.py returns 403 to curl; the Peña-era minister Rubén Ramírez Lezcano is not verified under Alliana"
+     },
+     {
+      "role": "Defence",
+      "name": null,
+      "source": null,
+      "note": "not confirmed: mdn.gov.py blocked (44 bytes)"
+     },
+     {
+      "role": "Finance",
+      "name": null,
+      "source": null,
+      "note": "not confirmed on an official page; a news lead (Ultima Hora, 17 Nov 2026) names Oscar Lovera, not verifiable here"
+     },
+     {
+      "role": "Interior",
+      "name": null,
+      "source": null,
+      "note": "not found on an official page"
+     },
+     {
+      "role": "Labour",
+      "name": null,
+      "source": null,
+      "note": "mtess.gov.py shows 'Ministra' but no name on the cached page"
+     },
+     {
+      "role": "Health",
+      "name": null,
+      "source": null,
+      "note": "mspbs.gov.py names Isaias Ricardo Fretes, designated 13 Sep 2026 (decree 6889, before Alliana took office); not confirmed after 6 Nov 2026"
+     },
+     {
+      "role": "Environment",
+      "name": null,
+      "source": null,
+      "note": "mades.gov.py names Victor Andres Gonzalez Bedoya, undated; not confirmed after 6 Nov 2026"
+     }
+    ],
+    "elections": {
+     "last": {
+      "date": "2023-04-30",
+      "what": "General election (president, Senate, Chamber)",
+      "source": "https://en.wikipedia.org/w/index.php?title=2023_Paraguayan_general_election&action=raw"
+     },
+     "next": {
+      "date": "2028",
+      "what": "General election (year only; no date found)",
+      "source": "https://en.wikipedia.org/w/index.php?title=2023_Paraguayan_general_election&action=raw"
+     }
+    },
+    "notes": "Head of state: Santiago Pena was impeached and removed on 6 Nov 2026; Pedro Alliana (Vice President since 2023) took office that day (Wikipedia, President of Paraguay and Pedro Alliana articles; presidencia.gov.py home shows him as president). Senate: the official party listing (senado.gov.py) gives 43 senators (ANR 23, PLRA 10, PCN 4, MCDN 2, PDP 1, PEN 1, PC 1, Independent 1); 2 more are not on that page, kept as 'Other'. Sides: ANR gov; others opp; the independent and 'Other' rows none. Chamber of Deputies: the official nomina (diputados.gov.py) lists 79 deputies under alliance codes (ANR 47, CN2023 10, APLP 6, PCN 4, PLRA 2, AEN 2, CDN 2, and single codes) that do not map to party rows, so the script's Wikipedia composition (80) is kept, not verified against the official page. Positions: MCDN, PC and CDN have no infobox position (null). Cabinet: all seven posts are null. The official ministry pages found show Peña-era names (Health and Environment), and no post-6 Nov 2026 official list was reachable; a news lead names other ministers but is not an official source. Next election: 2028 (year only) from the 2023 election article; the constitutional date rule was not confirmed on an official page. Official URLs tried: presidencia.gov.py (loaded, home only; /gobierno and /gabinete 404), senado.gov.py (loaded), diputados.gov.py (loaded), tsje.gov.py (403), mef.gov.py (loaded, no names), mspbs.gov.py (loaded), mtess.gov.py (loaded, no name), mades.gov.py (loaded), mre.gov.py and mdn.gov.py (blocked).",
+    "sources": [
+     "https://www.presidencia.gov.py/",
+     "https://www.senado.gov.py/index.php/menu-senadores/sub-menu-nomina-por-partido-movimiento.html",
+     "https://diputados.gov.py/diputados/nomina-alfabetica",
+     "https://en.wikipedia.org/w/index.php?title=President_of_Paraguay&action=raw",
+     "https://en.wikipedia.org/w/index.php?title=Pedro_Alliana&action=raw",
+     "https://en.wikipedia.org/w/index.php?title=2023_Paraguayan_general_election&action=raw",
+     "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_of_Paraguay&oldid=1388743807",
+     "https://www.mspbs.gov.py/elministro.html",
+     "https://www.mades.gov.py/el-ministro",
+     "https://www.mef.gov.py/",
+     "https://www.mtess.gov.py/"
+    ]
+   },
+   "issues": [
+    "Paraguay (P048): President Peña removed by impeachment 6 Nov 2026, Pedro Alliana president (Wikipedia + presidencia.gov.py home): verify; all 7 cabinet posts empty after the change; Senate 2 seats as Other."
+   ]
+  }
+ ]
+}

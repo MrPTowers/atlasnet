@@ -1,0 +1,390 @@
+{
+ "job": "R012",
+ "countries": [
+  {
+   "country": "Gabon",
+   "current": {
+    "country": "Gabon",
+    "system": {
+     "value": "Unitary presidential republic",
+     "source": "https://en.wikipedia.org/wiki/Gabon"
+    },
+    "leaders": {
+     "headOfState": {
+      "title": "President",
+      "name": "Brice Clotaire Oligui Nguema",
+      "source": "https://www.presidence.ga/le-president-de-la-republique"
+     },
+     "headOfGovernment": {
+      "title": "President of the Republic, also Head of Government (no separate prime minister)",
+      "name": "Brice Clotaire Oligui Nguema",
+      "source": "https://www.gouvernement.ga/le-gouvernement"
+     }
+    },
+    "ruling": {
+     "value": "Democratic Union of Builders (UDB)",
+     "source": "https://en.wikipedia.org/wiki/National_Assembly_of_Gabon"
+    },
+    "chambers": [
+     {
+      "name": "Senate of Gabon",
+      "type": "upper",
+      "total": 70,
+      "source": "https://senat.ga/",
+      "sourceType": "official",
+      "asOf": "2026-12-21",
+      "parties": [
+       {
+        "name": "Democratic Union of Builders",
+        "short": "UDB",
+        "seats": 56,
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_of_Gabon",
+        "position": "big-tent",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Union_of_Builders&oldid=1389039363"
+       },
+       {
+        "name": "Gabonese Democratic Party",
+        "short": "PDG",
+        "seats": 5,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_of_Gabon",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Gabonese_Democratic_Party&oldid=1388968953"
+       },
+       {
+        "name": "National Union",
+        "short": "UN",
+        "seats": 3,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_of_Gabon",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Other or not stated by the official page",
+        "short": "Other",
+        "seats": 6,
+        "side": "none",
+        "sideSource": null,
+        "position": null,
+        "positionSource": null
+       }
+      ]
+     },
+     {
+      "name": "National Assembly of Gabon",
+      "type": "lower",
+      "total": 145,
+      "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_of_Gabon&oldid=1388747357",
+      "sourceType": "wikipedia",
+      "asOf": "2026-12-21",
+      "parties": [
+       {
+        "name": "Democratic Union of Builders",
+        "short": "UDB",
+        "seats": 101,
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_of_Gabon",
+        "position": "big-tent",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Union_of_Builders&oldid=1389039363"
+       },
+       {
+        "name": "Gabonese Democratic Party",
+        "short": "PDG",
+        "seats": 21,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_of_Gabon",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Gabonese_Democratic_Party&oldid=1388968953"
+       },
+       {
+        "name": "National Union",
+        "short": "UN",
+        "seats": 2,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_of_Gabon",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Social Democratic Party",
+        "short": "PSD",
+        "seats": 1,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_of_Gabon",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Social_Democratic_Party_%28Gabon%29&oldid=1388986234"
+       },
+       {
+        "name": "Others",
+        "short": "Others",
+        "seats": 9,
+        "side": "none",
+        "sideSource": null,
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Independents",
+        "short": "Independents",
+        "seats": 8,
+        "side": "none",
+        "sideSource": null,
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Vacant",
+        "short": "Vacant",
+        "seats": 3,
+        "side": "none",
+        "sideSource": null,
+        "position": null,
+        "positionSource": null
+       }
+      ]
+     }
+    ],
+    "cabinet": [
+     {
+      "role": "Foreign affairs",
+      "name": "Marie-Edith Tassyla-Ye-Doumbeneny",
+      "source": "https://www.gouvernement.ga/le-gouvernement",
+      "note": "Minister of Foreign Affairs and Cooperation, in charge of Integration and Gabonese Abroad"
+     },
+     {
+      "role": "Defence",
+      "name": "Brigitte Onkanowa",
+      "source": "https://www.gouvernement.ga/le-gouvernement",
+      "note": "Minister of State, Minister of National Defence"
+     },
+     {
+      "role": "Finance",
+      "name": "Thierry Minko",
+      "source": "https://www.gouvernement.ga/le-gouvernement",
+      "note": "Minister of Economy, Finance, Debt and Participations, in charge of the fight against high cost of living"
+     },
+     {
+      "role": "Interior",
+      "name": "Edgard Moukoumbi",
+      "source": "https://www.interieur.gouv.ga/",
+      "note": "Minister of Interior, Security and Decentralisation (also on the government page)"
+     },
+     {
+      "role": "Labour",
+      "name": "Adrien Nguema Mba",
+      "source": "https://www.gouvernement.ga/le-gouvernement",
+      "note": "Minister of Labour, Full Employment and Social Dialogue"
+     },
+     {
+      "role": "Health",
+      "name": "Elsa Ayo épse Bivigou",
+      "source": "https://www.gouvernement.ga/le-gouvernement",
+      "note": "Minister of Health"
+     },
+     {
+      "role": "Environment",
+      "name": "Stephen Olouna Mouba",
+      "source": "https://www.gouvernement.ga/le-gouvernement",
+      "note": "Minister of Environment and Climate"
+     }
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-09-27",
+      "what": "Legislative election (first round; runoffs and re-runs to 2 November 2025)",
+      "source": "https://en.wikipedia.org/wiki/2025_Gabonese_parliamentary_election"
+     },
+     "next": {
+      "date": "2030",
+      "what": "Legislative election (five-year term from 2025; no date set)",
+      "source": "https://en.wikipedia.org/wiki/National_Assembly_of_Gabon"
+     }
+    },
+    "notes": "Head of state and government are one post: Oligui Nguema is President, Chief of State and Chief of Government (gouvernement.ga, page dated 11 Oct 2026, the third government of the Fifth Republic). Vice-President of the Government: Hermann Immongault (same page). Official pages read: presidence.ga (president page), gouvernement.ga/le-gouvernement (full cabinet list), interieur.gouv.ga (Interior minister, read with curl), senat.ga (home page, read with curl and WebFetch), assemblee-nationale.ga (deputies and groups pages, read with curl). National Assembly: the script's seats and parties kept (Wikipedia). The official groups page (assemblee-nationale.ga/groupes-parlementaires) lists only three groups (PDG 99, Les Democrates 9, SDG 7, adding to 115 not 145) and is not a usable composition, so not used. Senate: the official senat.ga text says 70 senators, of whom 56 UDB, 5 PDG and 3 UN, then cuts off ('et ..'); the other 6 are kept as one row 'Other or not stated by the official page', side none. Wikipedia's Senate article (67 members, 'currently stands dissolved') is out of date against the official site, so it is not used for seats. Senate asOf is the date this was read (the page shows no date). Side: UDB gov (ruling party, per the Wikipedia infobox 'Government (101)'); the official cabinet page does not name party affiliations of ministers. PDG and UN, PSD opp (Wikipedia infobox 'Opposition'). Others, Independents and Vacant: none. UN position null (the Wikipedia infobox has none). Others and Independents have no position (groups, not parties). Chamber composition is Wikipedia, not a certified official count; the next legislative election is 2030 by the five-year term (no date set). The script's position of UDB big-tent is from Wikipedia. Official electoral commission (CENAP, cenap.ga) did not load (no response), so the election dates come from Wikipedia.",
+    "sources": [
+     "https://www.gouvernement.ga/le-gouvernement",
+     "https://www.presidence.ga/le-president-de-la-republique",
+     "https://www.interieur.gouv.ga/",
+     "https://www.assemblee-nationale.ga/groupes-parlementaires",
+     "https://senat.ga/",
+     "https://en.wikipedia.org/wiki/Gabon",
+     "https://en.wikipedia.org/wiki/National_Assembly_of_Gabon",
+     "https://en.wikipedia.org/wiki/2025_Gabonese_parliamentary_election",
+     "https://en.wikipedia.org/w/index.php?title=National_Assembly_of_Gabon&oldid=1388747357",
+     "https://en.wikipedia.org/w/index.php?title=Democratic_Union_of_Builders&oldid=1389039363",
+     "https://en.wikipedia.org/w/index.php?title=Gabonese_Democratic_Party&oldid=1388968953",
+     "https://en.wikipedia.org/w/index.php?title=Social_Democratic_Party_%28Gabon%29&oldid=1388986234"
+    ]
+   },
+   "issues": [
+    "Gabon (P075): Senate 70 per senat.ga (cut-off sentence, 6 seats 'Other or not stated') vs Wikipedia 67 and dissolved: resolve; Assembly Wikipedia seats (official groups page adds to 115 of 145)."
+   ]
+  },
+  {
+   "country": "Gambia",
+   "current": {
+    "country": "Gambia",
+    "system": {
+     "value": "Unitary presidential republic",
+     "source": "https://en.wikipedia.org/wiki/The_Gambia"
+    },
+    "leaders": {
+     "headOfState": {
+      "title": "President",
+      "name": "Adama Barrow",
+      "source": "https://op.gov.gm/cabinet"
+     },
+     "headOfGovernment": {
+      "title": "President (head of government; no separate prime minister)",
+      "name": "Adama Barrow",
+      "source": "https://op.gov.gm/cabinet"
+     }
+    },
+    "ruling": {
+     "value": "National People's Party-led coalition (NPP, NRP, APRC)",
+     "source": "https://en.wikipedia.org/wiki/Cabinet_of_Adama_Barrow"
+    },
+    "chambers": [
+     {
+      "name": "National Assembly of the Gambia",
+      "type": "unicameral",
+      "total": 58,
+      "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_of_the_Gambia&oldid=1388746182",
+      "sourceType": "wikipedia",
+      "asOf": "2026-12-21",
+      "parties": [
+       {
+        "name": "National People's Party",
+        "short": "NPP",
+        "seats": 22,
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=National_People%27s_Party_%28The_Gambia%29&oldid=1392699465",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Adama_Barrow"
+       },
+       {
+        "name": "National Reconciliation Party",
+        "short": "NRP",
+        "seats": 4,
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Reconciliation_Party&oldid=1388979150",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Adama_Barrow"
+       },
+       {
+        "name": "Alliance for Patriotic Reorientation and Construction",
+        "short": "APRC",
+        "seats": 3,
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Alliance_for_Patriotic_Reorientation_and_Construction&oldid=1388979147",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Adama_Barrow"
+       },
+       {
+        "name": "United Democratic Party",
+        "short": "UDP",
+        "seats": 15,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=United_Democratic_Party_%28The_Gambia%29&oldid=1390697937",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Adama_Barrow"
+       },
+       {
+        "name": "Independents",
+        "short": "Independents",
+        "seats": 12,
+        "position": null,
+        "positionSource": null,
+        "side": null,
+        "sideSource": null
+       },
+       {
+        "name": "People's Democratic Organisation for Independence and Socialism",
+        "short": "PDOIS",
+        "seats": 2,
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_Democratic_Organisation_for_Independence_and_Socialism&oldid=1388979155",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Adama_Barrow"
+       }
+      ]
+     }
+    ],
+    "cabinet": [
+     {
+      "role": "Foreign affairs",
+      "name": "Sering Modou Njie",
+      "source": "https://op.gov.gm/cabinet",
+      "note": "Minister of Foreign Affairs, International Cooperation and Gambians Abroad"
+     },
+     {
+      "role": "Defence",
+      "name": "Baboucarr Ousmaila Joof",
+      "source": "https://op.gov.gm/cabinet",
+      "note": "Minister of Defence (official page; Wikipedia's table lists Sheikh Omar Faye, see notes)"
+     },
+     {
+      "role": "Finance",
+      "name": "Seedy Keita",
+      "source": "https://op.gov.gm/cabinet",
+      "note": "Minister of Finance and Economic Affairs"
+     },
+     {
+      "role": "Interior",
+      "name": "Abdoulie Sanyang",
+      "source": "https://op.gov.gm/cabinet",
+      "note": "Minister of Interior"
+     },
+     {
+      "role": "Labour",
+      "name": "Mod K Ceesay",
+      "source": "https://op.gov.gm/cabinet",
+      "note": "Minister of Trade, Industry, Regional Integration and Employment (employment is in this post)"
+     },
+     {
+      "role": "Health",
+      "name": "Ahmadou Lamin Samateh",
+      "source": "https://op.gov.gm/cabinet",
+      "note": "Minister of Health"
+     },
+     {
+      "role": "Environment",
+      "name": "Rohey John Manjang",
+      "source": "https://op.gov.gm/cabinet",
+      "note": "Minister of Environment, Climate Change and Natural Resources"
+     }
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-12-05",
+      "what": "Presidential election (IEC declared Barrow the winner on 6 Dec 2026; official certification not seen)",
+      "source": "https://en.wikipedia.org/wiki/2026_Gambian_presidential_election"
+     },
+     "next": {
+      "date": "2027-04-10",
+      "what": "National Assembly election (IEC calendar 2026-2027)",
+      "source": "https://en.wikipedia.org/wiki/2027_Gambian_parliamentary_election"
+     }
+    },
+    "notes": "Leaders, cabinet and VP from the Office of the President cabinet page (https://op.gov.gm/cabinet, read with curl -k: the site's TLS certificate fails verification, so the content is taken from an unverified connection; WebFetch and plain curl fail). State House (statehouse.gm) and gov.gm did not load. The official Assembly site (assembly.gm) loads and gives 53 elected and 5 nominated members and Speaker Fabakary Tombong Jatta, but no party breakdown, so the 58-seat party split is the script's (Wikipedia). Wikipedia's cabinet table (marked incomplete, January 2026) lists Sheikh Omar Faye as Defence; the official page lists Baboucarr Ousmaila Joof, which is used. Cabinet: no separate prime minister; Mod K Ceesay is the Labour post through the combined Trade, Industry, Regional Integration and Employment ministry. Sides: NPP, NRP and APRC as coalition/government and UDP and PDOIS as opposition, from the Wikipedia cabinet article (infobox), not the official site. Independents (12 seats) are left side null: no source says they are in or out of government. Presidential result: IEC announced on 6 Dec 2026 per news reports (Al Jazeera, 6 Dec 2026); certification not confirmed. Next legislative date 10 April 2027 from the IEC calendar as reported on Wikipedia (the IEC PDF was not opened).",
+    "sources": [
+     "https://op.gov.gm/cabinet",
+     "https://op.gov.gm/",
+     "https://www.assembly.gm/",
+     "https://www.iec.gm/",
+     "https://en.wikipedia.org/wiki/Cabinet_of_Adama_Barrow",
+     "https://en.wikipedia.org/wiki/The_Gambia",
+     "https://en.wikipedia.org/wiki/2026_Gambian_presidential_election",
+     "https://en.wikipedia.org/wiki/2027_Gambian_parliamentary_election",
+     "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term",
+     "https://en.wikipedia.org/w/index.php?title=National_Assembly_of_the_Gambia&oldid=1388746182"
+    ]
+   },
+   "issues": [
+    "Gambia (P076): presidential election 5 Dec 2026 (IEC declared 6 Dec, certification not seen): check the president and cabinet are post-election; op.gov.gm read with curl -k (bad TLS certificate)."
+   ]
+  }
+ ]
+}

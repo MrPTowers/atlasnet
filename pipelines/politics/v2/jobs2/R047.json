@@ -1,0 +1,385 @@
+{
+ "job": "R047",
+ "countries": [
+  {
+   "country": "Trinidad and Tobago",
+   "current": {
+    "country": "Trinidad and Tobago",
+    "system": {
+     "value": "Unitary parliamentary republic",
+     "source": "https://en.wikipedia.org/wiki/Trinidad_and_Tobago"
+    },
+    "leaders": {
+     "headOfState": {
+      "title": "President",
+      "name": "Christine Kangaloo",
+      "source": "https://www.ttparliament.org/members/"
+     },
+     "headOfGovernment": {
+      "title": "Prime Minister",
+      "name": "Kamla Persad-Bissessar",
+      "source": "https://www.ttparliament.org/members/member/kamla-persad-bissessar/"
+     }
+    },
+    "ruling": {
+     "value": "United National Congress (majority government, 26 of 41 House seats)",
+     "source": "https://en.wikipedia.org/wiki/2025_Trinidad_and_Tobago_general_election"
+    },
+    "chambers": [
+     {
+      "name": "Senate",
+      "type": "upper",
+      "total": 31,
+      "source": "https://www.ttparliament.org/members/",
+      "sourceType": "official",
+      "asOf": "2026-12-21",
+      "parties": [
+       {
+        "name": "United National Congress",
+        "short": "United National Congress – Coalition of Interests",
+        "seats": 15,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=United_National_Congress&oldid=1388971812",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/2025_Trinidad_and_Tobago_general_election"
+       },
+       {
+        "name": "People's National Movement",
+        "short": "People's National Movement",
+        "seats": 6,
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_National_Movement&oldid=1392224504",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/2025_Trinidad_and_Tobago_general_election"
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 9,
+        "position": null,
+        "positionSource": null,
+        "side": "none",
+        "sideSource": null
+       },
+       {
+        "name": "Other (no party listed)",
+        "short": "Other",
+        "seats": 1,
+        "position": null,
+        "positionSource": null,
+        "side": "none",
+        "sideSource": null
+       }
+      ]
+     },
+     {
+      "name": "House of Representatives",
+      "type": "lower",
+      "total": 41,
+      "source": "https://www.ttparliament.org/members/",
+      "sourceType": "official",
+      "asOf": "2026-12-21",
+      "parties": [
+       {
+        "name": "United National Congress",
+        "short": "United National Congress – Coalition of Interests",
+        "seats": 26,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=United_National_Congress&oldid=1388971812",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/2025_Trinidad_and_Tobago_general_election"
+       },
+       {
+        "name": "People's National Movement",
+        "short": "People's National Movement",
+        "seats": 13,
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_National_Movement&oldid=1392224504",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/2025_Trinidad_and_Tobago_general_election"
+       },
+       {
+        "name": "Tobago People's Party",
+        "short": "Tobago People's Party",
+        "seats": 2,
+        "position": null,
+        "positionSource": null,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/2025_Trinidad_and_Tobago_general_election"
+       }
+      ]
+     }
+    ],
+    "cabinet": [
+     {
+      "role": "Foreign affairs",
+      "name": "Sean Sobers",
+      "source": "https://www.foreign.gov.tt/",
+      "note": "Minister of Foreign and CARICOM Affairs"
+     },
+     {
+      "role": "Defence",
+      "name": null,
+      "source": null,
+      "note": "No defence ministry on the official ministry sites read (foreign, finance, homeland security, health, planning, energy)"
+     },
+     {
+      "role": "Finance",
+      "name": "Davendranath Tancoo",
+      "source": "https://www.finance.gov.tt/",
+      "note": "Minister of Finance (page read through WebFetch; curl returned 403)"
+     },
+     {
+      "role": "Interior",
+      "name": "Roger Alexander",
+      "source": "https://homelandsecurity.gov.tt/about-us/ministers-profile/",
+      "note": "Minister of Homeland Security"
+     },
+     {
+      "role": "Labour",
+      "name": null,
+      "source": null,
+      "note": "labour.gov.tt returned 403 to curl ('Malware detected') and WebFetch named no minister; not filled"
+     },
+     {
+      "role": "Health",
+      "name": "Lackram Bodoe",
+      "source": "https://www.health.gov.tt/the-minister-of-health",
+      "note": "Minister of Health (Dr. Lackram Bodoe)"
+     },
+     {
+      "role": "Environment",
+      "name": null,
+      "source": null,
+      "note": "planning.gov.tt shows environment and climate as a focal area and Minister Swaratsingh's COP31 statements, but no page gives his title for the environment portfolio; not filled"
+     }
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-04-28",
+      "what": "General election (House of Representatives)",
+      "source": "https://en.wikipedia.org/wiki/2025_Trinidad_and_Tobago_general_election"
+     },
+     "next": {
+      "date": "2030",
+      "what": "General election; no date set, legal deadline is a five-year maximum term from the first sitting after 2025",
+      "source": "https://en.wikipedia.org/wiki/Trinidad_and_Tobago"
+     }
+    },
+    "notes": "Official sites read: ttparliament.org/members (House, Senate and President/PM sections; the page is undated, asOf is the read date), ttparliament member pages, foreign.gov.tt, health.gov.tt, homelandsecurity.gov.tt, planning.gov.tt, finance.gov.tt (WebFetch). opm.gov.tt has no minister list and returned no cabinet page. House: official list shows UNC 26, PNM 13, TPP 2 (plus the Speaker, outside the 41), matching the script; sourceType official. Senate: the official list shows UNC 15, PNM 6, Independent 9 and one senator with no party listed (Wade Mark, row 'Other (no party listed)'), not the script's UNC 16. The official figures are used, which is a difference from the script and from Wikipedia's text (16 government senators, 6 opposition, 9 independent); the difference is not resolved. Senate sides: independents and the no-party senator are side none (no source says they back the government). Positions: Tobago People's Party infobox has an empty political_position field, so position null. Sides for UNC/PNM/TPP: the 2025 election article (UNC majority government; PNM in opposition; TPP won both Tobago seats) and the Trinidad article's Senate opposition note. Cabinet: Defence, Labour and Environment are null (see per-post notes). Environment is not filled because the planning ministry site gives no title for it. Elections: 2025 general election 28 April 2025 (Wikipedia). Next election: no date set; the article gives a five-year maximum term, so the year 2030 is used.",
+    "sources": [
+     "https://www.ttparliament.org/members/",
+     "https://www.ttparliament.org/members/member/kamla-persad-bissessar/",
+     "https://www.foreign.gov.tt/",
+     "https://www.finance.gov.tt/",
+     "https://homelandsecurity.gov.tt/about-us/ministers-profile/",
+     "https://www.health.gov.tt/the-minister-of-health",
+     "https://www.planning.gov.tt/",
+     "https://en.wikipedia.org/wiki/2025_Trinidad_and_Tobago_general_election",
+     "https://en.wikipedia.org/wiki/Trinidad_and_Tobago",
+     "https://en.wikipedia.org/w/index.php?title=United_National_Congress&oldid=1388971812",
+     "https://en.wikipedia.org/w/index.php?title=People%27s_National_Movement&oldid=1392224504"
+    ]
+   },
+   "issues": [
+    "Trinidad and Tobago (P093): Senate from official ttparliament.org (UNC 15/PNM 6/Ind 9/1 unlabelled) vs script UNC 16; labour/environment/defence empty."
+   ]
+  },
+  {
+   "country": "Tunisia",
+   "current": {
+    "country": "Tunisia",
+    "system": {
+     "value": "Unitary presidential republic",
+     "source": "https://en.wikipedia.org/wiki/Tunisia"
+    },
+    "leaders": {
+     "headOfState": {
+      "title": "President",
+      "name": "Kais Saied",
+      "source": "https://www.pm.gov.tn"
+     },
+     "headOfGovernment": {
+      "title": "Head of Government (رئيسة الحكومة)",
+      "name": "Sara Zaafrani Zenzri",
+      "source": "https://www.pm.gov.tn/ar/membres-du-gouvernement"
+     }
+    },
+    "ruling": {
+     "value": null,
+     "source": null
+    },
+    "chambers": [
+     {
+      "name": "National Council of Regions and Districts",
+      "type": "upper",
+      "total": null,
+      "source": "https://en.wikipedia.org/w/index.php?title=National_Council_of_Regions_and_Districts&oldid=1388773816",
+      "sourceType": "wikipedia",
+      "asOf": "2026-12-21",
+      "parties": []
+     },
+     {
+      "name": "Assembly of the Representatives of the People",
+      "type": "lower",
+      "total": 161,
+      "source": "https://en.wikipedia.org/w/index.php?title=Assembly_of_the_Representatives_of_the_People&oldid=1388759840",
+      "sourceType": "wikipedia",
+      "asOf": "2026-12-21",
+      "parties": [
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 39,
+        "position": null,
+        "positionSource": null,
+        "side": "none",
+        "sideSource": "https://www.arp.tn/parlementaire/groupes"
+       },
+       {
+        "name": "Voice of the Republic",
+        "short": "Voice of the Republic",
+        "seats": 25,
+        "position": null,
+        "positionSource": null,
+        "side": null,
+        "sideSource": null
+       },
+       {
+        "name": "National Independent Bloc",
+        "short": "National Independent Bloc",
+        "seats": 21,
+        "position": null,
+        "positionSource": null,
+        "side": null,
+        "sideSource": null
+       },
+       {
+        "name": "Honesty and Work",
+        "short": "Honesty and Work",
+        "seats": 20,
+        "position": null,
+        "positionSource": null,
+        "side": null,
+        "sideSource": null
+       },
+       {
+        "name": "Al Ahrar",
+        "short": "Al Ahrar",
+        "seats": 19,
+        "position": null,
+        "positionSource": null,
+        "side": null,
+        "sideSource": null
+       },
+       {
+        "name": "For the People to Triumph",
+        "short": "For the People to Triumph",
+        "seats": 15,
+        "position": null,
+        "positionSource": null,
+        "side": null,
+        "sideSource": null
+       },
+       {
+        "name": "National Sovereign League",
+        "short": "National Sovereign League",
+        "seats": 15,
+        "position": null,
+        "positionSource": null,
+        "side": null,
+        "sideSource": null
+       },
+       {
+        "name": "Vacant",
+        "short": "Vacant",
+        "seats": 7,
+        "position": null,
+        "positionSource": null,
+        "side": "none",
+        "sideSource": "https://www.arp.tn/parlementaire/groupes"
+       }
+      ]
+     }
+    ],
+    "cabinet": [
+     {
+      "role": "Foreign affairs",
+      "name": "Mohamed Ali Nafti",
+      "source": "https://www.pm.gov.tn/ar/membres-du-gouvernement",
+      "note": "Minister of Foreign Affairs, Migration and Tunisians Abroad (وزير الشؤون الخارجية والهجرة والتونسيين بالخارج); since 25 August 2024 per pm.gov.tn. Ministry site did not load."
+     },
+     {
+      "role": "Defence",
+      "name": "Khaled Sehili",
+      "source": "https://www.pm.gov.tn/ar/membres-du-gouvernement",
+      "note": "Minister of National Defence (وزير الدفاع الوطني); since 25 August 2024 per pm.gov.tn. Arabic name خالد السهيلي. defense.tn loaded but showed no minister name."
+     },
+     {
+      "role": "Finance",
+      "name": "Michket Slama Khaldi",
+      "source": "https://www.finances.gov.tn",
+      "note": "Minister of Finance (ministre des Finances); the ministry's own news of 26 February 2026 names her. Per pm.gov.tn: since 5 February 2025."
+     },
+     {
+      "role": "Interior",
+      "name": "Khaled Nouri",
+      "source": "https://www.pm.gov.tn/ar/membres-du-gouvernement",
+      "note": "Minister of the Interior (وزير الداخلية); since 25 May 2024 per pm.gov.tn. Ministry site did not load."
+     },
+     {
+      "role": "Labour",
+      "name": "Riadh Chaouched",
+      "source": "https://www.emploi.gov.tn",
+      "note": "Minister of Employment and Vocational Training (وزير التشغيل والتكوين المهني); ministry news dated 15 December 2026."
+     },
+     {
+      "role": "Health",
+      "name": "Mustapha Ferjani",
+      "source": "https://www.pm.gov.tn/ar/membres-du-gouvernement",
+      "note": "Minister of Health (وزير الصحة); since 25 August 2024 per pm.gov.tn. Arabic name مصطفى الفرجاني. Ministry site did not load."
+     },
+     {
+      "role": "Environment",
+      "name": "Habib Abid",
+      "source": "https://www.pm.gov.tn/ar/membres-du-gouvernement",
+      "note": "Minister of the Environment (وزير البيئة); since 25 August 2024 per pm.gov.tn. environnement.gov.tn loaded but showed no minister name."
+     }
+    ],
+    "elections": {
+     "last": {
+      "date": "2024-10-06",
+      "what": "Presidential election",
+      "source": "https://en.wikipedia.org/wiki/Tunisia"
+     },
+     "next": {
+      "date": "2027",
+      "what": "Legislative election (end of the 2023–2027 parliamentary term; no date set)",
+      "source": "https://www.arp.tn/parlementaire/groupes"
+     }
+    },
+    "notes": "No ruling party: the government is headed by the president's appointee (pm.gov.tn); no read source names a party coalition, so ruling and all bloc sides are null except Independent and Vacant. Official URLs tried: pm.gov.tn (read), arp.tn (read; bloc page lists the blocs but seat counts are not in the static HTML), cnrd.tn (read, no seat total), isie.tn (read, no 2027 date), presidence.tn (DNS failure with WebFetch and curl), diplomatie.gov.tn, interieur.gov.tn, santetunisie.rns.tn, mdn.tn, mfpe.gov.tn (no connection), finances.gov.tn, defense.tn, emploi.gov.tn, environnement.gov.tn (loaded). Presidency head of state: Kais Saied named on pm.gov.tn (page mentions رئيس الجمهورية قيس سعيد). ARP seats kept from the script (Wikipedia; sum 161). Blocs keep Wikipedia seat counts; side null for each (no read source says gov/support/opp; checker flags are for these). Independent (non-affiliated) = none. CNRD (National Council of Regions and Districts): exists and sits (cnrd.tn), members not party-affiliated; no seat total found in official or Wikipedia sources, total left null. Positions null for all blocs (no infobox position in script). Elections: last = presidential 6 Oct 2024 (later than legislative 29 Jan 2023); next = legislative at the end of the 2023–2027 term (arp.tn); presidential 5-year date not sourced.",
+    "sources": [
+     "https://www.pm.gov.tn",
+     "https://www.pm.gov.tn/ar/membres-du-gouvernement",
+     "https://www.pm.gov.tn/ar/membres-du-gouvernement?page=1",
+     "https://www.arp.tn",
+     "https://www.arp.tn/parlementaire/groupes",
+     "https://www.cnrd.tn",
+     "https://www.isie.tn/elections",
+     "https://www.finances.gov.tn",
+     "https://www.emploi.gov.tn",
+     "https://www.defense.tn",
+     "https://www.environnement.gov.tn",
+     "https://en.wikipedia.org/wiki/Tunisia",
+     "https://en.wikipedia.org/wiki/Assembly_of_the_Representatives_of_the_People",
+     "https://en.wikipedia.org/wiki/National_Council_of_Regions_and_Districts"
+    ]
+   },
+   "issues": [
+    "checker: ruling missing",
+    "checker: National Council of Regions and Districts: seats add to 0, total None"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,290 @@
+[
+ {
+  "country": "Ghana",
+  "system": {
+   "value": "Unitary presidential constitutional republic",
+   "source": "https://presidency.gov.gh/"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "John Dramani Mahama",
+    "source": "https://presidency.gov.gh/members-of-the-cabinet/"
+   },
+   "headOfGovernment": {
+    "title": "President (head of government; no separate prime minister)",
+    "name": "John Dramani Mahama",
+    "source": "https://presidency.gov.gh/members-of-the-cabinet/"
+   }
+  },
+  "ruling": {
+   "value": "National Democratic Congress (NDC)",
+   "source": "https://presidency.gov.gh/members-of-the-cabinet/"
+  },
+  "chambers": [
+   {
+    "name": "Parliament of Ghana",
+    "type": "unicameral",
+    "total": 276,
+    "source": "https://www.parliament.gh/",
+    "sourceType": "official",
+    "parties": [
+     {
+      "name": "National Democratic Congress",
+      "short": "NDC",
+      "seats": 185,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Democratic_Congress_%28Ghana%29&oldid=1388979206",
+      "side": "gov",
+      "sideSource": "https://presidency.gov.gh/members-of-the-cabinet/"
+     },
+     {
+      "name": "New Patriotic Party",
+      "short": "NPP",
+      "seats": 87,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=New_Patriotic_Party&oldid=1388969125",
+      "side": "opp",
+      "sideSource": "https://www.parliament.gh/"
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 4,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": null
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Samuel Okudzeto Ablakwa",
+    "source": "https://en.wikipedia.org/wiki/Minister_for_Foreign_Affairs_(Ghana)",
+    "note": "Wikipedia fallback; mfa.gov.gh returned HTTP 503 (maintenance)"
+   },
+   {
+    "role": "Defence",
+    "name": "Kenneth Gilbert Adjei",
+    "source": "https://mod.gov.gh/the-minister/",
+    "note": "appointed August 2026 per ministry page"
+   },
+   {
+    "role": "Finance",
+    "name": "Cassiel Ato Baah Forson",
+    "source": "https://presidency.gov.gh/members-of-the-cabinet/",
+    "note": "Minister for Finance"
+   },
+   {
+    "role": "Interior",
+    "name": "Muntaka Mohammed-Mubarak",
+    "source": "https://mint.gov.gh/",
+    "note": "Minister for the Interior (ministry home page leadership block)"
+   },
+   {
+    "role": "Labour",
+    "name": null,
+    "source": "https://www.myjoyonline.com/mahama-makes-fresh-changes-to-government-pelpuo-brogya-genfi-reassigned-joynews-sources/",
+    "note": "Rashid Pelpuo reassigned to the Office of the President (Minister of State for Special Initiatives) per JoyNews report; successor reported as Emmanuel Agyekum but no official announcement found; left null"
+   },
+   {
+    "role": "Health",
+    "name": "Kwabena Mintah Akandoh",
+    "source": "https://moh.gov.gh/",
+    "note": "Minister for Health"
+   },
+   {
+    "role": "Environment",
+    "name": "Zanetor Agyeman-Rawlings",
+    "source": "https://mesti.gov.gh/the-minister/",
+    "note": "Minister for Environment, Science, Technology and Innovation"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2024-12-07",
+    "what": "General election (presidential and legislative)",
+    "source": "https://en.wikipedia.org/wiki/2024_Ghanaian_general_election"
+   },
+   "next": {
+    "date": "2028-12",
+    "what": "General election (no date set; four-year term from 7 Dec 2024)",
+    "source": "https://en.wikipedia.org/wiki/2024_Ghanaian_general_election"
+   }
+  },
+  "notes": "Presidential system: the President is also head of government. Official pages used: presidency.gov.gh (cabinet, WebFetch and curl), parliament.gh (curl: NDC 185, NPP 87, Independent 4; NPP described as Minority), mint.gov.gh, mod.gov.gh, moh.gov.gh, mesti.gov.gh (curl). mfa.gov.gh returned 503 and melr.gov.gh did not connect, so Foreign affairs (Ablakwa) and Labour (Pelpuo) rest on Wikipedia. Wikipedia Cabinet of John Mahama's Second Term navbox is dated 2025; the Environment and Defence names were checked against the ministries' own pages. Mahama is the only head of government post. Seats: script figures matched the official parliament page, so the chamber is sourced to parliament.gh. Next election: no date published (ec.gov.gh unreachable, ecgh.org had no date); 2028-12 is the four-year-term month and is not an official date. Independent row has no side (side none). Labour (second pass): Pelpuo reportedly moved to the Office of the President (JoyNews, then Citi FM 27 Aug 2026 'recently reassigned'); Emmanuel Agyekum reported as successor but no official confirmation found in search; Labour set to null. The melr.gov.gh site returned no response to curl (000), so the ministry name is the 2026 'Ministry of Labour, Jobs and Employment' per NDPC documents.",
+  "sources": [
+   "https://presidency.gov.gh/members-of-the-cabinet/",
+   "https://www.parliament.gh/",
+   "https://en.wikipedia.org/wiki/2024_Ghanaian_general_election",
+   "https://en.wikipedia.org/wiki/Minister_for_Foreign_Affairs_(Ghana)",
+   "https://mod.gov.gh/the-minister/",
+   "https://mint.gov.gh/",
+   "https://moh.gov.gh/",
+   "https://mesti.gov.gh/the-minister/",
+   "https://en.wikipedia.org/wiki/Cabinet_of_John_Mahama%27s_Second_Term",
+   "https://mofa.gov.gh/site/",
+   "https://www.myjoyonline.com/mahama-makes-fresh-changes-to-government-pelpuo-brogya-genfi-reassigned-joynews-sources/",
+   "https://www.myjoyonline.com/were-getting-close-to-a-pelpuo-rates-governments-job-creation-b/",
+   "https://ndpc.gov.gh/media/Ministry_of_Labour_Jobs_and_Employment__2026-2029_MTDP.pdf"
+  ]
+ },
+ {
+  "country": "Greenland",
+  "system": {
+   "value": "Devolved parliamentary government within a unitary constitutional monarchy (self-governing territory of Denmark)",
+   "source": "https://en.wikipedia.org/wiki/Greenland"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "Monarch",
+    "name": "Frederik X",
+    "source": "https://inatsisartut.gl/"
+   },
+   "headOfGovernment": {
+    "title": "Premier (Formand for Naalakkersuisut)",
+    "name": "Jens-Frederik Nielsen",
+    "source": "https://naalakkersuisut.gl/Naalakkersuisut?sc_lang=da"
+   }
+  },
+  "ruling": {
+   "value": "Demokraatit, Inuit Ataqatigiit and Atassut coalition (Siumut left 13 March 2026)",
+   "source": "https://www.thestar.com.my/news/world/2026/03/13/greenland039s-siumut-party-withdraws-from-governing-coalition"
+  },
+  "chambers": [
+   {
+    "name": "Inatsisartut",
+    "type": "unicameral",
+    "total": 31,
+    "source": "https://inatsisartut.gl/aaqqissuussaaneq/inatsisartunut-ilaasortat/",
+    "sourceType": "official",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Demokraatit",
+      "short": "Democrats",
+      "seats": 11,
+      "side": "gov",
+      "sideSource": "https://naalakkersuisut.gl/Naalakkersuisut?sc_lang=da",
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/wiki/Democrats_(Greenland)"
+     },
+     {
+      "name": "Inuit Ataqatigiit",
+      "short": "Inuit Ataqatigiit",
+      "seats": 8,
+      "side": "gov",
+      "sideSource": "https://naalakkersuisut.gl/Naalakkersuisut?sc_lang=da",
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/wiki/Inuit_Ataqatigiit"
+     },
+     {
+      "name": "Siumut",
+      "short": "Siumut",
+      "seats": 2,
+      "side": "opp",
+      "sideSource": "https://www.thestar.com.my/news/world/2026/03/13/greenland039s-siumut-party-withdraws-from-governing-coalition",
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/wiki/Siumut"
+     },
+     {
+      "name": "Atassut",
+      "short": "Atassut",
+      "seats": 2,
+      "side": "gov",
+      "sideSource": "https://naalakkersuisut.gl/Naalakkersuisut?sc_lang=da",
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/wiki/Atassut"
+     },
+     {
+      "name": "Naleraq",
+      "short": "Naleraq",
+      "seats": 8,
+      "side": "opp",
+      "sideSource": "https://naalakkersuisut.gl/Naalakkersuisut?sc_lang=da",
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/wiki/Naleraq"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Múte Bourup Egede",
+    "source": "https://naalakkersuisut.gl/Naalakkersuisut?sc_lang=da",
+    "note": "Naalakkersuisoq for Foreign Affairs, Business and Mineral Resources"
+   },
+   {
+    "role": "Defence",
+    "name": null,
+    "source": null,
+    "note": "No Greenland defence minister; defence is a Danish Realm matter"
+   },
+   {
+    "role": "Finance",
+    "name": "Aqqaluaq B. Egede",
+    "source": "https://naalakkersuisut.gl/Naalakkersuisut?sc_lang=da",
+    "note": "Naalakkersuisoq for Finance"
+   },
+   {
+    "role": "Interior",
+    "name": "Stine Egede",
+    "source": "https://naalakkersuisut.gl/Naalakkersuisut?sc_lang=da",
+    "note": "Naalakkersuisoq for Social Affairs, Labour Market, Families and Interior Affairs"
+   },
+   {
+    "role": "Labour",
+    "name": "Stine Egede",
+    "source": "https://naalakkersuisut.gl/Naalakkersuisut?sc_lang=da",
+    "note": "Naalakkersuisoq for Social Affairs, Labour Market, Families and Interior Affairs"
+   },
+   {
+    "role": "Health",
+    "name": "Anna Wangenheim",
+    "source": "https://naalakkersuisut.gl/Naalakkersuisut?sc_lang=da",
+    "note": "Naalakkersuisoq for Health and Persons with Disabilities"
+   },
+   {
+    "role": "Environment",
+    "name": "Jens-Erik Kirkegaard",
+    "source": "https://naalakkersuisut.gl/Naalakkersuisut?sc_lang=da",
+    "note": "Naalakkersuisoq for Environment, Nature, Energy and Research"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-03-11",
+    "what": "Inatsisartut election",
+    "source": "https://en.wikipedia.org/wiki/Inatsisartut"
+   },
+   "next": {
+    "date": "2029",
+    "what": "Inatsisartut election (term up to four years; no date set)",
+    "source": "https://en.wikipedia.org/wiki/Inatsisartut"
+   }
+  },
+  "notes": "Official pages read with curl and WebFetch: naalakkersuisut.gl (government, Danish page), inatsisartut.gl (members list, parties page, homepage), valg.gl (results page, no date in static HTML). Seats: the official members list (inatsisartut.gl/aaqqissuussaaneq/inatsisartunut-ilaasortat/) shows 31 members: Demokraatit 11, Inuit Ataqatigiit 8, Naleraq 8, Atassut 2, Siumut 2. Wikipedia's 2025 election figures differ (Demokraatit 10, Siumut 4, Inuit Ataqatigiit 7, Naleraq 8, Atassut 2); the current official composition is used. The reason for the change was not verified. Replaces the script's Folketing (Danish parliament) with the Inatsisartut. Head of state: Frederik X is named as King on inatsisartut.gl (news item of 9 Dec 2026); no kongehuset.dk page with the name loaded. Coalition: the government page names Demokraatit, Inuit Ataqatigiit, Siumut and Atassut in the coalition agreement; Naleraq is opposition. Party positions from Wikipedia infoboxes (first value of a range). Defence: null, no Greenland minister. Labour and Interior are both held by Stine Egede. Second pass: Siumut withdrew from the governing coalition on 13 March 2026 (Reuters report reprinted by The Star; altinget.dk 'Siumut trækker sig fra den grønlandske regering'); the coalition agreement page on naalakkersuisut.gl is the 2025 agreement and predates the exit, so Siumut is set to opp (every other party). The official members list (2 Siumut) is kept; press reports at the March exit gave Siumut 4 seats, the difference is not explained by sources read. Foreign affairs minister Vivian Motzfeldt (Siumut) resigned in March 2026; Múte Bourup Egede (IA) now listed as Foreign Affairs minister on naalakkersuisut.gl. Member party counts from the official list: Demokraatit 11, Inuit Ataqatigiit 8, Naleraq 8, Atassut 2, Siumut 2 = 31 (counted from the page's member entries). Wikipedia's 2025 figures differ, partly because members changed party or went independent; the reason for each change was not verified for every member.",
+  "sources": [
+   "https://naalakkersuisut.gl/Naalakkersuisut?sc_lang=da",
+   "https://naalakkersuisut.gl/",
+   "https://inatsisartut.gl/",
+   "https://inatsisartut.gl/aaqqissuussaaneq/inatsisartunut-ilaasortat/",
+   "https://inatsisartut.gl/inatsisartut-pillugit/oqartussaaqataaneq/partiit/",
+   "https://valg.gl/resultater",
+   "https://en.wikipedia.org/wiki/Inatsisartut",
+   "https://en.wikipedia.org/wiki/Greenland",
+   "https://en.wikipedia.org/wiki/Democrats_(Greenland)",
+   "https://en.wikipedia.org/wiki/Inuit_Ataqatigiit",
+   "https://en.wikipedia.org/wiki/Siumut",
+   "https://en.wikipedia.org/wiki/Atassut",
+   "https://en.wikipedia.org/wiki/Naleraq",
+   "https://www.thestar.com.my/news/world/2026/03/13/greenland039s-siumut-party-withdraws-from-governing-coalition",
+   "https://www.altinget.dk/arktis/artikel/siumut-traekker-sig-fra-den-groenlandske-regering"
+  ]
+ }
+]

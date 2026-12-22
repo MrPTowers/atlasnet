@@ -1,0 +1,125 @@
+{
+ "job": "P088",
+ "countries": [
+  {
+   "country": "Guyana",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Guyana&oldid=1391524400",
+    "chambers": [
+     {
+      "name": "National Assembly",
+      "article": "National Assembly (Guyana)",
+      "type": "unicameral",
+      "total": 65,
+      "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Guyana%29&oldid=1388747278",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "People's Progressive Party/Civic",
+        "short": "PPP/C",
+        "seats": 36,
+        "article": "People's Progressive Party/Civic",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (36)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_Progressive_Party/Civic&oldid=1388978297"
+       },
+       {
+        "name": "We Invest in Nationhood",
+        "short": "WIN",
+        "seats": 16,
+        "article": "We Invest in Nationhood",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (29)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "People's National Congress Reform",
+        "short": "PNCR – APNU",
+        "seats": 12,
+        "article": "People's National Congress Reform",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (29)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_National_Congress_Reform&oldid=1388979253"
+       },
+       {
+        "name": "FGM",
+        "short": "FGM",
+        "seats": 1,
+        "article": null,
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (29)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  },
+  {
+   "country": "Tanzania",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Tanzania&oldid=1391144175",
+    "chambers": [
+     {
+      "name": "National Assembly",
+      "article": "National Assembly (Tanzania)",
+      "type": "unicameral",
+      "total": 403,
+      "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Tanzania%29&oldid=1388747206",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Chama Cha Mapinduzi",
+        "short": "CCM",
+        "seats": 398,
+        "article": "Chama Cha Mapinduzi",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (398)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Chama_Cha_Mapinduzi&oldid=1391509833"
+       },
+       {
+        "name": "Alliance for Change and Transparency",
+        "short": "ACT",
+        "seats": 2,
+        "article": "Alliance for Change and Transparency",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (4)",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Alliance_for_Change_and_Transparency&oldid=1389017922"
+       },
+       {
+        "name": "Chama cha Ukombozi wa Umma",
+        "short": "CHAUMMA",
+        "seats": 2,
+        "article": "Chama cha Ukombozi wa Umma",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (4)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Attorney General of Tanzania",
+        "short": "Attorney General",
+        "seats": 1,
+        "article": "Attorney General of Tanzania",
+        "wikiBloc": "none",
+        "wikiHeading": "Other (1)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  }
+ ]
+}

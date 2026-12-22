@@ -1,0 +1,588 @@
+{
+ "job": "P062",
+ "countries": [
+  {
+   "country": "Egypt",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Egypt&oldid=1392054533",
+    "chambers": [
+     {
+      "name": "Senate",
+      "article": "Senate (Egypt)",
+      "type": "upper",
+      "total": 300,
+      "source": "https://en.wikipedia.org/w/index.php?title=Senate_%28Egypt%29&oldid=1388745253",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Nation's Future Party",
+        "short": "NFP",
+        "seats": 118,
+        "article": "Nation's Future Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Madbouly Cabinet) (269)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Nation%27s_Future_Party&oldid=1389021339"
+       },
+       {
+        "name": "Homeland Defenders Party",
+        "short": "HDP",
+        "seats": 72,
+        "article": "Homeland Defenders Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Madbouly Cabinet) (269)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "National Front Party",
+        "short": "National Front",
+        "seats": 45,
+        "article": "National Front Party (Egypt)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Madbouly Cabinet) (269)",
+        "position": "big-tent",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Front_Party_%28Egypt%29&oldid=1389039285"
+       },
+       {
+        "name": "Republican People's Party",
+        "short": "RPP",
+        "seats": 14,
+        "article": "Republican People's Party (Egypt)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Madbouly Cabinet) (269)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Republican_People%27s_Party_%28Egypt%29&oldid=1389016190"
+       },
+       {
+        "name": "Egyptian Wafd Party",
+        "short": "Wafd",
+        "seats": 6,
+        "article": "Egyptian Wafd Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Madbouly Cabinet) (269)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Egyptian_Wafd_Party&oldid=1388968885"
+       },
+       {
+        "name": "Egyptian Congress Party",
+        "short": "Congress",
+        "seats": 3,
+        "article": "Egyptian Congress Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Madbouly Cabinet) (269)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Egyptian_Congress_Party&oldid=1389014141"
+       },
+       {
+        "name": "Egyptian Freedom Party",
+        "short": "Freedom",
+        "seats": 2,
+        "article": "Egyptian Freedom Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Madbouly Cabinet) (269)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Egyptian_Freedom_Party&oldid=1389013037"
+       },
+       {
+        "name": "Al-Nour Party",
+        "short": "Al-Nour",
+        "seats": 2,
+        "article": "Al-Nour Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Madbouly Cabinet) (269)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Al-Nour_Party&oldid=1389011884"
+       },
+       {
+        "name": "Will of a Generation Party",
+        "short": "Eradet Geel",
+        "seats": 1,
+        "article": "Will of a Generation Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Madbouly Cabinet) (269)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Will_of_a_Generation_Party&oldid=1389040677"
+       },
+       {
+        "name": "Free Egyptians Party",
+        "short": "FEP",
+        "seats": 1,
+        "article": "Free Egyptians Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Madbouly Cabinet) (269)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Free_Egyptians_Party&oldid=1389011389"
+       },
+       {
+        "name": "Revolution Egypt Party",
+        "short": "REP",
+        "seats": 1,
+        "article": "Revolution Egypt Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Madbouly Cabinet) (269)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Sadat Democratic Party",
+        "short": "Sadat",
+        "seats": 1,
+        "article": "Sadat Democratic Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Madbouly Cabinet) (269)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Arab Democratic Nasserist Party",
+        "short": "ADNP",
+        "seats": 1,
+        "article": "Arab Democratic Nasserist Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Madbouly Cabinet) (269)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Democratic Generation Party",
+        "short": "DGP",
+        "seats": 1,
+        "article": "Democratic Generation Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Madbouly Cabinet) (269)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Consciousness Party",
+        "short": "Wa'i",
+        "seats": 1,
+        "article": "Consciousness Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Madbouly Cabinet) (269)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Egyptian Social Democratic Party",
+        "short": "ESDP",
+        "seats": 7,
+        "article": "Egyptian Social Democratic Party",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (20)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Egyptian_Social_Democratic_Party&oldid=1389011845"
+       },
+       {
+        "name": "Reform and Development Party",
+        "short": "RDP",
+        "seats": 5,
+        "article": "Reform and Development Party (Egypt)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (20)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Reform_and_Development_Party_%28Egypt%29&oldid=1389012876"
+       },
+       {
+        "name": "Justice Party",
+        "short": "Justice",
+        "seats": 5,
+        "article": "Justice Party (Egypt)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (20)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Justice_Party_%28Egypt%29&oldid=1389011527"
+       },
+       {
+        "name": "National Progressive Unionist Party",
+        "short": "Tagammu",
+        "seats": 3,
+        "article": "National Progressive Unionist Party",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (20)",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Progressive_Unionist_Rally_Party&oldid=1388985500"
+       },
+       {
+        "name": "Independents",
+        "short": "Independents",
+        "seats": 11,
+        "article": "Independent politician",
+        "wikiBloc": "none",
+        "wikiHeading": "Opposition (20)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     },
+     {
+      "name": "House of Representatives",
+      "article": "House of Representatives (Egypt)",
+      "type": "lower",
+      "total": 596,
+      "source": "https://en.wikipedia.org/w/index.php?title=House_of_Representatives_%28Egypt%29&oldid=1388745256",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Nation's Future Party",
+        "short": "Nation's Future",
+        "seats": 231,
+        "article": "Nation's Future Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Second Madbouly Cabinet) (447)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Nation%27s_Future_Party&oldid=1389021339"
+       },
+       {
+        "name": "Homeland Defenders Party",
+        "short": "Homeland Defenders",
+        "seats": 91,
+        "article": "Homeland Defenders Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Second Madbouly Cabinet) (447)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "National Front Party",
+        "short": "National Front",
+        "seats": 70,
+        "article": "National Front Party (Egypt)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Second Madbouly Cabinet) (447)",
+        "position": "big-tent",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Front_Party_%28Egypt%29&oldid=1389039285"
+       },
+       {
+        "name": "Republican People's Party",
+        "short": "Republican People’s",
+        "seats": 28,
+        "article": "Republican People's Party (Egypt)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Second Madbouly Cabinet) (447)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Republican_People%27s_Party_%28Egypt%29&oldid=1389016190"
+       },
+       {
+        "name": "Egyptian Wafd Party",
+        "short": "New Wafd",
+        "seats": 12,
+        "article": "Egyptian Wafd Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Second Madbouly Cabinet) (447)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Egyptian_Wafd_Party&oldid=1388968885"
+       },
+       {
+        "name": "Al-Nour Party",
+        "short": "Al-Nour",
+        "seats": 6,
+        "article": "Al-Nour Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Second Madbouly Cabinet) (447)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Al-Nour_Party&oldid=1389011884"
+       },
+       {
+        "name": "Egyptian Congress Party",
+        "short": "Congress",
+        "seats": 4,
+        "article": "Egyptian Congress Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Second Madbouly Cabinet) (447)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Egyptian_Congress_Party&oldid=1389014141"
+       },
+       {
+        "name": "Will of a Generation Party",
+        "short": "Will of a Generation",
+        "seats": 2,
+        "article": "Will of a Generation Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Second Madbouly Cabinet) (447)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Will_of_a_Generation_Party&oldid=1389040677"
+       },
+       {
+        "name": "Egyptian Freedom Party",
+        "short": "Freedom",
+        "seats": 2,
+        "article": "Egyptian Freedom Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Second Madbouly Cabinet) (447)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Egyptian_Freedom_Party&oldid=1389013037"
+       },
+       {
+        "name": "Consciousness Party",
+        "short": "Consciousness",
+        "seats": 1,
+        "article": "Consciousness Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Second Madbouly Cabinet) (447)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Egyptian Social Democratic Party",
+        "short": "Social Democratic",
+        "seats": 12,
+        "article": "Egyptian Social Democratic Party",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (40)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Egyptian_Social_Democratic_Party&oldid=1389011845"
+       },
+       {
+        "name": "Reform and Development Party",
+        "short": "Reform and Development",
+        "seats": 11,
+        "article": "Reform and Development Party (Egypt)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (40)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Reform_and_Development_Party_%28Egypt%29&oldid=1389012876"
+       },
+       {
+        "name": "Justice Party",
+        "short": "Justice",
+        "seats": 11,
+        "article": "Justice Party (Egypt)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (40)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Justice_Party_%28Egypt%29&oldid=1389011527"
+       },
+       {
+        "name": "National Progressive Unionist Rally Party",
+        "short": "Tagammu",
+        "seats": 5,
+        "article": "National Progressive Unionist Rally Party",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (40)",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Progressive_Unionist_Rally_Party&oldid=1388985500"
+       },
+       {
+        "name": "Conservative Party",
+        "short": "Conservative",
+        "seats": 1,
+        "article": "Conservative Party (Egypt)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (40)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Conservative_Party_%28Egypt%29&oldid=1389009123"
+       },
+       {
+        "name": "Independents",
+        "short": "Independents",
+        "seats": 109,
+        "article": "Independent politician",
+        "wikiBloc": "none",
+        "wikiHeading": "Opposition (40)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  },
+  {
+   "country": "Serbia",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Serbia&oldid=1392273865",
+    "chambers": [
+     {
+      "name": "National Assembly",
+      "article": "National Assembly (Serbia)",
+      "type": "unicameral",
+      "total": 250,
+      "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Serbia%29&oldid=1392453192",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "United Serbia",
+        "short": "AV–SP",
+        "seats": 102,
+        "article": "United Serbia (2026 coalition)",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": "big-tent",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=United_Serbia_%282026_coalition%29&oldid=1392416313"
+       },
+       {
+        "name": "Serbian Progressive Party",
+        "short": "SNS",
+        "seats": 86,
+        "article": "Serbian Progressive Party",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Serbian_Progressive_Party&oldid=1392692249"
+       },
+       {
+        "name": "Serbian Radical Party",
+        "short": "SRS",
+        "seats": 4,
+        "article": "Serbian Radical Party",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": "far-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Serbian_Radical_Party&oldid=1389741871"
+       },
+       {
+        "name": "PUPS – Solidarity and Justice",
+        "short": "PUPS",
+        "seats": 3,
+        "article": "PUPS – Solidarity and Justice",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Bosniak-Serb Alliance",
+        "short": "BOSS",
+        "seats": 1,
+        "article": "Bosniak-Serb Alliance",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "People's Peasant Party",
+        "short": "NSS",
+        "seats": 1,
+        "article": "People's Peasant Party",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_Peasant_Party&oldid=1388981757"
+       },
+       {
+        "name": "Workers' Party",
+        "short": "RP",
+        "seats": 1,
+        "article": "Workers' Party (Serbia)",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Serbian Party Oathkeepers",
+        "short": "SSZ",
+        "seats": 1,
+        "article": "Serbian Party Oathkeepers",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": "far-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Serbian_Party_Oathkeepers&oldid=1390772046"
+       },
+       {
+        "name": "United Peasant Party",
+        "short": "USS",
+        "seats": 1,
+        "article": "United Peasant Party",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=United_Peasant_Party&oldid=1389026771"
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 4,
+        "article": "Independent politician",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Unaffiliated",
+        "short": "Unaffiliated",
+        "seats": 1,
+        "article": null,
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Alliance of Vojvodina Hungarians",
+        "short": "VMSZ/SVM",
+        "seats": 2,
+        "article": "Alliance of Vojvodina Hungarians",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Alliance_of_Vojvodina_Hungarians&oldid=1389291351"
+       },
+       {
+        "name": "Alternative for Changes",
+        "short": "APN",
+        "seats": 1,
+        "article": "Alternative for Changes",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Party for Democratic Action",
+        "short": "PDD",
+        "seats": 1,
+        "article": "Party for Democratic Action",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Ljudski",
+        "short": "Ljudski",
+        "seats": 1,
+        "article": "Ljudski (coalition)",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Sand%C5%BEak_Democratic_Party&oldid=1389007463"
+       },
+       {
+        "name": "Party of Democratic Action of Sandžak",
+        "short": "SDAS",
+        "seats": 1,
+        "article": "Party of Democratic Action of Sandžak",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Party_of_Democratic_Action_of_Sand%C5%BEak&oldid=1388992098"
+       },
+       {
+        "name": "Justice and Reconciliation Party",
+        "short": "SPP",
+        "seats": 1,
+        "article": "Justice and Reconciliation Party",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Justice_and_Reconciliation_Party&oldid=1391380670"
+       }
+      ],
+      "flags": [
+       "groups add to 212, infobox seats 250"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

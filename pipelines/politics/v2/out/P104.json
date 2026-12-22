@@ -1,0 +1,352 @@
+[
+ {
+  "country": "Kazakhstan",
+  "system": {
+   "value": "Unitary presidential republic",
+   "source": "https://en.wikipedia.org/w/index.php?title=Kazakhstan&action=raw"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Kassym-Jomart Tokayev",
+    "source": "https://www.akorda.kz/en"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Olzhas Bektenov",
+    "source": "https://primeminister.kz/en/government/composition"
+   }
+  },
+  "ruling": {
+   "value": "Ädilet",
+   "source": "https://en.wikipedia.org/w/index.php?title=2026_Kazakh_legislative_election&action=raw"
+  },
+  "chambers": [
+   {
+    "name": "Kurultai",
+    "type": "unicameral",
+    "total": 145,
+    "source": "https://en.wikipedia.org/w/index.php?title=Kurultai_%28Kazakhstan%29&oldid=1388778028",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Ädilet",
+      "short": "Ädilet",
+      "seats": 110,
+      "position": "big-tent",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=%C3%84dilet_%28political_party%29&oldid=1391934716",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Kurultai_(Kazakhstan)&action=raw"
+     },
+     {
+      "name": "Auyl",
+      "short": "Auyl",
+      "seats": 10,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Auyl&oldid=1388985405",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Kurultai_(Kazakhstan)&action=raw"
+     },
+     {
+      "name": "Respublica",
+      "short": "Respublica",
+      "seats": 9,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Respublica_%28Kazakh_political_party%29&oldid=1389035002",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Kurultai_(Kazakhstan)&action=raw"
+     },
+     {
+      "name": "Aq Jol",
+      "short": "Aq Jol",
+      "seats": 8,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Aq_Jol&oldid=1388978508",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Kurultai_(Kazakhstan)&action=raw"
+     },
+     {
+      "name": "Nationwide Social Democratic Party",
+      "short": "JSDP",
+      "seats": 8,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Nationwide_Social_Democratic_Party&oldid=1388997785",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Kurultai_(Kazakhstan)&action=raw"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Mukhtar Tileuberdi",
+    "source": "https://primeminister.kz/en/government/composition",
+    "note": "Minister of Foreign Affairs"
+   },
+   {
+    "role": "Defence",
+    "name": "Aydos Myrzakhmetov",
+    "source": "https://primeminister.kz/en/government/composition",
+    "note": "Minister of Defense"
+   },
+   {
+    "role": "Finance",
+    "name": "Madi Takiyev",
+    "source": "https://primeminister.kz/en/government/composition",
+    "note": "Minister of Finance"
+   },
+   {
+    "role": "Interior",
+    "name": "Yerzhan Sadenov",
+    "source": "https://primeminister.kz/en/government/composition",
+    "note": "Minister of Internal Affairs"
+   },
+   {
+    "role": "Labour",
+    "name": "Askarbek Yertayev",
+    "source": "https://primeminister.kz/en/government/composition",
+    "note": "Minister of Labour and Social Protection of the Population"
+   },
+   {
+    "role": "Health",
+    "name": "Akmaral Alnazarova",
+    "source": "https://primeminister.kz/en/government/composition",
+    "note": "Minister of Healthcare"
+   },
+   {
+    "role": "Environment",
+    "name": "Alibek Kuantyrov",
+    "source": "https://primeminister.kz/en/government/composition",
+    "note": "Minister of Ecology and Natural Resources"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2026-08-23",
+    "what": "Kurultai (legislative) election",
+    "source": "https://en.wikipedia.org/w/index.php?title=2026_Kazakh_legislative_election&action=raw"
+   },
+   "next": {
+    "date": "2031-06",
+    "what": "Kurultai (legislative) election, no date set: legal deadline no later than June 2031",
+    "source": "https://en.wikipedia.org/w/index.php?title=Kurultai_(Kazakhstan)&action=raw"
+   }
+  },
+  "notes": "Official URLs tried: akorda.kz/en (loads with curl; gives the President's name), primeminister.kz/en/government/composition (loads with curl; full cabinet list, used for all seven posts), gov.kz ministry pages mfa, mod, minfin, enbek, ecogeo (load with curl but list news only, no minister names); gov.kz/memleket/entities/gov and mvd, med return 404; quryltai.kz returns a 2.7 KB shell page with no seat data; parlam.kz, mfa.gov.kz, mod.gov.kz, minfin.gov.kz, iac.gov.kz, enbek.gov.kz, med.gov.kz, ecogeo.gov.kz did not connect. The Kurultai (unicameral, since 1 July 2026 under the new constitution) replaced the Mäjilis and Senate; the script's chamber is kept with its seats. The 23 August 2026 election result comes from Wikipedia only; certification by the Central Election Commission was not confirmed from an official page, so the seats are Wikipedia's (sourceType wikipedia). Ädilet is the government party per the Kurultai infobox; the other four parties are listed under 'Others' in the same article and are set to opp on that basis (JSDP is described there as self-declared opposition). Head of government title is 'Prime Minister' per the official composition page; the government article calls Bektenov Prime Minister since 2024 and the official page confirms him as current.",
+  "sources": [
+   "https://www.akorda.kz/en",
+   "https://primeminister.kz/en/government/composition",
+   "https://primeminister.kz/en",
+   "https://www.gov.kz/memleket/entities/mfa?lang=en",
+   "https://www.gov.kz/memleket/entities/mod?lang=en",
+   "https://www.gov.kz/memleket/entities/minfin?lang=en",
+   "https://www.gov.kz/memleket/entities/enbek?lang=en",
+   "https://www.gov.kz/memleket/entities/ecogeo?lang=en",
+   "https://quryltai.kz/en/",
+   "https://en.wikipedia.org/w/index.php?title=Kazakhstan&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Kurultai_(Kazakhstan)&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=2026_Kazakh_legislative_election&action=raw"
+  ]
+ },
+ {
+  "country": "Uruguay",
+  "system": {
+   "value": "Unitary presidential constitutional republic",
+   "source": "https://en.wikipedia.org/w/index.php?title=Politics_of_Uruguay&action=raw"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Yamandú Orsi",
+    "source": "https://www.presidencia.gub.uy/"
+   },
+   "headOfGovernment": {
+    "title": "President",
+    "name": "Yamandú Orsi",
+    "source": "https://en.wikipedia.org/w/index.php?title=Politics_of_Uruguay&action=raw"
+   }
+  },
+  "ruling": {
+   "value": "Broad Front",
+   "source": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Uruguay&action=raw"
+  },
+  "chambers": [
+   {
+    "name": "Senate of Uruguay",
+    "type": "upper",
+    "total": 30,
+    "source": "https://en.wikipedia.org/w/index.php?title=Senate_of_Uruguay&oldid=1388747443",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Broad Front",
+      "short": "Broad Front",
+      "seats": 16,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Broad_Front_%28Uruguay%29&oldid=1388985224",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Uruguay&action=raw"
+     },
+     {
+      "name": "National Party",
+      "short": "National",
+      "seats": 9,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Party_%28Uruguay%29&oldid=1388977128",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Uruguay&action=raw"
+     },
+     {
+      "name": "Colorado Party",
+      "short": "Colorado",
+      "seats": 5,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Colorado_Party_%28Uruguay%29&oldid=1391566656",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Uruguay&action=raw"
+     }
+    ],
+    "asOf": "2026-12-21"
+   },
+   {
+    "name": "Chamber of Representatives of Uruguay",
+    "type": "lower",
+    "total": 99,
+    "source": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Representatives_of_Uruguay&oldid=1388747445",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Broad Front",
+      "short": "Broad Front",
+      "seats": 48,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Broad_Front_%28Uruguay%29&oldid=1388985224",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Uruguay&action=raw"
+     },
+     {
+      "name": "National Party",
+      "short": "National Party",
+      "seats": 29,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Party_%28Uruguay%29&oldid=1388977128",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Representatives_of_Uruguay&action=raw"
+     },
+     {
+      "name": "Colorado Party",
+      "short": "Colorado Party",
+      "seats": 17,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Colorado_Party_%28Uruguay%29&oldid=1391566656",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Representatives_of_Uruguay&action=raw"
+     },
+     {
+      "name": "Open Cabildo",
+      "short": "Open Cabildo",
+      "seats": 2,
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Cabildo_Abierto&oldid=1389028284",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Representatives_of_Uruguay&action=raw"
+     },
+     {
+      "name": "Independent Party",
+      "short": "Independent Party",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Representatives_of_Uruguay&action=raw"
+     },
+     {
+      "name": "Sovereign Identity",
+      "short": "Sovereign Identity",
+      "seats": 2,
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Sovereign_Identity&oldid=1389038591",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Representatives_of_Uruguay&action=raw"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Mario Lubetkin",
+    "source": "https://www.gub.uy/ministerio-relaciones-exteriores",
+    "note": "Canciller. The official page names him as 'canciller Lubetkin'; first name from the Wikipedia cabinet table"
+   },
+   {
+    "role": "Defence",
+    "name": "Sandra Lazo",
+    "source": "https://www.gub.uy/ministerio-defensa-nacional",
+    "note": "Ministra de Defensa Nacional"
+   },
+   {
+    "role": "Finance",
+    "name": "Gabriel Oddone",
+    "source": "https://www.gub.uy/ministerio-economia-finanzas/autoridades",
+    "note": "Ministro de Economía y Finanzas"
+   },
+   {
+    "role": "Interior",
+    "name": "Carlos Negro",
+    "source": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Uruguay&action=raw",
+    "note": "Ministry of the Interior. Wikipedia fallback: gub.uy/ministerio-interior loads but names no minister"
+   },
+   {
+    "role": "Labour",
+    "name": "Juan Castillo",
+    "source": "https://www.gub.uy/ministerio-trabajo-seguridad-social",
+    "note": "Ministry of Labour and Social Security. The official page gives the surname 'Castillo' only; first name from the Wikipedia cabinet table"
+   },
+   {
+    "role": "Health",
+    "name": "Cristina Lustemberg",
+    "source": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Uruguay&action=raw",
+    "note": "Ministry of Public Health. Wikipedia fallback: gub.uy/ministerio-salud-publica loads but no minister name found in its text"
+   },
+   {
+    "role": "Environment",
+    "name": "Edgardo Ortuño",
+    "source": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Uruguay&action=raw",
+    "note": "Ministry of Environment. Wikipedia fallback: gub.uy/ministerio-ambiente loads but names no minister"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2024-10-27",
+    "what": "General election (legislative and presidential first round; runoff 24 November 2024)",
+    "source": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Representatives_of_Uruguay&action=raw"
+   },
+   "next": {
+    "date": "2029-10-27",
+    "what": "General election (legislative and presidential)",
+    "source": "https://en.wikipedia.org/w/index.php?title=Senate_of_Uruguay&action=raw"
+   }
+  },
+  "notes": "Official URLs tried: presidencia.gub.uy (loads with curl; names President Yamandú Orsi); gub.uy ministry pages and /autoridades (Economy and Finance authorities page loads with curl and names the minister and his title; the others load but do not name the minister in text); parlamento.gub.uy is blocked (403 with curl, 'Solicitud bloqueada' with WebFetch), so the chamber figures are Wikipedia's; corteelectoral.gub.uy loads but shows no seat tables. Chamber: the script's 'Republican Coalition' row (49) is the bloc of National Party 29, Colorado Party 17, Open Cabildo 2 and Independent Party 1 (Wikipedia infobox), so it was removed to avoid double counting; the four parties are kept with their own seats, which add to 99. Independent Party: the Wikipedia infobox has no political position, so position stays null. Sides: Broad Front is the government per the Wikipedia cabinet article; National Party, Colorado Party, Open Cabildo, Independent Party and Sovereign Identity are opposition per the Chamber article's 'Opposition' heading (Senate: Opposition heading for National and Colorado). Mario Lubetkin, Juan Castillo, Gabriel Oddone and Sandra Lazo are from official pages; Carlos Negro, Cristina Lustemberg and Edgardo Ortuño are Wikipedia fallbacks. Next election: 27 October 2029 as set in the Wikipedia infobox (constitutional five-year cycle).",
+  "sources": [
+   "https://www.presidencia.gub.uy/",
+   "https://www.gub.uy/ministerio-economia-finanzas/autoridades",
+   "https://www.gub.uy/ministerio-defensa-nacional",
+   "https://www.gub.uy/ministerio-relaciones-exteriores",
+   "https://www.gub.uy/ministerio-trabajo-seguridad-social",
+   "https://www.gub.uy/ministerio-salud-publica",
+   "https://www.gub.uy/ministerio-interior",
+   "https://www.gub.uy/ministerio-ambiente",
+   "https://www.gub.uy/ministerios",
+   "https://www.corteelectoral.gub.uy/",
+   "https://en.wikipedia.org/w/index.php?title=Politics_of_Uruguay&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Uruguay&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Chamber_of_Representatives_of_Uruguay&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Senate_of_Uruguay&action=raw"
+  ]
+ }
+]

@@ -1,0 +1,178 @@
+{
+ "job": "P040",
+ "countries": [
+  {
+   "country": "Cayman Islands",
+   "territory": true,
+   "sovereign": "United Kingdom",
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Cayman_Islands&oldid=1390731751",
+    "chambers": [
+     {
+      "name": "Parliament of the Cayman Islands",
+      "article": "Parliament of the Cayman Islands",
+      "type": "unicameral",
+      "total": 19,
+      "source": "https://en.wikipedia.org/w/index.php?title=Parliament_of_the_Cayman_Islands&oldid=1388747604",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Caymanian Community Party",
+        "short": "Caymanian Community Party",
+        "seats": 4,
+        "article": "Caymanian Community Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (11)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Cayman Islands National Party",
+        "short": "Cayman Islands National Party",
+        "seats": 4,
+        "article": "Cayman Islands National Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (11)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Cayman_Islands_National_Party&oldid=1389039428"
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 3,
+        "article": "Independent Politician",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (11)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "People's Progressive Movement",
+        "short": "People's Progressive Movement",
+        "seats": 7,
+        "article": "People's Progressive Movement (Cayman Islands)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Official Opposition (8)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 1,
+        "article": "Independent Politician",
+        "wikiBloc": "opp",
+        "wikiHeading": "Official Opposition (8)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  },
+  {
+   "country": "Northern Mariana Islands",
+   "territory": true,
+   "sovereign": "United States",
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Northern_Mariana_Islands&oldid=1390657753",
+    "chambers": [
+     {
+      "name": "Northern Mariana Islands Senate",
+      "article": "Northern Mariana Islands Senate",
+      "type": "upper",
+      "total": 9,
+      "source": "https://en.wikipedia.org/w/index.php?title=Northern_Mariana_Islands_Senate&oldid=1391773161",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Republican Party",
+        "short": "Republican",
+        "seats": 4,
+        "article": "Republican Party (Northern Mariana Islands)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Majority Caucus",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 3,
+        "article": "Independent politician",
+        "wikiBloc": "gov",
+        "wikiHeading": "Majority Caucus",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Democratic Party",
+        "short": "Democratic",
+        "seats": 2,
+        "article": "Democratic Party (Northern Mariana Islands)",
+        "wikiBloc": "none",
+        "wikiHeading": "Minority Caucus",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Party_of_the_Northern_Mariana_Islands&oldid=1391468769"
+       }
+      ],
+      "flags": []
+     },
+     {
+      "name": "Northern Mariana Islands House of Representatives",
+      "article": "Northern Mariana Islands House of Representatives",
+      "type": "lower",
+      "total": 20,
+      "source": "https://en.wikipedia.org/w/index.php?title=Northern_Mariana_Islands_House_of_Representatives&oldid=1388748212",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 12,
+        "article": "Independent politician",
+        "wikiBloc": "gov",
+        "wikiHeading": "Majority Caucus",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Democratic Party",
+        "short": "Democratic",
+        "seats": 2,
+        "article": "Democratic Party (Northern Mariana Islands)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Majority Caucus",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Party_of_the_Northern_Mariana_Islands&oldid=1391468769"
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 4,
+        "article": "Independent politician",
+        "wikiBloc": "none",
+        "wikiHeading": "Minority Caucus",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Republican Party",
+        "short": "Republican",
+        "seats": 2,
+        "article": "Republican Party (Northern Mariana Islands)",
+        "wikiBloc": "none",
+        "wikiHeading": "Minority Caucus",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  }
+ ]
+}

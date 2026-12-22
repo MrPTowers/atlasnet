@@ -1,0 +1,247 @@
+{
+ "job": "P004",
+ "countries": [
+  {
+   "country": "United States",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=United_States&oldid=1392658324",
+    "chambers": [
+     {
+      "name": "United States Senate",
+      "article": "United States Senate",
+      "type": "upper",
+      "total": 100,
+      "source": "https://en.wikipedia.org/w/index.php?title=United_States_Senate&oldid=1392192109",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Republican Party",
+        "short": "Republican",
+        "seats": 52,
+        "article": "Republican Party (United States)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Majority (52)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Republican_Party_%28United_States%29&oldid=1392628992"
+       },
+       {
+        "name": "Democratic Party",
+        "short": "Democratic",
+        "seats": 46,
+        "article": "Democratic Party (United States)",
+        "wikiBloc": "none",
+        "wikiHeading": "Minority (48)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Party_%28United_States%29&oldid=1392353083"
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 2,
+        "article": "Independent Democrat",
+        "wikiBloc": "none",
+        "wikiHeading": "Minority (48)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     },
+     {
+      "name": "United States House of Representatives",
+      "article": "United States House of Representatives",
+      "type": "lower",
+      "total": 435,
+      "source": "https://en.wikipedia.org/w/index.php?title=United_States_House_of_Representatives&oldid=1392191917",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Republican Party",
+        "short": "Republican",
+        "seats": 218,
+        "article": "Republican Party (United States)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Majority (219)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Republican_Party_%28United_States%29&oldid=1392628992"
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 1,
+        "article": "Independent Republican (United States)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Majority (219)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Democratic Party",
+        "short": "Democratic",
+        "seats": 213,
+        "article": "Democratic Party (United States)",
+        "wikiBloc": "none",
+        "wikiHeading": "Minority (213)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Party_%28United_States%29&oldid=1392353083"
+       },
+       {
+        "name": "Vacant",
+        "short": "Vacant",
+        "seats": 3,
+        "article": null,
+        "wikiBloc": "none",
+        "wikiHeading": "Vacant (3)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  },
+  {
+   "country": "Bolivia",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Bolivia&oldid=1392353776",
+    "chambers": [
+     {
+      "name": "Chamber of Senators",
+      "article": "Chamber of Senators (Bolivia)",
+      "type": "upper",
+      "total": 36,
+      "source": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Senators_%28Bolivia%29&oldid=1388744945",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Christian Democratic Party",
+        "short": "PDC",
+        "seats": 16,
+        "article": "Christian Democratic Party (Bolivia)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (23)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Christian_Democratic_Party_%28Bolivia%29&oldid=1388979697"
+       },
+       {
+        "name": "Unity",
+        "short": "Unity",
+        "seats": 7,
+        "article": "Unity (Bolivia)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (23)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Unity_%28Bolivia%29&oldid=1389039880"
+       },
+       {
+        "name": "Libre",
+        "short": "Libre",
+        "seats": 12,
+        "article": "Libre (Bolivia)",
+        "wikiBloc": "support",
+        "wikiHeading": "Supported by (13)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Libre_%28Bolivia%29&oldid=1389039808"
+       },
+       {
+        "name": "APB Súmate",
+        "short": "APB Súmate",
+        "seats": 1,
+        "article": "APB Súmate",
+        "wikiBloc": "support",
+        "wikiHeading": "Supported by (13)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=APB_S%C3%BAmate&oldid=1389039309"
+       }
+      ],
+      "flags": []
+     },
+     {
+      "name": "Chamber of Deputies",
+      "article": "Chamber of Deputies (Bolivia)",
+      "type": "lower",
+      "total": 130,
+      "source": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_%28Bolivia%29&oldid=1388744951",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Christian Democratic Party",
+        "short": "PDC",
+        "seats": 49,
+        "article": "Christian Democratic Party (Bolivia)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (75)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Christian_Democratic_Party_%28Bolivia%29&oldid=1388979697"
+       },
+       {
+        "name": "Unity",
+        "short": "Unity",
+        "seats": 26,
+        "article": "Unity (Bolivia)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (75)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Unity_%28Bolivia%29&oldid=1389039880"
+       },
+       {
+        "name": "Libre",
+        "short": "Libre",
+        "seats": 39,
+        "article": "Libre (Bolivia)",
+        "wikiBloc": "support",
+        "wikiHeading": "Supported by (44)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Libre_%28Bolivia%29&oldid=1389039808"
+       },
+       {
+        "name": "APB Súmate",
+        "short": "APB Súmate",
+        "seats": 5,
+        "article": "APB Súmate",
+        "wikiBloc": "support",
+        "wikiHeading": "Supported by (44)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=APB_S%C3%BAmate&oldid=1389039309"
+       },
+       {
+        "name": "Popular Alliance",
+        "short": "AP",
+        "seats": 8,
+        "article": "Popular Alliance (Bolivia)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (11)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Popular_Alliance_%28Bolivia%29&oldid=1390124748"
+       },
+       {
+        "name": "Movimiento al Socialismo",
+        "short": "MAS-IPSP",
+        "seats": 2,
+        "article": "Movimiento al Socialismo",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (11)",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Movimiento_al_Socialismo&oldid=1391152203"
+       },
+       {
+        "name": "Bia Yuqui",
+        "short": "Bia Yuqui",
+        "seats": 1,
+        "article": null,
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (11)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  }
+ ]
+}

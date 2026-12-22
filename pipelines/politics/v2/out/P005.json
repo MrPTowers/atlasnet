@@ -1,0 +1,224 @@
+[
+ {
+  "country": "Afghanistan",
+  "system": {
+   "value": "Unitary theocratic emirate under the Taliban (Islamic Emirate); no elected legislature",
+   "source": "https://en.wikipedia.org/wiki/Politics_of_Afghanistan"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "Supreme Leader (Amir-ul-Momineen)",
+    "name": "Hibatullah Akhundzada",
+    "source": "https://en.wikipedia.org/wiki/Government_of_Afghanistan"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Hasan Akhund",
+    "source": "https://en.wikipedia.org/wiki/Government_of_Afghanistan"
+   }
+  },
+  "ruling": {
+   "value": "Taliban (Islamic Emirate of Afghanistan)",
+   "source": "https://en.wikipedia.org/wiki/Politics_of_Afghanistan"
+  },
+  "chambers": [],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Amir Khan Muttaqi",
+    "source": "https://en.wikipedia.org/wiki/Politics_of_Afghanistan"
+   },
+   {
+    "role": "Defence",
+    "name": null,
+    "source": null,
+    "note": "Not filled: Wikipedia cabinet table is ambiguous (names and posts out of line)"
+   },
+   {
+    "role": "Finance",
+    "name": null,
+    "source": null,
+    "note": "Not filled: same table ambiguity; official ministry sites not readable"
+   },
+   {
+    "role": "Interior",
+    "name": "Sirajuddin Haqqani",
+    "source": "https://en.wikipedia.org/wiki/Politics_of_Afghanistan"
+   },
+   {
+    "role": "Labour",
+    "name": null,
+    "source": null,
+    "note": "Not filled: not stated in sources read"
+   },
+   {
+    "role": "Health",
+    "name": null,
+    "source": null,
+    "note": "Not filled: not stated in sources read"
+   },
+   {
+    "role": "Environment",
+    "name": null,
+    "source": null,
+    "note": "Not filled: not stated in sources read"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2019-09-28",
+    "what": "Presidential election (last national election, under the former republic)",
+    "source": "https://en.wikipedia.org/w/index.php?title=2019_Afghan_presidential_election&action=raw"
+   },
+   "next": {
+    "date": null,
+    "what": "No national election scheduled under the Islamic Emirate",
+    "source": "https://en.wikipedia.org/wiki/Politics_of_Afghanistan"
+   }
+  },
+  "notes": "Wikipedia only: official government sites gave no readable cabinet list in this run (WebFetch rate-limited). Chambers: no legislature is operating; the Politics page describes only appointed bodies, so chambers is []. Cabinet Foreign and Interior from the Politics page; the cabinet article table is ambiguous, so other posts are null. Leaders from the Government of Afghanistan article. Next election: none scheduled.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Politics_of_Afghanistan",
+   "https://en.wikipedia.org/wiki/Government_of_Afghanistan",
+   "https://en.wikipedia.org/wiki/Cabinet_of_Afghanistan",
+   "https://en.wikipedia.org/w/index.php?title=2019_Afghan_presidential_election&action=raw"
+  ]
+ },
+ {
+  "country": "Liechtenstein",
+  "system": {
+   "value": "Constitutional hereditary principality; parliamentary government under a semi-constitutional monarchy",
+   "source": "https://en.wikipedia.org/wiki/Politics_of_Liechtenstein"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "Prince (Reigning Prince); Hereditary Prince Alois has run day-to-day government as Prince Regent since 2004",
+    "name": "Hans-Adam II",
+    "source": "https://en.wikipedia.org/wiki/Politics_of_Liechtenstein"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister (Regierungschefin)",
+    "name": "Brigitte Haas",
+    "source": "https://www.regierung.li/ministerium/16637/ministerium-fuer-praesidiales-und-finanzen/team"
+   }
+  },
+  "ruling": {
+   "value": "Patriotic Union (VU) and Progressive Citizens' Party (FBP) coalition",
+   "source": "https://en.wikipedia.org/wiki/Politics_of_Liechtenstein"
+  },
+  "chambers": [
+   {
+    "name": "Landtag of Liechtenstein",
+    "type": "unicameral",
+    "total": 25,
+    "source": "https://en.wikipedia.org/w/index.php?title=Landtag_of_Liechtenstein&oldid=1388889968",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Patriotic Union",
+      "short": "VU",
+      "seats": 10,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Patriotic_Union_%28Liechtenstein%29&oldid=1388970029",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Politics_of_Liechtenstein"
+     },
+     {
+      "name": "Progressive Citizens' Party",
+      "short": "FBP",
+      "seats": 7,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Progressive_Citizens%27_Party&oldid=1388970024",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Politics_of_Liechtenstein"
+     },
+     {
+      "name": "Democrats for Liechtenstein",
+      "short": "DpL",
+      "seats": 6,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Democrats_for_Liechtenstein&oldid=1389030893",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Politics_of_Liechtenstein"
+     },
+     {
+      "name": "Free List",
+      "short": "FL",
+      "seats": 2,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Free_List_%28Liechtenstein%29&oldid=1392566116",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Politics_of_Liechtenstein"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Sabine Monauni",
+    "source": "https://www.regierung.li/ministerium/16642/ministerium-fuer-auesseres-umwelt-kultur/team",
+    "note": "Ministry for Foreign Affairs, Environment and Culture; also Deputy Prime Minister"
+   },
+   {
+    "role": "Defence",
+    "name": null,
+    "source": null,
+    "note": "No armed forces or defence ministry (not filled)"
+   },
+   {
+    "role": "Finance",
+    "name": "Brigitte Haas",
+    "source": "https://www.regierung.li/ministerium/16637/ministerium-fuer-praesidiales-und-finanzen/team",
+    "note": "Ministry for Presidential Affairs and Finance (Prime Minister)"
+   },
+   {
+    "role": "Interior",
+    "name": "Hubert Büchel",
+    "source": "https://www.regierung.li/ministerium/16648/ministerium-fuer-inneres-wirtschaft-sport/team",
+    "note": "Ministry for Interior, Economy and Sport"
+   },
+   {
+    "role": "Labour",
+    "name": null,
+    "source": null,
+    "note": "Ministry for Society and Justice team page (Emanuel Schädler) does not list social or labour portfolios; not filled"
+   },
+   {
+    "role": "Health",
+    "name": null,
+    "source": null,
+    "note": "Not listed on the ministry team pages; not filled"
+   },
+   {
+    "role": "Environment",
+    "name": "Sabine Monauni",
+    "source": "https://www.regierung.li/ministerium/16642/ministerium-fuer-auesseres-umwelt-kultur/team",
+    "note": "Environment is in the Ministry for Foreign Affairs, Environment and Culture"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-02-09",
+    "what": "Landtag general election",
+    "source": "https://www.landtagswahlen.li/resultat/16"
+   },
+   "next": {
+    "date": "2029",
+    "what": "Landtag general election (four-year term; no date set, year from the term)",
+    "source": "https://en.wikipedia.org/wiki/Politics_of_Liechtenstein"
+   }
+  },
+  "notes": "Government and ministry team pages read via curl on regierung.li (WebFetch was rate-limited). Head of state Hans-Adam II per Wikipedia (Historisches Lexikon confirms since 1989). Landtag seats 10/7/6/2 match the official result at landtagswahlen.li (9 Feb 2025), so the script's composition stands; chamber source stays Wikipedia. Sides: VU and FBP coalition (Wikipedia; ministers on regierung.li); DpL and FL opposition. Gaps: Defence (no army), Labour and Health not on the official team pages. Next election date not set (four-year term).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Politics_of_Liechtenstein",
+   "https://www.regierung.li/regierung",
+   "https://www.regierung.li/ministerium/16637/ministerium-fuer-praesidiales-und-finanzen/team",
+   "https://www.regierung.li/ministerium/16642/ministerium-fuer-auesseres-umwelt-kultur/team",
+   "https://www.regierung.li/ministerium/16648/ministerium-fuer-inneres-wirtschaft-sport/team",
+   "https://www.regierung.li/ministerium/16649/ministerium-fuer-gesellschaft-und-justiz/team",
+   "https://www.landtagswahlen.li/resultat/16"
+  ]
+ }
+]

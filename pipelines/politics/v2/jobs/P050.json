@@ -1,0 +1,568 @@
+{
+ "job": "P050",
+ "countries": [
+  {
+   "country": "Croatia",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Croatia&oldid=1392537960",
+    "chambers": [
+     {
+      "name": "Croatian Parliament",
+      "article": "Croatian Parliament",
+      "type": "unicameral",
+      "total": 151,
+      "source": "https://en.wikipedia.org/w/index.php?title=Croatian_Parliament&oldid=1392529037",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Croatian Democratic Union",
+        "short": "HDZ",
+        "seats": 58,
+        "article": "Croatian Democratic Union",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Cabinet of Andrej Plenković III) (58)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Democratic_Union&oldid=1392114719"
+       },
+       {
+        "name": "Croatian Social Liberal Party",
+        "short": "HSLS & ind.",
+        "seats": 3,
+        "article": "Croatian Social Liberal Party",
+        "wikiBloc": "support",
+        "wikiHeading": "Supported by (13)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Social_Liberal_Party&oldid=1391117257"
+       },
+       {
+        "name": "Croatian People's Party – Liberal Democrats",
+        "short": "HNS – HSS & ind.",
+        "seats": 3,
+        "article": "Croatian People's Party – Liberal Democrats",
+        "wikiBloc": "support",
+        "wikiHeading": "Supported by (13)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Croatian_People%27s_Party_%E2%80%93_Liberal_Democrats&oldid=1388969183"
+       },
+       {
+        "name": "Croatian Party of Pensioners",
+        "short": "Nezavisni – HSU",
+        "seats": 3,
+        "article": "Croatian Party of Pensioners",
+        "wikiBloc": "support",
+        "wikiHeading": "Supported by (13)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Party_of_Pensioners&oldid=1388969143"
+       },
+       {
+        "name": "Drito",
+        "short": "Drito",
+        "seats": 1,
+        "article": "Drito (political party)",
+        "wikiBloc": "support",
+        "wikiHeading": "Supported by (13)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Drito_%28political_party%29&oldid=1389040912"
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 3,
+        "article": "Independent politician",
+        "wikiBloc": "support",
+        "wikiHeading": "Supported by (13)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Social Democratic Party of Croatia",
+        "short": "SDP",
+        "seats": 34,
+        "article": "Social Democratic Party of Croatia",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (79)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Social_Democratic_Party_of_Croatia&oldid=1388968620"
+       },
+       {
+        "name": "We Can!",
+        "short": "We Can!",
+        "seats": 10,
+        "article": "We Can! (Croatia)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (79)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=We_Can%21_%28Croatia%29&oldid=1392384198"
+       },
+       {
+        "name": "Homeland Movement",
+        "short": "DP",
+        "seats": 8,
+        "article": "Homeland Movement (Croatia)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (79)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Homeland_Movement_%28Croatia%29&oldid=1391510599"
+       },
+       {
+        "name": "The Bridge",
+        "short": "The Bridge",
+        "seats": 7,
+        "article": "The Bridge (Croatia)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (79)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=The_Bridge_%28Croatia%29&oldid=1389229006"
+       },
+       {
+        "name": "Centre",
+        "short": "Centre – NPS – GLAS",
+        "seats": 5,
+        "article": "Centre (Croatian political party)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (79)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Centre_%28Croatian_political_party%29&oldid=1389025526"
+       },
+       {
+        "name": "Home and National Rally",
+        "short": "DOMiNO – HS",
+        "seats": 4,
+        "article": "Home and National Rally",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (79)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Home_and_National_Rally&oldid=1390259492"
+       },
+       {
+        "name": "Independent Democratic Serb Party",
+        "short": "SDSS",
+        "seats": 3,
+        "article": "Independent Democratic Serb Party",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (79)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Independent_Democratic_Serb_Party&oldid=1388968177"
+       },
+       {
+        "name": "Drito",
+        "short": "Drito",
+        "seats": 2,
+        "article": "Drito (political party)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (79)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Drito_%28political_party%29&oldid=1389040912"
+       },
+       {
+        "name": "Istrian Democratic Assembly",
+        "short": "IDS",
+        "seats": 2,
+        "article": "Istrian Democratic Assembly",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (79)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Istrian_Democratic_Assembly&oldid=1391622491"
+       },
+       {
+        "name": "Dalija Orešković and People with a First and Last Name",
+        "short": "DO i SIP",
+        "seats": 1,
+        "article": "Dalija Orešković and People with a First and Last Name",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (79)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Dalija_Ore%C5%A1kovi%C4%87_and_People_with_a_First_and_Last_Name&oldid=1391520169"
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 3,
+        "article": "Independent politician",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (79)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Vacant seat",
+        "short": "Vacant seat",
+        "seats": 1,
+        "article": null,
+        "wikiBloc": "none",
+        "wikiHeading": "Vacant (1)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  },
+  {
+   "country": "Philippines",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Philippines&oldid=1392628647",
+    "chambers": [
+     {
+      "name": "Senate of the Philippines",
+      "article": "Senate of the Philippines",
+      "type": "upper",
+      "total": 24,
+      "source": "https://en.wikipedia.org/w/index.php?title=Senate_of_the_Philippines&oldid=1388742046",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Nationalist People's Coalition",
+        "short": "NPC",
+        "seats": 5,
+        "article": "Nationalist People's Coalition",
+        "wikiBloc": "gov",
+        "wikiHeading": "Majority (14)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Nationalist_People%27s_Coalition&oldid=1390093625"
+       },
+       {
+        "name": "Akbayan",
+        "short": "Akbayan",
+        "seats": 1,
+        "article": "Akbayan",
+        "wikiBloc": "gov",
+        "wikiHeading": "Majority (14)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Akbayan&oldid=1392667988"
+       },
+       {
+        "name": "Katipunan ng Nagkakaisang Pilipino",
+        "short": "KANP",
+        "seats": 1,
+        "article": "Katipunan ng Nagkakaisang Pilipino",
+        "wikiBloc": "gov",
+        "wikiHeading": "Majority (14)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Katipunan_ng_Nagkakaisang_Pilipino&oldid=1389033133"
+       },
+       {
+        "name": "Lakas–CMD",
+        "short": "Lakas",
+        "seats": 1,
+        "article": "Lakas–CMD",
+        "wikiBloc": "gov",
+        "wikiHeading": "Majority (14)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Lakas%E2%80%93CMD&oldid=1392184626"
+       },
+       {
+        "name": "Liberal Party",
+        "short": "Liberal",
+        "seats": 1,
+        "article": "Liberal Party (Philippines)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Majority (14)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Liberal_Party_%28Philippines%29&oldid=1392187872"
+       },
+       {
+        "name": "Nacionalista Party",
+        "short": "Nacionalista",
+        "seats": 1,
+        "article": "Nacionalista Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Majority (14)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Nacionalista_Party&oldid=1389895491"
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 4,
+        "article": "Independent politician",
+        "wikiBloc": "gov",
+        "wikiHeading": "Majority (14)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Nacionalista Party",
+        "short": "Nacionalista",
+        "seats": 3,
+        "article": "Nacionalista Party",
+        "wikiBloc": "none",
+        "wikiHeading": "Minority (10)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Nacionalista_Party&oldid=1389895491"
+       },
+       {
+        "name": "PDP–Laban",
+        "short": "PDP–Laban",
+        "seats": 3,
+        "article": "PDP–Laban",
+        "wikiBloc": "none",
+        "wikiHeading": "Minority (10)",
+        "position": "big-tent",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=PDP%E2%80%93Laban&oldid=1392697733"
+       },
+       {
+        "name": "Nationalist People's Coalition",
+        "short": "NPC",
+        "seats": 1,
+        "article": "Nationalist People's Coalition",
+        "wikiBloc": "none",
+        "wikiHeading": "Minority (10)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Nationalist_People%27s_Coalition&oldid=1390093625"
+       },
+       {
+        "name": "Pwersa ng Masang Pilipino",
+        "short": "PMP",
+        "seats": 1,
+        "article": "Pwersa ng Masang Pilipino",
+        "wikiBloc": "none",
+        "wikiHeading": "Minority (10)",
+        "position": "big-tent",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Pwersa_ng_Masang_Pilipino&oldid=1380715535"
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 2,
+        "article": "Independent politician",
+        "wikiBloc": "none",
+        "wikiHeading": "Minority (10)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     },
+     {
+      "name": "House of Representatives of the Philippines",
+      "article": "House of Representatives of the Philippines",
+      "type": "lower",
+      "total": 318,
+      "source": "https://en.wikipedia.org/w/index.php?title=House_of_Representatives_of_the_Philippines&oldid=1388742028",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Lakas–CMD",
+        "short": "Lakas",
+        "seats": 73,
+        "article": "Lakas–CMD",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Lakas%E2%80%93CMD&oldid=1392184626"
+       },
+       {
+        "name": "National Unity Party",
+        "short": "NUP",
+        "seats": 54,
+        "article": "National Unity Party (Philippines)",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Unity_Party_%28Philippines%29&oldid=1390092863"
+       },
+       {
+        "name": "Partido Federal ng Pilipinas",
+        "short": "PFP",
+        "seats": 52,
+        "article": "Partido Federal ng Pilipinas",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": "big-tent",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Partido_Federal_ng_Pilipinas&oldid=1391601877"
+       },
+       {
+        "name": "Party-list representation in the House of Representatives of the Philippines",
+        "short": "Party-lists",
+        "seats": 43,
+        "article": "Party-list representation in the House of Representatives of the Philippines",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Nationalist People's Coalition",
+        "short": "NPC",
+        "seats": 36,
+        "article": "Nationalist People's Coalition",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Nationalist_People%27s_Coalition&oldid=1390093625"
+       },
+       {
+        "name": "Nacionalista Party",
+        "short": "Nacionalista",
+        "seats": 17,
+        "article": "Nacionalista Party",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Nacionalista_Party&oldid=1389895491"
+       },
+       {
+        "name": "Liberal Party",
+        "short": "Liberal",
+        "seats": 3,
+        "article": "Liberal Party (Philippines)",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Liberal_Party_%28Philippines%29&oldid=1392187872"
+       },
+       {
+        "name": "Makatizens United Party",
+        "short": "MKTZNU",
+        "seats": 2,
+        "article": "Makatizens United Party",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "One Cebu",
+        "short": "1CEBU",
+        "seats": 1,
+        "article": "One Cebu",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Centrist Democratic Party of the Philippines",
+        "short": "CDP",
+        "seats": 1,
+        "article": "Centrist Democratic Party of the Philippines",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Centrist_Democratic_Party_of_the_Philippines&oldid=1344533932"
+       },
+       {
+        "name": "Laban ng Demokratikong Pilipino",
+        "short": "LDP",
+        "seats": 1,
+        "article": "Laban ng Demokratikong Pilipino",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Laban_ng_Demokratikong_Pilipino&oldid=1380624117"
+       },
+       {
+        "name": "Partido Navoteño",
+        "short": "Navoteño",
+        "seats": 1,
+        "article": "Partido Navoteño",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Partido_Navote%C3%B1o&oldid=1362373556"
+       },
+       {
+        "name": "Partido Demokratiko Pilipino",
+        "short": "PDP",
+        "seats": 1,
+        "article": "Partido Demokratiko Pilipino",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": "big-tent",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=PDP%E2%80%93Laban&oldid=1392697733"
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 1,
+        "article": "Independent politician",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Minority",
+        "short": "Minority",
+        "seats": 27,
+        "article": null,
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Party-list representation in the House of Representatives of the Philippines",
+        "short": "Party-lists",
+        "seats": 20,
+        "article": "Party-list representation in the House of Representatives of the Philippines",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "National Unity Party",
+        "short": "NUP",
+        "seats": 2,
+        "article": "National Unity Party (Philippines)",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Unity_Party_%28Philippines%29&oldid=1390092863"
+       },
+       {
+        "name": "Lakas–CMD",
+        "short": "Lakas",
+        "seats": 1,
+        "article": "Lakas–CMD",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Lakas%E2%80%93CMD&oldid=1392184626"
+       },
+       {
+        "name": "Nacionalista Party",
+        "short": "Nacionalista",
+        "seats": 1,
+        "article": "Nacionalista Party",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Nacionalista_Party&oldid=1389895491"
+       },
+       {
+        "name": "Hugpong sa Tawong Lungsod",
+        "short": "HTL",
+        "seats": 3,
+        "article": "Hugpong sa Tawong Lungsod",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Party-list representation in the House of Representatives of the Philippines",
+        "short": "Party-list",
+        "seats": 1,
+        "article": "Party-list representation in the House of Representatives of the Philippines",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": [
+       "groups add to 341, infobox seats 318"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

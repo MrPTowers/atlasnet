@@ -1,0 +1,399 @@
+{
+ "job": "P054",
+ "countries": [
+  {
+   "country": "Czechia",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Czech_Republic&oldid=1390775835",
+    "chambers": [
+     {
+      "name": "Senate of the Czech Republic",
+      "article": "Senate of the Czech Republic",
+      "type": "upper",
+      "total": 81,
+      "source": "https://en.wikipedia.org/w/index.php?title=Senate_of_the_Czech_Republic&oldid=1388746882",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "ANO",
+        "short": "ANO",
+        "seats": 14,
+        "article": "ANO (political party)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (14)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=ANO_2011&oldid=1389017150"
+       },
+       {
+        "name": "Civic Democratic Party",
+        "short": "ODS and TOP 09",
+        "seats": 30,
+        "article": "Civic Democratic Party (Czech Republic)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (67)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Civic_Democratic_Party&oldid=1388969707"
+       },
+       {
+        "name": "Mayors and Independents",
+        "short": "Mayors and Independents",
+        "seats": 18,
+        "article": "Mayors and Independents",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (67)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "KDU-ČSL",
+        "short": "KDU-ČSL",
+        "seats": 13,
+        "article": "KDU-ČSL",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (67)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=KDU-%C4%8CSL&oldid=1388969696"
+       },
+       {
+        "name": "SEN 21 and Independents",
+        "short": "SEN 21 and Independents",
+        "seats": 5,
+        "article": "Senator 21",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (67)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Non-attached",
+        "short": "Non-attached",
+        "seats": 1,
+        "article": null,
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (67)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     },
+     {
+      "name": "Chamber of Deputies of the Czech Republic",
+      "article": "Chamber of Deputies of the Czech Republic",
+      "type": "lower",
+      "total": 200,
+      "source": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_of_the_Czech_Republic&oldid=1388746874",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "ANO 2011",
+        "short": "ANO",
+        "seats": 79,
+        "article": "ANO 2011",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (107)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=ANO_2011&oldid=1389017150"
+       },
+       {
+        "name": "Freedom and Direct Democracy",
+        "short": "SPD",
+        "seats": 15,
+        "article": "Freedom and Direct Democracy",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (107)",
+        "position": "far-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Freedom_and_Direct_Democracy&oldid=1391334192"
+       },
+       {
+        "name": "Motorists for Themselves",
+        "short": "AUTO",
+        "seats": 13,
+        "article": "Motorists for Themselves",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (107)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Motorists_for_Themselves&oldid=1390728085"
+       },
+       {
+        "name": "Civic Democratic Party",
+        "short": "ODS",
+        "seats": 27,
+        "article": "Civic Democratic Party (Czech Republic)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (93)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Civic_Democratic_Party&oldid=1388969707"
+       },
+       {
+        "name": "Mayors and Independents",
+        "short": "STAN",
+        "seats": 22,
+        "article": "Mayors and Independents",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (93)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Mayors_and_Independents&oldid=1391104348"
+       },
+       {
+        "name": "Czech Pirate Party",
+        "short": "Pirates",
+        "seats": 18,
+        "article": "Czech Pirate Party",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (93)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Czech_Pirate_Party&oldid=1391293715"
+       },
+       {
+        "name": "KDU-ČSL",
+        "short": "KDU-ČSL",
+        "seats": 16,
+        "article": "KDU-ČSL",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (93)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=KDU-%C4%8CSL&oldid=1388969696"
+       },
+       {
+        "name": "TOP 09",
+        "short": "TOP 09",
+        "seats": 9,
+        "article": "TOP 09",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (93)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=TOP_09&oldid=1390086516"
+       },
+       {
+        "name": "Non-attached",
+        "short": "Non-attached",
+        "seats": 1,
+        "article": null,
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (93)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  },
+  {
+   "country": "Romania",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Romania&oldid=1392700235",
+    "chambers": [
+     {
+      "name": "Senate of Romania",
+      "article": "Senate of Romania",
+      "type": "upper",
+      "total": 134,
+      "source": "https://en.wikipedia.org/w/index.php?title=Senate_of_Romania&oldid=1388744621",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Social Democratic Party",
+        "short": "PSD",
+        "seats": 44,
+        "article": "Social Democratic Party (Romania)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (44)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Social_Democratic_Party_%28Romania%29&oldid=1390685767"
+       },
+       {
+        "name": "National Liberal Party",
+        "short": "PNL",
+        "seats": 25,
+        "article": "National Liberal Party (Romania)",
+        "wikiBloc": "support",
+        "wikiHeading": "Supported by (38)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Liberal_Party_%28Romania%29&oldid=1390911852"
+       },
+       {
+        "name": "Democratic Union of Hungarians in Romania",
+        "short": "UDMR",
+        "seats": 10,
+        "article": "Democratic Union of Hungarians in Romania",
+        "wikiBloc": "support",
+        "wikiHeading": "Supported by (38)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Union_of_Hungarians_in_Romania&oldid=1392064271"
+       },
+       {
+        "name": "Independents",
+        "short": "Independents",
+        "seats": 3,
+        "article": "Independent politician",
+        "wikiBloc": "support",
+        "wikiHeading": "Supported by (38)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Alliance for the Union of Romanians",
+        "short": "AUR",
+        "seats": 30,
+        "article": "Alliance for the Union of Romanians",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (52)",
+        "position": "far-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Alliance_for_the_Union_of_Romanians&oldid=1392300354"
+       },
+       {
+        "name": "Save Romania Union",
+        "short": "USR",
+        "seats": 18,
+        "article": "Save Romania Union",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (52)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Save_Romania_Union&oldid=1391361382"
+       },
+       {
+        "name": "Independents",
+        "short": "Independents",
+        "seats": 4,
+        "article": "Independent politician",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (52)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     },
+     {
+      "name": "Chamber of Deputies",
+      "article": "Chamber of Deputies (Romania)",
+      "type": "lower",
+      "total": 330,
+      "source": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_%28Romania%29&oldid=1389016884",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Social Democratic Party",
+        "short": "PSD",
+        "seats": 92,
+        "article": "Social Democratic Party (Romania)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (92)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Social_Democratic_Party_%28Romania%29&oldid=1390685767"
+       },
+       {
+        "name": "National Liberal Party",
+        "short": "PNL",
+        "seats": 55,
+        "article": "National Liberal Party (Romania)",
+        "wikiBloc": "support",
+        "wikiHeading": "Supported by (111)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Liberal_Party_%28Romania%29&oldid=1390911852"
+       },
+       {
+        "name": "Democratic Union of Hungarians in Romania",
+        "short": "UDMR",
+        "seats": 21,
+        "article": "Democratic Union of Hungarians in Romania",
+        "wikiBloc": "support",
+        "wikiHeading": "Supported by (111)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Union_of_Hungarians_in_Romania&oldid=1392064271"
+       },
+       {
+        "name": "Romanian ethnic minority parties",
+        "short": "National minorities",
+        "seats": 17,
+        "article": "Romanian ethnic minority parties",
+        "wikiBloc": "support",
+        "wikiHeading": "Supported by (111)",
+        "position": "big-tent",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Romanian_ethnic_minority_parties&oldid=1388980918"
+       },
+       {
+        "name": "Party of Young People",
+        "short": "UPR",
+        "seats": 16,
+        "article": "Party of Young People",
+        "wikiBloc": "support",
+        "wikiHeading": "Supported by (111)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Party_of_Young_People&oldid=1389038762"
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 1,
+        "article": "Independent politician",
+        "wikiBloc": "support",
+        "wikiHeading": "Supported by (111)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Alliance for the Union of Romanians",
+        "short": "AUR",
+        "seats": 62,
+        "article": "Alliance for the Union of Romanians",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (127)",
+        "position": "far-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Alliance_for_the_Union_of_Romanians&oldid=1392300354"
+       },
+       {
+        "name": "Save Romania Union",
+        "short": "USR",
+        "seats": 40,
+        "article": "Save Romania Union",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (127)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Save_Romania_Union&oldid=1391361382"
+       },
+       {
+        "name": "United for Romania",
+        "short": "United for Romania",
+        "seats": 17,
+        "article": null,
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (127)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "S.O.S. Romania",
+        "short": "SOS RO",
+        "seats": 13,
+        "article": "S.O.S. Romania",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (127)",
+        "position": "far-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=S.O.S._Romania&oldid=1389214525"
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 13,
+        "article": "Independent politician",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (127)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": [
+       "groups add to 347, infobox seats 330"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

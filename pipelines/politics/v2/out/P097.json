@@ -1,0 +1,417 @@
+[
+ {
+  "country": "Ireland",
+  "system": {
+   "value": "Unitary parliamentary republic",
+   "source": "https://en.wikipedia.org/wiki/Republic_of_Ireland"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Catherine Connolly",
+    "source": "https://en.wikipedia.org/wiki/President_of_Ireland"
+   },
+   "headOfGovernment": {
+    "title": "Taoiseach",
+    "name": "Micheál Martin",
+    "source": "https://en.wikipedia.org/wiki/Government_of_Ireland"
+   }
+  },
+  "ruling": {
+   "value": "Fianna Fáil–Fine Gael coalition with independent TDs (35th government)",
+   "source": "https://en.wikipedia.org/wiki/Government_of_Ireland"
+  },
+  "chambers": [
+   {
+    "name": "Seanad Éireann",
+    "type": "upper",
+    "total": 60,
+    "source": "https://en.wikipedia.org/wiki/27th_Seanad",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Fianna Fáil",
+      "short": "Fianna Fáil",
+      "seats": 19,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Government_of_Ireland",
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Fianna_F%C3%A1il&oldid=1391708607"
+     },
+     {
+      "name": "Fine Gael",
+      "short": "Fine Gael",
+      "seats": 18,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Government_of_Ireland",
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Fine_Gael&oldid=1388965367"
+     },
+     {
+      "name": "Sinn Féin",
+      "short": "Sinn Féin",
+      "seats": 6,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/27th_Seanad",
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Sinn_F%C3%A9in&oldid=1392165783"
+     },
+     {
+      "name": "Labour Party",
+      "short": "Labour Party",
+      "seats": 2,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/27th_Seanad",
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Labour_Party_%28Ireland%29&oldid=1392563738"
+     },
+     {
+      "name": "Aontú",
+      "short": "Aontú",
+      "seats": 1,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/27th_Seanad",
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Aont%C3%BA&oldid=1390339402"
+     },
+     {
+      "name": "Green Party",
+      "short": "Green Party",
+      "seats": 1,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/27th_Seanad",
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Green_Party_%28Ireland%29&oldid=1390529468"
+     },
+     {
+      "name": "Social Democrats",
+      "short": "Social Democrats",
+      "seats": 1,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/27th_Seanad",
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Social_Democrats_%28Ireland%29&oldid=1389020931"
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 12,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/27th_Seanad",
+      "position": null,
+      "positionSource": null
+     }
+    ]
+   },
+   {
+    "name": "Dáil Éireann",
+    "type": "lower",
+    "total": 174,
+    "source": "https://en.wikipedia.org/w/index.php?title=D%C3%A1il_%C3%89ireann&oldid=1391347204",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Fianna Fáil",
+      "short": "Fianna Fáil",
+      "seats": 48,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Government_of_Ireland",
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Fianna_F%C3%A1il&oldid=1391708607"
+     },
+     {
+      "name": "Fine Gael",
+      "short": "Fine Gael",
+      "seats": 38,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Government_of_Ireland",
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Fine_Gael&oldid=1388965367"
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 4,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Government_of_Ireland",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 3,
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/34th_D%C3%A1il",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Sinn Féin",
+      "short": "Sinn Féin",
+      "seats": 39,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/34th_D%C3%A1il",
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Sinn_F%C3%A9in&oldid=1392165783"
+     },
+     {
+      "name": "Social Democrats",
+      "short": "Social Democrats",
+      "seats": 12,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/34th_D%C3%A1il",
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Social_Democrats_%28Ireland%29&oldid=1389020931"
+     },
+     {
+      "name": "Labour Party",
+      "short": "Labour",
+      "seats": 11,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/34th_D%C3%A1il",
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Labour_Party_%28Ireland%29&oldid=1392563738"
+     },
+     {
+      "name": "Independent Group",
+      "short": "Independent Group",
+      "seats": 7,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/34th_D%C3%A1il",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "34th Dáil#Independents and Smaller Parties Group",
+      "short": "Inds. and Smaller Parties Group",
+      "seats": 7,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/34th_D%C3%A1il",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 4,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/34th_D%C3%A1il",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Ceann Comhairle",
+      "short": "Ceann Comhairle",
+      "seats": 1,
+      "side": "none",
+      "position": null,
+      "positionSource": null
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Helen McEntee",
+    "source": "https://en.wikipedia.org/wiki/Government_of_Ireland",
+    "note": "Minister for Foreign Affairs and Trade (also Defence)"
+   },
+   {
+    "role": "Defence",
+    "name": "Helen McEntee",
+    "source": "https://en.wikipedia.org/wiki/Government_of_Ireland",
+    "note": "Minister for Defence (also Foreign Affairs and Trade)"
+   },
+   {
+    "role": "Finance",
+    "name": "Simon Harris",
+    "source": "https://en.wikipedia.org/wiki/Government_of_Ireland",
+    "note": "Tánaiste and Minister for Finance"
+   },
+   {
+    "role": "Interior",
+    "name": "Jim O'Callaghan",
+    "source": "https://en.wikipedia.org/wiki/Government_of_Ireland",
+    "note": "Minister for Justice, Home Affairs and Migration"
+   },
+   {
+    "role": "Labour",
+    "name": "Peter Burke",
+    "source": "https://en.wikipedia.org/wiki/Government_of_Ireland",
+    "note": "Minister for Enterprise, Tourism and Employment"
+   },
+   {
+    "role": "Health",
+    "name": "Jennifer Carroll MacNeill",
+    "source": "https://en.wikipedia.org/wiki/Government_of_Ireland",
+    "note": "Minister for Health"
+   },
+   {
+    "role": "Environment",
+    "name": "Darragh O'Brien",
+    "source": "https://en.wikipedia.org/wiki/Government_of_Ireland",
+    "note": "Minister for Climate, Energy and the Environment (also Transport)"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-10-24",
+    "what": "Presidential election",
+    "source": "https://en.wikipedia.org/wiki/President_of_Ireland"
+   },
+   "next": {
+    "date": "2029",
+    "what": "Dáil general election (no date set; legal deadline: five years after the 34th Dáil first met on 18 December 2024)",
+    "source": "https://en.wikipedia.org/wiki/Government_of_Ireland"
+   }
+  },
+  "notes": "Official sites: gov.ie ministers list and department pages returned 403 to curl and WebFetch; president.ie 403; taoiseach.ie did not connect (curl 000); oireachtas.ie loaded with curl but its member pages show no party counts. Cabinet, Taoiseach, Tánaiste and the ministers are from the Wikipedia Government of Ireland article (fallback, not checked against gov.ie). President Catherine Connolly from the Wikipedia President of Ireland article (fallback). Seanad: the script's rows summed to 76 against 60 and included groups that the 27th Seanad table does not list (Civil Engagement, Cross-Party Group); replaced with the 27th Seanad table (FF 19, FG 18, SF 6, Labour 2, Aontú 1, Green 1, SD 1, Independent 12). Seanad Independents set to opp (the 27th Seanad article bullets only government parties). Dáil: the script's party rows summed to 170 against 174; added the 4 opposition Independents from the Wikipedia infobox (Opposition 80). Dáil seat figures are the Wikipedia infobox, not official. Independent (gov, 4) includes the independent ministers of state Noel Grealish and Seán Canney. Checker flags left for explanation: Ceann Comhairle is flagged 'party with side none' and 'position null' because its name is not on the checker's non-party list; it is the Speaker, so side none is correct. Independent Group and Inds. and Smaller Parties Group have no Wikipedia position, so position null. Defence is held by the Foreign Affairs minister (Helen McEntee), listed in both roles. Next election: 2029 is the legal deadline, no date set.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Republic_of_Ireland",
+   "https://en.wikipedia.org/wiki/Government_of_Ireland",
+   "https://en.wikipedia.org/wiki/President_of_Ireland",
+   "https://en.wikipedia.org/wiki/34th_D%C3%A1il",
+   "https://en.wikipedia.org/w/index.php?title=D%C3%A1il_%C3%89ireann&oldid=1391347204",
+   "https://en.wikipedia.org/wiki/27th_Seanad"
+  ]
+ },
+ {
+  "country": "Turks and Caicos Islands",
+  "system": {
+   "value": "Dependency under constitutional monarchy",
+   "source": "https://en.wikipedia.org/wiki/Turks_and_Caicos_Islands"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "King",
+    "name": "Charles III",
+    "source": "https://en.wikipedia.org/wiki/Politics_of_the_Turks_and_Caicos_Islands"
+   },
+   "headOfGovernment": {
+    "title": "Premier",
+    "name": "Charles Washington Misick",
+    "source": "https://www.gov.tc/"
+   }
+  },
+  "ruling": {
+   "value": "Progressive National Party (PNP), supermajority government",
+   "source": "https://en.wikipedia.org/wiki/Parliament_of_the_Turks_and_Caicos_Islands"
+  },
+  "chambers": [
+   {
+    "name": "Parliament of the Turks and Caicos Islands",
+    "type": "unicameral",
+    "total": 21,
+    "source": "https://en.wikipedia.org/w/index.php?title=Parliament_of_the_Turks_and_Caicos_Islands&oldid=1388747658",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Progressive National Party",
+      "short": "PNP",
+      "seats": 16,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Parliament_of_the_Turks_and_Caicos_Islands",
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Progressive_National_Party_%28Turks_and_Caicos_Islands%29&oldid=1389565754"
+     },
+     {
+      "name": "People's Democratic Movement",
+      "short": "PDM",
+      "seats": 2,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Parliament_of_the_Turks_and_Caicos_Islands",
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_Democratic_Movement_%28Turks_and_Caicos_Islands%29&oldid=1389005611"
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 1,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Parliament_of_the_Turks_and_Caicos_Islands",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Ex officio member",
+      "short": "Ex officio",
+      "seats": 2,
+      "side": "none",
+      "position": null,
+      "positionSource": null
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": null,
+    "source": null,
+    "note": "UK responsibility (defence and external affairs reserved to the UK; see Politics article)"
+   },
+   {
+    "role": "Defence",
+    "name": null,
+    "source": null,
+    "note": "UK responsibility"
+   },
+   {
+    "role": "Finance",
+    "name": "Washington Misick",
+    "source": "https://en.wikipedia.org/wiki/Third_W._Misick_ministry",
+    "note": "Premier, Minister of Finance, Economic Development, Investment & Trade"
+   },
+   {
+    "role": "Interior",
+    "name": "Shaun David Malcolm",
+    "source": "https://en.wikipedia.org/wiki/Third_W._Misick_ministry",
+    "note": "Minister of Home Affairs, Religious Affairs & Transportation"
+   },
+   {
+    "role": "Labour",
+    "name": null,
+    "source": null,
+    "note": "No labour post in the Third W. Misick ministry list (Immigration & Border Services under Jamell Robinson is not treated as Labour)"
+   },
+   {
+    "role": "Health",
+    "name": "Kyle Knowles",
+    "source": "https://en.wikipedia.org/wiki/Third_W._Misick_ministry",
+    "note": "Minister of Health & Human Services"
+   },
+   {
+    "role": "Environment",
+    "name": "Zhavargo Jolly",
+    "source": "https://en.wikipedia.org/wiki/Third_W._Misick_ministry",
+    "note": "Minister of Tourism, Agriculture, Fisheries & the Environment"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-02-07",
+    "what": "Legislative election",
+    "source": "https://en.wikipedia.org/wiki/Parliament_of_the_Turks_and_Caicos_Islands"
+   },
+   "next": {
+    "date": "2030",
+    "what": "Legislative election (no date set; Wikipedia gives 2030)",
+    "source": "https://en.wikipedia.org/wiki/Parliament_of_the_Turks_and_Caicos_Islands"
+   }
+  },
+  "notes": "gov.tc homepage loaded with WebFetch (Premier named as Hon. Charles Washington Misick, title 'Premier of the Turks & Caicos Islands'; it does not state the party or list ministers). Other gov.tc pages tried with curl (/cabinet, /premier/ministers, /premier) returned 404. Cabinet from the Wikipedia Third W. Misick ministry article (13 February 2025; that article is tagged as primary sources, so fallback). Foreign affairs and Defence are null: UK responsibility per the Politics article. Labour is null: no labour post in the list. Parliament figures from the script match the Wikipedia infobox (PNP 16, PDM 2, Independent 1, ex officio 2 = 21). Ex officio members have side none. Head of state from the Politics article (the sovereign, Charles III, as no territory head of state).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Turks_and_Caicos_Islands",
+   "https://en.wikipedia.org/wiki/Politics_of_the_Turks_and_Caicos_Islands",
+   "https://www.gov.tc/",
+   "https://en.wikipedia.org/wiki/Parliament_of_the_Turks_and_Caicos_Islands",
+   "https://en.wikipedia.org/wiki/Third_W._Misick_ministry",
+   "https://en.wikipedia.org/w/index.php?title=Parliament_of_the_Turks_and_Caicos_Islands&oldid=1388747658"
+  ]
+ }
+]

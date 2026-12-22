@@ -1,0 +1,404 @@
+[
+ {
+  "country": "Guam",
+  "system": {
+   "value": "Devolved presidential dependency within a federal republic",
+   "source": "https://en.wikipedia.org/w/index.php?title=Guam&action=raw"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Donald Trump",
+    "source": "https://www.whitehouse.gov/"
+   },
+   "headOfGovernment": {
+    "title": "Governor",
+    "name": "Lou Leon Guerrero",
+    "source": "https://governor.guam.gov/"
+   }
+  },
+  "ruling": {
+   "value": "Democratic Party of Guam (Governor); Republican Party of Guam holds the legislative majority",
+   "source": "https://en.wikipedia.org/w/index.php?title=Government_of_Guam&action=raw"
+  },
+  "chambers": [
+   {
+    "name": "Legislature of Guam",
+    "type": "unicameral",
+    "total": 15,
+    "source": "https://en.wikipedia.org/w/index.php?title=Legislature_of_Guam&oldid=1388747620",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Republican Party of Guam",
+      "short": "Republican",
+      "seats": 9,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Republican_Party_of_Guam&oldid=1390094743",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Government_of_Guam&action=raw"
+     },
+     {
+      "name": "Democratic Party of Guam",
+      "short": "Democratic",
+      "seats": 6,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Party_of_Guam&oldid=1391468801",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Government_of_Guam&action=raw"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": null,
+    "source": null,
+    "note": "No territorial foreign-affairs post on the Government of Guam directory (https://www.guam.gov/gov-guam-directory/)"
+   },
+   {
+    "role": "Defence",
+    "name": "Esther J.C. Aguigui",
+    "source": "https://dma.guam.gov/",
+    "note": "The Adjutant General, Guam National Guard (Department of Military Affairs)"
+   },
+   {
+    "role": "Finance",
+    "name": null,
+    "source": null,
+    "note": "No finance post named on the sources read; Department of Administration director Edward Birn (https://doa.guam.gov/) is not mapped because DOA is not a finance ministry on its page"
+   },
+   {
+    "role": "Interior",
+    "name": null,
+    "source": null,
+    "note": "No interior post in the Government of Guam directory read"
+   },
+   {
+    "role": "Labour",
+    "name": null,
+    "source": null,
+    "note": "Department of Labor (https://dol.guam.gov/) exists; the director name is not on the pages read"
+   },
+   {
+    "role": "Health",
+    "name": null,
+    "source": null,
+    "note": "Department of Public Health & Social Services exists; dphss.guam.gov returns 403 to curl and WebFetch; name not read"
+   },
+   {
+    "role": "Environment",
+    "name": null,
+    "source": null,
+    "note": "Guam EPA (https://epa.guam.gov/) administrator named only as a role on the site; name not read"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2026-11-03",
+    "what": "Gubernatorial election (unofficial results, not yet certified)",
+    "source": "https://en.wikipedia.org/w/index.php?title=2026_Guamanian_gubernatorial_election&action=raw"
+   },
+   "next": {
+    "date": "2028-11",
+    "what": "Legislative election (Legislature of Guam; Guam law sets the first Tuesday of November)",
+    "source": "https://en.wikipedia.org/w/index.php?title=Legislature_of_Guam&action=raw"
+   }
+  },
+  "notes": "Official pages read: governor.guam.gov (home, about, Lou Leon Guerrero as Governor), guamlegislature.gov (Governor's final address scheduled Dec 15, 2026; senators page has no party labels), guam.gov/gov-guam-directory/ (agency list only, no names), doa.guam.gov, dma.guam.gov (Adjutant General), epa.guam.gov, dol.guam.gov; ga.gov was read by mistake and is the US state of Georgia, not used. Governor Guerrero's term ends January 2027; the Nov 3, 2026 gubernatorial result (Vicente Ada, Republican) is unofficial in the cited Wikipedia article, so the governor shown is the one in office. Legislature: the Nov 3, 2026 legislative election is not certified in any source read, so the 2024 composition (9 Republican, 6 Democratic) is kept per RESEARCH.md. Sides follow the executive: the Democratic Party holds the governorship (gov) and the Republican Party, which holds the legislative majority, is opp (a judgement by the rule, not the Wikipedia 'Majority' heading). Cabinet: Guam has no ministers with the seven posts; Labour, Health, Environment names and Finance were not read on official pages; nulls are deliberate. Legislature composition is Wikipedia (no official party counts found). Elections: 'last' is the unofficial 2026 gubernatorial vote; the 2026 legislative result is also unofficial. Cabinet gaps tried: dol.guam.gov/about (WebFetch and curl: no director named), dphss.guam.gov (HTTP 403 to curl and WebFetch), epa.guam.gov/about (WebFetch: no administrator named), guam.gov directory (agency names only). Foreign affairs and Interior have no matching post on the Government of Guam directory. So 6 of 7 cabinet posts are null: Labour, Health and Environment have agencies but no named head on any page read; Finance has no named finance post. These are left null, not guessed.",
+  "sources": [
+   "https://dma.guam.gov/",
+   "https://doa.guam.gov/",
+   "https://dol.guam.gov/",
+   "https://en.wikipedia.org/w/index.php?title=2026_Guamanian_gubernatorial_election&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=2026_Guamanian_legislative_election&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Government_of_Guam&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Guam&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Legislature_of_Guam&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Legislature_of_Guam&oldid=1388747620",
+   "https://en.wikipedia.org/w/index.php?title=Lou_Leon_Guerrero&action=raw",
+   "https://epa.guam.gov/",
+   "https://governor.guam.gov/",
+   "https://governor.guam.gov/about/",
+   "https://guamlegislature.gov/",
+   "https://guamlegislature.gov/senators-2/",
+   "https://www.guam.gov/gov-guam-directory/",
+   "https://www.whitehouse.gov/"
+  ]
+ },
+ {
+  "country": "Switzerland",
+  "system": {
+   "value": "Federal assembly-independent directorial republic",
+   "source": "https://en.wikipedia.org/w/index.php?title=Switzerland&action=raw"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President of the Swiss Confederation",
+    "name": "Guy Parmelin",
+    "source": "https://www.admin.ch/en/members-federal-council"
+   },
+   "headOfGovernment": {
+    "title": "None: the Federal Council is collegial; the President is primus inter pares",
+    "name": null,
+    "source": "https://www.admin.ch/en/members-federal-council"
+   }
+  },
+  "ruling": {
+   "value": "Federal Council: SVP, FDP, SP and The Centre",
+   "source": "https://www.admin.ch/en/members-federal-council"
+  },
+  "chambers": [
+   {
+    "name": "Council of States",
+    "type": "upper",
+    "total": 46,
+    "source": "https://en.wikipedia.org/w/index.php?title=Council_of_States_%28Switzerland%29&oldid=1390110147",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "The Centre",
+      "short": "The Centre",
+      "seats": 15,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=The_Centre_%28political_party%29&oldid=1389030768",
+      "side": "gov",
+      "sideSource": "https://www.admin.ch/en/members-federal-council"
+     },
+     {
+      "name": "The Liberals",
+      "short": "FDP/PLR",
+      "seats": 11,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=The_Liberals_%28Switzerland%29&oldid=1389149727",
+      "side": "gov",
+      "sideSource": "https://www.admin.ch/en/members-federal-council"
+     },
+     {
+      "name": "Social Democratic Party of Switzerland",
+      "short": "SP/PS",
+      "seats": 9,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Social_Democratic_Party_of_Switzerland&oldid=1390545119",
+      "side": "gov",
+      "sideSource": "https://www.admin.ch/en/members-federal-council"
+     },
+     {
+      "name": "Swiss People's Party",
+      "short": "SVP/UDC",
+      "seats": 6,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Swiss_People%27s_Party&oldid=1388968004",
+      "side": "gov",
+      "sideSource": "https://www.admin.ch/en/members-federal-council"
+     },
+     {
+      "name": "Green Party of Switzerland",
+      "short": "GPS/PES",
+      "seats": 3,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Green_Party_of_Switzerland&oldid=1391690828",
+      "side": "opp",
+      "sideSource": "https://www.admin.ch/en/members-federal-council"
+     },
+     {
+      "name": "Green Liberal Party of Switzerland",
+      "short": "GLP/PVL",
+      "seats": 1,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Green_Liberal_Party_of_Switzerland&oldid=1388999622",
+      "side": "opp",
+      "sideSource": "https://www.admin.ch/en/members-federal-council"
+     },
+     {
+      "name": "Geneva Citizens' Movement",
+      "short": "MCG",
+      "seats": 1,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Geneva_Citizens%27_Movement&oldid=1389007718",
+      "side": "opp",
+      "sideSource": "https://www.admin.ch/en/members-federal-council"
+     }
+    ],
+    "asOf": "2026-12-21"
+   },
+   {
+    "name": "National Council",
+    "type": "lower",
+    "total": 200,
+    "source": "https://en.wikipedia.org/w/index.php?title=National_Council_%28Switzerland%29&oldid=1390996454",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Swiss People's Party",
+      "short": "SVP/UDC",
+      "seats": 62,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Swiss_People%27s_Party&oldid=1388968004",
+      "side": "gov",
+      "sideSource": "https://www.admin.ch/en/members-federal-council"
+     },
+     {
+      "name": "Social Democratic Party of Switzerland",
+      "short": "SP/PS",
+      "seats": 41,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Social_Democratic_Party_of_Switzerland&oldid=1390545119",
+      "side": "gov",
+      "sideSource": "https://www.admin.ch/en/members-federal-council"
+     },
+     {
+      "name": "The Centre",
+      "short": "The Centre",
+      "seats": 29,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=The_Centre_%28political_party%29&oldid=1389030768",
+      "side": "gov",
+      "sideSource": "https://www.admin.ch/en/members-federal-council"
+     },
+     {
+      "name": "The Liberals",
+      "short": "FDP/PLR",
+      "seats": 28,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=The_Liberals_%28Switzerland%29&oldid=1389149727",
+      "side": "gov",
+      "sideSource": "https://www.admin.ch/en/members-federal-council"
+     },
+     {
+      "name": "Green Party of Switzerland",
+      "short": "GPS/PES",
+      "seats": 23,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Green_Party_of_Switzerland&oldid=1391690828",
+      "side": "opp",
+      "sideSource": "https://www.admin.ch/en/members-federal-council"
+     },
+     {
+      "name": "Green Liberal Party of Switzerland",
+      "short": "GLP/PVL",
+      "seats": 10,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Green_Liberal_Party_of_Switzerland&oldid=1388999622",
+      "side": "opp",
+      "sideSource": "https://www.admin.ch/en/members-federal-council"
+     },
+     {
+      "name": "Geneva Citizens' Movement",
+      "short": "MCG",
+      "seats": 2,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Geneva_Citizens%27_Movement&oldid=1389007718",
+      "side": "opp",
+      "sideSource": "https://www.admin.ch/en/members-federal-council"
+     },
+     {
+      "name": "Evangelical People's Party of Switzerland",
+      "short": "EVP/PEV",
+      "seats": 2,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/wiki/Evangelical_People%27s_Party_of_Switzerland",
+      "side": "opp",
+      "sideSource": "https://www.admin.ch/en/members-federal-council"
+     },
+     {
+      "name": "Federal Democratic Union of Switzerland",
+      "short": "EDU/UDF",
+      "seats": 2,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Federal_Democratic_Union_of_Switzerland&oldid=1390206263",
+      "side": "opp",
+      "sideSource": "https://www.admin.ch/en/members-federal-council"
+     },
+     {
+      "name": "Ticino League",
+      "short": "Ticino League",
+      "seats": 1,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Ticino_League&oldid=1336734621",
+      "side": "opp",
+      "sideSource": "https://www.admin.ch/en/members-federal-council"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Ignazio Cassis",
+    "source": "https://www.admin.ch/en/members-federal-council",
+    "note": "Head of the Federal Department of Foreign Affairs (FDFA)"
+   },
+   {
+    "role": "Defence",
+    "name": "Martin Pfister",
+    "source": "https://www.admin.ch/en/members-federal-council",
+    "note": "Head of the Federal Department of Defence, Civil Protection and Sport (DDPS)"
+   },
+   {
+    "role": "Finance",
+    "name": "Karin Keller-Sutter",
+    "source": "https://www.admin.ch/en/members-federal-council",
+    "note": "Head of the Federal Department of Finance (FDF)"
+   },
+   {
+    "role": "Interior",
+    "name": "Elisabeth Baume-Schneider",
+    "source": "https://www.admin.ch/en/members-federal-council",
+    "note": "Head of the Federal Department of Home Affairs (FDHA)"
+   },
+   {
+    "role": "Labour",
+    "name": null,
+    "source": null,
+    "note": "No labour post on the official pages read; the Federal Department of Economic Affairs, Education and Research (EAER) is headed by Guy Parmelin (https://www.wbf.admin.ch/en), but labour is not named there"
+   },
+   {
+    "role": "Health",
+    "name": "Elisabeth Baume-Schneider",
+    "source": "https://www.bag.admin.ch/en",
+    "note": "Health is handled by the Federal Office of Public Health (FOPH), part of the FDHA she heads"
+   },
+   {
+    "role": "Environment",
+    "name": "Albert Rösti",
+    "source": "https://www.admin.ch/en/members-federal-council",
+    "note": "Head of the Federal Department of the Environment, Transport, Energy and Communications (DETEC)"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2023-10-22",
+    "what": "Federal election (National Council and Council of States)",
+    "source": "https://en.wikipedia.org/wiki/2023_Swiss_federal_election"
+   },
+   "next": {
+    "date": "2027-10-24",
+    "what": "National Council election",
+    "source": "https://en.wikipedia.org/wiki/2027_Swiss_federal_election"
+   }
+  },
+  "notes": "Official pages read: admin.ch members-federal-council page (Federal Council members, parties, departments; President Guy Parmelin 2026), edi.admin.ch, wbf.admin.ch, bag.admin.ch, seco.admin.ch, parlament.ch (parties list; group seat counts are an iframe/PDF and were not readable), Federal Chancellor Viktor Rossi is not a minister and is not listed. Chambers: the seats are kept from Wikipedia (the script). Council of States: Centre 15, FDP 11, SP 9, SVP 6, Greens 3, GLP 1, MCG 1. National Council: 200 seats per the script. Official group seat counts were not readable, so sourceType is wikipedia. EVP position filled from its Wikipedia infobox ('Centre' first of 'Centre to centre-left'). Next election 24 October 2027 is from the Wikipedia article; the official Federal Chancellery date was not found on the pages read. Labour: no named labour minister on the official pages read; left null. Health is the FDHA head (FOPH sits in FDHA per bag.admin.ch). Sides: the four Federal Council parties are gov; all other parties in the chambers are opp, per the rule (no cabinet post, no support agreement found).",
+  "sources": [
+   "https://en.wikipedia.org/w/index.php?title=Council_of_States_%28Switzerland%29&oldid=1390110147",
+   "https://en.wikipedia.org/w/index.php?title=National_Council_%28Switzerland%29&oldid=1390996454",
+   "https://en.wikipedia.org/w/index.php?title=Switzerland&action=raw",
+   "https://en.wikipedia.org/wiki/2023_Swiss_federal_election",
+   "https://en.wikipedia.org/wiki/2027_Swiss_federal_election",
+   "https://en.wikipedia.org/wiki/Evangelical_People%27s_Party_of_Switzerland",
+   "https://www.admin.ch/en/members-federal-council",
+   "https://www.admin.ch/gov/en/start/federal-council.html",
+   "https://www.bag.admin.ch/en",
+   "https://www.edi.admin.ch/en",
+   "https://www.parlament.ch/en",
+   "https://www.parlament.ch/en/organe/council-of-states/groups-in-chamber-cs",
+   "https://www.parlament.ch/en/organe/groups/parties-in-parliament",
+   "https://www.parlament.ch/en/organe/national-council/groups-chamber-nc",
+   "https://www.seco.admin.ch/seco/en/home.html",
+   "https://www.wbf.admin.ch/en"
+  ]
+ }
+]

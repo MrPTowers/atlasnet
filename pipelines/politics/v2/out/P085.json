@@ -1,0 +1,274 @@
+[
+ {
+  "country": "Guernsey",
+  "system": {
+   "value": "parliamentary representative democratic British Crown dependency",
+   "source": "https://en.wikipedia.org/wiki/Politics_of_Guernsey"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "Lieutenant Governor",
+    "name": "Richard Cripwell",
+    "source": "https://en.wikipedia.org/wiki/Lieutenant_Governor_of_Guernsey"
+   },
+   "headOfGovernment": {
+    "title": "President of the Policy and Resources Committee",
+    "name": "Lindsay de Sausmarez",
+    "source": "https://en.wikipedia.org/wiki/Politics_of_Guernsey"
+   }
+  },
+  "ruling": {
+   "value": "No ruling party: independent deputies govern through committees",
+   "source": "https://en.wikipedia.org/wiki/States_of_Guernsey"
+  },
+  "chambers": [
+   {
+    "name": "States of Guernsey",
+    "type": "unicameral",
+    "total": 40,
+    "source": "https://en.wikipedia.org/w/index.php?title=States_of_Guernsey&oldid=1388745925",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 35,
+      "position": null,
+      "positionSource": null,
+      "side": null,
+      "sideSource": null
+     },
+     {
+      "name": "Forward Guernsey",
+      "short": "Forward Guernsey",
+      "seats": 3,
+      "position": null,
+      "positionSource": null,
+      "side": null,
+      "sideSource": null
+     },
+     {
+      "name": "States of Alderney",
+      "short": "Alderney representatives",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": null,
+      "sideSource": null
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Lindsay de Sausmarez",
+    "source": "https://en.wikipedia.org/wiki/Policy_%26_Resources_Committee",
+    "note": "President of the Policy and Resources Committee; the committee covers external relations and international affairs (Wikipedia objectives). No separate foreign affairs post in the committee list on parliament.gg."
+   },
+   {
+    "role": "Defence",
+    "name": null,
+    "source": null,
+    "note": "No defence committee in the committee list (parliament.gg System of Government); not sourced."
+   },
+   {
+    "role": "Finance",
+    "name": "Lindsay de Sausmarez",
+    "source": "https://en.wikipedia.org/wiki/Policy_%26_Resources_Committee",
+    "note": "President of the Policy and Resources Committee; the committee covers fiscal policy and economic affairs (Wikipedia objectives). No separate finance committee exists in the list."
+   },
+   {
+    "role": "Interior",
+    "name": "Marc Leadbeater",
+    "source": "https://guernseypress.com/news/2025/07/05/states-elects-new-line-up-of-committee-presidents",
+    "note": "President of the Home Affairs Committee (elected 4 July 2025)"
+   },
+   {
+    "role": "Labour",
+    "name": "Tina Bury",
+    "source": "https://guernseypress.com/news/2025/07/05/states-elects-new-line-up-of-committee-presidents",
+    "note": "President of the Employment & Social Security Committee (elected 4 July 2025)"
+   },
+   {
+    "role": "Health",
+    "name": "George Oswald",
+    "source": "https://guernseypress.com/news/2025/07/05/states-elects-new-line-up-of-committee-presidents",
+    "note": "President of the Health & Social Care Committee (elected 4 July 2025)"
+   },
+   {
+    "role": "Environment",
+    "name": "Adrian Gabriel",
+    "source": "https://guernseypress.com/news/2025/07/05/states-elects-new-line-up-of-committee-presidents",
+    "note": "President of the Environment & Infrastructure Committee (elected 4 July 2025)"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-06-18",
+    "what": "General election",
+    "source": "https://election2025.gg/"
+   },
+   "next": {
+    "date": "2030",
+    "what": "General election",
+    "source": "https://en.wikipedia.org/wiki/2025_Guernsey_general_election"
+   }
+  },
+  "notes": "Official pages tried: gov.gg (every path returned HTTP 500 to curl and WebFetch; gov.gg/people also blocked), royalcourt.gg and lieutenantgovernor.gg (no connection). Loaded: parliament.gg (deputies list, System of Government), election2025.gg (2025 result, 38 deputies, 19,686 votes). Leaders: Lt Governor and P&R president from Wikipedia (fallback); the Bailiff (Richard McMahon, presiding officer) is not a government post and is not listed. Cabinet posts are Guernsey committee presidents, from the Guernsey Press (not official; gov.gg blocked); the mapping of committees to the seven posts is ours. Chamber: seats kept from the script (Wikipedia): Independent 35, Forward Guernsey 3, Alderney representatives 2; the 2025 result (election2025.gg) has 38 deputies plus 2 Alderney representatives. The by-election 2026 (byelection2026.gg) changed the roster: parliament.gg lists Ross Le Brun, who is not on the 2025 list, so the party counts may be out of date; no official party breakdown after the by-election was found. Sides: Guernsey has no parties in government or opposition; no source says a side for any group, so all sides are null. Forward Guernsey and States of Alderney positions are null: their Wikipedia infoboxes have no political position. Head of state: the Crown (King) is represented by the Lieutenant Governor, de facto head of state (Wikipedia). Side flags in the checker (Independent, Forward Guernsey, States of Alderney) are the null sides explained above.",
+  "sources": [
+   "https://www.parliament.gg/members-and-constitution/deputies-and-representatives",
+   "https://www.parliament.gg/about/system-of-government",
+   "https://www.parliament.gg/",
+   "https://election2025.gg/",
+   "https://guernseypress.com/news/2025/07/05/states-elects-new-line-up-of-committee-presidents",
+   "https://guernseypress.com/news/2025/07/01/lindsay-de-sausmarez-elected-as-president-of-policy-and-resources",
+   "https://en.wikipedia.org/wiki/Politics_of_Guernsey",
+   "https://en.wikipedia.org/wiki/States_of_Guernsey",
+   "https://en.wikipedia.org/wiki/2025_Guernsey_general_election",
+   "https://en.wikipedia.org/wiki/Lieutenant_Governor_of_Guernsey",
+   "https://en.wikipedia.org/wiki/Policy_%26_Resources_Committee"
+  ]
+ },
+ {
+  "country": "São Tomé and Príncipe",
+  "system": {
+   "value": "Unitary state, semi-presidential republic",
+   "source": "https://en.wikipedia.org/wiki/S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Carlos Vila Nova",
+    "source": "https://observador.pt/2026/07/28/tribunal-constitucional-confirma-reeleicao-de-carlos-vila-nova-como-presidente-de-sao-tome-e-principe-com-5588-dos-votos/"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Américo Ramos",
+    "source": "https://www.africanews.com/amp/2026/11/13/sao-tomes-president-reappoints-pm-following-legislative-elections/"
+   }
+  },
+  "ruling": {
+   "value": "Independent Democratic Action (ADI), XX Government",
+   "source": "https://www.africanews.com/amp/2026/11/13/sao-tomes-president-reappoints-pm-following-legislative-elections/"
+  },
+  "chambers": [
+   {
+    "name": "National Assembly",
+    "type": "unicameral",
+    "total": 55,
+    "source": "https://www.rtp.pt/noticias/mundo/sao-tome-constitucional-confirma-vitoria-do-mlstp-sem-maioria-absoluta_n1769925",
+    "sourceType": "other",
+    "parties": [
+     {
+      "name": "Independent Democratic Action",
+      "short": "ADI",
+      "seats": 23,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Independent_Democratic_Action&oldid=1388975795",
+      "side": "gov",
+      "sideSource": "https://www.africanews.com/amp/2026/11/13/sao-tomes-president-reappoints-pm-following-legislative-elections/"
+     },
+     {
+      "name": "Movement of Independent Citizens of São Tomé and Príncipe – Socialist Party",
+      "short": "MCI–PS",
+      "seats": 6,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Movement_of_Independent_Citizens_of_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe_%E2%80%93_Socialist_Party&oldid=1389027454",
+      "side": null,
+      "sideSource": null
+     },
+     {
+      "name": "Movement for the Liberation of São Tomé and Príncipe – Social Democratic Party",
+      "short": "MLSTP–PSD",
+      "seats": 24,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Movement_for_the_Liberation_of_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe_%E2%80%93_Social_Democratic_Party&oldid=1388972473",
+      "side": "opp",
+      "sideSource": "https://www.rtp.pt/noticias/mundo/sao-tome-constitucional-confirma-vitoria-do-mlstp-sem-maioria-absoluta_n1769925"
+     },
+     {
+      "name": "Basta",
+      "short": "Basta",
+      "seats": 2,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Basta_Movement&oldid=1389034592",
+      "side": null,
+      "sideSource": null
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Esterline Gonçalves Género",
+    "source": "https://forbesafricalusofona.com/?p=179321",
+    "note": "Ministry of Diplomacy, Cooperation and Diaspora (Ministério da Diplomacia, Cooperação e Diáspora); named 19 Nov 2026"
+   },
+   {
+    "role": "Defence",
+    "name": "Olinto Paquete",
+    "source": "https://forbesafricalusofona.com/?p=179321",
+    "note": "Minister of Defence and National Security (ministro da Defesa e Segurança Nacional); named 19 Nov 2026"
+   },
+   {
+    "role": "Finance",
+    "name": "Hélio Silva Vaz de Almeida",
+    "source": "https://forbesafricalusofona.com/?p=179321",
+    "note": "Ministry of Finance, Strategy and Public Administration (Finanças, Estratégia e Administração Pública); named 19 Nov 2026"
+   },
+   {
+    "role": "Interior",
+    "name": null,
+    "source": null,
+    "note": "No Interior ministry in the XX Government list found in the source; Wilfred Viegas Moniz is Justice, Parliamentary Affairs and Decentralisation"
+   },
+   {
+    "role": "Labour",
+    "name": "Jailça da Silva Managem Lima",
+    "source": "https://forbesafricalusofona.com/?p=179321",
+    "note": "Ministry of Labour, Equality and Social Affairs (Trabalho, Igualdade e Assuntos Sociais); named 19 Nov 2026"
+   },
+   {
+    "role": "Health",
+    "name": "Eliezer Pereira Ferreira Nunes",
+    "source": "https://forbesafricalusofona.com/?p=179321",
+    "note": "Ministry of Health (Saúde); named 19 Nov 2026"
+   },
+   {
+    "role": "Environment",
+    "name": "Adilson Real Nunes Monteiro",
+    "source": "https://forbesafricalusofona.com/?p=179321",
+    "note": "Ministry of Environment and Sustainable Tourism (Ambiente e Turismo Sustentável); named 19 Nov 2026"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2026-09-27",
+    "what": "Legislative election",
+    "source": "https://www.rtp.pt/noticias/mundo/sao-tome-constitucional-confirma-vitoria-do-mlstp-sem-maioria-absoluta_n1769925"
+   },
+   "next": {
+    "date": "2030",
+    "what": "Legislative election",
+    "source": "https://en.wikipedia.org/wiki/2026_S%C3%A3o_Tom%C3%A9an_parliamentary_election"
+   }
+  },
+  "notes": "Official pages: presidencia.st loads but shows no names; gov.st loads (Portal do Cidadão) but its government pages return 404; ministry sites and the National Assembly site do not connect; tribunalconstitucional.st loads (no results text). Certification: the Constitutional Court (TC) announced the final results of the 27 Sept 2026 legislative election (RTP/Lusa): MLSTP 24, ADI 23, MCI-PS/PUN coalition 6, Basta 2. The script's MLSTP 26 (pre-election) was replaced by 24, which fixes the 57-seat flag. The RTP article's date is not shown in the text, so asOf is today. Government: Américo Ramos reappointed PM (Africanews, 13 Nov 2026; decree 32/2026 per Forbes). The XX Government's cabinet was named on 19 Nov 2026 (Forbes Africa Lusófona). The cabinet names are from Forbes (not the official site, which had no list); ministry titles are copied from Forbes. Interior is null. Sides: ADI is gov (Africanews: the president turned to ADI to form the government). MLSTP is opp (RTP calls it the opposition). MCI-PS/PUN (6) and Basta (2) have no source for a side, so null; the script's wikiBloc hint (support, opp) was not confirmed. Positions kept from the script (Wikipedia infoboxes). Head of state re-elected 19 July 2026 (first round, TC confirmed 28 July per Observador). Side flags in the checker (MCI-PS/PUN, Basta) are the null sides explained above.",
+  "sources": [
+   "https://www.presidencia.st/",
+   "https://gov.st/",
+   "https://www.tribunalconstitucional.st/",
+   "https://observador.pt/2026/07/28/tribunal-constitucional-confirma-reeleicao-de-carlos-vila-nova-como-presidente-de-sao-tome-e-principe-com-5588-dos-votos/",
+   "https://www.africanews.com/amp/2026/11/13/sao-tomes-president-reappoints-pm-following-legislative-elections/",
+   "https://forbesafricalusofona.com/?p=179321",
+   "https://forbesafricalusofona.com/?p=178871",
+   "https://rtp.pt/noticias/mundo/sao-tome-constitucional-confirma-vitoria-do-mlstp-sem-maioria-absoluta_n1769925",
+   "https://en.wikipedia.org/wiki/S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe",
+   "https://en.wikipedia.org/wiki/2026_S%C3%A3o_Tom%C3%A9an_parliamentary_election"
+  ]
+ }
+]

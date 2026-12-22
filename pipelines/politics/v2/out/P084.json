@@ -1,0 +1,373 @@
+[
+ {
+  "country": "Guatemala",
+  "system": {
+   "value": "presidential representative democratic republic",
+   "source": "https://en.wikipedia.org/wiki/Politics_of_Guatemala"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Bernardo Arévalo",
+    "source": "https://bernardoarevalo.presidencia.gob.gt/"
+   },
+   "headOfGovernment": {
+    "title": "President (head of government)",
+    "name": "Bernardo Arévalo",
+    "source": "https://bernardoarevalo.presidencia.gob.gt/"
+   }
+  },
+  "ruling": {
+   "value": "Semilla and Winaq (Arévalo cabinet)",
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_Bernardo_Ar%C3%A9valo"
+  },
+  "chambers": [
+   {
+    "name": "Congress of the Republic of Guatemala",
+    "type": "unicameral",
+    "total": 160,
+    "source": "https://en.wikipedia.org/w/index.php?title=Congress_of_the_Republic_of_Guatemala&oldid=1388743980",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Movimiento Semilla",
+      "short": "SEMILLA",
+      "seats": 24,
+      "position": null,
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Movimiento_Semilla&oldid=1389027259",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Bernardo_Ar%C3%A9valo"
+     },
+     {
+      "name": "Winaq",
+      "short": "WINAQ - URNG",
+      "seats": 1,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Winaq&oldid=1389006395",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Bernardo_Ar%C3%A9valo"
+     },
+     {
+      "name": "Vamos",
+      "short": "VAMOS",
+      "seats": 40,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Vamos_%28Guatemala%29&oldid=1389026985",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Bernardo_Ar%C3%A9valo"
+     },
+     {
+      "name": "National Unity of Hope",
+      "short": "UNE",
+      "seats": 27,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Unity_of_Hope&oldid=1389803776",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Bernardo_Ar%C3%A9valo"
+     },
+     {
+      "name": "Cabal",
+      "short": "CABAL",
+      "seats": 18,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Cabal_%28political_party%29&oldid=1389034556",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Bernardo_Ar%C3%A9valo"
+     },
+     {
+      "name": "Valor",
+      "short": "VALOR",
+      "seats": 11,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Valor_%28political_party%29&oldid=1389026979",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Bernardo_Ar%C3%A9valo"
+     },
+     {
+      "name": "Vision with Values",
+      "short": "VIVA",
+      "seats": 9,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Vision_with_Values&oldid=1391161609",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Bernardo_Ar%C3%A9valo"
+     },
+     {
+      "name": "Todos",
+      "short": "TODOS",
+      "seats": 6,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Todos_%28Guatemala%29&oldid=1389021351",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Bernardo_Ar%C3%A9valo"
+     },
+     {
+      "name": "Nosotros",
+      "short": "PPN",
+      "seats": 5,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Nosotros_%28political_party%29&oldid=1389034563",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Bernardo_Ar%C3%A9valo"
+     },
+     {
+      "name": "Will, Opportunity and Solidarity",
+      "short": "VOS",
+      "seats": 4,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Will%2C_Opportunity_and_Solidarity&oldid=1389034835",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Bernardo_Ar%C3%A9valo"
+     },
+     {
+      "name": "Bienestar Nacional",
+      "short": "BIEN",
+      "seats": 4,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Bienestar_Nacional&oldid=1389026980",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Bernardo_Ar%C3%A9valo"
+     },
+     {
+      "name": "Commitment, Renewal and Order",
+      "short": "CREO",
+      "seats": 3,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Commitment%2C_Renewal_and_Order&oldid=1389021319",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Bernardo_Ar%C3%A9valo"
+     },
+     {
+      "name": "Victory",
+      "short": "VICTORIA",
+      "seats": 3,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Victory_%28political_party%29&oldid=1389021327",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Bernardo_Ar%C3%A9valo"
+     },
+     {
+      "name": "Unionist Party",
+      "short": "UNIONISTA",
+      "seats": 2,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Unionist_Party_%28Guatemala%29&oldid=1388985115",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Bernardo_Ar%C3%A9valo"
+     },
+     {
+      "name": "Elephant Community",
+      "short": "ELEFANTE",
+      "seats": 1,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Elephant_Community&oldid=1389035676",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Bernardo_Ar%C3%A9valo"
+     },
+     {
+      "name": "Cambio",
+      "short": "Cambio",
+      "seats": 1,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Cambio_%28political_party%29&oldid=1389034567",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Bernardo_Ar%C3%A9valo"
+     },
+     {
+      "name": "Blue Party",
+      "short": "AZUL",
+      "seats": 1,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Blue_Party_%28Guatemala%29&oldid=1389035230",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Bernardo_Ar%C3%A9valo"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Carlos Ramiro Martínez",
+    "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_of_Guatemala",
+    "note": "Ministry of Foreign Affairs (MINEX); Wikipedia fallback"
+   },
+   {
+    "role": "Defence",
+    "name": "Henry Saenz Ramos",
+    "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_of_Guatemala",
+    "note": "Ministry of National Defense (MINDEF); Wikipedia fallback"
+   },
+   {
+    "role": "Finance",
+    "name": "Jonathan Menkos",
+    "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_of_Guatemala",
+    "note": "Ministry of Public Finance (MINFIN); Wikipedia fallback"
+   },
+   {
+    "role": "Interior",
+    "name": "Francisco Jiménez Irungaray",
+    "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_of_Guatemala",
+    "note": "Ministry of the Interior (MINGOB); Wikipedia fallback"
+   },
+   {
+    "role": "Labour",
+    "name": "Miriam Roquel Chávez",
+    "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_of_Guatemala",
+    "note": "Ministry of Labor and Social Welfare (MINTRABAJO); Wikipedia fallback"
+   },
+   {
+    "role": "Health",
+    "name": "Óscar Cordón Cruz",
+    "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_of_Guatemala",
+    "note": "Ministry of Public Health and Social Assistance (MSPAS); Wikipedia fallback"
+   },
+   {
+    "role": "Environment",
+    "name": "Patricia Orantes",
+    "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_of_Guatemala",
+    "note": "Ministry of Environment and Natural Resources (MARN); Wikipedia fallback"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2023-08-20",
+    "what": "Presidential election (second round)",
+    "source": "https://en.wikipedia.org/wiki/2023_Guatemalan_general_election"
+   },
+   "next": {
+    "date": "2027-06-27",
+    "what": "General election (first round; preliminary TSE calendar)",
+    "source": "https://agn.gt/tse-anuncia-que-elecciones-generales-de-guatemala-seran-el-27-de-junio-del-2027/"
+   }
+  },
+  "notes": "Leaders: official presidency site (bernardoarevalo.presidencia.gob.gt, the former presidencia.gob.gt redirect) read via curl and WebFetch. Ministry sites (minex, minfin, mspas, marn, mintrab, mindef, gobernacion, guatemala.gob.gt) and congreso.gob.gt were blocked (Cloudflare/Incapsula) or gave no cabinet list; the presidency site has no cabinet page. Cabinet names are Wikipedia fallback from the Council of Ministers of Guatemala article (cached copy, 14 ministries; cabinet infobox says 14); not checked against ministry sites, so may be stale. Ruling and sides: the cabinet infobox lists Semilla and Winaq as the governing parties; every other party is set to opp per the rule, sourced to the same page. Position null for SEMILLA: its Wikipedia infobox read by the script has no position, so none is filled (not guessed). Chamber: the script's 160 seats kept; no official congreso.gob.gt composition could be read, so sourceType wikipedia. Congress infobox lists a 14 Jan 2026 leadership election, not a legislative election. Last election: 2023 general election (25 June 2023) with runoff on 20 Aug 2023, the later national election. Next: TSE preliminary calendar puts the first round on 27 June 2027 (agn.gt, government news agency); not final per the report. Ministers and titles not verified on official ministry sites; check when the blocks lift.",
+  "sources": [
+   "https://bernardoarevalo.presidencia.gob.gt/",
+   "https://www.presidencia.gob.gt/",
+   "https://en.wikipedia.org/wiki/Politics_of_Guatemala",
+   "https://en.wikipedia.org/wiki/Cabinet_of_Bernardo_Ar%C3%A9valo",
+   "https://en.wikipedia.org/wiki/Council_of_Ministers_of_Guatemala",
+   "https://en.wikipedia.org/wiki/Congress_of_the_Republic_of_Guatemala",
+   "https://en.wikipedia.org/wiki/2023_Guatemalan_general_election",
+   "https://agn.gt/tse-anuncia-que-elecciones-generales-de-guatemala-seran-el-27-de-junio-del-2027/",
+   "https://en.wikipedia.org/w/index.php?title=Congress_of_the_Republic_of_Guatemala&oldid=1388743980"
+  ]
+ },
+ {
+  "country": "Syria",
+  "system": {
+   "value": "unitary presidential republic",
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_Syria"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President of Syria",
+    "name": "Ahmed al-Sharaa",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Syria"
+   },
+   "headOfGovernment": {
+    "title": "President (head of government)",
+    "name": "Ahmed al-Sharaa",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Syria"
+   }
+  },
+  "ruling": {
+   "value": "Syrian transitional government (no party)",
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_Syria"
+  },
+  "chambers": [
+   {
+    "name": "People's Assembly of Syria",
+    "type": "unicameral",
+    "total": 210,
+    "source": "https://en.wikipedia.org/w/index.php?title=People%27s_Assembly_of_Syria&oldid=1390074344",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 206,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": null
+     },
+     {
+      "name": "Vacant",
+      "short": "Vacant",
+      "seats": 4,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": null
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Asaad al-Shaibani",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Syria",
+    "note": "Minister of Foreign Affairs and Expatriates"
+   },
+   {
+    "role": "Defence",
+    "name": "Murhaf Abu Qasra",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Syria",
+    "note": "Minister of Defence"
+   },
+   {
+    "role": "Finance",
+    "name": "Mohammed Yisr Barnieh",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Syria",
+    "note": "Minister of Finance"
+   },
+   {
+    "role": "Interior",
+    "name": "Anas Khattab",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Syria",
+    "note": "Minister of Interior"
+   },
+   {
+    "role": "Labour",
+    "name": "Hind Kabawat",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Syria",
+    "note": "Minister of Social Affairs and Labor"
+   },
+   {
+    "role": "Health",
+    "name": "Musaab Nazzal al-Ali",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Syria",
+    "note": "Minister of Health"
+   },
+   {
+    "role": "Environment",
+    "name": "Mohammed Anjrani",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Syria",
+    "note": "Minister of Local Administration and Environment"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-10-05",
+    "what": "Parliamentary election (indirect; the infobox gives 5 Oct 2025 to 24 May 2026)",
+    "source": "https://en.wikipedia.org/wiki/People%27s_Assembly_of_Syria"
+   },
+   "next": {
+    "date": "2030-03",
+    "what": "Parliamentary election (no date set; legal end of the transition, five years from the 2025 Constitutional Declaration of 13 March 2025, per the cabinet article)",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Syria"
+   }
+  },
+  "notes": "presidency.gov.sy did not respond (curl returned no HTTP answer), so leaders and cabinet come from the Wikipedia Cabinet of Syria article (cached copy; its refs are SANA and Syria TV reports). The article also records a 19 Oct 2026 decree separating Industry and Internal Trade from the Economy ministry; the seven posts asked for are unaffected. Chamber: the script's 210 seats (206 independent, 4 vacant) are kept; they have no parties, so sides are none. The Assembly infobox gives 'election1 = 12 July 2026' without explanation; not used. Last election: the infobox gives the 5 Oct 2025 to 24 May 2026 indirect process. Next: no date set; 2030-03 is the five-year transition end, a legal deadline only, not a scheduled date. Head of government: the cabinet article describes a presidential system, so the president is listed as head of government. The former PM Mohammed al-Bashir is now Energy minister, not PM. Ruling party: none, the transitional government is not party-based.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cabinet_of_Syria",
+   "https://en.wikipedia.org/wiki/People%27s_Assembly_of_Syria",
+   "https://en.wikipedia.org/w/index.php?title=People%27s_Assembly_of_Syria&oldid=1390074344"
+  ]
+ }
+]

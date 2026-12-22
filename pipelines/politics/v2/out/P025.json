@@ -1,0 +1,132 @@
+[
+ {
+  "country": "Belize",
+  "system": {"value": "Parliamentary constitutional monarchy (bicameral National Assembly)", "source": "https://en.wikipedia.org/wiki/Belize"},
+  "leaders": {
+   "headOfState": {"title": "King (represented by Governor-General Froyla Tzalam)", "name": "Charles III", "source": "https://en.wikipedia.org/wiki/Belize"},
+   "headOfGovernment": {"title": "Prime Minister", "name": "Johnny Briceño", "source": "https://en.wikipedia.org/wiki/Belize"}
+  },
+  "ruling": {"value": "People's United Party (PUP)", "source": "https://en.wikipedia.org/wiki/2025_Belizean_general_election"},
+  "chambers": [
+   {
+    "name": "House of Representatives", "type": "lower", "total": 31,
+    "source": "https://en.wikipedia.org/wiki/2025_Belizean_general_election", "sourceType": "wikipedia", "asOf": "2026-12-21",
+    "parties": [
+     {"name": "People's United Party", "short": "People's United Party", "seats": 26, "side": "gov", "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Belize", "position": "centre", "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_United_Party&oldid=1392065784"},
+     {"name": "United Democratic Party-Panton", "short": "UDP-Panton", "seats": 3, "side": "opp", "sideSource": "https://en.wikipedia.org/wiki/2025_Belizean_general_election", "position": "centre-right", "positionSource": "https://en.wikipedia.org/w/index.php?title=United_Democratic_Party_%28Belize%29&oldid=1388969229"},
+     {"name": "United Democratic Party-Shyne", "short": "UDP-Shyne", "seats": 2, "side": "opp", "sideSource": "https://en.wikipedia.org/wiki/2025_Belizean_general_election", "position": "centre-right", "positionSource": "https://en.wikipedia.org/w/index.php?title=United_Democratic_Party_%28Belize%29&oldid=1388969229"}
+    ]
+   },
+   {
+    "name": "Senate", "type": "upper", "total": 13,
+    "source": "https://en.wikipedia.org/wiki/Senate_(Belize)", "sourceType": "wikipedia", "asOf": "2026-12-21",
+    "parties": [
+     {"name": "People's United Party", "short": "People's United Party", "seats": 6, "side": "gov", "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Belize", "position": "centre", "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_United_Party&oldid=1392065784"},
+     {"name": "United Democratic Party", "short": "UDP", "seats": 3, "side": "opp", "sideSource": "https://en.wikipedia.org/wiki/Senate_(Belize)", "position": "centre-right", "positionSource": "https://en.wikipedia.org/w/index.php?title=United_Democratic_Party_%28Belize%29&oldid=1388969229"},
+     {"name": "Other (appointed, not party-aligned)", "short": "Other", "seats": 4, "side": "none", "sideSource": "https://en.wikipedia.org/wiki/Senate_(Belize)", "position": null, "positionSource": null}
+    ]
+   }
+  ],
+  "cabinet": [
+   {"role": "Foreign affairs", "name": "Francis Fonseca", "source": "https://en.wikipedia.org/wiki/Cabinet_of_Belize", "note": "Minister of Foreign Affairs, Foreign Trade, Education, Culture, Science & Technology; since 1 Jan 2024"},
+   {"role": "Defence", "name": "Florencio Marin Jr.", "source": "https://en.wikipedia.org/wiki/Cabinet_of_Belize", "note": "Minister of National Defence & Border Security"},
+   {"role": "Finance", "name": "Johnny Briceño", "source": "https://en.wikipedia.org/wiki/Cabinet_of_Belize", "note": "Prime Minister and Minister of Finance"},
+   {"role": "Interior", "name": "Oscar Mira", "source": "https://en.wikipedia.org/wiki/Cabinet_of_Belize", "note": "Minister of Home Affairs & Enterprise"},
+   {"role": "Labour", "name": "Kareem Musa", "source": "https://en.wikipedia.org/wiki/Cabinet_of_Belize", "note": "Minister of Immigration, Labour & Governance"},
+   {"role": "Health", "name": "Kevin Bernard", "source": "https://en.wikipedia.org/wiki/Cabinet_of_Belize", "note": "Minister of Health & Wellness"},
+   {"role": "Environment", "name": "Orlando Habet", "source": "https://en.wikipedia.org/wiki/Cabinet_of_Belize", "note": "Minister of Sustainable Development, Climate Change & Solid Waste Management"}
+  ],
+  "elections": {
+   "last": {"date": "2025-03-12", "what": "Legislative election", "source": "https://en.wikipedia.org/wiki/2025_Belizean_general_election"},
+   "next": {"date": "2030", "what": "Legislative election (5-year term; no date set)", "source": "https://en.wikipedia.org/wiki/2025_Belizean_general_election"}
+  },
+  "notes": "Official sites tried: belize.gov.bz returns HTTP 503 (site maintenance) via curl and WebFetch; nationalassembly.gov.bz/house-of-representatives/ and /senate/ return no connection (curl 000) and WebFetch certificate expired; elections.gov.bz loads but shows no result figures and no next general election date (only municipal elections 3 Mar 2027). Therefore every field rests on Wikipedia. House: the script read the 2020 result (PUP 26, UDP 5); the Wikipedia 2025 election article gives PUP 26, UDP-Panton 3, UDP-Shyne 2 (total 31), so the UDP row is split. Wikipedia's House article still shows 2020 figures, so it is stale. Senate: the Senate article infobox gives PUP 6, UDP 3, Other 4 (total 13), no date; the script had no party rows. Governor-General Froyla Tzalam represents the King (see Belize Wikipedia article). Cabinet page is dated September 2025 per its template, with November 2025 appointments listed. Party positions for UDP-Panton and UDP-Shyne are the UDP article's position (the split parties have no own infobox position).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Belize",
+   "https://en.wikipedia.org/wiki/Cabinet_of_Belize",
+   "https://en.wikipedia.org/wiki/2025_Belizean_general_election",
+   "https://en.wikipedia.org/wiki/Senate_(Belize)",
+   "https://en.wikipedia.org/wiki/House_of_Representatives_(Belize)",
+   "https://www.elections.gov.bz",
+   "https://www.belize.gov.bz"
+  ]
+ },
+ {
+  "country": "Morocco",
+  "system": {"value": "Unitary parliamentary constitutional monarchy (bicameral Parliament)", "source": "https://en.wikipedia.org/wiki/Government_of_Morocco"},
+  "leaders": {
+   "headOfState": {"title": "King", "name": "Mohammed VI", "source": "https://en.wikipedia.org/wiki/El_Mansouri_government"},
+   "headOfGovernment": {"title": "Head of Government (Prime Minister)", "name": "Fatima Ezzahra El Mansouri", "source": "https://en.wikipedia.org/wiki/El_Mansouri_government"}
+  },
+  "ruling": {"value": "Coalition of PAM, Istiqlal, USFP and PPS (207 of 395 seats)", "source": "https://en.wikipedia.org/wiki/El_Mansouri_government"},
+  "chambers": [
+   {
+    "name": "House of Representatives", "type": "lower", "total": 395,
+    "source": "https://en.wikipedia.org/wiki/2026_Moroccan_general_election", "sourceType": "wikipedia", "asOf": "2026-12-21",
+    "parties": [
+     {"name": "Authenticity and Modernity Party", "short": "PAM", "seats": 97, "side": "gov", "sideSource": "https://en.wikipedia.org/wiki/El_Mansouri_government", "position": "centre", "positionSource": "https://en.wikipedia.org/w/index.php?title=Authenticity_and_Modernity_Party&oldid=1392461500"},
+     {"name": "National Rally of Independents", "short": "RNI", "seats": 66, "side": "opp", "sideSource": "https://en.wikipedia.org/wiki/El_Mansouri_government", "position": "centre", "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Rally_of_Independents&oldid=1389102237"},
+     {"name": "Istiqlal Party", "short": "PI", "seats": 65, "side": "gov", "sideSource": "https://en.wikipedia.org/wiki/El_Mansouri_government", "position": "centre-right", "positionSource": "https://en.wikipedia.org/w/index.php?title=Istiqlal_Party&oldid=1391073670"},
+     {"name": "Justice and Development Party", "short": "PJD", "seats": 54, "side": "opp", "sideSource": "https://en.wikipedia.org/wiki/El_Mansouri_government", "position": "right", "positionSource": "https://en.wikipedia.org/w/index.php?title=Justice_and_Development_Party_%28Morocco%29&oldid=1388974533"},
+     {"name": "Popular Movement", "short": "MP", "seats": 29, "side": "opp", "sideSource": "https://en.wikipedia.org/wiki/El_Mansouri_government", "position": "centre-right", "positionSource": "https://en.wikipedia.org/w/index.php?title=Popular_Movement_%28Morocco%29&oldid=1389102048"},
+     {"name": "Socialist Union of Popular Forces", "short": "USFP", "seats": 26, "side": "gov", "sideSource": "https://en.wikipedia.org/wiki/El_Mansouri_government", "position": "centre-left", "positionSource": "https://en.wikipedia.org/w/index.php?title=Socialist_Union_of_Popular_Forces&oldid=1388968537"},
+     {"name": "Party of Progress and Socialism", "short": "PPS", "seats": 19, "side": "gov", "sideSource": "https://en.wikipedia.org/wiki/El_Mansouri_government", "position": null, "positionSource": null},
+     {"name": "Constitutional Union", "short": "UC", "seats": 17, "side": "opp", "sideSource": "https://en.wikipedia.org/wiki/2026_Moroccan_general_election", "position": "centre-right", "positionSource": "https://en.wikipedia.org/w/index.php?title=Constitutional_Union_%28Morocco%29&oldid=1388974985"},
+     {"name": "Left Alliance", "short": "AG", "seats": 8, "side": "opp", "sideSource": "https://en.wikipedia.org/wiki/El_Mansouri_government", "position": "left", "positionSource": "https://en.wikipedia.org/w/index.php?title=Left_Alliance_%28Morocco%29&oldid=1389041202"},
+     {"name": "Democratic and Social Movement", "short": "MDS", "seats": 8, "side": "opp", "sideSource": "https://en.wikipedia.org/wiki/2026_Moroccan_general_election", "position": "centre-right", "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_and_Social_Movement_%28Morocco%29&oldid=1388985618"},
+     {"name": "Front of Democratic Forces", "short": "FFD", "seats": 2, "side": "opp", "sideSource": "https://en.wikipedia.org/wiki/2026_Moroccan_general_election", "position": null, "positionSource": null},
+     {"name": "Party of Renewal and Equity", "short": "PE", "seats": 2, "side": "opp", "sideSource": "https://en.wikipedia.org/wiki/2026_Moroccan_general_election", "position": null, "positionSource": null},
+     {"name": "New Democrats Party", "short": "PND", "seats": 1, "side": "opp", "sideSource": "https://en.wikipedia.org/wiki/2026_Moroccan_general_election", "position": null, "positionSource": null},
+     {"name": "Unity and Democracy Party", "short": "PUD", "seats": 1, "side": "opp", "sideSource": "https://en.wikipedia.org/wiki/2026_Moroccan_general_election", "position": null, "positionSource": null}
+    ]
+   },
+   {
+    "name": "House of Councillors", "type": "upper", "total": 120,
+    "source": "https://en.wikipedia.org/wiki/House_of_Councillors_(Morocco)", "sourceType": "wikipedia", "asOf": "2026-12-21",
+    "parties": [
+     {"name": "Authenticity and Modernity Party", "short": "PAM", "seats": 19, "side": "gov", "sideSource": "https://en.wikipedia.org/wiki/El_Mansouri_government", "position": "centre", "positionSource": "https://en.wikipedia.org/w/index.php?title=Authenticity_and_Modernity_Party&oldid=1392461500"},
+     {"name": "Istiqlal Party", "short": "PI", "seats": 17, "side": "gov", "sideSource": "https://en.wikipedia.org/wiki/El_Mansouri_government", "position": "centre-right", "positionSource": "https://en.wikipedia.org/w/index.php?title=Istiqlal_Party&oldid=1391073670"},
+     {"name": "Socialist Union of Popular Forces", "short": "USFP", "seats": 6, "side": "gov", "sideSource": "https://en.wikipedia.org/wiki/El_Mansouri_government", "position": "centre-left", "positionSource": "https://en.wikipedia.org/w/index.php?title=Socialist_Union_of_Popular_Forces&oldid=1388968537"},
+     {"name": "General Union of Moroccan Workers", "short": "UGTM", "seats": 7, "side": "opp", "sideSource": "https://en.wikipedia.org/wiki/House_of_Councillors_(Morocco)", "position": null, "positionSource": null},
+     {"name": "Constitutional Union", "short": "UC", "seats": 2, "side": "opp", "sideSource": "https://en.wikipedia.org/wiki/El_Mansouri_government", "position": "centre-right", "positionSource": "https://en.wikipedia.org/w/index.php?title=Constitutional_Union_%28Morocco%29&oldid=1388974985"},
+     {"name": "Democratic and Social Movement", "short": "MDS", "seats": 1, "side": "opp", "sideSource": "https://en.wikipedia.org/wiki/El_Mansouri_government", "position": "centre-right", "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_and_Social_Movement_%28Morocco%29&oldid=1388985618"},
+     {"name": "Democratic Federation of Labour", "short": "FDT", "seats": 1, "side": "opp", "sideSource": "https://en.wikipedia.org/wiki/House_of_Councillors_(Morocco)", "position": null, "positionSource": null},
+     {"name": "National Rally of Independents", "short": "RNI", "seats": 27, "side": "opp", "sideSource": "https://en.wikipedia.org/wiki/El_Mansouri_government", "position": "centre", "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Rally_of_Independents&oldid=1389102237"},
+     {"name": "Popular Movement", "short": "MP", "seats": 11, "side": "opp", "sideSource": "https://en.wikipedia.org/wiki/El_Mansouri_government", "position": "centre-right", "positionSource": "https://en.wikipedia.org/w/index.php?title=Popular_Movement_%28Morocco%29&oldid=1389102048"},
+     {"name": "CGEM", "short": "CGEM", "seats": 8, "side": "opp", "sideSource": "https://en.wikipedia.org/wiki/House_of_Councillors_(Morocco)", "position": null, "positionSource": null},
+     {"name": "Moroccan Workers' Union", "short": "UMT", "seats": 7, "side": "opp", "sideSource": "https://en.wikipedia.org/wiki/House_of_Councillors_(Morocco)", "position": null, "positionSource": null},
+     {"name": "Justice and Development Party", "short": "PJD", "seats": 3, "side": "opp", "sideSource": "https://en.wikipedia.org/wiki/El_Mansouri_government", "position": "right", "positionSource": "https://en.wikipedia.org/w/index.php?title=Justice_and_Development_Party_%28Morocco%29&oldid=1388974533"},
+     {"name": "Democratic Confederation of Labour", "short": "CDT", "seats": 3, "side": "opp", "sideSource": "https://en.wikipedia.org/wiki/House_of_Councillors_(Morocco)", "position": null, "positionSource": null},
+     {"name": "National Labour Union of Morocco", "short": "UNTM", "seats": 2, "side": "opp", "sideSource": "https://en.wikipedia.org/wiki/House_of_Councillors_(Morocco)", "position": null, "positionSource": null},
+     {"name": "Reform and Development Party", "short": "PRD", "seats": 1, "side": "opp", "sideSource": "https://en.wikipedia.org/wiki/House_of_Councillors_(Morocco)", "position": null, "positionSource": null},
+     {"name": "Hope Party", "short": "Al Amal", "seats": 1, "side": "opp", "sideSource": "https://en.wikipedia.org/wiki/House_of_Councillors_(Morocco)", "position": null, "positionSource": null},
+     {"name": "Independent", "short": "Independent", "seats": 1, "side": "none", "sideSource": "https://en.wikipedia.org/wiki/House_of_Councillors_(Morocco)", "position": null, "positionSource": null},
+     {"name": "Vacant", "short": "Vacant", "seats": 3, "side": "none", "sideSource": "https://en.wikipedia.org/wiki/House_of_Councillors_(Morocco)", "position": null, "positionSource": null}
+    ]
+   }
+  ],
+  "cabinet": [
+   {"role": "Foreign affairs", "name": "Nasser Bourita", "source": "https://en.wikipedia.org/wiki/El_Mansouri_government", "note": "Minister of Foreign Affairs, African Cooperation and Moroccan Expatriates"},
+   {"role": "Defence", "name": "Abdellatif Loudiyi", "source": "https://en.wikipedia.org/wiki/El_Mansouri_government", "note": "Minister Delegate to the Head of Government in charge of the National Defense Administration"},
+   {"role": "Finance", "name": "Fouzi Lekjaa", "source": "https://en.wikipedia.org/wiki/El_Mansouri_government", "note": "Minister of Economy and Finance and Public Performance"},
+   {"role": "Interior", "name": "Abdelouafi Laftit", "source": "https://en.wikipedia.org/wiki/El_Mansouri_government", "note": "Minister of Interior"},
+   {"role": "Labour", "name": "Abderrahim Chahid", "source": "https://en.wikipedia.org/wiki/El_Mansouri_government", "note": "Minister of Employment and Social Dialogue"},
+   {"role": "Health", "name": "Youns Bjijoy", "source": "https://en.wikipedia.org/wiki/El_Mansouri_government", "note": "Minister of Health & Social Protection"},
+   {"role": "Environment", "name": "Charafat Afailal", "source": "https://en.wikipedia.org/wiki/El_Mansouri_government", "note": "Minister of Energy, Mines and Sustainable Development (no separate environment ministry; closest portfolio)"}
+  ],
+  "elections": {
+   "last": {"date": "2026-09-23", "what": "Legislative election", "source": "https://en.wikipedia.org/wiki/2026_Moroccan_general_election"},
+   "next": {"date": "2031", "what": "Legislative election (5-year term; no date set)", "source": "https://en.wikipedia.org/wiki/2026_Moroccan_general_election"}
+  },
+  "notes": "Government changed: the El Mansouri government was appointed 16 Oct 2026 after the 23 Sep 2026 election (the script's House figures were the 2021 composition). Official sites tried: maroc.ma loads (no cabinet list read); sgg.gov.ma loads but shows no ministers (WebFetch and curl); chambredesrepresentants.ma returns HTTP 403 (curl) and 403 (WebFetch). Therefore names and results rest on Wikipedia (El Mansouri government; 2026 Moroccan general election), which cite Morocco World News and Al Jazeera. The 2026 election article does not state the results are certified; it gives 395 seats summing to the total, and the government was formed on them, so they are used as the latest composition; check against the Chamber's final figures when readable. Lower-house sides: gov = PAM, PI, USFP, PPS (the four parties in the El Mansouri cabinet); every other party opp (no support agreement found). Upper house: the script's composition (no 2026 change; councillors renewed 2021) is kept; side for UGTM, FDT, CGEM, UMT, CDT, UNTM, UC, MDS is opp by default (not in the government's lists, no support agreement read). Positions: PPS, FFD, PE, PND, PUD, and UGTM/FDT/CGEM/UMT/CDT/UNTM have no political-position field in their Wikipedia infobox, so position is null. The Environment role maps to the Energy, Mines and Sustainable Development ministry. Madiha Khayr (Minister Delegate, National Education) was dismissed 18 Oct 2026 and is not listed.",
+   "sources": [
+   "https://en.wikipedia.org/wiki/El_Mansouri_government",
+   "https://en.wikipedia.org/wiki/2026_Moroccan_general_election",
+   "https://en.wikipedia.org/wiki/Government_of_Morocco",
+   "https://en.wikipedia.org/wiki/House_of_Councillors_(Morocco)",
+   "https://www.maroc.ma",
+   "https://www.sgg.gov.ma",
+   "https://www.chambredesrepresentants.ma"
+  ]
+ }
+]

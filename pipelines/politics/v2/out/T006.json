@@ -1,0 +1,628 @@
+[
+ {
+  "country": "Belarus",
+  "system": {
+   "value": "Presidential republic with a bicameral parliament",
+   "source": "https://en.wikipedia.org/wiki/Politics_of_Belarus"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Alexander Lukashenko",
+    "source": "https://en.wikipedia.org/w/index.php?action=raw&title=Alexander_Lukashenko"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Alexander Turchin",
+    "source": "https://en.wikipedia.org/w/index.php?action=raw&title=Alexander_Turchin"
+   }
+  },
+  "ruling": {
+   "value": "Belaya Rus (pro-presidential) and allies",
+   "source": "https://en.wikipedia.org/wiki/2024_Belarusian_parliamentary_election"
+  },
+  "chambers": [
+   {
+    "name": "Council of the Republic",
+    "type": "upper",
+    "total": 64,
+    "source": "https://en.wikipedia.org/w/index.php?title=Council_of_the_Republic_%28Belarus%29&oldid=1388747019",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Belaya Rus",
+      "short": "Belaya Rus",
+      "seats": 16,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Belaya_Rus&oldid=1392429824",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=2024_Belarusian_parliamentary_election"
+     },
+     {
+      "name": "Communist Party of Belarus",
+      "short": "Communist Party",
+      "seats": 1,
+      "position": "far-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Communist_Party_of_Belarus&oldid=1388969106",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/Communist_Party_of_Belarus"
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 47,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=2024_Belarusian_parliamentary_election"
+     }
+    ],
+    "asOf": "2026-12-21"
+   },
+   {
+    "name": "House of Representatives",
+    "type": "lower",
+    "total": 110,
+    "source": "https://en.wikipedia.org/w/index.php?title=House_of_Representatives_%28Belarus%29&oldid=1392664277",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Belaya Rus",
+      "short": "Belaya Rus",
+      "seats": 51,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Belaya_Rus&oldid=1392429824",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=2024_Belarusian_parliamentary_election"
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 40,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=2024_Belarusian_parliamentary_election"
+     },
+     {
+      "name": "Republican Party of Labour and Justice",
+      "short": "RPTS",
+      "seats": 8,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Republican_Party_of_Labour_and_Justice&oldid=1388981861",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=2024_Belarusian_parliamentary_election"
+     },
+     {
+      "name": "Communist Party of Belarus",
+      "short": "Communist Party",
+      "seats": 7,
+      "position": "far-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Communist_Party_of_Belarus&oldid=1388969106",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=2024_Belarusian_parliamentary_election"
+     },
+     {
+      "name": "Liberal Democratic Party of Belarus",
+      "short": "LDPB",
+      "seats": 4,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Liberal_Democratic_Party_of_Belarus&oldid=1388981849",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=2024_Belarusian_parliamentary_election"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Maxim Ryzhenkov",
+    "source": "https://mfa.gov.by/en/"
+   },
+   {
+    "role": "Defence",
+    "name": null,
+    "source": null,
+    "note": "not read: government.by and mod.mil.by unreachable"
+   },
+   {
+    "role": "Finance",
+    "name": "Yuri Seliverstov",
+    "source": "https://en.wikipedia.org/wiki/Ministry_of_Finance_(Belarus)",
+    "note": "Wikipedia fallback, undated; minfin.gov.by unreachable"
+   },
+   {
+    "role": "Interior",
+    "name": null,
+    "source": null,
+    "note": "not read: mvd.gov.by unreachable"
+   },
+   {
+    "role": "Labour",
+    "name": null,
+    "source": null,
+    "note": "not read: mintrud.gov.by unreachable"
+   },
+   {
+    "role": "Health",
+    "name": null,
+    "source": null,
+    "note": "not read: mzdrav.gov.by unreachable"
+   },
+   {
+    "role": "Environment",
+    "name": null,
+    "source": null,
+    "note": "not read: minpriroda.gov.by unreachable"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-01-26",
+    "what": "Presidential election",
+    "source": "https://en.wikipedia.org/wiki/2025_Belarusian_presidential_election"
+   },
+   "next": {
+    "date": "2028-02",
+    "what": "Parliamentary election (House of Representatives; 4-year term from the 25 Feb 2024 election; date not yet announced)",
+    "source": "https://www.belarus.by/en/government/belarus-elections/elections-of-deputies-of-the-house-of-representatives"
+   }
+  },
+  "notes": "Official sites tried: government.by (403 to curl and WebFetch), president.gov.by (WebFetch reset; curl redirects to president.gov.by root with no content), house.gov.by, council.gov.by, pravo.by (unreachable or 403), mfa.gov.by (read: Ryzhenkov). Wikipedia used for leaders and parties. Wikipedia Council_of_the_Republic and House infobox give composition. Next parliamentary election: the official government page (belarus.by) gives a 4-year term for the House, and the last House vote was 25 Feb 2024 (EUAA country report), so the next is due by Feb 2028 (month only, no date set). A UK bank trade page's 'February 2029' was not confirmed by any official source and is not used. The Wikipedia infobox's 5-year term conflicts with the official term and was not followed. Cabinet: only Foreign affairs confirmed from an official page; Finance from Wikipedia (undated); the other five posts null because the Wikipedia cabinet list is from 2020 and the ministry sites did not load. Sides: Belaya Rus gov; Communist Party, RPTS and LDPB support (Wikipedia headings place them differently by chamber; kept one side per party); Independents set to none (no formal alignment; Wikipedia headings had them as gov). Side check (3rd pass): the Communist Party of Belarus article states the party 'supports the government of president Alexander Lukashenko', and the 2024 Belarusian parliamentary election article calls all four registered parties 'pro-government'. The Council of the Republic article's raw infobox heading 'Government (64)' lists the CPB (1) inside its government group, which conflicts with those sentences. Kept 'support' because the party's own article states the support in words and no source states formal cabinet or coalition membership; flagged for owner decision. The House row stays as it was. Checker flags left open (outside this job's side issues, not changed): 5 cabinet posts empty.",
+  "sources": [
+   "https://mfa.gov.by/en/",
+   "https://en.wikipedia.org/wiki/Politics_of_Belarus",
+   "https://en.wikipedia.org/wiki/Alexander_Turchin",
+   "https://en.wikipedia.org/wiki/2025_Belarusian_presidential_election",
+   "https://en.wikipedia.org/wiki/2024_Belarusian_parliamentary_election",
+   "https://en.wikipedia.org/wiki/Ministry_of_Finance_(Belarus)",
+   "https://www.belarus.by/en/government/belarus-elections/elections-of-deputies-of-the-house-of-representatives",
+   "https://www.euaa.europa.eu/belarus-political-opposition-and-dissent/112-legislative-branch-and-local-governance"
+  ]
+ },
+ {
+  "country": "Cyprus",
+  "system": {
+   "value": "Presidential republic",
+   "source": "https://en.wikipedia.org/wiki/Government_of_Cyprus"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Nikos Christodoulides",
+    "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_(Cyprus)"
+   },
+   "headOfGovernment": {
+    "title": "President (head of government)",
+    "name": "Nikos Christodoulides",
+    "source": "https://en.wikipedia.org/wiki/Government_of_Cyprus"
+   }
+  },
+  "ruling": {
+   "value": "Independent president's government, backed by DIKO, EDEK, DHPA and Solidarity Movement",
+   "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_(Cyprus)"
+  },
+  "chambers": [
+   {
+    "name": "House of Representatives",
+    "type": "unicameral",
+    "total": 56,
+    "source": "https://en.wikipedia.org/wiki/House_of_Representatives_(Cyprus)",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Democratic Party",
+      "short": "DIKO",
+      "seats": 8,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Party_%28Cyprus%29&oldid=1391930055",
+      "sideSource": "https://en.wikipedia.org/wiki/Christodoulides_government",
+      "side": "gov"
+     },
+     {
+      "name": "Democratic Rally",
+      "short": "DISY",
+      "seats": 17,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Rally&oldid=1391930307",
+      "sideSource": "https://en.wikipedia.org/wiki/Council_of_Ministers_(Cyprus)",
+      "side": "opp"
+     },
+     {
+      "name": "Progressive Party of Working People",
+      "short": "AKEL",
+      "seats": 15,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Progressive_Party_of_Working_People&oldid=1391932504",
+      "sideSource": "https://en.wikipedia.org/wiki/Council_of_Ministers_(Cyprus)",
+      "side": "opp"
+     },
+     {
+      "name": "ELAM",
+      "short": "ELAM",
+      "seats": 8,
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=ELAM_%28Cyprus%29&oldid=1389011329",
+      "sideSource": "https://en.wikipedia.org/wiki/Council_of_Ministers_(Cyprus)",
+      "side": "opp"
+     },
+     {
+      "name": "ALMA – Citizens for Cyprus",
+      "short": "ALMA",
+      "seats": 4,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=ALMA_%E2%80%93_Citizens_for_Cyprus&oldid=1389041095",
+      "sideSource": "https://en.wikipedia.org/wiki/Council_of_Ministers_(Cyprus)",
+      "side": "opp"
+     },
+     {
+      "name": "Direct Democracy Cyprus",
+      "short": "ADK",
+      "seats": 4,
+      "position": null,
+      "positionSource": null,
+      "sideSource": "https://en.wikipedia.org/wiki/Council_of_Ministers_(Cyprus)",
+      "side": "opp"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Konstantinos Kompos",
+    "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_(Cyprus)"
+   },
+   {
+    "role": "Defence",
+    "name": "Vasilis Palmas",
+    "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_(Cyprus)",
+    "note": "Minister of Defence"
+   },
+   {
+    "role": "Finance",
+    "name": "Makis Keravnos",
+    "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_(Cyprus)"
+   },
+   {
+    "role": "Interior",
+    "name": "Konstantinos Ioannou",
+    "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_(Cyprus)"
+   },
+   {
+    "role": "Labour",
+    "name": "Giannis Panayiotou",
+    "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_(Cyprus)"
+   },
+   {
+    "role": "Health",
+    "name": "Michalis Damianos",
+    "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_(Cyprus)"
+   },
+   {
+    "role": "Environment",
+    "name": "Maria Panayiotou",
+    "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_(Cyprus)",
+    "note": "Minister of Agriculture, Natural Resources and Environment (environment is inside this ministry)"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2026-05-24",
+    "what": "Legislative election (House of Representatives)",
+    "source": "https://en.wikipedia.org/wiki/2026_Cypriot_legislative_election"
+   },
+   "next": {
+    "date": "2031-05",
+    "what": "Legislative election, legal deadline (five-year term from 24 May 2026; no date set)",
+    "source": "https://en.wikipedia.org/wiki/House_of_Representatives_(Cyprus)"
+   }
+  },
+  "notes": "Official sites tried: presidency.gov.cy and gov.cy (redirect) returned 403 to WebFetch and curl (Azure WAF); parliament.cy returned 403 to curl and WebFetch (Cloudflare check); elections.moi.gov.cy empty. Chamber and seats are from the Wikipedia 2026 election article and House article (24 May 2026 election, 56 seats; the script's ADK read 3 seats from an older infobox, the 2026 article gives 4, so the groups total 56). Certification (second pass): the 24 May 2026 House result is reported as final by the Ministry of Interior (Philenews, citing final results released by the Ministry of Interior: https://en.philenews.com/politics/cyprus-election-2026-voter-turnout-abstention-historical/). The Wikipedia seat figures (DISY 17, AKEL 15, ELAM 8, DIKO 8, ALMA 4, Direct Democracy Cyprus 4) match the first-pass record and are kept. Sides: presidential system, no cabinet-party list read; DIKO set to support per the Council of Ministers infobox (\"Support From\"), others opposition; no written support deal read, so this rests on the infobox. ADK (Direct Democracy Cyprus): its English Wikipedia infobox has no political position, so position is null. Cabinet is from the Wikipedia Council of Ministers table (Christodoulides government); official gov.cy composition not read, so verify against gov.cy. Cabinet lists 'Government spokesman' Konstantinos Letimpiotis, not a required post. Side fix (3rd pass): the Christodoulides government article (read raw) says the government 'is in a minority coalition with the Democratic Party' and, for 2026, 'a minority government supported solely by DIKO'; DIKO also holds several ministries there. The House article's raw heading 'Government (8)' lists DIKO. Set to gov on that wording. Presidency and parliament sites returned 403 to curl and WebFetch. Checker flag left open (not a side issue, not changed): Direct Democracy Cyprus position null.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Council_of_Ministers_(Cyprus)",
+   "https://en.wikipedia.org/wiki/Government_of_Cyprus",
+   "https://en.wikipedia.org/wiki/2026_Cypriot_legislative_election",
+   "https://en.wikipedia.org/wiki/House_of_Representatives_(Cyprus)",
+   "https://www.presidency.gov.cy/",
+   "https://www.parliament.cy/en/",
+   "https://en.philenews.com/politics/cyprus-election-2026-voter-turnout-abstention-historical/"
+  ]
+ },
+ {
+  "country": "Guam",
+  "system": {
+   "value": "Devolved presidential dependency within a federal republic",
+   "source": "https://en.wikipedia.org/w/index.php?title=Guam&action=raw"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Donald Trump",
+    "source": "https://www.whitehouse.gov/"
+   },
+   "headOfGovernment": {
+    "title": "Governor",
+    "name": "Lou Leon Guerrero",
+    "source": "https://governor.guam.gov/"
+   }
+  },
+  "ruling": {
+   "value": "Democratic Party of Guam (Governor); Republican Party of Guam holds the legislative majority",
+   "source": "https://en.wikipedia.org/w/index.php?title=Government_of_Guam&action=raw"
+  },
+  "chambers": [
+   {
+    "name": "Legislature of Guam",
+    "type": "unicameral",
+    "total": 15,
+    "source": "https://en.wikipedia.org/w/index.php?title=Legislature_of_Guam&oldid=1388747620",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Republican Party of Guam",
+      "short": "Republican",
+      "seats": 9,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Republican_Party_of_Guam&oldid=1390094743",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Government_of_Guam&action=raw"
+     },
+     {
+      "name": "Democratic Party of Guam",
+      "short": "Democratic",
+      "seats": 6,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Party_of_Guam&oldid=1391468801",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Government_of_Guam&action=raw"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": null,
+    "source": null,
+    "note": "No territorial foreign-affairs post on the Government of Guam directory (https://www.guam.gov/gov-guam-directory/)"
+   },
+   {
+    "role": "Defence",
+    "name": "Esther J.C. Aguigui",
+    "source": "https://dma.guam.gov/",
+    "note": "The Adjutant General, Guam National Guard (Department of Military Affairs)"
+   },
+   {
+    "role": "Finance",
+    "name": null,
+    "source": null,
+    "note": "No finance post named on the sources read; Department of Administration director Edward Birn (https://doa.guam.gov/) is not mapped because DOA is not a finance ministry on its page"
+   },
+   {
+    "role": "Interior",
+    "name": null,
+    "source": null,
+    "note": "No interior post in the Government of Guam directory read"
+   },
+   {
+    "role": "Labour",
+    "name": null,
+    "source": null,
+    "note": "Department of Labor (https://dol.guam.gov/) exists; the director name is not on the pages read"
+   },
+   {
+    "role": "Health",
+    "name": null,
+    "source": null,
+    "note": "Department of Public Health & Social Services exists; dphss.guam.gov returns 403 to curl and WebFetch; name not read"
+   },
+   {
+    "role": "Environment",
+    "name": null,
+    "source": null,
+    "note": "Guam EPA (https://epa.guam.gov/) administrator named only as a role on the site; name not read"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2026-11-03",
+    "what": "Gubernatorial election (unofficial results, not yet certified)",
+    "source": "https://en.wikipedia.org/w/index.php?title=2026_Guamanian_gubernatorial_election&action=raw"
+   },
+   "next": {
+    "date": "2028-11",
+    "what": "Legislative election (Legislature of Guam; Guam law sets the first Tuesday of November)",
+    "source": "https://en.wikipedia.org/w/index.php?title=Legislature_of_Guam&action=raw"
+   }
+  },
+  "notes": "Official pages read: governor.guam.gov (home, about, Lou Leon Guerrero as Governor), guamlegislature.gov (Governor's final address scheduled Dec 15, 2026; senators page has no party labels), guam.gov/gov-guam-directory/ (agency list only, no names), doa.guam.gov, dma.guam.gov (Adjutant General), epa.guam.gov, dol.guam.gov; ga.gov was read by mistake and is the US state of Georgia, not used. Governor Guerrero's term ends January 2027; the Nov 3, 2026 gubernatorial result (Vicente Ada, Republican) is unofficial in the cited Wikipedia article, so the governor shown is the one in office. Legislature: the Nov 3, 2026 legislative election is not certified in any source read, so the 2024 composition (9 Republican, 6 Democratic) is kept per RESEARCH.md. Sides follow the executive: the Democratic Party holds the governorship (gov) and the Republican Party, which holds the legislative majority, is opp (a judgement by the rule, not the Wikipedia 'Majority' heading). Cabinet: Guam has no ministers with the seven posts; Labour, Health, Environment names and Finance were not read on official pages; nulls are deliberate. Legislature composition is Wikipedia (no official party counts found). Elections: 'last' is the unofficial 2026 gubernatorial vote; the 2026 legislative result is also unofficial. Cabinet gaps tried: dol.guam.gov/about (WebFetch and curl: no director named), dphss.guam.gov (HTTP 403 to curl and WebFetch), epa.guam.gov/about (WebFetch: no administrator named), guam.gov directory (agency names only). Foreign affairs and Interior have no matching post on the Government of Guam directory. So 6 of 7 cabinet posts are null: Labour, Health and Environment have agencies but no named head on any page read; Finance has no named finance post. These are left null, not guessed. Side check (3rd pass): the script read the Republican Party of Guam as gov under the legislature article's 'Majority' heading (raw wikitext: Republican 9, Democratic 6). The Government of Guam article (raw) describes the 37th Legislature as a '9-6 Democratic majority', so the two Wikipedia articles contradict each other on which party holds the legislative majority. Governor Lou Leon Guerrero is a Democrat (Lou Leon Guerrero article, raw), and the side follows the executive: Democrats gov, Republicans opp. No source read states the legislative sides in so many words. Flagged for owner decision on whether legislative majority should count as government. Checker flags left open (not side issues, not changed): 6 cabinet posts empty.",
+  "sources": [
+   "https://dma.guam.gov/",
+   "https://doa.guam.gov/",
+   "https://dol.guam.gov/",
+   "https://en.wikipedia.org/w/index.php?title=2026_Guamanian_gubernatorial_election&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=2026_Guamanian_legislative_election&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Government_of_Guam&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Guam&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Legislature_of_Guam&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Legislature_of_Guam&oldid=1388747620",
+   "https://en.wikipedia.org/w/index.php?title=Lou_Leon_Guerrero&action=raw",
+   "https://epa.guam.gov/",
+   "https://governor.guam.gov/",
+   "https://governor.guam.gov/about/",
+   "https://guamlegislature.gov/",
+   "https://guamlegislature.gov/senators-2/",
+   "https://www.guam.gov/gov-guam-directory/",
+   "https://www.whitehouse.gov/"
+  ]
+ },
+ {
+  "country": "Mauritius",
+  "system": {
+   "value": "Parliamentary republic (Westminster system)",
+   "source": "https://en.wikipedia.org/w/index.php?title=Government_of_Mauritius&action=raw"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Dharam Gokhool",
+    "source": "https://en.wikipedia.org/w/index.php?title=President_of_Mauritius&action=raw"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Navinchandra Ramgoolam",
+    "source": "https://pmo.govmu.org/Pages/My_Cabinet.aspx"
+   }
+  },
+  "ruling": {
+   "value": "Alliance du Changement (Labour Party, MMM, New Democrats, Rezistans ek Alternativ)",
+   "source": "https://en.wikipedia.org/w/index.php?title=Alliance_du_Changement&action=raw"
+  },
+  "chambers": [
+   {
+    "name": "National Assembly",
+    "type": "unicameral",
+    "total": 66,
+    "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Mauritius%29&oldid=1388747388",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Alliance du Changement",
+      "short": "AdC",
+      "seats": 55,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Alliance_du_Changement&action=raw"
+     },
+     {
+      "name": "Rodrigues People's Organisation",
+      "short": "OPR",
+      "seats": 2,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Rodrigues_People%27s_Organisation&oldid=1388979802",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?action=raw&title=National_Assembly_%28Mauritius%29"
+     },
+     {
+      "name": "Alliance Liberation",
+      "short": "AL",
+      "seats": 2,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Alliance_Liberation&oldid=1389038667",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/2024_Mauritian_general_election"
+     },
+     {
+      "name": "FMP",
+      "short": "FMP",
+      "seats": 4,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=2024_Mauritian_general_election&action=raw"
+     },
+     {
+      "name": "Militant Socialist Movement",
+      "short": "MSM",
+      "seats": 1,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Militant_Socialist_Movement&oldid=1388979770",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=2024_Mauritian_general_election&action=raw"
+     },
+     {
+      "name": "Parti Mauricien Social Démocrate",
+      "short": "PMSD",
+      "seats": 1,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Parti_Mauricien_Social_D%C3%A9mocrate&oldid=1388979761",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=2024_Mauritian_general_election&action=raw"
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=2024_Mauritian_general_election&action=raw"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Dhananjay Ramful",
+    "source": "https://pmo.govmu.org/Pages/My_Cabinet.aspx",
+    "note": "Minister of Foreign Affairs, Regional Integration and International Trade"
+   },
+   {
+    "role": "Defence",
+    "name": "Navinchandra Ramgoolam",
+    "source": "https://pmo.govmu.org/Pages/My_Cabinet.aspx",
+    "note": "Prime Minister; Minister of Defence, Home Affairs and External Communications"
+   },
+   {
+    "role": "Finance",
+    "name": "Navinchandra Ramgoolam",
+    "source": "https://pmo.govmu.org/Pages/My_Cabinet.aspx",
+    "note": "Prime Minister; Minister of Finance (Jyoti Jeetun is Minister of Financial Services and Economic Planning)"
+   },
+   {
+    "role": "Interior",
+    "name": "Navinchandra Ramgoolam",
+    "source": "https://pmo.govmu.org/Pages/My_Cabinet.aspx",
+    "note": "Prime Minister; Home Affairs (Minister of Defence, Home Affairs and External Communications)"
+   },
+   {
+    "role": "Labour",
+    "name": "Muhammad Reza Cassam Uteem",
+    "source": "https://pmo.govmu.org/Pages/My_Cabinet.aspx",
+    "note": "Minister of Labour and Industrial Relations"
+   },
+   {
+    "role": "Health",
+    "name": "Anil Kumar Bachoo",
+    "source": "https://pmo.govmu.org/Pages/My_Cabinet.aspx",
+    "note": "Minister of Health and Wellness"
+   },
+   {
+    "role": "Environment",
+    "name": "Rajesh Anand Bhagwan",
+    "source": "https://pmo.govmu.org/Pages/My_Cabinet.aspx",
+    "note": "Minister of Environment, Solid Waste Management and Climate Change"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2024-11-10",
+    "what": "National Assembly (general) election",
+    "source": "https://en.wikipedia.org/w/index.php?title=2024_Mauritian_general_election&action=raw"
+   },
+   "next": {
+    "date": "2029",
+    "what": "National Assembly (general) election; no date set, five-year term from the first sitting on 29 Nov 2024 (legal deadline)",
+    "source": "https://en.wikipedia.org/w/index.php?title=2024_Mauritian_general_election&action=raw"
+   }
+  },
+  "notes": "Official: pmo.govmu.org My Cabinet page, List of Ministers dated 06 May 2026 (all seven posts; the Prime Minister holds Defence, Home Affairs and Finance). Head of state (Dharam Gokhool) is from Wikipedia: presidency site not reachable. The National Assembly site was not readable; chamber seats are the script's Wikipedia figures, kept. The Wikipedia 2024 election article says Alliance du Changement won 60 seats and the Rodrigues People's Organisation 2, the script shows 55 for the Alliance and 66 seats in total; not resolved, check against the Assembly when readable. The MMM split: Paul Bérenger resigned as Deputy Prime Minister on 20 March 2026 (Wikipedia MMM article) and 15 MMM MPs stayed in government, so the MMM is inside the Alliance row and not listed separately. Sides: Alliance du Changement is the governing coalition (gov); Alliance Liberation declared support for the government on 14 Nov 2024 (support); OPR, FMP, MSM and PMSD have no government role in the sources read (opp); the independent has no known alignment (none). OPR side is a default, not confirmed by a source that names it. Positions kept from the script; the Alliance du Changement has no infobox position (null). Elections: the 2024 election date is from the Wikipedia article infobox; no certified official calendar read. Position null: Alliance du Changement and FMP have no political position in the script's Wikipedia reads (no infobox value); left null on purpose. Side fix (3rd pass): the 2024 Mauritian general election article (read raw) states 'On 14 November, Alliance Liberation declared its support for the government', so Alliance Liberation stays 'support'. The National Assembly article's raw infobox heading 'Government (59)' (= AdC 55 + OPR 2 + AL 2) lists the Rodrigues People's Organisation under government; no page read states OPR's side in words, so OPR is set to gov on the infobox per the rule to keep the value the current wikitext gives. Flagged for owner: the Assembly's 'Government' heading also lists AL, which the election article puts as support. Checker flags left open (not side issues, not changed): position null for Alliance du Changement and FMP.",
+  "sources": [
+   "https://en.wikipedia.org/w/index.php?title=2024_Mauritian_general_election&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Alliance_du_Changement&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Government_of_Mauritius&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Mauritius%29&oldid=1388747388",
+   "https://en.wikipedia.org/w/index.php?title=President_of_Mauritius&action=raw",
+   "https://pmo.govmu.org/Pages/My_Cabinet.aspx",
+   "https://www.govmu.org/EN/Pages/default.aspx"
+  ]
+ }
+]

@@ -1,0 +1,283 @@
+[
+ {
+  "country": "Isle of Man",
+  "system": {
+   "value": "Parliamentary constitutional monarchy",
+   "source": "https://en.wikipedia.org/wiki/Isle_of_Man"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "Lord of Mann",
+    "name": "Charles III",
+    "source": "https://en.wikipedia.org/wiki/Isle_of_Man"
+   },
+   "headOfGovernment": {
+    "title": "Chief Minister",
+    "name": "Chris Thomas",
+    "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_of_the_Isle_of_Man"
+   }
+  },
+  "ruling": {
+   "value": "Council of Ministers of independent members (no party in government)",
+   "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_of_the_Isle_of_Man"
+  },
+  "chambers": [
+   {
+    "name": "House of Keys",
+    "type": "lower",
+    "total": 24,
+    "source": "https://en.wikipedia.org/w/index.php?title=House_of_Keys&oldid=1388742070",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Keys"
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 9,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Council_of_Ministers_of_the_Isle_of_Man"
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 12,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Keys"
+     },
+     {
+      "name": "Manx Labour Party",
+      "short": "Manx Labour",
+      "seats": 2,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Manx_Labour_Party&oldid=1388971823",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Keys"
+     }
+    ],
+    "asOf": "2026-12-21"
+   },
+   {
+    "name": "Legislative Council of the Isle of Man",
+    "type": "upper",
+    "total": 11,
+    "source": "https://en.wikipedia.org/w/index.php?title=Legislative_Council_of_the_Isle_of_Man&oldid=1389584078",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 8,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Legislative_Council_of_the_Isle_of_Man"
+     },
+     {
+      "name": "Ex officio",
+      "short": "Ex officio",
+      "seats": 3,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Legislative_Council_of_the_Isle_of_Man"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": null,
+    "source": null,
+    "note": "no such department in the Council of Ministers list"
+   },
+   {
+    "role": "Defence",
+    "name": null,
+    "source": null,
+    "note": "no such department in the Council of Ministers list"
+   },
+   {
+    "role": "Finance",
+    "name": "Michael Crowe",
+    "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_of_the_Isle_of_Man",
+    "note": "Minister for the Treasury"
+   },
+   {
+    "role": "Interior",
+    "name": "Jane Poole-Wilson",
+    "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_of_the_Isle_of_Man",
+    "note": "Minister for Justice and Home Affairs"
+   },
+   {
+    "role": "Labour",
+    "name": null,
+    "source": null,
+    "note": "no labour department in the list; Enterprise (Robert Cowell) not equated"
+   },
+   {
+    "role": "Health",
+    "name": "Claire Christian",
+    "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_of_the_Isle_of_Man",
+    "note": "Minister for Health and Social Care"
+   },
+   {
+    "role": "Environment",
+    "name": "Rachel Glover",
+    "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_of_the_Isle_of_Man",
+    "note": "Minister for Environment, Food and Agriculture; Dr Rachel Glover MHK"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2026-09-24",
+    "what": "House of Keys general election",
+    "source": "https://tynwald.org.im/about/hok-election-2026"
+   },
+   "next": {
+    "date": "2031",
+    "what": "House of Keys general election (five-year term; no date set)",
+    "source": "https://tynwald.org.im/about/hok-election-2026"
+   }
+  },
+  "notes": "Official pages: tynwald.org.im read with curl (House of Keys 2026 election page: held 24 September 2026; members list: 24 MHKs, no party labels). gov.im returns a request-rejected page to curl and 404 to WebFetch, so Council of Ministers and Chief Minister come from the Wikipedia Council of Ministers article (fallback, not verified against gov.im). Seats kept from the script (Wikipedia, post-2026 results; elections.gov.im results not read). Chief Minister Chris Thomas in office since 13 October 2026 per Wikipedia. Foreign affairs, Defence and Labour: no such department listed, null. Legislative Council (8 elected by the House of Keys, 3 ex officio) kept from the script; Wikipedia only. Party sides: Manx Labour opp; independents in the Council of Ministers gov; other independents and speaker none (no known alignment).",
+  "sources": [
+   "https://tynwald.org.im/about/hok-election-2026",
+   "https://tynwald.org.im/members-officers/members",
+   "https://tynwald.org.im/about/house-of-keys",
+   "https://en.wikipedia.org/wiki/Isle_of_Man",
+   "https://en.wikipedia.org/wiki/Council_of_Ministers_of_the_Isle_of_Man",
+   "https://en.wikipedia.org/wiki/House_of_Keys",
+   "https://en.wikipedia.org/wiki/Legislative_Council_of_the_Isle_of_Man"
+  ]
+ },
+ {
+  "country": "Tuvalu",
+  "system": {
+   "value": "Constitutional monarchy",
+   "source": "https://en.wikipedia.org/wiki/Tuvalu"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "Monarch",
+    "name": "Charles III",
+    "source": "https://en.wikipedia.org/wiki/Tuvalu"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Feleti Teo",
+    "source": "https://en.wikipedia.org/wiki/Teo_ministry"
+   }
+  },
+  "ruling": {
+   "value": "Teo Ministry (no formal parties)",
+   "source": "https://en.wikipedia.org/wiki/Parliament_of_Tuvalu"
+  },
+  "chambers": [
+   {
+    "name": "Parliament of Tuvalu",
+    "type": "unicameral",
+    "total": 16,
+    "source": "https://en.wikipedia.org/w/index.php?title=Parliament_of_Tuvalu&oldid=1388747282",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Teo Ministry",
+      "short": "Government",
+      "seats": 10,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Teo_ministry"
+     },
+     {
+      "name": "Opposition",
+      "short": "Opposition",
+      "seats": 6,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Parliament_of_Tuvalu"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Paulson Panapa",
+    "source": "https://en.wikipedia.org/wiki/Teo_ministry",
+    "note": "Minister for Foreign Affairs, Labour, and Trade"
+   },
+   {
+    "role": "Defence",
+    "name": null,
+    "source": null,
+    "note": "no defence ministry in the Teo Ministry table"
+   },
+   {
+    "role": "Finance",
+    "name": "Panapasi Nelesoni",
+    "source": "https://en.wikipedia.org/wiki/Teo_ministry",
+    "note": "Deputy Prime Minister and Minister of Finance and Development"
+   },
+   {
+    "role": "Interior",
+    "name": "Maina Talia",
+    "source": "https://en.wikipedia.org/wiki/Teo_ministry",
+    "note": "Minister for Home Affairs, Climate Change, and Environment"
+   },
+   {
+    "role": "Labour",
+    "name": "Paulson Panapa",
+    "source": "https://en.wikipedia.org/wiki/Teo_ministry",
+    "note": "Minister for Foreign Affairs, Labour, and Trade"
+   },
+   {
+    "role": "Health",
+    "name": "Tuafafa Latasi",
+    "source": "https://en.wikipedia.org/wiki/Teo_ministry",
+    "note": "Minister for Health and Social Welfare"
+   },
+   {
+    "role": "Environment",
+    "name": "Maina Talia",
+    "source": "https://en.wikipedia.org/wiki/Teo_ministry",
+    "note": "Minister for Home Affairs, Climate Change, and Environment"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2024-01-26",
+    "what": "General election",
+    "source": "https://en.wikipedia.org/wiki/Parliament_of_Tuvalu"
+   },
+   "next": {
+    "date": "2028",
+    "what": "Legislative election (four-year term; no date set)",
+    "source": "https://en.wikipedia.org/wiki/Parliament_of_Tuvalu"
+   }
+  },
+  "notes": "No official government page loaded: tuvalu.tv is not a government site and gov.tv did not connect (curl 000); no official cabinet page was reachable. Cabinet and Prime Minister from the Wikipedia Teo ministry article (cabinet appointed 27 February 2024; not checked against later reshuffles). Seats kept from the script (Wikipedia). Tuvalu has no formal parties (Parliament of Tuvalu article), so 'Teo Ministry' (gov) and 'Opposition' (opp) are the script's groupings, not parties: position null, no positionSource. Head of state is the monarch; the Governor-General is Temukisa Auina Penehuro Hauma per the Tuvalu infobox (not separately verified). Defence: no post. Electoral date for 2028 is the four-year term from the 2024 parliament; no date set.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Parliament_of_Tuvalu",
+   "https://en.wikipedia.org/wiki/Teo_ministry",
+   "https://en.wikipedia.org/wiki/Tuvalu",
+   "https://www.tuvalu.tv/"
+  ]
+ }
+]

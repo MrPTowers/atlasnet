@@ -1,0 +1,187 @@
+{
+ "job": "P009",
+ "countries": [
+  {
+   "country": "Andorra",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Andorra&oldid=1392542961",
+    "chambers": [
+     {
+      "name": "General Council",
+      "article": "General Council (Andorra)",
+      "type": "unicameral",
+      "total": 28,
+      "source": "https://en.wikipedia.org/w/index.php?title=General_Council_%28Andorra%29&oldid=1388745353",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Democrats for Andorra",
+        "short": "DA",
+        "seats": 13,
+        "article": "Democrats for Andorra",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (17)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Democrats_for_Andorra&oldid=1389011130"
+       },
+       {
+        "name": "Committed Citizens",
+        "short": "CC",
+        "seats": 3,
+        "article": "Committed Citizens",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (17)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Committed_Citizens&oldid=1389033006"
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 1,
+        "article": "Independent politician",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (17)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Concord",
+        "short": "Concòrdia",
+        "seats": 5,
+        "article": "Concord (political party)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (11)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Concord_%28political_party%29&oldid=1389035262"
+       },
+       {
+        "name": "Social Democratic Party",
+        "short": "PS",
+        "seats": 3,
+        "article": "Social Democratic Party (Andorra)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (11)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Social_Democratic_Party_%28Andorra%29&oldid=1388969008"
+       },
+       {
+        "name": "Andorra Forward",
+        "short": "Andorra Endavant",
+        "seats": 3,
+        "article": "Andorra Forward",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (11)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Andorra_Forward&oldid=1389035311"
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  },
+  {
+   "country": "Madagascar",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Madagascar&oldid=1391513102",
+    "chambers": [
+     {
+      "name": "Senate",
+      "article": "Senate (Madagascar)",
+      "type": "upper",
+      "total": 18,
+      "source": "https://en.wikipedia.org/w/index.php?title=Senate_%28Madagascar%29&oldid=1388747503",
+      "sourceType": "wikipedia",
+      "parties": [],
+      "flags": [
+       "groups add to 0, infobox seats 18"
+      ]
+     },
+     {
+      "name": "National Assembly",
+      "article": "National Assembly (Madagascar)",
+      "type": "lower",
+      "total": 163,
+      "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Madagascar%29&oldid=1388747508",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Isika Rehetra Miaraka amin'i Andry Rajoelina",
+        "short": "IRMAR",
+        "seats": 84,
+        "article": "Isika Rehetra Miaraka amin'i Andry Rajoelina",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Young_Malagasies_Determined&oldid=1390063299"
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 50,
+        "article": "Independent (politician)",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Firaisankina",
+        "short": "FIR",
+        "seats": 22,
+        "article": "Firaisankina",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Tiako_i_Madagasikara&oldid=1388970163"
+       },
+       {
+        "name": "FIVOI",
+        "short": "FIVOI",
+        "seats": 4,
+        "article": null,
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "KOL",
+        "short": "KOL",
+        "seats": 1,
+        "article": null,
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Madagascar Green Party",
+        "short": "AMHM",
+        "seats": 1,
+        "article": "Madagascar Green Party",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Madagascar_Green_Party&oldid=1389021073"
+       },
+       {
+        "name": "GYMP",
+        "short": "GYMP",
+        "seats": 1,
+        "article": null,
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  }
+ ]
+}

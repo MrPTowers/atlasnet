@@ -1,0 +1,128 @@
+{
+ "job": "P110",
+ "countries": [
+  {
+   "country": "Laos",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Laos&oldid=1392612883",
+    "chambers": [
+     {
+      "name": "National Assembly of Laos",
+      "article": "National Assembly of Laos",
+      "type": "unicameral",
+      "total": 175,
+      "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_of_Laos&oldid=1388747365",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Lao People's Revolutionary Party",
+        "short": "LPRP",
+        "seats": 169,
+        "article": "Lao People's Revolutionary Party",
+        "wikiBloc": "none",
+        "wikiHeading": "Lao Front for National Development (175)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Independents",
+        "short": "Independents",
+        "seats": 6,
+        "article": "Independent (politician)",
+        "wikiBloc": "none",
+        "wikiHeading": "Lao Front for National Development (175)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  },
+  {
+   "country": "Wallis and Futuna",
+   "territory": true,
+   "sovereign": "France",
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Wallis_and_Futuna&oldid=1385801921",
+    "chambers": [
+     {
+      "name": "Territorial Assembly of Wallis and Futuna",
+      "article": "Territorial Assembly of Wallis and Futuna",
+      "type": "unicameral",
+      "total": 20,
+      "source": "https://en.wikipedia.org/w/index.php?title=Territorial_Assembly_of_Wallis_and_Futuna&oldid=1388746937",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Divers gauche",
+        "short": "DVG",
+        "seats": 10,
+        "article": "Divers gauche",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (11)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Socialist Party",
+        "short": "PS",
+        "seats": 1,
+        "article": "Socialist Party (France)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (11)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Socialist_Party_%28France%29&oldid=1392403541"
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 5,
+        "article": "Independent politician",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (9)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Miscellaneous centre",
+        "short": "DVC",
+        "seats": 3,
+        "article": "Miscellaneous centre",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (9)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Miscellaneous right",
+        "short": "DVD",
+        "seats": 1,
+        "article": "Miscellaneous right",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (9)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "The Republicans",
+        "short": "LR",
+        "seats": 1,
+        "article": "The Republicans (France)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (9)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=The_Republicans_%28France%29&oldid=1392363024"
+       }
+      ],
+      "flags": [
+       "groups add to 21, infobox seats 20"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

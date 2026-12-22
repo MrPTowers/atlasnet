@@ -1,0 +1,289 @@
+[
+ {
+  "country": "Ghana",
+  "system": {
+   "value": "Unitary presidential constitutional republic",
+   "source": "https://presidency.gov.gh/"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "John Dramani Mahama",
+    "source": "https://presidency.gov.gh/members-of-the-cabinet/"
+   },
+   "headOfGovernment": {
+    "title": "President (head of government; no separate prime minister)",
+    "name": "John Dramani Mahama",
+    "source": "https://presidency.gov.gh/members-of-the-cabinet/"
+   }
+  },
+  "ruling": {
+   "value": "National Democratic Congress (NDC)",
+   "source": "https://presidency.gov.gh/members-of-the-cabinet/"
+  },
+  "chambers": [
+   {
+    "name": "Parliament of Ghana",
+    "type": "unicameral",
+    "total": 276,
+    "source": "https://www.parliament.gh/",
+    "sourceType": "official",
+    "parties": [
+     {
+      "name": "National Democratic Congress",
+      "short": "NDC",
+      "seats": 185,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Democratic_Congress_%28Ghana%29&oldid=1388979206",
+      "side": "gov",
+      "sideSource": "https://presidency.gov.gh/members-of-the-cabinet/"
+     },
+     {
+      "name": "New Patriotic Party",
+      "short": "NPP",
+      "seats": 87,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=New_Patriotic_Party&oldid=1388969125",
+      "side": "opp",
+      "sideSource": "https://www.parliament.gh/"
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 4,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": null
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Samuel Okudzeto Ablakwa",
+    "source": "https://en.wikipedia.org/wiki/Minister_for_Foreign_Affairs_(Ghana)",
+    "note": "Wikipedia fallback; mfa.gov.gh returned HTTP 503 (maintenance)"
+   },
+   {
+    "role": "Defence",
+    "name": "Kenneth Gilbert Adjei",
+    "source": "https://mod.gov.gh/the-minister/",
+    "note": "appointed August 2026 per ministry page"
+   },
+   {
+    "role": "Finance",
+    "name": "Cassiel Ato Baah Forson",
+    "source": "https://presidency.gov.gh/members-of-the-cabinet/",
+    "note": "Minister for Finance"
+   },
+   {
+    "role": "Interior",
+    "name": "Muntaka Mohammed-Mubarak",
+    "source": "https://mint.gov.gh/",
+    "note": "Minister for the Interior (ministry home page leadership block)"
+   },
+   {
+    "role": "Labour",
+    "name": "Abdul-Rashid Pelpuo",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_John_Mahama%27s_Second_Term",
+    "note": "Minister for Employment and Labour Relations; Wikipedia navbox fallback (ministry site melr.gov.gh unreachable; the Wikipedia ministry article is stale and names Ignatius Baffour-Awuah)"
+   },
+   {
+    "role": "Health",
+    "name": "Kwabena Mintah Akandoh",
+    "source": "https://moh.gov.gh/",
+    "note": "Minister for Health"
+   },
+   {
+    "role": "Environment",
+    "name": "Zanetor Agyeman-Rawlings",
+    "source": "https://mesti.gov.gh/the-minister/",
+    "note": "Minister for Environment, Science, Technology and Innovation"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2024-12-07",
+    "what": "General election (presidential and legislative)",
+    "source": "https://en.wikipedia.org/wiki/2024_Ghanaian_general_election"
+   },
+   "next": {
+    "date": "2028-12",
+    "what": "General election (no date set; four-year term from 7 Dec 2024)",
+    "source": "https://en.wikipedia.org/wiki/2024_Ghanaian_general_election"
+   }
+  },
+  "notes": "Presidential system: the President is also head of government. Official pages used: presidency.gov.gh (cabinet, WebFetch and curl), parliament.gh (curl: NDC 185, NPP 87, Independent 4; NPP described as Minority), mint.gov.gh, mod.gov.gh, moh.gov.gh, mesti.gov.gh (curl). mfa.gov.gh returned 503 and melr.gov.gh did not connect, so Foreign affairs (Ablakwa) and Labour (Pelpuo) rest on Wikipedia. Wikipedia Cabinet of John Mahama's Second Term navbox is dated 2025; the Environment and Defence names were checked against the ministries' own pages. Mahama is the only head of government post. Seats: script figures matched the official parliament page, so the chamber is sourced to parliament.gh. Next election: no date published (ec.gov.gh unreachable, ecgh.org had no date); 2028-12 is the four-year-term month and is not an official date. Independent row has no side (side none).",
+  "sources": [
+   "https://presidency.gov.gh/members-of-the-cabinet/",
+   "https://www.parliament.gh/",
+   "https://en.wikipedia.org/wiki/2024_Ghanaian_general_election",
+   "https://en.wikipedia.org/wiki/Minister_for_Foreign_Affairs_(Ghana)",
+   "https://mod.gov.gh/the-minister/",
+   "https://mint.gov.gh/",
+   "https://moh.gov.gh/",
+   "https://mesti.gov.gh/the-minister/",
+   "https://en.wikipedia.org/wiki/Cabinet_of_John_Mahama%27s_Second_Term",
+   "https://mofa.gov.gh/site/"
+  ]
+ },
+ {
+  "country": "St. Vincent and the Grenadines",
+  "system": {
+   "value": "Unitary parliamentary constitutional monarchy",
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_Saint_Vincent_and_the_Grenadines"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "Monarch (King), represented by the Governor-General",
+    "name": "Charles III",
+    "source": "https://en.wikipedia.org/wiki/Godwin_Friday"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Godwin Friday",
+    "source": "https://en.wikipedia.org/wiki/Godwin_Friday"
+   }
+  },
+  "ruling": {
+   "value": "New Democratic Party (NDP)",
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_Saint_Vincent_and_the_Grenadines"
+  },
+  "chambers": [
+   {
+    "name": "House of Assembly of Saint Vincent and the Grenadines",
+    "type": "unicameral",
+    "total": 23,
+    "source": "https://en.wikipedia.org/wiki/House_of_Assembly_of_Saint_Vincent_and_the_Grenadines",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "New Democratic Party",
+      "short": "NDP",
+      "seats": 14,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=New_Democratic_Party_%28Saint_Vincent_and_the_Grenadines%29&oldid=1388980027",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Saint_Vincent_and_the_Grenadines"
+     },
+     {
+      "name": "Unity Labour Party",
+      "short": "ULP",
+      "seats": 1,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Unity_Labour_Party&oldid=1388980036",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Assembly_of_Saint_Vincent_and_the_Grenadines"
+     },
+     {
+      "name": "Pro-government senators",
+      "short": "Pro-government senators",
+      "seats": 4,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Assembly_of_Saint_Vincent_and_the_Grenadines"
+     },
+     {
+      "name": "Pro-opposition senators",
+      "short": "Pro-opposition senators",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Assembly_of_Saint_Vincent_and_the_Grenadines"
+     },
+     {
+      "name": "Speaker",
+      "short": "Speaker",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": null
+     },
+     {
+      "name": "Attorney General",
+      "short": "Attorney General",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": null
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Fitzgerald Bramble",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Saint_Vincent_and_the_Grenadines",
+    "note": "Minister of Foreign Affairs, Foreign Trade, Foreign Investment and Diaspora Affairs"
+   },
+   {
+    "role": "Defence",
+    "name": null,
+    "source": null,
+    "note": "No defence ministry listed; security sits under the Deputy PM's National Security and Immigration portfolio (St Clair Leacock)"
+   },
+   {
+    "role": "Finance",
+    "name": "Godwin Friday",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Saint_Vincent_and_the_Grenadines",
+    "note": "Prime Minister and Minister of Finance"
+   },
+   {
+    "role": "Interior",
+    "name": "St Clair Leacock",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Saint_Vincent_and_the_Grenadines",
+    "note": "Deputy Prime Minister and Minister of National Security and Immigration (mapped to Interior)"
+   },
+   {
+    "role": "Labour",
+    "name": "Laverne Gibson-Velox",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Saint_Vincent_and_the_Grenadines",
+    "note": "Minister of the Family, Gender Affairs, Persons with Disability, Occupational Safety and Labour"
+   },
+   {
+    "role": "Health",
+    "name": "Daniel Cummings",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Saint_Vincent_and_the_Grenadines",
+    "note": "Minister of Health and Wellness and Energy"
+   },
+   {
+    "role": "Environment",
+    "name": "Conroy Huggins",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Saint_Vincent_and_the_Grenadines",
+    "note": "Minister of Fisheries, Marine Conservation and Climate Resilience (mapped to Environment via climate)"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-11-27",
+    "what": "General election (House of Assembly)",
+    "source": "https://en.wikipedia.org/wiki/2025_Vincentian_general_election"
+   },
+   "next": {
+    "date": "2030",
+    "what": "General election (no date set; five-year parliament)",
+    "source": "https://en.wikipedia.org/wiki/2025_Vincentian_general_election"
+   }
+  },
+  "notes": "Official pages tried: gov.vc (curl: 301 to www.gov.vc, then no connection; WebFetch: certificate error), assembly.gov.vc (WebFetch: certificate error; curl redirects to a2z.gov.vc, no connection), ndpsvg.com (curl loads; campaign site, no cabinet list). Chamber, cabinet and election facts therefore rest on Wikipedia (House of Assembly, Cabinet of Saint Vincent and the Grenadines, 2025 Vincentian general election). Head of state is the King (Charles III); the Governor-General is not named here. Defence: null, no defence ministry. Interior and Environment are mapped from the closest portfolio (National Security and Immigration; Fisheries, Marine Conservation and Climate Resilience). Sides: NDP is gov; the 4 pro-government senators are gov; ULP and the 2 pro-opposition senators are opp; Speaker and Attorney General have side none. Positions: copied from the script (ULP left, NDP centre-right per Wikipedia infobox), ULP and NDP positions are the script's values. Pro-government and pro-opposition senators are appointed blocs with no party infobox, so position is null on purpose (no party position to copy).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/House_of_Assembly_of_Saint_Vincent_and_the_Grenadines",
+   "https://en.wikipedia.org/wiki/2025_Vincentian_general_election",
+   "https://en.wikipedia.org/wiki/Cabinet_of_Saint_Vincent_and_the_Grenadines",
+   "https://en.wikipedia.org/wiki/Godwin_Friday",
+   "http://www.gov.vc/",
+   "https://www.gov.vc/index.php/home/cabinet",
+   "https://www.assembly.gov.vc/",
+   "http://ndpsvg.com/"
+  ]
+ }
+]

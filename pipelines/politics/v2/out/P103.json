@@ -1,0 +1,626 @@
+[
+ {
+  "country": "Jordan",
+  "system": {
+   "value": "constitutional monarchy",
+   "source": "https://en.wikipedia.org/wiki/Politics_of_Jordan"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "King",
+    "name": "Abdullah II",
+    "source": "https://rhc.jo/en"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Jafar Hassan",
+    "source": "https://rhc.jo/en/news/royal-decree-approves-reshuffle-of-pm-hassans-cabinet"
+   }
+  },
+  "ruling": {
+   "value": "None (cabinet appointed by the King; no party named)",
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_Jordan"
+  },
+  "chambers": [
+   {
+    "name": "Senate",
+    "type": "upper",
+    "total": 69,
+    "source": "https://en.wikipedia.org/w/index.php?title=Senate_%28Jordan%29&oldid=1388747333",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 69,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": null
+     }
+    ]
+   },
+   {
+    "name": "House of Representatives",
+    "type": "lower",
+    "total": 138,
+    "source": "https://en.wikipedia.org/w/index.php?title=House_of_Representatives_%28Jordan%29&oldid=1390325498",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Umma Party",
+      "short": "Umma Party",
+      "seats": 31,
+      "position": null,
+      "positionSource": null,
+      "side": null,
+      "sideSource": null
+     },
+     {
+      "name": "National Charter Party",
+      "short": "National Charter Party",
+      "seats": 21,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Charter_Party&oldid=1389038404",
+      "side": null,
+      "sideSource": null
+     },
+     {
+      "name": "Eradah Party",
+      "short": "Eradah Party",
+      "seats": 19,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Eradah_Party&oldid=1389038413",
+      "side": null,
+      "sideSource": null
+     },
+     {
+      "name": "Progress Party",
+      "short": "Progress Party",
+      "seats": 8,
+      "position": null,
+      "positionSource": null,
+      "side": null,
+      "sideSource": null
+     },
+     {
+      "name": "Al-Islah Party",
+      "short": "Al-Islah Party",
+      "seats": 7,
+      "position": null,
+      "positionSource": null,
+      "side": null,
+      "sideSource": null
+     },
+     {
+      "name": "National Union Movement",
+      "short": "National Union Movement",
+      "seats": 5,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Union_Movement_%28Jordan%29&oldid=1389038440",
+      "side": null,
+      "sideSource": null
+     },
+     {
+      "name": "Blessed Land Party",
+      "short": "Blessed Land Party",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": null,
+      "sideSource": null
+     },
+     {
+      "name": "Jordanian Labor Party",
+      "short": "Jordanian Labor Party",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": null,
+      "sideSource": null
+     },
+     {
+      "name": "Growth Party",
+      "short": "Growth Party",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": null,
+      "sideSource": null
+     },
+     {
+      "name": "Jordanian Civil Democratic Party",
+      "short": "Jordanian Civil Democratic Party",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": null,
+      "sideSource": null
+     },
+     {
+      "name": "Labor Party",
+      "short": "Labor Party",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": null,
+      "sideSource": null
+     },
+     {
+      "name": "Youth Party",
+      "short": "Youth Party",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": null,
+      "sideSource": null
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 39,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": null
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Ayman Safadi",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Jordan",
+    "note": "Deputy Prime Minister and Minister of Foreign Affairs and Expatriates"
+   },
+   {
+    "role": "Defence",
+    "name": "Jafar Hassan",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Jordan",
+    "note": "Prime Minister and Minister of Defence"
+   },
+   {
+    "role": "Finance",
+    "name": "Mohamad Al Ississ",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Jordan",
+    "note": "Minister of Finance"
+   },
+   {
+    "role": "Interior",
+    "name": "Mazen Abdellah Hilal al-Frayeh",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Jordan",
+    "note": "Minister of Interior"
+   },
+   {
+    "role": "Labour",
+    "name": "Nadia al Rawabdeh",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Jordan",
+    "note": "Minister of Labour"
+   },
+   {
+    "role": "Health",
+    "name": "Ibrahim Al Bdour",
+    "source": "https://rhc.jo/en/news/royal-decree-approves-reshuffle-of-pm-hassans-cabinet",
+    "note": "Minister of Health (appointed by Royal Decree, 6 August 2025)"
+   },
+   {
+    "role": "Environment",
+    "name": "Ayman Suleiman",
+    "source": "https://rhc.jo/en/news/royal-decree-approves-reshuffle-of-pm-hassans-cabinet",
+    "note": "Minister of Environment (appointed by Royal Decree, 6 August 2025)"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2024-09-10",
+    "what": "Legislative election (House of Representatives)",
+    "source": "https://en.wikipedia.org/wiki/2024_Jordanian_general_election"
+   },
+   "next": {
+    "date": "2028-09",
+    "what": "General election (due by September 2028, four-year term)",
+    "source": "https://en.wikipedia.org/wiki/Next_Jordanian_general_election"
+   }
+  },
+  "notes": "Official URLs tried: rhc.jo/en (loaded; King named), rhc.jo reshuffle decree of 6 August 2025 (loaded; PM Hassan and the Health and Environment ministers), jordan.gov.jo (loaded, no leader or minister names in the HTML), portal.jordan.gov.jo, pm.gov.jo, royal.jo and parliament.jo (no connection with plain curl), senate.jo (timed out). Ministry posts other than Health and Environment come from the Wikipedia 'Cabinet of Jordan' article (fallback; its table lists the cabinet as of its last edit, not verified against ministry sites). The Wikipedia cabinet article describes a PM appointed by the King; no party is named in the cabinet or as a supporting bloc, so the party sides of the House of Representatives are left null (not judged). Positions null for Umma Party, Progress Party, Al-Islah Party, Blessed Land Party, Jordanian Labor Party, Growth Party, Jordanian Civil Democratic Party, Labor Party and Youth Party: no 'Political position' in their infoboxes or no article. Senate: appointed chamber (the sides for the Senate's single 'Independent' row are none), one non-partisan row ('Independent', 69 seats) as the script gave it; composition kept from the script (Wikipedia). Lower chamber composition kept from the script (Wikipedia, 2024 election). Last election 10 September 2024; next due by September 2028 (four-year term per House article).",
+  "sources": [
+   "https://en.wikipedia.org/w/index.php?title=House_of_Representatives_%28Jordan%29&oldid=1390325498",
+   "https://en.wikipedia.org/w/index.php?title=Jordan&oldid=1389646272",
+   "https://en.wikipedia.org/w/index.php?title=Senate_%28Jordan%29&oldid=1388747333",
+   "https://en.wikipedia.org/wiki/2024_Jordanian_general_election",
+   "https://en.wikipedia.org/wiki/Cabinet_of_Jordan",
+   "https://en.wikipedia.org/wiki/Next_Jordanian_general_election",
+   "https://en.wikipedia.org/wiki/Politics_of_Jordan",
+   "https://rhc.jo/en",
+   "https://rhc.jo/en/news/royal-decree-approves-reshuffle-of-pm-hassans-cabinet",
+   "https://www.jordan.gov.jo/"
+  ]
+ },
+ {
+  "country": "United Kingdom",
+  "system": {
+   "value": "Unitary parliamentary constitutional monarchy",
+   "source": "https://en.wikipedia.org/wiki/United_Kingdom"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "Monarch",
+    "name": "Charles III",
+    "source": "https://en.wikipedia.org/wiki/Charles_III"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Andy Burnham",
+    "source": "https://www.gov.uk/government/ministers"
+   }
+  },
+  "ruling": {
+   "value": "Labour Party",
+   "source": "https://en.wikipedia.org/wiki/House_of_Commons_of_the_United_Kingdom"
+  },
+  "chambers": [
+   {
+    "name": "House of Lords",
+    "type": "upper",
+    "total": 791,
+    "source": "https://en.wikipedia.org/w/index.php?title=House_of_Lords&oldid=1392662366",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Lords Spiritual",
+      "short": "Bishops",
+      "seats": 25,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Lords"
+     },
+     {
+      "name": "Labour Party",
+      "short": "Labour Party",
+      "seats": 232,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Labour_Party_%28UK%29&oldid=1391904920",
+      "side": "gov",
+      "sideSource": "https://www.gov.uk/government/ministers"
+     },
+     {
+      "name": "Conservative Party",
+      "short": "Conservative Party",
+      "seats": 243,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Conservative_Party_%28UK%29&oldid=1392707733",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Lords"
+     },
+     {
+      "name": "Liberal Democrats",
+      "short": "Liberal Democrats",
+      "seats": 77,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Liberal_Democrats_%28UK%29&oldid=1392234380",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Commons_of_the_United_Kingdom"
+     },
+     {
+      "name": "Democratic Unionist Party",
+      "short": "Democratic Unionist Party",
+      "seats": 6,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Unionist_Party&oldid=1389696683",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Commons_of_the_United_Kingdom"
+     },
+     {
+      "name": "Ulster Unionist Party",
+      "short": "Ulster Unionist Party",
+      "seats": 3,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Ulster_Unionist_Party&oldid=1388966027",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Commons_of_the_United_Kingdom"
+     },
+     {
+      "name": "Green Party of England and Wales",
+      "short": "Green Party of England and Wales",
+      "seats": 2,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Green_Party_of_England_and_Wales&oldid=1392418785",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Commons_of_the_United_Kingdom"
+     },
+     {
+      "name": "Plaid Cymru",
+      "short": "Plaid Cymru",
+      "seats": 2,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Plaid_Cymru&oldid=1392567547",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Commons_of_the_United_Kingdom"
+     },
+     {
+      "name": "Independents",
+      "short": "Independents",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Lords"
+     },
+     {
+      "name": "Non-affiliated members of the House of Lords",
+      "short": "Non-affiliated",
+      "seats": 45,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Lords"
+     },
+     {
+      "name": "Crossbencher",
+      "short": "Crossbenchers",
+      "seats": 154,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Lords"
+     },
+     {
+      "name": "Lord Speaker",
+      "short": "Lord Speaker",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Lords"
+     }
+    ]
+   },
+   {
+    "name": "House of Commons of the United Kingdom",
+    "type": "lower",
+    "total": 650,
+    "source": "https://en.wikipedia.org/w/index.php?title=House_of_Commons_of_the_United_Kingdom&oldid=1391278471",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Labour Party",
+      "short": "Labour Party",
+      "seats": 405,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Labour_Party_%28UK%29&oldid=1391904920",
+      "side": "gov",
+      "sideSource": "https://www.gov.uk/government/ministers"
+     },
+     {
+      "name": "Conservative Party",
+      "short": "Conservative Party",
+      "seats": 118,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Conservative_Party_%28UK%29&oldid=1392707733",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Commons_of_the_United_Kingdom"
+     },
+     {
+      "name": "Liberal Democrats",
+      "short": "Liberal Democrats",
+      "seats": 72,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Liberal_Democrats_%28UK%29&oldid=1392234380",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Commons_of_the_United_Kingdom"
+     },
+     {
+      "name": "Reform UK",
+      "short": "Reform UK",
+      "seats": 8,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Reform_UK&oldid=1392640296",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Commons_of_the_United_Kingdom"
+     },
+     {
+      "name": "Scottish National Party",
+      "short": "Scottish National Party",
+      "seats": 8,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Scottish_National_Party&oldid=1390314051",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Commons_of_the_United_Kingdom"
+     },
+     {
+      "name": "Green Party of England and Wales",
+      "short": "Green Party of England and Wales",
+      "seats": 5,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Green_Party_of_England_and_Wales&oldid=1392418785",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Commons_of_the_United_Kingdom"
+     },
+     {
+      "name": "Democratic Unionist Party",
+      "short": "Democratic Unionist Party",
+      "seats": 4,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Unionist_Party&oldid=1389696683",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Commons_of_the_United_Kingdom"
+     },
+     {
+      "name": "Independent Alliance",
+      "short": "Independent Alliance",
+      "seats": 4,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Commons_of_the_United_Kingdom"
+     },
+     {
+      "name": "Plaid Cymru",
+      "short": "Plaid Cymru",
+      "seats": 4,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Plaid_Cymru&oldid=1392567547",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Commons_of_the_United_Kingdom"
+     },
+     {
+      "name": "Social Democratic and Labour Party",
+      "short": "Social Democratic and Labour Party",
+      "seats": 2,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Social_Democratic_and_Labour_Party&oldid=1390215249",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Commons_of_the_United_Kingdom"
+     },
+     {
+      "name": "Alliance Party of Northern Ireland",
+      "short": "Alliance Party",
+      "seats": 1,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Alliance_Party_of_Northern_Ireland&oldid=1389266380",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Commons_of_the_United_Kingdom"
+     },
+     {
+      "name": "Restore Britain",
+      "short": "Restore Britain",
+      "seats": 1,
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Restore_Britain&oldid=1392129494",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Commons_of_the_United_Kingdom"
+     },
+     {
+      "name": "Traditional Unionist Voice",
+      "short": "Traditional Unionist Voice",
+      "seats": 1,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Traditional_Unionist_Voice&oldid=1391909162",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Commons_of_the_United_Kingdom"
+     },
+     {
+      "name": "Ulster Unionist Party",
+      "short": "Ulster Unionist Party",
+      "seats": 1,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Ulster_Unionist_Party&oldid=1388966027",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Commons_of_the_United_Kingdom"
+     },
+     {
+      "name": "Your Party",
+      "short": "Your Party",
+      "seats": 1,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Your_Party_%28UK%29&oldid=1392469496",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Commons_of_the_United_Kingdom"
+     },
+     {
+      "name": "Independents",
+      "short": "Independents",
+      "seats": 7,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Commons_of_the_United_Kingdom"
+     },
+     {
+      "name": "Speaker of the House of Commons",
+      "short": "Speaker",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Commons_of_the_United_Kingdom"
+     },
+     {
+      "name": "Sinn Féin",
+      "short": "Sinn Féin",
+      "seats": 7,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Sinn_F%C3%A9in&oldid=1392165783",
+      "side": null,
+      "sideSource": null
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Ed Miliband",
+    "source": "https://www.gov.uk/government/ministers",
+    "note": "Secretary of State for Foreign, Commonwealth and Development Affairs"
+   },
+   {
+    "role": "Defence",
+    "name": "Wes Streeting",
+    "source": "https://www.gov.uk/government/ministers",
+    "note": "Secretary of State for Defence"
+   },
+   {
+    "role": "Finance",
+    "name": "John Healey",
+    "source": "https://www.gov.uk/government/ministers",
+    "note": "Chancellor of the Exchequer"
+   },
+   {
+    "role": "Interior",
+    "name": "Shabana Mahmood",
+    "source": "https://www.gov.uk/government/ministers",
+    "note": "Secretary of State for the Home Department"
+   },
+   {
+    "role": "Labour",
+    "name": "Pat McFadden",
+    "source": "https://www.gov.uk/government/ministers",
+    "note": "Secretary of State for Work and Pensions (no separate labour department; closest match)"
+   },
+   {
+    "role": "Health",
+    "name": "Yvette Cooper",
+    "source": "https://www.gov.uk/government/ministers",
+    "note": "Secretary of State for Health and Social Care"
+   },
+   {
+    "role": "Environment",
+    "name": "Angela Eagle",
+    "source": "https://www.gov.uk/government/ministers",
+    "note": "Secretary of State for Environment, Food and Rural Affairs"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2024-07-04",
+    "what": "General election",
+    "source": "https://en.wikipedia.org/wiki/2024_United_Kingdom_general_election"
+   },
+   "next": {
+    "date": "2029",
+    "what": "General election (no date set; Parliament dissolves automatically on its fifth anniversary)",
+    "source": "https://en.wikipedia.org/wiki/Parliament_of_the_United_Kingdom"
+   }
+  },
+  "notes": "Official URLs tried: gov.uk/government/ministers (loaded; PM, cabinet and departments), royal.uk and electoralcommission.org.uk (Cloudflare or 403 with plain curl), parliament.uk (403). legislation.gov.uk loaded but section 7 of the Parliament Act 1911 is omitted, so the 2029 deadline rests on the Wikipedia Parliament article (fallback). Head of state from the Wikipedia Charles III article (fallback; royal.uk blocked). Ruling party and chamber sides from the rendered Commons and Lords Wikipedia pages (HM Government, HM Official Opposition, Other opposition, Other groups headings checked on the rendered pages; wikitext has no headings). Sinn Féin is listed under 'Abstentionists' in the Commons article, not under government or opposition: side left null (not judged). Position null for Independent Alliance: no 'Political position' in its infobox. Checker flags for the appointed and presiding blocks are intended: Lords Spiritual (appointed bishops), Lord Speaker and Speaker are presiding or appointed blocks, set to none. Labour cabinet post: the UK has no labour department; Work and Pensions covers employment, so Pat McFadden is listed with that note. Seats kept from the script, which match the rendered Commons (Labour 405, Conservative 118) and Lords (Labour 232, Conservative 243) pages. Last general election 4 July 2024 (Wikipedia; the Electoral Commission was not reachable).",
+  "sources": [
+   "https://en.wikipedia.org/w/index.php?title=House_of_Commons_of_the_United_Kingdom&oldid=1391278471",
+   "https://en.wikipedia.org/w/index.php?title=House_of_Lords&oldid=1392662366",
+   "https://en.wikipedia.org/w/index.php?title=United_Kingdom&oldid=1392332518",
+   "https://en.wikipedia.org/wiki/2024_United_Kingdom_general_election",
+   "https://en.wikipedia.org/wiki/Charles_III",
+   "https://en.wikipedia.org/wiki/House_of_Commons_of_the_United_Kingdom",
+   "https://en.wikipedia.org/wiki/House_of_Lords",
+   "https://en.wikipedia.org/wiki/Parliament_of_the_United_Kingdom",
+   "https://en.wikipedia.org/wiki/United_Kingdom",
+   "https://www.gov.uk/government/ministers"
+  ]
+ }
+]

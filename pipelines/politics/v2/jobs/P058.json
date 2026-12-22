@@ -1,0 +1,107 @@
+{
+ "job": "P058",
+ "countries": [
+  {
+   "country": "Djibouti",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Djibouti&oldid=1386521185",
+    "chambers": [
+     {
+      "name": "National Assembly",
+      "article": "National Assembly (Djibouti)",
+      "type": "unicameral",
+      "total": 65,
+      "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Djibouti%29&oldid=1388745758",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Union for the Presidential Majority",
+        "short": "UPM",
+        "seats": 58,
+        "article": "Union for the Presidential Majority",
+        "wikiBloc": "gov",
+        "wikiHeading": "Majority (58)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Union_for_the_Presidential_Majority&oldid=1389015882"
+       },
+       {
+        "name": "Djibouti Union for Democracy and Justice",
+        "short": "UDJ",
+        "seats": 7,
+        "article": "Djibouti Union for Democracy and Justice",
+        "wikiBloc": "none",
+        "wikiHeading": "Minority (7)",
+        "position": "big-tent",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Djibouti_Union_for_Democracy_and_Justice&oldid=1388986166"
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  },
+  {
+   "country": "Saint Lucia",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Saint_Lucia&oldid=1392614909",
+    "chambers": [
+     {
+      "name": "Senate of Saint Lucia",
+      "article": "Senate of Saint Lucia",
+      "type": "upper",
+      "total": 11,
+      "source": "https://en.wikipedia.org/w/index.php?title=Senate_of_Saint_Lucia&oldid=1388747529",
+      "sourceType": "wikipedia",
+      "parties": [],
+      "flags": [
+       "groups add to 0, infobox seats 11"
+      ]
+     },
+     {
+      "name": "House of Assembly of Saint Lucia",
+      "article": "House of Assembly of Saint Lucia",
+      "type": "lower",
+      "total": 17,
+      "source": "https://en.wikipedia.org/w/index.php?title=House_of_Assembly_of_Saint_Lucia&oldid=1388747108",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Saint Lucia Labour Party",
+        "short": "SLP",
+        "seats": 14,
+        "article": "Saint Lucia Labour Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "HM Government",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Saint_Lucia_Labour_Party&oldid=1388980018"
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 2,
+        "article": "Independent politician",
+        "wikiBloc": "gov",
+        "wikiHeading": "HM Government",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "United Workers Party",
+        "short": "UWP",
+        "seats": 1,
+        "article": "United Workers Party (Saint Lucia)",
+        "wikiBloc": "opp",
+        "wikiHeading": "HM Loyal Opposition",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=United_Workers_Party_%28Saint_Lucia%29&oldid=1388980026"
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  }
+ ]
+}

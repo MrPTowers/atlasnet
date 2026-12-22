@@ -1,0 +1,519 @@
+[
+ {
+  "country": "Colombia",
+  "territory": false,
+  "system": {
+   "value": "Unitary presidential republic",
+   "source": "https://en.wikipedia.org/w/index.php?title=Government_of_Colombia&action=raw"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Abelardo de la Espriella",
+    "source": "https://en.wikipedia.org/w/index.php?title=Abelardo_de_la_Espriella&action=raw"
+   },
+   "headOfGovernment": {
+    "title": "President (head of government; no separate prime minister)",
+    "name": "Abelardo de la Espriella",
+    "source": "https://en.wikipedia.org/w/index.php?title=Government_of_Colombia&action=raw"
+   }
+  },
+  "ruling": {
+   "value": "Right-wing coalition behind President Abelardo de la Espriella (in office since 7 Aug 2026)",
+   "source": "https://en.wikipedia.org/w/index.php?title=Abelardo_de_la_Espriella&action=raw"
+  },
+  "chambers": [
+   {
+    "name": "Senate of Colombia",
+    "type": "upper",
+    "total": 103,
+    "source": "https://en.wikipedia.org/w/index.php?title=Senate_of_Colombia&oldid=1389653567",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Democratic Center",
+      "short": "Democratic Center",
+      "seats": 17,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Centre_%28Colombia%29&oldid=1389017960",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Colombia&oldid=1389653567"
+     },
+     {
+      "name": "Colombian Liberal Party",
+      "short": "Liberal",
+      "seats": 13,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Colombian_Liberal_Party&oldid=1391928668",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Colombia&oldid=1389653567"
+     },
+     {
+      "name": "Colombian Conservative Party",
+      "short": "Conservative",
+      "seats": 10,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Colombian_Conservative_Party&oldid=1390803322",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Colombia&oldid=1389653567"
+     },
+     {
+      "name": "Union Party for the People",
+      "short": "Union Party",
+      "seats": 8,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Union_Party_for_the_People&oldid=1388989025",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Colombia&oldid=1389653567"
+     },
+     {
+      "name": "Radical Change",
+      "short": "Radical Change",
+      "seats": 7,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Radical_Change&oldid=1390833552",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Colombia&oldid=1389653567"
+     },
+     {
+      "name": "National Salvation Movement",
+      "short": "National Salvation Movement",
+      "seats": 4,
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Salvation_Movement&oldid=1388983462",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Colombia&oldid=1389653567"
+     },
+     {
+      "name": "Independent Social Alliance",
+      "short": "ASI",
+      "seats": 3,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Independent_Social_Alliance&oldid=1388983506",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Colombia&oldid=1389653567"
+     },
+     {
+      "name": "Democratic Party",
+      "short": "Democratic Party",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Colombia&oldid=1389653567"
+     },
+     {
+      "name": "Green Alliance",
+      "short": "Green Alliance",
+      "seats": 6,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Green_Alliance_%28Colombia%29&oldid=1389891724",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Colombia&oldid=1389653567"
+     },
+     {
+      "name": "Independent Movement of Absolute Renovation",
+      "short": "MIRA",
+      "seats": 3,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Independent_Movement_of_Absolute_Renovation&oldid=1388983519",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Colombia&oldid=1389653567"
+     },
+     {
+      "name": "Indigenous Authorities of Colombia",
+      "short": "AICO",
+      "seats": 1,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Indigenous_Authorities_of_Colombia&oldid=1388983495",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Colombia&oldid=1389653567"
+     },
+     {
+      "name": "New Liberalism",
+      "short": "New Liberalism",
+      "seats": 1,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=New_Liberalism_%28Colombia%29&oldid=1388977032",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Colombia&oldid=1389653567"
+     },
+     {
+      "name": "Dignity and Commitment",
+      "short": "Dignity and Commitment",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Colombia&oldid=1389653567"
+     },
+     {
+      "name": "Historic Pact",
+      "short": "Historic Pact",
+      "seats": 26,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Historic_Pact&oldid=1392513852",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Colombia&oldid=1389653567"
+     },
+     {
+      "name": "En Marcha",
+      "short": "En Marcha",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Colombia&oldid=1389653567"
+     },
+     {
+      "name": "MAIS",
+      "short": "MAIS",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Colombia&oldid=1389653567"
+     }
+    ]
+   },
+   {
+    "name": "Chamber of Representatives of Colombia",
+    "type": "lower",
+    "total": 183,
+    "source": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Representatives_of_Colombia&oldid=1391877134",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Democratic Center",
+      "short": "Democratic Center",
+      "seats": 30,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Centre_%28Colombia%29&oldid=1389017960",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Representatives_of_Colombia&oldid=1391877134"
+     },
+     {
+      "name": "Colombian Liberal Party",
+      "short": "Liberal",
+      "seats": 24,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Colombian_Liberal_Party&oldid=1391928668",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Representatives_of_Colombia&oldid=1391877134"
+     },
+     {
+      "name": "Colombian Conservative Party",
+      "short": "Conservative",
+      "seats": 20,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Colombian_Conservative_Party&oldid=1390803322",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Representatives_of_Colombia&oldid=1391877134"
+     },
+     {
+      "name": "Union Party for the People",
+      "short": "Union Party",
+      "seats": 13,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Union_Party_for_the_People&oldid=1388989025",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Representatives_of_Colombia&oldid=1391877134"
+     },
+     {
+      "name": "Radical Change",
+      "short": "Radical Change",
+      "seats": 12,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Radical_Change&oldid=1390833552",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Representatives_of_Colombia&oldid=1391877134"
+     },
+     {
+      "name": "Civil Conflict Victims",
+      "short": "Civil Conflict Victims",
+      "seats": 11,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Representatives_of_Colombia&oldid=1391877134"
+     },
+     {
+      "name": "Democratic",
+      "short": "Democratic",
+      "seats": 3,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Representatives_of_Colombia&oldid=1391877134"
+     },
+     {
+      "name": "Independent Social Alliance",
+      "short": "Independent Social Alliance",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Representatives_of_Colombia&oldid=1391877134"
+     },
+     {
+      "name": "Reborn Colombia",
+      "short": "Reborn Colombia",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Representatives_of_Colombia&oldid=1391877134"
+     },
+     {
+      "name": "Creemos",
+      "short": "Creemos",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Representatives_of_Colombia&oldid=1391877134"
+     },
+     {
+      "name": "National Salvation Movement",
+      "short": "National Salvation Movement",
+      "seats": 1,
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Salvation_Movement&oldid=1388983462",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Representatives_of_Colombia&oldid=1391877134"
+     },
+     {
+      "name": "Green Alliance",
+      "short": "Green Alliance",
+      "seats": 7,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Green_Alliance_%28Colombia%29&oldid=1389891724",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Representatives_of_Colombia&oldid=1391877134"
+     },
+     {
+      "name": "Civil Conflict Victims",
+      "short": "Civil Conflict Victims",
+      "seats": 5,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Representatives_of_Colombia&oldid=1391877134"
+     },
+     {
+      "name": "New Liberalism",
+      "short": "New Liberalism",
+      "seats": 2,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=New_Liberalism_%28Colombia%29&oldid=1388977032",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Representatives_of_Colombia&oldid=1391877134"
+     },
+     {
+      "name": "Independent Movement of Absolute Renovation",
+      "short": "MIRA",
+      "seats": 1,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Independent_Movement_of_Absolute_Renovation&oldid=1388983519",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Representatives_of_Colombia&oldid=1391877134"
+     },
+     {
+      "name": "La Fuerza",
+      "short": "La Fuerza",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Representatives_of_Colombia&oldid=1391877134"
+     },
+     {
+      "name": "Historic Pact",
+      "short": "Historic Pact",
+      "seats": 43,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Historic_Pact&oldid=1392513852",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Representatives_of_Colombia&oldid=1391877134"
+     },
+     {
+      "name": "MAIS",
+      "short": "MAIS",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Representatives_of_Colombia&oldid=1391877134"
+     },
+     {
+      "name": "Other (not in party table; infobox total 183)",
+      "short": "Other",
+      "seats": 3,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Representatives_of_Colombia&oldid=1391877134"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Omar Bula",
+    "source": "https://en.wikipedia.org/w/index.php?title=Council_of_Ministers_of_Colombia&action=raw"
+   },
+   {
+    "role": "Defence",
+    "name": "Jorge Eduardo Mora",
+    "source": "https://en.wikipedia.org/w/index.php?title=Council_of_Ministers_of_Colombia&action=raw",
+    "note": "Minister of National Defense"
+   },
+   {
+    "role": "Finance",
+    "name": "Miguel Gómez Martínez",
+    "source": "https://www.minhacienda.gov.co/",
+    "note": "Minister of Finance and Public Credit; confirmed on minhacienda.gov.co (Dec 2026)"
+   },
+   {
+    "role": "Interior",
+    "name": "Alejandro Ordóñez Maldonado",
+    "source": "https://en.wikipedia.org/w/index.php?title=Council_of_Ministers_of_Colombia&action=raw",
+    "note": "Minister of the Interior since 4 Nov 2026 (per Council of Ministers table)"
+   },
+   {
+    "role": "Labour",
+    "name": "Natalia López Fuentes",
+    "source": "https://en.wikipedia.org/w/index.php?title=Council_of_Ministers_of_Colombia&action=raw",
+    "note": "Minister of Labour"
+   },
+   {
+    "role": "Health",
+    "name": "Ana María Vesga",
+    "source": "https://en.wikipedia.org/w/index.php?title=Council_of_Ministers_of_Colombia&action=raw",
+    "note": "Minister of Health and Social Protection"
+   },
+   {
+    "role": "Environment",
+    "name": "Fabio Arjona",
+    "source": "https://en.wikipedia.org/w/index.php?title=Council_of_Ministers_of_Colombia&action=raw",
+    "note": "Minister of Environment and Sustainable Development"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2026-06-21",
+    "what": "Presidential election, second round (Abelardo de la Espriella won 49.7%)",
+    "source": "https://en.wikipedia.org/w/index.php?title=2026_Colombian_presidential_election&action=raw"
+   },
+   "next": {
+    "date": "2030",
+    "what": "Presidential election (four-year term from 7 Aug 2026; exact date not found)",
+    "source": "https://en.wikipedia.org/w/index.php?title=Colombia&action=raw"
+   }
+  },
+  "notes": "Chambers: seats and party positions are the script's Wikipedia readings (Senate oldid 1389653567; Chamber oldid 1391877134), not yet checked against certified official figures: camara.gov.co and senado.gov.co loaded but showed no composition table, so sourceType is wikipedia. House: party rows add to 180 against an infobox total of 183; the 3 missing seats are added as an 'Other' row (side none) rather than guessed; the source's party table should be checked. Civil Conflict Victims appears in the House gov bloc (11) and independents bloc (5); both rows set to gov so one party has one side. Several small parties have position null because their Wikipedia infobox gives no political position. Sides follow Wikipedia's government/opposition headings (wikiBloc); the coalition agreement was not read. Green Alliance, MIRA, AICO, New Liberalism, Dignity and Commitment, La Fuerza are set opp as parties outside the government bloc. Cabinet: Finance from minhacienda.gov.co (loaded with plain curl); Defence and Environment ministry sites loaded but showed no minister names; the others are from the Wikipedia Council of Ministers table (current as of its edit, Dec 2026), not checked against ministry sites. Official sites tried with curl: presidencia.gov.co (captcha/blocked), registraduria.gov.co (403), minsalud.gov.co (429), cancilleria.gov.co (403), mininterior/mintrabajo (no response), gov.co (redirect). WebFetch not used on these. Next election: no date found; 2030 from the four-year term only.",
+  "sources": [
+   "https://en.wikipedia.org/w/index.php?title=Government_of_Colombia&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Abelardo_de_la_Espriella&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Council_of_Ministers_of_Colombia&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Colombia&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=2026_Colombian_presidential_election&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Senate_of_Colombia&oldid=1389653567",
+   "https://en.wikipedia.org/w/index.php?title=Chamber_of_Representatives_of_Colombia&oldid=1391877134",
+   "https://www.minhacienda.gov.co/",
+   "https://www.mindefensa.gov.co/",
+   "https://www.minambiente.gov.co/"
+  ]
+ },
+ {
+  "country": "Palestine",
+  "territory": false,
+  "system": {
+   "value": "Semi-presidential parliamentary republic (Basic Law; legislature suspended, executive by decree)",
+   "source": "https://en.wikipedia.org/w/index.php?title=Palestinian_Legislative_Council&action=raw"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President of the State of Palestine",
+    "name": "Mahmoud Abbas",
+    "source": "https://en.wikipedia.org/w/index.php?title=Mahmoud_Abbas&action=raw"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Mohammad Mustafa",
+    "source": "https://en.wikipedia.org/w/index.php?title=Mohammad_Mustafa_(politician)&action=raw"
+   }
+  },
+  "ruling": {
+   "value": "Mustafa government (mostly independents, with Fatah ministers); no elected legislature",
+   "source": "https://en.wikipedia.org/w/index.php?title=Government_of_the_State_of_Palestine&action=raw"
+  },
+  "chambers": [],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Varsen Aghabekian",
+    "source": "https://en.wikipedia.org/w/index.php?title=Government_of_the_State_of_Palestine&action=raw",
+    "note": "Minister of Foreign Affairs and Expatriates"
+   },
+   {
+    "role": "Defence",
+    "name": null,
+    "source": null,
+    "note": "No defence ministry in the cabinet table"
+   },
+   {
+    "role": "Finance",
+    "name": "Estephan Salameh",
+    "source": "https://en.wikipedia.org/w/index.php?title=Government_of_the_State_of_Palestine&action=raw",
+    "note": "Minister of Finance and Planning"
+   },
+   {
+    "role": "Interior",
+    "name": "Ziad Hab al-Rih",
+    "source": "https://en.wikipedia.org/w/index.php?title=Government_of_the_State_of_Palestine&action=raw",
+    "note": "Minister of Interior (Fatah)"
+   },
+   {
+    "role": "Labour",
+    "name": "Enas Hosni Abdel Ghani Attari",
+    "source": "https://en.wikipedia.org/w/index.php?title=Government_of_the_State_of_Palestine&action=raw",
+    "note": "Minister of Labor"
+   },
+   {
+    "role": "Health",
+    "name": "Majid Awni Muhammad Abu Ramadan",
+    "source": "https://en.wikipedia.org/w/index.php?title=Government_of_the_State_of_Palestine&action=raw",
+    "note": "Minister of Health"
+   },
+   {
+    "role": "Environment",
+    "name": null,
+    "source": null,
+    "note": "No environment ministry in the cabinet table read"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2006-01-25",
+    "what": "Legislative election (Palestinian Legislative Council)",
+    "source": "https://en.wikipedia.org/w/index.php?title=Palestinian_Legislative_Council&action=raw"
+   },
+   "next": {
+    "date": "2027",
+    "what": "Legislative election (Wikipedia infobox placeholder; no date set)",
+    "source": "https://en.wikipedia.org/w/index.php?title=Palestinian_Legislative_Council&action=raw"
+   }
+  },
+  "notes": "No chambers: the Palestinian Legislative Council has been suspended since 2007 (Wikipedia; last election 25 Jan 2006), so no current composition exists and the chamber is left empty rather than filled with the 2006 results. Abbas and Mustafa from Wikipedia (Mustafa in office since 31 Mar 2024; the cabinet table lists Varsen Aghabekian as foreign minister since 23 Jun 2025). Official sites president.ps (403 to curl) and palestinecabinet.gov.ps / pmo.ps (no response) could not be read; WebFetch not tried on them. Cabinet taken from the Government of the State of Palestine article's current cabinet table (Mustafa Government); some names may not match ministry sites. Defence and Environment have no post in that table, so null. The Wikipedia rate-limited pages (429) for other cabinet articles were not retried.",
+  "sources": [
+   "https://en.wikipedia.org/w/index.php?title=Palestinian_Legislative_Council&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Government_of_the_State_of_Palestine&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Mohammad_Mustafa_(politician)&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Mahmoud_Abbas&action=raw"
+  ]
+ }
+]

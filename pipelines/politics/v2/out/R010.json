@@ -1,0 +1,288 @@
+[
+ {
+  "country": "Falkland Islands",
+  "system": {
+   "value": "Overseas territory with self-government; unitary, non-party Legislative Assembly under a British monarch (no parties)",
+   "source": "https://en.wikipedia.org/wiki/Falkland_Islands"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "King (UK monarch; represented in the territory by the Governor, Colin Martin-Reynolds, since 29 July 2025)",
+    "name": "Charles III",
+    "source": "https://en.wikipedia.org/wiki/Falkland_Islands"
+   },
+   "headOfGovernment": {
+    "title": "Chief Executive (with the Governor as head of government)",
+    "name": "Andrea Clausen",
+    "source": "https://en.wikipedia.org/wiki/Falkland_Islands"
+   }
+  },
+  "ruling": {
+   "value": "No political parties; independent MLAs (Executive Council: Jack Ford, Cheryl Roberts)",
+   "source": "https://assembly.gov.fk/legislative-assembly/about"
+  },
+  "chambers": [
+   {
+    "name": "Legislative Assembly of the Falkland Islands",
+    "type": "unicameral",
+    "total": 12,
+    "source": "https://en.wikipedia.org/wiki/Legislative_Assembly_of_the_Falkland_Islands",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Independent (elected members)",
+      "short": "Independent",
+      "seats": 8,
+      "position": null,
+      "side": "none",
+      "sideSource": "https://assembly.gov.fk/legislative-assembly/about"
+     },
+     {
+      "name": "Speaker",
+      "short": "Speaker",
+      "seats": 1,
+      "position": null,
+      "side": "none",
+      "sideSource": "https://assembly.gov.fk/legislative-assembly/about"
+     },
+     {
+      "name": "Ex officio members (non-voting)",
+      "short": "Ex officio",
+      "seats": 3,
+      "position": null,
+      "side": "none",
+      "sideSource": "https://assembly.gov.fk/legislative-assembly/about"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": null,
+    "source": null,
+    "note": "No Falklands minister: National and International Relations is a shared responsibility of all MLAs (MercoPress 15 Jan 2026); foreign affairs is a UK responsibility"
+   },
+   {
+    "role": "Defence",
+    "name": null,
+    "source": null,
+    "note": "No Falklands defence post; defence is a UK responsibility (Commander British Forces)"
+   },
+   {
+    "role": "Finance",
+    "name": null,
+    "source": null,
+    "note": "No MLA holds finance; the Director of Finance is an official, not a minister"
+   },
+   {
+    "role": "Interior",
+    "name": "Lewis Clifton",
+    "source": "https://en.mercopress.com/2026/01/15/falklands-legislative-assembly-portfolio-assignments",
+    "note": "Lead holder, Emergency Services and Island Security (Corporate Services deputy)"
+   },
+   {
+    "role": "Labour",
+    "name": null,
+    "source": null,
+    "note": "No labour portfolio in the 2025-2029 MLA portfolios"
+   },
+   {
+    "role": "Health",
+    "name": "Dot Gould",
+    "source": "https://en.mercopress.com/2026/01/15/falklands-legislative-assembly-portfolio-assignments",
+    "note": "Lead holder, Health and Social Services"
+   },
+   {
+    "role": "Environment",
+    "name": "Michael Goss",
+    "source": "https://en.mercopress.com/2026/01/15/falklands-legislative-assembly-portfolio-assignments",
+    "note": "Lead holder, Natural Resources (covers environment, fisheries, agriculture)"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-12-11",
+    "what": "General election (legislative, 8 of 8 elected seats)",
+    "source": "https://www.gov.fk/press/announcement-of-general-election-results/"
+   },
+   "next": {
+    "date": "2030-01-24",
+    "what": "General election: legal deadline (no date set), per Wikipedia infobox 'before 24 January 2030'",
+    "source": "https://en.wikipedia.org/wiki/2025_Falkland_Islands_general_election"
+   }
+  },
+  "notes": "ISSUE P069 (Governor missing, ex officio count): Governor added to the head of state title, from the Wikipedia Governor article and Colin Martin-Reynolds article (incumbent since 29 July 2025; Mercopress swearing-in report cited there, but mercopress.com returned 403 to curl). Official pages tried: gov.fk home and press index (curl and WebFetch; neither names the Governor or Chief Executive), gov.fk/about/ (404 or empty), gov.fk/governor (404), assembly.gov.fk/legislative-assembly/about (curl). No official page confirms the Governor, so the name is Wikipedia-sourced and the schema has no separate Governor slot. Ex officio count: the official assembly page says the Legislative Assembly is chaired by the Speaker and includes the eight elected MLAs, the Clerk of the Assembly and two ex officio members (Chief Executive and Financial Secretary); the Attorney General and CBFSAI attend but are not members. So the 3 non-voting rows are the Clerk, Chief Executive and Financial Secretary, consistent with the official page; the Wikipedia infobox total of 12 (Speaker + 8 MLAs + 3) is kept, with no change to seats. Rest unchanged from the first pass: Chief Executive Andrea Clausen (Wikipedia, not on an official page); portfolios from MercoPress 15 Jan 2026 (official portfolio PDF unreachable); next election by legal deadline, no date set. Checker flag left on purpose: 4 of 7 cabinet posts empty (Foreign affairs, Defence, Finance, Labour) because the Falklands have no ministers for them: foreign affairs and defence are UK responsibilities, finance has no MLA holder (Director of Finance is an official), and no labour portfolio exists in the 2025-2029 MLA portfolios (per each cabinet row's note).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Governor_of_the_Falkland_Islands",
+   "https://en.wikipedia.org/wiki/Colin_Martin-Reynolds",
+   "https://www.gov.fk/",
+   "https://www.gov.fk/press/",
+   "https://assembly.gov.fk/legislative-assembly/about"
+  ]
+ },
+ {
+  "country": "Faroe Islands",
+  "system": {
+   "value": "Self-governing territory of the Kingdom of Denmark; parliamentary representative democracy (constitutional monarchy)",
+   "source": "https://en.wikipedia.org/wiki/Politics_of_the_Faroe_Islands"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "King (of Denmark; head of state for the territory)",
+    "name": "Frederik X",
+    "source": "https://en.wikipedia.org/wiki/Politics_of_the_Faroe_Islands"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister (Løgmaður)",
+    "name": "Beinir Johannesen",
+    "source": "https://www.lms.fo/fo/kunning/tidindi/beinir-johannesen-nyggjur-loegmadur"
+   }
+  },
+  "ruling": {
+   "value": "Centre-left coalition: People's Party, Union Party and Social Democratic Party",
+   "source": "https://www.government.fo/en/the-government/ministers"
+  },
+  "chambers": [
+   {
+    "name": "Løgting",
+    "type": "unicameral",
+    "total": 33,
+    "source": "https://en.wikipedia.org/wiki/2026_Faroese_general_election",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "People's Party",
+      "short": "People's Party",
+      "seats": 9,
+      "side": "gov",
+      "sideSource": "https://www.government.fo/en/the-government/ministers",
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/wiki/2026_Faroese_general_election"
+     },
+     {
+      "name": "Union Party",
+      "short": "Union Party",
+      "seats": 7,
+      "side": "gov",
+      "sideSource": "https://www.government.fo/en/the-government/ministers",
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/wiki/2026_Faroese_general_election"
+     },
+     {
+      "name": "Social Democratic Party",
+      "short": "Social Democratic",
+      "seats": 6,
+      "side": "gov",
+      "sideSource": "https://www.government.fo/en/the-government/ministers",
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/wiki/2026_Faroese_general_election"
+     },
+     {
+      "name": "Republic",
+      "short": "Republic",
+      "seats": 6,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Politics_of_the_Faroe_Islands",
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/wiki/2026_Faroese_general_election"
+     },
+     {
+      "name": "Progress",
+      "short": "Progress",
+      "seats": 2,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Politics_of_the_Faroe_Islands",
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/wiki/2026_Faroese_general_election"
+     },
+     {
+      "name": "Centre Party",
+      "short": "Centre Party",
+      "seats": 2,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Politics_of_the_Faroe_Islands",
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/wiki/2026_Faroese_general_election"
+     },
+     {
+      "name": "Self-Government",
+      "short": "Sjálvstýri",
+      "seats": 1,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Politics_of_the_Faroe_Islands",
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/wiki/2026_Faroese_general_election"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Bárður á Steig Nielsen",
+    "source": "https://www.government.fo/en/the-government/ministers",
+    "note": "Deputy Prime Minister; Minister of Foreign Affairs and Fisheries"
+   },
+   {
+    "role": "Defence",
+    "name": null,
+    "source": null,
+    "note": "No defence post on the official ministers page (defence is handled within the Kingdom of Denmark)"
+   },
+   {
+    "role": "Finance",
+    "name": "Aksel V. Johannesen",
+    "source": "https://www.government.fo/en/the-government/ministers",
+    "note": "Minister of Finance"
+   },
+   {
+    "role": "Interior",
+    "name": null,
+    "source": null,
+    "note": "No interior post on the official ministers page"
+   },
+   {
+    "role": "Labour",
+    "name": null,
+    "source": null,
+    "note": "No labour post on the official ministers page; Social Affairs and Housing is held by Margit Stórá (not counted as Labour)"
+   },
+   {
+    "role": "Health",
+    "name": "Eyðdis Hartmann Niclasen",
+    "source": "https://www.government.fo/en/the-government/ministers",
+    "note": "Minister of Health and Energy"
+   },
+   {
+    "role": "Environment",
+    "name": null,
+    "source": null,
+    "note": "No environment post on the official ministers page"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2026-03-26",
+    "what": "Legislative election (Løgting)",
+    "source": "https://en.wikipedia.org/wiki/2026_Faroese_general_election"
+   },
+   "next": {
+    "date": "2030",
+    "what": "Løgting election (four-year term; no date set, so the legal deadline year)",
+    "source": "https://en.wikipedia.org/wiki/Politics_of_the_Faroe_Islands"
+   }
+  },
+  "notes": "Script's chamber 'Folketing' removed: it is Denmark's parliament (the Faroes elect 2 members to it), not the Faroese legislature. Løgting composition is the 26 March 2026 result as given in the 2026 Faroese general election article infobox (Wikipedia, read via curl); the official Løgting site (logting.fo) loaded but its seat totals were not parsed, and the government site (government.fo) returns 403 to curl but loaded via WebFetch. The results table in that article shows 2022 figures; the infobox figures are used. Positions for the parties are from the same article's party table (Wikipedia, not the infobox). Cabinet: government.fo/en/the-government/ministers lists 6 ministers (PM plus 5 ministers) via WebFetch; Trade and Industry (Jacob Vestergaard) and Children, Education, Research and Culture (Bárður á Lakjuni) are not among the 7 posts. Head of state is the King of Denmark (Frederik X) per the Wikipedia politics article; the High Commissioner (Lene Moyell Johansen) is a Danish appointee, not head of state. Next election: no date set in sources read; four-year term from 26 March 2026 gives 2030. Checker flag left on purpose: 4 of 7 cabinet posts empty (Defence, Interior, Labour, Environment) because the official ministers page has no such post. ISSUE P070 (Folketing replaced): already done in this record. The chamber is the Løgting, from the 2026 Faroese general election Wikipedia infobox (26 March 2026), and the Folketing is removed. The official logting.fo site loaded via curl but its seat totals were not parsed, so the figures stay Wikipedia-sourced. No change to seats or sides. Checker flag left on purpose: 4 of 7 cabinet posts empty (Defence, Interior, Labour, Environment), as explained in the cabinet rows.",
+  "sources": [
+   "https://www.government.fo/en/the-government/ministers",
+   "https://en.wikipedia.org/wiki/2026_Faroese_general_election",
+   "https://en.wikipedia.org/wiki/Politics_of_the_Faroe_Islands",
+   "https://www.lms.fo/fo/kunning/tidindi/beinir-johannesen-nyggjur-loegmadur",
+   "https://www.logting.fo/",
+   "https://www.logting.fo/"
+  ]
+ }
+]

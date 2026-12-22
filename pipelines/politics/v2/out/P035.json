@@ -1,0 +1,402 @@
+[
+ {
+  "country": "Burundi",
+  "system": {
+   "value": "Unitary presidential republic (president is head of state; a prime minister heads the government in the 2026 cabinet list)",
+   "source": "https://en.wikipedia.org/w/index.php?title=Politics_of_Burundi&action=raw"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Évariste Ndayishimiye",
+    "source": "https://www.presidence.gov.bi/le-president/"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Nestor Ntahontuye",
+    "source": "https://www.presidence.gov.bi/gouvernement/"
+   }
+  },
+  "ruling": {
+   "value": "CNDD–FDD (National Council for the Defence of Democracy–Forces for the Defence of Democracy)",
+   "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_(Burundi)&action=raw"
+  },
+  "chambers": [
+   {
+    "name": "Senate",
+    "type": "upper",
+    "total": 13,
+    "source": "https://en.wikipedia.org/w/index.php?title=Senate_(Burundi)&action=raw",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "National Council for the Defense of Democracy-Forces for the Defense of Democracy",
+      "short": "CNDD–FDD",
+      "seats": 10,
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Council_for_the_Defense_of_Democracy_%E2%80%93_Forces_for_the_Defense_of_Democracy&oldid=1388977452",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Politics_of_Burundi&action=raw"
+     },
+     {
+      "name": "Great Lakes Twa",
+      "short": "Twa",
+      "seats": 3,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_(Burundi)&action=raw"
+     }
+    ]
+   },
+   {
+    "name": "National Assembly",
+    "type": "lower",
+    "total": 111,
+    "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_(Burundi)&action=raw",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "National Council for the Defense of Democracy – Forces for the Defense of Democracy",
+      "short": "CNDD–FDD",
+      "seats": 108,
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Council_for_the_Defense_of_Democracy_%E2%80%93_Forces_for_the_Defense_of_Democracy&oldid=1388977452",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Politics_of_Burundi&action=raw"
+     },
+     {
+      "name": "Great Lakes Twa",
+      "short": "Twa",
+      "seats": 3,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_(Burundi)&action=raw"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Edouard Bizimana",
+    "source": "https://www.presidence.gov.bi/gouvernement/",
+    "note": "Minister of Foreign Affairs, Regional Integration and Development Cooperation"
+   },
+   {
+    "role": "Defence",
+    "name": "Marie Chantal Nijimbere",
+    "source": "https://www.presidence.gov.bi/gouvernement/",
+    "note": "Minister of National Defence and Veterans"
+   },
+   {
+    "role": "Finance",
+    "name": "Alain Ndikumana",
+    "source": "https://www.presidence.gov.bi/gouvernement/",
+    "note": "Minister of Finance, Budget and Digital Economy"
+   },
+   {
+    "role": "Interior",
+    "name": "Léonidas Ndaruzaniye",
+    "source": "https://www.presidence.gov.bi/gouvernement/",
+    "note": "Minister of Interior, Community Development and Public Security"
+   },
+   {
+    "role": "Labour",
+    "name": "Gabriel Nizigama",
+    "source": "https://www.presidence.gov.bi/gouvernement/",
+    "note": "Minister of Labour, Civil Service and Social Security"
+   },
+   {
+    "role": "Health",
+    "name": "Fidèle Nkezabahizi",
+    "source": "https://www.presidence.gov.bi/gouvernement/",
+    "note": "Minister of Public Health"
+   },
+   {
+    "role": "Environment",
+    "name": "Calinie Mbarushimana",
+    "source": "https://www.presidence.gov.bi/gouvernement/",
+    "note": "Minister of Environment, Agriculture and Livestock"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-06-05",
+    "what": "Legislative election",
+    "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_(Burundi)&action=raw"
+   },
+   "next": {
+    "date": "2027",
+    "what": "Presidential election (scheduled 2027; no day set in the sources read)",
+    "source": "https://presidence.gov.bi/2026/12/elections-de-2027-le-president-de-la-republique-echange-avec-le-corps-diplomatique-sur-les-preparatifs-du-scrutin/"
+   }
+  },
+  "notes": "Official pages read: presidence.gov.bi (/le-president/, /gouvernement/, news pages; curl and WebFetch both load), senat.bi (loads; names the Senate president Gervais Ndirakobuca, no party table). assemblee.bi did not connect from here (curl code 000, all tries), so the National Assembly and Senate compositions are from the Wikipedia infoboxes (raw wikitext read). National Assembly: infobox gives CNDD–FDD 108 and Twa 3 (sum 111); the article says 100 directly elected plus co-opted members, so total set to 111 instead of the script's 100. Senate: 13 seats, CNDD–FDD 10 and Twa 3, as the script had it. Twa seats are co-opted ethnic seats, not a government or opposition party: side none. Head of government: the official cabinet page lists a Premier Ministre (Nestor Ntahontuye). Cabinet names are taken from the official page's name-then-title list (read carefully: name precedes title). Last election: the 5 June 2025 legislative vote (Wikipedia). Next: presidential election in 2027 per the presidence news item; no day found, so YYYY only. Legislative next is July 2030 per Wikipedia. Posts and names as on the official cabinet page dated 2026. No notes of vacancy. Flags explained: Great Lakes Twa is side none and has position null (its Wikipedia infobox gives no position; co-opted ethnic seats, not a party in government or opposition).",
+  "sources": [
+   "https://www.presidence.gov.bi/le-president/",
+   "https://www.presidence.gov.bi/gouvernement/",
+   "https://presidence.gov.bi/2026/12/elections-de-2027-le-president-de-la-republique-echange-avec-le-corps-diplomatique-sur-les-preparatifs-du-scrutin/",
+   "https://senat.bi/",
+   "https://en.wikipedia.org/w/index.php?title=Politics_of_Burundi&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=National_Assembly_(Burundi)&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Senate_(Burundi)&action=raw"
+  ]
+ },
+ {
+  "country": "Nigeria",
+  "system": {
+   "value": "Federal presidential constitutional republic",
+   "source": "https://en.wikipedia.org/w/index.php?title=Politics_of_Nigeria&action=raw"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Bola Ahmed Tinubu",
+    "source": "https://www.statehouse.gov.ng/"
+   },
+   "headOfGovernment": {
+    "title": "President (also head of government)",
+    "name": "Bola Ahmed Tinubu",
+    "source": "https://www.statehouse.gov.ng/"
+   }
+  },
+  "ruling": {
+   "value": "All Progressives Congress (APC)",
+   "source": "https://en.wikipedia.org/w/index.php?title=Senate_of_Nigeria&action=raw"
+  },
+  "chambers": [
+   {
+    "name": "Senate of Nigeria",
+    "type": "upper",
+    "total": 109,
+    "source": "https://en.wikipedia.org/w/index.php?title=Senate_of_Nigeria&action=raw",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "All Progressives Congress",
+      "short": "All Progressives Congress",
+      "seats": 88,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=All_Progressives_Congress&oldid=1389910565",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Nigeria&action=raw"
+     },
+     {
+      "name": "African Democratic Congress",
+      "short": "African Democratic Congress",
+      "seats": 8,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Nigeria&action=raw"
+     },
+     {
+      "name": "People's Democratic Party",
+      "short": "People's Democratic Party",
+      "seats": 4,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Peoples_Democratic_Party_%28Nigeria%29&oldid=1388970051",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Nigeria&action=raw"
+     },
+     {
+      "name": "Nigeria Democratic Congress",
+      "short": "Nigeria Democratic Congress",
+      "seats": 3,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Nigeria_Democratic_Congress&oldid=1389041127",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Nigeria&action=raw"
+     },
+     {
+      "name": "All Progressives Grand Alliance",
+      "short": "All Progressives Grand Alliance",
+      "seats": 1,
+      "position": "big-tent",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=All_Progressives_Grand_Alliance&oldid=1388979856",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Nigeria&action=raw"
+     },
+     {
+      "name": "Accord",
+      "short": "Accord",
+      "seats": 1,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Accord_%28Nigeria%29&oldid=1392422479",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Nigeria&action=raw"
+     },
+     {
+      "name": "Vacant",
+      "short": "Vacant",
+      "seats": 3,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Nigeria&action=raw"
+     }
+    ]
+   },
+   {
+    "name": "House of Representatives",
+    "type": "lower",
+    "total": 360,
+    "source": "https://en.wikipedia.org/w/index.php?title=House_of_Representatives_(Nigeria)&action=raw",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "All Progressives Congress",
+      "short": "APC",
+      "seats": 242,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=All_Progressives_Congress&oldid=1389910565",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Nigeria&action=raw"
+     },
+     {
+      "name": "Peoples Democratic Party",
+      "short": "PDP",
+      "seats": 72,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Peoples_Democratic_Party_%28Nigeria%29&oldid=1388970051",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=House_of_Representatives_(Nigeria)&action=raw"
+     },
+     {
+      "name": "Labour Party",
+      "short": "LP",
+      "seats": 22,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Labour_Party_%28Nigeria%29&oldid=1392419362",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=House_of_Representatives_(Nigeria)&action=raw"
+     },
+     {
+      "name": "New Nigeria People's Party",
+      "short": "NNPP",
+      "seats": 15,
+      "position": "big-tent",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=New_Nigeria_People%27s_Party&oldid=1389030291",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=House_of_Representatives_(Nigeria)&action=raw"
+     },
+     {
+      "name": "All Progressives Grand Alliance",
+      "short": "APGA",
+      "seats": 5,
+      "position": "big-tent",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=All_Progressives_Grand_Alliance&oldid=1388979856",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=House_of_Representatives_(Nigeria)&action=raw"
+     },
+     {
+      "name": "Social Democratic Party",
+      "short": "SDP",
+      "seats": 2,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Social_Democratic_Party_%28Nigeria%29&oldid=1390474516",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=House_of_Representatives_(Nigeria)&action=raw"
+     },
+     {
+      "name": "African Democratic Congress",
+      "short": "ADC",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=House_of_Representatives_(Nigeria)&action=raw"
+     },
+     {
+      "name": "Young Progressives Party",
+      "short": "YPP",
+      "seats": 1,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Young_Progressives_Party&oldid=1389492652",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=House_of_Representatives_(Nigeria)&action=raw"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Bianca Odumegwu-Ojukwu",
+    "source": "https://en.wikipedia.org/w/index.php?title=Ministry_of_Foreign_Affairs_(Nigeria)&action=raw",
+    "note": "Minister of Foreign Affairs; official site https://www.mfa.gov.ng loads but its leadership names are not in the page text read; Wikipedia fallback"
+   },
+   {
+    "role": "Defence",
+    "name": "Christopher Gwabin Musa",
+    "source": "https://www.defence.gov.ng",
+    "note": "Minister of Defence (General, rtd)"
+   },
+   {
+    "role": "Finance",
+    "name": "Taiwo Oyedele",
+    "source": "https://www.finance.gov.ng",
+    "note": "Minister of Finance and Coordinating Minister of the Economy"
+   },
+   {
+    "role": "Interior",
+    "name": "Olubunmi Ojo",
+    "source": "https://www.statehouse.gov.ng/",
+    "note": "Minister of Interior, per a State House news caption; interior.gov.ng returned HTTP 503 and did not connect"
+   },
+   {
+    "role": "Labour",
+    "name": "Muhammad Maigari Dingyadi",
+    "source": "https://www.labour.gov.ng",
+    "note": "Minister of Labour and Employment"
+   },
+   {
+    "role": "Health",
+    "name": "Muhammad Ali Pate",
+    "source": "https://www.health.gov.ng",
+    "note": "Coordinating Minister of Health and Social Welfare"
+   },
+   {
+    "role": "Environment",
+    "name": "Balarabe Abbas Lawal",
+    "source": "https://www.environment.gov.ng",
+    "note": "Minister of Environment (ministry news of 10 April 2026)"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2023-02-25",
+    "what": "Presidential and National Assembly elections",
+    "source": "https://en.wikipedia.org/w/index.php?title=House_of_Representatives_(Nigeria)&action=raw"
+   },
+   "next": {
+    "date": "2027-01-16",
+    "what": "Presidential and National Assembly elections (INEC date)",
+    "source": "https://inecnigeria.org"
+   }
+  },
+  "notes": "Official pages read: statehouse.gov.ng (homepage, VP office; President Tinubu and VP Shettima in news), nass.gov.ng (loads but no party table read; senate.gov.ng returned 503), mfa.gov.ng, defence.gov.ng, finance.gov.ng, health.gov.ng, labour.gov.ng, environment.gov.ng, inecnigeria.org (INEC homepage: presidential/National Assembly election January 16, 2027; Wikipedia says 27 February 2027, the official date is used). Interior: interior.gov.ng 503, the State House caption names the minister. Foreign: the mfa.gov.ng leadership names are not in the HTML read; Wikipedia used. Senate: script seats total 109 but the party rows in the Wikipedia infobox (APC 88, ADC 8, PDP 4, NDC 3, APGA 1, Accord 1, vacant 3) add to 108; the missing seat is not identified in any source read, so it is left unexplained (not filled). Sides: APC is gov (president's party). Other parties: no coalition or support deal found in the sources read, so opp, source the Wikipedia article. Accord, APGA and YPP positions per the script. Last election 25 February 2023 (Wikipedia). Next: INEC 16 January 2027. The House article infobox sums to 360 (APC 242, PDP 72, LP 22, NNPP 15, APGA 5, SDP 2, ADC 1, YPP 1). Flag explained: African Democratic Congress position null (the script read no position from its infobox; left null, not filled from memory).",
+  "sources": [
+   "https://www.statehouse.gov.ng/",
+   "https://statehouse.gov.ng/office-of-the-vice-president/",
+   "https://www.nass.gov.ng/senate",
+   "https://www.mfa.gov.ng",
+   "https://www.defence.gov.ng",
+   "https://www.finance.gov.ng",
+   "https://www.labour.gov.ng",
+   "https://www.health.gov.ng",
+   "https://www.environment.gov.ng",
+   "https://inecnigeria.org",
+   "https://en.wikipedia.org/w/index.php?title=Politics_of_Nigeria&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Senate_of_Nigeria&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=House_of_Representatives_(Nigeria)&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Ministry_of_Foreign_Affairs_(Nigeria)&action=raw"
+  ]
+ }
+]

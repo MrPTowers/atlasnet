@@ -1,0 +1,318 @@
+{
+ "job": "R014",
+ "countries": [
+  {
+   "country": "Grenada",
+   "current": {
+    "country": "Grenada",
+    "system": {
+     "value": "Parliamentary constitutional monarchy (Commonwealth realm)",
+     "source": "https://en.wikipedia.org/wiki/Governor-General_of_Grenada"
+    },
+    "leaders": {
+     "headOfState": {
+      "title": "King (represented by the Governor-General, Dame Cécile La Grenade)",
+      "name": "Charles III",
+      "source": "https://en.wikipedia.org/wiki/Grenada"
+     },
+     "headOfGovernment": {
+      "title": "Prime Minister",
+      "name": "Dickon Mitchell",
+      "source": "https://www.gov.gd/"
+     }
+    },
+    "ruling": {
+     "value": "National Democratic Congress (single-party government)",
+     "source": "https://en.wikipedia.org/wiki/Grenada"
+    },
+    "chambers": [
+     {
+      "name": "Senate",
+      "type": "upper",
+      "total": 13,
+      "source": "https://en.wikipedia.org/w/index.php?title=Senate_%28Grenada%29&oldid=1389691197",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "National Democratic Congress",
+        "short": "National Democratic Congress",
+        "seats": 7,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Democratic_Congress_%28Grenada%29&oldid=1392065484",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Grenada"
+       },
+       {
+        "name": "New National Party",
+        "short": "New National Party",
+        "seats": 3,
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=New_National_Party_%28Grenada%29&oldid=1388969190",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/2026_Grenadian_general_election"
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 3,
+        "position": null,
+        "positionSource": null,
+        "side": "none",
+        "sideSource": null
+       }
+      ],
+      "asOf": "2026-12-21"
+     },
+     {
+      "name": "House of Representatives",
+      "type": "lower",
+      "total": 16,
+      "source": "https://en.wikipedia.org/wiki/2022_Grenadian_general_election",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "National Democratic Congress",
+        "short": "National Democratic Congress",
+        "seats": 9,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Democratic_Congress_%28Grenada%29&oldid=1392065484",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Grenada"
+       },
+       {
+        "name": "New National Party",
+        "short": "New National Party",
+        "seats": 6,
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=New_National_Party_%28Grenada%29&oldid=1388969190",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/2026_Grenadian_general_election"
+       },
+       {
+        "name": "List of speakers of the House of Representatives of Grenada",
+        "short": "Speaker",
+        "seats": 1,
+        "position": null,
+        "positionSource": null,
+        "side": "none",
+        "sideSource": null
+       }
+      ],
+      "asOf": "2026-12-21"
+     }
+    ],
+    "cabinet": [
+     {
+      "role": "Foreign affairs",
+      "name": "Tarlie Francis",
+      "source": "https://www.gov.gd/government/cabinet-ministers",
+      "note": "Minister for Foreign Affairs, Trade and Export Development (Senator)"
+     },
+     {
+      "role": "Defence",
+      "name": null,
+      "source": null,
+      "note": "No defence ministry; security sits with National Security (Dennis Cornwall)"
+     },
+     {
+      "role": "Finance",
+      "name": "David E. Andrew",
+      "source": "https://www.gov.gd/government/cabinet-ministers",
+      "note": "Minister for Finance and Economic Planning"
+     },
+     {
+      "role": "Interior",
+      "name": "Dennis Cornwall",
+      "source": "https://www.gov.gd/government/cabinet-ministers",
+      "note": "Minister for National Security, Home Affairs and Disaster Management (Senator)"
+     },
+     {
+      "role": "Labour",
+      "name": "Caris A. Degannes",
+      "source": "https://www.gov.gd/government/cabinet-ministers",
+      "note": "Minister for Youth, Department of Public Administration, Labor and Consumer Affairs"
+     },
+     {
+      "role": "Health",
+      "name": "Philip A. Telesford",
+      "source": "https://www.gov.gd/government/cabinet-ministers",
+      "note": "Minister for Health and Mental Wellness"
+     },
+     {
+      "role": "Environment",
+      "name": "Joseph Andall",
+      "source": "https://www.gov.gd/government/cabinet-ministers",
+      "note": "Minister for the Blue Economy, Marine Affairs, Climate Resilience and the Environment"
+     }
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-11-05",
+      "what": "House of Representatives general election (provisional, not certified)",
+      "source": "https://en.wikipedia.org/wiki/2026_Grenadian_general_election"
+     },
+     "next": {
+      "date": "2031",
+      "what": "House of Representatives general election (legal deadline: at most five years)",
+      "source": "https://www.gov.gd/government/the-house-of-representatives"
+     }
+    },
+    "notes": "Official pages read: gov.gd home, cabinet-ministers, the-house-of-representatives, the-senate (curl and WebFetch both loaded); gov.gd/government/prime-ministers loaded but has no current-data fields used. gg.gd is an unrelated site; no official Governor-General page was found, so the head of state comes from Wikipedia (Grenada, Governor-General of Grenada). House: the 2026 general election (5 Nov 2026, Wikipedia) reports NDC 14 and NNP 1, but the only sources found are provisional (Rio Times, Jamaica Observer/CMC); no certified count was found. Per the rule, the House keeps the 2022 composition (NDC 9, NNP 6, Speaker 1, Wikipedia 2022 election article) until a certified result is published; the script's 14/1 was replaced. Re-check the Electoral Office / official declaration. Defence: no defence ministry exists, so null. Interior is the National Security, Home Affairs ministry. Senate: 13 appointed members; the official Senate page lists the members and roles but not party labels, so the script's Wikipedia counts (NDC 7, NNP 3, independent 3) are kept, sourceType wikipedia. Its 'Independent' row and the Speaker are side none.",
+    "sources": [
+     "https://www.gov.gd/",
+     "https://www.gov.gd/government/cabinet-ministers",
+     "https://www.gov.gd/government/the-senate",
+     "https://www.gov.gd/government/the-house-of-representatives",
+     "https://www.gov.gd/government/prime-ministers",
+     "https://en.wikipedia.org/wiki/Grenada",
+     "https://en.wikipedia.org/wiki/Governor-General_of_Grenada",
+     "https://en.wikipedia.org/wiki/2022_Grenadian_general_election",
+     "https://en.wikipedia.org/wiki/2026_Grenadian_general_election",
+     "https://en.wikipedia.org/wiki/Cabinet_of_Grenada",
+     "https://en.wikipedia.org/w/index.php?title=Senate_%28Grenada%29&oldid=1389691197"
+    ]
+   },
+   "issues": [
+    "Grenada (P082): 5 Nov 2026 election only provisional (NDC 14, NNP 1): 2022 composition kept; recheck for the official declaration."
+   ]
+  },
+  {
+   "country": "Guernsey",
+   "current": {
+    "country": "Guernsey",
+    "system": {
+     "value": "parliamentary representative democratic British Crown dependency",
+     "source": "https://en.wikipedia.org/wiki/Politics_of_Guernsey"
+    },
+    "leaders": {
+     "headOfState": {
+      "title": "Lieutenant Governor",
+      "name": "Richard Cripwell",
+      "source": "https://en.wikipedia.org/wiki/Lieutenant_Governor_of_Guernsey"
+     },
+     "headOfGovernment": {
+      "title": "President of the Policy and Resources Committee",
+      "name": "Lindsay de Sausmarez",
+      "source": "https://en.wikipedia.org/wiki/Politics_of_Guernsey"
+     }
+    },
+    "ruling": {
+     "value": "No ruling party: independent deputies govern through committees",
+     "source": "https://en.wikipedia.org/wiki/States_of_Guernsey"
+    },
+    "chambers": [
+     {
+      "name": "States of Guernsey",
+      "type": "unicameral",
+      "total": 40,
+      "source": "https://en.wikipedia.org/w/index.php?title=States_of_Guernsey&oldid=1388745925",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 35,
+        "position": null,
+        "positionSource": null,
+        "side": null,
+        "sideSource": null
+       },
+       {
+        "name": "Forward Guernsey",
+        "short": "Forward Guernsey",
+        "seats": 3,
+        "position": null,
+        "positionSource": null,
+        "side": null,
+        "sideSource": null
+       },
+       {
+        "name": "States of Alderney",
+        "short": "Alderney representatives",
+        "seats": 2,
+        "position": null,
+        "positionSource": null,
+        "side": null,
+        "sideSource": null
+       }
+      ],
+      "asOf": "2026-12-21"
+     }
+    ],
+    "cabinet": [
+     {
+      "role": "Foreign affairs",
+      "name": "Lindsay de Sausmarez",
+      "source": "https://en.wikipedia.org/wiki/Policy_%26_Resources_Committee",
+      "note": "President of the Policy and Resources Committee; the committee covers external relations and international affairs (Wikipedia objectives). No separate foreign affairs post in the committee list on parliament.gg."
+     },
+     {
+      "role": "Defence",
+      "name": null,
+      "source": null,
+      "note": "No defence committee in the committee list (parliament.gg System of Government); not sourced."
+     },
+     {
+      "role": "Finance",
+      "name": "Lindsay de Sausmarez",
+      "source": "https://en.wikipedia.org/wiki/Policy_%26_Resources_Committee",
+      "note": "President of the Policy and Resources Committee; the committee covers fiscal policy and economic affairs (Wikipedia objectives). No separate finance committee exists in the list."
+     },
+     {
+      "role": "Interior",
+      "name": "Marc Leadbeater",
+      "source": "https://guernseypress.com/news/2025/07/05/states-elects-new-line-up-of-committee-presidents",
+      "note": "President of the Home Affairs Committee (elected 4 July 2025)"
+     },
+     {
+      "role": "Labour",
+      "name": "Tina Bury",
+      "source": "https://guernseypress.com/news/2025/07/05/states-elects-new-line-up-of-committee-presidents",
+      "note": "President of the Employment & Social Security Committee (elected 4 July 2025)"
+     },
+     {
+      "role": "Health",
+      "name": "George Oswald",
+      "source": "https://guernseypress.com/news/2025/07/05/states-elects-new-line-up-of-committee-presidents",
+      "note": "President of the Health & Social Care Committee (elected 4 July 2025)"
+     },
+     {
+      "role": "Environment",
+      "name": "Adrian Gabriel",
+      "source": "https://guernseypress.com/news/2025/07/05/states-elects-new-line-up-of-committee-presidents",
+      "note": "President of the Environment & Infrastructure Committee (elected 4 July 2025)"
+     }
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-06-18",
+      "what": "General election",
+      "source": "https://election2025.gg/"
+     },
+     "next": {
+      "date": "2030",
+      "what": "General election",
+      "source": "https://en.wikipedia.org/wiki/2025_Guernsey_general_election"
+     }
+    },
+    "notes": "Official pages tried: gov.gg (every path returned HTTP 500 to curl and WebFetch; gov.gg/people also blocked), royalcourt.gg and lieutenantgovernor.gg (no connection). Loaded: parliament.gg (deputies list, System of Government), election2025.gg (2025 result, 38 deputies, 19,686 votes). Leaders: Lt Governor and P&R president from Wikipedia (fallback); the Bailiff (Richard McMahon, presiding officer) is not a government post and is not listed. Cabinet posts are Guernsey committee presidents, from the Guernsey Press (not official; gov.gg blocked); the mapping of committees to the seven posts is ours. Chamber: seats kept from the script (Wikipedia): Independent 35, Forward Guernsey 3, Alderney representatives 2; the 2025 result (election2025.gg) has 38 deputies plus 2 Alderney representatives. The by-election 2026 (byelection2026.gg) changed the roster: parliament.gg lists Ross Le Brun, who is not on the 2025 list, so the party counts may be out of date; no official party breakdown after the by-election was found. Sides: Guernsey has no parties in government or opposition; no source says a side for any group, so all sides are null. Forward Guernsey and States of Alderney positions are null: their Wikipedia infoboxes have no political position. Head of state: the Crown (King) is represented by the Lieutenant Governor, de facto head of state (Wikipedia). Side flags in the checker (Independent, Forward Guernsey, States of Alderney) are the null sides explained above.",
+    "sources": [
+     "https://www.parliament.gg/members-and-constitution/deputies-and-representatives",
+     "https://www.parliament.gg/about/system-of-government",
+     "https://www.parliament.gg/",
+     "https://election2025.gg/",
+     "https://guernseypress.com/news/2025/07/05/states-elects-new-line-up-of-committee-presidents",
+     "https://guernseypress.com/news/2025/07/01/lindsay-de-sausmarez-elected-as-president-of-policy-and-resources",
+     "https://en.wikipedia.org/wiki/Politics_of_Guernsey",
+     "https://en.wikipedia.org/wiki/States_of_Guernsey",
+     "https://en.wikipedia.org/wiki/2025_Guernsey_general_election",
+     "https://en.wikipedia.org/wiki/Lieutenant_Governor_of_Guernsey",
+     "https://en.wikipedia.org/wiki/Policy_%26_Resources_Committee"
+    ]
+   },
+   "issues": [
+    "Guernsey (P085): consensus government, no party sides sourced (all null): consider 'none' for all; party counts may be stale after a 2026 by-election; cabinet from Guernsey Press (gov.gg 500)."
+   ]
+  }
+ ]
+}

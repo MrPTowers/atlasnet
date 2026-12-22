@@ -1,0 +1,396 @@
+[
+ {
+  "country": "Finland",
+  "system": {
+   "value": "Unitary parliamentary republic",
+   "source": "https://en.wikipedia.org/wiki/Politics_of_Finland"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Alexander Stubb",
+    "source": "https://www.presidentti.fi/en/"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Petteri Orpo",
+    "source": "https://en.wikipedia.org/wiki/Prime_Minister_of_Finland"
+   }
+  },
+  "ruling": {
+   "value": "National Coalition Party, Finns Party, Swedish People's Party and Christian Democrats (Orpo Cabinet, since 20 June 2023)",
+   "source": "https://en.wikipedia.org/wiki/Finnish_Government"
+  },
+  "chambers": [
+   {
+    "name": "Parliament of Finland",
+    "type": "unicameral",
+    "total": 200,
+    "source": "https://en.wikipedia.org/w/index.php?title=Parliament_of_Finland&oldid=1388741867",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "National Coalition Party",
+      "short": "National Coalition",
+      "seats": 48,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Coalition_Party&oldid=1392227634",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Finnish_Government"
+     },
+     {
+      "name": "Finns Party",
+      "short": "Finns",
+      "seats": 45,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Finns_Party&oldid=1388966975",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Finnish_Government"
+     },
+     {
+      "name": "Swedish People's Party of Finland",
+      "short": "Swedish People's",
+      "seats": 10,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Swedish_People%27s_Party_of_Finland&oldid=1388966700",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Finnish_Government"
+     },
+     {
+      "name": "Christian Democrats",
+      "short": "Christian Democrats",
+      "seats": 5,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Christian_Democrats_%28Finland%29&oldid=1390881924",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Finnish_Government"
+     },
+     {
+      "name": "Social Democratic Party of Finland",
+      "short": "Social Democratic",
+      "seats": 43,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Social_Democratic_Party_of_Finland&oldid=1391703135",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Finnish_Government"
+     },
+     {
+      "name": "Centre Party",
+      "short": "Centre",
+      "seats": 23,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Centre_Party_%28Finland%29&oldid=1389623100",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Finnish_Government"
+     },
+     {
+      "name": "Green League",
+      "short": "Green League",
+      "seats": 13,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Green_League&oldid=1391473598",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Finnish_Government"
+     },
+     {
+      "name": "Left Alliance",
+      "short": "Left Alliance",
+      "seats": 11,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Left_Alliance_%28Finland%29&oldid=1388966737",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Finnish_Government"
+     },
+     {
+      "name": "Movement Now",
+      "short": "Movement Now",
+      "seats": 1,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Movement_Now&oldid=1392130766",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Finnish_Government"
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": null
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Elina Valtonen",
+    "source": "https://en.wikipedia.org/wiki/Finnish_Government",
+    "note": "Minister for Foreign Affairs (National Coalition), since 20 June 2023"
+   },
+   {
+    "role": "Defence",
+    "name": "Antti Häkkänen",
+    "source": "https://en.wikipedia.org/wiki/Finnish_Government",
+    "note": "Minister of Defence (National Coalition), since 20 June 2023"
+   },
+   {
+    "role": "Finance",
+    "name": "Riikka Purra",
+    "source": "https://en.wikipedia.org/wiki/Finnish_Government",
+    "note": "Minister of Finance (Finns Party), since 20 June 2023; also Minister deputising for the Prime Minister"
+   },
+   {
+    "role": "Interior",
+    "name": "Mari Rantanen",
+    "source": "https://en.wikipedia.org/wiki/Finnish_Government",
+    "note": "Minister of the Interior (Finns Party), since 20 June 2023"
+   },
+   {
+    "role": "Labour",
+    "name": "Arto Satonen",
+    "source": "https://en.wikipedia.org/wiki/Finnish_Government",
+    "note": "Minister of Employment (National Coalition), since 20 June 2023"
+   },
+   {
+    "role": "Health",
+    "name": "Kaisa Juuso",
+    "source": "https://en.wikipedia.org/wiki/Finnish_Government",
+    "note": "Minister of Social Affairs and Health (Finns Party), since 20 June 2023"
+   },
+   {
+    "role": "Environment",
+    "name": "Kai Mykkänen",
+    "source": "https://en.wikipedia.org/wiki/Finnish_Government",
+    "note": "Minister of the Environment and Climate Change (National Coalition), since 20 June 2023"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2023-04-02",
+    "what": "Parliamentary election",
+    "source": "https://en.wikipedia.org/wiki/2023_Finnish_parliamentary_election"
+   },
+   "next": {
+    "date": "2027-04-18",
+    "what": "Parliamentary election",
+    "source": "https://en.wikipedia.org/wiki/2027_Finnish_parliamentary_election"
+   }
+  },
+  "notes": "Official pages tried: valtioneuvosto.fi (ministers, frontpage, Cloudflare block with WebFetch and curl), eduskunta.fi (503 maintenance page), vaalit.fi (Cloudflare block), um.fi, defmin.fi, vm.fi, intermin.fi, tem.fi, ym.fi, oikeusministerio.fi (403 to curl). presidentti.fi loaded (head of state, source official). Head of government, cabinet, ruling coalition and party sides rest on the English Wikipedia raw wikitext of Finnish Government and Prime Minister of Finland (current revision read 2026-12-21). Parliament composition kept from the script (Wikipedia Parliament of Finland infobox, 200 seats; sums check out). Election dates: 2023 from Wikipedia; 18 April 2027 from the 2027 article, which cites vaalit.fi (not loadable). Wikipedia cabinet table was used as is; no official confirmation of the 19 ministers.",
+  "sources": [
+   "https://www.presidentti.fi/en/",
+   "https://en.wikipedia.org/wiki/Finnish_Government",
+   "https://en.wikipedia.org/wiki/Prime_Minister_of_Finland",
+   "https://en.wikipedia.org/wiki/Politics_of_Finland",
+   "https://en.wikipedia.org/wiki/Parliament_of_Finland",
+   "https://en.wikipedia.org/wiki/2023_Finnish_parliamentary_election",
+   "https://en.wikipedia.org/wiki/2027_Finnish_parliamentary_election",
+   "https://en.wikipedia.org/wiki/Orpo_Cabinet"
+  ]
+ },
+ {
+  "country": "South Sudan",
+  "system": {
+   "value": "Presidential republic under a transitional power-sharing government (RTGoNU)",
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_South_Sudan"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Salva Kiir",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_South_Sudan"
+   },
+   "headOfGovernment": {
+    "title": "None separate (the President also heads the government)",
+    "name": "Salva Kiir",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_South_Sudan"
+   }
+  },
+  "ruling": {
+   "value": "SPLM in the Revitalized Transitional Government of National Unity, with SPLM-IO and SSOA",
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_South_Sudan"
+  },
+  "chambers": [
+   {
+    "name": "Council of States",
+    "type": "upper",
+    "total": 100,
+    "source": "https://en.wikipedia.org/wiki/Council_of_States_(South_Sudan)",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Sudan People's Liberation Movement",
+      "short": "SPLM",
+      "seats": 46,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Sudan_People%27s_Liberation_Movement&oldid=1391324309",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_South_Sudan"
+     },
+     {
+      "name": "Sudan People's Liberation Movement-in-Opposition",
+      "short": "SPLM-IO",
+      "seats": 27,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Sudan_People%27s_Liberation_Movement-in-Opposition&oldid=1390204973",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_South_Sudan"
+     },
+     {
+      "name": "South Sudan Opposition Alliance",
+      "short": "SSOA",
+      "seats": 10,
+      "position": "big-tent",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=South_Sudan_Opposition_Alliance&oldid=1389027960",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_South_Sudan"
+     },
+     {
+      "name": "Independents",
+      "short": "Independents",
+      "seats": 9,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": null
+     },
+     {
+      "name": "Vacant",
+      "short": "Vacant",
+      "seats": 8,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": null
+     }
+    ],
+    "asOf": "2026-12-21"
+   },
+   {
+    "name": "National Legislative Assembly",
+    "type": "lower",
+    "total": 550,
+    "source": "https://en.wikipedia.org/wiki/National_Legislature_(South_Sudan)",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Sudan People's Liberation Movement",
+      "short": "SPLM",
+      "seats": 332,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_South_Sudan",
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Sudan_People%27s_Liberation_Movement&oldid=1391324309"
+     },
+     {
+      "name": "Sudan People's Liberation Movement-in-Opposition",
+      "short": "SPLM-IO",
+      "seats": 128,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_South_Sudan",
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Sudan_People%27s_Liberation_Movement-in-Opposition&oldid=1390204973"
+     },
+     {
+      "name": "South Sudan Opposition Alliance",
+      "short": "SSOA",
+      "seats": 50,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_South_Sudan",
+      "position": "big-tent",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=South_Sudan_Opposition_Alliance&oldid=1389027960"
+     },
+     {
+      "name": "Independents",
+      "short": "Independents",
+      "seats": 30,
+      "side": "none",
+      "sideSource": null,
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Vacant",
+      "short": "Vacant",
+      "seats": 10,
+      "side": "none",
+      "sideSource": null,
+      "position": null,
+      "positionSource": null
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "James Pitia Morgan",
+    "source": "https://www.radiotamazuj.org/en/news/article/kiir-sacks-foreign-minister-intelligence-chief-in-latest-reshuffle",
+    "note": "Minister of Foreign Affairs and International Cooperation, appointed 29 April 2026 (Radio Tamazuj report; Wikipedia cabinet table lists him too)"
+   },
+   {
+    "role": "Defence",
+    "name": null,
+    "source": null,
+    "note": "Not settled: the Wikipedia cabinet table still lists Clement Juma here, but Radio Tamazuj (6 May 2026) says Kiir named Juma minister of agriculture and food security. No current Defence and Veterans Affairs minister found in sources read"
+   },
+   {
+    "role": "Finance",
+    "name": "Kuol Daniel Ayulo",
+    "source": "https://www.radiotamazuj.org/en/news/article/kiir-fires-finance-minister-army-chief-in-latest-government-changes",
+    "note": "Minister of Finance and Economic Planning, named 6 May 2026 (Radio Tamazuj report; Wikipedia cabinet table lists him too)"
+   },
+   {
+    "role": "Interior",
+    "name": "Aleu Ayieny Aleu",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_South_Sudan",
+    "note": "Minister of Interior (Wikipedia cabinet table; not checked against an official source)"
+   },
+   {
+    "role": "Labour",
+    "name": "James Hoth Mai",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_South_Sudan",
+    "note": "Minister of Labour (Wikipedia cabinet table; not checked against an official source)"
+   },
+   {
+    "role": "Health",
+    "name": "Sarah Cleto Rial",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_South_Sudan",
+    "note": "Minister of Health (Wikipedia cabinet table; not checked against an official source)"
+   },
+   {
+    "role": "Environment",
+    "name": "Mabior Garang De-Mabior",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_South_Sudan",
+    "note": "Minister of Environment and Forestry (Wikipedia cabinet table, citing a Sudans Post report of 26 Feb 2026)"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2010-04-11",
+    "what": "Southern Sudan general election (last national-level vote, before independence; voting 11-15 April 2010)",
+    "source": "https://en.wikipedia.org/wiki/National_Legislature_(South_Sudan)"
+   },
+   "next": {
+    "date": "2027-02-11",
+    "what": "General election",
+    "source": "https://en.wikipedia.org/wiki/2027_South_Sudanese_general_election"
+   }
+  },
+  "notes": "Official pages tried: presidency.gov.ss, gov.ss, parliament.gov.ss, nlas.gov.ss, mofa.gov.ss, mof.gov.ss, mod.gov.ss, mictps.gov.ss, mofep.gov.ss (no connection with curl). goss.org and moh.gov.ss load but show no minister or composition data (goss.org returned an unrelated page). Everything rests on Wikipedia (Cabinet of South Sudan, Council of States, National Legislature, 2027 election; raw wikitext read 2026-12-21) plus two Radio Tamazuj reshuffle reports. Script chamber fixed: the script read the whole National Legislature as one 650-seat unicameral body; the infobox has two houses: Council of States 100 seats (script's party figures kept, they add to 100) and National Legislative Assembly 550 seats (SPLM 332, SPLM-IO 128, SSOA 50, Independents 30 from the infobox). The NLA groups add to 540, so 10 seats are shown as Vacant: that is 550 minus the listed groups, not a sourced figure. Parties in the Council of States and the NLA are sided gov for SPLM, SPLM-IO and SSOA from the Wikipedia cabinet table (which lists SPLM-IO's Riek Machar as First Vice President and SSOA's Josephine Lagu as a Vice President); Machar's detention since 2025 is not checked. Last election: the 2010 Southern Sudan vote (Wikipedia gives 11-15 April 2010); it is the last national-level election, and no 2011-2026 national vote was held. Next: 11 February 2027 per Wikipedia (the legal date was set by the transitional arrangements; no official calendar read). Gaps: Defence minister (see cabinet note); Interior, Labour, Health and Environment are Wikipedia-only. Head of government: South Sudan has no separate prime minister.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cabinet_of_South_Sudan",
+   "https://en.wikipedia.org/wiki/Council_of_States_(South_Sudan)",
+   "https://en.wikipedia.org/wiki/National_Legislature_(South_Sudan)",
+   "https://en.wikipedia.org/wiki/Politics_of_South_Sudan",
+   "https://en.wikipedia.org/wiki/2027_South_Sudanese_general_election",
+   "https://www.radiotamazuj.org/en/news/article/kiir-sacks-foreign-minister-intelligence-chief-in-latest-reshuffle",
+   "https://www.radiotamazuj.org/en/news/article/kiir-fires-finance-minister-army-chief-in-latest-government-changes",
+   "https://www.sudanspost.com/environment-minister-mabior-garang-suspends-undersecretary-names-acting-replacement/"
+  ]
+ }
+]

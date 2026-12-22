@@ -1,0 +1,355 @@
+{
+ "job": "R018",
+ "countries": [
+  {
+   "country": "Hungary",
+   "current": {
+    "country": "Hungary",
+    "system": {
+     "value": "Unitary parliamentary republic",
+     "source": "https://en.wikipedia.org/wiki/Hungary"
+    },
+    "leaders": {
+     "headOfState": {
+      "title": "President",
+      "name": "András Baka",
+      "source": "https://www.keh.hu/en"
+     },
+     "headOfGovernment": {
+      "title": "Prime Minister",
+      "name": "Péter Magyar",
+      "source": "https://www.kormany.hu/en/government"
+     }
+    },
+    "ruling": {
+     "value": "TISZA (Tisza Party), Magyar government",
+     "source": "https://en.wikipedia.org/wiki/Magyar_government"
+    },
+    "chambers": [
+     {
+      "name": "National Assembly",
+      "type": "unicameral",
+      "total": 199,
+      "source": "https://en.wikipedia.org/wiki/National_Assembly_(Hungary)",
+      "sourceType": "wikipedia",
+      "asOf": "2026-12-21",
+      "parties": [
+       {
+        "name": "Tisza Party",
+        "short": "TISZA",
+        "seats": 141,
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/wiki/Tisza_Party",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Magyar_government"
+       },
+       {
+        "name": "Fidesz",
+        "short": "Fidesz",
+        "seats": 44,
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/wiki/Fidesz",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Hungary)"
+       },
+       {
+        "name": "Christian Democratic People's Party (Hungary)",
+        "short": "KDNP",
+        "seats": 8,
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/wiki/Christian_Democratic_People%27s_Party_(Hungary)",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Hungary)"
+       },
+       {
+        "name": "Our Homeland Movement",
+        "short": "MH",
+        "seats": 6,
+        "position": "far-right",
+        "positionSource": "https://en.wikipedia.org/wiki/Our_Homeland_Movement",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Hungary)"
+       }
+      ]
+     }
+    ],
+    "cabinet": [
+     {
+      "role": "Foreign affairs",
+      "name": "Anita Orbán",
+      "source": "https://www.kormany.hu/en/government",
+      "note": "Minister of Foreign Affairs (külügyminiszter); also Deputy Prime Minister"
+     },
+     {
+      "role": "Defence",
+      "name": "Romulusz Ruszin-Szendi",
+      "source": "https://www.kormany.hu/en/government",
+      "note": "Minister of Defence (honvédelmi miniszter)"
+     },
+     {
+      "role": "Finance",
+      "name": "András Kármán",
+      "source": "https://www.kormany.hu/en/government",
+      "note": "Minister of Finance (pénzügyminiszter)"
+     },
+     {
+      "role": "Interior",
+      "name": "Gábor Pósfai",
+      "source": "https://www.kormany.hu/en/government",
+      "note": "Minister of the Interior (belügyminiszter)"
+     },
+     {
+      "role": "Labour",
+      "name": null,
+      "source": null,
+      "note": "No labour portfolio in the Magyar government (kormany.hu). The Minister of Social and Family Affairs (szociális és családügyi miniszter) is Kátai-Németh Vilmos; not counted as Labour"
+     },
+     {
+      "role": "Health",
+      "name": "Zsolt Hegedűs",
+      "source": "https://www.kormany.hu/en/government",
+      "note": "Minister of Health (egészségügyi miniszter)"
+     },
+     {
+      "role": "Environment",
+      "name": "László Gajdos",
+      "source": "https://www.kormany.hu/en/government",
+      "note": "Minister responsible for the living environment (élő környezetért felelős miniszter)"
+     }
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-05-09",
+      "what": "Legislative election",
+      "source": "https://en.wikipedia.org/wiki/2026_Hungarian_parliamentary_election"
+     },
+     "next": {
+      "date": "2030-05",
+      "what": "Legislative election (legal deadline: by May 2030)",
+      "source": "https://en.wikipedia.org/wiki/National_Assembly_(Hungary)"
+     }
+    },
+    "notes": "Script chamber had no parties (flag: groups add to 0). Parties filled from the National Assembly Wikipedia infobox (TISZA 141, Fidesz 44, KDNP 8, MH 6 = 199); Government (141) and Opposition (58) headings from the same infobox. Official pages tried: parlament.hu (CAPTCHA page, no composition read), valasztas.hu (home page read; no certified-results page for 2026 located, so certification is not confirmed from an official page; the Assembly has met since 9 May 2026 per the Wikipedia Magyar government article), kormany.hu/en/government (loads, page text is Hungarian; ministers and ministries read from it; separate ministry sites not fetched). Head of state from keh.hu/en. Cabinet names are the ministers' names as listed on kormany.hu, written in English name order. Labour: null (no labour ministry). Positions: TISZA 'Centre-right', Fidesz 'Right-wing', KDNP 'Right-wing', MH 'Far-right' from each party's English Wikipedia infobox.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Hungary",
+     "https://en.wikipedia.org/wiki/National_Assembly_(Hungary)",
+     "https://en.wikipedia.org/wiki/Magyar_government",
+     "https://www.kormany.hu/en/government",
+     "https://www.keh.hu/en",
+     "https://www.valasztas.hu/",
+     "https://www.parlament.hu/en/web/house-of-the-national-assembly",
+     "https://en.wikipedia.org/wiki/2026_Hungarian_parliamentary_election",
+     "https://en.wikipedia.org/wiki/Tisza_Party",
+     "https://en.wikipedia.org/wiki/Fidesz",
+     "https://en.wikipedia.org/wiki/Christian_Democratic_People%27s_Party_(Hungary)",
+     "https://en.wikipedia.org/wiki/Our_Homeland_Movement"
+    ]
+   },
+   "issues": [
+    "Hungary (P092): Assembly filled from Wikipedia after the 9 May 2026 election (TISZA 141, Fidesz 44, KDNP 8, MH 6); certification not confirmed officially (parlament.hu CAPTCHA)."
+   ]
+  },
+  {
+   "country": "Indonesia",
+   "current": {
+    "country": "Indonesia",
+    "system": {
+     "value": "Unitary presidential republic",
+     "source": "https://en.wikipedia.org/wiki/Indonesia"
+    },
+    "leaders": {
+     "headOfState": {
+      "title": "President",
+      "name": "Prabowo Subianto",
+      "source": "https://www.setneg.go.id"
+     },
+     "headOfGovernment": {
+      "title": "None (the president is head of government)",
+      "name": null,
+      "source": null
+     }
+    },
+    "ruling": {
+     "value": "Advanced Indonesia Coalition Plus (KIM Plus)",
+     "source": "https://en.wikipedia.org/wiki/Advanced_Indonesia_Coalition"
+    },
+    "chambers": [
+     {
+      "name": "Regional Representative Council",
+      "type": "upper",
+      "total": 152,
+      "source": "https://en.wikipedia.org/w/index.php?title=Regional_Representative_Council&oldid=1388743594",
+      "sourceType": "wikipedia",
+      "asOf": "2026-12-21",
+      "parties": []
+     },
+     {
+      "name": "House of Representatives",
+      "type": "lower",
+      "total": 580,
+      "source": "https://en.wikipedia.org/w/index.php?title=House_of_Representatives_%28Indonesia%29&oldid=1392028513",
+      "sourceType": "wikipedia",
+      "asOf": "2026-12-21",
+      "parties": [
+       {
+        "name": "Golkar",
+        "short": "Golkar",
+        "seats": 102,
+        "position": "big-tent",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Golkar&oldid=1392027857",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Indonesia"
+       },
+       {
+        "name": "Gerindra Party",
+        "short": "Gerindra",
+        "seats": 86,
+        "position": "far-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Gerindra_Party&oldid=1390586974",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Indonesia"
+       },
+       {
+        "name": "National Awakening Party",
+        "short": "PKB",
+        "seats": 68,
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Awakening_Party&oldid=1391897465",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Indonesia"
+       },
+       {
+        "name": "National Mandate Party",
+        "short": "PAN",
+        "seats": 48,
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Mandate_Party&oldid=1371616659",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Indonesia"
+       },
+       {
+        "name": "Democratic Party",
+        "short": "Democratic",
+        "seats": 44,
+        "position": null,
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Party_%28Indonesia%29&oldid=1388976021",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Indonesia"
+       },
+       {
+        "name": "NasDem Party",
+        "short": "NasDem",
+        "seats": 69,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=NasDem_Party&oldid=1380990586",
+        "side": "support",
+        "sideSource": "https://en.wikipedia.org/wiki/NasDem_Party"
+       },
+       {
+        "name": "Prosperous Justice Party",
+        "short": "PKS",
+        "seats": 53,
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Prosperous_Justice_Party&oldid=1388984571",
+        "side": "support",
+        "sideSource": "https://en.wikipedia.org/wiki/Prosperous_Justice_Party"
+       },
+       {
+        "name": "Indonesian Democratic Party of Struggle",
+        "short": "PDI-P",
+        "seats": 110,
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Indonesian_Democratic_Party_of_Struggle&oldid=1388968266",
+        "side": null,
+        "sideSource": null
+       }
+      ]
+     }
+    ],
+    "cabinet": [
+     {
+      "role": "Foreign affairs",
+      "name": "Arrmanatha Christiawan Nasir",
+      "source": "https://setneg.go.id/baca/index/presiden_prabowo_lantik_menteri_dan_wakil_menteri_kabinet_merah_putih_di_istana_negara",
+      "note": "Menteri Luar Negeri; sworn in 1 October 2026, Keppres 104/P of 2026. Replaced Sugiono."
+     },
+     {
+      "role": "Defence",
+      "name": "Sjafrie Sjamsoeddin",
+      "source": "https://www.kemhan.go.id",
+      "note": "Menteri Pertahanan (Menhan). The official site gives 'Sjafrie'; full name from the Wikipedia cabinet article (https://en.wikipedia.org/wiki/Cabinet_of_Indonesia)."
+     },
+     {
+      "role": "Finance",
+      "name": "Suahasil Nazara",
+      "source": "https://www.setneg.go.id/baca/index/presiden_prabowo_lantik_suahasil_nazara_sebagai_menteri_keuangan",
+      "note": "Menteri Keuangan; sworn in 14 September 2026, Keppres 97/P of 2026. Succeeded Purbaya Yudhi Sadewa."
+     },
+     {
+      "role": "Interior",
+      "name": "Tito Karnavian",
+      "source": "https://dukcapil.kemendagri.go.id/page/read/menteri-dalam-negeri-dari-masa-ke-masa",
+      "note": "Menteri Dalam Negeri; term listed as 23 Oktober 2019 - Sekarang."
+     },
+     {
+      "role": "Labour",
+      "name": "Yassierli",
+      "source": "https://kemnaker.go.id/news/detail/menaker-beberkan-langkah-pemerintah-perkuat-kesejahteraan-dan-pelindungan-pekerja",
+      "note": "Menteri Ketenagakerjaan (Menaker); official article dated 1 August 2026."
+     },
+     {
+      "role": "Health",
+      "name": "Budi Gunadi Sadikin",
+      "source": "https://kemkes.go.id/id/kembali-jadi-menteri-kesehatan-budi-ungkap-3-pesan-khusus-dari-presiden-prabowo",
+      "note": "Menteri Kesehatan; sworn in again 21 October 2024."
+     },
+     {
+      "role": "Environment",
+      "name": "Mohammad Jumhur Hidayat",
+      "source": "https://setneg.go.id/baca/index/presiden_prabowo_lantik_hanif_faisol_nurofiq_mohammad_jumhur_hidayat_dan_hasan_nasbi",
+      "note": "Menteri Lingkungan Hidup / Kepala Badan Pengendalian Lingkungan Hidup; sworn in 27 April 2026, Keppres 51/P of 2026."
+     }
+    ],
+    "elections": {
+     "last": {
+      "date": "2024-02-14",
+      "what": "Legislative and presidential elections",
+      "source": "https://en.wikipedia.org/wiki/2024_Indonesian_general_election"
+     },
+     "next": {
+      "date": "2029",
+      "what": "Legislative and presidential elections (no date set yet; five-year cycle)",
+      "source": "https://www.kpu.go.id/berita/baca/13430/mulai-rancang-tahapan-pemilu-dan-pilkada-2029-di-pertengahan-2026"
+     }
+    },
+    "notes": "Head of state: setneg.go.id (official, read via curl; news dated Dec 2026) confirms Prabowo. No separate head of government. Official URLs tried: dpr.go.id (403 to curl; the English page /en/tentang-dpr read via WebFetch), old.dpr.go.id (DNS failure, so its faction table could not be read), presidenri.go.id (403), setneg.go.id, kemlu.go.id (JS page, no text), kemenkeu.go.id, kemendagri.go.id, kemnaker.go.id, kemkes.go.id, kemhan.go.id, dpd.go.id, kpu.go.id, menlh.go.id (no connection). Ministry pages do not print minister names in plain text except where linked above. Finance and Foreign: Wikipedia cabinet table lists different (older) names; the official setneg/Keppres pages were used instead. DPR seats kept from the script (Wikipedia). The official en.dpr.go.id page gives only 580 members and 8 factions, no seat counts; the seats also match the official DPR faction page as quoted in a search result, which I could not open. DPD (Regional Representative Council): members are non-partisan, so no party rows (checker 'seats add to 0' is expected); total 152 from Wikipedia. PDI-P side null: Wikipedia infobox lists national affiliation 'None' and a 'Pro-government' faction line, which does not settle its side. Democratic Party position null: its Wikipedia infobox has no political position in the script (note only). Cabinet: Wikipedia lists 7 coordinating ministers and 41 ministers; the 7 posts above are the official ones read. Ruling: Wikipedia Advanced Indonesia Coalition article ('Government Coalition'). Elections: presidential and legislative both 14 Feb 2024.",
+    "sources": [
+     "https://www.setneg.go.id",
+     "https://setneg.go.id/baca/index/presiden_prabowo_lantik_menteri_dan_wakil_menteri_kabinet_merah_putih_di_istana_negara",
+     "https://www.setneg.go.id/baca/index/presiden_prabowo_lantik_suahasil_nazara_sebagai_menteri_keuangan",
+     "https://setneg.go.id/baca/index/presiden_prabowo_lantik_hanif_faisol_nurofiq_mohammad_jumhur_hidayat_dan_hasan_nasbi",
+     "https://www.kemhan.go.id",
+     "https://dukcapil.kemendagri.go.id/page/read/menteri-dalam-negeri-dari-masa-ke-masa",
+     "https://kemnaker.go.id/news/detail/menaker-beberkan-langkah-pemerintah-perkuat-kesejahteraan-dan-pelindungan-pekerja",
+     "https://kemkes.go.id/id/kembali-jadi-menteri-kesehatan-budi-ungkap-3-pesan-khusus-dari-presiden-prabowo",
+     "https://www.dpr.go.id/en/tentang-dpr",
+     "https://www.kpu.go.id/berita/baca/13430/mulai-rancang-tahapan-pemilu-dan-pilkada-2029-di-pertengahan-2026",
+     "https://en.wikipedia.org/wiki/Indonesia",
+     "https://en.wikipedia.org/wiki/Cabinet_of_Indonesia",
+     "https://en.wikipedia.org/wiki/Advanced_Indonesia_Coalition",
+     "https://en.wikipedia.org/wiki/2024_Indonesian_general_election",
+     "https://en.wikipedia.org/wiki/House_of_Representatives_(Indonesia)",
+     "https://en.wikipedia.org/wiki/Regional_Representative_Council",
+     "https://en.wikipedia.org/wiki/NasDem_Party",
+     "https://en.wikipedia.org/wiki/Prosperous_Justice_Party",
+     "https://en.wikipedia.org/wiki/Indonesian_Democratic_Party_of_Struggle",
+     "https://en.wikipedia.org/wiki/Ministry_of_Finance_(Indonesia)",
+     "https://en.wikipedia.org/wiki/Purbaya_Yudhi_Sadewa"
+    ]
+   },
+   "issues": [
+    "checker: Regional Representative Council: seats add to 0, total 152"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "job": "P111",
+ "countries": [
+  {
+   "country": "Latvia",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Latvia&oldid=1392248182",
+    "chambers": [
+     {
+      "name": "Saeima",
+      "article": "Saeima",
+      "type": "unicameral",
+      "total": 100,
+      "source": "https://en.wikipedia.org/w/index.php?title=Saeima&oldid=1388743171",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "United List",
+        "short": "AS",
+        "seats": 41,
+        "article": "United List",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Second Kulbergs cabinet) (51)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=United_List&oldid=1391093310"
+       },
+       {
+        "name": "National Alliance",
+        "short": "NA",
+        "seats": 10,
+        "article": "National Alliance (Latvia)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Second Kulbergs cabinet) (51)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Alliance_%28Latvia%29&oldid=1391512315"
+       },
+       {
+        "name": "Latvia First",
+        "short": "LPV",
+        "seats": 17,
+        "article": "Latvia First",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (49)",
+        "position": "far-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Latvia_First&oldid=1389032069"
+       },
+       {
+        "name": "Sovereign Power",
+        "short": "SV / AJ",
+        "seats": 15,
+        "article": "Sovereign Power (Latvia)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (49)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Sovereign_Power_%28Latvia%29&oldid=1392658674"
+       },
+       {
+        "name": "The Progressives",
+        "short": "PRO",
+        "seats": 10,
+        "article": "The Progressives (Latvia)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (49)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=The_Progressives_%28Latvia%29&oldid=1391954947"
+       },
+       {
+        "name": "New Unity",
+        "short": "JV",
+        "seats": 7,
+        "article": "New Unity",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (49)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=New_Unity&oldid=1392659394"
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  },
+  {
+   "country": "Western Sahara",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Western_Sahara&oldid=1391030410",
+    "chambers": []
+   }
+  }
+ ]
+}

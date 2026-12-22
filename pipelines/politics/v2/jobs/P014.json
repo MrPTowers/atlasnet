@@ -1,0 +1,95 @@
+{
+ "job": "P014",
+ "countries": [
+  {
+   "country": "Armenia",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Armenia&oldid=1390469012",
+    "chambers": [
+     {
+      "name": "National Assembly",
+      "article": "National Assembly (Armenia)",
+      "type": "unicameral",
+      "total": 105,
+      "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Armenia%29&oldid=1391301154",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Civil Contract",
+        "short": "Civil Contract",
+        "seats": 64,
+        "article": "Civil Contract (Armenia)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (64)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Civil_Contract_%28Armenia%29&oldid=1392705412"
+       },
+       {
+        "name": "Strong Armenia",
+        "short": "Strong Armenia",
+        "seats": 29,
+        "article": "Strong Armenia",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (41)",
+        "position": "big-tent",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Strong_Armenia&oldid=1390873813"
+       },
+       {
+        "name": "Armenia Alliance",
+        "short": "Armenia Alliance",
+        "seats": 12,
+        "article": "Armenia Alliance",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (41)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Armenia_Alliance&oldid=1390873571"
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  },
+  {
+   "country": "Malta",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Malta&oldid=1391998657",
+    "chambers": [
+     {
+      "name": "Parliament of Malta",
+      "article": "Parliament of Malta",
+      "type": "unicameral",
+      "total": 79,
+      "source": "https://en.wikipedia.org/w/index.php?title=Parliament_of_Malta&oldid=1388756614",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Labour Party",
+        "short": "Labour",
+        "seats": 42,
+        "article": "Labour Party (Malta)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (42)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Labour_Party_%28Malta%29&oldid=1388968788"
+       },
+       {
+        "name": "Nationalist Party",
+        "short": "Nationalist",
+        "seats": 37,
+        "article": "Nationalist Party (Malta)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (37)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Nationalist_Party_%28Malta%29&oldid=1389109212"
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  }
+ ]
+}

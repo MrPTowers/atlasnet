@@ -1,0 +1,557 @@
+[
+ {
+  "country": "Norway",
+  "system": {
+   "value": "Unitary parliamentary constitutional monarchy",
+   "source": "https://en.wikipedia.org/wiki/St%C3%B8re_Cabinet"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "King",
+    "name": "Haakon VIII",
+    "source": "https://www.regjeringen.no/en/whats-new/his-majesty-king-harald-v-has-died-the-prime-ministers-speech/id3171481/"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Jonas Gahr Støre",
+    "source": "https://en.wikipedia.org/wiki/St%C3%B8re_Cabinet"
+   }
+  },
+  "ruling": {
+   "value": "Labour Party government (Støre Cabinet), supported by Socialist Left, Centre, Red and Green",
+   "source": "https://en.wikipedia.org/wiki/St%C3%B8re_Cabinet"
+  },
+  "chambers": [
+   {
+    "name": "Storting",
+    "type": "unicameral",
+    "total": 169,
+    "source": "https://en.wikipedia.org/w/index.php?title=Storting&action=raw",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Labour Party",
+      "short": "Labour",
+      "seats": 53,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Labour_Party_%28Norway%29&oldid=1391526586",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/St%C3%B8re_Cabinet"
+     },
+     {
+      "name": "Socialist Left Party",
+      "short": "Socialist Left",
+      "seats": 9,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Socialist_Left_Party&oldid=1391626285",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/St%C3%B8re_Cabinet"
+     },
+     {
+      "name": "Centre Party",
+      "short": "Centre",
+      "seats": 9,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Centre_Party_%28Norway%29&oldid=1391611399",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/St%C3%B8re_Cabinet"
+     },
+     {
+      "name": "Red Party",
+      "short": "Red",
+      "seats": 9,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Red_Party_%28Norway%29&oldid=1391935021",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/St%C3%B8re_Cabinet"
+     },
+     {
+      "name": "Green Party",
+      "short": "Green",
+      "seats": 8,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Green_Party_%28Norway%29&oldid=1390530723",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/St%C3%B8re_Cabinet"
+     },
+     {
+      "name": "Progress Party",
+      "short": "Progress",
+      "seats": 47,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Progress_Party_%28Norway%29&oldid=1389228924",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/St%C3%B8re_Cabinet"
+     },
+     {
+      "name": "Conservative Party",
+      "short": "Conservative",
+      "seats": 24,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Conservative_Party_%28Norway%29&oldid=1388977292",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/St%C3%B8re_Cabinet"
+     },
+     {
+      "name": "Christian Democratic Party",
+      "short": "Christian Democratic",
+      "seats": 7,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Christian_Democratic_Party_%28Norway%29&oldid=1391522546",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/St%C3%B8re_Cabinet"
+     },
+     {
+      "name": "Liberal Party",
+      "short": "Liberal",
+      "seats": 3,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Liberal_Party_%28Norway%29&oldid=1389853537",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/St%C3%B8re_Cabinet"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Espen Barth Eide",
+    "source": "https://en.wikipedia.org/wiki/St%C3%B8re_Cabinet",
+    "note": "Minister of Foreign Affairs; in office since 16 Oct 2023"
+   },
+   {
+    "role": "Defence",
+    "name": "Tore O. Sandvik",
+    "source": "https://www.regjeringen.no/en/the-government/stores-government/id85843/",
+    "note": "Minister of Defence; listed by regjeringen.no members list from 11 Sep 2026 and in a Dec 2026 state secretary release (Andreas Flåm discharged as state secretary to Sandvik)"
+   },
+   {
+    "role": "Finance",
+    "name": "Jens Stoltenberg",
+    "source": "https://www.regjeringen.no/en/the-government/stores-government/id85843/",
+    "note": "Minister of Finance; listed by regjeringen.no members list from 11 Sep 2026; state secretary Trygve Losnedahl appointed to him from 5 Oct 2026. Earlier English regjeringen entry (Kamzy Gunaratnam) is resolved in favour of Stoltenberg"
+   },
+   {
+    "role": "Interior",
+    "name": "Astri Aas-Hansen",
+    "source": "https://en.wikipedia.org/wiki/St%C3%B8re_Cabinet",
+    "note": "Minister of Justice and Public Security (no separate interior ministry; nearest post)"
+   },
+   {
+    "role": "Labour",
+    "name": "Kjersti Stenseng",
+    "source": "https://en.wikipedia.org/wiki/St%C3%B8re_Cabinet",
+    "note": "Minister of Labour and Social Inclusion; since 16 Sep 2025"
+   },
+   {
+    "role": "Health",
+    "name": "Jan Christian Vestre",
+    "source": "https://en.wikipedia.org/wiki/St%C3%B8re_Cabinet",
+    "note": "Minister of Health and Care Services; since 19 Apr 2024"
+   },
+   {
+    "role": "Environment",
+    "name": "Sigrun Gjerløw Aasland",
+    "source": "https://en.wikipedia.org/wiki/St%C3%B8re_Cabinet",
+    "note": "Minister of Climate and Environment; since 11 Sep 2026"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-09-08",
+    "what": "Storting (parliamentary) election",
+    "source": "https://en.wikipedia.org/w/index.php?title=Storting&action=raw"
+   },
+   "next": {
+    "date": "2029",
+    "what": "Storting (parliamentary) election",
+    "source": "https://en.wikipedia.org/w/index.php?title=Storting&action=raw"
+   }
+  },
+  "notes": "Head of state: Harald V died 28 Aug 2026 and Haakon VIII succeeded (regjeringen.no PM statement on the death; NPR and OPB reports of 28 Aug 2026). kongehuset.no returned HTTP 429 to curl twice, so it was not read. Defence and Finance: regjeringen.no member pages return 403 to curl and WebFetch, so these were checked through WebSearch snippets of regjeringen.no pages (members list from 11 Sep 2026; state secretary changes Oct and Dec 2026); the Støre Cabinet Wikipedia article agrees. Seats unchanged from the script (2025 election); stortinget.no gave no composition. Support parties per the Storting article's 'Supported by' heading, as before. ",
+  "sources": [
+   "https://en.wikipedia.org/w/index.php?title=Harald_V&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Storting&action=raw",
+   "https://en.wikipedia.org/wiki/St%C3%B8re_Cabinet",
+   "https://www.npr.org/2026/08/28/nx-s1-5947778/norways-king-Harald-v-dies-king-haakon-viii",
+   "https://www.opb.org/article/2026/08/28/norway-s-king-harald-v-dies-at-89-and-his-son-becomes-king-haakon-viii",
+   "https://www.regjeringen.no/en/the-government/stores-government/id85843/",
+   "https://www.regjeringen.no/en/whats-new/changes-in-the-government/id3172378/",
+   "https://www.regjeringen.no/en/whats-new/his-majesty-king-harald-v-has-died-the-prime-ministers-speech/id3171481/",
+   "https://www.stortinget.no/en/"
+  ]
+ },
+ {
+  "country": "Pakistan",
+  "system": {
+   "value": "Federal parliamentary Islamic republic",
+   "source": "https://en.wikipedia.org/w/index.php?title=Pakistan&action=raw"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Asif Ali Zardari",
+    "source": "https://en.wikipedia.org/w/index.php?title=Pakistan&action=raw"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Shehbaz Sharif",
+    "source": "https://en.wikipedia.org/w/index.php?title=Pakistan&action=raw"
+   }
+  },
+  "ruling": {
+   "value": "PML(N)-led coalition with the PPP (Shehbaz Sharif government)",
+   "source": "https://en.wikipedia.org/w/index.php?title=Second_Shehbaz_Sharif_government&action=raw"
+  },
+  "chambers": [
+   {
+    "name": "Senate of Pakistan",
+    "type": "upper",
+    "total": 96,
+    "source": "https://en.wikipedia.org/w/index.php?title=Senate_of_Pakistan&action=raw",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Pakistan People's Party",
+      "short": "PPP",
+      "seats": 26,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Pakistan_People%27s_Party&oldid=1391176619",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Pakistan&action=raw"
+     },
+     {
+      "name": "Pakistan Muslim League",
+      "short": "PMLN",
+      "seats": 20,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Pakistan_Muslim_League_%E2%80%93_Nawaz&oldid=1392529029",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Pakistan&action=raw"
+     },
+     {
+      "name": "Balochistan Awami Party",
+      "short": "BAP",
+      "seats": 4,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Balochistan_Awami_Party&oldid=1390087426",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Pakistan&action=raw"
+     },
+     {
+      "name": "Muttahida Qaumi Movement-Pakistan",
+      "short": "MQM-P",
+      "seats": 3,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Muttahida_Qaumi_Movement_%E2%80%93_Pakistan&oldid=1392528586",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Pakistan&action=raw"
+     },
+     {
+      "name": "Awami National Party",
+      "short": "ANP",
+      "seats": 3,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Awami_National_Party&oldid=1388982785",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Pakistan&action=raw"
+     },
+     {
+      "name": "National Party",
+      "short": "NP",
+      "seats": 1,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Party_%28Pakistan%29&oldid=1389001635",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Pakistan&action=raw"
+     },
+     {
+      "name": "Pakistan Muslim League",
+      "short": "PML(Q)",
+      "seats": 1,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Pakistan_Muslim_League_%E2%80%93_Quaid&oldid=1388969250",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Pakistan&action=raw"
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 7,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Pakistan&action=raw"
+     },
+     {
+      "name": "Pakistan Tehreek-e-Insaf",
+      "short": "PTI",
+      "seats": 14,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Pakistan_Tehreek-e-Insaf&oldid=1390941755",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Pakistan&action=raw"
+     },
+     {
+      "name": "Jamiat Ulema-e-Islam",
+      "short": "JUI (F)",
+      "seats": 7,
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Jamiat_Ulema-e-Islam_%E2%80%93_F&oldid=1389009175",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Pakistan&action=raw"
+     },
+     {
+      "name": "Majlis Wahdat-e-Muslimeen",
+      "short": "MWM",
+      "seats": 1,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Majlis_Wahdat-e-Muslimeen&oldid=1389015872",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Pakistan&action=raw"
+     },
+     {
+      "name": "Sunni Ittehad Council",
+      "short": "SIC",
+      "seats": 1,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Sunni_Ittihad_Council&oldid=1389014256",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Pakistan&action=raw"
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 7,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Pakistan&action=raw"
+     },
+     {
+      "name": "Vacant",
+      "short": "Vacant",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Pakistan&action=raw"
+     }
+    ],
+    "asOf": "2026-12-21"
+   },
+   {
+    "name": "National Assembly of Pakistan",
+    "type": "lower",
+    "total": 336,
+    "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_of_Pakistan&action=raw",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Pakistan Muslim League",
+      "short": "PMLN",
+      "seats": 131,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Pakistan_Muslim_League_%E2%80%93_Nawaz&oldid=1392529029",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Second_Shehbaz_Sharif_government&action=raw"
+     },
+     {
+      "name": "Pakistan People's Party",
+      "short": "PPP",
+      "seats": 74,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Pakistan_People%27s_Party&oldid=1391176619",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Second_Shehbaz_Sharif_government&action=raw"
+     },
+     {
+      "name": "Muttahida Qaumi Movement – Pakistan",
+      "short": "MQM-P",
+      "seats": 22,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Muttahida_Qaumi_Movement_%E2%80%93_Pakistan&oldid=1392528586",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Second_Shehbaz_Sharif_government&action=raw"
+     },
+     {
+      "name": "Pakistan Muslim League",
+      "short": "PML(Q)",
+      "seats": 5,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Pakistan_Muslim_League_%E2%80%93_Quaid&oldid=1388969250",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Second_Shehbaz_Sharif_government&action=raw"
+     },
+     {
+      "name": "Independent politician",
+      "short": "IND",
+      "seats": 4,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Second_Shehbaz_Sharif_government&action=raw"
+     },
+     {
+      "name": "Istehkam-e-Pakistan Party",
+      "short": "IPP",
+      "seats": 4,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Second_Shehbaz_Sharif_government&action=raw"
+     },
+     {
+      "name": "Pakistan Muslim League",
+      "short": "PML(Z)",
+      "seats": 1,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Pakistan_Muslim_League_%E2%80%93_Zia&oldid=1388983821",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Second_Shehbaz_Sharif_government&action=raw"
+     },
+     {
+      "name": "Balochistan Awami Party",
+      "short": "BAP",
+      "seats": 1,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Balochistan_Awami_Party&oldid=1390087426",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Second_Shehbaz_Sharif_government&action=raw"
+     },
+     {
+      "name": "National Party",
+      "short": "NP",
+      "seats": 1,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Party_%28Pakistan%29&oldid=1389001635",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Second_Shehbaz_Sharif_government&action=raw"
+     },
+     {
+      "name": "Jamiat Ulema-e-Islam",
+      "short": "JUI (F)",
+      "seats": 10,
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Jamiat_Ulema-e-Islam_%E2%80%93_F&oldid=1389009175",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_of_Pakistan&action=raw"
+     },
+     {
+      "name": "Independent politician",
+      "short": "IND",
+      "seats": 75,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_of_Pakistan&action=raw"
+     },
+     {
+      "name": "Pashtunkhwa National Awami Party",
+      "short": "PKNAP",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_of_Pakistan&action=raw"
+     },
+     {
+      "name": "Majlis Wahdat-e-Muslimeen",
+      "short": "MWM",
+      "seats": 1,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Majlis_Wahdat-e-Muslimeen&oldid=1389015872",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_of_Pakistan&action=raw"
+     },
+     {
+      "name": "Pashtunkhwa Milli Awami Party",
+      "short": "PKMAP",
+      "seats": 1,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Pashtunkhwa_Milli_Awami_Party&oldid=1389222337",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_of_Pakistan&action=raw"
+     },
+     {
+      "name": "Vacant",
+      "short": "Vacant",
+      "seats": 5,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_of_Pakistan&action=raw"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Ishaq Dar",
+    "source": "https://en.wikipedia.org/w/index.php?title=Second_Shehbaz_Sharif_government&action=raw",
+    "note": "Deputy Prime Minister and Foreign Affairs"
+   },
+   {
+    "role": "Defence",
+    "name": "Khawaja Asif",
+    "source": "https://en.wikipedia.org/w/index.php?title=Second_Shehbaz_Sharif_government&action=raw"
+   },
+   {
+    "role": "Finance",
+    "name": "Muhammad Aurangzeb",
+    "source": "https://en.wikipedia.org/w/index.php?title=Second_Shehbaz_Sharif_government&action=raw",
+    "note": "Finance and Revenue"
+   },
+   {
+    "role": "Interior",
+    "name": "Mohsin Naqvi",
+    "source": "https://en.wikipedia.org/w/index.php?title=Second_Shehbaz_Sharif_government&action=raw",
+    "note": "Interior and Narcotics Control"
+   },
+   {
+    "role": "Labour",
+    "name": "Chaudhry Salik Hussain",
+    "source": "https://en.wikipedia.org/w/index.php?title=Second_Shehbaz_Sharif_government&action=raw",
+    "note": "Closest federal post: Overseas Pakistanis and Human Resource Development. Labour law is provincial; no federal labour ministry"
+   },
+   {
+    "role": "Health",
+    "name": "Syed Mustafa Kamal",
+    "source": "https://pid.gov.pk/site/press_detail/33332",
+    "note": "Federal Minister for National Health Services, Regulations and Coordination; per Pakistan Information Department releases of 2026 (press release page 33332 and others found by search; the page itself could not be opened from this network). Replaces the Wikipedia ministry article's Tarar (since 27 Feb 2025), which conflicts with the 2026 official releases"
+   },
+   {
+    "role": "Environment",
+    "name": "Musadik Malik",
+    "source": "https://en.wikipedia.org/w/index.php?title=Second_Shehbaz_Sharif_government&action=raw",
+    "note": "Climate Change and Environmental Coordination"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2024-02-08",
+    "what": "General election (National Assembly)",
+    "source": "https://en.wikipedia.org/w/index.php?title=2024_Pakistani_general_election&action=raw"
+   },
+   "next": {
+    "date": "2029-02-28",
+    "what": "General election (legal deadline: National Assembly term ends by 28 Feb 2029; no date set)",
+    "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_of_Pakistan&action=raw"
+   }
+  },
+  "notes": "Official sites tried: pakistan.gov.pk, na.gov.pk, presidency.gov.pk, cabinet.gov.pk (curl: no connection or 000), senate.gov.pk (loaded, gives chairman Syed Yousaf Raza Gilani but no party counts), ecp.gov.pk (500). Leaders, cabinet and ruling from Wikipedia (Pakistan infobox; 'Second Shehbaz Sharif government' article, which is a 2024 list; not verified against cabinet.gov.pk). Senate: script's groups added to 88 of 96; added the opposition Independents (7) and the one Vacant seat, which the Wikipedia infobox gives (Government 65, Opposition 30, Vacant 1). National Assembly: seats add to 336 (Government 243, opposition 93). The NA script row 'Pashtunkhwa National Awami Party' and 'Istehkam-e-Pakistan Party' have no infobox position (null, kept). Opposition independents (75, PTI-backed per the Wikipedia infobox) are set opp; the 4 government-aligned independents are gov (Wikipedia heading). Labour: no federal labour ministry; the nearest is Overseas Pakistanis and Human Resource Development (Chaudhry Salik Hussain). Pakistan independent rows renamed '(opposition bloc)' where they are opposition-aligned (Senate 7, National Assembly 75), so that each row keeps one side. Health: the conflict is settled for Syed Mustafa Kamal by 2026 Pakistan Information Department releases (WebSearch snippets; pid.gov.pk did not load via curl or WebFetch, TLS certificate error in WebFetch). The Chile item in this job's issues does not concern Pakistan; the Pakistan Independent rows already read 'Independent' and 'Independent politician' (no '(opposition bloc)' suffix), so nothing to rename.",
+  "sources": [
+   "https://en.wikipedia.org/w/index.php?title=2024_Pakistani_general_election&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Ministry_of_National_Health_Services,_Regulation_and_Coordination&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=National_Assembly_of_Pakistan&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Pakistan&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Second_Shehbaz_Sharif_government&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Senate_of_Pakistan&action=raw",
+   "https://pid.gov.pk/site/press_detail/33332"
+  ]
+ }
+]

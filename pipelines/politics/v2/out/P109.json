@@ -1,0 +1,293 @@
+[
+ {
+  "country": "Kyrgyzstan",
+  "system": {
+   "value": "Unitary presidential republic",
+   "source": "https://en.wikipedia.org/wiki/Kyrgyzstan"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Sadyr Japarov",
+    "source": "https://en.wikipedia.org/wiki/Kyrgyzstan"
+   },
+   "headOfGovernment": {
+    "title": "Chairman of the Cabinet of Ministers",
+    "name": "Adylbek Kasymaliev",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Ministers_of_the_Kyrgyz_Republic"
+   }
+  },
+  "ruling": {
+   "value": null,
+   "source": null
+  },
+  "chambers": [
+   {
+    "name": "Supreme Council",
+    "type": "unicameral",
+    "total": 90,
+    "source": "https://en.wikipedia.org/w/index.php?title=Supreme_Council_%28Kyrgyzstan%29&oldid=1388747512",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Mekenchil",
+      "short": "Mekenchil",
+      "seats": 19,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Mekenchil&oldid=1389030795",
+      "side": null,
+      "sideSource": null
+     },
+     {
+      "name": "Ata-Zhurt",
+      "short": "Ata-Zhurt",
+      "seats": 18,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Ata-Zhurt&oldid=1389010184",
+      "side": null,
+      "sideSource": null
+     },
+     {
+      "name": "Eldik",
+      "short": "Eldik",
+      "seats": 17,
+      "position": null,
+      "positionSource": null,
+      "side": null,
+      "sideSource": null
+     },
+     {
+      "name": "Ala-Too",
+      "short": "Ala-Too",
+      "seats": 15,
+      "position": null,
+      "positionSource": null,
+      "side": null,
+      "sideSource": null
+     },
+     {
+      "name": "Adilet Kyrgyzstan",
+      "short": "Adilet Kyrgyzstan",
+      "seats": 14,
+      "position": null,
+      "positionSource": null,
+      "side": null,
+      "sideSource": null
+     },
+     {
+      "name": "Independent politician",
+      "short": "Ungrouped",
+      "seats": 4,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Supreme_Council_(Kyrgyzstan)"
+     },
+     {
+      "name": "Vacant",
+      "short": "Vacant",
+      "seats": 3,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Supreme_Council_(Kyrgyzstan)"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Jeenbek Kulubayev",
+    "source": "https://en.wikipedia.org/wiki/Ministry_of_Foreign_Affairs_(Kyrgyzstan)",
+    "note": "Wikipedia infobox (incumbent since 22 April 2022); mfa.gov.kg not reachable"
+   },
+   {
+    "role": "Defence",
+    "name": "Ruslan Mukambetov",
+    "source": "https://en.wikipedia.org/wiki/Ministry_of_Defense_(Kyrgyzstan)",
+    "note": "Minister of Defense; Wikipedia infobox, not confirmed on official site (mil.kg not reachable)"
+   },
+   {
+    "role": "Finance",
+    "name": "Almaz Baketayev",
+    "source": "https://en.wikipedia.org/wiki/Ministry_of_Economy_and_Finance_(Kyrgyzstan)",
+    "note": "Ministry of Economy and Finance (combined post); Wikipedia infobox, not confirmed on official site"
+   },
+   {
+    "role": "Interior",
+    "name": "Ulan Niyazbekov",
+    "source": "https://en.wikipedia.org/wiki/Ministry_of_Internal_Affairs_(Kyrgyzstan)",
+    "note": "Minister of Internal Affairs; Wikipedia infobox, not confirmed on official site (mvd.gov.kg redirects to egov.kg, which names no minister)"
+   },
+   {
+    "role": "Labour",
+    "name": "Almaz Imangaziev",
+    "source": "https://mlsp.gov.kg/ministr-2/",
+    "note": "Minister of Labour, Social Security and Migration (official ministry page)"
+   },
+   {
+    "role": "Health",
+    "name": null,
+    "source": null,
+    "note": "minzdrav.gov.kg not reachable; no Wikipedia infobox name found"
+   },
+   {
+    "role": "Environment",
+    "name": null,
+    "source": null,
+    "note": "nature.gov.kg not reachable; no Wikipedia infobox name found"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-11-30",
+    "what": "Legislative election (Supreme Council)",
+    "source": "https://en.wikipedia.org/wiki/Supreme_Council_(Kyrgyzstan)"
+   },
+   "next": {
+    "date": "2030",
+    "what": "Legislative election (Supreme Council), by 2030 per Wikipedia",
+    "source": "https://en.wikipedia.org/wiki/Supreme_Council_(Kyrgyzstan)"
+   }
+  },
+  "notes": "Official pages tried: gov.kg (curl: no connection; WebFetch: certificate error), president.kg (loads, but no name on the page text read), kenesh.kg (loads, JS-rendered, no composition read), shailoo.gov.kg (loads, no composition read), mlsp.gov.kg (loaded: Labour minister), mfa.gov.kg (502), mvd.gov.kg (redirects to egov.kg). Head of state and PM come from Wikipedia. The Kasymaliev infobox and the cabinet article also list him as Head of the Presidential Administration; not verified, so only the chairmanship is given. Ruling party/coalition: no source read says which parties form the government or support it, so ruling and all party sides are null (Wikipedia gives no governing coalition for the 2025 Supreme Council). Chamber: the script's 90-seat composition matches the current Wikipedia article (last election 30 November 2025, the article also shows a 12 February 2026 date that I could not explain, so the 'last' date is the 2025 vote as the infobox gives it). Next: the infobox says 'By 2030'; the presidential term (elected January 2021) also falls due in 2027, not checked against an official source. Eldik, Ala-Too and Adilet Kyrgyzstan have no position in the script (no Wikipedia infobox position read). Health and Environment ministers not found.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kyrgyzstan",
+   "https://en.wikipedia.org/wiki/Supreme_Council_(Kyrgyzstan)",
+   "https://www.president.kg/en",
+   "https://www.kenesh.kg/en",
+   "https://www.shailoo.gov.kg/ru",
+   "https://mlsp.gov.kg/ministr-2/",
+   "https://mlsp.gov.kg/",
+   "https://en.wikipedia.org/wiki/Cabinet_of_Ministers_of_the_Kyrgyz_Republic",
+   "https://en.wikipedia.org/wiki/Ministry_of_Foreign_Affairs_(Kyrgyzstan)",
+   "https://en.wikipedia.org/wiki/Ministry_of_Defense_(Kyrgyzstan)",
+   "https://en.wikipedia.org/wiki/Ministry_of_Economy_and_Finance_(Kyrgyzstan)",
+   "https://en.wikipedia.org/wiki/Ministry_of_Internal_Affairs_(Kyrgyzstan)",
+   "https://egov.kg/ru/ministry/interior/",
+   "https://en.wikipedia.org/wiki/Adylbek_Kasymaliev"
+  ]
+ },
+ {
+  "country": "Vietnam",
+  "system": {
+   "value": "Unitary communist state",
+   "source": "https://en.wikipedia.org/wiki/Vietnam"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Tô Lâm",
+    "source": "https://chinhphu.vn/"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Lê Minh Hưng",
+    "source": "https://chinhphu.vn/"
+   }
+  },
+  "ruling": {
+   "value": "Communist Party of Vietnam",
+   "source": "https://en.wikipedia.org/wiki/Vietnam"
+  },
+  "chambers": [
+   {
+    "name": "National Assembly of Vietnam",
+    "type": "unicameral",
+    "total": 500,
+    "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_of_Vietnam&oldid=1391935358",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Communist Party of Vietnam",
+      "short": "CPV",
+      "seats": 482,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Vietnam"
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 18,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_of_Vietnam"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Lê Hoài Trung",
+    "source": "https://en.wikipedia.org/wiki/Ministry_of_Foreign_Affairs_(Vietnam)",
+    "note": "Wikipedia infobox; may predate the 2026 government, not confirmed on an official page"
+   },
+   {
+    "role": "Defence",
+    "name": "Phan Văn Giang",
+    "source": "https://en.wikipedia.org/wiki/Ministry_of_National_Defence_(Vietnam)",
+    "note": "Minister of National Defence (Gen.); Wikipedia infobox, may predate the 2026 government"
+   },
+   {
+    "role": "Finance",
+    "name": "Ngô Văn Tuấn",
+    "source": "https://en.wikipedia.org/wiki/Ministry_of_Finance_(Vietnam)",
+    "note": "Wikipedia infobox, may predate the 2026 government"
+   },
+   {
+    "role": "Interior",
+    "name": null,
+    "source": null,
+    "note": "Home Affairs ministry infobox has no minister name"
+   },
+   {
+    "role": "Labour",
+    "name": null,
+    "source": null,
+    "note": "Labour, Invalids and Social Affairs infobox has no minister name"
+   },
+   {
+    "role": "Health",
+    "name": null,
+    "source": null,
+    "note": "Health infobox has no minister name"
+   },
+   {
+    "role": "Environment",
+    "name": null,
+    "source": null,
+    "note": "Agriculture and Environment infobox has no minister name"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2026-03-15",
+    "what": "Legislative election (National Assembly)",
+    "source": "https://en.wikipedia.org/wiki/National_Assembly_of_Vietnam"
+   },
+   "next": {
+    "date": "2031",
+    "what": "Legislative election (National Assembly)",
+    "source": "https://en.wikipedia.org/wiki/National_Assembly_of_Vietnam"
+   }
+  },
+  "notes": "chinhphu.vn loads with curl (homepage names the PM and the President, dated 21/12/2026); its government members page is a 404, and quochoi.vn and na.gov.vn did not load. The Wikipedia ministry infoboxes are read but not confirmed against official pages, and the ministry sites were not reachable, so cabinet names may predate the April 2026 government (President and PM took office 7 April 2026 per Wikipedia). Interior, Labour, Health and Environment have no name in the Wikipedia infobox. The Communist Party is the ruling party (Wikipedia Vietnam). The 18 independents are side none (no alignment given). Seats are from the script's Wikipedia read; the 2026 election result (15 March 2026) is the 'last' date from Wikipedia and was not checked against the official result. Position of the CPV is null: the script read no 'Political position' for it (Communist Party of Vietnam infobox not checked further). Kyrgyz party positions for Eldik, Ala-Too and Adilet Kyrgyzstan are null: no Wikipedia infobox position was read for them.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vietnam",
+   "https://en.wikipedia.org/wiki/National_Assembly_of_Vietnam",
+   "https://chinhphu.vn/",
+   "https://en.wikipedia.org/wiki/President_of_Vietnam",
+   "https://en.wikipedia.org/wiki/Prime_Minister_of_Vietnam",
+   "https://en.wikipedia.org/wiki/Ministry_of_Foreign_Affairs_(Vietnam)",
+   "https://en.wikipedia.org/wiki/Ministry_of_National_Defence_(Vietnam)",
+   "https://en.wikipedia.org/wiki/Ministry_of_Finance_(Vietnam)"
+  ]
+ }
+]

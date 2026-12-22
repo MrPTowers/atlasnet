@@ -1,0 +1,472 @@
+[
+ {
+  "country": "Fiji",
+  "territory": false,
+  "system": {
+   "value": "Parliamentary republic",
+   "source": "https://en.wikipedia.org/wiki/Politics_of_Fiji"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Naiqama Lalabalavu",
+    "source": "https://en.wikipedia.org/wiki/Naiqama_Lalabalavu"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Sitiveni Rabuka",
+    "source": "https://en.wikipedia.org/wiki/Second_Rabuka_government"
+   }
+  },
+  "ruling": {
+   "value": "People's Alliance-led coalition (PA, NFP, SODELPA)",
+   "source": "https://en.wikipedia.org/wiki/Second_Rabuka_government"
+  },
+  "chambers": [
+   {
+    "name": "Parliament of Fiji",
+    "type": "unicameral",
+    "total": 55,
+    "source": "https://en.wikipedia.org/wiki/Parliament_of_Fiji",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "People's Alliance",
+      "short": "People's Alliance",
+      "seats": 21,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_Alliance_%28Fiji%29&oldid=1390107710",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Rabuka_government"
+     },
+     {
+      "name": "National Federation Party",
+      "short": "NFP",
+      "seats": 5,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Federation_Party&oldid=1390670121",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Rabuka_government"
+     },
+     {
+      "name": "Social Democratic Liberal Party",
+      "short": "SODELPA",
+      "seats": 3,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Social_Democratic_Liberal_Party&oldid=1389567051",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Rabuka_government"
+     },
+     {
+      "name": "Independents",
+      "short": "Independents",
+      "seats": 16,
+      "position": null,
+      "positionSource": null,
+      "note": "Current infobox: Independents 16 + PFP 10 (PFP founded 19 Jan 2026); script oldid predates it",
+      "side": "none",
+      "sideSource": null
+     },
+     {
+      "name": "People First Party",
+      "short": "PFP",
+      "seats": 10,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/wiki/People_First_Party_%28Fiji%29",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Parliament_of_Fiji"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Sitiveni Rabuka",
+    "source": "https://en.wikipedia.org/wiki/Template:Cabinet_of_Fiji/Members",
+    "note": "Prime Minister, listed with Foreign Affairs in the template"
+   },
+   {
+    "role": "Defence",
+    "name": "Pio Tikoduadua",
+    "source": "https://en.wikipedia.org/wiki/Template:Cabinet_of_Fiji/Members",
+    "note": "Defence and Veteran Affairs"
+   },
+   {
+    "role": "Finance",
+    "name": "Esrom Immanuel",
+    "source": "https://en.wikipedia.org/wiki/Template:Cabinet_of_Fiji/Members",
+    "note": "Minister for Finance"
+   },
+   {
+    "role": "Interior",
+    "name": "Ioane Naivalurua",
+    "source": "https://en.wikipedia.org/wiki/Template:Cabinet_of_Fiji/Members",
+    "note": "Minister for Policing (template lists no Home Affairs post; closest match, see notes)"
+   },
+   {
+    "role": "Labour",
+    "name": "Agni Deo Singh",
+    "source": "https://en.wikipedia.org/wiki/Template:Cabinet_of_Fiji/Members",
+    "note": "Employment, Productivity and Industrial Relations"
+   },
+   {
+    "role": "Health",
+    "name": "Atonio Lalabalavu",
+    "source": "https://en.wikipedia.org/wiki/Template:Cabinet_of_Fiji/Members",
+    "note": "Health and Medical Services"
+   },
+   {
+    "role": "Environment",
+    "name": "Mosese Bulitavu",
+    "source": "https://en.wikipedia.org/wiki/Mosese_Bulitavu",
+    "note": "Minister for Environment and Climate Change; Independent"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2022-12-14",
+    "what": "Legislative election (2022 Fijian general election)",
+    "source": "https://en.wikipedia.org/wiki/Parliament_of_Fiji"
+   },
+   "next": {
+    "date": "2027-02-06",
+    "what": "General election (legal deadline, no date set)",
+    "source": "https://en.wikipedia.org/wiki/Next_Fijian_general_election"
+   }
+  },
+  "notes": "Official sites tried: parliament.gov.fj (curl 307 to a JavaScript redirect page; WebFetch 307; the members page returns 307 to curl), fiji.gov.fj (Cabinet page: curl no response), statehouse.gov.fj and ec.org.fj (curl no response). All Fiji leadership, cabinet and seat facts are Wikipedia fallback (en, read 2026-12-21 via action=raw). President (second-pass check): Politics of Fiji infobox current_hos = Naiqama Lalabalavu; his article's infobox gives term start 12 November 2024 with Wiliame Katonivere as predecessor, so Katonivere is the former president and Lalabalavu is kept. Environment (conflict resolved): the cabinet template's Environment row names Mosese Bulitavu, and his own article says he is the current Minister for Environment and Climate Change (sworn 10 January 2025, Fiji Sun). The template's PA row also has a stray 'Climate Change and Environment' bullet under the Prime Minister's portfolios; it is read as a leftover, not a second minister. Seats: the Parliament of Fiji article infobox gives Government 29 (People's Alliance 21, NFP 5, SODELPA 3) and Opposition 26 (Independents 16, PFP 10), total 55; the script's Independents 26 is split accordingly and the PFP row is opposition. Independents set to side none: the infobox lists them in opposition, but the template shows independent ministers (Bulitavu, Naivalurua, Naupoto), so no single alignment is sourced. Interior: the template has no Home Affairs post; Ioane Naivalurua is listed as Minister for Policing, the nearest match; a human should confirm. Speaker Filimoni Jitoko and Opposition leader Inia Seruiratu per the Parliament infobox (not in output). Next election: infobox says 'By 6 February 2027' (legal deadline).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Politics_of_Fiji",
+   "https://en.wikipedia.org/wiki/Naiqama_Lalabalavu",
+   "https://en.wikipedia.org/wiki/Second_Rabuka_government",
+   "https://en.wikipedia.org/wiki/Template:Cabinet_of_Fiji/Members",
+   "https://en.wikipedia.org/wiki/Mosese_Bulitavu",
+   "https://en.wikipedia.org/wiki/Parliament_of_Fiji",
+   "https://en.wikipedia.org/wiki/People_First_Party_%28Fiji%29",
+   "https://en.wikipedia.org/wiki/Next_Fijian_general_election",
+   "https://en.wikipedia.org/w/index.php?title=Fiji&oldid=1392643232",
+   "https://en.wikipedia.org/w/index.php?title=Parliament_of_Fiji&oldid=1390687317"
+  ]
+ },
+ {
+  "country": "France",
+  "system": {
+   "value": "Semi-presidential republic",
+   "source": "https://en.wikipedia.org/wiki/Politics_of_France"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Emmanuel Macron",
+    "source": "https://en.wikipedia.org/wiki/Emmanuel_Macron"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Sébastien Lecornu",
+    "source": "https://en.wikipedia.org/wiki/Lecornu_governments"
+   }
+  },
+  "ruling": {
+   "value": "Centrist minority government (Renaissance, MoDem, Horizons ministers)",
+   "source": "https://en.wikipedia.org/wiki/Lecornu_governments"
+  },
+  "chambers": [
+   {
+    "name": "Senate",
+    "type": "upper",
+    "total": 348,
+    "source": "https://en.wikipedia.org/wiki/Senate_(France)",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Senate Republicans",
+      "short": "LR",
+      "seats": 124,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Senate_Republicans_%28France%29&oldid=1382876180",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/The_Republicans_(France)"
+     },
+     {
+      "name": "Centrist Union group",
+      "short": "UC",
+      "seats": 63,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/wiki/Union_of_Democrats_and_Independents",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_(France)"
+     },
+     {
+      "name": "European Democratic and Social Rally group",
+      "short": "RDSE",
+      "seats": 18,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/wiki/Radical_Party_of_the_Left",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_(France)"
+     },
+     {
+      "name": "Rally of Democrats, Progressive and Independent group",
+      "short": "RDPI",
+      "seats": 16,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_(France)"
+     },
+     {
+      "name": "The Independents – Republic and Territories group",
+      "short": "LIRT",
+      "seats": 15,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=The_Independents_%E2%80%93_Republic_and_Territories_group&oldid=1379083496",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_(France)"
+     },
+     {
+      "name": "Socialist group in the Senate",
+      "short": "SER",
+      "seats": 62,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/wiki/Socialist_Party_(France)",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_(France)"
+     },
+     {
+      "name": "Communist, Republican, Citizen and Ecologist group",
+      "short": "CRCE-K",
+      "seats": 18,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/wiki/French_Communist_Party",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_(France)"
+     },
+     {
+      "name": "Ecologist group",
+      "short": "GEST",
+      "seats": 15,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/wiki/The_Ecologists",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_(France)"
+     },
+     {
+      "name": "National Union for Territories Group",
+      "short": "UNT",
+      "seats": 15,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_(France)"
+     },
+     {
+      "name": "Administrative meeting of senators not appearing on the list of any group",
+      "short": "RASNAG",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_(France)"
+     }
+    ],
+    "asOf": "2026-12-21"
+   },
+   {
+    "name": "National Assembly",
+    "type": "lower",
+    "total": 577,
+    "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28France%29&oldid=1391934322",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Together for the Republic group",
+      "short": "EPR",
+      "seats": 92,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/wiki/Renaissance_(French_political_party)",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Lecornu_governments"
+     },
+     {
+      "name": "The Democrats group",
+      "short": "LD",
+      "seats": 36,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/wiki/Democratic_Movement_(France)",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Lecornu_governments"
+     },
+     {
+      "name": "Horizons group",
+      "short": "HOR",
+      "seats": 34,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Lecornu_governments"
+     },
+     {
+      "name": "National Rally group",
+      "short": "RN",
+      "seats": 123,
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/wiki/National_Rally",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(France)"
+     },
+     {
+      "name": "La France Insoumise group",
+      "short": "LFI",
+      "seats": 71,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/wiki/La_France_Insoumise",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(France)"
+     },
+     {
+      "name": "Socialists and affiliated group",
+      "short": "SOC",
+      "seats": 69,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/wiki/Socialist_Party_(France)",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(France)"
+     },
+     {
+      "name": "Republican Right group",
+      "short": "DR",
+      "seats": 49,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Republican_Right&oldid=1391107280",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/The_Republicans_(France)"
+     },
+     {
+      "name": "Ecologist Group",
+      "short": "E&S",
+      "seats": 38,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/wiki/The_Ecologists",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(France)"
+     },
+     {
+      "name": "Liberties, Independents, Overseas and Territories",
+      "short": "LIOT",
+      "seats": 22,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(France)"
+     },
+     {
+      "name": "Democratic and Republican Left group",
+      "short": "GDR",
+      "seats": 17,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(France)"
+     },
+     {
+      "name": "UDR group",
+      "short": "UDR",
+      "seats": 17,
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=UDR_%28parliamentary_group%29&oldid=1381658136",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(France)"
+     },
+     {
+      "name": "Non-Attached Members",
+      "short": "NI",
+      "seats": 9,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(France)"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Jean-Noël Barrot",
+    "source": "https://en.wikipedia.org/wiki/Lecornu_governments",
+    "note": "Minister for Europe and Foreign Affairs (MoDem)"
+   },
+   {
+    "role": "Defence",
+    "name": "Catherine Vautrin",
+    "source": "https://en.wikipedia.org/wiki/Lecornu_governments",
+    "note": "Minister of the Armed Forces"
+   },
+   {
+    "role": "Finance",
+    "name": "Roland Lescure",
+    "source": "https://en.wikipedia.org/wiki/Lecornu_governments",
+    "note": "Minister of Economics, Finance and Industrial and Digital Sovereignty"
+   },
+   {
+    "role": "Interior",
+    "name": "Laurent Nuñez",
+    "source": "https://en.wikipedia.org/wiki/Lecornu_governments",
+    "note": "Minister of the Interior"
+   },
+   {
+    "role": "Labour",
+    "name": "Jean-Pierre Farandou",
+    "source": "https://en.wikipedia.org/wiki/Lecornu_governments",
+    "note": "Minister of Labour, Employment and Economic Inclusion"
+   },
+   {
+    "role": "Health",
+    "name": "Stéphanie Rist",
+    "source": "https://en.wikipedia.org/wiki/Lecornu_governments",
+    "note": "Minister of Health, Families, Autonomy and Persons with Disabilities"
+   },
+   {
+    "role": "Environment",
+    "name": "Monique Barbut",
+    "source": "https://en.wikipedia.org/wiki/Lecornu_governments",
+    "note": "Minister of Ecological Transition"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2024-07-07",
+    "what": "Legislative election (second round)",
+    "source": "https://en.wikipedia.org/wiki/2024_French_legislative_election"
+   },
+   "next": {
+    "date": "2027-04-18",
+    "what": "Presidential election (first round, scheduled)",
+    "source": "https://en.wikipedia.org/wiki/2027_French_presidential_election"
+   }
+  },
+  "notes": "DECIDED by the project owner: The Republicans (LR; Senate group 'Senate Republicans' and Assembly 'Republican Right' group) = support in both chambers. Source stating it: the English Wikipedia article The Republicans (France), table of governments, row for 2024 legislature: 'Support (2025-present)' (read 2026-12-21 via action=raw), and it lists LR's Lecornu II stance: the party voted not to take part in the government (Lecornu article, 10 Oct 2025, LR ministers suspended). Official pages tried: gouvernement.fr and info.gouv.fr (HTTP 403 to curl and WebFetch), assemblee-nationale.fr composition (404 to curl), senat.fr groups page (404 to curl and WebFetch); leaders, cabinet and ruling are from the English Wikipedia article 'Lecornu governments', not verified against an official list. Assembly seats: script kept (2024 legislature, no dissolution found). Senate: script kept; the Senate article's 2026 chart matches the 348-seat split. Senate is indirectly elected, so 'last' uses the 2024 Assembly election. Sides for the Senate groups UC, RDSE, RDPI and LIRT as gov follow the Senate article's 'Senate Majority' heading, not a checked coalition list. Positions with no infobox value (left null): Horizons group, GDR, LIOT, RDPI and UNT Senate groups, Non-Attached Members (none). Centrist Union group uses the UDI infobox; RDSE uses the Radical Party of the Left infobox; GEST uses The Ecologists infobox. Checker flags left on purpose: RASNAG (Senate) and Non-Attached Members (Assembly) are side none (independents, no alignment) and have no position; UNT (Senate) and Horizons, GDR (Assembly) have no infobox position.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lecornu_governments",
+   "https://en.wikipedia.org/wiki/Politics_of_France",
+   "https://en.wikipedia.org/wiki/Emmanuel_Macron",
+   "https://en.wikipedia.org/wiki/Senate_(France)",
+   "https://en.wikipedia.org/wiki/National_Assembly_(France)",
+   "https://en.wikipedia.org/wiki/2024_French_legislative_election",
+   "https://en.wikipedia.org/wiki/2027_French_presidential_election",
+   "https://en.wikipedia.org/wiki/Renaissance_(French_political_party)",
+   "https://en.wikipedia.org/wiki/Democratic_Movement_(France)",
+   "https://en.wikipedia.org/wiki/National_Rally",
+   "https://en.wikipedia.org/wiki/La_France_Insoumise",
+   "https://en.wikipedia.org/wiki/Socialist_Party_(France)",
+   "https://en.wikipedia.org/wiki/The_Ecologists",
+   "https://en.wikipedia.org/wiki/French_Communist_Party",
+   "https://en.wikipedia.org/wiki/Radical_Party_of_the_Left",
+   "https://en.wikipedia.org/wiki/Union_of_Democrats_and_Independents",
+   "https://en.wikipedia.org/wiki/The_Republicans_(France)"
+  ]
+ }
+]

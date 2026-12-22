@@ -1,0 +1,257 @@
+[
+ {
+  "country": "Aruba",
+  "system": {
+   "value": "Parliamentary constitutional state, constituent country of the Kingdom of the Netherlands (Governor as King's representative)",
+   "source": "https://en.wikipedia.org/w/index.php?title=Politics_of_Aruba&action=raw"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "Governor (King's representative)",
+    "name": "Alfonso Boekhoudt",
+    "source": "https://www.gobierno.aw/en/governors-christmas-address-2026"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Mike Eman",
+    "source": "https://english.24ora.com/arthur-dowers-set-to-succeed-mike-eman-as-prime-minister/"
+   }
+  },
+  "ruling": {
+   "value": "AVP-FUTURO coalition (Eman cabinet, sworn in 28 March 2025)",
+   "source": "https://www.gobierno.aw/en/formateurs-present-coalition-agreement-to-governor"
+  },
+  "chambers": [
+   {
+    "name": "Parliament of Aruba",
+    "type": "unicameral",
+    "total": 21,
+    "sourceType": "wikipedia",
+    "source": "https://en.wikipedia.org/w/index.php?title=Parliament_of_Aruba&oldid=1388747151",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Aruban People's Party",
+      "short": "AVP",
+      "seats": 9,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Aruban_People%27s_Party&oldid=1388978950",
+      "side": "gov",
+      "sideSource": "https://www.gobierno.aw/en/formateurs-present-coalition-agreement-to-governor"
+     },
+     {
+      "name": "FUTURO",
+      "short": "FUTURO",
+      "seats": 3,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://www.gobierno.aw/en/formateurs-present-coalition-agreement-to-governor"
+     },
+     {
+      "name": "People's Electoral Movement",
+      "short": "MEP",
+      "seats": 8,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_Electoral_Movement_%28Aruba%29&oldid=1388978959",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Parliament_of_Aruba&action=raw"
+     },
+     {
+      "name": "Aruban Patriotic Party",
+      "short": "PPA",
+      "seats": 1,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Aruban_Patriotic_Party&oldid=1389565816",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Parliament_of_Aruba&action=raw"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": null,
+    "source": null,
+    "note": "Foreign affairs is a Kingdom responsibility, not an Aruban ministry"
+   },
+   {
+    "role": "Defence",
+    "name": null,
+    "source": null,
+    "note": "Defence is a Kingdom responsibility, not an Aruban ministry"
+   },
+   {
+    "role": "Finance",
+    "name": "Geoffrey Wever",
+    "source": "https://www.gobierno.aw/en/formateurs-present-coalition-agreement-to-governor",
+    "note": "Minister of Finance, Economic Affairs and Primary Sector (FUTURO)"
+   },
+   {
+    "role": "Interior",
+    "name": "Mike Eman",
+    "source": "https://www.gobierno.aw/en/formateurs-present-coalition-agreement-to-governor",
+    "note": "Prime Minister; Minister of General Affairs, Culture, Environment and Nature (closest to Interior; no separate interior ministry). Handover to Arthur Dowers planned 1 Jan 2027"
+   },
+   {
+    "role": "Labour",
+    "name": "Gervais Herde",
+    "source": "https://www.gobierno.aw/en/swearing-in-of-minister-herde",
+    "note": "Titled Minister of Labor, Energy and Integration in the official swearing-in notice (9 July 2025). The March 2025 nominee list gives labour to Wendrick Cicilia (Tourism, Transport and Labour); unresolved"
+   },
+   {
+    "role": "Health",
+    "name": "Melvin Wyatt-Ras",
+    "source": "https://www.gobierno.aw/en/formateurs-present-coalition-agreement-to-governor",
+    "note": "Minister of Health, Social Affairs and Elderly Care and Addiction Care (named Mervin in 24ora)"
+   },
+   {
+    "role": "Environment",
+    "name": "Mike Eman",
+    "source": "https://www.gobierno.aw/en/formateurs-present-coalition-agreement-to-governor",
+    "note": "Minister of General Affairs, Culture, Environment and Nature (Eman); handover to Arthur Dowers planned 1 Jan 2027"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2024-12-06",
+    "what": "General election (Parliament of Aruba)",
+    "source": "https://en.wikipedia.org/w/index.php?title=Parliament_of_Aruba&action=raw"
+   },
+   "next": {
+    "date": "2028-12",
+    "what": "General election: four-year term from 6 Dec 2024; no date set (month is an estimate of the legal deadline)",
+    "source": "https://en.wikipedia.org/w/index.php?title=Parliament_of_Aruba&action=raw"
+   }
+  },
+  "notes": "Head of government: the Governor is the de jure head; the Prime Minister leads the cabinet. Seats: script composition (AVP 9, MEP 8, FUTURO 3, PPA 1) is the 6 Dec 2024 result per the Wikipedia Parliament article; kept. Sides: AVP and FUTURO formed the government (formateurs' coalition agreement, gobierno.aw 26-03-2025); MEP and PPA are opposition (Wikipedia). Handover: 24ora (17 Dec 2026) reports Eman resigns and Arthur Dowers becomes PM on 1 Jan 2027; not on an official page, so Eman is kept as PM today. Cabinet: official sites tried: gobierno.aw (home, /en/government lists ministries without names, ministry pages list agencies only), parlamento.aw (no member list in the pages loaded by curl or WebFetch). Names from the official formateurs notice and swearing-in notice on gobierno.aw; Dowers and Wever cross-checked with 24ora. Labour and Environment unresolved as noted. Foreign affairs and Defence: Kingdom affairs, null. Governor Boekhoudt from gobierno.aw Christmas address notice. FUTURO position null: its Wikipedia infobox has no political position, so it stays null.",
+  "sources": [
+   "https://www.gobierno.aw/en/governors-christmas-address-2026",
+   "https://www.gobierno.aw/en/formateurs-present-coalition-agreement-to-governor",
+   "https://www.gobierno.aw/en/swearing-in-of-minister-herde",
+   "https://www.gobierno.aw/en/government",
+   "https://www.gobierno.aw/en",
+   "https://www.parlamento.aw/",
+   "https://english.24ora.com/new-government-team-ready-for-the-challenge-after-swearing-in-ceremony/",
+   "https://english.24ora.com/arthur-dowers-set-to-succeed-mike-eman-as-prime-minister/",
+   "https://arubanews.ca/rene-baba-herde-sworn-in-as-minister/",
+   "https://en.wikipedia.org/w/index.php?title=Politics_of_Aruba&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Parliament_of_Aruba&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Mike_Eman&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Prime_Minister_of_Aruba&action=raw"
+  ]
+ },
+ {
+  "country": "Marshall Islands",
+  "system": {
+   "value": "Presidential republic (president elected by the Nitijela from among its members; non-partisan legislature)",
+   "source": "https://en.wikipedia.org/w/index.php?title=Government_of_the_Marshall_Islands&action=raw"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Hilda Heine",
+    "source": "https://en.wikipedia.org/w/index.php?title=Hilda_Heine&action=raw"
+   },
+   "headOfGovernment": {
+    "title": "President (also head of government)",
+    "name": "Hilda Heine",
+    "source": "https://en.wikipedia.org/w/index.php?title=Hilda_Heine&action=raw"
+   }
+  },
+  "ruling": {
+   "value": "Heine government (no formal parties; Nitijela is officially non-partisan)",
+   "source": "https://marshallislandsjournal.com/president-hilda-confirms-cabinet/"
+  },
+  "chambers": [
+   {
+    "name": "Nitijela",
+    "type": "unicameral",
+    "total": 33,
+    "sourceType": "wikipedia",
+    "source": "https://en.wikipedia.org/w/index.php?title=2023_Marshallese_general_election&action=raw",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Independents (non-partisan)",
+      "short": "Ind.",
+      "seats": 33,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=2023_Marshallese_general_election&action=raw"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Kalani Kaneko",
+    "source": "https://marshallislandsjournal.com/president-hilda-confirms-cabinet/",
+    "note": "Minister of Foreign Affairs (Journal, Jan 2024); not re-checked since"
+   },
+   {
+    "role": "Defence",
+    "name": null,
+    "source": null,
+    "note": "No defence ministry; defence is provided under the Compact with the US"
+   },
+   {
+    "role": "Finance",
+    "name": "David Paul",
+    "source": "https://marshallislandsjournal.com/president-hilda-confirms-cabinet/",
+    "note": "Minister of Finance (Journal, Jan 2024)"
+   },
+   {
+    "role": "Interior",
+    "name": "Jess Gasper Jr.",
+    "source": "https://marshallislandsjournal.com/president-hilda-confirms-cabinet/",
+    "note": "Minister of Culture and Internal Affairs (Journal, Jan 2024)"
+   },
+   {
+    "role": "Labour",
+    "name": null,
+    "source": null,
+    "note": "No labour minister found in any source read"
+   },
+   {
+    "role": "Health",
+    "name": "Ota Kisino",
+    "source": "https://apps.who.int/gb/statements/WHA78/PDF/Marshall_Islands-PL.pdf",
+    "note": "Minister of Health and Human Services (WHO 2025 statement; appointed Jan 2024 per Journal). A 2026 low-quality site names Bremity Lakjohn; unverified"
+   },
+   {
+    "role": "Environment",
+    "name": null,
+    "source": null,
+    "note": "No environment minister found; Journal lists Minister-in-Assistance Bremity Lakjohn (Jan 2024) with no environment portfolio"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2023-11-20",
+    "what": "Nitijela general election",
+    "source": "https://en.wikipedia.org/w/index.php?title=2023_Marshallese_general_election&action=raw"
+   },
+   "next": {
+    "date": "2027-11-15",
+    "what": "Nitijela general election (scheduled per Wikipedia)",
+    "source": "https://en.wikipedia.org/w/index.php?title=Nitijela&action=raw"
+   }
+  },
+  "notes": "Official sites tried: rmiparliament.org (curl loads only a heading; WebFetch same), nitijela.gov.mh, rmigov.org and gov.mh (curl: no DNS, not reachable). Composition: Wikipedia 2023 election infobox, 33 members, all non-partisan; the script's parties list was empty and no party seat counts were found in any source, so one row of Independents with side none. Affiliated blocs (AKA, KEA, UPP, UDP) are unofficial and no seat counts were verified; so Governing Bloc will show all as none. Cabinet: Journal articles of Jan 2024 (swearing-in list, not official) are the only full source; Journal Jan 2025 changed Education only (Zackios). Ministers not re-verified since 2025 except Kaneko and Kisino. Finance, Interior and Health may be out of date. Labour and Environment null. Head of government: president. Next election date from Wikipedia's Nitijela article; no official date seen. Checker flag on 3 empty posts: Defence has no Marshall Islands ministry; Labour and Environment: no minister found in the sources read (Journal 2024/2025, CIA page, Wikipedia cabinet table without names); left null rather than guessed.",
+  "sources": [
+   "https://en.wikipedia.org/w/index.php?title=Hilda_Heine&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Nitijela&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=2023_Marshallese_general_election&action=raw",
+   "https://marshallislandsjournal.com/president-hilda-confirms-cabinet/",
+   "https://marshallislandsjournal.com/heines-cabinet-sworn/",
+   "https://marshallislandsjournal.com/tag/rmi-cabinet/",
+   "https://apps.who.int/gb/statements/WHA78/PDF/Marshall_Islands-PL.pdf",
+   "https://en.wikipedia.org/w/index.php?title=Government_of_the_Marshall_Islands&action=raw",
+   "https://www.rmiparliament.org/"
+  ]
+ }
+]

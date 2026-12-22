@@ -1,0 +1,410 @@
+[
+ {
+  "country": "Maldives",
+  "system": {
+   "value": "Unitary presidential republic",
+   "source": "https://en.wikipedia.org/w/index.php?title=Maldives&action=raw"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Mohamed Muizzu",
+    "source": "https://presidency.gov.mv/"
+   },
+   "headOfGovernment": {
+    "title": "President (no separate prime minister; the President heads the government)",
+    "name": "Mohamed Muizzu",
+    "source": "https://presidency.gov.mv/"
+   }
+  },
+  "ruling": {
+   "value": "People's National Congress with the Progressive Party of Maldives (PPM)",
+   "source": "https://en.wikipedia.org/w/index.php?title=2024_Maldivian_parliamentary_election&action=raw"
+  },
+  "chambers": [
+   {
+    "name": "People's Majlis",
+    "type": "unicameral",
+    "total": 93,
+    "sourceType": "wikipedia",
+    "source": "https://en.wikipedia.org/w/index.php?title=People's_Majlis&action=raw",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "People's National Congress",
+      "short": "PNC",
+      "seats": 74,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_National_Congress_%28Maldives%29&oldid=1392652073",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=2024_Maldivian_parliamentary_election&action=raw"
+     },
+     {
+      "name": "Maldivian Democratic Party",
+      "short": "MDP",
+      "seats": 13,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Maldivian_Democratic_Party&oldid=1388973010",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=2024_Maldivian_parliamentary_election&action=raw"
+     },
+     {
+      "name": "Maldives Development Alliance",
+      "short": "MDA",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://presidency.gov.mv/Government/Cabinet/16"
+     },
+     {
+      "name": "Jumhooree Party",
+      "short": "JP",
+      "seats": 1,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Jumhooree_Party&oldid=1389003507",
+      "side": "support",
+      "sideSource": "https://www.plus.mv/?p=157036"
+     },
+     {
+      "name": "Maldives National Party",
+      "short": "MNP",
+      "seats": 1,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Maldives_National_Party&oldid=1389032845",
+      "side": null,
+      "sideSource": null
+     },
+     {
+      "name": "Independent",
+      "short": "IND",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=People's_Majlis&action=raw"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Iruthisham Adam",
+    "source": "https://presidency.gov.mv/Government/Cabinet/16",
+    "note": "Minister of Foreign Affairs"
+   },
+   {
+    "role": "Defence",
+    "name": "Hassan Rasheed",
+    "source": "https://presidency.gov.mv/Government/Cabinet/16",
+    "note": "Minister of Defence and National Service"
+   },
+   {
+    "role": "Finance",
+    "name": "Hassan Zareer",
+    "source": "https://presidency.gov.mv/Government/Cabinet/16",
+    "note": "Minister of Finance and Public Enterprises"
+   },
+   {
+    "role": "Interior",
+    "name": "Ali Ihusaan",
+    "source": "https://presidency.gov.mv/Government/Cabinet/16",
+    "note": "Minister of Homeland Security, Labour and Technology"
+   },
+   {
+    "role": "Labour",
+    "name": "Ali Ihusaan",
+    "source": "https://presidency.gov.mv/Government/Cabinet/16",
+    "note": "Minister of Homeland Security, Labour and Technology"
+   },
+   {
+    "role": "Health",
+    "name": "Geela Ali",
+    "source": "https://presidency.gov.mv/Government/Cabinet/16",
+    "note": "Minister of Health, Family and Welfare"
+   },
+   {
+    "role": "Environment",
+    "name": "Ali Shareef",
+    "source": "https://presidency.gov.mv/Government/Cabinet/16",
+    "note": "Minister of Climate Change, Environment and Energy"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2024-04-21",
+    "what": "People's Majlis (parliamentary) election",
+    "source": "https://en.wikipedia.org/w/index.php?title=2024_Maldivian_parliamentary_election&action=raw"
+   },
+   "next": {
+    "date": "2028",
+    "what": "Presidential election (five-year term; the parliamentary election is due 2029)",
+    "source": "https://en.wikipedia.org/w/index.php?title=2023_Maldivian_presidential_election&action=raw"
+   }
+  },
+  "notes": "presidency.gov.mv loads with curl and shows the President, Vice President and the cabinet page (Cabinet/16, dated Dec 2026). majlis.gov.mv, elections.gov.mv and foreign.gov.mv return 403 to curl, so the People's Majlis seats and the sides come from Wikipedia (fallback). Sides: MDA is in the cabinet (Ahmed Shiyam, Minister of Fisheries, Agriculture and Ocean Resources). JP and MNP: support is inferred only from the 2024 PNC pact (the PNC stepped aside in Maamigili and North Maafannu for Qasim Ibrahim and Mohamed Nazim, per the 2024 election article), not a signed agreement; NOT CONFIRMED, check before publishing. MNP declared itself opposition to MDP in 2022. MDA position is null (no political position in its Wikipedia infobox). Independents: none. Interior and Labour share Ali Ihusaan's ministry. Environment: Ali Shareef (Climate Change, Environment and Energy). Last = the 2024 legislative election, which is later than the Sept 2023 presidential one. SECOND PASS. JP: Qasim Ibrahim publicly backs the PNC government (plus.mv, 14 Feb 2026: asks voters to support PNC candidates, says cooperation must be extended to President Muizzu; standard.mv also reports JP support for the administration). No signed support agreement was found, so JP is kept as 'support' on these public declarations; check before publishing. MNP: no source read states its current side. The 2024 pact was not a government support deal (the PNC stepped aside in seats for MNP's Mohamed Nazim, per the 2024 election article); Wikipedia's only MNP position statement is the 2022 declaration of opposition to the MDP coalition (Avas, 3 Nov 2022), which predates the PNC government. A web search reported MNP as a PNC coalition partner in April 2026 local elections, but the page it came from was not read, so the side is null. The check_out flag on MNP (side null) is left open on purpose. Owner's DECIDED line was not given for these rows. The Wikipedia wikitext and presidency.gov.mv were checked again; Wikipedia returned HTTP 429 at times. Mexico: the two Senate 'No party' seats are listed by Wikipedia on the government and opposition sides, and no source states the side of a seat without a party. The checker flags them as different sides; left open on purpose for the owner to decide (keep both rows as Wikipedia lists them, or set both to none).",
+  "sources": [
+   "https://presidency.gov.mv/",
+   "https://presidency.gov.mv/Government/Cabinet/16",
+   "https://en.wikipedia.org/w/index.php?title=Maldives&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Politics_of_the_Maldives&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=2024_Maldivian_parliamentary_election&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=2023_Maldivian_presidential_election&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=People's_Majlis&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=People's_National_Congress_(Maldives)&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Maldives_National_Party&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Maldives_Development_Alliance&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Jumhooree_Party&action=raw",
+   "https://www.plus.mv/?p=157036",
+   "https://standard.mv/?p=15290"
+  ]
+ },
+ {
+  "country": "Mexico",
+  "system": {
+   "value": "Federal presidential republic",
+   "source": "https://en.wikipedia.org/w/index.php?title=Elections_in_Mexico&action=raw"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Claudia Sheinbaum",
+    "source": "https://www.gob.mx/presidencia"
+   },
+   "headOfGovernment": {
+    "title": "President (head of government)",
+    "name": "Claudia Sheinbaum",
+    "source": "https://www.gob.mx/presidencia"
+   }
+  },
+  "ruling": {
+   "value": "Morena with the PVEM and PT (governing coalition)",
+   "source": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Mexico&action=raw"
+  },
+  "chambers": [
+   {
+    "name": "Senate of the Republic",
+    "type": "upper",
+    "total": 128,
+    "source": "https://en.wikipedia.org/w/index.php?title=Senate_of_the_Republic_%28Mexico%29&oldid=1388742713",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Morena",
+      "short": "Morena",
+      "seats": 66,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Morena_%28political_party%29&oldid=1392194086",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Mexico&action=raw"
+     },
+     {
+      "name": "Ecologist Green Party of Mexico",
+      "short": "PVEM",
+      "seats": 14,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Ecologist_Green_Party_of_Mexico&oldid=1390556430",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Mexico&action=raw"
+     },
+     {
+      "name": "Labor Party",
+      "short": "PT",
+      "seats": 6,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Labor_Party_%28Mexico%29&oldid=1388977223",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Mexico&action=raw"
+     },
+     {
+      "name": "No party",
+      "short": "No party",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Mexico&action=raw"
+     },
+     {
+      "name": "National Action Party",
+      "short": "PAN",
+      "seats": 21,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Action_Party_%28Mexico%29&oldid=1391809519",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_the_Republic_(Mexico)&action=raw"
+     },
+     {
+      "name": "Institutional Revolutionary Party",
+      "short": "PRI",
+      "seats": 13,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Institutional_Revolutionary_Party&oldid=1390541284",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_the_Republic_(Mexico)&action=raw"
+     },
+     {
+      "name": "Citizens' Movement",
+      "short": "MC",
+      "seats": 6,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Citizens%27_Movement_%28Mexico%29&oldid=1392341064",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_the_Republic_(Mexico)&action=raw"
+     },
+     {
+      "name": "No party",
+      "short": "No party",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_the_Republic_(Mexico)&action=raw"
+     }
+    ],
+    "asOf": "2026-12-21"
+   },
+   {
+    "name": "Chamber of Deputies",
+    "type": "lower",
+    "total": 500,
+    "source": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_%28Mexico%29&oldid=1388742429",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Morena",
+      "short": "Morena",
+      "seats": 254,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Morena_%28political_party%29&oldid=1392194086",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Mexico&action=raw"
+     },
+     {
+      "name": "Ecologist Green Party of Mexico",
+      "short": "PVEM",
+      "seats": 62,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Ecologist_Green_Party_of_Mexico&oldid=1390556430",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Mexico&action=raw"
+     },
+     {
+      "name": "Labor Party",
+      "short": "PT",
+      "seats": 49,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Labor_Party_%28Mexico%29&oldid=1388977223",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Mexico&action=raw"
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_(Mexico)&action=raw"
+     },
+     {
+      "name": "National Action Party",
+      "short": "PAN",
+      "seats": 69,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Action_Party_%28Mexico%29&oldid=1391809519",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_(Mexico)&action=raw"
+     },
+     {
+      "name": "Institutional Revolutionary Party",
+      "short": "PRI",
+      "seats": 36,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Institutional_Revolutionary_Party&oldid=1390541284",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_(Mexico)&action=raw"
+     },
+     {
+      "name": "Citizens' Movement",
+      "short": "MC",
+      "seats": 29,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Citizens%27_Movement_%28Mexico%29&oldid=1392341064",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_(Mexico)&action=raw"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Roberto Velasco Álvarez",
+    "source": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Mexico&action=raw",
+    "note": "Secretary of Foreign Affairs, since 1 April 2026"
+   },
+   {
+    "role": "Defence",
+    "name": "Ricardo Trevilla Trejo",
+    "source": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Mexico&action=raw",
+    "note": "Secretary of National Defense"
+   },
+   {
+    "role": "Finance",
+    "name": "Edgar Amador Zamora",
+    "source": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Mexico&action=raw",
+    "note": "Secretary of Finance and Public Credit, since 8 March 2025"
+   },
+   {
+    "role": "Interior",
+    "name": "Rosa Icela Rodríguez",
+    "source": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Mexico&action=raw",
+    "note": "Secretary of the Interior"
+   },
+   {
+    "role": "Labour",
+    "name": "Marath Baruch Bolaños López",
+    "source": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Mexico&action=raw",
+    "note": "Secretary of Labor and Social Welfare"
+   },
+   {
+    "role": "Health",
+    "name": "David Kershenobich Stalnikowitz",
+    "source": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Mexico&action=raw",
+    "note": "Secretary of Health"
+   },
+   {
+    "role": "Environment",
+    "name": "Alicia Bárcena",
+    "source": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Mexico&action=raw",
+    "note": "Secretary of Environment and Natural Resources"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2024-06-02",
+    "what": "General election (president, Senate, Chamber of Deputies)",
+    "source": "https://en.wikipedia.org/w/index.php?title=Elections_in_Mexico&action=raw"
+   },
+   "next": {
+    "date": "2027-06-06",
+    "what": "Chamber of Deputies (midterm) election",
+    "source": "https://en.wikipedia.org/w/index.php?title=2027_Mexican_legislative_election&action=raw"
+   }
+  },
+  "notes": "Chambers and party positions kept from the script (Wikipedia). Senate party sides follow Wikipedia's government/opposition headings; the Senate 'No party' seat is listed in the government bloc by Wikipedia. Official pages tried: www.gob.mx/presidencia (loads with curl; names the President as Presidenta Claudia Sheinbaum), www.gob.mx/sre and www.gob.mx/shcp (load with curl; no minister names in the text read), gob.mx/gabinete (404), senado.gob.mx (403), diputados.gob.mx and presidencia.gob.mx (no connection), ine.mx (loads; 2027 calendar not found in the text read). Cabinet names and posts are from Wikipedia 'Cabinet of Mexico' (fallback, marked). Head of government is the President (no separate prime minister). Next election 6 June 2027 is from the Wikipedia 2027 Mexican legislative election article; INE confirmation not read. Party positions null where the script had no infobox position (independents and 'No party' rows). Senate 'No party' appears twice (one seat in the government bloc, one in opposition) as Wikipedia lists them; the two seats have no party, so no single side can be sourced for them. Position null for the two 'No party' rows and for the Chamber 'Independent' row (no party infobox).",
+  "sources": [
+   "https://www.gob.mx/presidencia",
+   "https://en.wikipedia.org/w/index.php?title=Elections_in_Mexico&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Mexico&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=2027_Mexican_legislative_election&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Senate_of_the_Republic_(Mexico)&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_(Mexico)&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Senate_of_the_Republic_%28Mexico%29&oldid=1388742713",
+   "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_%28Mexico%29&oldid=1388742429"
+  ]
+ }
+]

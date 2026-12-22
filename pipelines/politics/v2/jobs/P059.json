@@ -1,0 +1,135 @@
+{
+ "job": "P059",
+ "countries": [
+  {
+   "country": "Dominica",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Dominica&oldid=1392376564",
+    "chambers": [
+     {
+      "name": "House of Assembly of Dominica",
+      "article": "House of Assembly of Dominica",
+      "type": "unicameral",
+      "total": 32,
+      "source": "https://en.wikipedia.org/w/index.php?title=House_of_Assembly_of_Dominica&oldid=1392087700",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Dominica Labour Party",
+        "short": "DLP",
+        "seats": 19,
+        "article": "Dominica Labour Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (24)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Dominica_Labour_Party&oldid=1392641151"
+       },
+       {
+        "name": "Government Senators",
+        "short": "Government Senators",
+        "seats": 5,
+        "article": null,
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (24)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Opposition Senators",
+        "short": "Opposition Senators",
+        "seats": 4,
+        "article": null,
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (6)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 2,
+        "article": "Independent politician",
+        "wikiBloc": "none",
+        "wikiHeading": "Independent (2)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Attorney General",
+        "short": "Attorney General and Speaker (ex-officio)",
+        "seats": 2,
+        "article": "Attorney General",
+        "wikiBloc": "none",
+        "wikiHeading": "Other members (2)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  },
+  {
+   "country": "Samoa",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Samoa&oldid=1391515792",
+    "chambers": [
+     {
+      "name": "Legislative Assembly of Samoa",
+      "article": "Legislative Assembly of Samoa",
+      "type": "unicameral",
+      "total": 52,
+      "source": "https://en.wikipedia.org/w/index.php?title=Legislative_Assembly_of_Samoa&oldid=1388747212",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Faʻatuatua i le Atua Samoa ua Tasi",
+        "short": "FAST",
+        "seats": 34,
+        "article": "Faʻatuatua i le Atua Samoa ua Tasi",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (34)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Human Rights Protection Party",
+        "short": "HRPP",
+        "seats": 13,
+        "article": "Human Rights Protection Party",
+        "wikiBloc": "opp",
+        "wikiHeading": "Official opposition (13)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Human_Rights_Protection_Party&oldid=1388974355"
+       },
+       {
+        "name": "Samoa Uniting Party",
+        "short": "SUP",
+        "seats": 3,
+        "article": "Samoa Uniting Party",
+        "wikiBloc": "none",
+        "wikiHeading": "Others (5)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Independents",
+        "short": "Independents",
+        "seats": 2,
+        "article": "Independent politician",
+        "wikiBloc": "none",
+        "wikiHeading": "Others (5)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  }
+ ]
+}

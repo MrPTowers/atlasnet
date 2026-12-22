@@ -1,0 +1,331 @@
+{
+ "job": "R021",
+ "countries": [
+  {
+   "country": "Jersey",
+   "current": {
+    "country": "Jersey",
+    "system": {
+     "value": "Parliamentary constitutional monarchy",
+     "source": "https://en.wikipedia.org/wiki/Jersey"
+    },
+    "leaders": {
+     "headOfState": {
+      "title": "Sovereign",
+      "name": "Charles III",
+      "source": "https://en.wikipedia.org/wiki/Jersey"
+     },
+     "headOfGovernment": {
+      "title": "Chief Minister",
+      "name": "Lyndon Farnham",
+      "source": "https://en.wikipedia.org/wiki/Lyndon_Farnham"
+     }
+    },
+    "ruling": {
+     "value": null,
+     "source": null
+    },
+    "chambers": [
+     {
+      "name": "States Assembly",
+      "type": "unicameral",
+      "total": 54,
+      "source": "https://en.wikipedia.org/wiki/States_Assembly",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Independents",
+        "short": "Independents",
+        "seats": 42,
+        "position": null,
+        "positionSource": null,
+        "side": null,
+        "sideSource": null
+       },
+       {
+        "name": "Reform Jersey",
+        "short": "Reform Jersey",
+        "seats": 7,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Reform_Jersey&oldid=1389018731",
+        "side": null,
+        "sideSource": null
+       },
+       {
+        "name": "Bailiff",
+        "short": "Bailiff",
+        "seats": 1,
+        "position": null,
+        "positionSource": null,
+        "side": "none",
+        "sideSource": "https://en.wikipedia.org/wiki/States_Assembly"
+       },
+       {
+        "name": "Lieutenant Governor of Jersey",
+        "short": "Lieutenant-Governor",
+        "seats": 1,
+        "position": null,
+        "positionSource": null,
+        "side": "none",
+        "sideSource": "https://en.wikipedia.org/wiki/States_Assembly"
+       },
+       {
+        "name": "Dean of Jersey",
+        "short": "Dean",
+        "seats": 1,
+        "position": null,
+        "positionSource": null,
+        "side": "none",
+        "sideSource": "https://en.wikipedia.org/wiki/States_Assembly"
+       },
+       {
+        "name": "Attorney General",
+        "short": "Attorney General",
+        "seats": 1,
+        "position": null,
+        "positionSource": null,
+        "side": "none",
+        "sideSource": "https://en.wikipedia.org/wiki/States_Assembly"
+       },
+       {
+        "name": "Solicitor General",
+        "short": "Solicitor General",
+        "seats": 1,
+        "position": null,
+        "positionSource": null,
+        "side": "none",
+        "sideSource": "https://en.wikipedia.org/wiki/States_Assembly"
+       }
+      ],
+      "asOf": "2026-12-21"
+     }
+    ],
+    "cabinet": [
+     {
+      "role": "Foreign affairs",
+      "name": "Ian Gorst",
+      "source": "https://www.gov.je/News/2026/Pages/CouncilofMinistersnominations2026.aspx",
+      "note": "Minister for External Relations"
+     },
+     {
+      "role": "Defence",
+      "name": null,
+      "source": null,
+      "note": "Defence is a UK responsibility; no Jersey post"
+     },
+     {
+      "role": "Finance",
+      "name": "Alan Maclean",
+      "source": "https://www.gov.je/News/2026/Pages/CouncilofMinistersnominations2026.aspx",
+      "note": "Minister for Treasury and Resources"
+     },
+     {
+      "role": "Interior",
+      "name": "Helen Miles",
+      "source": "https://www.gov.je/News/2026/Pages/CouncilofMinistersnominations2026.aspx",
+      "note": "Minister for Justice and Home Affairs"
+     },
+     {
+      "role": "Labour",
+      "name": null,
+      "source": null,
+      "note": "No labour post in the Council of Ministers list (Social Security is not labour)"
+     },
+     {
+      "role": "Health",
+      "name": "Tom Binet",
+      "source": "https://www.gov.je/News/2026/Pages/CouncilofMinistersnominations2026.aspx",
+      "note": "Minister for Health and Social Services and Deputy Chief Minister"
+     },
+     {
+      "role": "Environment",
+      "name": "Mary Le Hegarat",
+      "source": "https://www.gov.je/News/2026/Pages/CouncilofMinistersnominations2026.aspx",
+      "note": "Minister for the Environment"
+     }
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-06-07",
+      "what": "General election (States Assembly)",
+      "source": "https://en.wikipedia.org/wiki/2026_Jersey_general_election"
+     },
+     "next": {
+      "date": "2030",
+      "what": "General election (States Assembly)",
+      "source": "https://en.wikipedia.org/wiki/2026_Jersey_general_election"
+     }
+    },
+    "notes": "Official pages tried: www.gov.je (curl blocked by a firewall page; WebFetch not run for this page). Everything above is Wikipedia-sourced (English article raw wikitext). Cabinet from Council of Ministers (Jersey) article, which cites gov.je nominations 26 June 2026 (not read). Chamber composition (Independents 42, Reform Jersey 7, plus 5 non-voting officers) follows the 2026 election in the 2026 Jersey general election article; kept the script's figures. Sides: no source says whether Independents or Reform Jersey are gov or opp (Jersey has no party government); left null. Ruling party: null (no party-based government stated). Non-voting officers set to none (appointed, no party). Election 'next' is the 2030 year from the infobox; no exact date set. Lieutenant Governor per the article is Jerry Kyd, not used as a leader here. Check tool flags explained: sides null. Checker flags left: ruling null and Independents/Reform Jersey side null (no source states their government/opposition status; not judged); non-voting officers side none with null position (appointed, no party infobox position). Jersey gov.je nominations page (26 June 2026) read via WebFetch, not curl (curl blocked). Reform Jersey government status after the 2026 election not stated in any source read (Reform article covers only the 2024 Farnham government), so side null.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Jersey",
+     "https://en.wikipedia.org/wiki/Lyndon_Farnham",
+     "https://en.wikipedia.org/wiki/Council_of_Ministers_(Jersey)",
+     "https://en.wikipedia.org/wiki/2026_Jersey_general_election",
+     "https://en.wikipedia.org/wiki/States_Assembly"
+    ]
+   },
+   "issues": [
+    "Jersey/UAE (P102 retry): Jersey ministers now from gov.je (WebFetch); Reform Jersey and Independents sides null. UAE cabinet all Wikipedia (official sites 403/timeouts); Environment minister conflicts between the cabinet table and the minister's article.",
+    "checker: ruling missing"
+   ]
+  },
+  {
+   "country": "Kazakhstan",
+   "current": {
+    "country": "Kazakhstan",
+    "system": {
+     "value": "Unitary presidential republic",
+     "source": "https://en.wikipedia.org/w/index.php?title=Kazakhstan&action=raw"
+    },
+    "leaders": {
+     "headOfState": {
+      "title": "President",
+      "name": "Kassym-Jomart Tokayev",
+      "source": "https://www.akorda.kz/en"
+     },
+     "headOfGovernment": {
+      "title": "Prime Minister",
+      "name": "Olzhas Bektenov",
+      "source": "https://primeminister.kz/en/government/composition"
+     }
+    },
+    "ruling": {
+     "value": "Ädilet",
+     "source": "https://en.wikipedia.org/w/index.php?title=2026_Kazakh_legislative_election&action=raw"
+    },
+    "chambers": [
+     {
+      "name": "Kurultai",
+      "type": "unicameral",
+      "total": 145,
+      "source": "https://en.wikipedia.org/w/index.php?title=Kurultai_%28Kazakhstan%29&oldid=1388778028",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Ädilet",
+        "short": "Ädilet",
+        "seats": 110,
+        "position": "big-tent",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=%C3%84dilet_%28political_party%29&oldid=1391934716",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=Kurultai_(Kazakhstan)&action=raw"
+       },
+       {
+        "name": "Auyl",
+        "short": "Auyl",
+        "seats": 10,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Auyl&oldid=1388985405",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=Kurultai_(Kazakhstan)&action=raw"
+       },
+       {
+        "name": "Respublica",
+        "short": "Respublica",
+        "seats": 9,
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Respublica_%28Kazakh_political_party%29&oldid=1389035002",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=Kurultai_(Kazakhstan)&action=raw"
+       },
+       {
+        "name": "Aq Jol",
+        "short": "Aq Jol",
+        "seats": 8,
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Aq_Jol&oldid=1388978508",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=Kurultai_(Kazakhstan)&action=raw"
+       },
+       {
+        "name": "Nationwide Social Democratic Party",
+        "short": "JSDP",
+        "seats": 8,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Nationwide_Social_Democratic_Party&oldid=1388997785",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/w/index.php?title=Kurultai_(Kazakhstan)&action=raw"
+       }
+      ],
+      "asOf": "2026-12-21"
+     }
+    ],
+    "cabinet": [
+     {
+      "role": "Foreign affairs",
+      "name": "Mukhtar Tileuberdi",
+      "source": "https://primeminister.kz/en/government/composition",
+      "note": "Minister of Foreign Affairs"
+     },
+     {
+      "role": "Defence",
+      "name": "Aydos Myrzakhmetov",
+      "source": "https://primeminister.kz/en/government/composition",
+      "note": "Minister of Defense"
+     },
+     {
+      "role": "Finance",
+      "name": "Madi Takiyev",
+      "source": "https://primeminister.kz/en/government/composition",
+      "note": "Minister of Finance"
+     },
+     {
+      "role": "Interior",
+      "name": "Yerzhan Sadenov",
+      "source": "https://primeminister.kz/en/government/composition",
+      "note": "Minister of Internal Affairs"
+     },
+     {
+      "role": "Labour",
+      "name": "Askarbek Yertayev",
+      "source": "https://primeminister.kz/en/government/composition",
+      "note": "Minister of Labour and Social Protection of the Population"
+     },
+     {
+      "role": "Health",
+      "name": "Akmaral Alnazarova",
+      "source": "https://primeminister.kz/en/government/composition",
+      "note": "Minister of Healthcare"
+     },
+     {
+      "role": "Environment",
+      "name": "Alibek Kuantyrov",
+      "source": "https://primeminister.kz/en/government/composition",
+      "note": "Minister of Ecology and Natural Resources"
+     }
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-08-23",
+      "what": "Kurultai (legislative) election",
+      "source": "https://en.wikipedia.org/w/index.php?title=2026_Kazakh_legislative_election&action=raw"
+     },
+     "next": {
+      "date": "2031-06",
+      "what": "Kurultai (legislative) election, no date set: legal deadline no later than June 2031",
+      "source": "https://en.wikipedia.org/w/index.php?title=Kurultai_(Kazakhstan)&action=raw"
+     }
+    },
+    "notes": "Official URLs tried: akorda.kz/en (loads with curl; gives the President's name), primeminister.kz/en/government/composition (loads with curl; full cabinet list, used for all seven posts), gov.kz ministry pages mfa, mod, minfin, enbek, ecogeo (load with curl but list news only, no minister names); gov.kz/memleket/entities/gov and mvd, med return 404; quryltai.kz returns a 2.7 KB shell page with no seat data; parlam.kz, mfa.gov.kz, mod.gov.kz, minfin.gov.kz, iac.gov.kz, enbek.gov.kz, med.gov.kz, ecogeo.gov.kz did not connect. The Kurultai (unicameral, since 1 July 2026 under the new constitution) replaced the Mäjilis and Senate; the script's chamber is kept with its seats. The 23 August 2026 election result comes from Wikipedia only; certification by the Central Election Commission was not confirmed from an official page, so the seats are Wikipedia's (sourceType wikipedia). Ädilet is the government party per the Kurultai infobox; the other four parties are listed under 'Others' in the same article and are set to opp on that basis (JSDP is described there as self-declared opposition). Head of government title is 'Prime Minister' per the official composition page; the government article calls Bektenov Prime Minister since 2024 and the official page confirms him as current.",
+    "sources": [
+     "https://www.akorda.kz/en",
+     "https://primeminister.kz/en/government/composition",
+     "https://primeminister.kz/en",
+     "https://www.gov.kz/memleket/entities/mfa?lang=en",
+     "https://www.gov.kz/memleket/entities/mod?lang=en",
+     "https://www.gov.kz/memleket/entities/minfin?lang=en",
+     "https://www.gov.kz/memleket/entities/enbek?lang=en",
+     "https://www.gov.kz/memleket/entities/ecogeo?lang=en",
+     "https://quryltai.kz/en/",
+     "https://en.wikipedia.org/w/index.php?title=Kazakhstan&action=raw",
+     "https://en.wikipedia.org/w/index.php?title=Kurultai_(Kazakhstan)&action=raw",
+     "https://en.wikipedia.org/w/index.php?title=2026_Kazakh_legislative_election&action=raw"
+    ]
+   },
+   "issues": [
+    "Kazakhstan (P104): Kurultai after the 23 Aug 2026 election (Wikipedia seats, certification not confirmed officially); check that a source states Ädilet gov / the other four opp."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,389 @@
+[
+ {
+  "country": "United States",
+  "system": {
+   "value": "Federal presidential constitutional republic",
+   "source": "https://en.wikipedia.org/wiki/Politics_of_the_United_States"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Donald Trump",
+    "source": "https://www.whitehouse.gov/administration/"
+   },
+   "headOfGovernment": {
+    "title": "President (head of government is the same office)",
+    "name": "Donald Trump",
+    "source": "https://www.whitehouse.gov/administration/"
+   }
+  },
+  "ruling": {
+   "value": "Republican Party (Trump administration); Congress held by Republicans until the 2026 midterms",
+   "source": "https://www.whitehouse.gov/administration/"
+  },
+  "chambers": [
+   {
+    "name": "United States Senate",
+    "type": "upper",
+    "total": 100,
+    "source": "https://en.wikipedia.org/w/index.php?title=United_States_Senate&oldid=1392192109",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Republican Party",
+      "short": "Republican",
+      "seats": 52,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Republican_Party_%28United_States%29&oldid=1392628992",
+      "side": "gov",
+      "sideSource": "https://www.whitehouse.gov/administration/the-cabinet/"
+     },
+     {
+      "name": "Democratic Party",
+      "short": "Democratic",
+      "seats": 46,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Party_%28United_States%29&oldid=1392353083",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=United_States_Senate&oldid=1392192109"
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=United_States_Senate&oldid=1392192109"
+     }
+    ],
+    "asOf": "2026-12-21"
+   },
+   {
+    "name": "United States House of Representatives",
+    "type": "lower",
+    "total": 435,
+    "source": "https://en.wikipedia.org/w/index.php?title=United_States_House_of_Representatives&oldid=1392191917",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Republican Party",
+      "short": "Republican",
+      "seats": 218,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Republican_Party_%28United_States%29&oldid=1392628992",
+      "side": "gov",
+      "sideSource": "https://www.whitehouse.gov/administration/the-cabinet/"
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=United_States_House_of_Representatives&oldid=1392191917"
+     },
+     {
+      "name": "Democratic Party",
+      "short": "Democratic",
+      "seats": 213,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Party_%28United_States%29&oldid=1392353083",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=United_States_Senate&oldid=1392192109"
+     },
+     {
+      "name": "Vacant",
+      "short": "Vacant",
+      "seats": 3,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=United_States_House_of_Representatives&oldid=1392191917"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Marco Rubio",
+    "source": "https://www.whitehouse.gov/administration/the-cabinet/",
+    "note": "Secretary of State"
+   },
+   {
+    "role": "Defence",
+    "name": "Pete Hegseth",
+    "source": "https://www.whitehouse.gov/administration/the-cabinet/",
+    "note": "Title on the page is Secretary of War (the Defense Department's title); not acting"
+   },
+   {
+    "role": "Finance",
+    "name": "Scott Bessent",
+    "source": "https://www.whitehouse.gov/administration/the-cabinet/",
+    "note": "Secretary of the Treasury"
+   },
+   {
+    "role": "Interior",
+    "name": "Markwayne Mullin",
+    "source": "https://www.whitehouse.gov/administration/the-cabinet/",
+    "note": "Secretary of Homeland Security (internal security post). The Department of the Interior is led by Doug Burgum (Secretary of the Interior), source same page"
+   },
+   {
+    "role": "Labour",
+    "name": "Keith Sonderling",
+    "source": "https://www.whitehouse.gov/administration/the-cabinet/",
+    "note": "Secretary of Labor; his bio mentions past acting roles, not acting now"
+   },
+   {
+    "role": "Health",
+    "name": "Robert F. Kennedy, Jr.",
+    "source": "https://www.whitehouse.gov/administration/the-cabinet/",
+    "note": "Secretary of Health and Human Services"
+   },
+   {
+    "role": "Environment",
+    "name": "Lee Zeldin",
+    "source": "https://www.whitehouse.gov/administration/the-cabinet/",
+    "note": "Administrator of the Environmental Protection Agency (not a cabinet department head)"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2026-11-03",
+    "what": "Midterm elections: all 435 House seats and 35 Senate seats (results not yet certified; early reports show Democratic gains)",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_elections"
+   },
+   "next": {
+    "date": "2028-11-07",
+    "what": "Presidential election (Tuesday after the first Monday in November)",
+    "source": "https://en.wikipedia.org/wiki/2028_United_States_presidential_election"
+   }
+  },
+  "notes": "Chambers: the script's seat figures are the pre-election composition. The 3 Nov 2026 midterms were held; early Wikipedia-reported counts say Democrats won the House and the Senate, but no certified totals were found, so the previous composition is kept per the rules. Side for the Senate Independent row (2 seats, Sanders and King) set to none: they are independents with no formal party; they usually vote with Democrats, not verified by a source read here, please review. Official URLs tried: whitehouse.gov/administration (curl and WebFetch; the cabinet list is on /administration/the-cabinet/, read via WebFetch because curl returned only the page shell); senate.gov party-breakdown page returned 404; clerk.house.gov party-division page returned 404 via curl; senate.gov senators index loads but gave no composition. Wikipedia used for chamber composition and the 2026 result status. Labour and Environment posts: Labor is a department, Environment is the EPA administrator. Interior post uses Homeland Security (see cabinet note).",
+  "sources": [
+   "https://www.whitehouse.gov/administration/",
+   "https://www.whitehouse.gov/administration/the-cabinet/",
+   "https://en.wikipedia.org/wiki/Politics_of_the_United_States",
+   "https://en.wikipedia.org/wiki/2026_United_States_elections",
+   "https://en.wikipedia.org/wiki/2028_United_States_presidential_election",
+   "https://en.wikipedia.org/w/index.php?title=United_States_Senate&oldid=1392192109",
+   "https://en.wikipedia.org/w/index.php?title=United_States_House_of_Representatives&oldid=1392191917",
+   "https://www.senate.gov/senators/index.htm"
+  ]
+ },
+ {
+  "country": "Bolivia",
+  "system": {
+   "value": "Unitary presidential representative democratic republic",
+   "source": "https://en.wikipedia.org/wiki/Politics_of_Bolivia"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Rodrigo Paz Pereira",
+    "source": "https://www.presidencia.gob.bo/"
+   },
+   "headOfGovernment": {
+    "title": "President (head of government is the same office)",
+    "name": "Rodrigo Paz Pereira",
+    "source": "https://www.presidencia.gob.bo/"
+   }
+  },
+  "ruling": {
+   "value": "Paz government: Christian Democratic Party and Unity, with Libre and APB Súmate on confidence and supply",
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_Rodrigo_Paz"
+  },
+  "chambers": [
+   {
+    "name": "Chamber of Senators",
+    "type": "upper",
+    "total": 36,
+    "source": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Senators_%28Bolivia%29&oldid=1388744945",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Christian Democratic Party",
+      "short": "PDC",
+      "seats": 16,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Christian_Democratic_Party_%28Bolivia%29&oldid=1388979697",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Rodrigo_Paz"
+     },
+     {
+      "name": "Unity",
+      "short": "Unity",
+      "seats": 7,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Unity_%28Bolivia%29&oldid=1389039880",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Rodrigo_Paz"
+     },
+     {
+      "name": "Libre",
+      "short": "Libre",
+      "seats": 12,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Libre_%28Bolivia%29&oldid=1389039808",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Rodrigo_Paz"
+     },
+     {
+      "name": "APB Súmate",
+      "short": "APB Súmate",
+      "seats": 1,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=APB_S%C3%BAmate&oldid=1389039309",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Rodrigo_Paz"
+     }
+    ],
+    "asOf": "2026-12-21"
+   },
+   {
+    "name": "Chamber of Deputies",
+    "type": "lower",
+    "total": 130,
+    "source": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_%28Bolivia%29&oldid=1388744951",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Christian Democratic Party",
+      "short": "PDC",
+      "seats": 49,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Christian_Democratic_Party_%28Bolivia%29&oldid=1388979697",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Rodrigo_Paz"
+     },
+     {
+      "name": "Unity",
+      "short": "Unity",
+      "seats": 26,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Unity_%28Bolivia%29&oldid=1389039880",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Rodrigo_Paz"
+     },
+     {
+      "name": "Libre",
+      "short": "Libre",
+      "seats": 39,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Libre_%28Bolivia%29&oldid=1389039808",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Rodrigo_Paz"
+     },
+     {
+      "name": "APB Súmate",
+      "short": "APB Súmate",
+      "seats": 5,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=APB_S%C3%BAmate&oldid=1389039309",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Rodrigo_Paz"
+     },
+     {
+      "name": "Popular Alliance",
+      "short": "AP",
+      "seats": 8,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Popular_Alliance_%28Bolivia%29&oldid=1390124748",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Rodrigo_Paz"
+     },
+     {
+      "name": "Movimiento al Socialismo",
+      "short": "MAS-IPSP",
+      "seats": 2,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Movimiento_al_Socialismo&oldid=1391152203",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Rodrigo_Paz"
+     },
+     {
+      "name": "Bia Yuqui",
+      "short": "Bia Yuqui",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Rodrigo_Paz"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Héctor Huanca",
+    "source": "https://www.cancilleria.gob.bo/",
+    "note": "Minister of Foreign Affairs (canciller) since 3 August 2026, confirmed on the ministry's site"
+   },
+   {
+    "role": "Defence",
+    "name": "Ernesto Justiniano",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Rodrigo_Paz",
+    "note": "Minister of Defence since 2 June 2026 (Wikipedia cabinet table)"
+   },
+   {
+    "role": "Finance",
+    "name": "Oscar Mario Justiniano Pinto",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Rodrigo_Paz",
+    "note": "Interim minister of Economy and Public Finances since 21 August 2026 (after José Gabriel Espinoza)"
+   },
+   {
+    "role": "Interior",
+    "name": "Marco Antonio Oviedo",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Rodrigo_Paz",
+    "note": "Minister of Government since 9 November 2025"
+   },
+   {
+    "role": "Labour",
+    "name": "Williams José Bascopé",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Rodrigo_Paz",
+    "note": "Minister of Labour, Employment and Social Security since 21 May 2026"
+   },
+   {
+    "role": "Health",
+    "name": "Marcela Flores",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Rodrigo_Paz",
+    "note": "Minister of Health and Sports since 9 November 2025"
+   },
+   {
+    "role": "Environment",
+    "name": null,
+    "source": null,
+    "note": "No environment ministry: Planificación del Desarrollo y Medio Ambiente was eliminated in the August 2026 reshuffle (14 to 12 ministries), see eju.tv"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-10-19",
+    "what": "Presidential election runoff (the first round and legislative election were 17 August 2025)",
+    "source": "https://en.wikipedia.org/wiki/2025_Bolivian_general_election"
+   },
+   "next": {
+    "date": "2030",
+    "what": "General election (year only: no date set; 5-year term from 8 November 2025)",
+    "source": "https://en.wikipedia.org/wiki/2025_Bolivian_general_election"
+   }
+  },
+  "notes": "Official URLs tried: presidencia.gob.bo (WebFetch only: it shows Rodrigo Paz as President but no vice president; curl got no response), cancilleria.gob.bo (curl loads, confirms Héctor Huanca), diputados.bo (curl loads, composition not re-read), mef.gob.bo, mingob.gob.bo, defensa.gob.bo, trabajo.gob.bo, salud.gob.bo, vicepresidencia.gob.bo, senado.gob.bo, oep.org.bo: no response to curl. Wikipedia used for the cabinet table (state to 2026), the Vice President Edmand Lara (in the cabinet infobox, not read on an official page), and the election dates. Ministry posts after the August 2026 reshuffle are from Wikipedia and eju.tv (no official page loaded). Chambers: the script's composition is from the 2025 election (no official page read), kept as is, sourced to Wikipedia. The 2030 next-election date is a year only; the constitution fixes a five-year term, no date set in any source read. Caretaker: none. Bia Yuqui (1 seat in the Chamber of Deputies) has no Wikipedia article, so its position is null.",
+  "sources": [
+   "https://www.presidencia.gob.bo/",
+   "https://www.cancilleria.gob.bo/",
+   "https://www.diputados.bo/",
+   "https://en.wikipedia.org/wiki/Cabinet_of_Rodrigo_Paz",
+   "https://en.wikipedia.org/wiki/Politics_of_Bolivia",
+   "https://en.wikipedia.org/wiki/2025_Bolivian_general_election",
+   "https://eju.tv/?p=5054413",
+   "https://en.wikipedia.org/w/index.php?title=Chamber_of_Senators_%28Bolivia%29&oldid=1388744945",
+   "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_%28Bolivia%29&oldid=1388744951"
+  ]
+ }
+]

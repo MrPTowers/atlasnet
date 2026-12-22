@@ -1,0 +1,256 @@
+[
+ {
+  "country": "Latvia",
+  "system": {
+   "value": "Unitary parliamentary republic",
+   "source": "https://en.wikipedia.org/wiki/Latvia"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Edgars Rinkēvičs",
+    "source": "https://en.wikipedia.org/wiki/Second_Kulbergs_cabinet"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Andris Kulbergs",
+    "source": "https://en.wikipedia.org/wiki/Second_Kulbergs_cabinet"
+   }
+  },
+  "ruling": {
+   "value": "United List and National Alliance (Second Kulbergs cabinet, sworn in 17 Nov 2026)",
+   "source": "https://en.wikipedia.org/wiki/Second_Kulbergs_cabinet"
+  },
+  "chambers": [
+   {
+    "name": "Saeima",
+    "type": "unicameral",
+    "total": 100,
+    "source": "https://www.saeima.lv/lv/sasaukumi/15-saeima/frakcijas/",
+    "sourceType": "official",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "United List",
+      "short": "AS",
+      "seats": 41,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=United_List&oldid=1391093310",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Kulbergs_cabinet"
+     },
+     {
+      "name": "National Alliance",
+      "short": "NA",
+      "seats": 10,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Alliance_%28Latvia%29&oldid=1391512315",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Kulbergs_cabinet"
+     },
+     {
+      "name": "Latvia First",
+      "short": "LPV",
+      "seats": 16,
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Latvia_First&oldid=1389032069",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Kulbergs_cabinet"
+     },
+     {
+      "name": "Sovereign Power",
+      "short": "SV / AJ",
+      "seats": 15,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Sovereign_Power_%28Latvia%29&oldid=1392658674",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Kulbergs_cabinet"
+     },
+     {
+      "name": "The Progressives",
+      "short": "PRO",
+      "seats": 10,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=The_Progressives_%28Latvia%29&oldid=1391954947",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Kulbergs_cabinet"
+     },
+     {
+      "name": "New Unity",
+      "short": "JV",
+      "seats": 7,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=New_Unity&oldid=1392659394",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Kulbergs_cabinet"
+     },
+     {
+      "name": "Unaffiliated (not in a faction)",
+      "short": "none",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://www.saeima.lv/lv/sasaukumi/15-saeima/frakcijas/"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Ģirts Jaunzems",
+    "source": "https://en.wikipedia.org/wiki/Second_Kulbergs_cabinet",
+    "note": "Minister of Foreign Affairs"
+   },
+   {
+    "role": "Defence",
+    "name": "Raivis Melnis",
+    "source": "https://en.wikipedia.org/wiki/Second_Kulbergs_cabinet",
+    "note": "Minister of Defence"
+   },
+   {
+    "role": "Finance",
+    "name": "Kārlis Purgailis",
+    "source": "https://en.wikipedia.org/wiki/Second_Kulbergs_cabinet",
+    "note": "Minister of Finance"
+   },
+   {
+    "role": "Interior",
+    "name": "Jānis Dombrava",
+    "source": "https://en.wikipedia.org/wiki/Second_Kulbergs_cabinet",
+    "note": "Minister of the Interior"
+   },
+   {
+    "role": "Labour",
+    "name": "Ilze Indriksone",
+    "source": "https://en.wikipedia.org/wiki/Second_Kulbergs_cabinet",
+    "note": "Minister of Welfare (Wikipedia title; the labour portfolio sits in this ministry, not checked on the ministry site)"
+   },
+   {
+    "role": "Health",
+    "name": "Normunds Staņēvičs",
+    "source": "https://en.wikipedia.org/wiki/Second_Kulbergs_cabinet",
+    "note": "Minister of Health"
+   },
+   {
+    "role": "Environment",
+    "name": null,
+    "source": null,
+    "note": "No Environment post in the 14-member Second Kulbergs cabinet per the Wikipedia article"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2026-10-03",
+    "what": "Legislative election (Saeima)",
+    "source": "https://en.wikipedia.org/wiki/2026_Latvian_parliamentary_election"
+   },
+   "next": {
+    "date": "2030",
+    "what": "Saeima election (legal deadline: four-year term of the 15th Saeima, which began 3 Nov 2026; no date set)",
+    "source": "https://www.saeima.lv/lv/deputati"
+   }
+  },
+  "notes": "Official pages tried: saeima.lv (English home, deputies, factions pages loaded; faction pages give 41/7/16/10/10/15 = 99 seats, one deputy in no faction, so the chamber uses the official figures; Latvia First 16 (script 17) and an 'Unaffiliated' row with 1 seat added so the total is 100; the 2026 result table on Wikipedia gives Latvia First 17). mk.gov.lv (cabinet) timed out with curl and WebFetch, president.lv timed out, cvk.lv English page 404, mfa/fm/iem/lm/vm.gov.lv timed out or loaded without names, mod.gov.lv loaded without names. Cabinet names, the government sides and the president/PM come from the English Wikipedia article 'Second Kulbergs cabinet' and its infobox (Government: United List, National Alliance; Opposition heading: Latvia First, Sovereign Power, The Progressives, New Unity). Sides for the coalition and opposition are the infobox headings. Latvia First and the other opposition parties are 'opp'; the 7 votes of Latvia First for the cabinet are not treated as support. Environment: null, no post in the cabinet. Next election: legal deadline only, no date set.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Second_Kulbergs_cabinet",
+   "https://en.wikipedia.org/wiki/Latvia",
+   "https://en.wikipedia.org/wiki/2026_Latvian_parliamentary_election",
+   "https://www.saeima.lv/lv/sasaukumi/15-saeima/frakcijas/",
+   "https://www.saeima.lv/en/",
+   "https://www.saeima.lv/lv/sasaukumi/15-saeima/frakcijas/15-frakcija-apvienotais-saraksts/",
+   "https://www.saeima.lv/lv/sasaukumi/15-saeima/frakcijas/15-frakcija-jauna-vienotiba/",
+   "https://www.saeima.lv/lv/sasaukumi/15-saeima/frakcijas/15-frakcija-latvija-pirmaja-vieta/",
+   "https://www.saeima.lv/lv/sasaukumi/15-saeima/frakcijas/15-frakcija-nacionala-apvieniba/",
+   "https://www.saeima.lv/lv/sasaukumi/15-saeima/frakcijas/15-frakcija-progresivie/",
+   "https://www.saeima.lv/lv/sasaukumi/15-saeima/frakcijas/15-frakcija-suverena-vara-apvieniba-jaunlatviesi/",
+   "https://www.saeima.lv/lv/deputati",
+   "https://www.saeima.lv/lv/deputati"
+  ]
+ },
+ {
+  "country": "Western Sahara",
+  "system": {
+   "value": null,
+   "source": null
+  },
+  "leaders": {
+   "headOfState": {
+    "title": null,
+    "name": null,
+    "source": null
+   },
+   "headOfGovernment": {
+    "title": null,
+    "name": null,
+    "source": null
+   }
+  },
+  "ruling": {
+   "value": null,
+   "source": null
+  },
+  "chambers": [],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": null,
+    "source": null,
+    "note": "No government of the territory with cabinet posts (disputed territory)"
+   },
+   {
+    "role": "Defence",
+    "name": null,
+    "source": null,
+    "note": "No government of the territory with cabinet posts (disputed territory)"
+   },
+   {
+    "role": "Finance",
+    "name": null,
+    "source": null,
+    "note": "No government of the territory with cabinet posts (disputed territory)"
+   },
+   {
+    "role": "Interior",
+    "name": null,
+    "source": null,
+    "note": "No government of the territory with cabinet posts (disputed territory)"
+   },
+   {
+    "role": "Labour",
+    "name": null,
+    "source": null,
+    "note": "No government of the territory with cabinet posts (disputed territory)"
+   },
+   {
+    "role": "Health",
+    "name": null,
+    "source": null,
+    "note": "No government of the territory with cabinet posts (disputed territory)"
+   },
+   {
+    "role": "Environment",
+    "name": null,
+    "source": null,
+    "note": "No government of the territory with cabinet posts (disputed territory)"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": null,
+    "what": null,
+    "source": null
+   },
+   "next": {
+    "date": null,
+    "what": null,
+    "source": null
+   }
+  },
+  "notes": "Disputed territory: Morocco administers most of it; the Wikipedia infobox gives seat Laayoune and leaves government type, leaders, legislature and elections blank. The Sahrawi Arab Democratic Republic (Polisario Front) claims it and runs its own government and national council from outside it, a partially recognised state, not the territory's government. No legislature for the territory is in the script or the infobox, so chambers is []. Morocco's regional and communal councils are sub-national, not a national legislature. No leaders, cabinet or elections for the territory were found in the one page read (the Wikipedia article); official Moroccan and SADR pages were not checked, so every field stays null rather than filled from memory. Checker flags left on purpose: system, ruling, headOfState, all seven cabinet posts and the next election have no government or election to source them to; a legal deadline is not set for any territory election.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Western_Sahara"
+  ]
+ }
+]

@@ -1,0 +1,183 @@
+[
+ {
+  "country": "Greece",
+  "system": {
+   "value": "Parliamentary republic",
+   "source": "https://en.wikipedia.org/wiki/Politics_of_Greece"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Konstantinos Tasoulas",
+    "source": "https://en.wikipedia.org/wiki/Second_cabinet_of_Kyriakos_Mitsotakis"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Kyriakos Mitsotakis",
+    "source": "https://en.wikipedia.org/wiki/Second_cabinet_of_Kyriakos_Mitsotakis"
+   }
+  },
+  "ruling": {
+   "value": "New Democracy (single-party majority, 156 of 300 seats)",
+   "source": "https://en.wikipedia.org/wiki/Second_cabinet_of_Kyriakos_Mitsotakis"
+  },
+  "chambers": [
+   {
+    "name": "Hellenic Parliament",
+    "type": "unicameral",
+    "total": 300,
+    "source": "https://en.wikipedia.org/wiki/Hellenic_Parliament",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "New Democracy",
+      "short": "New Democracy",
+      "seats": 156,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_cabinet_of_Kyriakos_Mitsotakis",
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=New_Democracy_%28Greece%29&oldid=1391685472"
+     },
+     {
+      "name": "PASOK – Movement for Change",
+      "short": "PASOK-KINAL",
+      "seats": 38,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_cabinet_of_Kyriakos_Mitsotakis",
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=PASOK_%E2%80%93_Movement_for_Change&oldid=1392548729"
+     },
+     {
+      "name": "Independents",
+      "short": "Independents",
+      "seats": 43,
+      "side": "none",
+      "sideSource": null,
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Communist Party of Greece",
+      "short": "KKE",
+      "seats": 21,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_cabinet_of_Kyriakos_Mitsotakis",
+      "position": "far-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Communist_Party_of_Greece&oldid=1391921352"
+     },
+     {
+      "name": "Syriza",
+      "short": "Syriza",
+      "seats": 14,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_cabinet_of_Kyriakos_Mitsotakis",
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Syriza&oldid=1392225686"
+     },
+     {
+      "name": "Greek Solution",
+      "short": "Greek Solution",
+      "seats": 11,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_cabinet_of_Kyriakos_Mitsotakis",
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Greek_Solution&oldid=1389120475"
+     },
+     {
+      "name": "Niki",
+      "short": "Niki",
+      "seats": 8,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_cabinet_of_Kyriakos_Mitsotakis",
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Niki_%28Greek_political_party%29&oldid=1392548597"
+     },
+     {
+      "name": "Course of Freedom",
+      "short": "Course of Freedom",
+      "seats": 6,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_cabinet_of_Kyriakos_Mitsotakis",
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Course_of_Freedom&oldid=1389023537"
+     },
+     {
+      "name": "Vacant",
+      "short": "Vacant",
+      "seats": 3,
+      "side": "none",
+      "sideSource": null,
+      "position": null,
+      "positionSource": null
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {"role": "Foreign affairs", "name": "Giorgos Gerapetritis", "source": "https://en.wikipedia.org/wiki/Second_cabinet_of_Kyriakos_Mitsotakis", "note": "Minister for Foreign Affairs; in office since 27 June 2023 (Wikipedia fallback)"},
+   {"role": "Defence", "name": "Nikos Dendias", "source": "https://en.wikipedia.org/wiki/Second_cabinet_of_Kyriakos_Mitsotakis", "note": "Minister for National Defence; in office since 27 June 2023 (Wikipedia fallback)"},
+   {"role": "Finance", "name": "Kyriakos Pierrakakis", "source": "https://www.minfin.gov.gr/", "note": "Minister for the National Economy and Finance; in office since 15 March 2025 (official ministry site names him, 16 Dec 2026 news)"},
+   {"role": "Interior", "name": "Thodoris Livanios", "source": "https://en.wikipedia.org/wiki/Second_cabinet_of_Kyriakos_Mitsotakis", "note": "Minister for the Interior; in office since 14 June 2024 (Wikipedia fallback)"},
+   {"role": "Labour", "name": "Niki Kerameus", "source": "https://en.wikipedia.org/wiki/Second_cabinet_of_Kyriakos_Mitsotakis", "note": "Minister for Labour and Social Welfare (Ministry of Labour and Social Security); in office since 14 June 2024 (Wikipedia fallback)"},
+   {"role": "Health", "name": "Adonis Georgiadis", "source": "https://en.wikipedia.org/wiki/Second_cabinet_of_Kyriakos_Mitsotakis", "note": "Minister for Health; in office since 4 January 2024 (Wikipedia fallback)"},
+   {"role": "Environment", "name": "Stavros Papastavrou", "source": "https://en.wikipedia.org/wiki/Second_cabinet_of_Kyriakos_Mitsotakis", "note": "Minister for the Environment and Energy; in office since 15 March 2025 (Wikipedia fallback). A separate Ministry of the Climate Crisis and Civil Protection exists; its minister is listed in the article as Evangelos Tournas and is not used here"}
+  ],
+  "elections": {
+   "last": {"date": "2023-06-25", "what": "Legislative election", "source": "https://en.wikipedia.org/wiki/Hellenic_Parliament"},
+   "next": {"date": "2027-07-25", "what": "Legislative election (legal deadline: 'on or before 25 July 2027'; no date set)", "source": "https://en.wikipedia.org/wiki/Hellenic_Parliament"}
+  },
+  "notes": "Official sites tried with curl and WebFetch: primeminister.gov.gr (no connection), government.gov.gr, mfa.gr, ypes.gr (HTTP 403), presidency.gr and hellenicparliament.gr (HTTP 403), mod.gov.gr (no connection). minfin.gov.gr loaded (used for Finance only). Everything else is Wikipedia fallback: the Second cabinet of Kyriakos Mitsotakis article (current raw wikitext, cabinet table updated to Dec 2026) and the Hellenic Parliament article (current infobox). Seats: the script's numbers match the current infobox (ND 156, PASOK 38, Independents 43, KKE 21, Syriza 14, Greek Solution 11, Niki 8, Course of Freedom 6, Vacant 3 = 300); kept. Parliament infobox lists the wider 'Other Opposition' groups (New Left 5, Alliance of Greeks 3, National Rally-PARON 2, Democrats 1, Hellenic Pulse 1) inside Independents and the minor groups, not as rows: kept as the script's rows. Sides: the cabinet article lists ND as the only governing party; PASOK, Syriza, KKE, Greek Solution, Niki (Victory), Course of Freedom, New Left and Spartans as opposition. Spartans and New Left have no seat row in the script (they sit in Independents). Positions kept from the script; Independents and Vacant have no position (not parties). The PM reportedly said elections would be held in spring 2027 (headline in the cabinet article's references, June 2026; article not read): no formal date set, so the legal deadline is used. Head of state Konstantinos Tasoulas has been President since 13 March 2025 (cabinet article).",
+  "sources": [
+   "https://www.minfin.gov.gr/",
+   "https://en.wikipedia.org/wiki/Second_cabinet_of_Kyriakos_Mitsotakis",
+   "https://en.wikipedia.org/wiki/Hellenic_Parliament",
+   "https://en.wikipedia.org/wiki/Politics_of_Greece"
+  ]
+ },
+ {
+  "country": "Sudan",
+  "system": {
+   "value": "Federal republic under a military junta",
+   "source": "https://en.wikipedia.org/wiki/Sudan"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President of the Transitional Sovereignty Council",
+    "name": "Abdel Fattah al-Burhan",
+    "source": "https://en.wikipedia.org/wiki/Sudan"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Kamil Idris",
+    "source": "https://en.wikipedia.org/wiki/Kamil_Idris_government"
+   }
+  },
+  "ruling": {
+   "value": "No ruling party: military-led transitional government (Kamil Idris government)",
+   "source": "https://en.wikipedia.org/wiki/Kamil_Idris_government"
+  },
+  "chambers": [],
+  "cabinet": [
+   {"role": "Foreign affairs", "name": "Mohieldin Salim Ahmed Ibrahim", "source": "https://en.wikipedia.org/wiki/Kamil_Idris_government", "note": "Minister of Foreign Affairs (Wikipedia fallback)"},
+   {"role": "Defence", "name": "Hassan Daoud Kayan", "source": "https://en.wikipedia.org/wiki/Kamil_Idris_government", "note": "Minister of Defence (Wikipedia fallback)"},
+   {"role": "Finance", "name": "Gibril Ibrahim", "source": "https://en.wikipedia.org/wiki/Kamil_Idris_government", "note": "Minister of Finance and Economic Planning (Wikipedia fallback)"},
+   {"role": "Interior", "name": "Babiker Samra Mustafa", "source": "https://en.wikipedia.org/wiki/Kamil_Idris_government", "note": "Ministry of Interior (Wikipedia fallback)"},
+   {"role": "Labour", "name": null, "source": null, "note": "Minister of Labor and Administrative Reform listed as TBA in the Wikipedia cabinet table"},
+   {"role": "Health", "name": "Haitham Ibrahim", "source": "https://en.wikipedia.org/wiki/Kamil_Idris_government", "note": "Minister of Health, listed as in office from 2026 (Wikipedia fallback)"},
+   {"role": "Environment", "name": null, "source": null, "note": "No environment ministry appears in the 22-member cabinet table"}
+  ],
+  "elections": {
+   "last": {"date": "2015-04-13", "what": "General election (presidential and National Assembly), held 13-16 April 2015", "source": "https://en.wikipedia.org/wiki/2015_Sudanese_general_election"},
+   "next": {"date": null, "what": "No election scheduled", "source": "https://en.wikipedia.org/wiki/Sudan"}
+  },
+  "notes": "No legislature in function: the Transitional Legislative Council was set up in 2019 but never convened; the Sudan article's infobox note says the Transitional Legislative Authority is made up of Sovereignty Council and cabinet members. So chambers is []. The script's Transitional Legislative Council entry (300 planned seats, no parties) was dropped for that reason. No election scheduled: the transition has no election date in the sources read. The Sudan article's infobox calls the state a federal republic under a military junta; the system value uses the transitional wording. The RSF's rival Government of Peace and Unity (April 2025) claims the premiership through Mohammed Hassan al-Ta'ishi and the presidency is disputed by Hemedti (Wikipedia, Sudan article note); the official Sovereignty Council and cabinet are given here. Official sites tried: presidency.gov.sd and mofa.gov.sd (no connection); sudan.gov.sd loaded (5 KB of text) but named no ministers. Every leader and cabinet name is from the Wikipedia fallback (Kamil Idris government article, Sudan article). Labour and Environment are null: Labour is TBA on Wikipedia, and there is no environment ministry in the list.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sudan",
+   "https://en.wikipedia.org/wiki/Kamil_Idris_government",
+   "https://en.wikipedia.org/wiki/Transitional_Legislative_Council_(Sudan)",
+   "https://en.wikipedia.org/wiki/2015_Sudanese_general_election",
+   "https://www.sudan.gov.sd/"
+  ]
+ }
+]

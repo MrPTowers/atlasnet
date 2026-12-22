@@ -1,0 +1,226 @@
+{
+ "job": "P049",
+ "countries": [
+  {
+   "country": "Costa Rica",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Costa_Rica&oldid=1389425696",
+    "chambers": [
+     {
+      "name": "Legislative Assembly of Costa Rica",
+      "article": "Legislative Assembly of Costa Rica",
+      "type": "unicameral",
+      "total": 57,
+      "source": "https://en.wikipedia.org/w/index.php?title=Legislative_Assembly_of_Costa_Rica&oldid=1388745124",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Sovereign People's Party",
+        "short": "PPSO",
+        "seats": 31,
+        "article": "Sovereign People's Party (Costa Rica)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (31)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Sovereign_People%27s_Party_%28Costa_Rica%29&oldid=1389040635"
+       },
+       {
+        "name": "National Liberation Party",
+        "short": "PLN",
+        "seats": 17,
+        "article": "National Liberation Party (Costa Rica)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (26)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Liberation_Party_%28Costa_Rica%29&oldid=1392224798"
+       },
+       {
+        "name": "Broad Front",
+        "short": "FA",
+        "seats": 7,
+        "article": "Broad Front (Costa Rica)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (26)",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Broad_Front_%28Costa_Rica%29&oldid=1388989170"
+       },
+       {
+        "name": "Social Christian Unity Party",
+        "short": "PUSC",
+        "seats": 1,
+        "article": "Social Christian Unity Party",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (26)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Social_Christian_Unity_Party&oldid=1388983598"
+       },
+       {
+        "name": "Citizens' Action Party",
+        "short": "CAC",
+        "seats": 1,
+        "article": "Citizens' Action Party (Costa Rica)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (26)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Citizens%27_Action_Party_%28Costa_Rica%29&oldid=1388976738"
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  },
+  {
+   "country": "Peru",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Peru&oldid=1389269315",
+    "chambers": [
+     {
+      "name": "Senate of Peru",
+      "article": "Senate of Peru",
+      "type": "upper",
+      "total": 60,
+      "source": "https://en.wikipedia.org/w/index.php?title=Senate_of_Peru&oldid=1388744920",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Popular Force",
+        "short": "FP",
+        "seats": 22,
+        "article": "Popular Force",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (22)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Popular_Force&oldid=1389165016"
+       },
+       {
+        "name": "Popular Renewal",
+        "short": "RP",
+        "seats": 8,
+        "article": "Popular Renewal",
+        "wikiBloc": "support",
+        "wikiHeading": "Supported by (8)",
+        "position": "far-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Popular_Renewal&oldid=1389030742"
+       },
+       {
+        "name": "Together for Peru",
+        "short": "JP",
+        "seats": 14,
+        "article": "Together for Peru",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (30)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Together_for_Peru&oldid=1389030299"
+       },
+       {
+        "name": "Party of Good Government",
+        "short": "PBG",
+        "seats": 7,
+        "article": "Party of Good Government",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (30)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Party_of_Good_Government&oldid=1389038190"
+       },
+       {
+        "name": "Civic Party OBRAS",
+        "short": "OBRAS",
+        "seats": 5,
+        "article": "Civic Party OBRAS",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (30)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Civic_Party_OBRAS&oldid=1389041025"
+       },
+       {
+        "name": "Ahora Nación",
+        "short": "AN",
+        "seats": 4,
+        "article": "Ahora Nación",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (30)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Ahora_Naci%C3%B3n&oldid=1389040836"
+       }
+      ],
+      "flags": []
+     },
+     {
+      "name": "Chamber of Deputies",
+      "article": "Chamber of Deputies (Peru)",
+      "type": "lower",
+      "total": 130,
+      "source": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_%28Peru%29&oldid=1388772795",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Popular Force",
+        "short": "FP",
+        "seats": 41,
+        "article": "Popular Force",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (41)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Popular_Force&oldid=1389165016"
+       },
+       {
+        "name": "Popular Renewal",
+        "short": "RP",
+        "seats": 15,
+        "article": "Popular Renewal",
+        "wikiBloc": "support",
+        "wikiHeading": "Supported by (15)",
+        "position": "far-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Popular_Renewal&oldid=1389030742"
+       },
+       {
+        "name": "Together for Peru",
+        "short": "JP",
+        "seats": 32,
+        "article": "Together for Peru",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (74)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Together_for_Peru&oldid=1389030299"
+       },
+       {
+        "name": "Party of Good Government",
+        "short": "PBG",
+        "seats": 18,
+        "article": "Party of Good Government",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (74)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Party_of_Good_Government&oldid=1389038190"
+       },
+       {
+        "name": "Civic Party OBRAS",
+        "short": "OBRAS",
+        "seats": 14,
+        "article": "Civic Party OBRAS",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (74)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Civic_Party_OBRAS&oldid=1389041025"
+       },
+       {
+        "name": "Ahora Nación",
+        "short": "AN",
+        "seats": 10,
+        "article": "Ahora Nación",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (74)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Ahora_Naci%C3%B3n&oldid=1389040836"
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  }
+ ]
+}

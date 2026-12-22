@@ -1,0 +1,163 @@
+[
+ {
+  "country": "Åland",
+  "system": {
+   "value": "Devolved parliamentary autonomous region",
+   "source": "https://en.wikipedia.org/wiki/%C3%85land"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President of the Republic of Finland",
+    "name": "Alexander Stubb",
+    "source": "https://www.president.fi/en/"
+   },
+   "headOfGovernment": {
+    "title": "Lantråd (Premier)",
+    "name": "Katrin Sjögren",
+    "source": "https://www.regeringen.ax/regeringen/lantrad-katrin-sjogren"
+   }
+  },
+  "ruling": {
+   "value": "Coalition: Liberals for Åland, Åland Centre, Åland Social Democrats",
+   "source": "https://en.wikipedia.org/wiki/Government_of_%C3%85land"
+  },
+  "chambers": [
+   {
+    "name": "Parliament of Åland",
+    "type": "unicameral",
+    "total": 30,
+    "source": "https://en.wikipedia.org/w/index.php?title=Parliament_of_%C3%85land&oldid=1388743532",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Liberals for Åland",
+      "short": "Liberals for Åland",
+      "seats": 9,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Government_of_%C3%85land",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Åland Centre",
+      "short": "Åland Centre",
+      "seats": 7,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Government_of_%C3%85land",
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=%C3%85land_Centre&oldid=1388978628"
+     },
+     {
+      "name": "Åland Social Democrats",
+      "short": "Åland Social Democrats",
+      "seats": 4,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Government_of_%C3%85land",
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=%C3%85land_Social_Democrats&oldid=1388978636"
+     },
+     {
+      "name": "Non-aligned Coalition",
+      "short": "Non-aligned Coalition",
+      "seats": 5,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Parliament_of_%C3%85land",
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Non-aligned_Coalition&oldid=1388978646"
+     },
+     {
+      "name": "Moderate Coalition for Åland",
+      "short": "Moderate Coalition for Åland",
+      "seats": 4,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Parliament_of_%C3%85land",
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Moderate_Coalition_for_%C3%85land&oldid=1389021982"
+     },
+     {
+      "name": "Sustainable Initiative",
+      "short": "Sustainable Initiative",
+      "seats": 1,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Parliament_of_%C3%85land",
+      "position": null,
+      "positionSource": null
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": null,
+    "source": null,
+    "note": "No such post: Åland has no foreign minister; the ministers listed on regeringen.ax have no foreign-affairs remit"
+   },
+   {
+    "role": "Defence",
+    "name": null,
+    "source": null,
+    "note": "No such post: defence is Finland's competence"
+   },
+   {
+    "role": "Finance",
+    "name": "Mats Perämaa",
+    "source": "https://www.regeringen.ax/regeringen/finansminister-mats-peramaa",
+    "note": "Finansminister"
+   },
+   {
+    "role": "Interior",
+    "name": "Ingrid Zetterman",
+    "source": "https://www.regeringen.ax/regeringen/civilminister-ingrid-zetterman",
+    "note": "Civilminister; her remit includes the police (polisen) and municipal affairs"
+   },
+   {
+    "role": "Labour",
+    "name": null,
+    "source": null,
+    "note": "No minister's remit on regeringen.ax covers labour; Ålands arbetsmarknads- och studieservicemyndighet is listed under the government with no named minister"
+   },
+   {
+    "role": "Health",
+    "name": "Arsim Zekaj",
+    "source": "https://www.regeringen.ax/regeringen/social-halsovardsminister-arsim-zekaj",
+    "note": "Social- och hälsovårdsminister"
+   },
+   {
+    "role": "Environment",
+    "name": "Jesper Josefsson",
+    "source": "https://www.regeringen.ax/regeringen/narings-miljominister-jesper-josefsson",
+    "note": "Närings- och miljöminister (environment remit)"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2023-10-15",
+    "what": "Legislative election (Lagting)",
+    "source": "https://www.lagtinget.ax/lagtinget/val-lagtinget"
+   },
+   "next": {
+    "date": "2027-10-17",
+    "what": "Legislative election (Lagting)",
+    "source": "https://en.wikipedia.org/wiki/2027_%C3%85landic_legislative_election"
+   }
+  },
+  "notes": "Head of state: Åland has no head of state of its own; the President of Finland is used (president.fi). The Governor (State Department of Åland, Marine Holm-Johansson per Wikipedia) is a state representative, not used. Official pages read: regeringen.ax (homepage ministers list, each minister's responsibilities page), lagtinget.ax (election page confirms 15 Oct 2023 and six groups; partigrupp page lists members per group, seat counts kept from the script). Chamber seats and party positions are from the Wikipedia infobox (script); the official pages confirm six groups but I did not recount seats. Sides: gov parties from the Government of Åland Wikipedia article ('Formed by ...'); opp parties from the Parliament of Åland infobox headings 'Opposition (10)'. Liberals for Åland and Sustainable Initiative have an empty 'Political position' in their Wikipedia infoboxes: position null. Next election date 17 Oct 2027 from the Wikipedia 2027 article (not on lagting.ax). Labour and Foreign/Defence have no post (see cabinet notes). Second pass (R053 job): the job lists only Åland; the issue text about Libya (P115) belongs to other jobs (R026, P115) and was not applied here. The Åland entry had no specific issue beyond the ministers note: regeringen.ax homepage (checked 2026-12-21) lists Lantråd Katrin Sjögren, Vice-Lantråd Annika Hambrudd (education and culture), Finance Mats Perämaa, Infrastructure and Climate Camilla Gunell, Civil minister Ingrid Zetterman, Business and Environment Jesper Josefsson, Social and Health Arsim Zekaj; no labour minister is listed, so Labour stays null. Foreign affairs and Defence are not Åland posts. The two null positions (Liberals for Åland, Sustainable Initiative) stay null because the Wikipedia infoboxes are empty. Other values are unchanged from the first pass.",
+  "sources": [
+   "https://www.regeringen.ax/",
+   "https://www.regeringen.ax/regeringen/lantrad-katrin-sjogren",
+   "https://www.regeringen.ax/regeringen/finansminister-mats-peramaa",
+   "https://www.regeringen.ax/regeringen/civilminister-ingrid-zetterman",
+   "https://www.regeringen.ax/regeringen/social-halsovardsminister-arsim-zekaj",
+   "https://www.regeringen.ax/regeringen/narings-miljominister-jesper-josefsson",
+   "https://www.lagtinget.ax/lagtinget/val-lagtinget",
+   "https://www.lagtinget.ax/ledamoter/partigrupp",
+   "https://www.president.fi/en/",
+   "https://en.wikipedia.org/wiki/%C3%85land",
+   "https://en.wikipedia.org/wiki/Government_of_%C3%85land",
+   "https://en.wikipedia.org/wiki/Parliament_of_%C3%85land",
+   "https://en.wikipedia.org/wiki/2027_%C3%85landic_legislative_election"
+  ]
+ }
+]

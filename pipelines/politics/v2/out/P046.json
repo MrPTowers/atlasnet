@@ -1,0 +1,329 @@
+[
+ {
+  "country": "Comoros",
+  "system": {
+   "value": "Unitary presidential republic",
+   "source": "https://en.wikipedia.org/w/index.php?title=Politics_of_the_Comoros&action=raw"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Azali Assoumani",
+    "source": "https://www.beit-salam.km/"
+   },
+   "headOfGovernment": {
+    "title": "President (also head of government; no separate prime minister)",
+    "name": "Azali Assoumani",
+    "source": "https://en.wikipedia.org/w/index.php?title=Politics_of_the_Comoros&action=raw"
+   }
+  },
+  "ruling": {
+   "value": "Convention for the Renewal of the Comoros (CRC)",
+   "source": "https://en.wikipedia.org/w/index.php?title=Assembly_of_the_Union_of_the_Comoros&action=raw"
+  },
+  "chambers": [
+   {
+    "name": "Assembly of the Union of the Comoros",
+    "type": "unicameral",
+    "total": 33,
+    "source": "https://en.wikipedia.org/w/index.php?title=Assembly_of_the_Union_of_the_Comoros&action=raw",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Convention for the Renewal of the Comoros",
+      "short": "CRC",
+      "seats": 31,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Convention_for_the_Renewal_of_the_Comoros&oldid=1390131252",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Assembly_of_the_Union_of_the_Comoros&action=raw"
+     },
+     {
+      "name": "PARI",
+      "short": "PARI",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Assembly_of_the_Union_of_the_Comoros&action=raw"
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Assembly_of_the_Union_of_the_Comoros&action=raw"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Mohamed Mbaé Chanfiou",
+    "source": "https://en.wikipedia.org/w/index.php?title=Minister_of_Foreign_Affairs_(Comoros)&action=raw",
+    "note": "Wikipedia fallback, 2024-present"
+   },
+   {
+    "role": "Defence",
+    "name": null,
+    "source": null,
+    "note": "not found: the official presidency site (beit-salam.km) composition page is empty in the static and WebFetch views; Wikipedia has no current list"
+   },
+   {
+    "role": "Finance",
+    "name": "Ibrahim Mohamed Abdourazak",
+    "source": "https://en.wikipedia.org/w/index.php?title=Minister_of_Finance_and_Budget_(Comoros)&action=raw",
+    "note": "Wikipedia fallback, 2024-; Ministry of Finance and Budget"
+   },
+   {
+    "role": "Interior",
+    "name": null,
+    "source": null,
+    "note": "not found (same gap as Defence)"
+   },
+   {
+    "role": "Labour",
+    "name": null,
+    "source": null,
+    "note": "not found (same gap as Defence)"
+   },
+   {
+    "role": "Health",
+    "name": null,
+    "source": null,
+    "note": "not found (same gap as Defence)"
+   },
+   {
+    "role": "Environment",
+    "name": null,
+    "source": null,
+    "note": "not found (same gap as Defence)"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-01-30",
+    "what": "Legislative election (first round 12 Jan 2025, second round 30 Jan 2025)",
+    "source": "https://en.wikipedia.org/w/index.php?title=Assembly_of_the_Union_of_the_Comoros&action=raw"
+   },
+   "next": {
+    "date": "2029",
+    "what": "Presidential election (five-year term from 2024; legislative term 5 years)",
+    "source": "https://en.wikipedia.org/w/index.php?title=2024_Comorian_presidential_election&action=raw"
+   }
+  },
+  "notes": "Official URLs tried: beit-salam.km (home loads, composition-du-gouvernement/ returns an empty list; WebFetch 404), gouvernement.km, presidence.km, assemblee.km, ceni-comores.org, comores.gouv.km, gouv.km: no connection. Wikipedia 'Fourth government of Azali Assoumani' is 404 in both wikitext and HTML, so cabinet posts other than Foreign affairs and Finance are null. Presidential system: no prime minister. Vice-President post: not found in a current source (Vice-President of the Comoros article covers only 1976-78 and 2002-2019). Assembly composition from the Wikipedia infobox (Government: CRC 31; PARI and Independent listed under Others); PARI set to opp, which is not sourced beyond its absence from the government and needs checking. Legislative seats from the 2025 election as per the Wikipedia infobox. Checker flags left open: PARI position null (its Wikipedia infobox gives no political position); five cabinet posts null (Defence, Interior, Labour, Health, Environment) because no current source could be read (see above).",
+  "sources": [
+   "https://www.beit-salam.km/",
+   "https://en.wikipedia.org/w/index.php?title=Politics_of_the_Comoros&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Assembly_of_the_Union_of_the_Comoros&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Minister_of_Foreign_Affairs_(Comoros)&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Minister_of_Finance_and_Budget_(Comoros)&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Assembly_of_the_Union_of_the_Comoros&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=2024_Comorian_presidential_election&action=raw"
+  ]
+ },
+ {
+  "country": "Panama",
+  "system": {
+   "value": "Unitary presidential constitutional republic",
+   "source": "https://en.wikipedia.org/w/index.php?title=Politics_of_Panama&action=raw"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "José Raúl Mulino",
+    "source": "https://en.wikipedia.org/w/index.php?title=Politics_of_Panama&action=raw"
+   },
+   "headOfGovernment": {
+    "title": "President (also head of government; no separate prime minister)",
+    "name": "José Raúl Mulino",
+    "source": "https://en.wikipedia.org/w/index.php?title=Politics_of_Panama&action=raw"
+   }
+  },
+  "ruling": {
+   "value": "Realizing Goals (RG) with Alliance Party",
+   "source": "https://en.wikipedia.org/w/index.php?title=Politics_of_Panama&action=raw"
+  },
+  "chambers": [
+   {
+    "name": "National Assembly",
+    "type": "unicameral",
+    "total": 71,
+    "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Panama%29&action=raw",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Realizing Goals",
+      "short": "Realizing Goals",
+      "seats": 15,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Realizing_Goals&oldid=1389031964",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Politics_of_Panama&action=raw"
+     },
+     {
+      "name": "Alliance Party",
+      "short": "Alliance Party",
+      "seats": 2,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Alliance_Party_%28Panama%29&oldid=1389265704",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Politics_of_Panama&action=raw"
+     },
+     {
+      "name": "Democratic Revolutionary Party",
+      "short": "PRD",
+      "seats": 12,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Revolutionary_Party&oldid=1388972661",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Panama%29&action=raw"
+     },
+     {
+      "name": "Democratic Change",
+      "short": "Democratic Change",
+      "seats": 8,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Change_%28Panama%29&oldid=1388985192",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Panama%29&action=raw"
+     },
+     {
+      "name": "Nationalist Republican Liberal Movement",
+      "short": "MOLIRENA",
+      "seats": 1,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Nationalist_Republican_Liberal_Movement&oldid=1388976344",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Panama%29&action=raw"
+     },
+     {
+      "name": "People's Party",
+      "short": "People's Party",
+      "seats": 1,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_Party_%28Panama%29&oldid=1388976486",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Panama%29&action=raw"
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 3,
+      "position": null,
+      "positionSource": null,
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Panama%29&action=raw"
+     },
+     {
+      "name": "Coalición Vamos",
+      "short": "Vamos Coalition",
+      "seats": 16,
+      "position": "big-tent",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Coalici%C3%B3n_Vamos&oldid=1389038010",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Panama%29&action=raw"
+     },
+     {
+      "name": "Panameñista Party",
+      "short": "Panameñista Party",
+      "seats": 8,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Paname%C3%B1ista_Party&oldid=1390120076",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Panama%29&action=raw"
+     },
+     {
+      "name": "Seguimos Group",
+      "short": "Seguimos Group",
+      "seats": 4,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Panama%29&action=raw"
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Panama%29&action=raw"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Javier Martínez-Acha",
+    "source": "https://en.wikipedia.org/w/index.php?title=Politics_of_Panama&action=raw",
+    "note": "Wikipedia fallback; Ministry of Foreign Affairs"
+   },
+   {
+    "role": "Defence",
+    "name": null,
+    "source": null,
+    "note": "no defence ministry; security is the Ministry of Public Security (Frank Alexis Ábrego, per Wikipedia Politics of Panama)"
+   },
+   {
+    "role": "Finance",
+    "name": "Felipe Chapman",
+    "source": "https://www.mef.gob.pa",
+    "note": "Minister of Economy and Finance (official MEF site shows him as minister)"
+   },
+   {
+    "role": "Interior",
+    "name": "Dinoska Montalvo",
+    "source": "https://en.wikipedia.org/w/index.php?title=Politics_of_Panama&action=raw",
+    "note": "Ministry of Government (Wikipedia fallback)"
+   },
+   {
+    "role": "Labour",
+    "name": "Jackeline Muñoz",
+    "source": "https://en.wikipedia.org/w/index.php?title=Politics_of_Panama&action=raw",
+    "note": "Ministry of Work and Labor Development (Wikipedia fallback)"
+   },
+   {
+    "role": "Health",
+    "name": "Fernando Boyd Galindo",
+    "source": "https://en.wikipedia.org/w/index.php?title=Politics_of_Panama&action=raw",
+    "note": "Wikipedia fallback; the official MINSA site loads but shows no name"
+   },
+   {
+    "role": "Environment",
+    "name": "Juan Carlos Navarro",
+    "source": "https://en.wikipedia.org/w/index.php?title=Politics_of_Panama&action=raw",
+    "note": "Wikipedia fallback; Ministry of Environment"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2024-05-05",
+    "what": "General election (president, National Assembly, local)",
+    "source": "https://en.wikipedia.org/w/index.php?title=2024_Panamanian_general_election&action=raw"
+   },
+   "next": {
+    "date": "2029-05",
+    "what": "General election (constitutional term; date not yet set in source)",
+    "source": "https://en.wikipedia.org/w/index.php?title=2024_Panamanian_general_election&action=raw"
+   }
+  },
+  "notes": "Official URLs tried: presidencia.gob.pa (home 200 but no content; /gabinete empty in WebFetch), asamblea.gob.pa (curl 000, WebFetch certificate error), tribunal-electoral.gob.pa (403), mef.gob.pa (loads, shows minister Felipe Chapman), minsa.gob.pa (loads, no minister named). Cabinet names other than Finance are Wikipedia fallback (Politics of Panama). Assembly: the script's party rows summed to 70 of 71; the missing opposition Independent was added (Wikipedia infobox Opposition 29 = Vamos 16 + Panameñista 8 + Seguimos 4 + Independent 1). Seguimos Group has no position in Wikipedia (position null, a group of 4 incl. 1 independent). The three Support-bloc Independents are side support per the infobox heading; not verified individually. Vice-President: vacant per Wikipedia. Assembly seats from Wikipedia infobox, not an official count. Checker flag left open: Seguimos Group position null (a group, no Wikipedia infobox position).",
+  "sources": [
+   "https://www.mef.gob.pa",
+   "https://www.minsa.gob.pa",
+   "https://www.beit-salam.km/",
+   "https://en.wikipedia.org/w/index.php?title=Politics_of_Panama&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Panama%29&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=2024_Panamanian_general_election&action=raw"
+  ]
+ }
+]

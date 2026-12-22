@@ -1,0 +1,580 @@
+{
+ "job": "P047",
+ "countries": [
+  {
+   "country": "Congo",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Republic_of_the_Congo&oldid=1391167858",
+    "chambers": [
+     {
+      "name": "Senate",
+      "article": "Senate (Republic of the Congo)",
+      "type": "upper",
+      "total": 72,
+      "source": "https://en.wikipedia.org/w/index.php?title=Senate_%28Republic_of_the_Congo%29&oldid=1388747319",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Congolese Party of Labour",
+        "short": "PCT",
+        "seats": 52,
+        "article": "Congolese Party of Labour",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Congolese_Party_of_Labour&oldid=1388976571"
+       },
+       {
+        "name": "Rally for Democracy and Social Progress",
+        "short": "RDPS",
+        "seats": 3,
+        "article": "Rally for Democracy and Social Progress",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Rally_for_Democracy_and_Social_Progress&oldid=1389000950"
+       },
+       {
+        "name": "Action and Renewal Movement",
+        "short": "MAR",
+        "seats": 2,
+        "article": "Action and Renewal Movement",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Action_and_Renewal_Movement&oldid=1389000942"
+       },
+       {
+        "name": "Club 2002 – Party for the Unity of the Republic",
+        "short": "Club 2002",
+        "seats": 2,
+        "article": "Club 2002 – Party for the Unity of the Republic",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Club_2002_%E2%80%93_Party_for_the_Unity_and_the_Republic&oldid=1389000946"
+       },
+       {
+        "name": "Pan-African Union for Social Democracy",
+        "short": "UPADS",
+        "seats": 1,
+        "article": "Pan-African Union for Social Democracy",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Pan-African_Union_for_Social_Democracy&oldid=1388977008"
+       },
+       {
+        "name": "PRL",
+        "short": "PRL",
+        "seats": 1,
+        "article": null,
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "UDLC",
+        "short": "UDLC",
+        "seats": 1,
+        "article": null,
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "MCDDI",
+        "short": "MCDDI",
+        "seats": 1,
+        "article": null,
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "LCEM",
+        "short": "LCEM",
+        "seats": 1,
+        "article": null,
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Independents",
+        "short": "Independents",
+        "seats": 7,
+        "article": "Independent politician",
+        "wikiBloc": null,
+        "wikiHeading": null,
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": [
+       "groups add to 71, infobox seats 72"
+      ]
+     },
+     {
+      "name": "National Assembly",
+      "article": "National Assembly (Republic of the Congo)",
+      "type": "lower",
+      "total": 151,
+      "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Republic_of_the_Congo%29&oldid=1391515594",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Congolese Party of Labour",
+        "short": "PCT",
+        "seats": 112,
+        "article": "Congolese Party of Labour",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (120)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Congolese_Party_of_Labour&oldid=1388976571"
+       },
+       {
+        "name": "Action and Renewal Movement",
+        "short": "MAR",
+        "seats": 4,
+        "article": "Action and Renewal Movement",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (120)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Action_and_Renewal_Movement&oldid=1389000942"
+       },
+       {
+        "name": "Club 2002 – Party for the Unity and the Republic",
+        "short": "Club 2002",
+        "seats": 2,
+        "article": "Club 2002 – Party for the Unity and the Republic",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (120)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Club_2002_%E2%80%93_Party_for_the_Unity_and_the_Republic&oldid=1389000946"
+       },
+       {
+        "name": "Rally for Democracy and Social Progress",
+        "short": "RDPS",
+        "seats": 2,
+        "article": "Rally for Democracy and Social Progress",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (120)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Rally_for_Democracy_and_Social_Progress&oldid=1389000950"
+       },
+       {
+        "name": "Perspectives and Realities Club",
+        "short": "CPR",
+        "seats": 1,
+        "article": "Perspectives and Realities Club",
+        "wikiBloc": "support",
+        "wikiHeading": "Confidence and supply (3)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Union for the Reconstruction and Development of Congo",
+        "short": "URDP",
+        "seats": 1,
+        "article": "Union for the Reconstruction and Development of Congo",
+        "wikiBloc": "support",
+        "wikiHeading": "Confidence and supply (3)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Union_for_the_Reconstruction_and_Development_of_Congo&oldid=1389040991"
+       },
+       {
+        "name": "Citizen Rally",
+        "short": "RC",
+        "seats": 1,
+        "article": "Citizen Rally (Republic of the Congo)",
+        "wikiBloc": "support",
+        "wikiHeading": "Confidence and supply (3)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Pan-African Union for Social Democracy",
+        "short": "UPADS",
+        "seats": 7,
+        "article": "Pan-African Union for Social Democracy",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (16)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Pan-African_Union_for_Social_Democracy&oldid=1388977008"
+       },
+       {
+        "name": "Union of Humanist Democrats-Yuki",
+        "short": "UDH-Yuki",
+        "seats": 7,
+        "article": "Union of Humanist Democrats-Yuki",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (16)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Union_of_Humanist_Democrats-Yuki&oldid=1389034786"
+       },
+       {
+        "name": "MUST",
+        "short": "MUST",
+        "seats": 1,
+        "article": null,
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (16)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Congolese Movement for Democracy and Integral Development",
+        "short": "MCDDI",
+        "seats": 1,
+        "article": "Congolese Movement for Democracy and Integral Development",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (16)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Congolese_Movement_for_Democracy_and_Integral_Development&oldid=1389000938"
+       },
+       {
+        "name": "Republican and Liberal Party",
+        "short": "PRL",
+        "seats": 2,
+        "article": "Republican and Liberal Party",
+        "wikiBloc": "none",
+        "wikiHeading": "Others (12)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Dynamic for the Republic and Recovery",
+        "short": "DRD",
+        "seats": 2,
+        "article": "Dynamic for the Republic and Recovery",
+        "wikiBloc": "none",
+        "wikiHeading": "Others (12)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Permanent Action for the Congo",
+        "short": "APC",
+        "seats": 1,
+        "article": "Permanent Action for the Congo",
+        "wikiBloc": "none",
+        "wikiHeading": "Others (12)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Movement for Democracy and Progress",
+        "short": "MDP",
+        "seats": 1,
+        "article": "Movement for Democracy and Progress (Republic of the Congo)",
+        "wikiBloc": "none",
+        "wikiHeading": "Others (12)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Independents",
+        "short": "Independents",
+        "seats": 6,
+        "article": "Independent politician",
+        "wikiBloc": "none",
+        "wikiHeading": "Others (12)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  },
+  {
+   "country": "Papua New Guinea",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Papua_New_Guinea&oldid=1391805706",
+    "chambers": [
+     {
+      "name": "National Parliament of Papua New Guinea",
+      "article": "National Parliament of Papua New Guinea",
+      "type": "unicameral",
+      "total": 118,
+      "source": "https://en.wikipedia.org/w/index.php?title=National_Parliament_of_Papua_New_Guinea&oldid=1390379608",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Pangu Pati",
+        "short": "Pangu Pati",
+        "seats": 42,
+        "article": "Pangu Pati",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (102)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "United Resources Party",
+        "short": "United Resources",
+        "seats": 12,
+        "article": "United Resources Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (102)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Independents",
+        "short": "Independents",
+        "seats": 8,
+        "article": "Independent politician",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (102)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "National Alliance Party",
+        "short": "National Alliance",
+        "seats": 4,
+        "article": "National Alliance Party (Papua New Guinea)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (102)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "People's Party",
+        "short": "People's Party",
+        "seats": 4,
+        "article": "People's Party (Papua New Guinea)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (102)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Social Democratic Party",
+        "short": "Social Democratic",
+        "seats": 4,
+        "article": "Social Democratic Party (Papua New Guinea)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (102)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Social_Democratic_Party_%28Papua_New_Guinea%29&oldid=1389009618"
+       },
+       {
+        "name": "People's First Party",
+        "short": "People's First",
+        "seats": 4,
+        "article": "People's First Party (Papua New Guinea)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (102)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "National Party",
+        "short": "National Party",
+        "seats": 3,
+        "article": "National Party (Papua New Guinea)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (102)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Papua New Guinea Party",
+        "short": "PNG Party",
+        "seats": 3,
+        "article": "Papua New Guinea Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (102)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "United Labour Party",
+        "short": "United Labour",
+        "seats": 3,
+        "article": "United Labour Party (Papua New Guinea)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (102)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Advance PNG",
+        "short": "Advance PNG",
+        "seats": 2,
+        "article": null,
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (102)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Liberal Party",
+        "short": "Liberal Party",
+        "seats": 2,
+        "article": null,
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (102)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Allegiance Party",
+        "short": "Allegiance Party",
+        "seats": 1,
+        "article": "Allegiance Party (Papua New Guinea)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (102)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Papua New Guinea Greens",
+        "short": "Green Party",
+        "seats": 1,
+        "article": "Papua New Guinea Greens",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (102)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Melanesian Alliance Party",
+        "short": "Melanesian Alliance",
+        "seats": 1,
+        "article": "Melanesian Alliance Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (102)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Melanesian_Alliance_Party&oldid=1388979956"
+       },
+       {
+        "name": "New Generation Party",
+        "short": "New Generation",
+        "seats": 1,
+        "article": "New Generation Party (Papua New Guinea)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (102)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Our Development Party",
+        "short": "Our Development",
+        "seats": 1,
+        "article": "Our Development Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (102)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "People's Labour Party",
+        "short": "People's Labour",
+        "seats": 1,
+        "article": "People's Labour Party (Papua New Guinea)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (102)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "People's Movement for Change",
+        "short": "PMC Party",
+        "seats": 1,
+        "article": "People's Movement for Change",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (102)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "People's National Congress",
+        "short": "PNC Party",
+        "seats": 1,
+        "article": "People's National Congress (Papua New Guinea)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (102)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "People's Progress Party",
+        "short": "People's Progress",
+        "seats": 1,
+        "article": "People's Progress Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (102)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "People's Reform",
+        "short": "People's Reform",
+        "seats": 1,
+        "article": null,
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (102)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Destiny Party",
+        "short": "Destiny Party",
+        "seats": 1,
+        "article": null,
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (102)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Triumph Heritage Empowerment Party",
+        "short": "T.H.E. Party",
+        "seats": 1,
+        "article": "Triumph Heritage Empowerment Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (102)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Triumph_Heritage_Empowerment_Party&oldid=1389012949"
+       },
+       {
+        "name": "People's National Congress",
+        "short": "PNC Party",
+        "seats": 13,
+        "article": "People's National Congress (Papua New Guinea)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (13)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Vacant Seats",
+        "short": "Vacant Seats",
+        "seats": 3,
+        "article": null,
+        "wikiBloc": "none",
+        "wikiHeading": "Other (3)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": [
+       "groups add to 119, infobox seats 118"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

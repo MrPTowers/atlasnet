@@ -1,0 +1,434 @@
+[
+ {
+  "country": "Canada",
+  "territory": false,
+  "system": {
+   "value": "Federal parliamentary constitutional monarchy",
+   "source": "https://www.gg.ca/en/governor-general"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "King (represented by Governor General)",
+    "name": "Charles III",
+    "source": "https://en.wikipedia.org/w/index.php?title=Monarchy_of_Canada&action=raw"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Mark Carney",
+    "source": "https://www.pm.gc.ca/en/cabinet"
+   }
+  },
+  "ruling": {
+   "value": "Liberal Party of Canada (minority government)",
+   "source": "https://www.pm.gc.ca/en/cabinet"
+  },
+  "chambers": [
+   {
+    "name": "Senate of Canada",
+    "type": "upper",
+    "total": 105,
+    "source": "https://en.wikipedia.org/w/index.php?title=Senate_of_Canada&oldid=1392408708",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Government Representative’s Office",
+      "short": "Government Representative’s Office",
+      "seats": 5,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://www.pm.gc.ca/en/cabinet"
+     },
+     {
+      "name": "Conservative Party of Canada",
+      "short": "Conservative Party",
+      "seats": 13,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Conservative_Party_of_Canada&oldid=1391779737",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Canada&oldid=1392408708"
+     },
+     {
+      "name": "Senate Centrist Coalition",
+      "short": "Senate Centrist Coalition",
+      "seats": 31,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Canada&oldid=1392408708"
+     },
+     {
+      "name": "Canadian Senators Group",
+      "short": "Canadian Senators Group",
+      "seats": 22,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Canada&oldid=1392408708"
+     },
+     {
+      "name": "Independent Senators Group",
+      "short": "Independent Senators Group",
+      "seats": 18,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Canada&oldid=1392408708"
+     },
+     {
+      "name": "Non-affiliated",
+      "short": "Non-affiliated",
+      "seats": 3,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Canada&oldid=1392408708"
+     },
+     {
+      "name": "Vacant",
+      "short": "Vacant",
+      "seats": 13,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Canada&oldid=1392408708"
+     }
+    ]
+   },
+   {
+    "name": "House of Commons of Canada",
+    "type": "lower",
+    "total": 343,
+    "source": "https://en.wikipedia.org/w/index.php?title=House_of_Commons_of_Canada&oldid=1392701871",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Liberal Party of Canada",
+      "short": "Liberal",
+      "seats": 176,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Liberal_Party_of_Canada&oldid=1392128892",
+      "side": "gov",
+      "sideSource": "https://www.pm.gc.ca/en/cabinet"
+     },
+     {
+      "name": "Conservative Party of Canada",
+      "short": "Conservative",
+      "seats": 137,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Conservative_Party_of_Canada&oldid=1391779737",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=House_of_Commons_of_Canada&oldid=1392701871"
+     },
+     {
+      "name": "Bloc Québécois",
+      "short": "Bloc Québécois",
+      "seats": 21,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Bloc_Qu%C3%A9b%C3%A9cois&oldid=1389877382",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=House_of_Commons_of_Canada&oldid=1392701871"
+     },
+     {
+      "name": "New Democratic Party",
+      "short": "New Democratic",
+      "seats": 7,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=New_Democratic_Party&oldid=1392355143",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=House_of_Commons_of_Canada&oldid=1392701871"
+     },
+     {
+      "name": "Green Party of Canada",
+      "short": "Green",
+      "seats": 1,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Green_Party_of_Canada&oldid=1392511390",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=House_of_Commons_of_Canada&oldid=1392701871"
+     },
+     {
+      "name": "Vacant",
+      "short": "Vacant",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=House_of_Commons_of_Canada&oldid=1392701871"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Anita Anand",
+    "source": "https://www.pm.gc.ca/en/cabinet",
+    "note": "Minister of Foreign Affairs"
+   },
+   {
+    "role": "Defence",
+    "name": "David J. McGuinty",
+    "source": "https://www.pm.gc.ca/en/cabinet",
+    "note": "Minister of National Defence"
+   },
+   {
+    "role": "Finance",
+    "name": "François-Philippe Champagne",
+    "source": "https://www.pm.gc.ca/en/cabinet",
+    "note": "Minister of Finance and National Revenue"
+   },
+   {
+    "role": "Interior",
+    "name": "Gary Anandasangaree",
+    "source": "https://www.pm.gc.ca/en/cabinet",
+    "note": "Public Safety portfolio (Minister of Public Safety); no Interior ministry"
+   },
+   {
+    "role": "Labour",
+    "name": "Patty Hajdu",
+    "source": "https://www.pm.gc.ca/en/cabinet",
+    "note": "Minister of Jobs and Families (no separate labour ministry)"
+   },
+   {
+    "role": "Health",
+    "name": "Marjorie Michel",
+    "source": "https://www.pm.gc.ca/en/cabinet",
+    "note": "Minister of Health"
+   },
+   {
+    "role": "Environment",
+    "name": "Julie Aviva Dabrusin",
+    "source": "https://www.pm.gc.ca/en/cabinet",
+    "note": "Minister of the Environment, Climate Change and Nature"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-04-28",
+    "what": "Federal general election",
+    "source": "https://en.wikipedia.org/w/index.php?title=2025_Canadian_federal_election&action=raw"
+   },
+   "next": {
+    "date": "2029-10-15",
+    "what": "Federal general election (fixed date: third Monday in October of the fourth calendar year after the last election; no earlier dissolution)",
+    "source": "https://en.wikipedia.org/w/index.php?title=Canadian_federal_election"
+   }
+  },
+  "notes": "Head of state: the King is represented by Governor General Louise Arbour, sworn in 8 June 2026 (gg.ca); the monarch's name Charles III is from the Wikipedia monarchy article (fallback). Official URLs tried: pm.gc.ca/en/cabinet (curl and WebFetch: cabinet read, no date shown), gg.ca (curl), ourcommons.ca party-standings (curl: loads, but the seat table is built in the browser and its page says 'February 20, 2025', so not used), sencanada.ca (curl: senator list, no group totals readable), elections.ca (curl/WebFetch: no general-election date shown), royal.uk (403). Chamber seats kept from the script (Wikipedia infoboxes, asOf today) because official seat tables are not readable here. Senate groups are not parties: Senate Centrist Coalition, Canadian Senators Group, Independent Senators Group and Non-affiliated are side none; the Government Representative's Office is gov. Cabinet: Interior is filled by Public Safety and Labour by Jobs and Families (no ministry with those exact titles). Ministry websites were not read; the PM's cabinet page is the source for every post. Ruling: Liberal minority (176 of 343 seats per Wikipedia). Checker flags left for Senate groups: Senate Centrist Coalition, Canadian Senators Group and Non-affiliated are not parties (side none is correct) and have no infobox position (position null is correct).",
+  "sources": [
+   "https://www.pm.gc.ca/en/cabinet",
+   "https://www.gg.ca/en/governor-general",
+   "https://en.wikipedia.org/w/index.php?title=Monarchy_of_Canada&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=2025_Canadian_federal_election&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Canadian_federal_election",
+   "https://www.ourcommons.ca/members/en/party-standings",
+   "https://sencanada.ca/en/senators/",
+   "https://en.wikipedia.org/w/index.php?title=Senate_of_Canada&oldid=1392408708",
+   "https://en.wikipedia.org/w/index.php?title=House_of_Commons_of_Canada&oldid=1392701871"
+  ]
+ },
+ {
+  "country": "North Macedonia",
+  "territory": false,
+  "system": {
+   "value": "Unitary parliamentary republic",
+   "source": "https://en.wikipedia.org/w/index.php?title=Politics_of_North_Macedonia&action=raw"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Gordana Siljanovska-Davkova",
+    "source": "https://en.wikipedia.org/w/index.php?title=Politics_of_North_Macedonia&action=raw"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Hristijan Mickoski",
+    "source": "https://vlada.mk/mk-MK/vlada/sostav-na-vlada"
+   }
+  },
+  "ruling": {
+   "value": "Your Macedonia coalition (VMRO-DPMNE, with VLEN and ZNAM)",
+   "source": "https://vlada.mk/mk-MK/vlada/sostav-na-vlada"
+  },
+  "chambers": [
+   {
+    "name": "Assembly of North Macedonia",
+    "type": "unicameral",
+    "total": 120,
+    "source": "https://en.wikipedia.org/w/index.php?title=Assembly_of_North_Macedonia&oldid=1392327417",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Your Macedonia",
+      "short": "Your Macedonia",
+      "seats": 58,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://vlada.mk/mk-MK/vlada/sostav-na-vlada"
+     },
+     {
+      "name": "VLEN Coalition",
+      "short": "VLEN",
+      "seats": 11,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=VLEN_Coalition&oldid=1392265098",
+      "side": "gov",
+      "sideSource": "https://vlada.mk/mk-MK/vlada/sostav-na-vlada"
+     },
+     {
+      "name": "For Our Macedonia",
+      "short": "ZNAM",
+      "seats": 5,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://vlada.mk/mk-MK/vlada/sostav-na-vlada"
+     },
+     {
+      "name": "For a European Future",
+      "short": "For a European Future",
+      "seats": 18,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=For_a_European_Future&oldid=1392264160",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Assembly_of_North_Macedonia&oldid=1392327417"
+     },
+     {
+      "name": "European Front",
+      "short": "European Front",
+      "seats": 11,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=European_Front&oldid=1389778853",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Assembly_of_North_Macedonia&oldid=1392327417"
+     },
+     {
+      "name": "The Left",
+      "short": "LEVICA",
+      "seats": 6,
+      "position": "far-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=The_Left_%28North_Macedonia%29&oldid=1390391112",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Assembly_of_North_Macedonia&oldid=1392327417"
+     },
+     {
+      "name": "LSh",
+      "short": "LSh",
+      "seats": 3,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Assembly_of_North_Macedonia&oldid=1392327417"
+     },
+     {
+      "name": "Alliance for Albanians",
+      "short": "ASh",
+      "seats": 3,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Alliance_for_Albanians&oldid=1391178966",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Assembly_of_North_Macedonia&oldid=1392327417"
+     },
+     {
+      "name": "Democratic Party of Albanians",
+      "short": "PDSh",
+      "seats": 1,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Party_of_Albanians&oldid=1388981030",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Assembly_of_North_Macedonia&oldid=1392327417"
+     },
+     {
+      "name": "Democratic Party of Turks",
+      "short": "TDP",
+      "seats": 1,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Party_of_Turks_of_Macedonia&oldid=1388981043",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Assembly_of_North_Macedonia&oldid=1392327417"
+     },
+     {
+      "name": "Independents",
+      "short": "Independents",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Assembly_of_North_Macedonia&oldid=1392327417"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Timčo Mucunski",
+    "source": "https://vlada.mk/mk-MK/vlada/sostav-na-vlada",
+    "note": "Minister of Foreign Affairs and Foreign Trade"
+   },
+   {
+    "role": "Defence",
+    "name": "Vlado Misajlovski",
+    "source": "https://vlada.mk/mk-MK/vlada/sostav-na-vlada",
+    "note": "Minister of Defence"
+   },
+   {
+    "role": "Finance",
+    "name": "Gordana Dimitrieska Kochovska",
+    "source": "https://vlada.mk/mk-MK/vlada/sostav-na-vlada",
+    "note": "Minister of Finance"
+   },
+   {
+    "role": "Interior",
+    "name": "Pance Toshkovski",
+    "source": "https://vlada.mk/mk-MK/vlada/sostav-na-vlada",
+    "note": "Minister of Internal Affairs"
+   },
+   {
+    "role": "Labour",
+    "name": "Besar Durmishi",
+    "source": "https://vlada.mk/mk-MK/vlada/sostav-na-vlada",
+    "note": "Minister of Economy and Labour (combined ministry)"
+   },
+   {
+    "role": "Health",
+    "name": "Sašo Klekovski",
+    "source": "https://vlada.mk/mk-MK/vlada/sostav-na-vlada",
+    "note": "Minister of Health"
+   },
+   {
+    "role": "Environment",
+    "name": "Muamet Hoxha",
+    "source": "https://vlada.mk/mk-MK/vlada/sostav-na-vlada",
+    "note": "Minister of Environment and Physical Planning"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2024-05-08",
+    "what": "Parliamentary election",
+    "source": "https://en.wikipedia.org/w/index.php?title=2024_North_Macedonian_parliamentary_election&action=raw"
+   },
+   "next": {
+    "date": "2028",
+    "what": "Parliamentary election (four-year term; no date set)",
+    "source": "https://en.wikipedia.org/w/index.php?title=Assembly_of_North_Macedonia&action=raw"
+   }
+  },
+  "notes": "Official URLs tried: vlada.mk government composition page (curl: loads; cabinet list read), vlada.mk home (curl), sobranie.mk parliamentary groups page (curl: loads but group table not in the static HTML, so the script's seats are kept), sobranie.mk home. Chamber: the script's infobox seats add to 119 of 120. The missing seat could not be placed from any readable official source; kept as published, flagged for the next Wikipedia sync. Checker flags left for North Macedonia: Your Macedonia, For Our Macedonia and LSh have no position in their Wikipedia infoboxes (position null, no source to copy); seats 119 of 120 as above. Independents are side none. Head of state name and the 2024 election date come from Wikipedia (the presidency page on the official site was not read). Cabinet from vlada.mk; the ministry sites were not read. Outstanding: the seat total gap (119/120) and the null positions above.",
+  "sources": [
+   "https://vlada.mk/mk-MK/vlada/sostav-na-vlada",
+   "https://vlada.mk/",
+   "https://www.sobranie.mk/pratenicki-grupi.nspx",
+   "https://en.wikipedia.org/w/index.php?title=Politics_of_North_Macedonia&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=2024_North_Macedonian_parliamentary_election&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Assembly_of_North_Macedonia&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Assembly_of_North_Macedonia&oldid=1392327417"
+  ]
+ }
+]

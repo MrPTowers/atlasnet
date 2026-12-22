@@ -1,0 +1,435 @@
+{
+ "job": "R024",
+ "countries": [
+  {
+   "country": "Laos",
+   "current": {
+    "country": "Laos",
+    "territory": false,
+    "system": {
+     "value": "Communist state",
+     "source": "https://en.wikipedia.org/wiki/Laos"
+    },
+    "leaders": {
+     "headOfState": {
+      "title": "President",
+      "name": "Thongloun Sisoulith",
+      "source": "https://en.wikipedia.org/wiki/President_of_Laos"
+     },
+     "headOfGovernment": {
+      "title": "Prime Minister",
+      "name": "Saleumxay Kommasith",
+      "source": "https://en.wikipedia.org/wiki/Prime_Minister_of_Laos"
+     }
+    },
+    "ruling": {
+     "value": "Lao People's Revolutionary Party (sole legal party)",
+     "source": "https://en.wikipedia.org/wiki/2026_Laotian_parliamentary_election"
+    },
+    "chambers": [
+     {
+      "name": "National Assembly of Laos",
+      "type": "unicameral",
+      "total": 175,
+      "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_of_Laos&oldid=1388747365",
+      "sourceType": "wikipedia",
+      "asOf": "2026-12-21",
+      "parties": [
+       {
+        "name": "Lao People's Revolutionary Party",
+        "short": "LPRP",
+        "seats": 169,
+        "position": null,
+        "positionSource": null,
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/2026_Laotian_parliamentary_election"
+       },
+       {
+        "name": "Independents",
+        "short": "Independents",
+        "seats": 6,
+        "position": null,
+        "positionSource": null,
+        "side": "none",
+        "sideSource": null
+       }
+      ]
+     }
+    ],
+    "cabinet": [
+     {
+      "role": "Foreign affairs",
+      "name": "Thongsavanh Phomvihane",
+      "source": "https://en.wikipedia.org/wiki/Ministry_of_Foreign_Affairs_(Laos)",
+      "note": "Wikipedia fallback (ministry infobox), not confirmed for the government formed 5 Oct 2026; Saleumxay Kommasith, the former foreign minister, became PM that day"
+     },
+     {
+      "role": "Defence",
+      "name": "Khamlieng Outhakaysone",
+      "source": "https://www.mod.gov.la/",
+      "note": "Minister of National Defence per the ministry site (news item of 17 Sep 2026); spelling as in Wikipedia"
+     },
+     {
+      "role": "Finance",
+      "name": null,
+      "source": null,
+      "note": "No name on mof.gov.la (news and about pages)"
+     },
+     {
+      "role": "Interior",
+      "name": null,
+      "source": null,
+      "note": "Ministry of Public Security: mps.gov.la is not the ministry's site (it is a defence journal); no Wikipedia read succeeded"
+     },
+     {
+      "role": "Labour",
+      "name": null,
+      "source": null,
+      "note": "Ministry of Labour and Social Welfare: molsw.gov.la and moh/mnre not reachable; Wikipedia page not read"
+     },
+     {
+      "role": "Health",
+      "name": null,
+      "source": null,
+      "note": "Ministry of Health: moh.gov.la redirects, no name read"
+     },
+     {
+      "role": "Environment",
+      "name": null,
+      "source": null,
+      "note": "Ministry of Natural Resources and Environment: mnre.gov.la not reachable; no name read"
+     }
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-02-22",
+      "what": "Legislative election (National Assembly)",
+      "source": "https://en.wikipedia.org/wiki/2026_Laotian_parliamentary_election"
+     },
+     "next": {
+      "date": "2031",
+      "what": "Legislative election (five-year term); no date set yet, year from the term",
+      "source": "https://en.wikipedia.org/wiki/2026_Laotian_parliamentary_election"
+     }
+    },
+    "notes": "Official sites tried: president.gov.la (curl: no connection; WebFetch: DNS failure), pmo.gov.la (no connection), na.gov.la (curl and WebFetch: 404, no composition), mofa.gov.la (curl: no connection; WebFetch: no minister on page), mof.gov.la (curl 200, WebFetch: no minister), mps.gov.la (curl 200 but a defence journal, not the ministry), mod.gov.la (curl 200, WebFetch names the minister). Official government and presidency sites were not reachable, so leaders, ruling party and the Assembly composition are Wikipedia fallbacks. The NA infobox's election date (5 October 2026) is the date the new Assembly elected its leaders (President Sonexay Siphandone, PM Saleumxay Kommasith), not a next election. Assembly composition (LPRP 169, Independents 6) is from the 2026 election article, which says counts were finalised on 2 March 2026 (via Xinhua); no official certified page was read. President Thongloun Sisoulith is from the President of Laos article (in office since 22 March 2021); not confirmed against the October 2026 Assembly session. LPRP position is null: its Wikipedia infobox has no political position. Cabinet: five posts left null because no official or Wikipedia page read gave the names; the 9th Government list is the 2021 cabinet and is not used. The Wikipedia Assembly article infobox says 'Lao Front for National Development (175)'; that heading was not used as a side.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Laos",
+     "https://en.wikipedia.org/wiki/President_of_Laos",
+     "https://en.wikipedia.org/wiki/Prime_Minister_of_Laos",
+     "https://en.wikipedia.org/wiki/2026_Laotian_parliamentary_election",
+     "https://en.wikipedia.org/w/index.php?title=National_Assembly_of_Laos&oldid=1388747365",
+     "https://en.wikipedia.org/wiki/Ministry_of_Foreign_Affairs_(Laos)",
+     "https://www.mod.gov.la/",
+     "https://www.mof.gov.la/",
+     "https://www.mof.gov.la/about",
+     "https://www.mps.gov.la/",
+     "https://mofa.gov.la/",
+     "https://www.na.gov.la/",
+     "https://www.president.gov.la/"
+    ]
+   },
+   "issues": [
+    "Laos (P110): new government formed 5 Oct 2026; 5 posts empty, Foreign minister unconfirmed for the new government; President unconfirmed."
+   ]
+  },
+  {
+   "country": "Lebanon",
+   "current": {
+    "country": "Lebanon",
+    "system": {
+     "value": "Unitary parliamentary democratic republic",
+     "source": "https://en.wikipedia.org/wiki/Politics_of_Lebanon"
+    },
+    "leaders": {
+     "headOfState": {
+      "title": "President",
+      "name": "Joseph Aoun",
+      "source": "https://www.presidency.gov.lb/"
+     },
+     "headOfGovernment": {
+      "title": "Prime Minister",
+      "name": "Nawaf Salam",
+      "source": "https://pcm.gov.lb/government/first-government-nawaf-salam/"
+     }
+    },
+    "ruling": {
+     "value": "Government of Reform and Recovery (Nawaf Salam), 24 ministers",
+     "source": "https://pcm.gov.lb/government/first-government-nawaf-salam/"
+    },
+    "chambers": [
+     {
+      "name": "Parliament of Lebanon",
+      "type": "unicameral",
+      "total": 128,
+      "source": "https://en.wikipedia.org/w/index.php?title=Parliament_of_Lebanon&oldid=1392522603",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Strong Republic",
+        "short": "Strong Republic",
+        "seats": 19,
+        "position": null,
+        "positionSource": null,
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Parliament_of_Lebanon"
+       },
+       {
+        "name": "Loyalty to the Resistance Bloc",
+        "short": "Loyalty to the Resistance",
+        "seats": 15,
+        "position": null,
+        "positionSource": null,
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Parliament_of_Lebanon"
+       },
+       {
+        "name": "Development and Liberation",
+        "short": "Development and Liberation",
+        "seats": 15,
+        "position": null,
+        "positionSource": null,
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Parliament_of_Lebanon"
+       },
+       {
+        "name": "Democratic Gathering",
+        "short": "Democratic Gathering",
+        "seats": 8,
+        "position": null,
+        "positionSource": null,
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Parliament_of_Lebanon"
+       },
+       {
+        "name": "Kataeb Party",
+        "short": "Kataeb",
+        "seats": 5,
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Kataeb_Party&oldid=1388967247",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Parliament_of_Lebanon"
+       },
+       {
+        "name": "Armenian Revolutionary Federation in Lebanon",
+        "short": "Armenian Revolutionary Federation",
+        "seats": 2,
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Armenian_Revolutionary_Federation_in_Lebanon&oldid=1389007769",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Parliament_of_Lebanon"
+       },
+       {
+        "name": "Forces of Change",
+        "short": "Forces of Change",
+        "seats": 8,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Forces_of_Change&oldid=1390052043",
+        "side": "support",
+        "sideSource": "https://en.wikipedia.org/wiki/Parliament_of_Lebanon"
+       },
+       {
+        "name": "Lebanon First",
+        "short": "National Moderation",
+        "seats": 6,
+        "position": null,
+        "positionSource": null,
+        "side": "support",
+        "sideSource": "https://en.wikipedia.org/wiki/Parliament_of_Lebanon"
+       },
+       {
+        "name": "National Compatibility",
+        "short": "National Compatibility",
+        "seats": 5,
+        "position": null,
+        "positionSource": null,
+        "side": "support",
+        "sideSource": "https://en.wikipedia.org/wiki/Parliament_of_Lebanon"
+       },
+       {
+        "name": "Independent Consultative Gathering",
+        "short": "Independent Consultative Gathering",
+        "seats": 4,
+        "position": null,
+        "positionSource": null,
+        "side": "support",
+        "sideSource": "https://en.wikipedia.org/wiki/Parliament_of_Lebanon"
+       },
+       {
+        "name": "Independent National Bloc",
+        "short": "Independent National Bloc",
+        "seats": 3,
+        "position": null,
+        "positionSource": null,
+        "side": "support",
+        "sideSource": "https://en.wikipedia.org/wiki/Parliament_of_Lebanon"
+       },
+       {
+        "name": "Human Homeland Project",
+        "short": "Human Homeland Project",
+        "seats": 3,
+        "position": null,
+        "positionSource": null,
+        "side": "support",
+        "sideSource": "https://en.wikipedia.org/wiki/Parliament_of_Lebanon"
+       },
+       {
+        "name": "Renewal Bloc",
+        "short": "Renewal",
+        "seats": 3,
+        "position": null,
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Renewal_Bloc&oldid=1356205740",
+        "side": "support",
+        "sideSource": "https://en.wikipedia.org/wiki/Parliament_of_Lebanon"
+       },
+       {
+        "name": "Change Alliance Bloc",
+        "short": "Change Alliance Bloc",
+        "seats": 3,
+        "position": null,
+        "positionSource": null,
+        "side": "support",
+        "sideSource": "https://en.wikipedia.org/wiki/Parliament_of_Lebanon"
+       },
+       {
+        "name": "Popular Nasserist Organization",
+        "short": "Popular Nasserist Organization",
+        "seats": 1,
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Popular_Nasserist_Organization&oldid=1389001538",
+        "side": "support",
+        "sideSource": "https://en.wikipedia.org/wiki/Parliament_of_Lebanon"
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 11,
+        "position": null,
+        "positionSource": null,
+        "side": "support",
+        "sideSource": "https://en.wikipedia.org/wiki/Parliament_of_Lebanon"
+       },
+       {
+        "name": "Strong Lebanon",
+        "short": "Strong Lebanon",
+        "seats": 13,
+        "position": null,
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Strong_Lebanon&oldid=1276588105",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/Parliament_of_Lebanon"
+       },
+       {
+        "name": "ReLebanon",
+        "short": "ReLebanon",
+        "seats": 1,
+        "position": null,
+        "positionSource": null,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/Parliament_of_Lebanon"
+       },
+       {
+        "name": "Islamic Group",
+        "short": "Islamic Group",
+        "seats": 1,
+        "position": "far-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Islamic_Group_of_Lebanon&oldid=1388999853",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/Parliament_of_Lebanon"
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 2,
+        "position": null,
+        "positionSource": null,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/Parliament_of_Lebanon"
+       },
+       {
+        "name": "Vacant",
+        "short": "Vacant",
+        "seats": 1,
+        "position": null,
+        "positionSource": null,
+        "side": "none",
+        "sideSource": null
+       }
+      ],
+      "asOf": "2026-12-21"
+     }
+    ],
+    "cabinet": [
+     {
+      "role": "Foreign affairs",
+      "name": "Youssef Rajji",
+      "source": "https://pcm.gov.lb/government/first-government-nawaf-salam/",
+      "note": "Minister of Foreign Affairs and Emigrants (Arabic on PCM page; Wikipedia lists as Joe Raggi, Lebanese Forces)"
+     },
+     {
+      "role": "Defence",
+      "name": "Michel Menassa",
+      "source": "https://pcm.gov.lb/government/first-government-nawaf-salam/",
+      "note": "Minister of National Defence (Independent per Wikipedia)"
+     },
+     {
+      "role": "Finance",
+      "name": "Yassine Jaber",
+      "source": "https://pcm.gov.lb/government/first-government-nawaf-salam/",
+      "note": "Minister of Finance (Amal Movement per Wikipedia)"
+     },
+     {
+      "role": "Interior",
+      "name": "Ahmad al-Hajjar",
+      "source": "https://pcm.gov.lb/government/first-government-nawaf-salam/",
+      "note": "Minister of Interior and Municipalities (Independent per Wikipedia)"
+     },
+     {
+      "role": "Labour",
+      "name": "Mohammad Haidar",
+      "source": "https://pcm.gov.lb/government/first-government-nawaf-salam/",
+      "note": "Minister of Labour (Hezbollah per Wikipedia)"
+     },
+     {
+      "role": "Health",
+      "name": "Rakan Nasreddine",
+      "source": "https://www.moph.gov.lb/",
+      "note": "Minister of Public Health, confirmed on moph.gov.lb (Hezbollah per Wikipedia)"
+     },
+     {
+      "role": "Environment",
+      "name": "Tamara El Zein",
+      "source": "https://pcm.gov.lb/government/first-government-nawaf-salam/",
+      "note": "Minister of Environment (Amal Movement per Wikipedia)"
+     }
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-01-09",
+      "what": "Presidential election (Joseph Aoun elected by parliament)",
+      "source": "https://en.wikipedia.org/wiki/Cabinet_of_Nawaf_Salam"
+     },
+     "next": {
+      "date": "2028-05",
+      "what": "Legislative election (postponed from May 2026 to May 2028 by parliament, 9 March 2026)",
+      "source": "https://en.wikipedia.org/wiki/Parliament_of_Lebanon"
+     }
+    },
+    "notes": "Leaders: presidency.gov.lb homepage (read, lists Joseph Aoun as President) and PCM government page (Salam, cabinet names; Arabic titles). pcm.gov.lb/en and parliament.gov.lb did not load (curl 000); lp.gov.lb is a JS-loaded member list, so blocs were not readable and the chamber composition is the 2022 result from Wikipedia (last elected 15 May 2022; no official current composition read). Parliament extended its own term by two years on 9 March 2026 (per Wikipedia 'next election May 2028' and news coverage found in search; lorient returned 403). Sides: the Wikipedia infobox headings 'Government (64)', 'Supported by (46)', 'Opposition (17)' are the source for every side. FLAG left open: the script's chamber sums to 129 against 128 seats. Wikipedia's own infobox lists Taqaddum (1) under both Forces of Change and Change Alliance Bloc, so one MP is counted twice; the infobox heading gives Supported by 46. Not corrected: which row to drop is not stated in the source. Positions: Forces of Change centre-left from its infobox; every other party's infobox has no 'position' field, so they are null (script kept). Minister names from the PCM page; per-minister party from the Wikipedia cabinet table. Ministry sites: moph.gov.lb read (Health); finance.gov.lb is a 2016 stub; mof/moi/mfa.gov.lb did not resolve.",
+    "sources": [
+     "https://www.presidency.gov.lb/",
+     "https://pcm.gov.lb/government/first-government-nawaf-salam/",
+     "https://pcm.gov.lb/",
+     "https://www.moph.gov.lb/",
+     "https://www.lp.gov.lb/Members.aspx",
+     "https://en.wikipedia.org/wiki/Parliament_of_Lebanon",
+     "https://en.wikipedia.org/wiki/Cabinet_of_Nawaf_Salam",
+     "https://en.wikipedia.org/wiki/Politics_of_Lebanon"
+    ]
+   },
+   "issues": [
+    "Lebanon (P112): parliament extended to May 2028 (9 Mar 2026), 2022 composition kept; sums 129 vs 128 (Taqaddum listed under two blocs: drop the duplicate).",
+    "checker: Parliament of Lebanon: seats add to 129, total 128"
+   ]
+  }
+ ]
+}

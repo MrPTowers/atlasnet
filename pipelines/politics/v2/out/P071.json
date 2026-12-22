@@ -1,0 +1,338 @@
+[
+ {
+  "country": "Fiji",
+  "territory": false,
+  "system": {
+   "value": "Parliamentary republic",
+   "source": "https://en.wikipedia.org/wiki/Politics_of_Fiji"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Naiqama Lalabalavu",
+    "source": "https://en.wikipedia.org/wiki/Naiqama_Lalabalavu"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Sitiveni Rabuka",
+    "source": "https://en.wikipedia.org/wiki/Second_Rabuka_government"
+   }
+  },
+  "ruling": {
+   "value": "People's Alliance-led coalition (PA, NFP, SODELPA)",
+   "source": "https://en.wikipedia.org/wiki/Second_Rabuka_government"
+  },
+  "chambers": [
+   {
+    "name": "Parliament of Fiji",
+    "type": "unicameral",
+    "total": 55,
+    "source": "https://en.wikipedia.org/w/index.php?title=Parliament_of_Fiji&oldid=1390687317",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "People's Alliance",
+      "short": "People's Alliance",
+      "seats": 21,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_Alliance_%28Fiji%29&oldid=1390107710",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Rabuka_government"
+     },
+     {
+      "name": "National Federation Party",
+      "short": "NFP",
+      "seats": 5,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Federation_Party&oldid=1390670121",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Rabuka_government"
+     },
+     {
+      "name": "Social Democratic Liberal Party",
+      "short": "SODELPA",
+      "seats": 3,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Social_Democratic_Liberal_Party&oldid=1389567051",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Rabuka_government"
+     },
+     {
+      "name": "Independents",
+      "short": "Independents",
+      "seats": 16,
+      "position": null,
+      "positionSource": null,
+      "note": "Current infobox: Independents 16 + PFP 10 (PFP founded 19 Jan 2026); script oldid predates it",
+      "side": "none",
+      "sideSource": null
+     },
+     {
+      "name": "People First Party",
+      "short": "PFP",
+      "seats": 10,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/wiki/People_First_Party_%28Fiji%29",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Parliament_of_Fiji"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Sitiveni Rabuka",
+    "source": "https://en.wikipedia.org/wiki/Template:Cabinet_of_Fiji/Members",
+    "note": "Prime Minister, listed with Foreign Affairs in the template"
+   },
+   {
+    "role": "Defence",
+    "name": "Pio Tikoduadua",
+    "source": "https://en.wikipedia.org/wiki/Template:Cabinet_of_Fiji/Members",
+    "note": "Defence and Veteran Affairs"
+   },
+   {
+    "role": "Finance",
+    "name": "Esrom Immanuel",
+    "source": "https://en.wikipedia.org/wiki/Template:Cabinet_of_Fiji/Members",
+    "note": "Minister for Finance"
+   },
+   {
+    "role": "Interior",
+    "name": "Ioane Naivalurua",
+    "source": "https://en.wikipedia.org/wiki/Template:Cabinet_of_Fiji/Members",
+    "note": "Minister for Policing (template lists no Home Affairs post; closest match, see notes)"
+   },
+   {
+    "role": "Labour",
+    "name": "Agni Deo Singh",
+    "source": "https://en.wikipedia.org/wiki/Template:Cabinet_of_Fiji/Members",
+    "note": "Employment, Productivity and Industrial Relations"
+   },
+   {
+    "role": "Health",
+    "name": "Atonio Lalabalavu",
+    "source": "https://en.wikipedia.org/wiki/Template:Cabinet_of_Fiji/Members",
+    "note": "Health and Medical Services"
+   },
+   {
+    "role": "Environment",
+    "name": "Mosese Bulitavu",
+    "source": "https://en.wikipedia.org/wiki/Mosese_Bulitavu",
+    "note": "Minister for Environment and Climate Change; Independent"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2022-12-14",
+    "what": "Legislative election (2022 Fijian general election)",
+    "source": "https://en.wikipedia.org/wiki/Parliament_of_Fiji"
+   },
+   "next": {
+    "date": "2027-02-06",
+    "what": "General election (legal deadline, no date set)",
+    "source": "https://en.wikipedia.org/wiki/Next_Fijian_general_election"
+   }
+  },
+  "notes": "Official sites tried: parliament.gov.fj (curl 307 to a JavaScript redirect page; WebFetch 307), fiji.gov.fj and statehouse.gov.fj and ec.org.fj (curl no response). All Fiji leadership, cabinet and seat facts are Wikipedia fallback (en, read 2026-12-21). Cabinet from Template:Cabinet_of_Fiji/Members; the template is internally inconsistent (lists Rabuka with Climate Change and Environment in one row and Bulitavu as Environment minister in another); Bulitavu's own article says he is the current minister, so used. Interior: no Home Affairs post in the template; Ioane Naivalurua is listed as Minister for Policing, used as the nearest match, a human should confirm. Seats: script's Independents 26 split using the current infobox into Independents 16 and People First Party 10 (PFP is opposition); total 55 kept. Independents set to side none: the infobox lists them in opposition, but the template shows independent ministers (Bulitavu, Naivalurua, Naupoto) so no single alignment is sourced. Speaker Filimoni Jitoko and Opposition leader Inia Seruiratu per the Parliament infobox (not in output). Next election: infobox says 'By 6 February 2027' (legal deadline). Sources: script countrySource and chamber source are the Wikipedia oldids supplied.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Politics_of_Fiji",
+   "https://en.wikipedia.org/wiki/Naiqama_Lalabalavu",
+   "https://en.wikipedia.org/wiki/Second_Rabuka_government",
+   "https://en.wikipedia.org/wiki/Template:Cabinet_of_Fiji/Members",
+   "https://en.wikipedia.org/wiki/Mosese_Bulitavu",
+   "https://en.wikipedia.org/wiki/Parliament_of_Fiji",
+   "https://en.wikipedia.org/wiki/People_First_Party_%28Fiji%29",
+   "https://en.wikipedia.org/wiki/Next_Fijian_general_election",
+   "https://en.wikipedia.org/w/index.php?title=Fiji&oldid=1392643232",
+   "https://en.wikipedia.org/w/index.php?title=Parliament_of_Fiji&oldid=1390687317"
+  ]
+ },
+ {
+  "country": "South Korea",
+  "territory": false,
+  "system": {
+   "value": "Unitary presidential constitutional republic",
+   "source": "https://en.wikipedia.org/wiki/Politics_of_South_Korea"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Lee Jae-myung",
+    "source": "https://www.president.go.kr/"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Han Seong-sook",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Lee_Jae_Myung"
+   }
+  },
+  "ruling": {
+   "value": "Democratic Party of Korea (single-party cabinet)",
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_Lee_Jae_Myung"
+  },
+  "chambers": [
+   {
+    "name": "National Assembly",
+    "type": "unicameral",
+    "total": 300,
+    "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28South_Korea%29&oldid=1392693217",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Democratic Party",
+      "short": "Democratic",
+      "seats": 161,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Party_of_Korea&oldid=1392689993",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Lee_Jae_Myung"
+     },
+     {
+      "name": "People Power Party",
+      "short": "People Power",
+      "seats": 109,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=People_Power_Party&oldid=1390887056",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28South_Korea%29&oldid=1392693217"
+     },
+     {
+      "name": "Rebuilding Korea Party",
+      "short": "Rebuilding Korea",
+      "seats": 12,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Rebuilding_Korea_Party&oldid=1390566169",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28South_Korea%29&oldid=1392693217"
+     },
+     {
+      "name": "Progressive Party",
+      "short": "Progressive",
+      "seats": 4,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Progressive_Party_%28South_Korea%2C_2017%29&oldid=1389026165",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28South_Korea%29&oldid=1392693217"
+     },
+     {
+      "name": "Reform Party",
+      "short": "Reform",
+      "seats": 3,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Reform_Party_%28South_Korea%29&oldid=1389036770",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28South_Korea%29&oldid=1392693217"
+     },
+     {
+      "name": "Basic Income Party",
+      "short": "Basic Income",
+      "seats": 1,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Basic_Income_Party&oldid=1389029461",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28South_Korea%29&oldid=1392693217"
+     },
+     {
+      "name": "Social Democratic Party",
+      "short": "Social Democratic",
+      "seats": 1,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Social_Democratic_Party_%28South_Korea%29&oldid=1389037618",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28South_Korea%29&oldid=1392693217"
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 8,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": null
+     },
+     {
+      "name": "Vacant",
+      "short": "Vacant",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": null
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Lim Woong-soon",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Lee_Jae_Myung",
+    "note": "Minister of Foreign Affairs, since 17 December 2026"
+   },
+   {
+    "role": "Defence",
+    "name": "Kang Shin-chul",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Lee_Jae_Myung",
+    "note": "Minister of National Defense, since 22 September 2026"
+   },
+   {
+    "role": "Finance",
+    "name": "Lee Hyoung-il",
+    "source": "https://www.moef.go.kr/",
+    "note": "Deputy PM and Minister of Economy and Finance, since 22 September 2026"
+   },
+   {
+    "role": "Interior",
+    "name": "Han Jun-ho",
+    "source": "https://www.korea.kr/briefing/pressReleaseList.do",
+    "note": "Minister of the Interior and Safety, since 15 December 2026"
+   },
+   {
+    "role": "Labour",
+    "name": "Kim Young-hoon",
+    "source": "https://www.korea.kr/briefing/pressReleaseList.do",
+    "note": "Minister of Employment and Labor, since 21 July 2025"
+   },
+   {
+    "role": "Health",
+    "name": "Jeong Eun-kyeong",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Lee_Jae_Myung",
+    "note": "Minister of Health and Welfare, since 21 July 2025"
+   },
+   {
+    "role": "Environment",
+    "name": "Kim Sung-whan",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Lee_Jae_Myung",
+    "note": "Minister of Climate, Energy and Environment, since 21 July 2025"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-06-03",
+    "what": "Presidential election",
+    "source": "https://en.wikipedia.org/wiki/2025_South_Korean_presidential_election"
+   },
+   "next": {
+    "date": "2028-04-12",
+    "what": "National Assembly election (no later than 12 April 2028, legal deadline)",
+    "source": "https://en.wikipedia.org/wiki/Next_South_Korean_legislative_election"
+   }
+  },
+  "notes": "Official: president.go.kr (read 2026-12-21: President Lee Jae-myung). korea.kr press list (Interior Han Jun-ho, Labour Kim Young-hoon). moef.go.kr (Finance minister Lee Hyung-il). Official sites tried: assembly.go.kr (curl 400), mofa.go.kr (curl 307 loop, WebFetch too many redirects), mnd.go.kr, pmo.go.kr, me.go.kr (no response). Prime Minister Han Seong-sook (since 1 July 2026), the cabinet list and the non-Interior/Labour minister names come from Wikipedia (Cabinet of Lee Jae Myung, raw wikitext, last edit 19 Dec 2026); not confirmed on an official page. Latest legislative election 10 April 2024 is older than the 3 June 2025 presidential election, so 'last' is the presidential one. Seats: script's composition kept (Wikipedia). Basic Income Party set to opp: its nominee for minister (Yong Hye-in) withdrew on 13 September 2026. Independents and vacant seat set to none. Leaders of the National Assembly not included.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Politics_of_South_Korea",
+   "https://www.president.go.kr/",
+   "https://en.wikipedia.org/wiki/Cabinet_of_Lee_Jae_Myung",
+   "https://www.korea.kr/briefing/pressReleaseList.do",
+   "https://www.moef.go.kr/",
+   "https://en.wikipedia.org/wiki/2025_South_Korean_presidential_election",
+   "https://en.wikipedia.org/wiki/Next_South_Korean_legislative_election",
+   "https://en.wikipedia.org/w/index.php?title=South_Korea&oldid=1392640979",
+   "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28South_Korea%29&oldid=1392693217"
+  ]
+ }
+]

@@ -1,0 +1,435 @@
+[
+ {
+  "country": "Curaçao",
+  "chambers": [
+   {
+    "name": "Parliament of Curaçao",
+    "type": "unicameral",
+    "total": 21,
+    "source": "https://en.wikipedia.org/w/index.php?title=Parliament_of_Cura%C3%A7ao&oldid=1388753124",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Movementu Futuro Kòrsou",
+      "short": "MFK",
+      "seats": 13,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Movement_for_the_Future_of_Cura%C3%A7ao&oldid=1389010092",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Parliament_of_Cura%C3%A7ao&action=raw"
+     },
+     {
+      "name": "National People's Party",
+      "short": "PNP",
+      "seats": 4,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=National_People%27s_Party_%28Cura%C3%A7ao%29&oldid=1388982109",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Parliament_of_Cura%C3%A7ao&action=raw"
+     },
+     {
+      "name": "Real Alternative Party",
+      "short": "PAR",
+      "seats": 2,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Real_Alternative_Party&oldid=1388982101",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Parliament_of_Cura%C3%A7ao&action=raw"
+     },
+     {
+      "name": "Partido MAN",
+      "short": "MAN",
+      "seats": 2,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Partido_MAN&oldid=1388982136",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Parliament_of_Cura%C3%A7ao&action=raw"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "system": {
+   "value": "Constituent country of the Kingdom of the Netherlands; parliamentary representative democracy",
+   "source": "https://en.wikipedia.org/w/index.php?title=Government_of_Cura%C3%A7ao&action=raw"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "King (represented by Governor Mauritsz de Kort)",
+    "name": "Willem-Alexander",
+    "source": "https://en.wikipedia.org/w/index.php?title=Government_of_Cura%C3%A7ao&action=raw"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Gilmar Pisas",
+    "source": "https://gobiernu.cw/gobiernu-2/"
+   }
+  },
+  "ruling": {
+   "value": "Movementu Futuro Kòrsou (MFK), single-party government (13 of 21 seats)",
+   "source": "https://en.wikipedia.org/w/index.php?title=Parliament_of_Cura%C3%A7ao&action=raw"
+  },
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": null,
+    "source": null,
+    "note": "No foreign ministry; Sidney Justiana is Minister Plenipotentiary (in the Netherlands), listed at gobiernu.cw"
+   },
+   {
+    "role": "Defence",
+    "name": null,
+    "source": null,
+    "note": "Defence is a Kingdom affair; no ministry"
+   },
+   {
+    "role": "Finance",
+    "name": "Charles Cooper",
+    "source": "https://gobiernu.cw/gobiernu-2/",
+    "note": "Minister di Finansa (also listed as Minister of Traffic, Transport and Urban Planning)"
+   },
+   {
+    "role": "Interior",
+    "name": "Shalten Hato",
+    "source": "https://gobiernu.cw/gobiernu-2/",
+    "note": "Minister of Governance, Planning and Public Service (mapped to Interior; no interior ministry)"
+   },
+   {
+    "role": "Labour",
+    "name": "Charetti America-Francisca",
+    "source": "https://gobiernu.cw/gobiernu-2/",
+    "note": "Minister of Social Development, Labour and Welfare"
+   },
+   {
+    "role": "Health",
+    "name": "Tyron Boekhoudt",
+    "source": "https://gobiernu.cw/gobiernu-2/",
+    "note": "Minister of Public Health, Environment and Nature"
+   },
+   {
+    "role": "Environment",
+    "name": "Tyron Boekhoudt",
+    "source": "https://gobiernu.cw/gobiernu-2/",
+    "note": "Minister of Public Health, Environment and Nature (same ministry as Health)"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-03-21",
+    "what": "Legislative election",
+    "source": "https://en.wikipedia.org/w/index.php?title=2025_Cura%C3%A7ao_general_election&action=raw"
+   },
+   "next": {
+    "date": "2029",
+    "what": "Legislative election (no date set; four-year term)",
+    "source": "https://en.wikipedia.org/w/index.php?title=2025_Cura%C3%A7ao_general_election&action=raw"
+   }
+  },
+  "notes": "Chamber seats match the 21 March 2025 election (MFK 13, PNP 4, PAR 2, MAN 2) in Wikipedia's 2025 election and parliament articles; parlamento.cw (curl, WebFetch) confirms 21 members but shows no seat table, so sourceType wikipedia. Cabinet: gobiernu.cw/gobiernu-2/ (Gabinete Pisas III, sworn in 9 June 2025) lists ministers as name then title; it shows Shalten Hato and Charles Cooper twice and 10 entries for nine ministries, and no party per minister, so both are kept for both posts (unresolved). Head of state: King Willem-Alexander per Wikipedia Government of Curaçao; Governor Mauritsz de Kort per the Wikipedia Parliament article (official governor page not read). Official URLs tried: gobiernu.cw (curl, WebFetch), minfin.cw (curl; no minister named), parlamento.cw (curl). Party sides: MFK holds the cabinet (Wikipedia Parliament article: Government 13, opposition PNP, PAR, MAN).",
+  "sources": [
+   "https://gobiernu.cw/gobiernu-2/",
+   "https://en.wikipedia.org/w/index.php?title=Parliament_of_Cura%C3%A7ao&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=2025_Cura%C3%A7ao_general_election&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Government_of_Cura%C3%A7ao&action=raw",
+   "https://www.parlamento.cw/",
+   "https://gobiernu.cw/",
+   "https://gobiernu.cw/ministerionan/",
+   "https://www.minfin.cw/"
+  ]
+ },
+ {
+  "country": "Poland",
+  "chambers": [
+   {
+    "name": "Senate of Poland",
+    "type": "upper",
+    "total": 100,
+    "source": "https://en.wikipedia.org/w/index.php?title=Senate_of_Poland&oldid=1391552520",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Civic Coalition",
+      "short": "KO",
+      "seats": 43,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Civic_Coalition_%28political_alliance%29&oldid=1391550870",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Third_Tusk_cabinet&action=raw"
+     },
+     {
+      "name": "The Left",
+      "short": "L",
+      "seats": 8,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=The_Left_%28Poland%29&oldid=1389764452",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Third_Tusk_cabinet&action=raw"
+     },
+     {
+      "name": "Third Way",
+      "short": "TD",
+      "seats": 8,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Third_Way_%28Poland%29&oldid=1389035426",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Third_Tusk_cabinet&action=raw"
+     },
+     {
+      "name": "New Poland – Centre",
+      "short": "NP–C",
+      "seats": 7,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=New_Poland_%E2%80%93_Centre&oldid=1364976203",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=New_Poland_%E2%80%93_Centre&action=raw"
+     },
+     {
+      "name": "Independent politician",
+      "short": "Non-aligned",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": null
+     },
+     {
+      "name": "Law and Justice",
+      "short": "PiS",
+      "seats": 31,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Law_and_Justice&oldid=1392212983",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Third_Tusk_cabinet&action=raw"
+     },
+     {
+      "name": "Development Plus",
+      "short": "R+",
+      "seats": 2,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Development_Plus&oldid=1391868124",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Third_Tusk_cabinet&action=raw"
+     }
+    ],
+    "asOf": "2026-12-21"
+   },
+   {
+    "name": "Sejm",
+    "type": "lower",
+    "total": 460,
+    "source": "https://en.wikipedia.org/w/index.php?title=Sejm&oldid=1391868384",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Civic Coalition",
+      "short": "KO",
+      "seats": 154,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Civic_Coalition_%28political_alliance%29&oldid=1391550870",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Third_Tusk_cabinet&action=raw"
+     },
+     {
+      "name": "Polish Coalition",
+      "short": "KP",
+      "seats": 32,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Polish_Coalition&oldid=1389028485",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Third_Tusk_cabinet&action=raw"
+     },
+     {
+      "name": "The Left",
+      "short": "The Left",
+      "seats": 21,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=The_Left_%28Poland%29&oldid=1389764452",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Third_Tusk_cabinet&action=raw"
+     },
+     {
+      "name": "Poland 2050",
+      "short": "PL2050",
+      "seats": 15,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Poland_2050&oldid=1390455529",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Third_Tusk_cabinet&action=raw"
+     },
+     {
+      "name": "Centre Union",
+      "short": "Centre",
+      "seats": 15,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Centre_Union_%28Poland%29&oldid=1389789379",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Third_Tusk_cabinet&action=raw"
+     },
+     {
+      "name": "Independent politician",
+      "short": "Non-aligned",
+      "seats": 4,
+      "position": null,
+      "positionSource": null,
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Third_Tusk_cabinet&action=raw"
+     },
+     {
+      "name": "Law and Justice",
+      "short": "PiS",
+      "seats": 147,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Law_and_Justice&oldid=1392212983",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Third_Tusk_cabinet&action=raw"
+     },
+     {
+      "name": "Development Plus",
+      "short": "R+",
+      "seats": 41,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Development_Plus&oldid=1391868124",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Third_Tusk_cabinet&action=raw"
+     },
+     {
+      "name": "Confederation Liberty and Independence",
+      "short": "KWiN",
+      "seats": 16,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Confederation_Liberty_and_Independence&oldid=1392568323",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Third_Tusk_cabinet&action=raw"
+     },
+     {
+      "name": "Together Party",
+      "short": "Together",
+      "seats": 4,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Partia_Razem&oldid=1392560049",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Third_Tusk_cabinet&action=raw"
+     },
+     {
+      "name": "Direct Democracy",
+      "short": "DB",
+      "seats": 3,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Direct_Democracy_%28Polish_parliamentary_group%29&oldid=1389038634",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Third_Tusk_cabinet&action=raw"
+     },
+     {
+      "name": "Confederation of the Polish Crown",
+      "short": "KKP",
+      "seats": 3,
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Confederation_of_the_Polish_Crown&oldid=1392323356",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Third_Tusk_cabinet&action=raw"
+     },
+     {
+      "name": "Independent politician",
+      "short": "Non-aligned",
+      "seats": 5,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": null
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "system": {
+   "value": "Unitary parliamentary republic",
+   "source": "https://en.wikipedia.org/w/index.php?title=Poland&action=raw"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Karol Nawrocki",
+    "source": "https://en.wikipedia.org/w/index.php?title=President_of_Poland&action=raw"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Donald Tusk",
+    "source": "https://www.gov.pl/web/premier/sklad-rady-ministrow"
+   }
+  },
+  "ruling": {
+   "value": "Civic Coalition-led coalition: KO, Polish Coalition, New Left, Centre Union, Poland 2050",
+   "source": "https://en.wikipedia.org/w/index.php?title=Third_Tusk_cabinet&action=raw"
+  },
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Radosław Sikorski",
+    "source": "https://www.gov.pl/web/premier/sklad-rady-ministrow",
+    "note": "Deputy Prime Minister, Minister of Foreign Affairs"
+   },
+   {
+    "role": "Defence",
+    "name": "Władysław Kosiniak-Kamysz",
+    "source": "https://www.gov.pl/web/premier/sklad-rady-ministrow",
+    "note": "Deputy Prime Minister, Minister of National Defence"
+   },
+   {
+    "role": "Finance",
+    "name": "Andrzej Domański",
+    "source": "https://www.gov.pl/web/premier/sklad-rady-ministrow",
+    "note": "Deputy Prime Minister, Minister of Finance and Economy"
+   },
+   {
+    "role": "Interior",
+    "name": "Marcin Kierwiński",
+    "source": "https://www.gov.pl/web/premier/sklad-rady-ministrow",
+    "note": "Minister of Interior and Administration"
+   },
+   {
+    "role": "Labour",
+    "name": "Agnieszka Dziemianowicz-Bąk",
+    "source": "https://www.gov.pl/web/premier/sklad-rady-ministrow",
+    "note": "Minister of Family, Labour and Social Policy"
+   },
+   {
+    "role": "Health",
+    "name": "Jolanta Sobierańska-Grenda",
+    "source": "https://www.gov.pl/web/premier/sklad-rady-ministrow",
+    "note": "Minister of Health"
+   },
+   {
+    "role": "Environment",
+    "name": "Paulina Hennig-Kloska",
+    "source": "https://www.gov.pl/web/premier/sklad-rady-ministrow",
+    "note": "Minister of Climate and Environment"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-06-01",
+    "what": "Presidential election (second round)",
+    "source": "https://en.wikipedia.org/w/index.php?title=2025_Polish_presidential_election&action=raw"
+   },
+   "next": {
+    "date": "2027-11-11",
+    "what": "Sejm and Senate elections (legal deadline: on or before 11 November 2027; no date set)",
+    "source": "https://en.wikipedia.org/w/index.php?title=Sejm&action=raw"
+   }
+  },
+  "notes": "Official URLs tried: gov.pl roster (curl and WebFetch; cabinet and PM read from it, no date on page), prezydent.pl (curl and WebFetch: 403), sejm.gov.pl (curl and WebFetch: redirect loop), senat.gov.pl (curl: Cloudflare challenge). Head of state and both chambers therefore come from Wikipedia (President of Poland, Sejm, Senate articles; sourceType wikipedia). Script seat numbers kept (not checked against an official page). The live Senate article shows a different grouping (Government 66 incl. TD 8, no New Poland–Centre row), so the script's version may be stale. Third Way (Trzecia Droga) is marked dissolved on 17 June 2025 in its article; its 8-seat Senate row is kept, side gov because its members are Polish Coalition and Poland 2050 (listed in the Tusk III article). New Poland – Centre (formed 18 March 2026) is part of the ruling 15 October Coalition per its article. Sejm: 4 independents 'supported by' (Mucha, Zalewski, Zimoch, Józefaciuk) are side support; the other 5 independents have no known alignment, side none. System: Wikipedia Poland infobox 'Unitary parliamentary republic' used as written. Last election: presidential runoff 1 June 2025 (later than the 15 Oct 2023 parliamentary vote). Next: legal deadline, no date set.",
+  "sources": [
+   "https://www.gov.pl/web/premier/sklad-rady-ministrow",
+   "https://en.wikipedia.org/w/index.php?title=President_of_Poland&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=2025_Polish_presidential_election&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Sejm&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Poland&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Third_Tusk_cabinet&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=New_Poland_%E2%80%93_Centre&action=raw",
+   "https://www.gov.pl/web/premier",
+   "https://www.prezydent.pl/",
+   "https://www.sejm.gov.pl/",
+   "https://www.senat.gov.pl/"
+  ]
+ }
+]

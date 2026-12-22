@@ -1,0 +1,443 @@
+[
+ {
+  "country": "Russia",
+  "system": {
+   "value": "Federal semi-presidential republic",
+   "source": "https://en.wikipedia.org/wiki/Politics_of_Russia"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Vladimir Putin",
+    "source": "https://en.wikipedia.org/wiki/President_of_Russia"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Mikhail Mishustin",
+    "source": "https://en.wikipedia.org/wiki/Mikhail_Mishustin%27s_Second_Cabinet"
+   }
+  },
+  "ruling": {
+   "value": "United Russia",
+   "source": "https://en.wikipedia.org/wiki/United_Russia"
+  },
+  "chambers": [
+   {
+    "name": "Federation Council",
+    "type": "upper",
+    "total": 178,
+    "source": "https://en.wikipedia.org/wiki/Federation_Council_(Russia)",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "United Russia",
+      "short": "United Russia",
+      "seats": 136,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=United_Russia&oldid=1391787463",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Federation_Council_(Russia)"
+     },
+     {
+      "name": "Liberal Democratic Party of Russia",
+      "short": "LDPR",
+      "seats": 3,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Liberal_Democratic_Party_of_Russia&oldid=1388968244",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Federation_Council_(Russia)"
+     },
+     {
+      "name": "Communist Party of the Russian Federation",
+      "short": "CPRF",
+      "seats": 2,
+      "position": "far-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Communist_Party_of_the_Russian_Federation&oldid=1389403404",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Federation_Council_(Russia)"
+     },
+     {
+      "name": "A Just Russia",
+      "short": "A Just Russia",
+      "seats": 1,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=A_Just_Russia&oldid=1390591151",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Federation_Council_(Russia)"
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 34,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Federation_Council_(Russia)"
+     },
+     {
+      "name": "Vacant seats",
+      "short": "Vacant seats",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Federation_Council_(Russia)"
+     }
+    ]
+   },
+   {
+    "name": "State Duma",
+    "type": "lower",
+    "total": 450,
+    "source": "https://en.wikipedia.org/wiki/2026_Russian_legislative_election",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "United Russia",
+      "short": "United Russia",
+      "seats": 349,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=United_Russia&oldid=1391787463",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/State_Duma"
+     },
+     {
+      "name": "Liberal Democratic Party of Russia",
+      "short": "Liberal Democratic",
+      "seats": 23,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Liberal_Democratic_Party_of_Russia&oldid=1388968244",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/State_Duma"
+     },
+     {
+      "name": "Communist Party of the Russian Federation",
+      "short": "Communist",
+      "seats": 37,
+      "position": "far-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Communist_Party_of_the_Russian_Federation&oldid=1389403404",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/State_Duma"
+     },
+     {
+      "name": "New People",
+      "short": "New People",
+      "seats": 19,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=New_People_%28Russia%29&oldid=1392372103",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/State_Duma"
+     },
+     {
+      "name": "A Just Russia",
+      "short": "A Just Russia",
+      "seats": 17,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=A_Just_Russia&oldid=1390591151",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/State_Duma"
+     },
+     {
+      "name": "Rodina",
+      "short": "Rodina",
+      "seats": 1,
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Rodina_%28political_party%29&oldid=1388987701",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/State_Duma"
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 4,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/State_Duma"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Sergey Lavrov",
+    "source": "https://en.wikipedia.org/wiki/Mikhail_Mishustin%27s_Second_Cabinet",
+    "note": "Minister of Foreign Affairs"
+   },
+   {
+    "role": "Defence",
+    "name": "Andrey Belousov",
+    "source": "https://en.wikipedia.org/wiki/Mikhail_Mishustin%27s_Second_Cabinet",
+    "note": "Minister of Defence"
+   },
+   {
+    "role": "Finance",
+    "name": "Anton Siluanov",
+    "source": "https://en.wikipedia.org/wiki/Mikhail_Mishustin%27s_Second_Cabinet",
+    "note": "Minister of Finance"
+   },
+   {
+    "role": "Interior",
+    "name": "Vladimir Kolokoltsev",
+    "source": "https://en.wikipedia.org/wiki/Mikhail_Mishustin%27s_Second_Cabinet",
+    "note": "Minister of Internal Affairs"
+   },
+   {
+    "role": "Labour",
+    "name": "Anton Kotyakov",
+    "source": "https://en.wikipedia.org/wiki/Mikhail_Mishustin%27s_Second_Cabinet",
+    "note": "Minister of Labour and Social Protection"
+   },
+   {
+    "role": "Health",
+    "name": "Mikhail Murashko",
+    "source": "https://en.wikipedia.org/wiki/Mikhail_Mishustin%27s_Second_Cabinet",
+    "note": "Minister of Health"
+   },
+   {
+    "role": "Environment",
+    "name": "Alexander Kozlov",
+    "source": "https://en.wikipedia.org/wiki/Mikhail_Mishustin%27s_Second_Cabinet",
+    "note": "Minister of Natural Resources and Ecology"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2026-09-18",
+    "what": "Legislative election (State Duma), held 18–20 Sep 2026",
+    "source": "https://en.wikipedia.org/wiki/2026_Russian_legislative_election"
+   },
+   "next": {
+    "date": "2031-09",
+    "what": "Legislative election (State Duma), due September 2031 or earlier",
+    "source": "https://en.wikipedia.org/wiki/State_Duma"
+   }
+  },
+  "notes": "Official sites not reachable: kremlin.ru, government.ru, duma.gov.ru, council.gov.ru and cikrf.ru returned no data to curl (000 / timeout) and WebFetch timed out on kremlin.ru/structure/government. Everything for Russia therefore rests on Wikipedia (fallback): leaders and cabinet from 'Mikhail Mishustin's Second Cabinet' (Wikipedia), President from 'President of Russia'. State Duma: the script's composition was the 8th Duma (2021). The 2026 legislative election (18–20 Sep 2026; the 9th Duma convened 30 Sep 2026 per the State Duma article) gives the seats used here: United Russia 349, CPRF 37, LDPR 23, New People 19, A Just Russia 17, Rodina 1, Independents 4 (sums to 450); the 'Independent' row is 4 from the results table (the Duma article's group breakdown differs slightly). Results are in the Wikipedia article citing izbirkom.ru (CEC). Certification check: the CEC's own site (cikrf.ru, izbirkom.ru) and duma.gov.ru returned no data to curl (000) in this run. News reports say the CEC announced the final results on 25 Sep 2026 (AP via ny1.com: 'Final results of Russia's election show the Kremlin party won a record number of parliament seats'; TASS, 'United Russia wins 349 seats', CEC chair Pamfilova summarising the results). Those reports give the same seats as used here, so the 2026 composition is kept as final; the formal certification date is not stated in any page read. Yabloko was removed from the ballot by the Supreme Court (10 Aug 2026). Sides: LDPR listed as gov on the State Duma article's 'Government' grouping (no formal coalition or cabinet post); CPRF, New People, A Just Russia, Rodina opp. Federation Council: composition from the Wikipedia article (UR 136, LDPR 3, CPRF 2, A Just Russia 1, Independent 34, vacant 2 = 178); not directly elected, so kept from the script. Party positions kept from the script (United Russia and LDPR from their articles).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Politics_of_Russia",
+   "https://en.wikipedia.org/wiki/President_of_Russia",
+   "https://en.wikipedia.org/wiki/Mikhail_Mishustin%27s_Second_Cabinet",
+   "https://en.wikipedia.org/wiki/United_Russia",
+   "https://en.wikipedia.org/wiki/2026_Russian_legislative_election",
+   "https://en.wikipedia.org/wiki/State_Duma",
+   "https://en.wikipedia.org/wiki/Federation_Council_(Russia)",
+   "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/09/25/final-results-of-russias-election-show-the-kremlin-party-won-a-record-number-of-parliament-seats",
+   "https://tass.com/politics/2192899"
+  ]
+ },
+ {
+  "country": "Rwanda",
+  "system": {
+   "value": "Presidential republic",
+   "source": "https://www.gov.rw/president"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Paul Kagame",
+    "source": "https://www.gov.rw/president"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Justin Nsengiyumva",
+    "source": "https://www.gov.rw/cabinet"
+   }
+  },
+  "ruling": {
+   "value": "RPF coalition (Rwandan Patriotic Front)",
+   "source": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_(Rwanda)&action=raw"
+  },
+  "chambers": [
+   {
+    "name": "Senate",
+    "type": "upper",
+    "total": 26,
+    "source": "https://en.wikipedia.org/wiki/Senate_(Rwanda)",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Indirectly elected members (elected by provincial councils)",
+      "short": "Indirectly elected members (elected by provincial councils)",
+      "seats": 12,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": null
+     },
+     {
+      "name": "Appointed by the President",
+      "short": "Appointed by the President",
+      "seats": 8,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": null
+     },
+     {
+      "name": "Designated by the National Consultative Forum of Political Organisations",
+      "short": "Designated by the National Consultative Forum of Political Organisations",
+      "seats": 4,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": null
+     },
+     {
+      "name": "Elected by universities (staff)",
+      "short": "Elected by universities (staff)",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": null
+     }
+    ]
+   },
+   {
+    "name": "Chamber of Deputies",
+    "type": "lower",
+    "total": 80,
+    "source": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_%28Rwanda%29&oldid=1388745798",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Rwandan Patriotic Front (RPF coalition)",
+      "short": "RPF",
+      "seats": 37,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_(Rwanda)&action=raw"
+     },
+     {
+      "name": "Social Democratic Party",
+      "short": "Social Democratic Party",
+      "seats": 5,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Social_Democratic_Party_%28Rwanda%29&oldid=1388986090",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_(Rwanda)&action=raw"
+     },
+     {
+      "name": "Liberal Party",
+      "short": "Liberal Party",
+      "seats": 5,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Liberal_Party_%28Rwanda%29&oldid=1388986081",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_(Rwanda)&action=raw"
+     },
+     {
+      "name": "Ideal Democratic Party",
+      "short": "Ideal Democratic Party",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_(Rwanda)&action=raw"
+     },
+     {
+      "name": "Democratic Green Party of Rwanda",
+      "short": "Democratic Green Party of Rwanda",
+      "seats": 2,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Green_Party_of_Rwanda&oldid=1389009321",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_(Rwanda)&action=raw"
+     },
+     {
+      "name": "Social Party Imberakuri",
+      "short": "Social Party Imberakuri",
+      "seats": 2,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Social_Party_Imberakuri&oldid=1389009701",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_(Rwanda)&action=raw"
+     },
+     {
+      "name": "Indirectly elected members",
+      "short": "Indirectly elected members",
+      "seats": 27,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_(Rwanda)&action=raw"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Olivier Nduhungirehe",
+    "source": "https://www.gov.rw/cabinet",
+    "note": "Minister of Foreign Affairs and International Cooperation"
+   },
+   {
+    "role": "Defence",
+    "name": "Juvenal Marizamunda",
+    "source": "https://www.gov.rw/cabinet",
+    "note": "Minister of Defence"
+   },
+   {
+    "role": "Finance",
+    "name": "Yusuf Murangwa",
+    "source": "https://www.gov.rw/cabinet",
+    "note": "Minister of Finance and Economic Planning"
+   },
+   {
+    "role": "Interior",
+    "name": null,
+    "source": null,
+    "note": "No interior ministry on the gov.rw cabinet list (Minister of Local Government and Minister of Emergency Management are listed separately)"
+   },
+   {
+    "role": "Labour",
+    "name": "Julienne Uwacu",
+    "source": "https://www.gov.rw/cabinet",
+    "note": "Minister of Public Service and Labour"
+   },
+   {
+    "role": "Health",
+    "name": "Sabin Nsanzimana",
+    "source": "https://www.gov.rw/cabinet",
+    "note": "Minister of Health"
+   },
+   {
+    "role": "Environment",
+    "name": "Bernadette Arakwiye",
+    "source": "https://www.gov.rw/cabinet",
+    "note": "Minister of Environment"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2024-07-15",
+    "what": "General election (presidential and Chamber of Deputies)",
+    "source": "https://en.wikipedia.org/wiki/2024_Rwandan_general_election"
+   },
+   "next": {
+    "date": "2029",
+    "what": "Presidential and Chamber of Deputies elections (five-year terms from 2024; no date set)",
+    "source": "https://www.gov.rw/president"
+   }
+  },
+  "notes": "Official pages read: gov.rw (president page for the five-year term, cabinet page for PM and ministers); parliament.gov.rw (home and members pages load with no names or seat figures); nec.gov.rw (no results read). Chamber: the 2024 general election article (NEC results) gives 53 list seats (RPF 37, Liberal 5, SDP 5, Ideal Democratic 2, Green 2, Imberakuri 2) plus 27 indirectly elected = 80. The script's chamber infobox (RPF coalition 41, Liberal 4, IDP 1) does not add up (81 with 27 others) and conflicts with the election table, so the table was used; the Liberal and IDP figures differ between the two sources and are flagged here. Positions: the RPF and IDP infoboxes show no political position (ideology only): null. Sides: RPF coalition gov, IDP gov (listed in the RPF coalition in the chamber infobox). Senate: the Wikipedia Senate article (citing parliament.gov.rw) gives 26 members: 12 elected by provincial councils, 8 appointed by the President, 4 designated by the National Consultative Forum, 2 elected by universities; these are the rows used, total 26, all side none because senators are not listed by party. The parliament.gov.rw senate mandate page returned 404 and the Wikipedia third-legislature article's member list (2020) is out of date (it still lists a former president), so no names or party labels were used. Checker flags on the Senate are false positives from non-party provenance groups named with 'elected'/'designated' (the checker only recognises 'appointed' and 'indirectly elected' as non-party words). Cabinet: the gov.rw cabinet list gives no interior ministry; Labour is Public Service and Labour; next election: no date set, five-year term from 2024. Remaining checker flags explained: Senate rows 'Designated by the National Consultative Forum...' and 'Elected by universities (staff)' are non-party provenance groups with side none and no position (the checker does not recognise those names as non-party); RPF coalition and Ideal Democratic Party position null because their Wikipedia infoboxes give ideology only, no political position.",
+  "sources": [
+   "https://www.gov.rw/president",
+   "https://www.gov.rw/cabinet",
+   "https://en.wikipedia.org/wiki/2024_Rwandan_general_election",
+   "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_(Rwanda)&action=raw",
+   "https://en.wikipedia.org/wiki/Senate_(Rwanda)",
+   "https://en.wikipedia.org/wiki/Liberal_Party_(Rwanda)",
+   "https://www.parliament.gov.rw/parliament/members",
+   "https://en.wikipedia.org/w/index.php?title=Third_legislature_of_the_Rwandan_Senate&action=raw"
+  ]
+ }
+]

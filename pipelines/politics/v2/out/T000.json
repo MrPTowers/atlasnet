@@ -1,0 +1,416 @@
+[
+ {
+  "country": "Croatia",
+  "system": {
+   "value": "Unitary parliamentary republic",
+   "source": "https://en.wikipedia.org/wiki/Politics_of_Croatia"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Zoran Milanović",
+    "source": "https://www.predsjednik.hr/"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Andrej Plenković",
+    "source": "https://vlada.gov.hr/clanovi-vlade/128"
+   }
+  },
+  "ruling": {
+   "value": "HDZ government (Plenković III), supported by HSLS, HNS–HSS, Nezavisni–HSU, Drito and independents",
+   "source": "https://en.wikipedia.org/w/index.php?title=Croatian_Parliament&oldid=1392529037"
+  },
+  "chambers": [
+   {
+    "name": "Croatian Parliament",
+    "type": "unicameral",
+    "total": 151,
+    "source": "https://en.wikipedia.org/w/index.php?title=Croatian_Parliament&oldid=1392529037",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Croatian Democratic Union",
+      "short": "HDZ",
+      "seats": 58,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Democratic_Union&oldid=1392114719",
+      "side": "gov",
+      "sideSource": "https://vlada.gov.hr/clanovi-vlade/128"
+     },
+     {
+      "name": "Croatian Social Liberal Party",
+      "short": "HSLS & ind.",
+      "seats": 3,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Social_Liberal_Party&oldid=1391117257",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Parliament&oldid=1392529037"
+     },
+     {
+      "name": "Croatian People's Party – Liberal Democrats",
+      "short": "HNS – HSS & ind.",
+      "seats": 3,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Croatian_People%27s_Party_%E2%80%93_Liberal_Democrats&oldid=1388969183",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Parliament&oldid=1392529037"
+     },
+     {
+      "name": "Croatian Party of Pensioners",
+      "short": "Nezavisni – HSU",
+      "seats": 3,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Party_of_Pensioners&oldid=1388969143",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Parliament&oldid=1392529037"
+     },
+     {
+      "name": "Drito",
+      "short": "Drito",
+      "seats": 1,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Drito_%28political_party%29&oldid=1389040912",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Parliament&oldid=1392529037"
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 3,
+      "position": null,
+      "positionSource": null,
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Parliament&oldid=1392529037"
+     },
+     {
+      "name": "Social Democratic Party of Croatia",
+      "short": "SDP",
+      "seats": 34,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Social_Democratic_Party_of_Croatia&oldid=1388968620",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Parliament&oldid=1392529037"
+     },
+     {
+      "name": "We Can!",
+      "short": "We Can!",
+      "seats": 10,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=We_Can%21_%28Croatia%29&oldid=1392384198",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Parliament&oldid=1392529037"
+     },
+     {
+      "name": "Homeland Movement",
+      "short": "DP",
+      "seats": 8,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Homeland_Movement_%28Croatia%29&oldid=1391510599",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Parliament&oldid=1392529037"
+     },
+     {
+      "name": "The Bridge",
+      "short": "The Bridge",
+      "seats": 7,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=The_Bridge_%28Croatia%29&oldid=1389229006",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Parliament&oldid=1392529037"
+     },
+     {
+      "name": "Centre",
+      "short": "Centre – NPS – GLAS",
+      "seats": 5,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Centre_%28Croatian_political_party%29&oldid=1389025526",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Parliament&oldid=1392529037"
+     },
+     {
+      "name": "Home and National Rally",
+      "short": "DOMiNO – HS",
+      "seats": 4,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Home_and_National_Rally&oldid=1390259492",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Parliament&oldid=1392529037"
+     },
+     {
+      "name": "Independent Democratic Serb Party",
+      "short": "SDSS",
+      "seats": 3,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Independent_Democratic_Serb_Party&oldid=1388968177",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Parliament&oldid=1392529037"
+     },
+     {
+      "name": "Drito",
+      "short": "Drito",
+      "seats": 2,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Drito_%28political_party%29&oldid=1389040912",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Parliament&oldid=1392529037"
+     },
+     {
+      "name": "Istrian Democratic Assembly",
+      "short": "IDS",
+      "seats": 2,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Istrian_Democratic_Assembly&oldid=1391622491",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Parliament&oldid=1392529037"
+     },
+     {
+      "name": "Dalija Orešković and People with a First and Last Name",
+      "short": "DO i SIP",
+      "seats": 1,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Dalija_Ore%C5%A1kovi%C4%87_and_People_with_a_First_and_Last_Name&oldid=1391520169",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Parliament&oldid=1392529037"
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 3,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Parliament&oldid=1392529037"
+     },
+     {
+      "name": "Vacant seat",
+      "short": "Vacant seat",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Croatian_Parliament&oldid=1392529037"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Gordan Grlić Radman",
+    "source": "https://vlada.gov.hr/clanovi-vlade/128",
+    "note": "Minister of Foreign and European Affairs; Deputy PM"
+   },
+   {
+    "role": "Defence",
+    "name": "Ivan Anušić",
+    "source": "https://vlada.gov.hr/clanovi-vlade/128",
+    "note": "Minister of Defence; Deputy PM"
+   },
+   {
+    "role": "Finance",
+    "name": "Tomislav Ćorić",
+    "source": "https://vlada.gov.hr/clanovi-vlade/128",
+    "note": "Minister of Finance; Deputy PM"
+   },
+   {
+    "role": "Interior",
+    "name": "Davor Božinović",
+    "source": "https://vlada.gov.hr/clanovi-vlade/128",
+    "note": "Minister of the Interior; Deputy PM"
+   },
+   {
+    "role": "Labour",
+    "name": "Alen Ružić",
+    "source": "https://vlada.gov.hr/clanovi-vlade/128",
+    "note": "Minister of Labour, Pension System, Family and Social Policy"
+   },
+   {
+    "role": "Health",
+    "name": "Irena Hrstić",
+    "source": "https://vlada.gov.hr/clanovi-vlade/128",
+    "note": "Minister of Health"
+   },
+   {
+    "role": "Environment",
+    "name": "Marija Vučković",
+    "source": "https://vlada.gov.hr/clanovi-vlade/128",
+    "note": "Minister of Environmental Protection and Green Transition"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-01-12",
+    "what": "Presidential election (runoff); later than the 2024-04-17 parliamentary election",
+    "source": "https://en.wikipedia.org/wiki/2024%E2%80%9325_Croatian_presidential_election"
+   },
+   "next": {
+    "date": "2028-04-30",
+    "what": "Parliamentary election (legal deadline; 'due by 30 April 2028')",
+    "source": "https://en.wikipedia.org/wiki/Next_Croatian_parliamentary_election"
+   }
+  },
+  "notes": "Head of state and government confirmed at predsjednik.hr (Milanović) and vlada.gov.hr/clanovi-vlade/128 (cabinet page dated 31.12.2025, the newest it shows). Cabinet names and titles come from that official page; no official date of change is shown. A government news item of 21.12.2026 says ministers Ante Šušnjar and Ivan Šipić 'expressed the wish to stay in their posts' (reason not in the snippet read); the cabinet list is kept as the official page shows it, to be checked. Parliament seats: Sabor club list page (sabor.hr/hr/zastupnici/klubovi-zastupnika, 11th term, elected 2024-04-17) loads but shows no per-club counts in the text read, so the script's seats are kept (sourceType wikipedia). Wikipedia's infobox has Government = HDZ alone (58) with four support blocs; the 'Drito' party appears twice (1 supporting, 2 opposition) in the script's rows: kept as read, each row takes its bloc's side. Next election: legal deadline only; no date set (Wikipedia). Official site izbori.hr loads but its election calendar text was not read. Second pass: Drito row of 1 seat (Dario Zurovec NL) moved to support, because Wikipedia's infobox lists it under 'Supported by'; the Drito row of 2 stays opposition (infobox opposition block). The DOMiNO-HS row is one party row with 4 seats (DOMiNO 3, HS 1) as the infobox shows. Cabinet: vlada.gov.hr page still dated 31.12.2025 (not changed). New reports (N1 and tportal, 19 Dec 2026): Ivan Sipic (Demography, DP quota) resigned as minister and moves to the parliamentary benches to back Plenkovic's government; Ante Susnjar (Economy, not in the cabinet list here) stays in government and leaves DP posts; DP accused Sipic of betrayal; the coalition between HDZ and DP is reported to have broken down. No official page read states DP's new side, so DP's row stays opposition and the government side is not changed; this needs a check on vlada.gov.hr before the next run. Successor for Demography: not found. Third pass (2026-12-21): tportal.hr (19 Dec 2026, page opened) reports Ivan Šipić, Minister of Demography and Immigration (DP quota), announced 'Podnosim ostavku' (I resign) at a press conference; Ante Šušnjar said he steps down from all DP posts, 'I did not betray the party', and stays a minister. Index.hr (page opened, 16 Dec 2026) reports PM Plenković's office and Bačić expecting the DP ministers to stay. The official vlada.gov.hr page (dated 31.12.2025) still lists Šipić, so the cabinet list was not changed; the Demography post is not one of the seven roles in the output, so it is not in cabinet. Successor for Demography: not found in the sources read. Šušnjar (Economy) is not in the seven roles either. No page read states DP's side in so many words (the DP's position: DP president Penava asked DP ministers to leave government, deadline 19 Dec 2026, per tportal), so DP's row stays opp and the government side is not changed, as the rule requires; needs a check on vlada.gov.hr and the Sabor club list once the situation settles. Seats: script kept (sourceType wikipedia); Wikipedia's Croatian Parliament infobox still lists DP at 8 with four 'Supported by' blocs.",
+  "sources": [
+   "https://en.wikipedia.org/w/index.php?title=Croatian_Parliament&action=raw",
+   "https://en.wikipedia.org/wiki/2024%E2%80%9325_Croatian_presidential_election",
+   "https://en.wikipedia.org/wiki/2024_Croatian_parliamentary_election",
+   "https://en.wikipedia.org/wiki/Croatian_Parliament",
+   "https://en.wikipedia.org/wiki/Next_Croatian_parliamentary_election",
+   "https://en.wikipedia.org/wiki/Politics_of_Croatia",
+   "https://tportal.hr/vijesti/clanak/sipic-podnosim-ostavku-20261219",
+   "https://vlada.gov.hr/clanovi-vlade/128",
+   "https://www.index.hr/clanak.aspx?id=2869336",
+   "https://www.index.hr/clanak.aspx?id=2869572",
+   "https://www.izbori.hr/site/",
+   "https://www.predsjednik.hr/",
+   "https://www.sabor.hr/hr/zastupnici/klubovi-zastupnika"
+  ]
+ },
+ {
+  "country": "Hungary",
+  "system": {
+   "value": "Unitary parliamentary republic",
+   "source": "https://en.wikipedia.org/wiki/Hungary"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "András Baka",
+    "source": "https://www.keh.hu/en"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Péter Magyar",
+    "source": "https://www.kormany.hu/en/government"
+   }
+  },
+  "ruling": {
+   "value": "TISZA (Tisza Party), Magyar government",
+   "source": "https://en.wikipedia.org/wiki/Magyar_government"
+  },
+  "chambers": [
+   {
+    "name": "National Assembly",
+    "type": "unicameral",
+    "total": 199,
+    "source": "https://en.wikipedia.org/wiki/National_Assembly_(Hungary)",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Tisza Party",
+      "short": "TISZA",
+      "seats": 141,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/wiki/Tisza_Party",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Magyar_government"
+     },
+     {
+      "name": "Fidesz",
+      "short": "Fidesz",
+      "seats": 44,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/wiki/Fidesz",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Hungary)"
+     },
+     {
+      "name": "Christian Democratic People's Party (Hungary)",
+      "short": "KDNP",
+      "seats": 8,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/wiki/Christian_Democratic_People%27s_Party_(Hungary)",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Hungary)"
+     },
+     {
+      "name": "Our Homeland Movement",
+      "short": "MH",
+      "seats": 6,
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/wiki/Our_Homeland_Movement",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Hungary)"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Anita Orbán",
+    "source": "https://www.kormany.hu/en/government",
+    "note": "Minister of Foreign Affairs (külügyminiszter); also Deputy Prime Minister"
+   },
+   {
+    "role": "Defence",
+    "name": "Romulusz Ruszin-Szendi",
+    "source": "https://www.kormany.hu/en/government",
+    "note": "Minister of Defence (honvédelmi miniszter)"
+   },
+   {
+    "role": "Finance",
+    "name": "András Kármán",
+    "source": "https://www.kormany.hu/en/government",
+    "note": "Minister of Finance (pénzügyminiszter)"
+   },
+   {
+    "role": "Interior",
+    "name": "Gábor Pósfai",
+    "source": "https://www.kormany.hu/en/government",
+    "note": "Minister of the Interior (belügyminiszter)"
+   },
+   {
+    "role": "Labour",
+    "name": null,
+    "source": null,
+    "note": "No labour portfolio in the Magyar government (kormany.hu). The Minister of Social and Family Affairs (szociális és családügyi miniszter) is Kátai-Németh Vilmos; not counted as Labour"
+   },
+   {
+    "role": "Health",
+    "name": "Zsolt Hegedűs",
+    "source": "https://www.kormany.hu/en/government",
+    "note": "Minister of Health (egészségügyi miniszter)"
+   },
+   {
+    "role": "Environment",
+    "name": "László Gajdos",
+    "source": "https://www.kormany.hu/en/government",
+    "note": "Minister responsible for the living environment (élő környezetért felelős miniszter)"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2026-04-12",
+    "what": "Legislative election (polling day 12 April 2026)",
+    "source": "https://en.wikipedia.org/wiki/2026_Hungarian_parliamentary_election"
+   },
+   "next": {
+    "date": "2030-05",
+    "what": "Legislative election (legal deadline: by May 2030)",
+    "source": "https://en.wikipedia.org/wiki/National_Assembly_(Hungary)"
+   }
+  },
+  "notes": "Third pass (2026-12-21): head of state corrected to András Baka. The official presidency site (keh.hu/en, Sándor-palota; page opened with curl) shows 'Baka András köztársasági elnök' in its December 2026 news. Wikipedia's President of Hungary article (raw wikitext opened) gives incumbent András Baka since 19 August 2026, after the 17th amendment ended Tamás Sulyok's mandate on 20 July 2026 (the Sulyok name in the first pass was out of date). Election certification: the official Nemzeti Választási Iroda pages (vtr.valasztas.hu/ogy2026, /eredmeny; valasztas.hu home and NVB decisions page, all opened with curl) load no results (JavaScript-only or empty); parlament.hu gave a CAPTCHA page earlier. Wikipedia's 2026 election article (raw opened) reports the result and that the Assembly met on 9 May; no official or news page read states the result is certified or proclaimed. Per the rule, the chamber keeps the composition Wikipedia gives (TISZA 141, Fidesz 44, KDNP 8, MH 6 = 199); still open: the certified result page. Election date corrected: the Wikipedia article 2026 Hungarian parliamentary election gives polling day as 12 April 2026; 9 May 2026 was the inaugural sitting of the National Assembly (Magyar elected Prime Minister that day, per the Magyar government article). Certification: official pages tried with plain curl only: vtr.valasztas.hu/ogy2026, vtr.valasztas.hu/ogy2026/eredmeny, valasztas.hu/web/national-election-office/parliamentary-elections-2026 (none returned results); parlament.hu (CAPTCHA page, no composition read); valasztas.hu home page (no certified-results page found). No news report found stating the result is certified or proclaimed, so certification is NOT confirmed. Per the rule for uncertified elections, the chamber keeps the composition Wikipedia gives (TISZA 141, Fidesz 44, KDNP 8, MH 6 = 199), which the Wikipedia article reports as counted and in use since the 9 May sitting; the script's chamber had no parties, so there was no earlier composition to keep. sourceType stays 'wikipedia'. Head of state: keh.hu/en gives András Baka; the Wikipedia Magyar government article names Tamás Sulyok as president in May 2026. Kept the official keh.hu page; needs a check. kormany.hu/en/government (loads, Hungarian text) gives the ministers. Labour: null (no labour ministry). Positions from each party's English Wikipedia infobox. Still open: certified result page; head-of-state conflict (Baka vs Sulyok).",
+  "sources": [
+   "https://en.wikipedia.org/w/index.php?title=President_of_Hungary&action=raw",
+   "https://en.wikipedia.org/wiki/2026_Hungarian_parliamentary_election",
+   "https://en.wikipedia.org/wiki/Christian_Democratic_People%27s_Party_(Hungary)",
+   "https://en.wikipedia.org/wiki/Fidesz",
+   "https://en.wikipedia.org/wiki/Hungary",
+   "https://en.wikipedia.org/wiki/Magyar_government",
+   "https://en.wikipedia.org/wiki/National_Assembly_(Hungary)",
+   "https://en.wikipedia.org/wiki/Our_Homeland_Movement",
+   "https://en.wikipedia.org/wiki/Tisza_Party",
+   "https://vtr.valasztas.hu/ogy2026",
+   "https://vtr.valasztas.hu/ogy2026/eredmeny",
+   "https://www.keh.hu/en",
+   "https://www.kormany.hu/en/government",
+   "https://www.parlament.hu/en/web/house-of-the-national-assembly",
+   "https://www.valasztas.hu/"
+  ]
+ }
+]

@@ -1,0 +1,258 @@
+[
+ {
+  "country": "Cyprus",
+  "system": {
+   "value": "Presidential republic",
+   "source": "https://en.wikipedia.org/wiki/Government_of_Cyprus"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Nikos Christodoulides",
+    "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_(Cyprus)"
+   },
+   "headOfGovernment": {
+    "title": "President (head of government)",
+    "name": "Nikos Christodoulides",
+    "source": "https://en.wikipedia.org/wiki/Government_of_Cyprus"
+   }
+  },
+  "ruling": {
+   "value": "Independent president's government, backed by DIKO, EDEK, DHPA and Solidarity Movement",
+   "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_(Cyprus)"
+  },
+  "chambers": [
+   {
+    "name": "House of Representatives",
+    "type": "unicameral",
+    "total": 56,
+    "source": "https://en.wikipedia.org/wiki/House_of_Representatives_(Cyprus)",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Democratic Party",
+      "short": "DIKO",
+      "seats": 8,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Party_%28Cyprus%29&oldid=1391930055",
+      "sideSource": "https://en.wikipedia.org/wiki/Council_of_Ministers_(Cyprus)",
+      "side": "support"
+     },
+     {
+      "name": "Democratic Rally",
+      "short": "DISY",
+      "seats": 17,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Rally&oldid=1391930307",
+      "sideSource": "https://en.wikipedia.org/wiki/Council_of_Ministers_(Cyprus)",
+      "side": "opp"
+     },
+     {
+      "name": "Progressive Party of Working People",
+      "short": "AKEL",
+      "seats": 15,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Progressive_Party_of_Working_People&oldid=1391932504",
+      "sideSource": "https://en.wikipedia.org/wiki/Council_of_Ministers_(Cyprus)",
+      "side": "opp"
+     },
+     {
+      "name": "ELAM",
+      "short": "ELAM",
+      "seats": 8,
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=ELAM_%28Cyprus%29&oldid=1389011329",
+      "sideSource": "https://en.wikipedia.org/wiki/Council_of_Ministers_(Cyprus)",
+      "side": "opp"
+     },
+     {
+      "name": "ALMA – Citizens for Cyprus",
+      "short": "ALMA",
+      "seats": 4,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=ALMA_%E2%80%93_Citizens_for_Cyprus&oldid=1389041095",
+      "sideSource": "https://en.wikipedia.org/wiki/Council_of_Ministers_(Cyprus)",
+      "side": "opp"
+     },
+     {
+      "name": "Direct Democracy Cyprus",
+      "short": "ADK",
+      "seats": 4,
+      "position": null,
+      "positionSource": null,
+      "sideSource": "https://en.wikipedia.org/wiki/Council_of_Ministers_(Cyprus)",
+      "side": "opp"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Konstantinos Kompos",
+    "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_(Cyprus)"
+   },
+   {
+    "role": "Defence",
+    "name": "Vasilis Palmas",
+    "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_(Cyprus)",
+    "note": "Minister of Defence"
+   },
+   {
+    "role": "Finance",
+    "name": "Makis Keravnos",
+    "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_(Cyprus)"
+   },
+   {
+    "role": "Interior",
+    "name": "Konstantinos Ioannou",
+    "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_(Cyprus)"
+   },
+   {
+    "role": "Labour",
+    "name": "Giannis Panayiotou",
+    "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_(Cyprus)"
+   },
+   {
+    "role": "Health",
+    "name": "Michalis Damianos",
+    "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_(Cyprus)"
+   },
+   {
+    "role": "Environment",
+    "name": "Maria Panayiotou",
+    "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_(Cyprus)",
+    "note": "Minister of Agriculture, Natural Resources and Environment (environment is inside this ministry)"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2026-05-24",
+    "what": "Legislative election (House of Representatives)",
+    "source": "https://en.wikipedia.org/wiki/2026_Cypriot_legislative_election"
+   },
+   "next": {
+    "date": "2031-05",
+    "what": "Legislative election, legal deadline (five-year term from 24 May 2026; no date set)",
+    "source": "https://en.wikipedia.org/wiki/House_of_Representatives_(Cyprus)"
+   }
+  },
+  "notes": "Official sites tried: presidency.gov.cy and gov.cy (redirect) returned 403 to WebFetch and curl (Azure WAF); parliament.cy returned 403 to curl and WebFetch (Cloudflare check); elections.moi.gov.cy empty. Chamber and seats are from the Wikipedia 2026 election article and House article (24 May 2026 election, 56 seats; the script's ADK read 3 seats from an older infobox, the 2026 article gives 4, so the groups total 56). Certification by the electoral authority not confirmed from an official page. Sides: presidential system, no cabinet-party list read; DIKO set to support per the Council of Ministers infobox (\"Support From\"), others opposition. Cabinet is from the Wikipedia Council of Ministers table (Christodoulides government); official gov.cy composition not read, so verify against gov.cy. ADK (Direct Democracy Cyprus): its English Wikipedia infobox has no political position, so position is null. Cabinet ministers are the Wikipedia table's list (names as given there). Cabinet lists 'Government spokesman' Konstantinos Letimpiotis, not a required post.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Council_of_Ministers_(Cyprus)",
+   "https://en.wikipedia.org/wiki/Government_of_Cyprus",
+   "https://en.wikipedia.org/wiki/2026_Cypriot_legislative_election",
+   "https://en.wikipedia.org/wiki/House_of_Representatives_(Cyprus)",
+   "https://www.presidency.gov.cy/",
+   "https://www.parliament.cy/en/"
+  ]
+ },
+ {
+  "country": "Qatar",
+  "system": {
+   "value": "Absolute monarchy (unitary, Emir and appointed Council of Ministers)",
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_Qatar"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "Emir",
+    "name": "Tamim bin Hamad Al Thani",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Qatar"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Mohammed bin Abdulrahman Al Thani",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Qatar"
+   }
+  },
+  "ruling": {
+   "value": "No political parties; appointed cabinet under the Emir",
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_Qatar"
+  },
+  "chambers": [
+   {
+    "name": "Shura Council of Qatar",
+    "type": "unicameral",
+    "total": 45,
+    "source": "https://en.wikipedia.org/wiki/Shura_Council_of_Qatar",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Appointed by Emir",
+      "short": "Appointed by Emir",
+      "seats": 45,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": null
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Mohammed bin Abdulrahman Al Thani",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Qatar",
+    "note": "also Prime Minister"
+   },
+   {
+    "role": "Defence",
+    "name": "Saoud bin Abdulrahman Al Thani",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Qatar",
+    "note": "Deputy Prime Minister and Minister of State for Defence Affairs"
+   },
+   {
+    "role": "Finance",
+    "name": "Ali bin Ahmed al-Kuwari",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Qatar",
+    "note": "Minister of Finance"
+   },
+   {
+    "role": "Interior",
+    "name": "Khalifa bin Hamad bin Khalifa Al-Thani",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Qatar",
+    "note": "Minister of Interior"
+   },
+   {
+    "role": "Labour",
+    "name": "Ali bin Samikh al-Marri",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Qatar",
+    "note": "Minister of Labour"
+   },
+   {
+    "role": "Health",
+    "name": "Mansoor bin Ebrahim bin Saad al-Mahmoud",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Qatar",
+    "note": "Minister of Public Health"
+   },
+   {
+    "role": "Environment",
+    "name": "Abdulla bin Abdulaziz bin Turki al-Subaie",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Qatar",
+    "note": "Minister of Environment and Climate Change"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2021-10-02",
+    "what": "Shura Council election (30 of 45 seats; the last elections, all seats appointed since Nov 2024)",
+    "source": "https://en.wikipedia.org/wiki/Shura_Council_of_Qatar"
+   },
+   "next": {
+    "date": null,
+    "what": "None scheduled: all 45 Shura seats appointed by the Emir since November 2024",
+    "source": "https://en.wikipedia.org/wiki/Shura_Council_of_Qatar"
+   }
+  },
+  "notes": "No election scheduled, so next is null. Official sites tried: gov.qa and hukoomi.gov.qa (403 to WebFetch and curl, maintenance page to curl); gco.gov.qa not loaded. shura.gov.qa loads with curl but its member list page was not located, so the composition is the Wikipedia infobox (all 45 appointed by Emir since Nov 2024; the 2021 elected seats were ended). Cabinet is from the Wikipedia Cabinet of Qatar table ('As of 2026', 19 ministers), not the official gco.gov.qa page; check ministers against official sources. Defence post: Qatar has a Minister of State for Defence Affairs (listed); Sheikh Saoud's note records the title. The Shura Council seats are appointed (no parties), so sides are none and no position.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cabinet_of_Qatar",
+   "https://en.wikipedia.org/wiki/Shura_Council_of_Qatar",
+   "https://www.shura.gov.qa/en/Pages/default.aspx",
+   "https://hukoomi.gov.qa/en/"
+  ]
+ }
+]

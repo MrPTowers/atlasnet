@@ -1,0 +1,327 @@
+[
+ {
+  "country": "United Arab Emirates",
+  "system": {
+   "value": "Federal semi-presidential elective semi-constitutional monarchy",
+   "source": "https://en.wikipedia.org/wiki/United_Arab_Emirates"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Mohamed bin Zayed Al Nahyan",
+    "source": "https://en.wikipedia.org/wiki/United_Arab_Emirates"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Mohammed bin Rashid Al Maktoum",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_the_United_Arab_Emirates"
+   }
+  },
+  "ruling": {
+   "value": null,
+   "source": null
+  },
+  "chambers": [
+   {
+    "name": "Federal Supreme Council",
+    "type": "unicameral",
+    "total": 7,
+    "source": "https://en.wikipedia.org/wiki/Federal_Supreme_Council",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Emirate",
+      "short": "Emirate",
+      "seats": 7,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Federal_Supreme_Council"
+     }
+    ],
+    "asOf": "2026-12-21"
+   },
+   {
+    "name": "Federal National Council",
+    "type": "unicameral",
+    "total": 40,
+    "source": "https://en.wikipedia.org/wiki/Federal_National_Council",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Non-partisan",
+      "short": "Non-partisan",
+      "seats": 40,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Federal_National_Council"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Abdullah bin Zayed Al Nahyan",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_the_United_Arab_Emirates",
+    "note": "Minister of Foreign Affairs (Cabinet of the UAE article table; uaecabinet.ae blocked, 403)"
+   },
+   {
+    "role": "Defence",
+    "name": "Hamdan bin Mohammed Al Maktoum",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_the_United_Arab_Emirates",
+    "note": "Minister of Defence"
+   },
+   {
+    "role": "Finance",
+    "name": "Maktoum bin Mohammed Al Maktoum",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_the_United_Arab_Emirates",
+    "note": "Minister of Finance"
+   },
+   {
+    "role": "Interior",
+    "name": "Saif bin Zayed Al Nahyan",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_the_United_Arab_Emirates",
+    "note": "Minister of Interior"
+   },
+   {
+    "role": "Labour",
+    "name": "Abdulrahman Al Awar",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_the_United_Arab_Emirates",
+    "note": "Minister of Human Resources and Emiratisation (Cabinet of the UAE article table; mohre.gov.ae returned unrelated content; wiki fallback)"
+   },
+   {
+    "role": "Health",
+    "name": "Ahmed bin Ali Al Sayegh",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_the_United_Arab_Emirates",
+    "note": "Minister of Health and Prevention (Cabinet of the UAE article table; mohap.gov.ae did not load; wiki fallback)"
+   },
+   {
+    "role": "Environment",
+    "name": "Amna Al Dahak Al Shamsi",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_the_United_Arab_Emirates",
+    "note": "Minister of Climate Change and Environment (Cabinet of the UAE article table; moccae.gov.ae rejected; wiki fallback). Mariam Almheiri's article infobox lists her as Climate minister but says she now heads the Presidential Court office, so not used"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2023-10-07",
+    "what": "Federal National Council election",
+    "source": "https://en.wikipedia.org/wiki/Federal_National_Council"
+   },
+   "next": {
+    "date": "2027-10-07",
+    "what": "Federal National Council election",
+    "source": "https://en.wikipedia.org/wiki/Federal_National_Council"
+   }
+  },
+  "notes": "Official pages tried: uaecabinet.ae (Cloudflare block with plain curl; not read). Ministry sites not read. Wikipedia-sourced throughout (raw wikitext). Chambers: the script's Federal Supreme Council kept (7 emirate seats; its Wikipedia infobox lists 'Emirate (7)'); Federal National Council added (40 seats, non-partisan, 2023 election; 20 elected, 20 appointed per the article). Ruling: no party system; left null. Sides: no parties, 'none' with the article as source. Health and Labour/Environment cabinet posts incomplete; see notes per post. Foreign affairs name taken from a truncated wikitext line, verify before use. Checker flags left: ruling null (no party system; no sourced ruling statement read); Emirate side none (rulers' council, no parties) with null position; Labour, Health and Environment cabinet posts still empty: the ministry sites were not read in this run, so these need a second pass. Follow-up round: WebFetch on uaecabinet.ae returned 403; moccae.gov.ae rejected; mohap.gov.ae timed out with curl; u.ae is a generic portal shell. Cabinet posts filled from the Cabinet of the UAE Wikipedia table (wiki fallback). Climate post remains a wiki fallback because the minister infobox disagrees. Second pass (R049): the ruling stays null. The UAE has no political parties: the Federal Supreme Council is the rulers' council and the Federal National Council is non-partisan (its Wikipedia article says so), so there is no ruling party or coalition to name, and no page read gives one. Checker flag 'ruling missing' is therefore explained, not filled. Labour, Health, Environment and Foreign affairs still rest on the Cabinet of the United Arab Emirates Wikipedia table (raw wikitext); uaecabinet.ae returned 403 and the ministry sites were not usable, so those posts stay as first pass with their notes. Checker flags left: Emirate (Federal Supreme Council) side 'none' and position null: a rulers' council with no party, so no left-right position or government side applies; no page read gives one.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/United_Arab_Emirates",
+   "https://en.wikipedia.org/wiki/Cabinet_of_the_United_Arab_Emirates",
+   "https://en.wikipedia.org/wiki/Federal_Supreme_Council",
+   "https://en.wikipedia.org/wiki/Federal_National_Council"
+  ]
+ },
+ {
+  "country": "Uruguay",
+  "system": {
+   "value": "Unitary presidential constitutional republic",
+   "source": "https://en.wikipedia.org/w/index.php?title=Politics_of_Uruguay&action=raw"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Yamandú Orsi",
+    "source": "https://www.presidencia.gub.uy/"
+   },
+   "headOfGovernment": {
+    "title": "President",
+    "name": "Yamandú Orsi",
+    "source": "https://en.wikipedia.org/w/index.php?title=Politics_of_Uruguay&action=raw"
+   }
+  },
+  "ruling": {
+   "value": "Broad Front",
+   "source": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Uruguay&action=raw"
+  },
+  "chambers": [
+   {
+    "name": "Senate of Uruguay",
+    "type": "upper",
+    "total": 30,
+    "source": "https://en.wikipedia.org/w/index.php?title=Senate_of_Uruguay&oldid=1388747443",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Broad Front",
+      "short": "Broad Front",
+      "seats": 16,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Broad_Front_%28Uruguay%29&oldid=1388985224",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Uruguay&action=raw"
+     },
+     {
+      "name": "National Party",
+      "short": "National",
+      "seats": 9,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Party_%28Uruguay%29&oldid=1388977128",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Uruguay&action=raw"
+     },
+     {
+      "name": "Colorado Party",
+      "short": "Colorado",
+      "seats": 5,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Colorado_Party_%28Uruguay%29&oldid=1391566656",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Uruguay&action=raw"
+     }
+    ],
+    "asOf": "2026-12-21"
+   },
+   {
+    "name": "Chamber of Representatives of Uruguay",
+    "type": "lower",
+    "total": 99,
+    "source": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Representatives_of_Uruguay&oldid=1388747445",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Broad Front",
+      "short": "Broad Front",
+      "seats": 48,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Broad_Front_%28Uruguay%29&oldid=1388985224",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Uruguay&action=raw"
+     },
+     {
+      "name": "National Party",
+      "short": "National Party",
+      "seats": 29,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Party_%28Uruguay%29&oldid=1388977128",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Representatives_of_Uruguay&action=raw"
+     },
+     {
+      "name": "Colorado Party",
+      "short": "Colorado Party",
+      "seats": 17,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Colorado_Party_%28Uruguay%29&oldid=1391566656",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Representatives_of_Uruguay&action=raw"
+     },
+     {
+      "name": "Open Cabildo",
+      "short": "Open Cabildo",
+      "seats": 2,
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Cabildo_Abierto&oldid=1389028284",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Representatives_of_Uruguay&action=raw"
+     },
+     {
+      "name": "Independent Party",
+      "short": "Independent Party",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Representatives_of_Uruguay&action=raw"
+     },
+     {
+      "name": "Sovereign Identity",
+      "short": "Sovereign Identity",
+      "seats": 2,
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Sovereign_Identity&oldid=1389038591",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Representatives_of_Uruguay&action=raw"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Mario Lubetkin",
+    "source": "https://www.gub.uy/ministerio-relaciones-exteriores",
+    "note": "Canciller. The official page names him as 'canciller Lubetkin'; first name from the Wikipedia cabinet table"
+   },
+   {
+    "role": "Defence",
+    "name": "Sandra Lazo",
+    "source": "https://www.gub.uy/ministerio-defensa-nacional",
+    "note": "Ministra de Defensa Nacional"
+   },
+   {
+    "role": "Finance",
+    "name": "Gabriel Oddone",
+    "source": "https://www.gub.uy/ministerio-economia-finanzas/autoridades",
+    "note": "Ministro de Economía y Finanzas"
+   },
+   {
+    "role": "Interior",
+    "name": "Carlos Negro",
+    "source": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Uruguay&action=raw",
+    "note": "Ministry of the Interior. Wikipedia fallback: gub.uy/ministerio-interior loads but names no minister"
+   },
+   {
+    "role": "Labour",
+    "name": "Juan Castillo",
+    "source": "https://www.gub.uy/ministerio-trabajo-seguridad-social",
+    "note": "Ministry of Labour and Social Security. The official page gives the surname 'Castillo' only; first name from the Wikipedia cabinet table"
+   },
+   {
+    "role": "Health",
+    "name": "Cristina Lustemberg",
+    "source": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Uruguay&action=raw",
+    "note": "Ministry of Public Health. Wikipedia fallback: gub.uy/ministerio-salud-publica loads but no minister name found in its text"
+   },
+   {
+    "role": "Environment",
+    "name": "Edgardo Ortuño",
+    "source": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Uruguay&action=raw",
+    "note": "Ministry of Environment. Wikipedia fallback: gub.uy/ministerio-ambiente loads but names no minister"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2024-10-27",
+    "what": "General election (legislative and presidential first round; runoff 24 November 2024)",
+    "source": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Representatives_of_Uruguay&action=raw"
+   },
+   "next": {
+    "date": "2029-10-27",
+    "what": "General election (legislative and presidential)",
+    "source": "https://en.wikipedia.org/w/index.php?title=Senate_of_Uruguay&action=raw"
+   }
+  },
+  "notes": "Official URLs tried: presidencia.gub.uy (loads with curl; names President Yamandú Orsi); gub.uy ministry pages and /autoridades (Economy and Finance authorities page loads with curl and names the minister and his title; the others load but do not name the minister in text); parlamento.gub.uy is blocked (403 with curl, 'Solicitud bloqueada' with WebFetch), so the chamber figures are Wikipedia's; corteelectoral.gub.uy loads but shows no seat tables. Chamber: the script's 'Republican Coalition' row (49) is the bloc of National Party 29, Colorado Party 17, Open Cabildo 2 and Independent Party 1 (Wikipedia infobox), so it was removed to avoid double counting; the four parties are kept with their own seats, which add to 99. Independent Party: the Wikipedia infobox has no political position, so position stays null. Sides: Broad Front is the government per the Wikipedia cabinet article; National Party, Colorado Party, Open Cabildo, Independent Party and Sovereign Identity are opposition per the Chamber article's 'Opposition' heading (Senate: Opposition heading for National and Colorado). Mario Lubetkin, Juan Castillo, Gabriel Oddone and Sandra Lazo are from official pages; Carlos Negro, Cristina Lustemberg and Edgardo Ortuño are Wikipedia fallbacks. Next election: 27 October 2029 as set in the Wikipedia infobox (constitutional five-year cycle). Checker flag left: Independent Party (1 seat, Chamber of Representatives) position null: the Wikipedia infobox gives no political position for it, so none is filled. The 'Republican Coalition' row flagged in the issues is already removed in this record (the four parties it bundles keep their own seats, adding to 99).",
+  "sources": [
+   "https://www.presidencia.gub.uy/",
+   "https://www.gub.uy/ministerio-economia-finanzas/autoridades",
+   "https://www.gub.uy/ministerio-defensa-nacional",
+   "https://www.gub.uy/ministerio-relaciones-exteriores",
+   "https://www.gub.uy/ministerio-trabajo-seguridad-social",
+   "https://www.gub.uy/ministerio-salud-publica",
+   "https://www.gub.uy/ministerio-interior",
+   "https://www.gub.uy/ministerio-ambiente",
+   "https://www.gub.uy/ministerios",
+   "https://www.corteelectoral.gub.uy/",
+   "https://en.wikipedia.org/w/index.php?title=Politics_of_Uruguay&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Uruguay&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Chamber_of_Representatives_of_Uruguay&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Senate_of_Uruguay&action=raw"
+  ]
+ }
+]

@@ -1,0 +1,276 @@
+[
+ {
+  "country": "Hungary",
+  "system": {
+   "value": "Unitary parliamentary republic",
+   "source": "https://en.wikipedia.org/wiki/Hungary"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "András Baka",
+    "source": "https://www.keh.hu/en"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Péter Magyar",
+    "source": "https://www.kormany.hu/en/government"
+   }
+  },
+  "ruling": {
+   "value": "TISZA (Tisza Party), Magyar government",
+   "source": "https://en.wikipedia.org/wiki/Magyar_government"
+  },
+  "chambers": [
+   {
+    "name": "National Assembly",
+    "type": "unicameral",
+    "total": 199,
+    "source": "https://en.wikipedia.org/wiki/National_Assembly_(Hungary)",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Tisza Party",
+      "short": "TISZA",
+      "seats": 141,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/wiki/Tisza_Party",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Magyar_government"
+     },
+     {
+      "name": "Fidesz",
+      "short": "Fidesz",
+      "seats": 44,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/wiki/Fidesz",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Hungary)"
+     },
+     {
+      "name": "Christian Democratic People's Party (Hungary)",
+      "short": "KDNP",
+      "seats": 8,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/wiki/Christian_Democratic_People%27s_Party_(Hungary)",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Hungary)"
+     },
+     {
+      "name": "Our Homeland Movement",
+      "short": "MH",
+      "seats": 6,
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/wiki/Our_Homeland_Movement",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Hungary)"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Anita Orbán",
+    "source": "https://www.kormany.hu/en/government",
+    "note": "Minister of Foreign Affairs (külügyminiszter); also Deputy Prime Minister"
+   },
+   {
+    "role": "Defence",
+    "name": "Romulusz Ruszin-Szendi",
+    "source": "https://www.kormany.hu/en/government",
+    "note": "Minister of Defence (honvédelmi miniszter)"
+   },
+   {
+    "role": "Finance",
+    "name": "András Kármán",
+    "source": "https://www.kormany.hu/en/government",
+    "note": "Minister of Finance (pénzügyminiszter)"
+   },
+   {
+    "role": "Interior",
+    "name": "Gábor Pósfai",
+    "source": "https://www.kormany.hu/en/government",
+    "note": "Minister of the Interior (belügyminiszter)"
+   },
+   {
+    "role": "Labour",
+    "name": null,
+    "source": null,
+    "note": "No labour portfolio in the Magyar government (kormany.hu). The Minister of Social and Family Affairs (szociális és családügyi miniszter) is Kátai-Németh Vilmos; not counted as Labour"
+   },
+   {
+    "role": "Health",
+    "name": "Zsolt Hegedűs",
+    "source": "https://www.kormany.hu/en/government",
+    "note": "Minister of Health (egészségügyi miniszter)"
+   },
+   {
+    "role": "Environment",
+    "name": "László Gajdos",
+    "source": "https://www.kormany.hu/en/government",
+    "note": "Minister responsible for the living environment (élő környezetért felelős miniszter)"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2026-05-09",
+    "what": "Legislative election",
+    "source": "https://en.wikipedia.org/wiki/2026_Hungarian_parliamentary_election"
+   },
+   "next": {
+    "date": "2030-05",
+    "what": "Legislative election (legal deadline: by May 2030)",
+    "source": "https://en.wikipedia.org/wiki/National_Assembly_(Hungary)"
+   }
+  },
+  "notes": "Script chamber had no parties (flag: groups add to 0). Parties filled from the National Assembly Wikipedia infobox (TISZA 141, Fidesz 44, KDNP 8, MH 6 = 199); Government (141) and Opposition (58) headings from the same infobox. Official pages tried: parlament.hu (CAPTCHA page, no composition read), valasztas.hu (home page read; no certified-results page for 2026 located, so certification is not confirmed from an official page; the Assembly has met since 9 May 2026 per the Wikipedia Magyar government article), kormany.hu/en/government (loads, page text is Hungarian; ministers and ministries read from it; separate ministry sites not fetched). Head of state from keh.hu/en. Cabinet names are the ministers' names as listed on kormany.hu, written in English name order. Labour: null (no labour ministry). Positions: TISZA 'Centre-right', Fidesz 'Right-wing', KDNP 'Right-wing', MH 'Far-right' from each party's English Wikipedia infobox.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hungary",
+   "https://en.wikipedia.org/wiki/National_Assembly_(Hungary)",
+   "https://en.wikipedia.org/wiki/Magyar_government",
+   "https://www.kormany.hu/en/government",
+   "https://www.keh.hu/en",
+   "https://www.valasztas.hu/",
+   "https://www.parlament.hu/en/web/house-of-the-national-assembly",
+   "https://en.wikipedia.org/wiki/2026_Hungarian_parliamentary_election",
+   "https://en.wikipedia.org/wiki/Tisza_Party",
+   "https://en.wikipedia.org/wiki/Fidesz",
+   "https://en.wikipedia.org/wiki/Christian_Democratic_People%27s_Party_(Hungary)",
+   "https://en.wikipedia.org/wiki/Our_Homeland_Movement"
+  ]
+ },
+ {
+  "country": "Tonga",
+  "system": {
+   "value": "Unitary semi-constitutional monarchy",
+   "source": "https://en.wikipedia.org/wiki/Tonga"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "Monarch",
+    "name": "Tupou VI",
+    "source": "https://en.wikipedia.org/wiki/Tonga"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Fatafehi Fakafānua",
+    "source": "https://parliament.gov.to/en/members/cabinet-ministers-1/lord-fakafanua"
+   }
+  },
+  "ruling": {
+   "value": "No party (independent members; cabinet under Prime Minister Fatafehi Fakafānua)",
+   "source": "https://en.wikipedia.org/wiki/Legislative_Assembly_of_Tonga"
+  },
+  "chambers": [
+   {
+    "name": "Legislative Assembly of Tonga",
+    "type": "unicameral",
+    "total": 29,
+    "source": "https://en.wikipedia.org/wiki/Legislative_Assembly_of_Tonga",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "People's Representatives",
+      "short": "People's Representatives",
+      "seats": 17,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Legislative_Assembly_of_Tonga"
+     },
+     {
+      "name": "Ex officio",
+      "short": "Ex officio members",
+      "seats": 3,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Legislative_Assembly_of_Tonga"
+     },
+     {
+      "name": "Nobles' Representatives",
+      "short": "Nobles' Representatives",
+      "seats": 9,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Legislative_Assembly_of_Tonga"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Tupouto'a 'Ulukalala",
+    "source": "https://parliament.gov.to/en/members/cabinet-ministers-1/hrh-crown-prince-tupouto-a-ulukalala",
+    "note": "HRH Crown Prince; Minister for His Majesty's Diplomatic Services"
+   },
+   {
+    "role": "Defence",
+    "name": "Tupouto'a 'Ulukalala",
+    "source": "https://parliament.gov.to/en/members/cabinet-ministers-1/hrh-crown-prince-tupouto-a-ulukalala",
+    "note": "HRH Crown Prince; Minister for His Majesty's Armed Forces (listed as the defence post)"
+   },
+   {
+    "role": "Finance",
+    "name": "Vika Sivoki Lavemaau",
+    "source": "https://parliament.gov.to/en/members/cabinet-ministers-1/hon-vika-sivoki-lavemaau",
+    "note": "Minister for Finance & National Planning; appointed 2026"
+   },
+   {
+    "role": "Interior",
+    "name": "Fane Fotu Fituafe",
+    "source": "https://parliament.gov.to/en/members/cabinet-ministers-1/hon-fane-fotu-fituafe",
+    "note": "Minister for Internal Affairs, Employment, Women, Social Protection, Youth and Sports"
+   },
+   {
+    "role": "Labour",
+    "name": "Fane Fotu Fituafe",
+    "source": "https://parliament.gov.to/en/members/cabinet-ministers-1/hon-fane-fotu-fituafe",
+    "note": "Minister for Employment (same minister as Internal Affairs)"
+   },
+   {
+    "role": "Health",
+    "name": "Siale 'Akau'ola",
+    "source": "https://parliament.gov.to/en/members/cabinet-ministers-1/hon-siale-akauola",
+    "note": "Minister for Health; first appointed 2026"
+   },
+   {
+    "role": "Environment",
+    "name": "Fatafehi Fakafānua",
+    "source": "https://parliament.gov.to/en/members/cabinet-ministers-1/lord-fakafanua",
+    "note": "Prime Minister, also Minister for Meteorology, Energy, Information, Disaster Management, Environment, Communications and Climate Change (MEIDECC)"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-11-20",
+    "what": "Legislative election",
+    "source": "https://en.wikipedia.org/wiki/2025_Tongan_general_election"
+   },
+   "next": {
+    "date": "2029",
+    "what": "Legislative election (legal deadline: by 2029)",
+    "source": "https://en.wikipedia.org/wiki/Legislative_Assembly_of_Tonga"
+   }
+  },
+  "notes": "Script chamber had 3 groups (People's Representatives 17, Ex officio 3, Nobles' Representatives 9; all independents, no parties), kept. Sides 'none': Wikipedia lists all 29 as independents and no source given states an alignment. Official Legislative Assembly site (parliament.gov.to) read: Cabinet Ministers list and each minister's profile (portfolio lines), used for the cabinet and the Prime Minister. The Wikipedia Cabinet of Tonga article is out of date (its table still shows Aisake Eke as PM), so it was not used for posts. Ministry sites (pmo.gov.to 403; mic.gov.to, health.gov.to, mof.gov.to, mfa.gov.to unreachable or under maintenance) not usable. Palace site unreachable, so the monarch comes from the Wikipedia Tonga infobox. Seat counts are the Wikipedia composition; official member pages were read but did not give a seat count, so not confirmed. The Crown Prince holds both Diplomatic Services and Armed Forces; the same minister's name is given for Foreign affairs and Defence. Fituafe holds Internal Affairs and Employment (Labour). Lord Fakafanua holds Prime Minister and MEIDECC (Environment). Checker flags left on purpose: the three rows are Tonga's independent blocs (members elected as individuals, not parties), so side 'none' and position null are correct; no party exists to position. Their chamber rows keep the Wikipedia labels.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tonga",
+   "https://en.wikipedia.org/wiki/Legislative_Assembly_of_Tonga",
+   "https://parliament.gov.to/",
+   "https://parliament.gov.to/en/members/cabinet-ministers-1",
+   "https://parliament.gov.to/en/members/cabinet-ministers-1/lord-fakafanua",
+   "https://parliament.gov.to/en/members/cabinet-ministers-1/hrh-crown-prince-tupouto-a-ulukalala",
+   "https://parliament.gov.to/en/members/cabinet-ministers-1/hon-vika-sivoki-lavemaau",
+   "https://parliament.gov.to/en/members/cabinet-ministers-1/hon-fane-fotu-fituafe",
+   "https://parliament.gov.to/en/members/cabinet-ministers-1/hon-siale-akauola",
+   "https://en.wikipedia.org/wiki/2025_Tongan_general_election",
+   "https://en.wikipedia.org/wiki/Cabinet_of_Tonga"
+  ]
+ }
+]

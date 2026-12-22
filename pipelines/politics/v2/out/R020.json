@@ -1,0 +1,496 @@
+[
+ {
+  "country": "Jamaica",
+  "system": {
+   "value": "Unitary parliamentary constitutional monarchy",
+   "source": "https://en.wikipedia.org/wiki/Jamaica"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "Governor-General (represents the King, Charles III)",
+    "name": "Sir Patrick Allen",
+    "source": "https://jis.gov.jm/government/prime-minister/"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Andrew Holness",
+    "source": "https://opm.gov.jm/prime-minister/"
+   }
+  },
+  "ruling": {
+   "value": "Jamaica Labour Party (single-party government)",
+   "source": "https://en.wikipedia.org/wiki/2025_Jamaican_general_election"
+  },
+  "chambers": [
+   {
+    "name": "Senate",
+    "type": "upper",
+    "total": 21,
+    "source": "https://jis.gov.jm/21-senators-sworn-in/",
+    "sourceType": "official",
+    "asOf": "2025-09-18",
+    "parties": [
+     {
+      "name": "Jamaica Labour Party",
+      "short": "JLP",
+      "seats": 13,
+      "side": "gov",
+      "sideSource": "https://jis.gov.jm/21-senators-sworn-in/",
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Jamaica_Labour_Party&oldid=1388969196"
+     },
+     {
+      "name": "People's National Party",
+      "short": "PNP",
+      "seats": 8,
+      "side": "opp",
+      "sideSource": "https://jis.gov.jm/21-senators-sworn-in/",
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_National_Party&oldid=1388966559"
+     }
+    ]
+   },
+   {
+    "name": "House of Representatives",
+    "type": "lower",
+    "total": 63,
+    "source": "https://en.wikipedia.org/wiki/Parliament_of_Jamaica",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Jamaica Labour Party",
+      "short": "JLP",
+      "seats": 35,
+      "side": "gov",
+      "sideSource": "https://opm.gov.jm/ministers/",
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Jamaica_Labour_Party&oldid=1388969196"
+     },
+     {
+      "name": "People's National Party",
+      "short": "PNP",
+      "seats": 28,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/2025_Jamaican_general_election",
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_National_Party&oldid=1388966559"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Kamina Johnson Smith",
+    "source": "https://mfaft.gov.jm/",
+    "note": "Minister of Foreign Affairs and Foreign Trade (also Leader of Government Business in the Senate, per JIS)"
+   },
+   {
+    "role": "Defence",
+    "name": "Horace Chang",
+    "source": "https://www.mns.gov.jm/",
+    "note": "Deputy Prime Minister and Minister of National Security and Peace; Jamaica has no separate defence ministry, so this post is mapped to National Security and Peace"
+   },
+   {
+    "role": "Finance",
+    "name": "Fayval Williams",
+    "source": "https://www.mof.gov.jm/",
+    "note": "Minister of Finance and the Public Service"
+   },
+   {
+    "role": "Interior",
+    "name": null,
+    "source": null,
+    "note": "No interior ministry in the cabinet list (cabinet.gov.jm); National Security and Peace (Horace Chang) is the nearest post and is shown under Defence"
+   },
+   {
+    "role": "Labour",
+    "name": "Pearnel Charles Jr",
+    "source": "https://cabinet.gov.jm/cabinet-ministers/",
+    "note": "Minister of Labour and Social Security (cabinet.gov.jm; JIS announcement of the Sept 2025 cabinet)"
+   },
+   {
+    "role": "Health",
+    "name": "Christopher Tufton",
+    "source": "https://cabinet.gov.jm/cabinet-ministers/",
+    "note": "Minister of Health and Wellness (cabinet.gov.jm)"
+   },
+   {
+    "role": "Environment",
+    "name": "Matthew Samuda",
+    "source": "https://cabinet.gov.jm/cabinet-ministers/",
+    "note": "Minister of Water, Environment and Climate Change (cabinet.gov.jm; JIS list of Sept 2025 cabinet)"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-09-03",
+    "what": "Legislative election",
+    "source": "https://en.wikipedia.org/wiki/2025_Jamaican_general_election"
+   },
+   "next": {
+    "date": "2030-09-03",
+    "what": "Legislative election (date in Wikipedia infobox; five-year term)",
+    "source": "https://en.wikipedia.org/wiki/Parliament_of_Jamaica"
+   }
+  },
+  "notes": "Script chamber 'Parliament of Jamaica' (unicameral, 84) merged both houses; replaced by Senate (21: JLP 13, PNP 8; JIS official page) and House of Representatives (63: JLP 35, PNP 28; Wikipedia). Cabinet from cabinet.gov.jm/cabinet-ministers (official list, Sept 2025 renewal, cross-checked with the JIS announcement of the new cabinet): Labour Pearnel Charles Jr (replaces the 2018-dated page), Health Christopher Tufton, Environment = Matthew Samuda (Water, Environment and Climate Change). The Wikipedia Cabinet of Jamaica article is stale (2016 list) and was not used for names. Interior stays null: no interior ministry. Defence is mapped to Deputy PM Horace Chang (National Security and Peace). Official URLs tried: opm.gov.jm/ministers (listing incomplete, 'full listing will be updated soon'), mlss.gov.jm (no connection), moh.gov.jm (403). eoj.gov.jm and ecj.gov.jm unreachable earlier. Checker flags on Interior/Foreign remain only where explained.",
+  "sources": [
+   "https://cabinet.gov.jm/cabinet-ministers/",
+   "https://en.wikipedia.org/wiki/2025_Jamaican_general_election",
+   "https://en.wikipedia.org/wiki/Jamaica",
+   "https://en.wikipedia.org/wiki/Parliament_of_Jamaica",
+   "https://japarliament.gov.jm/",
+   "https://jis.gov.jm/21-senators-sworn-in/",
+   "https://jis.gov.jm/government/prime-minister/",
+   "https://jis.gov.jm/prime-minister-dr-the-most-honourable-andrew-holness-announces-new-cabinet-and-government-senate-appointments/",
+   "https://mfaft.gov.jm/",
+   "https://mlss.gov.jm/",
+   "https://opm.gov.jm/ministers/",
+   "https://opm.gov.jm/prime-minister/",
+   "https://www.mns.gov.jm/",
+   "https://www.mof.gov.jm/"
+  ]
+ },
+ {
+  "country": "Japan",
+  "system": {
+   "value": "Unitary parliamentary constitutional monarchy",
+   "source": "https://en.wikipedia.org/wiki/Government_of_Japan"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "Emperor",
+    "name": "Naruhito",
+    "source": "https://en.wikipedia.org/wiki/Second_Takaichi_cabinet"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Sanae Takaichi",
+    "source": "https://en.wikipedia.org/wiki/Second_Takaichi_cabinet"
+   }
+  },
+  "ruling": {
+   "value": "LDP–Japan Innovation Party coalition",
+   "source": "https://en.wikipedia.org/wiki/Second_Takaichi_cabinet"
+  },
+  "chambers": [
+   {
+    "name": "Senate",
+    "type": "upper",
+    "total": 248,
+    "source": "https://en.wikipedia.org/wiki/House_of_Councillors_(Japan)",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Liberal Democratic Party",
+      "short": "LDP",
+      "seats": 100,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Takaichi_cabinet",
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Liberal_Democratic_Party_%28Japan%29&oldid=1392459839"
+     },
+     {
+      "name": "Japan Innovation Party",
+      "short": "Ishin",
+      "seats": 19,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Takaichi_cabinet",
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Japan_Innovation_Party&oldid=1391410251"
+     },
+     {
+      "name": "Constitutional Democratic Party of Japan",
+      "short": "CDP",
+      "seats": 34,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Councillors_(Japan)",
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Constitutional_Democratic_Party_of_Japan&oldid=1392319580"
+     },
+     {
+      "name": "Democratic Party For the People",
+      "short": "DPFP",
+      "seats": 25,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Councillors_(Japan)",
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Party_For_the_People&oldid=1392247254"
+     },
+     {
+      "name": "Kōmeitō",
+      "short": "Kōmeitō",
+      "seats": 21,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Councillors_(Japan)",
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Komeito&oldid=1388966314"
+     },
+     {
+      "name": "Sanseitō",
+      "short": "Sanseitō",
+      "seats": 15,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Councillors_(Japan)",
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Sanseit%C5%8D&oldid=1391900496"
+     },
+     {
+      "name": "Japanese Communist Party",
+      "short": "JCP",
+      "seats": 7,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Councillors_(Japan)",
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Japanese_Communist_Party&oldid=1388967821"
+     },
+     {
+      "name": "Liberal Conservative Party",
+      "short": "LCP",
+      "seats": 5,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Councillors_(Japan)",
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Liberal_Conservative_Party_%28Japan%29&oldid=1392449701"
+     },
+     {
+      "name": "Party of Life",
+      "short": "Life",
+      "seats": 4,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Councillors_(Japan)",
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Party_of_Life_%28Japan%29&oldid=1392229152"
+     },
+     {
+      "name": "Conservative Party of Japan",
+      "short": "CPJ",
+      "seats": 2,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Councillors_(Japan)",
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Conservative_Party_of_Japan&oldid=1389035994"
+     },
+     {
+      "name": "Okinawa Whirlwind",
+      "short": "Okinawa Whirlwind",
+      "seats": 2,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Councillors_(Japan)",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Team Mirai",
+      "short": "Team Mirai",
+      "seats": 2,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Councillors_(Japan)",
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Team_Mirai&oldid=1389039793"
+     },
+     {
+      "name": "Social Democratic Party",
+      "short": "SDP",
+      "seats": 2,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Councillors_(Japan)",
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Social_Democratic_Party_%28Japan%29&oldid=1388968080"
+     },
+     {
+      "name": "LDP (Speaker) CDP (Vice Speaker) Independent",
+      "short": "Unaffiliated",
+      "seats": 8,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Councillors_(Japan)",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Vacant",
+      "short": "Vacant",
+      "seats": 2,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Councillors_(Japan)",
+      "position": null,
+      "positionSource": null
+     }
+    ],
+    "notes": ""
+   },
+   {
+    "name": "House of Representatives",
+    "type": "lower",
+    "total": 465,
+    "source": "https://en.wikipedia.org/wiki/House_of_Representatives_(Japan)",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Liberal Democratic Party",
+      "short": "LDP",
+      "seats": 315,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Takaichi_cabinet",
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Liberal_Democratic_Party_%28Japan%29&oldid=1392459839"
+     },
+     {
+      "name": "Japan Innovation Party",
+      "short": "JIP",
+      "seats": 36,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Second_Takaichi_cabinet",
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Japan_Innovation_Party&oldid=1391410251"
+     },
+     {
+      "name": "Centrists",
+      "short": "Centrists",
+      "seats": 46,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Representatives_(Japan)",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Democratic Party For the People",
+      "short": "DPFP",
+      "seats": 28,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Representatives_(Japan)",
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Party_For_the_People&oldid=1392247254"
+     },
+     {
+      "name": "Sanseitō",
+      "short": "Sanseitō",
+      "seats": 15,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Representatives_(Japan)",
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Sanseit%C5%8D&oldid=1391900496"
+     },
+     {
+      "name": "Team Mirai",
+      "short": "Team Mirai",
+      "seats": 11,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Representatives_(Japan)",
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Team_Mirai&oldid=1389039793"
+     },
+     {
+      "name": "Japanese Communist Party",
+      "short": "JCP",
+      "seats": 4,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Representatives_(Japan)",
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Japanese_Communist_Party&oldid=1388967821"
+     },
+     {
+      "name": "Association of Patriots",
+      "short": "Association of Patriots",
+      "seats": 2,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Representatives_(Japan)",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 7,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Representatives_(Japan)",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Vacant",
+      "short": "Vacant",
+      "seats": 1,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Representatives_(Japan)",
+      "position": null,
+      "positionSource": null
+     }
+    ],
+    "notes": "Kept the script count (Centrists 46). The composition section of the article gives 47 for Centrists and 8 independents; infobox and script give 46 and 7."
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Toshimitsu Motegi",
+    "source": "https://www.nippon.com/en/articles/-/54894",
+    "note": "Minister for Foreign Affairs; post since 17 Sep 2026 reshuffle"
+   },
+   {
+    "role": "Defence",
+    "name": "Shinjirō Koizumi",
+    "source": "https://www.nippon.com/en/articles/-/54894",
+    "note": "Minister of Defense"
+   },
+   {
+    "role": "Finance",
+    "name": "Satsuki Katayama",
+    "source": "https://www.nippon.com/en/articles/-/54894",
+    "note": "Minister of Finance"
+   },
+   {
+    "role": "Interior",
+    "name": "Hisayuki Fujii",
+    "source": "https://www.nippon.com/en/articles/-/54894",
+    "note": "Minister for Internal Affairs and Communications; post since 17 Sep 2026 reshuffle"
+   },
+   {
+    "role": "Labour",
+    "name": "Ken'ichirō Ueno",
+    "source": "https://www.nippon.com/en/articles/-/54894",
+    "note": "Minister of Health, Labour and Welfare (labour sits in the same ministry)"
+   },
+   {
+    "role": "Health",
+    "name": "Ken'ichirō Ueno",
+    "source": "https://www.nippon.com/en/articles/-/54894",
+    "note": "Minister of Health, Labour and Welfare (same post as Labour)"
+   },
+   {
+    "role": "Environment",
+    "name": "Hiroyoshi Sasagawa",
+    "source": "https://www.env.go.jp/en/aboutus/profile/minister.html",
+    "note": "Minister of the Environment (env.go.jp profile page, official ministry site); Wikipedia cabinet article (Tatsunori Ibayashi) is out of date"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2026-02-08",
+    "what": "House of Representatives general election",
+    "source": "https://en.wikipedia.org/wiki/2026_Japanese_general_election"
+   },
+   "next": {
+    "date": "2030-02-08",
+    "what": "House of Representatives general election (legal deadline, no date set)",
+    "source": "https://en.wikipedia.org/wiki/House_of_Representatives_(Japan)"
+   }
+  },
+  "notes": "Official pages tried: kantei.go.jp, cas.go.jp and shugiin.go.jp (curl: 404 or unreachable; shugiin.go.jp homepage loads but no composition read); cabinet.go.jp does not resolve; sangiin.go.jp/eng/ loads but has no seat breakdown. Cabinet names from nippon.com (17 Sep 2026 reshuffle) and the Wikipedia Second Takaichi cabinet article (fallback). Labour and Health are one ministry in Japan. Senate: the script flagged 246 vs 248; the infobox Unaffiliated (8) row is 1 LDP Speaker + 1 CDP Vice Speaker + 6 independents, so it was set to 8. Houses: the article composition table (dated 27 Nov 2026) gives different figures (Senate 246 total, CDP 39) and is internally inconsistent with its infobox; infobox figures used. Party positions and seat numbers otherwise from the script; the House of Representatives CRA/Centrists count differs by one (see chamber notes). Position null (no article or no position field): Okinawa Whirlwind (no article), Centrists (caucus of several parties, no article), Association of Patriots (no article). Environment minister resolved from the official ministry site (env.go.jp: Hiroyoshi Sasagawa, Minister of the Environment, LDP); the Wikipedia cabinet article's Ibayashi entry was not used. Centrists 46 kept: the infobox (46) and the script agree and the seven rows sum to 465; the article's composition text gives 47 for Centrists (the same text lists 1 CRA + 46 further rows), so the figure is unresolved. shugiin.go.jp and kantei.go.jp return 404 to curl, so no official seat table was read.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Japanese_general_election",
+   "https://en.wikipedia.org/wiki/Government_of_Japan",
+   "https://en.wikipedia.org/wiki/House_of_Councillors_(Japan)",
+   "https://en.wikipedia.org/wiki/House_of_Representatives_(Japan)",
+   "https://en.wikipedia.org/wiki/Second_Takaichi_cabinet",
+   "https://www.env.go.jp/en/aboutus/profile/minister.html",
+   "https://www.nippon.com/en/articles/-/54894",
+   "https://www.sangiin.go.jp/eng/",
+   "https://www.shugiin.go.jp/"
+  ]
+ }
+]

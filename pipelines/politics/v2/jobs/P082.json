@@ -1,0 +1,196 @@
+{
+ "job": "P082",
+ "countries": [
+  {
+   "country": "Grenada",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Grenada&oldid=1392174361",
+    "chambers": [
+     {
+      "name": "Senate",
+      "article": "Senate (Grenada)",
+      "type": "upper",
+      "total": 13,
+      "source": "https://en.wikipedia.org/w/index.php?title=Senate_%28Grenada%29&oldid=1389691197",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "National Democratic Congress",
+        "short": "National Democratic Congress",
+        "seats": 7,
+        "article": "National Democratic Congress (Grenada)",
+        "wikiBloc": "gov",
+        "wikiHeading": "His Majesty’s Government",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Democratic_Congress_%28Grenada%29&oldid=1392065484"
+       },
+       {
+        "name": "New National Party",
+        "short": "New National Party",
+        "seats": 3,
+        "article": "New National Party (Grenada)",
+        "wikiBloc": "opp",
+        "wikiHeading": "His Majesty’s Opposition",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=New_National_Party_%28Grenada%29&oldid=1388969190"
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 3,
+        "article": "Independent politician",
+        "wikiBloc": "none",
+        "wikiHeading": "Crossbench",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     },
+     {
+      "name": "House of Representatives",
+      "article": "House of Representatives (Grenada)",
+      "type": "lower",
+      "total": 16,
+      "source": "https://en.wikipedia.org/w/index.php?title=House_of_Representatives_%28Grenada%29&oldid=1392310003",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "National Democratic Congress",
+        "short": "National Democratic Congress",
+        "seats": 14,
+        "article": "National Democratic Congress (Grenada)",
+        "wikiBloc": "gov",
+        "wikiHeading": "His Majesty's Government (14)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Democratic_Congress_%28Grenada%29&oldid=1392065484"
+       },
+       {
+        "name": "New National Party",
+        "short": "New National Party",
+        "seats": 1,
+        "article": "New National Party (Grenada)",
+        "wikiBloc": "opp",
+        "wikiHeading": "His Majesty's Opposition (1)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=New_National_Party_%28Grenada%29&oldid=1388969190"
+       },
+       {
+        "name": "List of speakers of the House of Representatives of Grenada",
+        "short": "Speaker",
+        "seats": 1,
+        "article": "List of speakers of the House of Representatives of Grenada",
+        "wikiBloc": "skip",
+        "wikiHeading": "Presiding Officer",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  },
+  {
+   "country": "Sweden",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Sweden&oldid=1392022203",
+    "chambers": [
+     {
+      "name": "Riksdag",
+      "article": "Riksdag",
+      "type": "unicameral",
+      "total": 349,
+      "source": "https://en.wikipedia.org/w/index.php?title=Riksdag&oldid=1389752179",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Moderate Party",
+        "short": "Moderates",
+        "seats": 70,
+        "article": "Moderate Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Kristersson II cabinet) (136)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Moderate_Party&oldid=1390765791"
+       },
+       {
+        "name": "Centre Party",
+        "short": "Centre Party",
+        "seats": 25,
+        "article": "Centre Party (Sweden)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Kristersson II cabinet) (136)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Centre_Party_%28Sweden%29&oldid=1390730802"
+       },
+       {
+        "name": "Christian Democrats",
+        "short": "Christian Democrats",
+        "seats": 22,
+        "article": "Christian Democrats (Sweden)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Kristersson II cabinet) (136)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Christian_Democrats_%28Sweden%29&oldid=1392395243"
+       },
+       {
+        "name": "Liberals",
+        "short": "Liberals",
+        "seats": 19,
+        "article": "Liberals (Sweden)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Kristersson II cabinet) (136)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Liberals_%28Sweden%29&oldid=1391163528"
+       },
+       {
+        "name": "Swedish Social Democratic Party",
+        "short": "Social Democrats",
+        "seats": 99,
+        "article": "Swedish Social Democratic Party",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (213)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Swedish_Social_Democratic_Party&oldid=1389526036"
+       },
+       {
+        "name": "Sweden Democrats",
+        "short": "Sweden Democrats",
+        "seats": 62,
+        "article": "Sweden Democrats",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (213)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Sweden_Democrats&oldid=1392450329"
+       },
+       {
+        "name": "Left Party",
+        "short": "Left Party",
+        "seats": 30,
+        "article": "Left Party (Sweden)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (213)",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Left_Party_%28Sweden%29&oldid=1392618936"
+       },
+       {
+        "name": "Green Party",
+        "short": "Green Party",
+        "seats": 22,
+        "article": "Green Party (Sweden)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (213)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Green_Party_%28Sweden%29&oldid=1390530610"
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  }
+ ]
+}

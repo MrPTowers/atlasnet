@@ -1,0 +1,292 @@
+[
+ {
+  "country": "Benin",
+  "territory": false,
+  "system": {
+   "value": "Presidential republic",
+   "source": "https://en.wikipedia.org/wiki/Politics_of_Benin"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Romuald Wadagni",
+    "source": "https://en.wikipedia.org/wiki/Romuald_Wadagni"
+   },
+   "headOfGovernment": {
+    "title": "President (head of government; no prime minister)",
+    "name": "Romuald Wadagni",
+    "source": "https://en.wikipedia.org/wiki/Politics_of_Benin"
+   }
+  },
+  "ruling": {
+   "value": "Progressive Union Renewal and Republican Bloc (ruling coalition)",
+   "source": "https://en.wikipedia.org/wiki/National_Assembly_(Benin)"
+  },
+  "chambers": [
+   {
+    "name": "Senate",
+    "type": "upper",
+    "total": 25,
+    "source": "https://en.wikipedia.org/w/index.php?title=Senate_%28Benin%29&oldid=1388778434",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Appointed members",
+      "short": "Appointed members",
+      "seats": 14,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": null
+     },
+     {
+      "name": "Statutory members",
+      "short": "Statutory members",
+      "seats": 11,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": null
+     }
+    ],
+    "asOf": "2026-12-21"
+   },
+   {
+    "name": "National Assembly",
+    "type": "lower",
+    "total": 109,
+    "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Benin%29&oldid=1392514232",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Progressive Union Renewal",
+      "short": "Progressive Union Renewal",
+      "seats": 60,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Progressive_Union_Renewal&oldid=1389031456",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Benin)"
+     },
+     {
+      "name": "Republican Bloc",
+      "short": "Republican Bloc",
+      "seats": 49,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Republican_Bloc&oldid=1389029293",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Benin)"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Corinne Amori Brunet",
+    "source": "https://beninwebtv.com/en/benin-complete-list-of-the-first-government-of-romuald-wadagni/",
+    "note": "Minister of Foreign Affairs; decree 2026-314 of 24 May 2026 as reported"
+   },
+   {
+    "role": "Defence",
+    "name": "Gildas Agonkan",
+    "source": "https://beninwebtv.com/en/benin-complete-list-of-the-first-government-of-romuald-wadagni/",
+    "note": "Delegated Minister to the President in charge of National Defence (no separate defence minister)"
+   },
+   {
+    "role": "Finance",
+    "name": "Aristide Médenou",
+    "source": "https://beninwebtv.com/en/benin-complete-list-of-the-first-government-of-romuald-wadagni/",
+    "note": "Minister of Economy and Finance, in charge of cooperation"
+   },
+   {
+    "role": "Interior",
+    "name": "Djibril Mama Cissé Moussa",
+    "source": "https://beninwebtv.com/en/benin-complete-list-of-the-first-government-of-romuald-wadagni/",
+    "note": "Delegated Minister to the President in charge of the Interior and Public Security"
+   },
+   {
+    "role": "Labour",
+    "name": "Hawaou Bako",
+    "source": "https://beninwebtv.com/en/benin-complete-list-of-the-first-government-of-romuald-wadagni/",
+    "note": "Closest post: Minister of Small and Medium Enterprises and Employment Promotion (no labour minister listed)"
+   },
+   {
+    "role": "Health",
+    "name": "Benjamin Hounkpatin",
+    "source": "https://beninwebtv.com/en/benin-complete-list-of-the-first-government-of-romuald-wadagni/",
+    "note": "Minister of Health"
+   },
+   {
+    "role": "Environment",
+    "name": null,
+    "source": null,
+    "note": "No environment post in the list; Georges Alley is Minister of Living Conditions and Transportation, in charge of Sustainable Development (not used)"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2026-04-12",
+    "what": "Presidential election (two-round system; first round won outright)",
+    "source": "https://en.wikipedia.org/wiki/2026_Beninese_presidential_election"
+   },
+   "next": {
+    "date": "2033-01-11",
+    "what": "Legislative election (next scheduled; presidential term also 7 years)",
+    "source": "https://en.wikipedia.org/wiki/National_Assembly_(Benin)"
+   }
+  },
+  "notes": "Leaders, cabinet and election dates come from Wikipedia (Politics of Benin, Romuald Wadagni, 2026 presidential election, National Assembly) and Benin Web TV, which reports decree 2026-314 of 24 May 2026 (not checked against the decree itself). Official URLs tried: gouv.bj (loads, no minister list; /gouvernement/ministres 404; the 2 Dec 2026 council report sgg.gouv.bj/cm/2026-12-02/download is a scanned image), presidence.bj (loads, no content read), assemblee-nationale.bj (loads; deputies list not read for composition), cne.bj and parl.gov.bj (no connection). Wikipedia Cabinet of Benin is the 2021 government and was not used. Wikipedia Government of Benin is internally inconsistent (sidebar says Wadagni, executive table lists Talon) and was not used for the leader. Senate: appointed and statutory members from the script (Senate created by the Nov 2025 amendment; no parties). Chamber composition is Wikipedia, not an official page. Labour and Environment are not separate posts in the new government (see cabinet notes). Checker flags left on purpose: Senate \"Statutory members\" (11) is a seat block with no party, so side none and no position; both are explained here.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Politics_of_Benin",
+   "https://en.wikipedia.org/wiki/Romuald_Wadagni",
+   "https://en.wikipedia.org/wiki/2026_Beninese_presidential_election",
+   "https://en.wikipedia.org/wiki/National_Assembly_(Benin)",
+   "https://beninwebtv.com/en/benin-complete-list-of-the-first-government-of-romuald-wadagni/",
+   "https://www.gouv.bj",
+   "https://presidence.bj",
+   "https://assemblee-nationale.bj",
+   "https://sgg.gouv.bj/cm/2026-12-02/download"
+  ]
+ },
+ {
+  "country": "Mozambique",
+  "territory": false,
+  "system": {
+   "value": "Semi-presidential republic",
+   "source": "https://en.wikipedia.org/wiki/Politics_of_Mozambique"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Daniel Chapo",
+    "source": "https://presidencia.gov.mz"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Maria Benvinda Levi",
+    "source": "https://portaldogoverno.gov.mz/"
+   }
+  },
+  "ruling": {
+   "value": "FRELIMO",
+   "source": "https://en.wikipedia.org/wiki/Government_of_Mozambique"
+  },
+  "chambers": [
+   {
+    "name": "Assembly of the Republic",
+    "type": "unicameral",
+    "total": 250,
+    "source": "https://en.wikipedia.org/w/index.php?title=Assembly_of_the_Republic_%28Mozambique%29&oldid=1391282875",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "FRELIMO",
+      "short": "FRELIMO",
+      "seats": 171,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=FRELIMO&oldid=1388969332",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Government_of_Mozambique"
+     },
+     {
+      "name": "Optimist Party for the Development of Mozambique",
+      "short": "PODEMOS",
+      "seats": 43,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Optimist_Party_for_the_Development_of_Mozambique&oldid=1389038588",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Government_of_Mozambique"
+     },
+     {
+      "name": "RENAMO",
+      "short": "RENAMO",
+      "seats": 28,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=RENAMO&oldid=1392658093",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Government_of_Mozambique"
+     },
+     {
+      "name": "Democratic Movement of Mozambique",
+      "short": "MDM",
+      "seats": 8,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Movement_of_Mozambique&oldid=1389006301",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Government_of_Mozambique"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Maria Manuela dos Santos Lucas",
+    "source": "https://portaldogoverno.gov.mz/ministerios/page/2/",
+    "note": "Minister of Foreign Affairs and Cooperation"
+   },
+   {
+    "role": "Defence",
+    "name": "Cristóvão Artur Chume",
+    "source": "https://portaldogoverno.gov.mz/ministerios/page/2/",
+    "note": "Minister of National Defence"
+   },
+   {
+    "role": "Finance",
+    "name": "Carla Alexandra Oreste do Rosário Fernandes Louveira",
+    "source": "https://portaldogoverno.gov.mz/ministerios/page/2/",
+    "note": "Minister of Finance (Ministério das Finanças)"
+   },
+   {
+    "role": "Interior",
+    "name": "Paulo Chachine",
+    "source": "https://portaldogoverno.gov.mz/ministerios/page/2/",
+    "note": "Minister of the Interior"
+   },
+   {
+    "role": "Labour",
+    "name": "Ivete Ângela dos Anjos Ferrão Alane",
+    "source": "https://portaldogoverno.gov.mz/ministerios/",
+    "note": "Minister of Labour, Gender and Social Action"
+   },
+   {
+    "role": "Health",
+    "name": "Usseine Hilário Isse",
+    "source": "https://portaldogoverno.gov.mz/ministerios/",
+    "note": "Minister of Health"
+   },
+   {
+    "role": "Environment",
+    "name": "Roberto Mito Albino",
+    "source": "https://portaldogoverno.gov.mz/ministerios/page/2/",
+    "note": "Minister of Agriculture, Environment and Fisheries (combined ministry)"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2024-10-09",
+    "what": "General election (presidential and legislative)",
+    "source": "https://en.wikipedia.org/wiki/2024_Mozambican_general_election"
+   },
+   "next": {
+    "date": "2029-10",
+    "what": "General election (presidential and legislative), due by October 2029",
+    "source": "https://en.wikipedia.org/wiki/Next_Mozambican_general_election"
+   }
+  },
+  "notes": "Official sources read: presidencia.gov.mz (President Daniel Francisco Chapo), portaldogoverno.gov.mz (Prime Minister Maria Benvinda Levi; ministries list at /ministerios/ and /ministerios/page/2/, entries dated Oct 2025, all seven posts there). parlamento.mz loads but the seat composition was not read there, so the chamber is the script/Wikipedia figure (sourceType wikipedia). Official URLs tried: portaldogoverno.gov.mz, presidencia.gov.mz, parlamento.mz (loaded); gov.mz and cne.org.mz (no connection). Wikipedia Politics of Mozambique calls the system semi-presidential; the President is also named head of government there, while the official portal has a Prime Minister. Labour, Health and Finance follow the official ministries list. The Assembly is unicameral (250 seats). Next general election: no date set; the constitutional five-year term puts it by October 2029.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Politics_of_Mozambique",
+   "https://en.wikipedia.org/wiki/Government_of_Mozambique",
+   "https://en.wikipedia.org/wiki/2024_Mozambican_general_election",
+   "https://en.wikipedia.org/wiki/Next_Mozambican_general_election",
+   "https://presidencia.gov.mz",
+   "https://portaldogoverno.gov.mz/",
+   "https://portaldogoverno.gov.mz/ministerios/",
+   "https://portaldogoverno.gov.mz/ministerios/page/2/",
+   "https://www.parlamento.mz"
+  ]
+ }
+]

@@ -1,0 +1,469 @@
+{
+ "job": "P001",
+ "countries": [
+  {
+   "country": "Brazil",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Brazil&oldid=1392069305",
+    "chambers": [
+     {
+      "name": "Federal Senate",
+      "article": "Federal Senate (Brazil)",
+      "type": "upper",
+      "total": 81,
+      "source": "https://en.wikipedia.org/w/index.php?title=Federal_Senate_%28Brazil%29&oldid=1389214986",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Social Democratic Party",
+        "short": "PSD",
+        "seats": 14,
+        "article": "Social Democratic Party (Brazil, 2011)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (40)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Social_Democratic_Party_%28Brazil%2C_2011%29&oldid=1389991573"
+       },
+       {
+        "name": "Workers' Party",
+        "short": "PT",
+        "seats": 9,
+        "article": "Workers' Party (Brazil)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (40)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Workers%27_Party_%28Brazil%29&oldid=1392529266"
+       },
+       {
+        "name": "Brazilian Democratic Movement",
+        "short": "MDB",
+        "seats": 9,
+        "article": "Brazilian Democratic Movement",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (40)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Brazilian_Democratic_Movement&oldid=1389911666"
+       },
+       {
+        "name": "Brazilian Socialist Party",
+        "short": "PSB",
+        "seats": 7,
+        "article": "Brazilian Socialist Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (40)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Brazilian_Socialist_Party&oldid=1389911732"
+       },
+       {
+        "name": "Democratic Labour Party",
+        "short": "PDT",
+        "seats": 1,
+        "article": "Democratic Labour Party (Brazil)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (40)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Labour_Party_%28Brazil%29&oldid=1392570337"
+       },
+       {
+        "name": "Liberal Party",
+        "short": "PL",
+        "seats": 15,
+        "article": "Liberal Party (Brazil, 2006)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (23)",
+        "position": "far-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Liberal_Party_%28Brazil%29&oldid=1392560874"
+       },
+       {
+        "name": "Brazilian Social Democracy Party",
+        "short": "PSDB",
+        "seats": 4,
+        "article": "Brazilian Social Democracy Party",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (23)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Brazilian_Social_Democracy_Party&oldid=1392580357"
+       },
+       {
+        "name": "Podemos",
+        "short": "Podemos",
+        "seats": 3,
+        "article": "Podemos (Brazil)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (23)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Podemos_%28Brazil%29&oldid=1392538521"
+       },
+       {
+        "name": "Avante",
+        "short": "Avante",
+        "seats": 1,
+        "article": "Avante (political party)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (23)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Avante_%28political_party%29&oldid=1390312639"
+       },
+       {
+        "name": "Progressistas",
+        "short": "PP",
+        "seats": 8,
+        "article": "Progressistas",
+        "wikiBloc": "none",
+        "wikiHeading": "Independent (17)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Progressistas&oldid=1392536666"
+       },
+       {
+        "name": "Republicans",
+        "short": "Republicans",
+        "seats": 6,
+        "article": "Republicans (Brazil)",
+        "wikiBloc": "none",
+        "wikiHeading": "Independent (17)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Republicans_%28Brazil%29&oldid=1392541735"
+       },
+       {
+        "name": "Brazil Union",
+        "short": "UNIÃO",
+        "seats": 3,
+        "article": "Brazil Union",
+        "wikiBloc": "none",
+        "wikiHeading": "Independent (17)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Brazil_Union&oldid=1392540820"
+       }
+      ],
+      "flags": [
+       "groups add to 80, infobox seats 81"
+      ]
+     },
+     {
+      "name": "Chamber of Deputies",
+      "article": "Chamber of Deputies (Brazil)",
+      "type": "lower",
+      "total": 513,
+      "source": "https://en.wikipedia.org/w/index.php?title=Chamber_of_Deputies_%28Brazil%29&oldid=1392663156",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Brazil of Hope",
+        "short": "Brazil of Hope",
+        "seats": 81,
+        "article": "Brazil of Hope",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (205)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Brazil_of_Hope&oldid=1389033515"
+       },
+       {
+        "name": "Social Democratic Party",
+        "short": "PSD",
+        "seats": 48,
+        "article": "Social Democratic Party (Brazil, 2011)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (205)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Social_Democratic_Party_%28Brazil%2C_2011%29&oldid=1389991573"
+       },
+       {
+        "name": "Brazilian Democratic Movement",
+        "short": "MDB",
+        "seats": 38,
+        "article": "Brazilian Democratic Movement",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (205)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Brazilian_Democratic_Movement&oldid=1389911666"
+       },
+       {
+        "name": "Brazilian Socialist Party",
+        "short": "PSB",
+        "seats": 17,
+        "article": "Brazilian Socialist Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (205)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Brazilian_Socialist_Party&oldid=1389911732"
+       },
+       {
+        "name": "PSOL REDE Federation",
+        "short": "PSOL-REDE",
+        "seats": 16,
+        "article": "PSOL REDE Federation",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (205)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=PSOL_REDE_Federation&oldid=1389033930"
+       },
+       {
+        "name": "Avante",
+        "short": "Avante",
+        "seats": 5,
+        "article": "Avante (political party)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (205)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Avante_%28political_party%29&oldid=1390312639"
+       },
+       {
+        "name": "Progressive Union",
+        "short": "UPB",
+        "seats": 98,
+        "article": "Progressive Union (Brazil)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (256)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Progressive_Union_%28Brazil%29&oldid=1389039403"
+       },
+       {
+        "name": "Liberal Party",
+        "short": "PL",
+        "seats": 98,
+        "article": "Liberal Party (Brazil)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (256)",
+        "position": "far-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Liberal_Party_%28Brazil%29&oldid=1392560874"
+       },
+       {
+        "name": "Podemos",
+        "short": "PODE",
+        "seats": 27,
+        "article": "Podemos (Brazil)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (256)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Podemos_%28Brazil%29&oldid=1392538521"
+       },
+       {
+        "name": "Always Forward",
+        "short": "PSDB-Cidadania",
+        "seats": 20,
+        "article": "Always Forward (Brazil)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (256)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=PSDB_Cidadania_Federation&oldid=1392522598"
+       },
+       {
+        "name": "Solidary Renewal Federation",
+        "short": "Solidary Renewal",
+        "seats": 7,
+        "article": "Solidary Renewal Federation",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (256)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Solidary_Renewal_Federation&oldid=1390312326"
+       },
+       {
+        "name": "New Party",
+        "short": "NOVO",
+        "seats": 5,
+        "article": "New Party (Brazil)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (256)",
+        "position": "far-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=New_Party_%28Brazil%29&oldid=1389911567"
+       },
+       {
+        "name": "Mission Party",
+        "short": "MISSÃO",
+        "seats": 1,
+        "article": "Mission Party (Brazil)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (256)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Mission_Party_%28Brazil%29&oldid=1389994063"
+       },
+       {
+        "name": "Republicans",
+        "short": "Republicanos",
+        "seats": 42,
+        "article": "Republicans (Brazil)",
+        "wikiBloc": "none",
+        "wikiHeading": "Independent (52)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Republicans_%28Brazil%29&oldid=1392541735"
+       },
+       {
+        "name": "Democratic Labour Party",
+        "short": "PDT",
+        "seats": 10,
+        "article": "Democratic Labour Party (Brazil)",
+        "wikiBloc": "none",
+        "wikiHeading": "Independent (52)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Labour_Party_%28Brazil%29&oldid=1392570337"
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  },
+  {
+   "country": "Nepal",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Nepal&oldid=1392585010",
+    "chambers": [
+     {
+      "name": "National Assembly",
+      "article": "National Assembly (Nepal)",
+      "type": "upper",
+      "total": 59,
+      "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Nepal%29&oldid=1388745829",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Nepali Congress",
+        "short": "Nepali Congress",
+        "seats": 24,
+        "article": "Nepali Congress",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (57)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Nepali_Congress&oldid=1389751032"
+       },
+       {
+        "name": "Nepali Communist Party",
+        "short": "NCP",
+        "seats": 18,
+        "article": "Nepali Communist Party",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (57)",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Nepali_Communist_Party&oldid=1391913925"
+       },
+       {
+        "name": "Communist Party of Nepal",
+        "short": "CPN (UML)",
+        "seats": 11,
+        "article": "Communist Party of Nepal (Unified Marxist–Leninist)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (57)",
+        "position": "far-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Communist_Party_of_Nepal_%28Unified_Marxist%E2%80%93Leninist%29&oldid=1391484883"
+       },
+       {
+        "name": "People's Socialist Party, Nepal",
+        "short": "PSP-N",
+        "seats": 3,
+        "article": "People's Socialist Party, Nepal (2020)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (57)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_Socialist_Party%2C_Nepal_%282020%29&oldid=1392189682"
+       },
+       {
+        "name": "Rastriya Janamorcha",
+        "short": "Janamorcha",
+        "seats": 1,
+        "article": "Rastriya Janamorcha",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (57)",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Rastriya_Janamorcha&oldid=1391520252"
+       },
+       {
+        "name": "Vacant",
+        "short": "Vacant",
+        "seats": 2,
+        "article": null,
+        "wikiBloc": "none",
+        "wikiHeading": "Vacant (2)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     },
+     {
+      "name": "House of Representatives",
+      "article": "House of Representatives (Nepal)",
+      "type": "lower",
+      "total": 275,
+      "source": "https://en.wikipedia.org/w/index.php?title=House_of_Representatives_%28Nepal%29&oldid=1389209079",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Rastriya Swatantra Party",
+        "short": "RSP",
+        "seats": 182,
+        "article": "Rastriya Swatantra Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (183)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Rastriya_Swatantra_Party&oldid=1390713793"
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 1,
+        "article": "Independent politician",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (183)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Nepali Congress",
+        "short": "Congress",
+        "seats": 38,
+        "article": "Nepali Congress",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (92)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Nepali_Congress&oldid=1389751032"
+       },
+       {
+        "name": "Communist Party of Nepal",
+        "short": "CPN (UML)",
+        "seats": 25,
+        "article": "Communist Party of Nepal (Unified Marxist–Leninist)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (92)",
+        "position": "far-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Communist_Party_of_Nepal_%28Unified_Marxist%E2%80%93Leninist%29&oldid=1391484883"
+       },
+       {
+        "name": "Nepali Communist Party",
+        "short": "NCP",
+        "seats": 17,
+        "article": "Nepali Communist Party",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (92)",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Nepali_Communist_Party&oldid=1391913925"
+       },
+       {
+        "name": "Shram Sanskriti Party",
+        "short": "SSP",
+        "seats": 7,
+        "article": "Shram Sanskriti Party",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (92)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Rastriya Prajatantra Party",
+        "short": "RPP",
+        "seats": 5,
+        "article": "Rastriya Prajatantra Party",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (92)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Rastriya_Prajatantra_Party&oldid=1388976466"
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,136 @@
+{
+ "job": "P026",
+ "countries": [
+  {
+   "country": "Benin",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Benin&oldid=1391165011",
+    "chambers": [
+     {
+      "name": "Senate",
+      "article": "Senate (Benin)",
+      "type": "upper",
+      "total": 25,
+      "source": "https://en.wikipedia.org/w/index.php?title=Senate_%28Benin%29&oldid=1388778434",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Appointed members",
+        "short": "Appointed members",
+        "seats": 14,
+        "article": null,
+        "wikiBloc": "none",
+        "wikiHeading": "Senate (25)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Statutory members",
+        "short": "Statutory members",
+        "seats": 11,
+        "article": null,
+        "wikiBloc": "none",
+        "wikiHeading": "Senate (25)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     },
+     {
+      "name": "National Assembly",
+      "article": "National Assembly (Benin)",
+      "type": "lower",
+      "total": 109,
+      "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Benin%29&oldid=1392514232",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Progressive Union Renewal",
+        "short": "Progressive Union Renewal",
+        "seats": 60,
+        "article": "Progressive Union Renewal",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (109)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Progressive_Union_Renewal&oldid=1389031456"
+       },
+       {
+        "name": "Republican Bloc",
+        "short": "Republican Bloc",
+        "seats": 49,
+        "article": "Republican Bloc",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (109)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Republican_Bloc&oldid=1389029293"
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  },
+  {
+   "country": "Mozambique",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Mozambique&oldid=1391173392",
+    "chambers": [
+     {
+      "name": "Assembly of the Republic",
+      "article": "Assembly of the Republic (Mozambique)",
+      "type": "unicameral",
+      "total": 250,
+      "source": "https://en.wikipedia.org/w/index.php?title=Assembly_of_the_Republic_%28Mozambique%29&oldid=1391282875",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "FRELIMO",
+        "short": "FRELIMO",
+        "seats": 171,
+        "article": "FRELIMO",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (171)",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=FRELIMO&oldid=1388969332"
+       },
+       {
+        "name": "Optimist Party for the Development of Mozambique",
+        "short": "PODEMOS",
+        "seats": 43,
+        "article": "Optimist Party for the Development of Mozambique",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (79)",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Optimist_Party_for_the_Development_of_Mozambique&oldid=1389038588"
+       },
+       {
+        "name": "RENAMO",
+        "short": "RENAMO",
+        "seats": 28,
+        "article": "RENAMO",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (79)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=RENAMO&oldid=1392658093"
+       },
+       {
+        "name": "Democratic Movement of Mozambique",
+        "short": "MDM",
+        "seats": 8,
+        "article": "Democratic Movement of Mozambique",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (79)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Movement_of_Mozambique&oldid=1389006301"
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  }
+ ]
+}

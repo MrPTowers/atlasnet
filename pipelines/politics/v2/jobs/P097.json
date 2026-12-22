@@ -1,0 +1,331 @@
+{
+ "job": "P097",
+ "countries": [
+  {
+   "country": "Ireland",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Republic_of_Ireland&oldid=1390206491",
+    "chambers": [
+     {
+      "name": "Seanad Éireann",
+      "article": "Seanad Éireann",
+      "type": "upper",
+      "total": 60,
+      "source": "https://en.wikipedia.org/w/index.php?title=Seanad_%C3%89ireann&oldid=1392259832",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Fianna Fáil",
+        "short": "Fianna Fáil",
+        "seats": 19,
+        "article": "Fianna Fáil",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (36)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Fianna_F%C3%A1il&oldid=1391708607"
+       },
+       {
+        "name": "Fine Gael",
+        "short": "Fine Gael",
+        "seats": 17,
+        "article": "Fine Gael",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (36)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Fine_Gael&oldid=1388965367"
+       },
+       {
+        "name": "Sinn Féin",
+        "short": "Sinn Féin",
+        "seats": 6,
+        "article": "Sinn Féin",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (24)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Sinn_F%C3%A9in&oldid=1392165783"
+       },
+       {
+        "name": "Independent Group",
+        "short": "Independent Group",
+        "seats": 8,
+        "article": null,
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (24)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 8,
+        "article": "Independent politician (Ireland)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (24)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Civil Engagement group",
+        "short": "Civil Engagement",
+        "seats": 4,
+        "article": "Civil Engagement group",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (24)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 4,
+        "article": "Independent politician (Ireland)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (24)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Cross-Party Group",
+        "short": "Cross-Party Group",
+        "seats": 4,
+        "article": null,
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (24)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Labour Party",
+        "short": "Labour",
+        "seats": 2,
+        "article": "Labour Party (Ireland)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (24)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Labour_Party_%28Ireland%29&oldid=1392563738"
+       },
+       {
+        "name": "Green Party",
+        "short": "Green",
+        "seats": 1,
+        "article": "Green Party (Ireland)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (24)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Green_Party_%28Ireland%29&oldid=1390529468"
+       },
+       {
+        "name": "Social Democrats",
+        "short": "Social Democrats",
+        "seats": 1,
+        "article": "Social Democrats (Ireland)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (24)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Social_Democrats_%28Ireland%29&oldid=1389020931"
+       },
+       {
+        "name": "Aontú",
+        "short": "Aontú",
+        "seats": 1,
+        "article": "Aontú",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (24)",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Aont%C3%BA&oldid=1390339402"
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 1,
+        "article": "Independent politician (Ireland)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (24)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": [
+       "groups add to 76, infobox seats 60"
+      ]
+     },
+     {
+      "name": "Dáil Éireann",
+      "article": "Dáil Éireann",
+      "type": "lower",
+      "total": 174,
+      "source": "https://en.wikipedia.org/w/index.php?title=D%C3%A1il_%C3%89ireann&oldid=1391347204",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Fianna Fáil",
+        "short": "Fianna Fáil",
+        "seats": 48,
+        "article": "Fianna Fáil",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (90)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Fianna_F%C3%A1il&oldid=1391708607"
+       },
+       {
+        "name": "Fine Gael",
+        "short": "Fine Gael",
+        "seats": 38,
+        "article": "Fine Gael",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (90)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Fine_Gael&oldid=1388965367"
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 4,
+        "article": "Independent politician (Ireland)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (90)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 3,
+        "article": "Independent politician (Ireland)",
+        "wikiBloc": "support",
+        "wikiHeading": "Supported by (3)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Sinn Féin",
+        "short": "Sinn Féin",
+        "seats": 39,
+        "article": "Sinn Féin",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (80)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Sinn_F%C3%A9in&oldid=1392165783"
+       },
+       {
+        "name": "Social Democrats",
+        "short": "Social Democrats",
+        "seats": 12,
+        "article": "Social Democrats (Ireland)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (80)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Social_Democrats_%28Ireland%29&oldid=1389020931"
+       },
+       {
+        "name": "Labour Party",
+        "short": "Labour",
+        "seats": 11,
+        "article": "Labour Party (Ireland)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (80)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Labour_Party_%28Ireland%29&oldid=1392563738"
+       },
+       {
+        "name": "Independent Group",
+        "short": "Independent Group",
+        "seats": 7,
+        "article": "34th Dáil#Independent Group",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (80)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "34th Dáil#Independents and Smaller Parties Group",
+        "short": "Inds. and Smaller Parties Group",
+        "seats": 7,
+        "article": "34th Dáil#Independents and Smaller Parties Group",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (80)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Ceann Comhairle",
+        "short": "Ceann Comhairle",
+        "seats": 1,
+        "article": "Ceann Comhairle",
+        "wikiBloc": "none",
+        "wikiHeading": "Ceann Comhairle",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": [
+       "groups add to 170, infobox seats 174"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "country": "Turks and Caicos Islands",
+   "territory": true,
+   "sovereign": "United Kingdom",
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Turks_and_Caicos_Islands&oldid=1391060674",
+    "chambers": [
+     {
+      "name": "Parliament of the Turks and Caicos Islands",
+      "article": "Parliament of the Turks and Caicos Islands",
+      "type": "unicameral",
+      "total": 21,
+      "source": "https://en.wikipedia.org/w/index.php?title=Parliament_of_the_Turks_and_Caicos_Islands&oldid=1388747658",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Progressive National Party",
+        "short": "PNP",
+        "seats": 16,
+        "article": "Progressive National Party (Turks and Caicos Islands)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (16)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Progressive_National_Party_%28Turks_and_Caicos_Islands%29&oldid=1389565754"
+       },
+       {
+        "name": "People's Democratic Movement",
+        "short": "PDM",
+        "seats": 2,
+        "article": "People's Democratic Movement (Turks and Caicos Islands)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (3)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_Democratic_Movement_%28Turks_and_Caicos_Islands%29&oldid=1389005611"
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 1,
+        "article": null,
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (3)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Ex officio member",
+        "short": "Ex officio",
+        "seats": 2,
+        "article": "Ex officio member",
+        "wikiBloc": "none",
+        "wikiHeading": "Others (2)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  }
+ ]
+}

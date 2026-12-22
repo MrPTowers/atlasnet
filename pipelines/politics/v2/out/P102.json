@@ -1,0 +1,290 @@
+[
+ {
+  "country": "Jersey",
+  "system": {
+   "value": "Parliamentary constitutional monarchy",
+   "source": "https://en.wikipedia.org/wiki/Jersey"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "Sovereign",
+    "name": "Charles III",
+    "source": "https://en.wikipedia.org/wiki/Jersey"
+   },
+   "headOfGovernment": {
+    "title": "Chief Minister",
+    "name": "Lyndon Farnham",
+    "source": "https://en.wikipedia.org/wiki/Lyndon_Farnham"
+   }
+  },
+  "ruling": {
+   "value": null,
+   "source": null
+  },
+  "chambers": [
+   {
+    "name": "States Assembly",
+    "type": "unicameral",
+    "total": 54,
+    "source": "https://en.wikipedia.org/wiki/States_Assembly",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Independents",
+      "short": "Independents",
+      "seats": 42,
+      "position": null,
+      "positionSource": null,
+      "side": null,
+      "sideSource": null
+     },
+     {
+      "name": "Reform Jersey",
+      "short": "Reform Jersey",
+      "seats": 7,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Reform_Jersey&oldid=1389018731",
+      "side": null,
+      "sideSource": null
+     },
+     {
+      "name": "Bailiff",
+      "short": "Bailiff",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/States_Assembly"
+     },
+     {
+      "name": "Lieutenant Governor of Jersey",
+      "short": "Lieutenant-Governor",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/States_Assembly"
+     },
+     {
+      "name": "Dean of Jersey",
+      "short": "Dean",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/States_Assembly"
+     },
+     {
+      "name": "Attorney General",
+      "short": "Attorney General",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/States_Assembly"
+     },
+     {
+      "name": "Solicitor General",
+      "short": "Solicitor General",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/States_Assembly"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Ian Gorst",
+    "source": "https://www.gov.je/News/2026/Pages/CouncilofMinistersnominations2026.aspx",
+    "note": "Minister for External Relations"
+   },
+   {
+    "role": "Defence",
+    "name": null,
+    "source": null,
+    "note": "Defence is a UK responsibility; no Jersey post"
+   },
+   {
+    "role": "Finance",
+    "name": "Alan Maclean",
+    "source": "https://www.gov.je/News/2026/Pages/CouncilofMinistersnominations2026.aspx",
+    "note": "Minister for Treasury and Resources"
+   },
+   {
+    "role": "Interior",
+    "name": "Helen Miles",
+    "source": "https://www.gov.je/News/2026/Pages/CouncilofMinistersnominations2026.aspx",
+    "note": "Minister for Justice and Home Affairs"
+   },
+   {
+    "role": "Labour",
+    "name": null,
+    "source": null,
+    "note": "No labour post in the Council of Ministers list (Social Security is not labour)"
+   },
+   {
+    "role": "Health",
+    "name": "Tom Binet",
+    "source": "https://www.gov.je/News/2026/Pages/CouncilofMinistersnominations2026.aspx",
+    "note": "Minister for Health and Social Services and Deputy Chief Minister"
+   },
+   {
+    "role": "Environment",
+    "name": "Mary Le Hegarat",
+    "source": "https://www.gov.je/News/2026/Pages/CouncilofMinistersnominations2026.aspx",
+    "note": "Minister for the Environment"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2026-06-07",
+    "what": "General election (States Assembly)",
+    "source": "https://en.wikipedia.org/wiki/2026_Jersey_general_election"
+   },
+   "next": {
+    "date": "2030",
+    "what": "General election (States Assembly)",
+    "source": "https://en.wikipedia.org/wiki/2026_Jersey_general_election"
+   }
+  },
+  "notes": "Official pages tried: www.gov.je (curl blocked by a firewall page; WebFetch not run for this page). Everything above is Wikipedia-sourced (English article raw wikitext). Cabinet from Council of Ministers (Jersey) article, which cites gov.je nominations 26 June 2026 (not read). Chamber composition (Independents 42, Reform Jersey 7, plus 5 non-voting officers) follows the 2026 election in the 2026 Jersey general election article; kept the script's figures. Sides: no source says whether Independents or Reform Jersey are gov or opp (Jersey has no party government); left null. Ruling party: null (no party-based government stated). Non-voting officers set to none (appointed, no party). Election 'next' is the 2030 year from the infobox; no exact date set. Lieutenant Governor per the article is Jerry Kyd, not used as a leader here. Check tool flags explained: sides null. Checker flags left: ruling null and Independents/Reform Jersey side null (no source states their government/opposition status; not judged); non-voting officers side none with null position (appointed, no party infobox position). Jersey gov.je nominations page (26 June 2026) read via WebFetch, not curl (curl blocked). Reform Jersey government status after the 2026 election not stated in any source read (Reform article covers only the 2024 Farnham government), so side null.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jersey",
+   "https://en.wikipedia.org/wiki/Lyndon_Farnham",
+   "https://en.wikipedia.org/wiki/Council_of_Ministers_(Jersey)",
+   "https://en.wikipedia.org/wiki/2026_Jersey_general_election",
+   "https://en.wikipedia.org/wiki/States_Assembly"
+  ]
+ },
+ {
+  "country": "United Arab Emirates",
+  "system": {
+   "value": "Federal semi-presidential elective semi-constitutional monarchy",
+   "source": "https://en.wikipedia.org/wiki/United_Arab_Emirates"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Mohamed bin Zayed Al Nahyan",
+    "source": "https://en.wikipedia.org/wiki/United_Arab_Emirates"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Mohammed bin Rashid Al Maktoum",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_the_United_Arab_Emirates"
+   }
+  },
+  "ruling": {
+   "value": null,
+   "source": null
+  },
+  "chambers": [
+   {
+    "name": "Federal Supreme Council",
+    "type": "unicameral",
+    "total": 7,
+    "source": "https://en.wikipedia.org/wiki/Federal_Supreme_Council",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Emirate",
+      "short": "Emirate",
+      "seats": 7,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Federal_Supreme_Council"
+     }
+    ],
+    "asOf": "2026-12-21"
+   },
+   {
+    "name": "Federal National Council",
+    "type": "unicameral",
+    "total": 40,
+    "source": "https://en.wikipedia.org/wiki/Federal_National_Council",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Non-partisan",
+      "short": "Non-partisan",
+      "seats": 40,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Federal_National_Council"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Abdullah bin Zayed Al Nahyan",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_the_United_Arab_Emirates",
+    "note": "Minister of Foreign Affairs (Cabinet of the UAE article table; uaecabinet.ae blocked, 403)"
+   },
+   {
+    "role": "Defence",
+    "name": "Hamdan bin Mohammed Al Maktoum",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_the_United_Arab_Emirates",
+    "note": "Minister of Defence"
+   },
+   {
+    "role": "Finance",
+    "name": "Maktoum bin Mohammed Al Maktoum",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_the_United_Arab_Emirates",
+    "note": "Minister of Finance"
+   },
+   {
+    "role": "Interior",
+    "name": "Saif bin Zayed Al Nahyan",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_the_United_Arab_Emirates",
+    "note": "Minister of Interior"
+   },
+   {
+    "role": "Labour",
+    "name": "Abdulrahman Al Awar",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_the_United_Arab_Emirates",
+    "note": "Minister of Human Resources and Emiratisation (Cabinet of the UAE article table; mohre.gov.ae returned unrelated content; wiki fallback)"
+   },
+   {
+    "role": "Health",
+    "name": "Ahmed bin Ali Al Sayegh",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_the_United_Arab_Emirates",
+    "note": "Minister of Health and Prevention (Cabinet of the UAE article table; mohap.gov.ae did not load; wiki fallback)"
+   },
+   {
+    "role": "Environment",
+    "name": "Amna Al Dahak Al Shamsi",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_the_United_Arab_Emirates",
+    "note": "Minister of Climate Change and Environment (Cabinet of the UAE article table; moccae.gov.ae rejected; wiki fallback). Mariam Almheiri's article infobox lists her as Climate minister but says she now heads the Presidential Court office, so not used"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2023-10-07",
+    "what": "Federal National Council election",
+    "source": "https://en.wikipedia.org/wiki/Federal_National_Council"
+   },
+   "next": {
+    "date": "2027-10-07",
+    "what": "Federal National Council election",
+    "source": "https://en.wikipedia.org/wiki/Federal_National_Council"
+   }
+  },
+  "notes": "Official pages tried: uaecabinet.ae (Cloudflare block with plain curl; not read). Ministry sites not read. Wikipedia-sourced throughout (raw wikitext). Chambers: the script's Federal Supreme Council kept (7 emirate seats; its Wikipedia infobox lists 'Emirate (7)'); Federal National Council added (40 seats, non-partisan, 2023 election; 20 elected, 20 appointed per the article). Ruling: no party system; left null. Sides: no parties, 'none' with the article as source. Health and Labour/Environment cabinet posts incomplete; see notes per post. Foreign affairs name taken from a truncated wikitext line, verify before use. Checker flags left: ruling null (no party system; no sourced ruling statement read); Emirate side none (rulers' council, no parties) with null position; Labour, Health and Environment cabinet posts still empty: the ministry sites were not read in this run, so these need a second pass. Follow-up round: WebFetch on uaecabinet.ae returned 403; moccae.gov.ae rejected; mohap.gov.ae timed out with curl; u.ae is a generic portal shell. Cabinet posts filled from the Cabinet of the UAE Wikipedia table (wiki fallback). Climate post remains a wiki fallback because the minister infobox disagrees.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/United_Arab_Emirates",
+   "https://en.wikipedia.org/wiki/Cabinet_of_the_United_Arab_Emirates",
+   "https://en.wikipedia.org/wiki/Federal_Supreme_Council",
+   "https://en.wikipedia.org/wiki/Federal_National_Council"
+  ]
+ }
+]

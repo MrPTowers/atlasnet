@@ -1,0 +1,346 @@
+[
+ {
+  "country": "Jamaica",
+  "system": {
+   "value": "Unitary parliamentary constitutional monarchy",
+   "source": "https://en.wikipedia.org/wiki/Jamaica"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "Governor-General (represents the King, Charles III)",
+    "name": "Sir Patrick Allen",
+    "source": "https://jis.gov.jm/government/prime-minister/"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Andrew Holness",
+    "source": "https://opm.gov.jm/prime-minister/"
+   }
+  },
+  "ruling": {
+   "value": "Jamaica Labour Party (single-party government)",
+   "source": "https://en.wikipedia.org/wiki/2025_Jamaican_general_election"
+  },
+  "chambers": [
+   {
+    "name": "Senate",
+    "type": "upper",
+    "total": 21,
+    "source": "https://jis.gov.jm/21-senators-sworn-in/",
+    "sourceType": "official",
+    "asOf": "2025-09-18",
+    "parties": [
+     {
+      "name": "Jamaica Labour Party",
+      "short": "JLP",
+      "seats": 13,
+      "side": "gov",
+      "sideSource": "https://jis.gov.jm/21-senators-sworn-in/",
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Jamaica_Labour_Party&oldid=1388969196"
+     },
+     {
+      "name": "People's National Party",
+      "short": "PNP",
+      "seats": 8,
+      "side": "opp",
+      "sideSource": "https://jis.gov.jm/21-senators-sworn-in/",
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_National_Party&oldid=1388966559"
+     }
+    ]
+   },
+   {
+    "name": "House of Representatives",
+    "type": "lower",
+    "total": 63,
+    "source": "https://en.wikipedia.org/wiki/Parliament_of_Jamaica",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Jamaica Labour Party",
+      "short": "JLP",
+      "seats": 35,
+      "side": "gov",
+      "sideSource": "https://opm.gov.jm/ministers/",
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Jamaica_Labour_Party&oldid=1388969196"
+     },
+     {
+      "name": "People's National Party",
+      "short": "PNP",
+      "seats": 28,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/2025_Jamaican_general_election",
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_National_Party&oldid=1388966559"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Kamina Johnson Smith",
+    "source": "https://mfaft.gov.jm/",
+    "note": "Minister of Foreign Affairs and Foreign Trade (also Leader of Government Business in the Senate, per JIS)"
+   },
+   {
+    "role": "Defence",
+    "name": "Horace Chang",
+    "source": "https://www.mns.gov.jm/",
+    "note": "Deputy Prime Minister and Minister of National Security and Peace; Jamaica has no separate defence ministry, so this post is mapped to National Security and Peace"
+   },
+   {
+    "role": "Finance",
+    "name": "Fayval Williams",
+    "source": "https://www.mof.gov.jm/",
+    "note": "Minister of Finance and the Public Service"
+   },
+   {
+    "role": "Interior",
+    "name": null,
+    "source": null,
+    "note": "No interior ministry found on official sites; National Security and Peace is listed under Defence"
+   },
+   {
+    "role": "Labour",
+    "name": "Pearnel Charles Jr",
+    "source": "https://mlss.gov.jm/",
+    "note": "Minister of Labour and Social Security (site listing read with WebFetch; footer dated 2018, latest news 13 Dec 2026)"
+   },
+   {
+    "role": "Health",
+    "name": null,
+    "source": null,
+    "note": "moh.gov.jm returns 403 to curl and WebFetch"
+   },
+   {
+    "role": "Environment",
+    "name": null,
+    "source": null,
+    "note": "No current minister found on an official site read; Wikipedia Cabinet of Jamaica article is stale (2016-2020 names)"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-09-03",
+    "what": "Legislative election",
+    "source": "https://en.wikipedia.org/wiki/2025_Jamaican_general_election"
+   },
+   "next": {
+    "date": "2030-09-03",
+    "what": "Legislative election (date in Wikipedia infobox; five-year term)",
+    "source": "https://en.wikipedia.org/wiki/Parliament_of_Jamaica"
+   }
+  },
+  "notes": "Script chamber 'Parliament of Jamaica' (unicameral, 84) merged both houses; replaced by Senate (21: JLP 13, PNP 8) and House of Representatives (63: JLP 35, PNP 28). Senate source is JIS official page (sworn in 18 Sept 2025). House seats from Wikipedia (Parliament of Jamaica; 2025 election), japarliament.gov.jm home read but members list not shown; eoj.gov.jm and ecj.gov.jm unreachable (000). opm.gov.jm and jis.gov.jm read with curl; opm ministers names not in text. Head of government and head of state from opm/JIS 2026 pages. Cabinet: Interior null (no ministry); Labour from mlss.gov.jm; Health null (403); Environment null (Wikipedia cabinet article is out of date). Checker flags on Labour/Health/Environment/Interior remain.",
+  "sources": [
+   "https://opm.gov.jm/prime-minister/",
+   "https://opm.gov.jm/ministers/",
+   "https://jis.gov.jm/government/prime-minister/",
+   "https://jis.gov.jm/21-senators-sworn-in/",
+   "https://mfaft.gov.jm/",
+   "https://www.mns.gov.jm/",
+   "https://www.mof.gov.jm/",
+   "https://mlss.gov.jm/",
+   "https://en.wikipedia.org/wiki/Jamaica",
+   "https://en.wikipedia.org/wiki/Parliament_of_Jamaica",
+   "https://en.wikipedia.org/wiki/2025_Jamaican_general_election",
+   "https://japarliament.gov.jm/"
+  ]
+ },
+ {
+  "country": "Ukraine",
+  "system": {
+   "value": "Unitary semi-presidential republic",
+   "source": "https://en.wikipedia.org/wiki/Ukraine"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Volodymyr Zelenskyy",
+    "source": "https://en.wikipedia.org/wiki/Ukraine"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Serhii Koretskyi",
+    "source": "https://www.kmu.gov.ua/en"
+   }
+  },
+  "ruling": {
+   "value": "Servant of the People-led Koretskyi Government (formed 16 July 2026)",
+   "source": "https://en.wikipedia.org/wiki/Koretskyi_Government"
+  },
+  "chambers": [
+   {
+    "name": "Verkhovna Rada",
+    "type": "unicameral",
+    "total": 450,
+    "source": "https://en.wikipedia.org/wiki/Verkhovna_Rada",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Servant of the People",
+      "short": "Servant of the People",
+      "seats": 229,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Koretskyi_Government",
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Servant_of_the_People&oldid=1391787195"
+     },
+     {
+      "name": "Platform for Life and Peace",
+      "short": "Platform for Life and Peace",
+      "seats": 21,
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/Verkhovna_Rada",
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Platform_for_Life_and_Peace&oldid=1392592111"
+     },
+     {
+      "name": "Dovira",
+      "short": "Dovira",
+      "seats": 19,
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/Verkhovna_Rada",
+      "position": "big-tent",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Dovira&oldid=1389030691"
+     },
+     {
+      "name": "Restoration of Ukraine",
+      "short": "Restoration of Ukraine",
+      "seats": 17,
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/Verkhovna_Rada",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "For the Future",
+      "short": "For the Future",
+      "seats": 18,
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/Verkhovna_Rada",
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=For_the_Future_%28political_party%29&oldid=1389014182"
+     },
+     {
+      "name": "European Solidarity",
+      "short": "European Solidarity",
+      "seats": 26,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Verkhovna_Rada",
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=European_Solidarity&oldid=1388981247"
+     },
+     {
+      "name": "Batkivshchyna",
+      "short": "Batkivshchyna",
+      "seats": 24,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Verkhovna_Rada",
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Batkivshchyna&oldid=1392573341"
+     },
+     {
+      "name": "Holos",
+      "short": "Holos",
+      "seats": 20,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Verkhovna_Rada",
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Holos_%28Ukraine%29&oldid=1389028331"
+     },
+     {
+      "name": "Independents",
+      "short": "Independents",
+      "seats": 19,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Verkhovna_Rada",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Vacant",
+      "short": "Vacant",
+      "seats": 60,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Verkhovna_Rada",
+      "position": null,
+      "positionSource": null
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Andrii Sybiha",
+    "source": "https://en.wikipedia.org/wiki/Koretskyi_Government",
+    "note": "Minister of Foreign Affairs; mfa.gov.ua returns 403"
+   },
+   {
+    "role": "Defence",
+    "name": "Yevhenii Khmara",
+    "source": "https://en.wikipedia.org/wiki/Koretskyi_Government",
+    "note": "Minister of Defense; Wikipedia footnote says acting 20 Jul-19 Aug 2026; mod.gov.ua read, no names in text"
+   },
+   {
+    "role": "Finance",
+    "name": "Serhiy Marchenko",
+    "source": "https://en.wikipedia.org/wiki/Koretskyi_Government",
+    "note": "Minister of Finance; mof.gov.ua returns 403"
+   },
+   {
+    "role": "Interior",
+    "name": "Ivan Vyhivskyi",
+    "source": "https://mvs.gov.ua/",
+    "note": "Minister of Internal Affairs (official page names him in Ukrainian; spelling per Wikipedia)"
+   },
+   {
+    "role": "Labour",
+    "name": null,
+    "source": null,
+    "note": "No labour ministry in Wikipedia list; the Ministry of Social Policy, Family and Unity (Denys Uliutin) is the nearest post and was not matched; msp.gov.ua returns 403"
+   },
+   {
+    "role": "Health",
+    "name": "Viktor Liashko",
+    "source": "https://en.wikipedia.org/wiki/Koretskyi_Government",
+    "note": "Minister of Health; moz.gov.ua read, no names in text"
+   },
+   {
+    "role": "Environment",
+    "name": "Oleksandr Kravchenko",
+    "source": "https://en.wikipedia.org/wiki/Koretskyi_Government",
+    "note": "Minister of Economy and Environmental Protection (combined title per Wikipedia)"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2019-07-21",
+    "what": "Legislative election",
+    "source": "https://en.wikipedia.org/wiki/Verkhovna_Rada"
+   },
+   "next": {
+    "date": null,
+    "what": "Not scheduled (martial law)",
+    "source": "https://en.wikipedia.org/wiki/Verkhovna_Rada"
+   }
+  },
+  "notes": "rada.gov.ua unreachable (curl 000); president.gov.ua 403; kmu.gov.ua/en read (PM Serhii Koretskyi). Composition and cabinet from Wikipedia (Verkhovna Rada, Koretskyi Government, Jul 2026 article): no official list read. The script's 'Opposition (69)' row is a bloc heading and was dropped. Party rows sum to 453, not 450; Wikipedia's own headings sum to 452 (229 + 75 supported + 69 opposition + 19 others + 60 vacant), so seats were kept as given and this is unresolved. Restoration of Ukraine has no position in its Wikipedia infobox (null). Support = Wikipedia 'Supported by (75)' heading (Platform, Dovira, Restoration, For the Future). Labour null (see cabinet note). Next election: none scheduled under martial law, so no date. Last election = the 21 Jul 2019 legislative vote.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Verkhovna_Rada",
+   "https://en.wikipedia.org/wiki/Koretskyi_Government",
+   "https://en.wikipedia.org/wiki/Ukraine",
+   "https://www.kmu.gov.ua/en",
+   "https://mvs.gov.ua/",
+   "https://mod.gov.ua/",
+   "https://moz.gov.ua/",
+   "https://mepr.gov.ua/"
+  ]
+ }
+]

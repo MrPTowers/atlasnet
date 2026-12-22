@@ -1,0 +1,392 @@
+[
+ {
+  "country": "Chad",
+  "system": {
+   "value": "Presidential republic (2023 constitution)",
+   "source": "https://en.wikipedia.org/wiki/Chad"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Mahamat Idriss Déby Itno",
+    "source": "https://presidence.td/"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Allah-Maye Halina",
+    "source": "https://presidence.td/gouvernement-allah-maye-iii-premier-conseil-des-ministres-au-tour-du-chef-de-letat/25255/"
+   }
+  },
+  "ruling": {
+   "value": "Patriotic Salvation Movement (MPS)-led government (Halina III, from 1 Apr 2026)",
+   "source": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III"
+  },
+  "chambers": [
+   {
+    "name": "Senate of Chad",
+    "type": "upper",
+    "total": 69,
+    "source": "https://en.wikipedia.org/w/index.php?title=Senate_of_Chad&oldid=1388775206",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Patriotic Salvation Movement",
+      "short": "MPS",
+      "seats": 63,
+      "position": "big-tent",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Patriotic_Salvation_Movement&oldid=1388968896",
+      "side": "gov",
+      "sideSource": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III"
+     },
+     {
+      "name": "National Rally of Chadian Democrats",
+      "short": "RDNT",
+      "seats": 2,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Rally_of_Chadian_Democrats&oldid=1388986140",
+      "side": "opp",
+      "sideSource": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III"
+     },
+     {
+      "name": "Union for Renewal and Democracy",
+      "short": "URD",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III"
+     },
+     {
+      "name": "Chadian Democratic Union",
+      "short": "UDT",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III"
+     },
+     {
+      "name": "PRET",
+      "short": "PRET",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III"
+     },
+     {
+      "name": "PDI",
+      "short": "PDI",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III"
+     }
+    ],
+    "asOf": "2026-12-21"
+   },
+   {
+    "name": "National Assembly of Chad",
+    "type": "lower",
+    "total": 188,
+    "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_of_Chad&oldid=1388747263",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Patriotic Salvation Movement",
+      "short": "MPS",
+      "seats": 124,
+      "position": "big-tent",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Patriotic_Salvation_Movement&oldid=1388968896",
+      "side": "gov",
+      "sideSource": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III"
+     },
+     {
+      "name": "National Rally of Chadian Democrats",
+      "short": "RDNT",
+      "seats": 11,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Rally_of_Chadian_Democrats&oldid=1388986140",
+      "side": "opp",
+      "sideSource": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III"
+     },
+     {
+      "name": "Rally for Democracy and Progress",
+      "short": "RDP",
+      "seats": 8,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III"
+     },
+     {
+      "name": "National Union for Democracy and Renewal",
+      "short": "UNDR",
+      "seats": 7,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Union_for_Democracy_and_Renewal&oldid=1388977002",
+      "side": "gov",
+      "sideSource": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III"
+     },
+     {
+      "name": "Party for Liberty and Development",
+      "short": "PLD",
+      "seats": 3,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III"
+     },
+     {
+      "name": "Chadian Democratic Union",
+      "short": "UDT",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III"
+     },
+     {
+      "name": "Union for Renewal and Democracy",
+      "short": "URD",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III"
+     },
+     {
+      "name": "National Rally for Development and Progress",
+      "short": "VIVA",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III"
+     },
+     {
+      "name": "National Democratic and Social Convention",
+      "short": "CNDS",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III"
+     },
+     {
+      "name": "Others",
+      "short": "Others",
+      "seats": 30,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": null
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Abdoulaye Sabre Fadoul",
+    "source": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III",
+    "note": "Ministre d'État, Foreign Affairs, African Integration and Chadians Abroad"
+   },
+   {
+    "role": "Defence",
+    "name": "Issakha Malloua Djamous",
+    "source": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III",
+    "note": "Minister of the Armed Forces and Veterans (Armées, Anciens combattants)"
+   },
+   {
+    "role": "Finance",
+    "name": "Tahir Hamid Nguilin",
+    "source": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III",
+    "note": "Ministre d'État, Finance, Budget, Economy, Plan and International Cooperation"
+   },
+   {
+    "role": "Interior",
+    "name": "Ali Ahmat Akhabach",
+    "source": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III",
+    "note": "Minister of Public Security and Immigration"
+   },
+   {
+    "role": "Labour",
+    "name": "Abdoulaye Mbodou Mbami",
+    "source": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III",
+    "note": "Minister of Civil Service and Social Dialogue (Fonction publique et Concertation sociale): closest post to labour; no labour ministry listed"
+   },
+   {
+    "role": "Health",
+    "name": "Abdelmadjid Abderahim",
+    "source": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III",
+    "note": "Minister of Public Health and Prevention"
+   },
+   {
+    "role": "Environment",
+    "name": "Hassan Bakhit Djamous",
+    "source": "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III",
+    "note": "Minister of Environment, Fisheries and Sustainable Development"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2024-12-29",
+    "what": "Legislative election",
+    "source": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_tchadiennes_de_2024"
+   },
+   "next": {
+    "date": "2029",
+    "what": "Legislative election (five-year term; no date set)",
+    "source": "https://en.wikipedia.org/wiki/National_Assembly_of_Chad"
+   }
+  },
+  "notes": "Official URLs tried: presidence.td (homepage, government page, Allah-Maye III article of 9 Apr 2026, 1 Feb 2025 council page) loaded with curl; presidence.td/le-gouvernement/ still lists the May 2024 government, so the cabinet comes from the French Wikipedia article 'Gouvernement Halina III' (citing Alwihda, 1 Apr 2026), marked as Wikipedia. The 1 Apr 2026 decree (presidence.td gallery) loads but its text was not readable. Ministers' own sites not reached. Chambers: Senate and National Assembly seats kept from the script (Wikipedia, asOf today); no official composition read. Sides: MPS gov; UNDR and RDP gov because the Halina III cabinet table lists a UNDR minister and an RDP secretary of state (fr.wikipedia); everyone else opp; Others none. Positions null for URD, UDT, PRET, PDI, RDP, PLD, CNDS, VIVA and Others: the Wikipedia infobox gives no position for these parties, so the script's null is kept (no guess). Next legislative date not set: 2029 from the five-year term in the National Assembly article. Official 2024 legislative date (29 Dec) is from fr.wikipedia; the English infobox shows 4 Feb 2025 as election1 (probably the seating/second stage), not used.",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III",
+   "https://presidence.td/",
+   "https://presidence.td/gouvernement-allah-maye-iii-premier-conseil-des-ministres-au-tour-du-chef-de-letat/25255/",
+   "https://presidence.td/le-gouvernement/",
+   "https://presidence.td/gouvernement-du-6-fevrier-1er-conseil-ordinaire-des-ministres/23705/",
+   "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_tchadiennes_de_2024",
+   "https://en.wikipedia.org/wiki/National_Assembly_of_Chad",
+   "https://en.wikipedia.org/wiki/Chad",
+   "https://en.wikipedia.org/wiki/Allamaye_Halina",
+   "https://en.wikipedia.org/wiki/Senate_of_Chad",
+   "https://en.wikipedia.org/w/index.php?title=Chad&action=raw"
+  ]
+ },
+ {
+  "country": "Oman",
+  "system": {
+   "value": "Absolute monarchy",
+   "source": "https://en.wikipedia.org/wiki/Oman"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "Sultan",
+    "name": "Haitham bin Tariq Al Said",
+    "source": "https://qanoon.om/p/2026/rd2026017/"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister (the Sultan presides over the Council of Ministers)",
+    "name": "Haitham bin Tariq Al Said",
+    "source": "https://qanoon.om/p/2026/rd2026017/"
+   }
+  },
+  "ruling": {
+   "value": "None: no political parties; Sultan-appointed Council of Ministers",
+   "source": "https://en.wikipedia.org/wiki/2023_Omani_general_election"
+  },
+  "chambers": [
+   {
+    "name": "Council of State",
+    "type": "upper",
+    "total": 83,
+    "source": "https://en.wikipedia.org/w/index.php?title=Council_of_State_%28Oman%29&oldid=1388747474",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Non-partisan",
+      "short": "Non-partisan",
+      "seats": 83,
+      "side": "none",
+      "sideSource": null,
+      "position": null,
+      "positionSource": null
+     }
+    ],
+    "asOf": "2026-12-21"
+   },
+   {
+    "name": "Consultative Assembly",
+    "type": "lower",
+    "total": 90,
+    "source": "https://en.wikipedia.org/w/index.php?title=Consultative_Assembly_%28Oman%29&oldid=1392663446",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Non-partisan",
+      "short": "Non-partisan",
+      "seats": 90,
+      "side": "none",
+      "sideSource": null,
+      "position": null,
+      "positionSource": null
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Badr bin Hamad Al Busaidi",
+    "source": "https://qanoon.om/p/2026/rd2026017/",
+    "note": "Minister of Foreign Affairs"
+   },
+   {
+    "role": "Defence",
+    "name": "Shihab bin Tariq",
+    "source": "https://qanoon.om/p/2026/rd2026017/",
+    "note": "Deputy Prime Minister for Defence Affairs (no separate defence minister in the decree)"
+   },
+   {
+    "role": "Finance",
+    "name": "Sultan bin Salem al-Habsi",
+    "source": "https://qanoon.om/p/2026/rd2026017/",
+    "note": "Minister of Finance"
+   },
+   {
+    "role": "Interior",
+    "name": "Hamoud bin Faisal Al Busaidi",
+    "source": "https://qanoon.om/p/2026/rd2026017/",
+    "note": "Minister of Interior"
+   },
+   {
+    "role": "Labour",
+    "name": "Mahad bin Said Baawain",
+    "source": "https://qanoon.om/p/2026/rd2026017/",
+    "note": "Minister of Labour"
+   },
+   {
+    "role": "Health",
+    "name": "Hilal bin Ali Al Sabti",
+    "source": "https://qanoon.om/p/2026/rd2026017/",
+    "note": "Minister of Health"
+   },
+   {
+    "role": "Environment",
+    "name": null,
+    "source": null,
+    "note": "No environment ministry in Royal Decree 17/2026; not filled"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2023-10-29",
+    "what": "Consultative Assembly election (non-partisan)",
+    "source": "https://en.wikipedia.org/wiki/2023_Omani_general_election"
+   },
+   "next": {
+    "date": "2027",
+    "what": "Consultative Assembly election (term 2023-2027; date not set)",
+    "source": "https://shura.om/"
+   }
+  },
+  "notes": "Royal Decree 17/2026 (12 Jan 2026, qanoon.om, official gazette) read in full: all cabinet names, Sultan as head of Council of Ministers. gov.om and shura.om loaded with curl (shura.om confirms the tenth period 2023-2027 and the current chairman); oman.om is offline (redirects to gov.om). Environment: no ministry in the decree, left null. Defence is held by a Deputy PM for Defence Affairs (Shihab bin Tariq). Council of State: 83 members appointed by the Sultan for four-year terms (Wikipedia; script seat count kept), not elected. Consultative Assembly: 90 seats, elected 29 Oct 2023 on a non-partisan basis (Wikipedia; parties banned). Both chambers are non-partisan: one 'Non-partisan' row each, side none. Next Consultative Assembly date not set: 2027 from the term.",
+  "sources": [
+   "https://qanoon.om/p/2026/rd2026017/",
+   "https://gov.om/",
+   "https://shura.om/",
+   "https://oman.om/",
+   "https://en.wikipedia.org/wiki/Oman",
+   "https://en.wikipedia.org/wiki/2023_Omani_general_election",
+   "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Oman&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Council_of_State_(Oman)&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Consultative_Assembly_(Oman)&action=raw"
+  ]
+ }
+]

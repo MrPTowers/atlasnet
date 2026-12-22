@@ -1,0 +1,349 @@
+[
+ {
+  "country": "Angola",
+  "system": {
+   "value": "Unitary presidential republic",
+   "source": "https://en.wikipedia.org/w/index.php?title=Angola&action=raw"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "João Manuel Gonçalves Lourenço",
+    "source": "https://www.governo.gov.ao/biografia/presid%C3%AAncia/jo%C3%A3o-manuel-gon%C3%A7alves-louren%C3%A7o"
+   },
+   "headOfGovernment": {
+    "title": "None separate (President is head of government)",
+    "name": null,
+    "source": "https://www.governo.gov.ao/ministro"
+   }
+  },
+  "ruling": {
+   "value": "MPLA",
+   "source": "https://en.wikipedia.org/w/index.php?title=Angola&action=raw"
+  },
+  "chambers": [
+   {
+    "name": "National Assembly",
+    "type": "unicameral",
+    "total": 220,
+    "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Angola%29&oldid=1388746906",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "MPLA",
+      "short": "MPLA",
+      "seats": 124,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=MPLA&oldid=1392426998",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Angola%29&action=raw"
+     },
+     {
+      "name": "UNITA",
+      "short": "UNITA",
+      "seats": 90,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=UNITA&oldid=1388966932",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Angola%29&action=raw"
+     },
+     {
+      "name": "National Liberation Front of Angola",
+      "short": "FNLA",
+      "seats": 2,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Liberation_Front_of_Angola&oldid=1388975643",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Angola%29&action=raw"
+     },
+     {
+      "name": "Social Renewal Party",
+      "short": "Social Renewal",
+      "seats": 2,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Social_Renewal_Party_%28Angola%29&oldid=1388993738",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Angola%29&action=raw"
+     },
+     {
+      "name": "Humanist Party of Angola",
+      "short": "Humanist Party",
+      "seats": 2,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Humanist_Party_of_Angola&oldid=1389292571",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Angola%29&action=raw"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Téte António",
+    "source": "https://www.governo.gov.ao/ministro",
+    "note": "Ministro das Relações Exteriores"
+   },
+   {
+    "role": "Defence",
+    "name": "Lúcio Gonçalves Amaral",
+    "source": "https://www.governo.gov.ao/ministro",
+    "note": "Ministro da Defesa Nacional e Veteranos da Pátria; appointed 29/04/2026"
+   },
+   {
+    "role": "Finance",
+    "name": "Vera Esperança dos Santos Daves de Sousa",
+    "source": "https://www.governo.gov.ao/ministro",
+    "note": "Ministra das Finanças"
+   },
+   {
+    "role": "Interior",
+    "name": "Manuel Gomes da Conceição Homem",
+    "source": "https://www.governo.gov.ao/ministro",
+    "note": "Ministro do Interior; appointed 31/10/2024"
+   },
+   {
+    "role": "Labour",
+    "name": "Teresa Rodrigues Dias",
+    "source": "https://www.governo.gov.ao/ministro",
+    "note": "Ministra da Administração Pública, Trabalho e Segurança Social"
+   },
+   {
+    "role": "Health",
+    "name": "Sílvia Paula Valentim Lutucuta",
+    "source": "https://www.governo.gov.ao/ministro",
+    "note": "Ministra da Saúde"
+   },
+   {
+    "role": "Environment",
+    "name": "Ana Paula Chantre Luna de Carvalho Pereira",
+    "source": "https://www.governo.gov.ao/ministro",
+    "note": "Ministra do Ambiente"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2022-08-24",
+    "what": "General election (National Assembly; president elected by parliament)",
+    "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Angola%29&action=raw"
+   },
+   "next": {
+    "date": "2027-08",
+    "what": "General election (no exact date set; due by August 2027)",
+    "source": "https://en.wikipedia.org/w/index.php?title=2027_Angolan_general_election&action=raw"
+   }
+  },
+  "notes": "Official pages used: governo.gov.ao home, /ministro (24 ministers with appointment dates, read via WebFetch), presidency biography (office and election date 24/08/2017 as listed), parlamento.ao (Mesa only: no seat totals, no election date). parlamento.ao shows no composition, so the script's 2022 seats (MPLA 124, UNITA 90, FNLA 2, Social Renewal 2, Humanist 2; total 220) are kept on the Wikipedia Assembly article. Cabinet taken from the official /ministro page; the Wikipedia 'Cabinet of Angola' article was not used (2021 update tag, names the current Assembly president as territorial minister). No prime minister: the President heads government. Sides: MPLA is the government party; UNITA, FNLA, Social Renewal and Humanist are listed as opposition/other parties in the Wikipedia Assembly article (no formal support agreement found). Next election: CNE calendar not published (no exact date found); window is 'by August 2027' per Wikipedia (2027 Angolan general election), not an official calendar. Position for every party copied from the script's Wikipedia infobox values.",
+  "sources": [
+   "https://www.governo.gov.ao/ministro",
+   "https://www.governo.gov.ao/biografia/presid%C3%AAncia/jo%C3%A3o-manuel-gon%C3%A7alves-louren%C3%A7o",
+   "https://www.parlamento.ao",
+   "https://en.wikipedia.org/w/index.php?title=Angola&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Angola%29&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=2027_Angolan_general_election&action=raw",
+   "https://www.governo.gov.ao"
+  ]
+ },
+ {
+  "country": "Malawi",
+  "system": {
+   "value": "Presidential republic (unitary)",
+   "source": "https://www.malawi.gov.mw/index.php/parliament/executive"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Arthur Peter Mutharika",
+    "source": "https://www.malawi.gov.mw/index.php/parliament/executive"
+   },
+   "headOfGovernment": {
+    "title": "None separate (President is head of government)",
+    "name": null,
+    "source": "https://www.malawi.gov.mw/index.php/parliament/executive"
+   }
+  },
+  "ruling": {
+   "value": "DPP (minority government, 78 of 229 seats)",
+   "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Malawi%29&action=raw"
+  },
+  "chambers": [
+   {
+    "name": "National Assembly",
+    "type": "unicameral",
+    "total": 229,
+    "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Malawi%29&oldid=1388747377",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Democratic Progressive Party",
+      "short": "DPP",
+      "seats": 78,
+      "position": "big-tent",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Progressive_Party_%28Malawi%29&oldid=1391100372",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Malawi%29&action=raw"
+     },
+     {
+      "name": "Independents",
+      "short": "Independents",
+      "seats": 73,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": null
+     },
+     {
+      "name": "Malawi Congress Party",
+      "short": "MCP",
+      "seats": 52,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Malawi_Congress_Party&oldid=1388979509",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Malawi%29&action=raw"
+     },
+     {
+      "name": "United Transformation Movement",
+      "short": "UTM",
+      "seats": 8,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=United_Transformation_Movement&oldid=1389031991",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Malawi%29&action=raw"
+     },
+     {
+      "name": "United Democratic Front",
+      "short": "UDF",
+      "seats": 4,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=United_Democratic_Front_%28Malawi%29&oldid=1388974964",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Malawi%29&action=raw"
+     },
+     {
+      "name": "Alliance for Democracy",
+      "short": "AFORD",
+      "seats": 3,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Alliance_for_Democracy_%28Malawi%29&oldid=1389271940",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Malawi%29&action=raw"
+     },
+     {
+      "name": "People's Party",
+      "short": "PP",
+      "seats": 3,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_Party_%28Malawi%29&oldid=1389011987",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Malawi%29&action=raw"
+     },
+     {
+      "name": "NDP",
+      "short": "NDP",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Malawi%29&action=raw"
+     },
+     {
+      "name": "PDP",
+      "short": "PDP",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Malawi%29&action=raw"
+     },
+     {
+      "name": "FP",
+      "short": "FP",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Malawi%29&action=raw"
+     },
+     {
+      "name": "Vacancies",
+      "short": "Vacancies",
+      "seats": 5,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": null
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "George Chaponda",
+    "source": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Malawi&action=raw",
+    "note": "Minister of Foreign Affairs (Wikipedia table of 29 May 2026; official ministry site not readable)"
+   },
+   {
+    "role": "Defence",
+    "name": "Feston Kaupa",
+    "source": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Malawi&action=raw",
+    "note": "Minister of Defence (Wikipedia table, 29 May 2026)"
+   },
+   {
+    "role": "Finance",
+    "name": "Joseph Mwanamvekha",
+    "source": "https://finance.gov.mw/index.php/about-us/leadership",
+    "note": "Minister of Finance, Economic Planning and Decentralization"
+   },
+   {
+    "role": "Interior",
+    "name": "Peter Mukhito",
+    "source": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Malawi&action=raw",
+    "note": "Minister of Homeland Security (Wikipedia table, 29 May 2026)"
+   },
+   {
+    "role": "Labour",
+    "name": "Joel Chigona",
+    "source": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Malawi&action=raw",
+    "note": "Minister of Labour Skills and Innovation (Wikipedia table, 29 May 2026)"
+   },
+   {
+    "role": "Health",
+    "name": "Madalitso Baloyi",
+    "source": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Malawi&action=raw",
+    "note": "Minister of Health and Sanitation (Wikipedia table, 29 May 2026); health.gov.mw names Khumbize Chiponda in an item dated 26 April 2025, before the reshuffle, unresolved"
+   },
+   {
+    "role": "Environment",
+    "name": null,
+    "source": null,
+    "note": "No environment or climate minister in the Wikipedia table (Patricia Wiskies is Natural Resources, not used)"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-09-16",
+    "what": "General election (President and National Assembly)",
+    "source": "https://www.malawi.gov.mw/index.php/parliament/executive"
+   },
+   "next": {
+    "date": "2030-09-17",
+    "what": "General election (President and National Assembly), per electoral commission countdown",
+    "source": "https://mec.org.mw"
+   }
+  },
+  "notes": "Official pages used: malawi.gov.mw home and /parliament/executive (president sworn in 4 Oct 2025; election 16 Sept 2025; president is head of state and government; no PM). parliament.gov.mw returned HTTP 403 to both curl and WebFetch. statehouse.mw and gov.mw unreachable. MEC site gives the 2030 date but the 2025 results dashboard is not readable. Cabinet: finance from finance.gov.mw leadership page (official). All other posts from the Wikipedia 'Cabinet of Malawi' table dated 29 May 2026 (fallback, not confirmed on official sites). health.gov.mw shows an April 2025 minister (Khumbize Chiponda), conflicting with the Wikipedia table. Environment: null, no minister in the Wikipedia table. Seats: script composition kept (DPP 78, MCP 52, UTM 8, UDF 4, AFORD 3, PP 3, NDP 1, PDP 1, FP 1, Independents 73, Vacancies 5; total 229), Wikipedia article's composition after the 2025 election, no official seat page readable; the article says no party has a majority. Sides: DPP is the only government party (Wikipedia; no formal supporter found); all other named parties are opposition; independents and vacancies have no side. Positions: NDP, PDP and FP have no Wikipedia infobox position (position null by design; no source to fill it).",
+  "sources": [
+   "https://www.malawi.gov.mw/index.php/parliament/executive",
+   "https://finance.gov.mw/index.php/about-us/leadership",
+   "https://mec.org.mw",
+   "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Malawi&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Malawi%29&action=raw",
+   "https://www.malawi.gov.mw",
+   "https://finance.gov.mw",
+   "https://www.health.gov.mw"
+  ]
+ }
+]

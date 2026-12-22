@@ -1,0 +1,368 @@
+{
+ "job": "R023",
+ "countries": [
+  {
+   "country": "Kosovo",
+   "current": {
+    "country": "Kosovo",
+    "system": {
+     "value": "Unitary parliamentary republic",
+     "source": "https://en.wikipedia.org/wiki/Kosovo"
+    },
+    "leaders": {
+     "headOfState": {
+      "title": "President",
+      "name": "Justina Shiroka Pula",
+      "source": "https://president-ksgov.net/presidentja/"
+     },
+     "headOfGovernment": {
+      "title": "Prime Minister",
+      "name": "Albin Kurti",
+      "source": "https://en.wikipedia.org/wiki/Fourth_cabinet_of_Albin_Kurti"
+     }
+    },
+    "ruling": {
+     "value": "Vetëvendosje-led coalition (Fourth cabinet of Albin Kurti, formed 13 September 2026)",
+     "source": "https://en.wikipedia.org/wiki/Fourth_cabinet_of_Albin_Kurti"
+    },
+    "chambers": [
+     {
+      "name": "Assembly of Kosovo",
+      "type": "unicameral",
+      "total": 120,
+      "source": "https://en.wikipedia.org/w/index.php?title=Assembly_of_Kosovo&oldid=1389779989",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Vetëvendosje",
+        "short": "LVV",
+        "seats": 53,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Vet%C3%ABvendosje&oldid=1390654393",
+        "side": "gov",
+        "sideSource": "https://en.wikipedia.org/wiki/Fourth_cabinet_of_Albin_Kurti"
+       },
+       {
+        "name": "Minority group",
+        "short": "Multiethnic group",
+        "seats": 9,
+        "position": null,
+        "positionSource": null,
+        "side": null,
+        "sideSource": null
+       },
+       {
+        "name": "Democratic Party of Kosovo",
+        "short": "PDK",
+        "seats": 22,
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_Party_of_Kosovo&oldid=1388977373",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/Fourth_cabinet_of_Albin_Kurti"
+       },
+       {
+        "name": "Democratic League of Kosovo",
+        "short": "LDK",
+        "seats": 18,
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Democratic_League_of_Kosovo&oldid=1388977354",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/Fourth_cabinet_of_Albin_Kurti"
+       },
+       {
+        "name": "Serb List",
+        "short": "SL",
+        "seats": 9,
+        "position": "big-tent",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Serb_List_%28Kosovo%29&oldid=1389020112",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/Fourth_cabinet_of_Albin_Kurti"
+       },
+       {
+        "name": "Alliance for the Future of Kosovo",
+        "short": "AAK",
+        "seats": 7,
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Alliance_for_the_Future_of_Kosovo&oldid=1389565935",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/Fourth_cabinet_of_Albin_Kurti"
+       },
+       {
+        "name": "Unique Gorani Party",
+        "short": "JGP",
+        "seats": 1,
+        "position": null,
+        "positionSource": null,
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/Fourth_cabinet_of_Albin_Kurti"
+       },
+       {
+        "name": "Social Democratic Union",
+        "short": "SDU",
+        "seats": 1,
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Social_Democratic_Union_%28Kosovo%29&oldid=1389031332",
+        "side": "opp",
+        "sideSource": "https://en.wikipedia.org/wiki/Fourth_cabinet_of_Albin_Kurti"
+       }
+      ],
+      "asOf": "2026-12-21"
+     }
+    ],
+    "cabinet": [
+     {
+      "role": "Foreign affairs",
+      "name": "Glauk Konjufca",
+      "source": "https://en.wikipedia.org/wiki/Fourth_cabinet_of_Albin_Kurti",
+      "note": "First Deputy Prime Minister and Minister of Foreign Affairs (Wikipedia). mfa-ks.net names him as Zëvendëskryeministri (deputy PM); the ministry page names no minister"
+     },
+     {
+      "role": "Defence",
+      "name": "Ejup Maqedonci",
+      "source": "https://mod.rks-gov.net/",
+      "note": "Minister of Defence; official site headline reads 'Ministri Maqedonci'; full name from Wikipedia"
+     },
+     {
+      "role": "Finance",
+      "name": "Hekuran Murati",
+      "source": "https://en.wikipedia.org/wiki/Fourth_cabinet_of_Albin_Kurti",
+      "note": "Minister of Finance (Wikipedia; official ministry page mf.rks-gov.net names no minister)"
+     },
+     {
+      "role": "Interior",
+      "name": "Xhelal Sveçla",
+      "source": "https://mpb.rks-gov.net/f/5/Minister",
+      "note": "Minister of Internal Affairs (Ministër i Punëve të Brendshme)"
+     },
+     {
+      "role": "Labour",
+      "name": "Andin Hoti",
+      "source": "https://en.wikipedia.org/wiki/Fourth_cabinet_of_Albin_Kurti",
+      "note": "Minister for Labour, Family, Social Welfare and Values of the Liberation War (Wikipedia; official pages checked name no minister)"
+     },
+     {
+      "role": "Health",
+      "name": "Arben Vitia",
+      "source": "https://msh.rks-gov.net/ministri/",
+      "note": "Minister of Health (official page: 'Dr. Arben Vitia', Ministër)"
+     },
+     {
+      "role": "Environment",
+      "name": "Fitore Pacolli",
+      "source": "https://en.wikipedia.org/wiki/Fourth_cabinet_of_Albin_Kurti",
+      "note": "Minister of Environment and Spatial Planning (Wikipedia; mmphi.rks-gov.net names no minister)"
+     }
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-06-07",
+      "what": "Legislative election",
+      "source": "https://en.wikipedia.org/wiki/2026_Kosovan_parliamentary_election"
+     },
+     "next": {
+      "date": "2030-07-07",
+      "what": "Legislative election (legal deadline: on or before 7 July 2030, per Assembly term; no date set)",
+      "source": "https://en.wikipedia.org/wiki/Assembly_of_Kosovo"
+     }
+    },
+    "notes": "Official URLs tried: president-ksgov.net (names President Justina Shiroka Pula; read by curl and WebFetch); rks-gov.net (curl and WebFetch: no names); kryeministri-ks.net (redirects to a landing page); kryeparlamenti.net (no connection); kuvendikosoves.org, assembly-kosova.org and kqz-ks.org (HTTP 403); mfa-ks.net, mpb.rks-gov.net, msh.rks-gov.net, mod.rks-gov.net, mf.rks-gov.net, mmphi.rks-gov.net (ministry pages, see cabinet notes). Prime Minister and cabinet posts from the Wikipedia Fourth cabinet of Albin Kurti article (current, formed 13 September 2026; all sides from that article's coalition/opposition lists). SEATS NOT UPDATED: the script composition was kept as instructed, but the current Wikipedia Assembly of Kosovo article (2026 election, 7 June 2026) lists a different composition (Vetëvendosje 53, PDK 22, LDK 18, AAK 7, Serb List 9, KDTP 2, ZSPO 1, Vakat 1, IRDK 1, AKR/NDP 1, SDU 1, ASDP 1, ELP 1, JGP 1, URPK 1; no 'Minority group' row). The official Assembly site was unreachable (403), so this needs reconciling before the chamber is trusted. SIDE NULL: 'Minority group' (9 seats) has no source that assigns it to gov or opp (the Wikipedia cabinet article lists LPRK, NDS, PLE and PSA only as 'with support from'), so side and sideSource are null. POSITION NULL: 'Minority group' and Unique Gorani Party have no Wikipedia political position in the script. Wikipedia fallback used for the Prime Minister, Finance, Labour, Environment and Foreign affairs (Foreign affairs is confirmed as deputy PM on mfa-ks.net).",
+    "sources": [
+     "https://president-ksgov.net/presidentja/",
+     "https://rks-gov.net/",
+     "https://mfa-ks.net/",
+     "https://mod.rks-gov.net/",
+     "https://mpb.rks-gov.net/f/5/Minister",
+     "https://msh.rks-gov.net/ministri/",
+     "https://mf.rks-gov.net/",
+     "https://mmphi.rks-gov.net/",
+     "https://en.wikipedia.org/wiki/Kosovo",
+     "https://en.wikipedia.org/wiki/Fourth_cabinet_of_Albin_Kurti",
+     "https://en.wikipedia.org/wiki/Assembly_of_Kosovo",
+     "https://en.wikipedia.org/wiki/2026_Kosovan_parliamentary_election",
+     "https://en.wikipedia.org/wiki/President_of_Kosovo"
+    ]
+   },
+   "issues": [
+    "Kosovo (P107): chamber kept at script values but Wikipedia shows the 7 June 2026 election result: check certification (CEC) and replace if certified."
+   ]
+  },
+  {
+   "country": "Kyrgyzstan",
+   "current": {
+    "country": "Kyrgyzstan",
+    "system": {
+     "value": "Unitary presidential republic",
+     "source": "https://en.wikipedia.org/wiki/Kyrgyzstan"
+    },
+    "leaders": {
+     "headOfState": {
+      "title": "President",
+      "name": "Sadyr Japarov",
+      "source": "https://en.wikipedia.org/wiki/Kyrgyzstan"
+     },
+     "headOfGovernment": {
+      "title": "Chairman of the Cabinet of Ministers",
+      "name": "Adylbek Kasymaliev",
+      "source": "https://en.wikipedia.org/wiki/Cabinet_of_Ministers_of_the_Kyrgyz_Republic"
+     }
+    },
+    "ruling": {
+     "value": null,
+     "source": null
+    },
+    "chambers": [
+     {
+      "name": "Supreme Council",
+      "type": "unicameral",
+      "total": 90,
+      "source": "https://en.wikipedia.org/w/index.php?title=Supreme_Council_%28Kyrgyzstan%29&oldid=1388747512",
+      "sourceType": "wikipedia",
+      "asOf": "2026-12-21",
+      "parties": [
+       {
+        "name": "Mekenchil",
+        "short": "Mekenchil",
+        "seats": 19,
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Mekenchil&oldid=1389030795",
+        "side": null,
+        "sideSource": null
+       },
+       {
+        "name": "Ata-Zhurt",
+        "short": "Ata-Zhurt",
+        "seats": 18,
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Ata-Zhurt&oldid=1389010184",
+        "side": null,
+        "sideSource": null
+       },
+       {
+        "name": "Eldik",
+        "short": "Eldik",
+        "seats": 17,
+        "position": null,
+        "positionSource": null,
+        "side": null,
+        "sideSource": null
+       },
+       {
+        "name": "Ala-Too",
+        "short": "Ala-Too",
+        "seats": 15,
+        "position": null,
+        "positionSource": null,
+        "side": null,
+        "sideSource": null
+       },
+       {
+        "name": "Adilet Kyrgyzstan",
+        "short": "Adilet Kyrgyzstan",
+        "seats": 14,
+        "position": null,
+        "positionSource": null,
+        "side": null,
+        "sideSource": null
+       },
+       {
+        "name": "Independent politician",
+        "short": "Ungrouped",
+        "seats": 4,
+        "position": null,
+        "positionSource": null,
+        "side": "none",
+        "sideSource": "https://en.wikipedia.org/wiki/Supreme_Council_(Kyrgyzstan)"
+       },
+       {
+        "name": "Vacant",
+        "short": "Vacant",
+        "seats": 3,
+        "position": null,
+        "positionSource": null,
+        "side": "none",
+        "sideSource": "https://en.wikipedia.org/wiki/Supreme_Council_(Kyrgyzstan)"
+       }
+      ]
+     }
+    ],
+    "cabinet": [
+     {
+      "role": "Foreign affairs",
+      "name": "Jeenbek Kulubayev",
+      "source": "https://en.wikipedia.org/wiki/Ministry_of_Foreign_Affairs_(Kyrgyzstan)",
+      "note": "Wikipedia infobox (incumbent since 22 April 2022); mfa.gov.kg not reachable"
+     },
+     {
+      "role": "Defence",
+      "name": "Ruslan Mukambetov",
+      "source": "https://en.wikipedia.org/wiki/Ministry_of_Defense_(Kyrgyzstan)",
+      "note": "Minister of Defense; Wikipedia infobox, not confirmed on official site (mil.kg not reachable)"
+     },
+     {
+      "role": "Finance",
+      "name": "Almaz Baketayev",
+      "source": "https://en.wikipedia.org/wiki/Ministry_of_Economy_and_Finance_(Kyrgyzstan)",
+      "note": "Ministry of Economy and Finance (combined post); Wikipedia infobox, not confirmed on official site"
+     },
+     {
+      "role": "Interior",
+      "name": "Ulan Niyazbekov",
+      "source": "https://en.wikipedia.org/wiki/Ministry_of_Internal_Affairs_(Kyrgyzstan)",
+      "note": "Minister of Internal Affairs; Wikipedia infobox, not confirmed on official site (mvd.gov.kg redirects to egov.kg, which names no minister)"
+     },
+     {
+      "role": "Labour",
+      "name": "Almaz Imangaziev",
+      "source": "https://mlsp.gov.kg/ministr-2/",
+      "note": "Minister of Labour, Social Security and Migration (official ministry page)"
+     },
+     {
+      "role": "Health",
+      "name": null,
+      "source": null,
+      "note": "minzdrav.gov.kg not reachable; no Wikipedia infobox name found"
+     },
+     {
+      "role": "Environment",
+      "name": null,
+      "source": null,
+      "note": "nature.gov.kg not reachable; no Wikipedia infobox name found"
+     }
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-11-30",
+      "what": "Legislative election (Supreme Council)",
+      "source": "https://en.wikipedia.org/wiki/Supreme_Council_(Kyrgyzstan)"
+     },
+     "next": {
+      "date": "2030",
+      "what": "Legislative election (Supreme Council), by 2030 per Wikipedia",
+      "source": "https://en.wikipedia.org/wiki/Supreme_Council_(Kyrgyzstan)"
+     }
+    },
+    "notes": "Official pages tried: gov.kg (curl: no connection; WebFetch: certificate error), president.kg (loads, but no name on the page text read), kenesh.kg (loads, JS-rendered, no composition read), shailoo.gov.kg (loads, no composition read), mlsp.gov.kg (loaded: Labour minister), mfa.gov.kg (502), mvd.gov.kg (redirects to egov.kg). Head of state and PM come from Wikipedia. The Kasymaliev infobox and the cabinet article also list him as Head of the Presidential Administration; not verified, so only the chairmanship is given. Ruling party/coalition: no source read says which parties form the government or support it, so ruling and all party sides are null (Wikipedia gives no governing coalition for the 2025 Supreme Council). Chamber: the script's 90-seat composition matches the current Wikipedia article (last election 30 November 2025, the article also shows a 12 February 2026 date that I could not explain, so the 'last' date is the 2025 vote as the infobox gives it). Next: the infobox says 'By 2030'; the presidential term (elected January 2021) also falls due in 2027, not checked against an official source. Eldik, Ala-Too and Adilet Kyrgyzstan have no position in the script (no Wikipedia infobox position read). Health and Environment ministers not found.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Kyrgyzstan",
+     "https://en.wikipedia.org/wiki/Supreme_Council_(Kyrgyzstan)",
+     "https://www.president.kg/en",
+     "https://www.kenesh.kg/en",
+     "https://www.shailoo.gov.kg/ru",
+     "https://mlsp.gov.kg/ministr-2/",
+     "https://mlsp.gov.kg/",
+     "https://en.wikipedia.org/wiki/Cabinet_of_Ministers_of_the_Kyrgyz_Republic",
+     "https://en.wikipedia.org/wiki/Ministry_of_Foreign_Affairs_(Kyrgyzstan)",
+     "https://en.wikipedia.org/wiki/Ministry_of_Defense_(Kyrgyzstan)",
+     "https://en.wikipedia.org/wiki/Ministry_of_Economy_and_Finance_(Kyrgyzstan)",
+     "https://en.wikipedia.org/wiki/Ministry_of_Internal_Affairs_(Kyrgyzstan)",
+     "https://egov.kg/ru/ministry/interior/",
+     "https://en.wikipedia.org/wiki/Adylbek_Kasymaliev"
+    ]
+   },
+   "issues": [
+    "Kyrgyzstan (P109): ruling and all sides null; Health/Environment empty; 2025 election date vs an unexplained 12 Feb 2026 date; presidential term 2027 unverified.",
+    "checker: ruling missing"
+   ]
+  }
+ ]
+}

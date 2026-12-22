@@ -1,0 +1,250 @@
+[
+ {
+  "country": "Armenia",
+  "system": {
+   "value": "Unitary parliamentary republic",
+   "source": "https://en.wikipedia.org/wiki/Politics_of_Armenia"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Vahagn Khachaturyan",
+    "source": "https://www.president.am/en/"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Nikol Pashinyan",
+    "source": "https://www.gov.am/en/"
+   }
+  },
+  "ruling": {
+   "value": "Civil Contract (majority government re-formed 2 Aug 2026)",
+   "source": "https://www.gov.am/en/"
+  },
+  "chambers": [
+   {
+    "name": "National Assembly",
+    "type": "unicameral",
+    "total": 105,
+    "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Armenia%29&oldid=1391301154",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Civil Contract",
+      "short": "Civil Contract",
+      "seats": 64,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Civil_Contract_%28Armenia%29&oldid=1392705412",
+      "side": "gov",
+      "sideSource": "https://gov.am/en/"
+     },
+     {
+      "name": "Strong Armenia",
+      "short": "Strong Armenia",
+      "seats": 29,
+      "position": "big-tent",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Strong_Armenia&oldid=1390873813",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/2026_Armenian_parliamentary_election"
+     },
+     {
+      "name": "Armenia Alliance",
+      "short": "Armenia Alliance",
+      "seats": 12,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Armenia_Alliance&oldid=1390873571",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/2026_Armenian_parliamentary_election"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Ararat Mirzoyan",
+    "source": "https://www.mfa.am/en/",
+    "note": "Minister of Foreign Affairs and International Trade; kept post in Aug 2026 cabinet (turkiyetoday)"
+   },
+   {
+    "role": "Defence",
+    "name": "Suren Papikyan",
+    "source": "https://www.mil.am/en/",
+    "note": "Minister of Defence; kept post in Aug 2026 cabinet (turkiyetoday)"
+   },
+   {
+    "role": "Finance",
+    "name": "Vahe Hovhannisyan",
+    "source": "https://www.minfin.am/en/",
+    "note": "Minister of Finance"
+   },
+   {
+    "role": "Interior",
+    "name": "Arpine Sargsyan",
+    "source": "https://www.turkiyetoday.com/region/armenian-president-approves-pashinyans-new-cabinet-3225346",
+    "note": "Minister of Internal Affairs; reappointed Aug 2026 per presidential approval report (official decree not read)"
+   },
+   {
+    "role": "Labour",
+    "name": "Arsen Torosyan",
+    "source": "https://www.gov.am/en/gov-members/",
+    "note": "Minister of Labor and Welfare (ministry renamed from Labor and Social Affairs, Sept 2026); appointed 27 Aug 2025"
+   },
+   {
+    "role": "Health",
+    "name": "Anahit Avanesyan",
+    "source": "https://www.turkiyetoday.com/region/armenian-president-approves-pashinyans-new-cabinet-3225346",
+    "note": "Minister of Health; kept post Aug 2026 (news source, official ministry site not reachable)"
+   },
+   {
+    "role": "Environment",
+    "name": "Hambardzum Matevosyan",
+    "source": "https://environment.gov.am/en/minister",
+    "note": "Minister of Environment since 16 July 2025; reappointed 3 Aug 2026 (news listing)"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2026-06-07",
+    "what": "Parliamentary election (9th convocation)",
+    "source": "https://en.wikipedia.org/wiki/2026_Armenian_parliamentary_election"
+   },
+   "next": {
+    "date": "2031",
+    "what": "Parliamentary election; no date set, five-year term from 2026 (legal deadline)",
+    "source": "https://en.wikipedia.org/wiki/National_Assembly_(Armenia)"
+   }
+  },
+  "notes": "Official pages read: gov.am (Pashinyan, Torosyan), president.am (Khachaturyan), mfa.am, mil.am, minfin.am, environment.gov.am. Not reachable: mod.gov.am (DNS), moh.am, mia/moia sites (no connection), arka.am and armenpress.am (Cloudflare 403). Interior and Health names come from a turkiyetoday article citing the Armenian presidential approval of the Aug 2026 cabinet (Wikipedia Third Pashinyan government article is outdated, dissolved 2 Aug 2026). Chamber composition kept from the script (Wikipedia National Assembly article, 105 seats: CC 64, Strong Armenia 29, Armenia Alliance 12). Party sides: CC gov; Strong Armenia and Armenia Alliance opp as the largest opposition forces per the 2026 election article. Wikipedia used as fallback for system and next-election date. Parliament Secretariat (parliament.am) not used for the composition; curl loads it but the deputies list did not render.",
+  "sources": [
+   "https://www.gov.am/en/",
+   "https://www.gov.am/en/gov-members/",
+   "https://www.president.am/en/",
+   "https://www.mfa.am/en/",
+   "https://www.mil.am/en/",
+   "https://www.minfin.am/en/",
+   "https://environment.gov.am/en/minister",
+   "https://www.turkiyetoday.com/region/armenian-president-approves-pashinyans-new-cabinet-3225346",
+   "https://en.wikipedia.org/wiki/National_Assembly_(Armenia)",
+   "https://en.wikipedia.org/wiki/2026_Armenian_parliamentary_election",
+   "https://en.wikipedia.org/wiki/Politics_of_Armenia",
+   "https://en.wikipedia.org/wiki/Government_of_Armenia"
+  ]
+ },
+ {
+  "country": "Malta",
+  "system": {
+   "value": "Unitary parliamentary republic",
+   "source": "https://en.wikipedia.org/wiki/Government_of_Malta"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Myriam Spiteri Debono",
+    "source": "https://en.wikipedia.org/wiki/Government_of_Malta"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Robert Abela",
+    "source": "https://en.wikipedia.org/wiki/Maltese_Government_2026%E2%80%932031"
+   }
+  },
+  "ruling": {
+   "value": "Labour Party (Malta)",
+   "source": "https://en.wikipedia.org/wiki/Maltese_Government_2026%E2%80%932031"
+  },
+  "chambers": [
+   {
+    "name": "Parliament of Malta",
+    "type": "unicameral",
+    "total": 79,
+    "source": "https://en.wikipedia.org/wiki/2026_Maltese_general_election",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Labour Party",
+      "short": "Labour",
+      "seats": 42,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Labour_Party_%28Malta%29&oldid=1388968788",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Maltese_Government_2026%E2%80%932031"
+     },
+     {
+      "name": "Nationalist Party",
+      "short": "Nationalist",
+      "seats": 37,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Nationalist_Party_%28Malta%29&oldid=1389109212",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/2026_Maltese_general_election"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Chris Fearne",
+    "source": "https://en.wikipedia.org/wiki/Maltese_Government_2026%E2%80%932031",
+    "note": "Minister for Foreign and European Affairs"
+   },
+   {
+    "role": "Defence",
+    "name": null,
+    "source": null,
+    "note": "No defence ministry; Armed Forces sit under the Minister for Home Affairs and Security (Glenn Bedingfield)"
+   },
+   {
+    "role": "Finance",
+    "name": "Clyde Caruana",
+    "source": "https://en.wikipedia.org/wiki/Maltese_Government_2026%E2%80%932031",
+    "note": "Minister for Finance"
+   },
+   {
+    "role": "Interior",
+    "name": "Glenn Bedingfield",
+    "source": "https://en.wikipedia.org/wiki/Maltese_Government_2026%E2%80%932031",
+    "note": "Minister for Home Affairs and Security"
+   },
+   {
+    "role": "Labour",
+    "name": "Jonathan Attard",
+    "source": "https://en.wikipedia.org/wiki/Maltese_Government_2026%E2%80%932031",
+    "note": "Minister for Infrastructure, Planning and Employment (employment portfolio)"
+   },
+   {
+    "role": "Health",
+    "name": "Ian Borg",
+    "source": "https://en.wikipedia.org/wiki/Maltese_Government_2026%E2%80%932031",
+    "note": "Deputy Prime Minister and Minister for Health"
+   },
+   {
+    "role": "Environment",
+    "name": "Miriam Dalli",
+    "source": "https://en.wikipedia.org/wiki/Maltese_Government_2026%E2%80%932031",
+    "note": "Minister for Energy, the Environment and the Regeneration of the Grand Harbour"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2026-05-30",
+    "what": "General election (House of Representatives)",
+    "source": "https://en.wikipedia.org/wiki/2026_Maltese_general_election"
+   },
+   "next": {
+    "date": "2031",
+    "what": "General election; no date set, legislature 2026-2031 (legal deadline)",
+    "source": "https://en.wikipedia.org/wiki/Maltese_Government_2026%E2%80%932031"
+   }
+  },
+  "notes": "Official sites gov.mt, primeminister.gov.mt, president.gov.mt, electoral.gov.mt, parlament.mt all blocked by Cloudflare (WebFetch 403, curl challenge page); Wikipedia used as the marked fallback for all Malta fields (Maltese Government 2026-2031 article, Government of Malta article, 2026 Maltese general election article). Seats 42 Labour / 37 Nationalist from the 2026 election article (gender corrective mechanism included), kept from the script. Next election: legal deadline only, date not set; Abela's current term runs to 2031 per the legislature. No separate Defence minister.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Maltese_Government_2026%E2%80%932031",
+   "https://en.wikipedia.org/wiki/Government_of_Malta",
+   "https://en.wikipedia.org/wiki/2026_Maltese_general_election"
+  ]
+ }
+]

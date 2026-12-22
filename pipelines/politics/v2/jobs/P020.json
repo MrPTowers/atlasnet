@@ -1,0 +1,128 @@
+{
+ "job": "P020",
+ "countries": [
+  {
+   "country": "Bahrain",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Bahrain&oldid=1391098676",
+    "chambers": [
+     {
+      "name": "Consultative Council",
+      "article": "Consultative Council (Bahrain)",
+      "type": "upper",
+      "total": 40,
+      "source": "https://en.wikipedia.org/w/index.php?title=Consultative_Council_%28Bahrain%29&oldid=1388746174",
+      "sourceType": "wikipedia",
+      "parties": [],
+      "flags": [
+       "groups add to 0, infobox seats 40"
+      ]
+     },
+     {
+      "name": "Council of Representatives",
+      "article": "Council of Representatives (Bahrain)",
+      "type": "lower",
+      "total": 40,
+      "source": "https://en.wikipedia.org/w/index.php?title=Council_of_Representatives_%28Bahrain%29&oldid=1391653613",
+      "sourceType": "wikipedia",
+      "parties": [],
+      "flags": [
+       "groups add to 0, infobox seats 40"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "country": "Moldova",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Moldova&oldid=1392693808",
+    "chambers": [
+     {
+      "name": "Parliament of Moldova",
+      "article": "Parliament of Moldova",
+      "type": "unicameral",
+      "total": 101,
+      "source": "https://en.wikipedia.org/w/index.php?title=Parliament_of_Moldova&oldid=1388745878",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Party of Action and Solidarity",
+        "short": "PAS",
+        "seats": 55,
+        "article": "Party of Action and Solidarity",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (Tofan Cabinet) (55)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Party_of_Action_and_Solidarity&oldid=1389023425"
+       },
+       {
+        "name": "Party of Socialists of the Republic of Moldova",
+        "short": "PSRM",
+        "seats": 17,
+        "article": "Party of Socialists of the Republic of Moldova",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (46)",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Party_of_Socialists_of_the_Republic_of_Moldova&oldid=1390770373"
+       },
+       {
+        "name": "Party of Communists of the Republic of Moldova",
+        "short": "PCRM",
+        "seats": 8,
+        "article": "Party of Communists of the Republic of Moldova",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (46)",
+        "position": "far-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Party_of_Communists_of_the_Republic_of_Moldova&oldid=1391464601"
+       },
+       {
+        "name": "Alternative",
+        "short": "Alternative",
+        "seats": 7,
+        "article": "Alternative (political bloc)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (46)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Alternative_%28political_bloc%29&oldid=1389039126"
+       },
+       {
+        "name": "Our Party",
+        "short": "PN",
+        "seats": 6,
+        "article": "Our Party (Moldova)",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (46)",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Our_Party_%28Moldova%29&oldid=1388980762"
+       },
+       {
+        "name": "Democracy at Home Party",
+        "short": "PPDA",
+        "seats": 6,
+        "article": "Democracy at Home Party",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (46)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Democracy_at_Home_Party&oldid=1389030466"
+       },
+       {
+        "name": "Unaffiliated",
+        "short": "Unaffiliated",
+        "seats": 2,
+        "article": "Independent politician",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (46)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  }
+ ]
+}

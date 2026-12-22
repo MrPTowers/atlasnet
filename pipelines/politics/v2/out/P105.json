@@ -1,0 +1,346 @@
+[
+ {
+  "country": "Kenya",
+  "system": {
+   "value": "Unitary presidential republic",
+   "source": "https://en.wikipedia.org/wiki/Kenya"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "William Ruto",
+    "source": "https://www.president.go.ke/cabinet/"
+   },
+   "headOfGovernment": {
+    "title": "Prime Cabinet Secretary",
+    "name": "Musalia Mudavadi",
+    "source": "https://www.president.go.ke/cabinet/"
+   }
+  },
+  "ruling": {
+   "value": "Kenya Kwanza",
+   "source": "https://en.wikipedia.org/wiki/Government_of_Kenya"
+  },
+  "chambers": [
+   {
+    "name": "Senate of Kenya",
+    "type": "upper",
+    "total": 67,
+    "source": "https://en.wikipedia.org/w/index.php?title=Senate_of_Kenya&oldid=1392072525",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Kenya Kwanza",
+      "short": "Kenya Kwanza",
+      "seats": 33,
+      "position": "big-tent",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Kenya_Kwanza&oldid=1389033396",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Government_of_Kenya"
+     },
+     {
+      "name": "Azimio la Umoja",
+      "short": "Azimio la Umoja",
+      "seats": 33,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Azimio_la_Umoja"
+     },
+     {
+      "name": "Vacant",
+      "short": "Vacant",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Senate_of_Kenya&oldid=1392072525"
+     }
+    ]
+   },
+   {
+    "name": "National Assembly",
+    "type": "lower",
+    "total": 349,
+    "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Kenya%29&oldid=1392072246",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Kenya Kwanza",
+      "short": "Kenya Kwanza",
+      "seats": 179,
+      "position": "big-tent",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Kenya_Kwanza&oldid=1389033396",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Government_of_Kenya"
+     },
+     {
+      "name": "Azimio la Umoja",
+      "short": "Azimio la Umoja",
+      "seats": 158,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Azimio_la_Umoja"
+     },
+     {
+      "name": "Independents",
+      "short": "Independents",
+      "seats": 12,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Independent_(politician)"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Musalia Mudavadi",
+    "source": "https://www.president.go.ke/cabinet/",
+    "note": "Prime Cabinet Secretary and Cabinet Secretary for Foreign and Diaspora Affairs; also on https://www.mfa.go.ke/"
+   },
+   {
+    "role": "Defence",
+    "name": "Roselinda Soipan Tuya",
+    "source": "https://www.mod.go.ke/meet-our-team-leaders/",
+    "note": "Cabinet Secretary; also on https://www.president.go.ke/cabinet/"
+   },
+   {
+    "role": "Finance",
+    "name": "John Mbadi Ng'ongo",
+    "source": "https://www.president.go.ke/cabinet/",
+    "note": "Cabinet Secretary, National Treasury and Economic Planning"
+   },
+   {
+    "role": "Interior",
+    "name": "Onesimus Kipchumba Murkomen",
+    "source": "https://www.president.go.ke/cabinet/",
+    "note": "Cabinet Secretary, Interior and National Administration"
+   },
+   {
+    "role": "Labour",
+    "name": "Alfred Mutua",
+    "source": "https://www.president.go.ke/cabinet/",
+    "note": "Cabinet Secretary, Labour and Social Protection (listed as Dr. Alfred Mutua, E.G.H.)"
+   },
+   {
+    "role": "Health",
+    "name": "Aden Duale",
+    "source": "https://www.president.go.ke/cabinet/",
+    "note": "Cabinet Secretary, Health"
+   },
+   {
+    "role": "Environment",
+    "name": "Deborah Mulongo Barasa",
+    "source": "https://www.president.go.ke/cabinet/",
+    "note": "Cabinet Secretary, Environment, Climate Change & Forestry"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2022-08-09",
+    "what": "General election (presidential and legislative)",
+    "source": "https://en.wikipedia.org/wiki/2022_Kenyan_general_election"
+   },
+   "next": {
+    "date": "2027-08-10",
+    "what": "General election",
+    "source": "https://www.iebc.or.ke/"
+   }
+  },
+  "notes": "Official pages tried: president.go.ke (homepage and /cabinet/, read with curl and WebFetch) gave the Cabinet list and the Prime Cabinet Secretary; mod.go.ke gave the Defence CS; mfa.go.ke gave Mudavadi as CS in news items; iebc.or.ke gave the 10 August 2027 general election date. parliament.go.ke/the-senate loaded but shows no party composition, so chamber seats are the script's Wikipedia figures (sourceType wikipedia). Treasury (treasury.go.ke) and health (health.go.ke) homepages loaded but show no minister names, so Finance and Health rest on the presidency cabinet page. labour.go.ke and environment.go.ke did not connect; Labour and Environment rest on the presidency cabinet page. Labour post is 'Labour and Social Protection' and Environment is 'Environment, Climate Change & Forestry' on that page. Azimio la Umoja side is opp: the Azimio Wikipedia article says the 2026 removal of members who backed the government was 'at odds with Azimio's official stance' (judgement from wording; check). Kenya Kwanza gov per Government of Kenya article (Kenya Kwanza coalition controls both houses; Ruto's cabinet). Head of state and government sources are the presidency cabinet page (names), system from the Wikipedia infobox. Independents and vacant seat side none. Position null for Azimio la Umoja: the script read no 'Political position' for it from its Wikipedia infobox, so it is left null.",
+  "sources": [
+   "https://www.president.go.ke/cabinet/",
+   "https://www.president.go.ke/",
+   "https://www.mod.go.ke/meet-our-team-leaders/",
+   "https://www.mfa.go.ke/",
+   "https://www.treasury.go.ke/",
+   "https://www.health.go.ke/",
+   "https://www.parliament.go.ke/the-senate",
+   "https://www.iebc.or.ke/",
+   "https://en.wikipedia.org/wiki/Kenya",
+   "https://en.wikipedia.org/wiki/Government_of_Kenya",
+   "https://en.wikipedia.org/wiki/Azimio_la_Umoja",
+   "https://en.wikipedia.org/wiki/2022_Kenyan_general_election",
+   "https://en.wikipedia.org/w/index.php?title=Senate_of_Kenya&oldid=1392072525",
+   "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Kenya%29&oldid=1392072246",
+   "https://en.wikipedia.org/w/index.php?title=Kenya_Kwanza&oldid=1389033396"
+  ]
+ },
+ {
+  "country": "Uzbekistan",
+  "system": {
+   "value": "Unitary semi-presidential republic",
+   "source": "https://en.wikipedia.org/wiki/Uzbekistan"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Shavkat Mirziyoyev",
+    "source": "https://en.wikipedia.org/wiki/Uzbekistan"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Abdulla Aripov",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Ministers_(Uzbekistan)"
+   }
+  },
+  "ruling": {
+   "value": "Uzbekistan Liberal Democratic Party (government coalition)",
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_Ministers_(Uzbekistan)"
+  },
+  "chambers": [
+   {
+    "name": "Senate of Uzbekistan",
+    "type": "upper",
+    "total": 100,
+    "source": "https://en.wikipedia.org/w/index.php?title=Senate_of_Uzbekistan&oldid=1388747715",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "No party breakdown published",
+      "short": "No party breakdown",
+      "seats": 100,
+      "position": null,
+      "positionSource": null,
+      "side": null,
+      "sideSource": null
+     }
+    ]
+   },
+   {
+    "name": "Legislative Chamber of Uzbekistan",
+    "type": "lower",
+    "total": 150,
+    "source": "https://en.wikipedia.org/w/index.php?title=Legislative_Chamber_of_Uzbekistan&oldid=1388747711",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Uzbekistan Liberal Democratic Party",
+      "short": "UzLiDeP",
+      "seats": 64,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=New_Uzbekistan_Party&oldid=1391628916",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Ministers_(Uzbekistan)"
+     },
+     {
+      "name": "Uzbekistan National Revival Democratic Party",
+      "short": "Milliy Tiklanish",
+      "seats": 29,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Milliy_Tiklanish&oldid=1390649397",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Ministers_(Uzbekistan)"
+     },
+     {
+      "name": "Justice Social Democratic Party",
+      "short": "Adolat",
+      "seats": 21,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Justice_Social_Democratic_Party&oldid=1389317656",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Ministers_(Uzbekistan)"
+     },
+     {
+      "name": "People's Democratic Party of Uzbekistan",
+      "short": "People's Democratic Party",
+      "seats": 20,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_Democratic_Party_of_Uzbekistan&oldid=1388993781",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Ministers_(Uzbekistan)"
+     },
+     {
+      "name": "Ecological Party of Uzbekistan",
+      "short": "Ecological Party",
+      "seats": 16,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_Ministers_(Uzbekistan)"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Bakhtiyor Saidov",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Ministers_(Uzbekistan)",
+    "note": "Minister of Foreign Affairs"
+   },
+   {
+    "role": "Defence",
+    "name": "Botir Kudratkhodjaev",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Ministers_(Uzbekistan)",
+    "note": "Minister for Defence"
+   },
+   {
+    "role": "Finance",
+    "name": "Jamshid Qoʻchqorov",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Ministers_(Uzbekistan)",
+    "note": "Minister for Economy and Finance"
+   },
+   {
+    "role": "Interior",
+    "name": "Aziz Tashpulatov",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Ministers_(Uzbekistan)",
+    "note": "Minister of Internal Affairs (Lieutenant General)"
+   },
+   {
+    "role": "Labour",
+    "name": "Botir Zohidov",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Ministers_(Uzbekistan)",
+    "note": "Minister for Poverty Reduction and Employment"
+   },
+   {
+    "role": "Health",
+    "name": "Eldor Odilov",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Ministers_(Uzbekistan)",
+    "note": "Minister for Health"
+   },
+   {
+    "role": "Environment",
+    "name": "Aziz Abduxakimov",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_Ministers_(Uzbekistan)",
+    "note": "Minister for Ecology, Environment Protection, Climate Change"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2024-10-27",
+    "what": "Legislative Chamber election",
+    "source": "https://en.wikipedia.org/w/index.php?title=Legislative_Chamber_of_Uzbekistan&oldid=1388747711"
+   },
+   "next": {
+    "date": "2029-10",
+    "what": "Legislative Chamber election (5-year term; Wikipedia gives October 2029)",
+    "source": "https://en.wikipedia.org/w/index.php?title=Legislative_Chamber_of_Uzbekistan&oldid=1388747711"
+   }
+  },
+  "notes": "Official pages tried: president.uz and gov.uz (curl 403, WebFetch 403); mfa.uz (curl 503); mf.uz, minzdrav.uz, mod.uz did not connect; senat.uz loaded (curl and WebFetch) but shows no party composition; parliament.gov.uz/en loaded (curl) with no composition figures. Cabinet, leaders and sides therefore rest on Wikipedia (Cabinet of Ministers (Uzbekistan) article, with its gazeta.uz citation for party membership of ministers). Labour post is the 'Minister for Poverty Reduction and Employment' (Botir Zohidov), matched as Labour per RESEARCH.md. Senate: the Wikipedia article gives no party breakdown (84 indirectly elected, 16 appointed by the president), so the one row has side null and no party. Legislative Chamber: the script's five parties kept; all five hold cabinet posts in the Wikipedia cabinet table, so all are gov. Wikipedia's infobox heading (Government coalition 93) differs from the cabinet table for Adolat, People's Democratic and Ecological; the cabinet table was used. Presidential election 2023 is earlier than the 2024 legislative election, so last is the legislative one. Head of state and government names are from Wikipedia (official sites blocked). Position null for the Senate's single row and for Ecological Party of Uzbekistan: no Political position in the Wikipedia infobox, so left null. Senate side null: no source gives a party split of the Senate, so the single row has no side (see the note above).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Uzbekistan",
+   "https://en.wikipedia.org/wiki/Cabinet_of_Ministers_(Uzbekistan)",
+   "https://en.wikipedia.org/w/index.php?title=Cabinet_of_Ministers_(Uzbekistan)&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Senate_of_Uzbekistan&oldid=1388747715",
+   "https://en.wikipedia.org/w/index.php?title=Legislative_Chamber_of_Uzbekistan&oldid=1388747711",
+   "https://en.wikipedia.org/w/index.php?title=New_Uzbekistan_Party&oldid=1391628916",
+   "https://en.wikipedia.org/w/index.php?title=Milliy_Tiklanish&oldid=1390649397",
+   "https://en.wikipedia.org/w/index.php?title=Justice_Social_Democratic_Party&oldid=1389317656",
+   "https://en.wikipedia.org/w/index.php?title=People%27s_Democratic_Party_of_Uzbekistan&oldid=1388993781",
+   "https://president.uz/en/",
+   "https://gov.uz/en",
+   "https://senat.uz/",
+   "https://parliament.gov.uz/en/"
+  ]
+ }
+]

@@ -1,0 +1,162 @@
+[
+ {
+  "country": "Iran",
+  "territory": false,
+  "system": {
+   "value": "Unitary presidential theocratic Islamic republic under an authoritarian dictatorship",
+   "source": "https://en.wikipedia.org/wiki/Iran"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "Supreme Leader",
+    "name": "Mojtaba Khamenei",
+    "source": "https://en.wikipedia.org/wiki/Iran"
+   },
+   "headOfGovernment": {
+    "title": "President",
+    "name": "Masoud Pezeshkian",
+    "source": "https://www.president.ir/en/"
+   }
+  },
+  "ruling": {
+   "value": "No ruling party (non-partisan cabinet); Voice of the Nation is the government bloc in parliament",
+   "source": "https://en.wikipedia.org/wiki/Government_of_Masoud_Pezeshkian"
+  },
+  "chambers": [
+   {
+    "name": "Islamic Consultative Assembly",
+    "type": "unicameral",
+    "total": 290,
+    "source": "https://en.wikipedia.org/w/index.php?title=Islamic_Consultative_Assembly&oldid=1390406747",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Voice of the Nation",
+      "short": "VNC",
+      "seats": 43,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Voice_of_the_Nation&oldid=1389013119",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Islamic_Consultative_Assembly"
+     },
+     {
+      "name": "Coalition Council of Islamic Revolution Forces",
+      "short": "CCIRF",
+      "seats": 106,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Coalition_Council_of_Islamic_Revolution_Forces&oldid=1389029179",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/Islamic_Consultative_Assembly"
+     },
+     {
+      "name": "Combatant Clergy Association",
+      "short": "CCA (13) Opposition",
+      "seats": 13,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Combatant_Clergy_Association&oldid=1388986419",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/Islamic_Consultative_Assembly"
+     },
+     {
+      "name": "PAIRF (79) Independent",
+      "short": "PAIRF (79) Independent",
+      "seats": 79,
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Front_of_Islamic_Revolution_Stability&oldid=1391019662",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Islamic_Consultative_Assembly"
+     },
+     {
+      "name": "Independents",
+      "short": "Independents",
+      "seats": 44,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Islamic_Consultative_Assembly"
+     },
+     {
+      "name": "Vacant",
+      "short": "Vacant",
+      "seats": 5,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Islamic_Consultative_Assembly"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Abbas Araghchi",
+    "source": "https://en.wikipedia.org/wiki/Government_of_Masoud_Pezeshkian",
+    "note": "Foreign Affairs Minister, since 21 August 2024"
+   },
+   {
+    "role": "Defence",
+    "name": "Mehrdad Akhlaghi",
+    "source": "https://en.wikipedia.org/wiki/Government_of_Masoud_Pezeshkian",
+    "note": "Defence and Armed Forces Logistics Minister, since 18 October 2026"
+   },
+   {
+    "role": "Finance",
+    "name": "Seyed Ali Madanizadeh",
+    "source": "https://en.wikipedia.org/wiki/Government_of_Masoud_Pezeshkian",
+    "note": "Economic and Finance Affairs Minister, since 16 June 2025"
+   },
+   {
+    "role": "Interior",
+    "name": "Eskandar Momeni",
+    "source": "https://en.wikipedia.org/wiki/Government_of_Masoud_Pezeshkian",
+    "note": "Interior Minister, since 21 August 2024"
+   },
+   {
+    "role": "Labour",
+    "name": "Ahmad Meydari",
+    "source": "https://en.wikipedia.org/wiki/Government_of_Masoud_Pezeshkian",
+    "note": "Cooperatives, Labour, and Social Welfare Minister, since 21 August 2024"
+   },
+   {
+    "role": "Health",
+    "name": "Mohammad-Reza Zafarghandi",
+    "source": "https://en.wikipedia.org/wiki/Government_of_Masoud_Pezeshkian",
+    "note": "Health and Medical Education Minister, since 21 August 2024"
+   },
+   {
+    "role": "Environment",
+    "name": "Shina Ansari",
+    "source": "https://en.wikipedia.org/wiki/Government_of_Masoud_Pezeshkian",
+    "note": "Vice President for Environmental Protection Affairs (not a minister; the Department of Environment sits under the presidency), since 22 August 2024"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2024-07-05",
+    "what": "Presidential election (second round); legislative election 1 March 2024, second round 10 May 2024",
+    "source": "https://en.wikipedia.org/wiki/2024_Iranian_presidential_election"
+   },
+   "next": {
+    "date": "2028",
+    "what": "Presidential and legislative elections (year only; no date set)",
+    "source": "https://en.wikipedia.org/wiki/Islamic_Consultative_Assembly"
+   }
+  },
+  "notes": "Chamber: the script's party rows were wrong. Its \"By party\" list double counts (Independents 254 plus the sub-party rows) and it put the 79 PAIRF seats on the CCA row and 79 on a Confidence and supply row. Rebuilt on Wikipedia's \"By coalition\" headings, which sum to 290: VNC 43 (Government), CCIRF 106 and CCA 13 (confidence and supply), PAIRF 79 (Opposition), Independents 44, Vacant 5. The \"By faction\" headings (198/43/44/5) do not map onto government sides, so they were not used. Position for PAIRF uses the Front of Islamic Revolution Stability article (the same organisation) from the script. Majlis composition not confirmed officially: majlis.ir and en.majlis.ir did not connect to curl. Leaders: president.ir/en loaded and names President Pezeshkian; the Supreme Leader comes from Wikipedia (leader.ir/en returned 403). The Wikipedia Iran infobox and the government article say Ali Khamenei was assassinated and an Interim Leadership Council held the office before Mojtaba Khamenei; the page gives him as current holder. Cabinet: all posts are Wikipedia fallback (Government of Masoud Pezeshkian, wikitext read 2026-12-21). Official pages tried: president.ir/en/cabinet (empty shell), dolat.ir (JavaScript shell), mefa.ir (loaded, Persian, no minister names in static HTML), mfa.gov.ir (redirect not followed), moi.ir (403), mod.gov.ir, behdasht.gov.ir, mcls.gov.ir (no connection). There is no Environment minister: the post is the Vice President for Environmental Protection Affairs, shown with that title. Ruling: no party; the cabinet is listed as non-partisan in the Wikipedia article, and Voice of the Nation is the government bloc. Elections: last = presidential second round 5 July 2024 (later than the 1 March / 10 May 2024 legislative vote). Next: 2028 for both, year only (ICA infobox next_election 2028; 2024 presidential article next_election 2028). The Iranian Interior Ministry election calendar was not reachable. Second pass: the Majlis coalition headings were re-read in the English Wikipedia wikitext (Islamic Consultative Assembly, read 2026-12-21): \"Government (43)\" VNC, \"Confidence and supply (119)\" CCIRF 106 and CCA 13, \"Opposition (79)\" PAIRF, Independent 44, Vacant 5 = 290. Sides kept as in the first pass. The same article says the parliament was shut down in 2026 after the outbreak of the Iran war and had not reopened in its text; the seats shown are the last elected composition. PAIRF position: the Front of Islamic Revolution Stability infobox gives Far-right (its citation is marked old in the wikitext comment); kept. Checker flags (if any) are explained above. THIRD PASS (T001). Status of the Majlis (issue 1): not dissolved, and the seats stay as last elected. Wikipedia's article (raw wikitext read 2026-12-21, section '2026 shutdown and claimed coup d'etat') says the parliament was shut down after the 2026 Iran war broke out; in-person sittings were suspended from 28 February 2026. Tasnim (14 July 2026, opened) reports the first in-person public sitting since 28 February, with 255 lawmakers, and says the Parliament held eight virtual meetings with ministers during the gap; it does not use the word suspended. Iran International (16 December 2026, opened) reports a session on 13 December 2026 at which 277 lawmakers were present and the motion to impeach Labour Minister Ahmad Meydari was rejected (144 against, 116 for), with the President addressing it, so the chamber is sitting as of that date. Majlis official sites (parliran.ir, majlis.ir) did not connect to curl; the status comes from the two news reports and Wikipedia. Sides (issue 2): the Wikipedia article's 'By coalition' headings state them in so many words: Government (43) VNC; Confidence and supply (119) CCIRF 106 and CCA 13; Opposition (79) PAIRF; Independent (44); Vacant (5). The sideSource is that article, so the sides stay. PAIRF position (issue 2): the Front of Islamic Revolution Stability article (opened 2026-12-21, its own article, short name PAIRF) gives Far-right in its infobox; the old-citation comment in the infobox concerns leader names only, so the position stays. Gap: the Majlis composition is the last elected one, not confirmed by the parliament's own site; the seats shown are the last elected composition (2024 election), as the Wikipedia infobox gives them.",
+  "sources": [
+   "https://en.wikipedia.org/w/index.php?title=Islamic_Consultative_Assembly&oldid=1390406747",
+   "https://en.wikipedia.org/wiki/2024_Iranian_presidential_election",
+   "https://en.wikipedia.org/wiki/Front_of_Islamic_Revolution_Stability",
+   "https://en.wikipedia.org/wiki/Government_of_Masoud_Pezeshkian",
+   "https://en.wikipedia.org/wiki/Iran",
+   "https://en.wikipedia.org/wiki/Islamic_Consultative_Assembly",
+   "https://www.president.ir/en/",
+   "https://www.president.ir/en/cabinet",
+   "https://www.tasnimnews.ir/en/news/2026/07/14/3647013/iranian-parliament-convenes-after-135-days/amp",
+   "https://iranintl.com/en/202612161598",
+   "https://en.wikipedia.org/w/index.php?title=Islamic_Consultative_Assembly&action=raw"
+  ]
+ }
+]

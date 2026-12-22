@@ -1,0 +1,384 @@
+[
+ {
+  "country": "Cameroon",
+  "system": {
+   "value": "Unitary presidential republic (dominant-party, authoritarian)",
+   "source": "https://en.wikipedia.org/w/index.php?title=Cameroon&action=raw"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Paul Biya",
+    "source": "https://www.prc.cm"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Joseph Dion Ngute",
+    "source": "https://en.wikipedia.org/w/index.php?title=Prime_Minister_of_Cameroon&action=raw"
+   }
+  },
+  "ruling": {
+   "value": "Cameroon People's Democratic Movement (CPDM)",
+   "source": "https://en.wikipedia.org/w/index.php?title=Ngute_government&action=raw"
+  },
+  "chambers": [
+   {
+    "name": "Senate",
+    "type": "upper",
+    "total": 100,
+    "source": "https://en.wikipedia.org/w/index.php?title=Senate_%28Cameroon%29&oldid=1388757066",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Cameroon People's Democratic Movement",
+      "short": "CPDM",
+      "seats": 94,
+      "position": "big-tent",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Cameroon_People%27s_Democratic_Movement&oldid=1388968893",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Ngute_government&action=raw"
+     },
+     {
+      "name": "National Union for Democracy and Progress",
+      "short": "NUDP",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Ngute_government&action=raw"
+     },
+     {
+      "name": "Front for the National Salvation of Cameroon",
+      "short": "CNSF",
+      "seats": 1,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Cameroon_National_Salvation_Front&oldid=1389040334",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Ngute_government&action=raw"
+     },
+     {
+      "name": "Social Democratic Front",
+      "short": "SDF",
+      "seats": 1,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Social_Democratic_Front_%28Cameroon%29&oldid=1388969114",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Ngute_government&action=raw"
+     },
+     {
+      "name": "Movement for the Defence of the Republic",
+      "short": "MDR",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Ngute_government&action=raw"
+     },
+     {
+      "name": "Alliance for Democracy and Development",
+      "short": "NADP",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Ngute_government&action=raw"
+     },
+     {
+      "name": "Union of the Peoples of Cameroon",
+      "short": "UPC",
+      "seats": 1,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Union_of_the_Peoples_of_Cameroon&oldid=1392387823",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Ngute_government&action=raw"
+     }
+    ],
+    "asOf": "2026-12-21"
+   },
+   {
+    "name": "National Assembly",
+    "type": "lower",
+    "total": 180,
+    "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Cameroon%29&oldid=1388747252",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Cameroon People's Democratic Movement",
+      "short": "CPDM",
+      "seats": 152,
+      "position": "big-tent",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Cameroon_People%27s_Democratic_Movement&oldid=1388968893",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Ngute_government&action=raw"
+     },
+     {
+      "name": "National Union for Democracy and Progress",
+      "short": "UNDP",
+      "seats": 7,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Ngute_government&action=raw"
+     },
+     {
+      "name": "Social Democratic Front",
+      "short": "SDF",
+      "seats": 5,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Social_Democratic_Front_%28Cameroon%29&oldid=1388969114",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Ngute_government&action=raw"
+     },
+     {
+      "name": "Cameroonian Party for National Reconciliation",
+      "short": "CPNR",
+      "seats": 5,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Cameroonian_Party_for_National_Reconciliation&oldid=1391355468",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Ngute_government&action=raw"
+     },
+     {
+      "name": "Cameroon Democratic Union",
+      "short": "UDC",
+      "seats": 4,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Ngute_government&action=raw"
+     },
+     {
+      "name": "Front for the National Salvation of Cameroon",
+      "short": "FNSC",
+      "seats": 3,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Cameroon_National_Salvation_Front&oldid=1389040334",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Ngute_government&action=raw"
+     },
+     {
+      "name": "Movement for the Defence of the Republic",
+      "short": "MDR",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Ngute_government&action=raw"
+     },
+     {
+      "name": "Union of Socialist Movements",
+      "short": "USM",
+      "seats": 2,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Union_of_Socialist_Movements&oldid=1389040338",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Ngute_government&action=raw"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Lejeune Mbella Mbella",
+    "source": "https://en.wikipedia.org/w/index.php?title=Ngute_government&action=raw",
+    "note": "Minister of Foreign Affairs (Wikipedia table)"
+   },
+   {
+    "role": "Defence",
+    "name": "Joseph Beti Assomo",
+    "source": "https://en.wikipedia.org/w/index.php?title=Ngute_government&action=raw",
+    "note": "Minister Delegate to the Presidency in charge of Defence"
+   },
+   {
+    "role": "Finance",
+    "name": "Louis-Paul Motazé",
+    "source": "https://en.wikipedia.org/w/index.php?title=Ngute_government&action=raw",
+    "note": "title as listed in the table ('Minister of Finance'); unverified, see notes"
+   },
+   {
+    "role": "Interior",
+    "name": "Paul Atanga Nji",
+    "source": "https://en.wikipedia.org/w/index.php?title=Ngute_government&action=raw",
+    "note": "Minister for Territorial Administration (Interior equivalent)"
+   },
+   {
+    "role": "Labour",
+    "name": "Grégoire Owona",
+    "source": "https://en.wikipedia.org/w/index.php?title=Ngute_government&action=raw",
+    "note": "Minister of Labor and Social Security; Employment & Vocational Training: Moununa Foutsou (acting) since 24 June 2025"
+   },
+   {
+    "role": "Health",
+    "name": "Madeleine Tchuente",
+    "source": "https://en.wikipedia.org/w/index.php?title=Ngute_government&action=raw",
+    "note": "Minister of Public Health"
+   },
+   {
+    "role": "Environment",
+    "name": "Pierre Hélé",
+    "source": "https://en.wikipedia.org/w/index.php?title=Ngute_government&action=raw",
+    "note": "Minister of Environment, Nature Protection and Sustainable Development"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-10-12",
+    "what": "Presidential election",
+    "source": "https://en.wikipedia.org/w/index.php?title=2025_Cameroonian_presidential_election&action=raw"
+   },
+   "next": {
+    "date": "2027",
+    "what": "Legislative election (no date set; the 2026 article redirects to 2027)",
+    "source": "https://en.wikipedia.org/w/index.php?title=2026_Cameroonian_parliamentary_election&action=raw"
+   }
+  },
+  "notes": "Official pages tried (curl and WebFetch): prc.cm (loads, no government list or PM), spm.gov.cm (loads, no names), assnat.cm and senat.cm (load, no composition figures found), minsante.cm (loads, no minister), elecam.cm (loads, thin). Ministers and the PM come from the English Wikipedia 'Ngute government' table (undated; it mixes 2019 entries with 2025 changes) and 'Prime Minister of Cameroon' article; treat as Wikipedia fallback and verify with the government decree. Finance: the table lists Louis-Paul Motazé under 'Minister of Finance' and Yaouba Abdoulaye as Minister Delegate; unverified. Chambers: seats kept from the script (Wikipedia, 2020 election). Wikipedia's Cameroon article gives 17 March 2026 for the legislative election, but the 2026 article redirects to 2027; no certified 2026 result found, so the 2020 composition is kept and next is 2027 with no date. Side: UNDP and FSNC moved to opposition in 2025 per the Ngute government article (opposition list). Positions null with no infobox position: NUDP/UNDP, MDR, NADP, UDC (no position given by the script's Wikipedia read). ",
+  "sources": [
+   "https://www.prc.cm",
+   "https://www.spm.gov.cm",
+   "https://www.assnat.cm",
+   "https://www.senat.cm",
+   "https://www.minsante.cm",
+   "https://www.elecam.cm",
+   "https://en.wikipedia.org/w/index.php?title=Cameroon&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Ngute_government&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Prime_Minister_of_Cameroon&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Joseph_Ngute&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=2025_Cameroonian_presidential_election&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=2026_Cameroonian_parliamentary_election&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Senate_(Cameroon)&action=raw"
+  ]
+ },
+ {
+  "country": "North Korea",
+  "system": {
+   "value": "Unitary one-party socialist republic",
+   "source": "https://en.wikipedia.org/w/index.php?title=North_Korea&action=raw"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President of State Affairs (head of state)",
+    "name": "Kim Jong Un",
+    "source": "https://en.wikipedia.org/w/index.php?title=North_Korea&action=raw"
+   },
+   "headOfGovernment": {
+    "title": "Premier",
+    "name": "Pak Thae-song",
+    "source": "https://en.wikipedia.org/w/index.php?title=Premier_of_North_Korea&action=raw"
+   }
+  },
+  "ruling": {
+   "value": "Workers' Party of Korea (monopoly coalition with the Social Democratic Party and Chondoist Chongu Party)",
+   "source": "https://en.wikipedia.org/w/index.php?title=Supreme_People%27s_Assembly&action=raw"
+  },
+  "chambers": [
+   {
+    "name": "Supreme People's Assembly",
+    "type": "unicameral",
+    "total": 687,
+    "source": "https://en.wikipedia.org/w/index.php?title=Supreme_People%27s_Assembly&oldid=1392538342",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Workers' Party of Korea",
+      "short": "WPK",
+      "seats": 671,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Supreme_People%27s_Assembly&action=raw"
+     },
+     {
+      "name": "Social organizations",
+      "short": "Social organizations",
+      "seats": 10,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Supreme_People%27s_Assembly&action=raw"
+     },
+     {
+      "name": "Friendly parties and religious organizations",
+      "short": "Friendly parties and religious organizations",
+      "seats": 6,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/w/index.php?title=Supreme_People%27s_Assembly&action=raw"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Choe Son-hui",
+    "source": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_North_Korea&action=raw",
+    "note": "Minister of Foreign Affairs since 8 June 2022 (table)"
+   },
+   {
+    "role": "Defence",
+    "name": "Kim Song-gi",
+    "source": "https://en.wikipedia.org/w/index.php?title=Ministry_of_National_Defence_(North_Korea)&action=raw",
+    "note": "Minister of National Defence; the ministry sits under the State Affairs Commission, not in the cabinet table"
+   },
+   {
+    "role": "Finance",
+    "name": "Ri Myong-guk",
+    "source": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_North_Korea&action=raw",
+    "note": "Minister of Finance (table, took office 1 July 2024)"
+   },
+   {
+    "role": "Interior",
+    "name": "Pang Tu-sop",
+    "source": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_North_Korea&action=raw",
+    "note": "Minister of Public Security (Ministry of Social Security)"
+   },
+   {
+    "role": "Labour",
+    "name": "Jin Kum-song",
+    "source": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_North_Korea&action=raw",
+    "note": "Minister of Labor"
+   },
+   {
+    "role": "Health",
+    "name": "Kim Tu-won",
+    "source": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_North_Korea&action=raw",
+    "note": "Minister of Public Health"
+   },
+   {
+    "role": "Environment",
+    "name": "Yang Yong-jin",
+    "source": "https://en.wikipedia.org/w/index.php?title=Cabinet_of_North_Korea&action=raw",
+    "note": "Minister of Land and Environment Protection"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2026-03-15",
+    "what": "Supreme People's Assembly election (15th)",
+    "source": "https://en.wikipedia.org/w/index.php?title=Supreme_People%27s_Assembly&action=raw"
+   },
+   "next": {
+    "date": "2031",
+    "what": "Supreme People's Assembly election (five-year term; no date set)",
+    "source": "https://en.wikipedia.org/w/index.php?title=Supreme_People%27s_Assembly&action=raw"
+   }
+  },
+  "notes": "Official pages tried: mfa.gov.kp (loads, no cabinet list), naenara.com.kp (loads, no cabinet list), kcnawatch.org (loads; cabinet article not readable by curl). Cabinet, premier and defence minister come from Wikipedia (Cabinet of North Korea table as of 22 March 2026, citing KCNA Watch; Premier of North Korea; Ministry of National Defence). Wikipedia fallback. Single party with allied parties: all seats in the SPA are in the monopoly coalition, so all three rows are gov. Position null for WPK, Social organizations and Friendly parties (no infobox position); a note, not guessed. Election: the SPA article's infobox lists 15 March 2026 as last_election1 and 22 June 2026 in election1 (unclear); the article text says the most recent election was in 2026. Kept 15 March 2026 as the last date, unverified against an official source. Next: five-year term, 2031. Premier article: Pak Thae-song since 29 December 2024 (KCNA Watch). Kim Jong Un is President of State Affairs (head of state since 2019).",
+  "sources": [
+   "http://www.mfa.gov.kp",
+   "http://www.naenara.com.kp",
+   "https://kcnawatch.org",
+   "https://en.wikipedia.org/w/index.php?title=Cabinet_of_North_Korea&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Supreme_People%27s_Assembly&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=North_Korea&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Premier_of_North_Korea&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Ministry_of_National_Defence_(North_Korea)&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Choe_Son-hui&action=raw"
+  ]
+ }
+]

@@ -1,0 +1,396 @@
+{
+ "job": "P016",
+ "countries": [
+  {
+   "country": "Australia",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Australia&oldid=1392245084",
+    "chambers": [
+     {
+      "name": "Australian Senate",
+      "article": "Australian Senate",
+      "type": "upper",
+      "total": 76,
+      "source": "https://en.wikipedia.org/w/index.php?title=Australian_Senate&oldid=1389517197",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Australian Labor Party",
+        "short": "Labor",
+        "seats": 30,
+        "article": "Australian Labor Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (30)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Australian_Labor_Party&oldid=1392520668"
+       },
+       {
+        "name": "Liberal Party of Australia",
+        "short": "Liberal",
+        "seats": 22,
+        "article": "Liberal Party of Australia",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (26)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Liberal_Party_of_Australia&oldid=1390675580"
+       },
+       {
+        "name": "National Party of Australia",
+        "short": "National",
+        "seats": 4,
+        "article": "National Party of Australia",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (26)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Party_of_Australia&oldid=1391491454"
+       },
+       {
+        "name": "Australian Greens",
+        "short": "Greens",
+        "seats": 10,
+        "article": "Australian Greens",
+        "wikiBloc": "none",
+        "wikiHeading": "Crossbench (20)",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Australian_Greens&oldid=1392580075"
+       },
+       {
+        "name": "One Nation",
+        "short": "One Nation",
+        "seats": 5,
+        "article": "One Nation",
+        "wikiBloc": "none",
+        "wikiHeading": "Crossbench (20)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=One_Nation&oldid=1392245274"
+       },
+       {
+        "name": "Jacqui Lambie Network",
+        "short": "Lambie Network",
+        "seats": 1,
+        "article": "Jacqui Lambie Network",
+        "wikiBloc": "none",
+        "wikiHeading": "Crossbench (20)",
+        "position": "big-tent",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Jacqui_Lambie_Network&oldid=1389921796"
+       },
+       {
+        "name": "United Australia Party",
+        "short": "United Australia",
+        "seats": 1,
+        "article": "United Australia Party (2013)",
+        "wikiBloc": "none",
+        "wikiHeading": "Crossbench (20)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=United_Australia_Party_%282013%29&oldid=1390935541"
+       },
+       {
+        "name": "Australia's Voice",
+        "short": "Australia's Voice",
+        "seats": 1,
+        "article": "Australia's Voice",
+        "wikiBloc": "none",
+        "wikiHeading": "Crossbench (20)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 2,
+        "article": "Independent politician",
+        "wikiBloc": "none",
+        "wikiHeading": "Crossbench (20)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     },
+     {
+      "name": "Australian House of Representatives",
+      "article": "Australian House of Representatives",
+      "type": "lower",
+      "total": 150,
+      "source": "https://en.wikipedia.org/w/index.php?title=Australian_House_of_Representatives&oldid=1389346991",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Australian Labor Party",
+        "short": "Labor",
+        "seats": 94,
+        "article": "Australian Labor Party",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (94)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Australian_Labor_Party&oldid=1392520668"
+       },
+       {
+        "name": "Liberal Party of Australia",
+        "short": "Liberal",
+        "seats": 27,
+        "article": "Liberal Party of Australia",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (41)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Liberal_Party_of_Australia&oldid=1390675580"
+       },
+       {
+        "name": "National Party of Australia",
+        "short": "National",
+        "seats": 14,
+        "article": "National Party of Australia",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (41)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Party_of_Australia&oldid=1391491454"
+       },
+       {
+        "name": "One Nation",
+        "short": "One Nation",
+        "seats": 2,
+        "article": "One Nation",
+        "wikiBloc": "none",
+        "wikiHeading": "Crossbench (15)",
+        "position": "right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=One_Nation&oldid=1392245274"
+       },
+       {
+        "name": "Community Strong Australia",
+        "short": "Community Strong",
+        "seats": 2,
+        "article": "Community Strong Australia",
+        "wikiBloc": "none",
+        "wikiHeading": "Crossbench (15)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Community_Strong_Party&oldid=1392542589"
+       },
+       {
+        "name": "Australian Greens",
+        "short": "Greens",
+        "seats": 1,
+        "article": "Australian Greens",
+        "wikiBloc": "none",
+        "wikiHeading": "Crossbench (15)",
+        "position": "left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Australian_Greens&oldid=1392580075"
+       },
+       {
+        "name": "Katter's Australian Party",
+        "short": "Katter's Australian",
+        "seats": 1,
+        "article": "Katter's Australian Party",
+        "wikiBloc": "none",
+        "wikiHeading": "Crossbench (15)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Centre Alliance",
+        "short": "Centre Alliance",
+        "seats": 1,
+        "article": "Centre Alliance",
+        "wikiBloc": "none",
+        "wikiHeading": "Crossbench (15)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Centre_Alliance&oldid=1389375474"
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 8,
+        "article": "Independent politician",
+        "wikiBloc": "none",
+        "wikiHeading": "Crossbench (15)",
+        "position": null,
+        "positionSource": null
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  },
+  {
+   "country": "Mauritania",
+   "territory": false,
+   "script": {
+    "countrySource": "https://en.wikipedia.org/w/index.php?title=Mauritania&oldid=1392145839",
+    "chambers": [
+     {
+      "name": "National Assembly",
+      "article": "National Assembly (Mauritania)",
+      "type": "unicameral",
+      "total": 176,
+      "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Mauritania%29&oldid=1388746654",
+      "sourceType": "wikipedia",
+      "parties": [
+       {
+        "name": "Equity Party",
+        "short": "El Insaf",
+        "seats": 107,
+        "article": "Equity Party (Mauritania)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (129)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Union for Democracy and Progress",
+        "short": "UDP",
+        "seats": 10,
+        "article": "Union for Democracy and Progress",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (129)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Union_for_Democracy_and_Progress&oldid=1388982453"
+       },
+       {
+        "name": "National Democratic Alliance",
+        "short": "AND",
+        "seats": 6,
+        "article": "National Democratic Alliance (Mauritania)",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (129)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=National_Democratic_Alliance_%28Mauritania%29&oldid=1389034998"
+       },
+       {
+        "name": "El Islah",
+        "short": "El Islah",
+        "seats": 6,
+        "article": "El Islah",
+        "wikiBloc": "gov",
+        "wikiHeading": "Government (129)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "El Karama",
+        "short": "El Karama",
+        "seats": 5,
+        "article": "El Karama",
+        "wikiBloc": "support",
+        "wikiHeading": "Confidence and supply (19)",
+        "position": "centre",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=El_Karama&oldid=1389018441"
+       },
+       {
+        "name": "Mauritanian Party of Union and Change",
+        "short": "HATEM",
+        "seats": 3,
+        "article": "Mauritanian Party of Union and Change",
+        "wikiBloc": "support",
+        "wikiHeading": "Confidence and supply (19)",
+        "position": "centre-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Mauritanian_Party_of_Union_and_Change&oldid=1389000381"
+       },
+       {
+        "name": "El Vadila",
+        "short": "El Vadila",
+        "seats": 2,
+        "article": "El Vadila",
+        "wikiBloc": "support",
+        "wikiHeading": "Confidence and supply (19)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Independent",
+        "short": "Independent",
+        "seats": 1,
+        "article": null,
+        "wikiBloc": "support",
+        "wikiHeading": "Confidence and supply (19)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Nida El Watan",
+        "short": "Nida El Watan",
+        "seats": 5,
+        "article": "Nida El Watan",
+        "wikiBloc": "support",
+        "wikiHeading": "Confidence and supply (19)",
+        "position": "far-right",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Nida_El_Watan&oldid=1389038003"
+       },
+       {
+        "name": "HIWAR",
+        "short": "HIWAR",
+        "seats": 3,
+        "article": null,
+        "wikiBloc": "support",
+        "wikiHeading": "Confidence and supply (19)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "National Rally for Reform and Development",
+        "short": "Tewassoul",
+        "seats": 11,
+        "article": "National Rally for Reform and Development",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (28)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Democratic Alternation Pole",
+        "short": "Sawab–RAG",
+        "seats": 5,
+        "article": "Democratic Alternation Pole",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (28)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "Alliance for Justice and Democracy/Movement for Renewal",
+        "short": "AJD/MR+",
+        "seats": 4,
+        "article": "Alliance for Justice and Democracy/Movement for Renewal",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (28)",
+        "position": null,
+        "positionSource": null
+       },
+       {
+        "name": "State of Justice Coalition",
+        "short": "State of Justice",
+        "seats": 1,
+        "article": "State of Justice Coalition",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (28)",
+        "position": "big-tent",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=State_of_Justice_Coalition&oldid=1389034691"
+       },
+       {
+        "name": "Hope Mauritania",
+        "short": "Hope Mauritania",
+        "seats": 5,
+        "article": "Hope Mauritania",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (28)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Hope_Mauritania&oldid=1389034845"
+       },
+       {
+        "name": "Alliance of People's Forces",
+        "short": "People's Forces",
+        "seats": 2,
+        "article": "Alliance of People's Forces",
+        "wikiBloc": "opp",
+        "wikiHeading": "Opposition (28)",
+        "position": "centre-left",
+        "positionSource": "https://en.wikipedia.org/w/index.php?title=Alliance_of_People%27s_Forces&oldid=1389038860"
+       }
+      ],
+      "flags": []
+     }
+    ]
+   }
+  }
+ ]
+}

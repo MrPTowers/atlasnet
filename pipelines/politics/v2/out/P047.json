@@ -1,0 +1,695 @@
+[
+ {
+  "country": "Congo",
+  "system": {
+   "value": "Unitary semi-presidential republic",
+   "source": "https://en.wikipedia.org/wiki/Politics_of_the_Republic_of_the_Congo"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Denis Sassou N'Guesso",
+    "source": "https://www.presidence.cg/"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister, Head of Government",
+    "name": "Anatole Collinet Makosso",
+    "source": "https://gouvernement.cg/"
+   }
+  },
+  "ruling": {
+   "value": "Congolese Party of Labour (PCT)-led coalition",
+   "source": "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso%27s_government"
+  },
+  "chambers": [
+   {
+    "name": "Senate",
+    "type": "upper",
+    "total": 72,
+    "source": "https://en.wikipedia.org/w/index.php?title=2023_Republic_of_the_Congo_Senate_election&action=raw",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Congolese Party of Labour",
+      "short": "PCT",
+      "seats": 52,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Congolese_Party_of_Labour&oldid=1388976571",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso%27s_government"
+     },
+     {
+      "name": "Rally for Democracy and Social Progress",
+      "short": "RDPS",
+      "seats": 3,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Rally_for_Democracy_and_Social_Progress&oldid=1389000950",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso%27s_government"
+     },
+     {
+      "name": "Action and Renewal Movement",
+      "short": "MAR",
+      "seats": 2,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Action_and_Renewal_Movement&oldid=1389000942",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso%27s_government"
+     },
+     {
+      "name": "Club 2002 – Party for the Unity of the Republic",
+      "short": "Club 2002",
+      "seats": 2,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Club_2002_%E2%80%93_Party_for_the_Unity_and_the_Republic&oldid=1389000946",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso%27s_government"
+     },
+     {
+      "name": "Pan-African Union for Social Democracy",
+      "short": "UPADS",
+      "seats": 1,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Pan-African_Union_for_Social_Democracy&oldid=1388977008",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Republic_of_the_Congo)"
+     },
+     {
+      "name": "PRL",
+      "short": "PRL",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Republic_of_the_Congo)"
+     },
+     {
+      "name": "UDLC",
+      "short": "UDLC",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Republic_of_the_Congo)"
+     },
+     {
+      "name": "MCDDI",
+      "short": "MCDDI",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Republic_of_the_Congo)"
+     },
+     {
+      "name": "LCEM",
+      "short": "LCEM",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Republic_of_the_Congo)"
+     },
+     {
+      "name": "Independents",
+      "short": "Independents",
+      "seats": 7,
+      "position": null,
+      "positionSource": null,
+      "side": "none"
+     },
+     {
+      "name": "Citizen Rally",
+      "short": "RC",
+      "seats": 1,
+      "position": null,
+      "side": "gov",
+      "sideSource": "https://gouvernement.cg/membres-du-gouvernement/"
+     }
+    ],
+    "asOf": "2026-12-21"
+   },
+   {
+    "name": "National Assembly",
+    "type": "lower",
+    "total": 151,
+    "source": "https://en.wikipedia.org/wiki/National_Assembly_(Republic_of_the_Congo)",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Congolese Party of Labour",
+      "short": "PCT",
+      "seats": 112,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Congolese_Party_of_Labour&oldid=1388976571",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso%27s_government"
+     },
+     {
+      "name": "Action and Renewal Movement",
+      "short": "MAR",
+      "seats": 4,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Action_and_Renewal_Movement&oldid=1389000942",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso%27s_government"
+     },
+     {
+      "name": "Club 2002 – Party for the Unity and the Republic",
+      "short": "Club 2002",
+      "seats": 2,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Club_2002_%E2%80%93_Party_for_the_Unity_and_the_Republic&oldid=1389000946",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso%27s_government"
+     },
+     {
+      "name": "Rally for Democracy and Social Progress",
+      "short": "RDPS",
+      "seats": 2,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Rally_for_Democracy_and_Social_Progress&oldid=1389000950",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso%27s_government"
+     },
+     {
+      "name": "Perspectives and Realities Club",
+      "short": "CPR",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Republic_of_the_Congo)"
+     },
+     {
+      "name": "Union for the Reconstruction and Development of Congo",
+      "short": "URDP",
+      "seats": 1,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Union_for_the_Reconstruction_and_Development_of_Congo&oldid=1389040991",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Republic_of_the_Congo)"
+     },
+     {
+      "name": "Citizen Rally",
+      "short": "RC",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://gouvernement.cg/membres-du-gouvernement/"
+     },
+     {
+      "name": "Pan-African Union for Social Democracy",
+      "short": "UPADS",
+      "seats": 7,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Pan-African_Union_for_Social_Democracy&oldid=1388977008",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Republic_of_the_Congo)"
+     },
+     {
+      "name": "Union of Humanist Democrats-Yuki",
+      "short": "UDH-Yuki",
+      "seats": 7,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Union_of_Humanist_Democrats-Yuki&oldid=1389034786",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Republic_of_the_Congo)"
+     },
+     {
+      "name": "MUST",
+      "short": "MUST",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Republic_of_the_Congo)"
+     },
+     {
+      "name": "Congolese Movement for Democracy and Integral Development",
+      "short": "MCDDI",
+      "seats": 1,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Congolese_Movement_for_Democracy_and_Integral_Development&oldid=1389000938",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Republic_of_the_Congo)"
+     },
+     {
+      "name": "Republican and Liberal Party",
+      "short": "PRL",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Republic_of_the_Congo)"
+     },
+     {
+      "name": "Dynamic for the Republic and Recovery",
+      "short": "DRD",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Republic_of_the_Congo)"
+     },
+     {
+      "name": "Permanent Action for the Congo",
+      "short": "APC",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Republic_of_the_Congo)"
+     },
+     {
+      "name": "Movement for Democracy and Progress",
+      "short": "MDP",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Republic_of_the_Congo)"
+     },
+     {
+      "name": "Independents",
+      "short": "Independents",
+      "seats": 6,
+      "position": null,
+      "positionSource": null,
+      "side": "none"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Constant Serge Bounda",
+    "source": "https://gouvernement.cg/membres-du-gouvernement/",
+    "note": "Minister of Foreign Affairs, Francophonie and Congolese Abroad"
+   },
+   {
+    "role": "Defence",
+    "name": "Raymond Zéphirin Mboulou",
+    "source": "https://gouvernement.cg/membres-du-gouvernement/",
+    "note": "Minister of National Defence"
+   },
+   {
+    "role": "Finance",
+    "name": "Christian Yoka",
+    "source": "https://gouvernement.cg/membres-du-gouvernement/",
+    "note": "Minister of Finance, Budget and Public Portfolio"
+   },
+   {
+    "role": "Interior",
+    "name": "Jean Ollessongo Ondaye",
+    "source": "https://gouvernement.cg/membres-du-gouvernement/",
+    "note": "Minister of the Interior and Decentralisation"
+   },
+   {
+    "role": "Labour",
+    "name": "Pierre Mabiala",
+    "source": "https://gouvernement.cg/membres-du-gouvernement/",
+    "note": "Minister of State, Public Service, Labour and Social Dialogue"
+   },
+   {
+    "role": "Health",
+    "name": "Jean Rosaire Ibara",
+    "source": "https://gouvernement.cg/membres-du-gouvernement/",
+    "note": "Minister of Health and Population"
+   },
+   {
+    "role": "Environment",
+    "name": "Arlette Soudan-Nonault",
+    "source": "https://gouvernement.cg/membres-du-gouvernement/",
+    "note": "Minister of Environment, Congo Basin and Sustainable Development"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2026-03-15",
+    "what": "Presidential election",
+    "source": "https://en.wikipedia.org/wiki/2026_Republic_of_the_Congo_presidential_election"
+   },
+   "next": {
+    "date": "2027",
+    "what": "Legislative election (National Assembly, 5-year term from July 2022; no date set)",
+    "source": "https://en.wikipedia.org/wiki/National_Assembly_(Republic_of_the_Congo)"
+   }
+  },
+  "notes": "Official sites loaded with curl: presidence.cg (head of state) and gouvernement.cg (PM, members page). assemblee-nationale.cg is under maintenance; senat.cg, assnat.cg and conel.cg did not respond, so chamber seats are Wikipedia (NA infobox; Senate from the 2023 Senate election infobox). Senate: the script's rows added to 71 of 72; the 2023 infobox lists Citizen Rally with 1 seat, added. RC (Citizen Rally): side gov, not the script's support, because its president Claude Alphonse Nsilou is a minister on the official members page (Wikipedia RC article: served in government since 2002). Presidential 15 March 2026 (Wikipedia; certification not checked). Legislative 2022 (10 and 31 July); next 2027, no date set. Positions null where the Wikipedia infobox has no 'Political position' field (not checked party by party). Parties outside the government and support blocs are opp, per the rules (PRL, DRD, APC, MDP, LCEM, UDLC, MUST).",
+  "sources": [
+   "https://www.presidence.cg/",
+   "https://gouvernement.cg/",
+   "https://gouvernement.cg/membres-du-gouvernement/",
+   "https://www.assemblee-nationale.cg",
+   "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso%27s_government",
+   "https://en.wikipedia.org/wiki/National_Assembly_(Republic_of_the_Congo)",
+   "https://en.wikipedia.org/w/index.php?title=2023_Republic_of_the_Congo_Senate_election&action=raw",
+   "https://en.wikipedia.org/wiki/Politics_of_the_Republic_of_the_Congo",
+   "https://en.wikipedia.org/wiki/2026_Republic_of_the_Congo_presidential_election"
+  ]
+ },
+ {
+  "country": "Papua New Guinea",
+  "system": {
+   "value": "Parliamentary constitutional monarchy (Commonwealth realm)",
+   "source": "https://en.wikipedia.org/wiki/Politics_of_Papua_New_Guinea"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "Monarch (King, represented by the Governor-General Sir Bob Dadae)",
+    "name": "Charles III",
+    "source": "https://en.wikipedia.org/wiki/Politics_of_Papua_New_Guinea"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "James Marape",
+    "source": "https://www.pmnec.gov.pg/"
+   }
+  },
+  "ruling": {
+   "value": "Pangu Pati-led government coalition (102 seats)",
+   "source": "https://en.wikipedia.org/wiki/National_Parliament_of_Papua_New_Guinea"
+  },
+  "chambers": [
+   {
+    "name": "National Parliament of Papua New Guinea",
+    "type": "unicameral",
+    "total": 118,
+    "source": "https://en.wikipedia.org/wiki/National_Parliament_of_Papua_New_Guinea",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Pangu Pati",
+      "short": "Pangu Pati",
+      "seats": 42,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso%27s_government"
+     },
+     {
+      "name": "United Resources Party",
+      "short": "United Resources",
+      "seats": 12,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso%27s_government"
+     },
+     {
+      "name": "Independents",
+      "short": "Independents",
+      "seats": 8,
+      "position": null,
+      "positionSource": null,
+      "side": "none"
+     },
+     {
+      "name": "National Alliance Party",
+      "short": "National Alliance",
+      "seats": 4,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso%27s_government"
+     },
+     {
+      "name": "People's Party",
+      "short": "People's Party",
+      "seats": 4,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso%27s_government"
+     },
+     {
+      "name": "Social Democratic Party",
+      "short": "Social Democratic",
+      "seats": 4,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Social_Democratic_Party_%28Papua_New_Guinea%29&oldid=1389009618",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso%27s_government"
+     },
+     {
+      "name": "People's First Party",
+      "short": "People's First",
+      "seats": 4,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso%27s_government"
+     },
+     {
+      "name": "National Party",
+      "short": "National Party",
+      "seats": 3,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso%27s_government"
+     },
+     {
+      "name": "Papua New Guinea Party",
+      "short": "PNG Party",
+      "seats": 3,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso%27s_government"
+     },
+     {
+      "name": "United Labour Party",
+      "short": "United Labour",
+      "seats": 3,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso%27s_government"
+     },
+     {
+      "name": "Advance PNG",
+      "short": "Advance PNG",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso%27s_government"
+     },
+     {
+      "name": "Liberal Party",
+      "short": "Liberal Party",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso%27s_government"
+     },
+     {
+      "name": "Allegiance Party",
+      "short": "Allegiance Party",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso%27s_government"
+     },
+     {
+      "name": "Papua New Guinea Greens",
+      "short": "Green Party",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso%27s_government"
+     },
+     {
+      "name": "Melanesian Alliance Party",
+      "short": "Melanesian Alliance",
+      "seats": 1,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Melanesian_Alliance_Party&oldid=1388979956",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso%27s_government"
+     },
+     {
+      "name": "New Generation Party",
+      "short": "New Generation",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso%27s_government"
+     },
+     {
+      "name": "Our Development Party",
+      "short": "Our Development",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso%27s_government"
+     },
+     {
+      "name": "People's Labour Party",
+      "short": "People's Labour",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso%27s_government"
+     },
+     {
+      "name": "People's Movement for Change",
+      "short": "PMC Party",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso%27s_government"
+     },
+     {
+      "name": "People's National Congress",
+      "short": "PNC Party",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Parliament_of_Papua_New_Guinea"
+     },
+     {
+      "name": "People's Progress Party",
+      "short": "People's Progress",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso%27s_government"
+     },
+     {
+      "name": "People's Reform",
+      "short": "People's Reform",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso%27s_government"
+     },
+     {
+      "name": "Destiny Party",
+      "short": "Destiny Party",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso%27s_government"
+     },
+     {
+      "name": "Triumph Heritage Empowerment Party",
+      "short": "T.H.E. Party",
+      "seats": 1,
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Triumph_Heritage_Empowerment_Party&oldid=1389012949",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso%27s_government"
+     },
+     {
+      "name": "People's National Congress",
+      "short": "PNC Party",
+      "seats": 13,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Parliament_of_Papua_New_Guinea"
+     },
+     {
+      "name": "Vacant Seats",
+      "short": "Vacant Seats",
+      "seats": 3,
+      "position": null,
+      "positionSource": null,
+      "side": "none"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Justin Tkatchenko",
+    "source": "https://www.dfa.gov.pg/minister/",
+    "note": "Minister for Foreign Affairs"
+   },
+   {
+    "role": "Defence",
+    "name": "Billy Joseph",
+    "source": "https://en.wikipedia.org/wiki/National_Executive_Council",
+    "note": "Minister for Defence since 18 Jan 2024 (Wikipedia cabinet table; defence.gov.pg does not name the minister)"
+   },
+   {
+    "role": "Finance",
+    "name": "Thomas Opa",
+    "source": "https://www.finance.gov.pg/about-us-2/ministers-address/",
+    "note": "Minister for Finance. Treasury is separate: Minister for Treasury Joseph Lelang (https://www.treasury.gov.pg/the-department/our-minister/)"
+   },
+   {
+    "role": "Interior",
+    "name": null,
+    "source": null,
+    "note": "No Interior post in the cabinet; Inter-Government Relations (Soroi Eoe) is not mapped to Interior"
+   },
+   {
+    "role": "Labour",
+    "name": "Kessy Sawang",
+    "source": "https://en.wikipedia.org/wiki/National_Executive_Council",
+    "note": "Minister for Labour and Industrial Relations since 18 Jan 2024 (Wikipedia cabinet table)"
+   },
+   {
+    "role": "Health",
+    "name": "Lino Tom",
+    "source": "https://en.wikipedia.org/wiki/National_Executive_Council",
+    "note": "Minister for Health and HIV/AIDS (Wikipedia cabinet table; health.gov.pg does not name the minister)"
+   },
+   {
+    "role": "Environment",
+    "name": "Simon Kilepa",
+    "source": "https://en.wikipedia.org/wiki/National_Executive_Council",
+    "note": "Minister for Environmental Conservation and Climate Change (Wikipedia cabinet table)"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2022-07",
+    "what": "General election (polling 4 to 22 July 2022 per the election article; infobox says 9 to 22 July)",
+    "source": "https://en.wikipedia.org/wiki/2022_Papua_New_Guinean_general_election"
+   },
+   "next": {
+    "date": "2027",
+    "what": "General election (five-year term from 2022; no date set)",
+    "source": "https://en.wikipedia.org/wiki/National_Parliament_of_Papua_New_Guinea"
+   }
+  },
+  "notes": "Official sites loaded: pmnec.gov.pg (PM James Marape, Dec 2026 news), dfa.gov.pg (Foreign Minister Tkatchenko), finance.gov.pg (Minister Thomas Opa), treasury.gov.pg (Treasury minister Joseph Lelang). parliament.gov.pg members page is JavaScript-rendered: no party counts. gg.gov.pg is a JavaScript shell; Sir Bob Dadae (Governor-General since 28 Feb 2017) is from Wikipedia. Head of state: monarch Charles III, represented by the Governor-General. Defence, Labour, Health and Environment names come from the Wikipedia NEC table (Aug 2022 cabinet with the Jan 2024 changes); the ministry sites do not name them, so they may be stale. CHAMBER FLAG NOT FIXED: the Wikipedia infobox says the government group is 102 seats but its rows add to 103; the rows are kept as the script read them, so the chamber adds to 119 against total 118. PNC appears twice (1 seat in Government, 13 in Opposition, as in the infobox); each row takes its bloc's side, which breaks the one-side-per-party rule. Needs a decision. Positions null where the infobox has no 'Political position' field (not checked party by party). Interior: no such post (null). Last election 2022 (polling 4 to 22 July; sources differ). Next 2027, no date set.",
+  "sources": [
+   "https://www.pmnec.gov.pg/",
+   "https://www.parliament.gov.pg/members",
+   "https://www.dfa.gov.pg/minister/",
+   "https://www.finance.gov.pg/about-us-2/ministers-address/",
+   "https://www.treasury.gov.pg/the-department/our-minister/",
+   "https://www.health.gov.pg/",
+   "https://www.labour.gov.pg/",
+   "https://www.defence.gov.pg/",
+   "https://pmnec.gov.pg/national-executive-council/",
+   "https://en.wikipedia.org/wiki/National_Executive_Council",
+   "https://en.wikipedia.org/wiki/National_Parliament_of_Papua_New_Guinea",
+   "https://en.wikipedia.org/wiki/Politics_of_Papua_New_Guinea",
+   "https://en.wikipedia.org/wiki/2022_Papua_New_Guinean_general_election",
+   "https://en.wikipedia.org/wiki/Governor-General_of_Papua_New_Guinea"
+  ]
+ }
+]

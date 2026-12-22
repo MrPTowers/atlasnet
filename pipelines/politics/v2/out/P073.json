@@ -1,0 +1,668 @@
+[
+ {
+  "country": "France",
+  "system": {
+   "value": "Semi-presidential republic",
+   "source": "https://en.wikipedia.org/wiki/Politics_of_France"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Emmanuel Macron",
+    "source": "https://en.wikipedia.org/wiki/Emmanuel_Macron"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Sébastien Lecornu",
+    "source": "https://en.wikipedia.org/wiki/Lecornu_governments"
+   }
+  },
+  "ruling": {
+   "value": "Centrist minority government (Renaissance, MoDem, Horizons ministers)",
+   "source": "https://en.wikipedia.org/wiki/Lecornu_governments"
+  },
+  "chambers": [
+   {
+    "name": "Senate",
+    "type": "upper",
+    "total": 348,
+    "source": "https://en.wikipedia.org/wiki/Senate_(France)",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Senate Republicans",
+      "short": "LR",
+      "seats": 124,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Senate_Republicans_%28France%29&oldid=1382876180",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_Republicans_(France)"
+     },
+     {
+      "name": "Centrist Union group",
+      "short": "UC",
+      "seats": 63,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/wiki/Union_of_Democrats_and_Independents",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_(France)"
+     },
+     {
+      "name": "European Democratic and Social Rally group",
+      "short": "RDSE",
+      "seats": 18,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/wiki/Radical_Party_of_the_Left",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_(France)"
+     },
+     {
+      "name": "Rally of Democrats, Progressive and Independent group",
+      "short": "RDPI",
+      "seats": 16,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_(France)"
+     },
+     {
+      "name": "The Independents – Republic and Territories group",
+      "short": "LIRT",
+      "seats": 15,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=The_Independents_%E2%80%93_Republic_and_Territories_group&oldid=1379083496",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_(France)"
+     },
+     {
+      "name": "Socialist group in the Senate",
+      "short": "SER",
+      "seats": 62,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/wiki/Socialist_Party_(France)",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_(France)"
+     },
+     {
+      "name": "Communist, Republican, Citizen and Ecologist group",
+      "short": "CRCE-K",
+      "seats": 18,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/wiki/French_Communist_Party",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_(France)"
+     },
+     {
+      "name": "Ecologist group",
+      "short": "GEST",
+      "seats": 15,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/wiki/The_Ecologists",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_(France)"
+     },
+     {
+      "name": "National Union for Territories Group",
+      "short": "UNT",
+      "seats": 15,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_(France)"
+     },
+     {
+      "name": "Administrative meeting of senators not appearing on the list of any group",
+      "short": "RASNAG",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_(France)"
+     }
+    ],
+    "asOf": "2026-12-21"
+   },
+   {
+    "name": "National Assembly",
+    "type": "lower",
+    "total": 577,
+    "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28France%29&oldid=1391934322",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Together for the Republic group",
+      "short": "EPR",
+      "seats": 92,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/wiki/Renaissance_(French_political_party)",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Lecornu_governments"
+     },
+     {
+      "name": "The Democrats group",
+      "short": "LD",
+      "seats": 36,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/wiki/Democratic_Movement_(France)",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Lecornu_governments"
+     },
+     {
+      "name": "Horizons group",
+      "short": "HOR",
+      "seats": 34,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Lecornu_governments"
+     },
+     {
+      "name": "National Rally group",
+      "short": "RN",
+      "seats": 123,
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/wiki/National_Rally",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(France)"
+     },
+     {
+      "name": "La France Insoumise group",
+      "short": "LFI",
+      "seats": 71,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/wiki/La_France_Insoumise",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(France)"
+     },
+     {
+      "name": "Socialists and affiliated group",
+      "short": "SOC",
+      "seats": 69,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/wiki/Socialist_Party_(France)",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(France)"
+     },
+     {
+      "name": "Republican Right group",
+      "short": "DR",
+      "seats": 49,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Republican_Right&oldid=1391107280",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(France)"
+     },
+     {
+      "name": "Ecologist Group",
+      "short": "E&S",
+      "seats": 38,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/wiki/The_Ecologists",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(France)"
+     },
+     {
+      "name": "Liberties, Independents, Overseas and Territories",
+      "short": "LIOT",
+      "seats": 22,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(France)"
+     },
+     {
+      "name": "Democratic and Republican Left group",
+      "short": "GDR",
+      "seats": 17,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(France)"
+     },
+     {
+      "name": "UDR group",
+      "short": "UDR",
+      "seats": 17,
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=UDR_%28parliamentary_group%29&oldid=1381658136",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(France)"
+     },
+     {
+      "name": "Non-Attached Members",
+      "short": "NI",
+      "seats": 9,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(France)"
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Jean-Noël Barrot",
+    "source": "https://en.wikipedia.org/wiki/Lecornu_governments",
+    "note": "Minister for Europe and Foreign Affairs (MoDem)"
+   },
+   {
+    "role": "Defence",
+    "name": "Catherine Vautrin",
+    "source": "https://en.wikipedia.org/wiki/Lecornu_governments",
+    "note": "Minister of the Armed Forces"
+   },
+   {
+    "role": "Finance",
+    "name": "Roland Lescure",
+    "source": "https://en.wikipedia.org/wiki/Lecornu_governments",
+    "note": "Minister of Economics, Finance and Industrial and Digital Sovereignty"
+   },
+   {
+    "role": "Interior",
+    "name": "Laurent Nuñez",
+    "source": "https://en.wikipedia.org/wiki/Lecornu_governments",
+    "note": "Minister of the Interior"
+   },
+   {
+    "role": "Labour",
+    "name": "Jean-Pierre Farandou",
+    "source": "https://en.wikipedia.org/wiki/Lecornu_governments",
+    "note": "Minister of Labour, Employment and Economic Inclusion"
+   },
+   {
+    "role": "Health",
+    "name": "Stéphanie Rist",
+    "source": "https://en.wikipedia.org/wiki/Lecornu_governments",
+    "note": "Minister of Health, Families, Autonomy and Persons with Disabilities"
+   },
+   {
+    "role": "Environment",
+    "name": "Monique Barbut",
+    "source": "https://en.wikipedia.org/wiki/Lecornu_governments",
+    "note": "Minister of Ecological Transition"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2024-07-07",
+    "what": "Legislative election (second round)",
+    "source": "https://en.wikipedia.org/wiki/2024_French_legislative_election"
+   },
+   "next": {
+    "date": "2027-04-18",
+    "what": "Presidential election (first round, scheduled)",
+    "source": "https://en.wikipedia.org/wiki/2027_French_presidential_election"
+   }
+  },
+  "notes": "Official pages blocked: gouvernement.fr and info.gouv.fr (HTTP 403 to curl and WebFetch), assemblee-nationale.fr composition page (404 to curl), senat.fr groups page (404 to curl and WebFetch). Leaders, system, cabinet and ruling are taken from the English Wikipedia article 'Lecornu governments' (cabinet table, Oct 2025 government with later changes noted there); not verified against an official list, so treat the cabinet as a Wikipedia fallback. Assembly seats: script kept (2024 legislature, no dissolution found). Senate: script kept; the Senate article's 2026 chart (election 27 Sep 2026) matches the script's 348-seat split. Senate is indirectly elected, so 'last' uses the 2024 Assembly election. Sides: The Republicans (LR, Senate; Republican Right in the Assembly) set to opp: the party voted not to join the second Lecornu government while some LR ministers were appointed and suspended; the Senate article files LR in its 'Senate Majority' heading. Decide with MrPTowers. Sides for the Senate groups UC, RDSE, RDPI and LIRT as gov follow the Senate article's 'Senate Majority' heading, not a checked coalition list. Positions with no infobox value (left null): Horizons group, Democratic and Republican Left group (GDR), Liberties/Independents group (LIOT), RDPI and UNT Senate groups, Non-Attached Members (none). Centrist Union group uses the UDI infobox; RDSE uses the Radical Party of the Left infobox (groups have none). Senate 'Ecologist group' (GEST) uses The Ecologists infobox. Checker flags left on purpose: RASNAG (Senate) and Non-Attached Members (Assembly) are side none (independents, no alignment) and have no position; UNT (Senate) and Horizons, GDR (Assembly) have no infobox position.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lecornu_governments",
+   "https://en.wikipedia.org/wiki/Politics_of_France",
+   "https://en.wikipedia.org/wiki/Emmanuel_Macron",
+   "https://en.wikipedia.org/wiki/Senate_(France)",
+   "https://en.wikipedia.org/wiki/National_Assembly_(France)",
+   "https://en.wikipedia.org/wiki/2024_French_legislative_election",
+   "https://en.wikipedia.org/wiki/2027_French_presidential_election",
+   "https://en.wikipedia.org/wiki/Renaissance_(French_political_party)",
+   "https://en.wikipedia.org/wiki/Democratic_Movement_(France)",
+   "https://en.wikipedia.org/wiki/National_Rally",
+   "https://en.wikipedia.org/wiki/La_France_Insoumise",
+   "https://en.wikipedia.org/wiki/Socialist_Party_(France)",
+   "https://en.wikipedia.org/wiki/The_Ecologists",
+   "https://en.wikipedia.org/wiki/French_Communist_Party",
+   "https://en.wikipedia.org/wiki/Radical_Party_of_the_Left",
+   "https://en.wikipedia.org/wiki/Union_of_Democrats_and_Independents",
+   "https://en.wikipedia.org/wiki/The_Republicans_(France)"
+  ]
+ },
+ {
+  "country": "Spain",
+  "system": {
+   "value": "Parliamentary monarchy",
+   "source": "https://en.wikipedia.org/wiki/Politics_of_Spain"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "King",
+    "name": "Felipe VI",
+    "source": "https://en.wikipedia.org/wiki/Felipe_VI"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister (caretaker)",
+    "name": "Pedro Sánchez",
+    "source": "https://www.lamoncloa.gob.es/gobierno/composiciondelgobierno/Paginas/index.aspx"
+   }
+  },
+  "ruling": {
+   "value": "PSOE–Sumar coalition (caretaker government since 29 Nov 2026)",
+   "source": "https://www.lamoncloa.gob.es/gobierno/composiciondelgobierno/Paginas/index.aspx"
+  },
+  "chambers": [
+   {
+    "name": "Congress of Deputies",
+    "type": "lower",
+    "total": 350,
+    "source": "https://en.wikipedia.org/w/index.php?title=Congress_of_Deputies&oldid=1392281227",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Spanish Socialist Workers' Party",
+      "short": "PSOE",
+      "seats": 121,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Spanish_Socialist_Workers%27_Party&oldid=1392197910",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Congress_of_Deputies"
+     },
+     {
+      "name": "Sumar",
+      "short": "Sumar",
+      "seats": 26,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Sumar_%28electoral_alliance%29&oldid=1392707793",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Congress_of_Deputies"
+     },
+     {
+      "name": "Republican Left of Catalonia",
+      "short": "ERC",
+      "seats": 7,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Republican_Left_of_Catalonia&oldid=1391219215",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/Congress_of_Deputies"
+     },
+     {
+      "name": "EH Bildu",
+      "short": "EH Bildu",
+      "seats": 6,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=EH_Bildu&oldid=1389933189",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/Congress_of_Deputies"
+     },
+     {
+      "name": "Basque Nationalist Party",
+      "short": "EAJ/PNV",
+      "seats": 5,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Basque_Nationalist_Party&oldid=1390223249",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/Congress_of_Deputies"
+     },
+     {
+      "name": "Mixed Group",
+      "short": "Mixed Group",
+      "seats": 6,
+      "position": null,
+      "positionSource": null,
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/Congress_of_Deputies"
+     },
+     {
+      "name": "People's Party",
+      "short": "PP",
+      "seats": 137,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_Party_%28Spain%29&oldid=1391591719",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Congress_of_Deputies"
+     },
+     {
+      "name": "Vox",
+      "short": "Vox",
+      "seats": 32,
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Vox_%28political_party%29&oldid=1392084702",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Congress_of_Deputies"
+     },
+     {
+      "name": "Together for Catalonia",
+      "short": "Junts",
+      "seats": 7,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Together_for_Catalonia_%282020%29&oldid=1391530033",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Congress_of_Deputies"
+     },
+     {
+      "name": "Mixed Group",
+      "short": "Mixed Group",
+      "seats": 3,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Congress_of_Deputies"
+     }
+    ],
+    "asOf": "2026-12-21"
+   },
+   {
+    "name": "Senate of Spain",
+    "type": "upper",
+    "total": 267,
+    "source": "https://en.wikipedia.org/w/index.php?title=Senate_of_Spain&oldid=1391446889",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Spanish Socialist Workers' Party",
+      "short": "PSOE",
+      "seats": 91,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Spanish_Socialist_Workers%27_Party&oldid=1392197910",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_Spain"
+     },
+     {
+      "name": "Más Madrid",
+      "short": "MM",
+      "seats": 1,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=M%C3%A1s_Madrid&oldid=1391913874",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_Spain"
+     },
+     {
+      "name": "Pacte Progressista",
+      "short": "EiFS",
+      "seats": 1,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Pacte_Progressista&oldid=1389025821",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_Spain"
+     },
+     {
+      "name": "Gomera Socialist Group",
+      "short": "ASG",
+      "seats": 1,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Gomera_Socialist_Group&oldid=1392490010",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_Spain"
+     },
+     {
+      "name": "Geroa Bai",
+      "short": "GBai",
+      "seats": 1,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Geroa_Bai&oldid=1389012706",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_Spain"
+     },
+     {
+      "name": "Left for Independence",
+      "short": "ERC-EH Bildu",
+      "seats": 9,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Left_for_Independence&oldid=1391354038",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_Spain"
+     },
+     {
+      "name": "Basque Nationalist Party",
+      "short": "PNV",
+      "seats": 5,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Basque_Nationalist_Party&oldid=1390223249",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_Spain"
+     },
+     {
+      "name": "Coalició Compromís",
+      "short": "Compromís",
+      "seats": 1,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Coalici%C3%B3_Comprom%C3%ADs&oldid=1392426015",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_Spain"
+     },
+     {
+      "name": "Galician Nationalist Bloc",
+      "short": "BNG",
+      "seats": 1,
+      "position": "left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Galician_Nationalist_Bloc&oldid=1392266406",
+      "side": "support",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_Spain"
+     },
+     {
+      "name": "Canarian Coalition",
+      "short": "CCa",
+      "seats": 1,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Canarian_Coalition&oldid=1388969831",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Congress_of_Deputies"
+     },
+     {
+      "name": "People's Party",
+      "short": "PP",
+      "seats": 145,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=People%27s_Party_%28Spain%29&oldid=1391591719",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_Spain"
+     },
+     {
+      "name": "Together for Catalonia",
+      "short": "Junts",
+      "seats": 4,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Together_for_Catalonia_%282020%29&oldid=1391530033",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_Spain"
+     },
+     {
+      "name": "Vox",
+      "short": "Vox",
+      "seats": 3,
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Vox_%28political_party%29&oldid=1392084702",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_Spain"
+     },
+     {
+      "name": "Independent Herrenian Group",
+      "short": "AHI",
+      "seats": 1,
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Independent_Herrenian_Group&oldid=1389023515",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_Spain"
+     },
+     {
+      "name": "Navarrese People's Union",
+      "short": "UPN",
+      "seats": 1,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Navarrese_People%27s_Union&oldid=1388975820",
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_Spain"
+     },
+     {
+      "name": "Vacant",
+      "short": "Vacant",
+      "seats": 1,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/Senate_of_Spain",
+      "position": null
+     }
+    ],
+    "asOf": "2026-12-21"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "José Manuel Albares",
+    "source": "https://www.lamoncloa.gob.es/gobierno/composiciondelgobierno/Paginas/index.aspx",
+    "note": "Minister of Foreign Affairs, EU and Cooperation (acting)"
+   },
+   {
+    "role": "Defence",
+    "name": "Margarita Robles",
+    "source": "https://www.lamoncloa.gob.es/gobierno/composiciondelgobierno/Paginas/index.aspx",
+    "note": "Minister of Defence (acting)"
+   },
+   {
+    "role": "Finance",
+    "name": "Arcadi España García",
+    "source": "https://www.lamoncloa.gob.es/gobierno/composiciondelgobierno/Paginas/index.aspx",
+    "note": "Minister of Finance (Hacienda) (acting)"
+   },
+   {
+    "role": "Interior",
+    "name": "Fernando Grande-Marlaska",
+    "source": "https://www.lamoncloa.gob.es/gobierno/composiciondelgobierno/Paginas/index.aspx",
+    "note": "Minister of the Interior (acting)"
+   },
+   {
+    "role": "Labour",
+    "name": "Yolanda Díaz",
+    "source": "https://www.lamoncloa.gob.es/gobierno/composiciondelgobierno/Paginas/index.aspx",
+    "note": "Deputy PM and Minister of Labour and Social Economy (acting)"
+   },
+   {
+    "role": "Health",
+    "name": "Mónica García",
+    "source": "https://www.lamoncloa.gob.es/gobierno/composiciondelgobierno/Paginas/index.aspx",
+    "note": "Minister of Health (Sanidad) (acting)"
+   },
+   {
+    "role": "Environment",
+    "name": "Sara Aagesen",
+    "source": "https://www.lamoncloa.gob.es/gobierno/composiciondelgobierno/Paginas/index.aspx",
+    "note": "Deputy PM and Minister for Ecological Transition and Demographic Challenge (acting)"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2026-11-29",
+    "what": "General election (Congress and Senate); results provisional, not yet certified",
+    "source": "https://www.ine.es/dyngs/Prensa/es/EG2026.htm"
+   },
+   "next": {
+    "date": "2030-11",
+    "what": "General election (legal deadline: Congress term ends four years after the 2026 election, Constitution art. 68; no date set)",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+   }
+  },
+  "notes": "Caretaker government: the Moncloa composition page says 'en funciones' for every minister and Wikipedia's Pedro Sánchez article says caretaker since 29 Nov 2026. Chambers: the 29 Nov 2026 general election is not certified (no proclamation found: JEC pages return 403; the Interior results site did not resolve; Wikipedia's 2026 article cites provisional Interior results only), so the 15th Cortes composition from the script is kept (asOf is the check date). Official pages tried: lamoncloa.gob.es (loaded, cabinet used), congreso.es and senado.es (403 to curl and WebFetch), juntaelectoralcentral.es (403), resultados.interior.gob.es (no DNS). INE press note used for the election date. Senate: the script's groups sum to 266 against the 267 seats in the infobox; one 'Vacant' seat row added (sourced to the Senate article, not an official vacancy list). Congress: 'Mixed Group' appears twice in the script's rows (6 supported, 3 opposition, per the outgoing box); they are different groups with the same name and no party infobox, so their positions are null. Canarian Coalition: the Congress article lists it under Opposition, the Senate article under 'Supported by'; set to opp, decide with MrPTowers. Head of state and system: English Wikipedia (Felipe VI, Politics of Spain); the Moncloa page does not show the King. Cabinet posts are from the Moncloa composition page (official), all marked acting. Checker flags left on purpose: the two 'Mixed Group' rows (Congress, supported 6 / opposition 3) have no party infobox (position null) and the same name with different sides; the Senate Mixed group is not in the script.",
+  "sources": [
+   "https://www.lamoncloa.gob.es/gobierno/composiciondelgobierno/Paginas/index.aspx",
+   "https://www.ine.es/dyngs/Prensa/es/EG2026.htm",
+   "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+   "https://en.wikipedia.org/wiki/Politics_of_Spain",
+   "https://en.wikipedia.org/wiki/Felipe_VI",
+   "https://en.wikipedia.org/wiki/Pedro_S%C3%A1nchez",
+   "https://en.wikipedia.org/wiki/Congress_of_Deputies",
+   "https://en.wikipedia.org/wiki/Senate_of_Spain",
+   "https://en.wikipedia.org/wiki/2026_Spanish_general_election",
+   "https://en.wikipedia.org/wiki/Más_Madrid"
+  ]
+ }
+]

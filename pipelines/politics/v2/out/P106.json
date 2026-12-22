@@ -1,0 +1,371 @@
+[
+ {
+  "country": "Kiribati",
+  "system": {
+   "value": "Unitary parliamentary republic with an executive president",
+   "source": "https://en.wikipedia.org/wiki/Kiribati"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Taneti Maamau",
+    "source": "https://www.president.gov.ki/government-of-kiribati/cabinet.html"
+   },
+   "headOfGovernment": {
+    "title": "President",
+    "name": "Taneti Maamau",
+    "source": "https://www.president.gov.ki/government-of-kiribati/cabinet.html"
+   }
+  },
+  "ruling": {
+   "value": "Tobwaan Kiribati Party (all ministers listed on the official ministers page are TKP members)",
+   "source": "https://www.parliament.gov.ki/index.php/members/current-members"
+  },
+  "chambers": [
+   {
+    "name": "House of Assembly",
+    "type": "unicameral",
+    "total": 45,
+    "source": "https://en.wikipedia.org/w/index.php?title=House_of_Assembly_%28Kiribati%29&oldid=1388747371",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Tobwaan Kiribati Party",
+      "short": "Tobwaan Kiribati",
+      "seats": 33,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://www.parliament.gov.ki/index.php/members/current-members"
+     },
+     {
+      "name": "Boutokaan Kiribati Moa Party",
+      "short": "Boutokaan Kiribati Moa",
+      "seats": 8,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Assembly_(Kiribati)"
+     },
+     {
+      "name": "Independents",
+      "short": "Independents",
+      "seats": 4,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/House_of_Assembly_(Kiribati)"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": null,
+    "source": null,
+    "note": "Ministry of Foreign Affairs and Immigration site (mfai.gov.ki) is under maintenance; no foreign minister on the official ministers or cabinet pages; Wikipedia Cabinet of Kiribati (2020 table) names the President but is not confirmed, so left null"
+   },
+   {
+    "role": "Defence",
+    "name": null,
+    "source": "https://www.president.gov.ki/government-of-kiribati/ministries.html",
+    "note": "No defence ministry on the official list of 13 ministries (Kiribati Police Service sits under the Office of the President)"
+   },
+   {
+    "role": "Finance",
+    "name": "Teuea Toatu",
+    "source": "https://www.parliament.gov.ki/index.php/members/current-ministers",
+    "note": "Vice President and Minister for Finance and Economic Development (MFED)"
+   },
+   {
+    "role": "Interior",
+    "name": "Harry Tekaiti",
+    "source": "https://www.parliament.gov.ki/index.php/members/current-ministers",
+    "note": "Minister of Culture and Internal Affairs (MCIA). The president's cabinet page (labelled 2020 to date) still lists Boutu Bateriki for Internal Affairs; the newer parliament page is used"
+   },
+   {
+    "role": "Labour",
+    "name": "Auria Kitina",
+    "source": "https://www.parliament.gov.ki/index.php/members/current-ministers",
+    "note": "Minister of Employment and Human Resources (MEHR)"
+   },
+   {
+    "role": "Health",
+    "name": "Bootii Nauan",
+    "source": "https://www.parliament.gov.ki/index.php/members/current-ministers",
+    "note": "Minister of Health and Medical Services (MHMS)"
+   },
+   {
+    "role": "Environment",
+    "name": "Tokaibure Rabaua",
+    "source": "https://www.parliament.gov.ki/index.php/members/current-ministers",
+    "note": "Minister of Environment, Lands, and Agricultural Development (MELAD)"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2024-10-25",
+    "what": "Presidential election (parliamentary election held 14 and 19 August 2024)",
+    "source": "https://en.wikipedia.org/wiki/2024_Kiribati_presidential_election"
+   },
+   "next": {
+    "date": "2028",
+    "what": "General and presidential elections (no date set; Wikipedia infobox gives 2028)",
+    "source": "https://en.wikipedia.org/wiki/2024_Kiribati_presidential_election"
+   }
+  },
+  "notes": "Official pages read with curl and WebFetch: president.gov.ki (loads; homepage, cabinet and ministries pages) and parliament.gov.ki (loads; homepage, current ministers and current members pages). The member list shows a party for only 29 of 44 members, so no official tally was possible and the script's seats (Wikipedia) are kept; sourceType wikipedia. The 44 elected plus 1 nominated member total 45 per the Wikipedia infobox. Speaker Willie Tokataake (TKP) elected 13 September 2024 per parliament.gov.ki. Head of government: under the constitution the President is both head of state and head of government (Wikipedia Politics of Kiribati); the official page labels him President. Side for TKP from the parliament members page (ministers labelled TKP); BKM opposition and Independents from Wikipedia (Opposition heading). Positions for TKP and BKM are not in the Wikipedia infobox (null). Ministry sites: mfai.gov.ki under maintenance, mfed.gov.ki loads without a minister name, mhms and melad sites not reachable. Cabinet pages on president.gov.ki are older than the parliament ministers page, so the parliament page is used where they differ.",
+  "sources": [
+   "https://www.president.gov.ki/government-of-kiribati/cabinet.html",
+   "https://www.president.gov.ki/government-of-kiribati/ministries.html",
+   "https://www.parliament.gov.ki/index.php/members/current-ministers",
+   "https://www.parliament.gov.ki/index.php/members/current-members",
+   "https://en.wikipedia.org/wiki/Kiribati",
+   "https://en.wikipedia.org/wiki/House_of_Assembly_(Kiribati)",
+   "https://en.wikipedia.org/wiki/2024_Kiribati_presidential_election",
+   "https://en.wikipedia.org/wiki/Cabinet_of_Kiribati"
+  ]
+ },
+ {
+  "country": "Vanuatu",
+  "system": {
+   "value": "Unitary parliamentary republic",
+   "source": "https://en.wikipedia.org/wiki/Vanuatu"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Nikenike Vurobaravu",
+    "source": "https://en.wikipedia.org/wiki/President_of_Vanuatu"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Jotham Napat",
+    "source": "https://parliament.gov.vu/members"
+   }
+  },
+  "ruling": {
+   "value": "Coalition government led by the Leaders Party of Vanuatu",
+   "source": "https://parliament.gov.vu/members"
+  },
+  "chambers": [
+   {
+    "name": "Parliament of Vanuatu",
+    "type": "unicameral",
+    "total": 52,
+    "source": "https://parliament.gov.vu/members",
+    "sourceType": "official",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Leaders Party of Vanuatu",
+      "short": "LPV",
+      "seats": 8,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://parliament.gov.vu/members"
+     },
+     {
+      "name": "Iauko Group",
+      "short": "IG",
+      "seats": 5,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://parliament.gov.vu/members"
+     },
+     {
+      "name": "Vanua'aku Pati",
+      "short": "VP",
+      "seats": 7,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Vanua%27aku_Pati&oldid=1389227445",
+      "side": "gov",
+      "sideSource": "https://parliament.gov.vu/members"
+     },
+     {
+      "name": "Land and Justice Party",
+      "short": "GJP",
+      "seats": 6,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://parliament.gov.vu/members"
+     },
+     {
+      "name": "Reunification Movement for Change",
+      "short": "RMC",
+      "seats": 4,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Reunification_Movement_for_Change&oldid=1389227950",
+      "side": "gov",
+      "sideSource": "https://parliament.gov.vu/members"
+     },
+     {
+      "name": "Union of Moderate Parties",
+      "short": "UMP",
+      "seats": 6,
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Union_of_Moderate_Parties&oldid=1389227165",
+      "side": "opp",
+      "sideSource": "https://parliament.gov.vu/members"
+     },
+     {
+      "name": "Rural Development Party",
+      "short": "RDP",
+      "seats": 6,
+      "position": null,
+      "positionSource": null,
+      "side": "opp",
+      "sideSource": "https://parliament.gov.vu/members"
+     },
+     {
+      "name": "Vanuatu Progressive Development Party",
+      "short": "VPDP",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://parliament.gov.vu/members"
+     },
+     {
+      "name": "National United Party",
+      "short": "NUP",
+      "seats": 1,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/wiki/National_United_Party_(Vanuatu)",
+      "side": "gov",
+      "sideSource": "https://parliament.gov.vu/members"
+     },
+     {
+      "name": "Nagriamel Movement",
+      "short": "NAG",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://parliament.gov.vu/members"
+     },
+     {
+      "name": "Green Confederation",
+      "short": "GC",
+      "seats": 1,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/wiki/Green_Confederation",
+      "side": "gov",
+      "sideSource": "https://parliament.gov.vu/members"
+     },
+     {
+      "name": "Vanuatu Liberal Movement",
+      "short": "VLM",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://parliament.gov.vu/members"
+     },
+     {
+      "name": "Namarakieana Movement",
+      "short": "NM",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://parliament.gov.vu/members"
+     },
+     {
+      "name": "Ngwasoanda Custom Movement",
+      "short": "NCM",
+      "seats": 1,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://parliament.gov.vu/members"
+     },
+     {
+      "name": "Independents",
+      "short": "Independents",
+      "seats": 2,
+      "position": null,
+      "positionSource": null,
+      "side": "gov",
+      "sideSource": "https://parliament.gov.vu/members"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Marc Ati",
+    "source": "https://parliament.gov.vu/members",
+    "note": "Minister of Foreign Affairs"
+   },
+   {
+    "role": "Defence",
+    "name": null,
+    "source": null,
+    "note": "No defence minister on the official member cards; no ministry of defence found"
+   },
+   {
+    "role": "Finance",
+    "name": "Johnny Rasou Koanapo",
+    "source": "https://parliament.gov.vu/members",
+    "note": "Deputy Prime-Minister, Minister of Finance and Economic Management"
+   },
+   {
+    "role": "Interior",
+    "name": "Andrew Solomon Napuat",
+    "source": "https://parliament.gov.vu/members",
+    "note": "Minister of Internal Affairs"
+   },
+   {
+    "role": "Labour",
+    "name": null,
+    "source": null,
+    "note": "No labour or employment minister on the official member cards (Job Sam Andy is Minister of Justice and Community Services)"
+   },
+   {
+    "role": "Health",
+    "name": "Bohn Robert Murray",
+    "source": "https://parliament.gov.vu/members",
+    "note": "Minister of Health"
+   },
+   {
+    "role": "Environment",
+    "name": "Ralph Regenvanu",
+    "source": "https://parliament.gov.vu/members",
+    "note": "Minister of Climate Change and Adaptation"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-01-16",
+    "what": "Legislative election",
+    "source": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election"
+   },
+   "next": {
+    "date": "2029",
+    "what": "General election (no date set; four-year term from 2025)",
+    "source": "https://en.wikipedia.org/wiki/Parliament_of_Vanuatu"
+   }
+  },
+  "notes": "Official pages: parliament.gov.vu loads (members list pages 1 to 5, 52 members, each card gives party, side of the House and current post). Tallied from those cards: LPV 8 (includes Speaker Stephen Dorrick Felix), IG 5, VP 7, RMC 4, GJP 6, UMP 6, RDP 6, VPDP 2, NUP 1, NAG 1, GC 1, VLM 1, NM 1, NCM 1, Independents 2 (no party, Government side); Government side 39 plus the Speaker, Opposition 12. The official page's party composition differs from the script's Wikipedia figures, so the official figures are used (sourceType official). Official names mapped to script names: 'Vanu'aku Party' = Vanua'aku Pati, 'Reunification of Movement for Change' = Reunification Movement for Change, 'Graon mo Jastis Party' = Land and Justice Party. Positions for the script's parties are kept; new parties take the Wikipedia infobox position where one exists (NUP and GC centre-left), otherwise null. Ministers from the 'Current:' field of the member cards (Prime-Minister Jotham Napat). gov.vu loads but its PM text is from 2020 and was not used; ministry sites (pmo, mofa, mof, mol, health, vnso, electoral) did not connect with curl. The President (Nikenike Vurobaravu, since 23 July 2022, five-year term per Wikipedia) is from Wikipedia only, no official page read. Electoral commission not reached. Next election: no date set, four-year term from the 2025 election (Wikipedia Parliament of Vanuatu infobox). Wikipedia 2025 election infobox gives 16 January 2025 as the election date. Position null (checker flags) for LPV, IG, GJP and RDP (script: no position in their Wikipedia infobox), VPDP, NAG, VLM, NM and NCM (VLM infobox gives ideology only; VPDP, NAG, NM and NCM have no Wikipedia article with a position).",
+  "sources": [
+   "https://parliament.gov.vu/members",
+   "https://www.gov.vu",
+   "https://en.wikipedia.org/wiki/Vanuatu",
+   "https://en.wikipedia.org/wiki/Parliament_of_Vanuatu",
+   "https://en.wikipedia.org/wiki/President_of_Vanuatu",
+   "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election",
+   "https://en.wikipedia.org/wiki/National_United_Party_(Vanuatu)",
+   "https://en.wikipedia.org/wiki/Green_Confederation",
+   "https://en.wikipedia.org/w/index.php?title=Vanua%27aku_Pati&oldid=1389227445",
+   "https://en.wikipedia.org/w/index.php?title=Reunification_Movement_for_Change&oldid=1389227950",
+   "https://en.wikipedia.org/w/index.php?title=Union_of_Moderate_Parties&oldid=1389227165"
+  ]
+ }
+]
