@@ -1,0 +1,582 @@
+{
+ "today": "2026-12-22",
+ "countries": [
+  {
+   "country": "Belarus",
+   "iso3": "BLR",
+   "held": {
+    "presidential": {
+     "name": "2025 Belarusian presidential election",
+     "date": "2025-01-26"
+    },
+    "referendum": {
+     "name": "2022 Belarusian constitutional referendum",
+     "date": "2022-02-27"
+    }
+   },
+   "politics": {
+    "system": "Presidential republic with a bicameral parliament",
+    "chambers": [
+     [
+      "Council of the Republic",
+      "upper",
+      64
+     ],
+     [
+      "House of Representatives",
+      "lower",
+      110
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-01-26",
+      "what": "Presidential election"
+     },
+     "next": {
+      "date": "2028-02",
+      "what": "Parliamentary election (House of Representatives; 4-year term from the 25 Feb 2024 election; date not yet announced)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "House of Representatives",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2024-02-25",
+      "name": "2024 Belarusian parliamentary election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": "2028-03-22",
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "House of Representatives election (Wikipedia: 22 Mar 2028)"
+     },
+     "system_note": "Single-member constituencies (majoritarian); elections are not competitive in practice"
+    },
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2025-01-26",
+      "name": "2025 Belarusian presidential election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": "2030-03-25",
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Presidential election (Wikipedia: 25 Mar 2030)"
+     },
+     "system_note": "Not verified in sources read; elections are not competitive"
+    }
+   ],
+   "old_notes": "Authoritarian state with sham elections per Wikipedia. The Council of the Republic is indirectly elected and is excluded. Next legislative date (22 Mar 2028, Wikipedia) differs from the ATLAS hint (Feb 2028, month only). The presidential date (25 Mar 2030) is from Wikipedia and is consistent with the ATLAS hint of 2030."
+  },
+  {
+   "country": "El Salvador",
+   "iso3": "SLV",
+   "held": {
+    "legislative": {
+     "name": "2024 Salvadoran legislative election",
+     "date": "2024-02-04"
+    },
+    "presidential": {
+     "name": "2024 Salvadoran presidential election",
+     "date": "2024-02-04"
+    }
+   },
+   "politics": {
+    "system": "Unitary presidential republic",
+    "chambers": [
+     [
+      "Legislative Assembly of El Salvador",
+      "unicameral",
+      60
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2024-02-04",
+      "what": "Presidential and legislative elections"
+     },
+     "next": {
+      "date": "2027-02-28",
+      "what": "Presidential, legislative and municipal elections"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2024-02-04",
+      "name": "2024 Salvadoran presidential election",
+      "certified": null,
+      "certified_by": "Supreme Electoral Tribunal (TSE)"
+     },
+     "next": {
+      "date": "2027-02-28",
+      "earliest": null,
+      "latest": null,
+      "status": "scheduled",
+      "name": "2027 Salvadoran presidential election"
+     },
+     "system_note": "plurality (first-past-the-post) in one round"
+    },
+    {
+     "type": "legislative",
+     "body": "Legislative Assembly",
+     "direct": true,
+     "term_years": 3,
+     "last": {
+      "date": "2024-02-04",
+      "name": "2024 Salvadoran legislative election",
+      "certified": null,
+      "certified_by": "Supreme Electoral Tribunal (TSE)"
+     },
+     "next": {
+      "date": "2027-02-28",
+      "earliest": null,
+      "latest": null,
+      "status": "scheduled",
+      "name": "2027 Salvadoran legislative election"
+     },
+     "system_note": "proportional representation by department"
+    }
+   ],
+   "old_notes": "Next date 28 Feb 2027 from Wikipedia; the TSE reaffirmed that date per the 2027 calendar citation. Term lengths reflect the pre-2025 constitution. Check whether a constitutional reform changed the term or election timing before relying on the 2027 date (not searched in this run). Certification not checked."
+  },
+  {
+   "country": "Iceland",
+   "iso3": "ISL",
+   "held": {
+    "legislative": {
+     "name": "2024 Icelandic parliamentary election",
+     "date": "2024-11-30"
+    },
+    "presidential": {
+     "name": "2024 Icelandic presidential election",
+     "date": "2024-06-01"
+    },
+    "referendum": {
+     "name": "2026 Icelandic referendum on resuming EU accession negotiations",
+     "date": "2026-08-29"
+    }
+   },
+   "politics": {
+    "system": "Unitary parliamentary republic",
+    "chambers": [
+     [
+      "Althing",
+      "unicameral",
+      63
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2024-11-30",
+      "what": "Legislative election (Althing)"
+     },
+     "next": {
+      "date": "2028-11-30",
+      "what": "Legislative election (Althing); no date set, legal deadline 'Before 30 November 2028' per the infobox"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Althing",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2024-11-30",
+      "name": "2024 Icelandic parliamentary election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": "2028-12-02",
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Althing election (Wikipedia: 2 Dec 2028)"
+     },
+     "system_note": "Proportional representation in multi-member constituencies with leveling seats; early elections occur"
+    },
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2024-06-01",
+      "name": "2024 Icelandic presidential election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Presidential election (Wikipedia: Jun 2028)"
+     },
+     "system_note": "Absolute majority needed; a second round is held if no candidate reaches it (not verified)"
+    }
+   ],
+   "old_notes": "Wikipedia gives 2 Dec 2028 for the next Althing election, while the ATLAS hint says due by 30 Nov 2028. Check the constitutional rule before relying on either. Certification not verified."
+  },
+  {
+   "country": "Maldives",
+   "iso3": "MDV",
+   "held": {
+    "legislative": {
+     "name": "2024 Maldivian parliamentary election",
+     "date": "2024-04-21"
+    },
+    "presidential": {
+     "name": "2023 Maldivian presidential election",
+     "date": "2023-09-30"
+    },
+    "referendum": {
+     "name": "2026 Maldivian constitutional referendum",
+     "date": "2026-04-04"
+    }
+   },
+   "politics": {
+    "system": "Unitary presidential republic",
+    "chambers": [
+     [
+      "People's Majlis",
+      "unicameral",
+      93
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2024-04-21",
+      "what": "People's Majlis (parliamentary) election"
+     },
+     "next": {
+      "date": "2028",
+      "what": "Presidential election (five-year term; the parliamentary election is due 2029)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "People's Majlis",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2024-04-21",
+      "name": "2024 Maldivian parliamentary election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "People's Majlis election (Wikipedia: May 2029)"
+     },
+     "system_note": "Single-member and multi-member constituencies (not verified)"
+    },
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2023-09-30",
+      "name": "2023 Maldivian presidential election (runoff; first round 9 Sep 2023)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2028 Maldivian presidential election (Wikipedia: Sep 2028)"
+     },
+     "system_note": "Absolute majority needed; runoff between top two if none (not verified)"
+    }
+   ],
+   "old_notes": "Last presidential date is the runoff, which I recall as 30 Sep 2023 and which the ATLAS hint covers as Sep-Oct 2023; not checked against a source. Wikipedia gives the parliamentary date as May 2029 against ATLAS hint of about April 2029."
+  },
+  {
+   "country": "Oman",
+   "iso3": "OMN",
+   "held": {},
+   "politics": {
+    "system": "Absolute monarchy",
+    "chambers": [
+     [
+      "Council of State",
+      "upper",
+      83
+     ],
+     [
+      "Consultative Assembly",
+      "lower",
+      90
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2023-10-29",
+      "what": "Consultative Assembly election (non-partisan)"
+     },
+     "next": {
+      "date": "2027",
+      "what": "Consultative Assembly election (term 2023-2027; date not set)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Consultative Assembly (Majlis al-Shura)",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2023-10-29",
+      "name": "2023 Omani general election (Consultative Assembly)",
+      "certified": null,
+      "certified_by": "General Commission for the Election of Members of the Consultative Assembly (not verified)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2027 Omani general election (October 2027 per Wikipedia calendar)"
+     },
+     "system_note": "elected by voters in constituencies; the Council of State is appointed and not listed"
+    }
+   ],
+   "old_notes": "Absolute monarchy; the Sultan appoints the cabinet and the Council of State. The Consultative Assembly is the only directly elected body. Results URL not verified."
+  },
+  {
+   "country": "South Korea",
+   "iso3": "KOR",
+   "held": {
+    "legislative": {
+     "name": "2024 South Korean legislative election",
+     "date": "2024-04-10"
+    },
+    "presidential": {
+     "name": "2025 South Korean presidential election",
+     "date": "2025-06-03"
+    }
+   },
+   "politics": {
+    "system": "Unitary presidential constitutional republic",
+    "chambers": [
+     [
+      "National Assembly",
+      "unicameral",
+      300
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-06-03",
+      "what": "Presidential election"
+     },
+     "next": {
+      "date": "2028-04-12",
+      "what": "National Assembly election (no later than 12 April 2028, legal deadline)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "National Assembly",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2024-04-10",
+      "name": "2024 South Korean legislative election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": "2028-04-12",
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2028 South Korean legislative election (Wikipedia: 12 Apr 2028)"
+     },
+     "system_note": "Mixed-member: district seats by first-past-the-post plus proportional seats"
+    },
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2025-06-03",
+      "name": "2025 South Korean presidential election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": "2030-03-27",
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2030 South Korean presidential election (Wikipedia: 27 Mar 2030)"
+     },
+     "system_note": "Single round, plurality (single five-year term; not verified against constitution text)"
+    }
+   ],
+   "old_notes": "The presidential next date of 27 Mar 2030 comes from Wikipedia and is not confirmed; the ATLAS hint of 2028 was for the legislature and matches Wikipedia. Certification not verified."
+  },
+  {
+   "country": "United States",
+   "iso3": "USA",
+   "held": {
+    "legislative": {
+     "name": "2024 United States House of Representatives elections",
+     "date": "2024-11-05"
+    },
+    "presidential": {
+     "name": "2024 United States presidential election",
+     "date": "2024-11-05"
+    },
+    "senate": {
+     "name": "2024 United States Senate elections",
+     "date": "2024-11-05"
+    }
+   },
+   "politics": {
+    "system": "Federal presidential constitutional republic",
+    "chambers": [
+     [
+      "United States Senate",
+      "upper",
+      100
+     ],
+     [
+      "United States House of Representatives",
+      "lower",
+      435
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-11-03",
+      "what": "Midterm elections: all 435 House seats and 35 Senate seats (results not yet certified; early reports show Democratic gains)"
+     },
+     "next": {
+      "date": "2028-11-07",
+      "what": "Presidential election (Tuesday after the first Monday in November)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "House of Representatives",
+     "direct": true,
+     "term_years": 2,
+     "last": {
+      "date": "2026-11-03",
+      "name": "2026 United States House of Representatives elections",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": "2028-11-07",
+      "earliest": null,
+      "latest": null,
+      "status": "scheduled",
+      "name": "2028 United States House of Representatives elections"
+     },
+     "system_note": "Single-member districts, plurality (first-past-the-post); state rules govern runoffs and timing"
+    },
+    {
+     "type": "upper house",
+     "body": "Senate",
+     "direct": true,
+     "term_years": 6,
+     "last": {
+      "date": "2026-11-03",
+      "name": "2026 United States Senate elections (35 seats)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": "2028-11-07",
+      "earliest": null,
+      "latest": null,
+      "status": "scheduled",
+      "name": "2028 United States Senate elections"
+     },
+     "system_note": "Two seats per state, staggered terms, plurality; about one third of seats up each cycle"
+    },
+    {
+     "type": "presidential",
+     "body": "President (Electoral College)",
+     "direct": false,
+     "term_years": 4,
+     "last": {
+      "date": "2024-11-05",
+      "name": "2024 United States presidential election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": "2028-11-07",
+      "earliest": null,
+      "latest": null,
+      "status": "scheduled",
+      "name": "2028 United States presidential election"
+     },
+     "system_note": "Indirect: chosen by Electoral College; popular vote is by state"
+    },
+    {
+     "type": "governor",
+     "body": "Governor (36 states)",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2026-11-03",
+      "name": "2026 United States gubernatorial elections",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Gubernatorial elections (2030, varies by state)"
+     },
+     "system_note": "State-run; terms vary by state (2 to 4 years); plurality or runoff depending on state"
+    }
+   ],
+   "old_notes": "Certification dates for the 3 Nov 2026 contests are not verified; state certification typically runs several weeks and cert_lag_days is an estimate. Results are not included, as they must come from the results tool or AP. The presidency is indirect (Electoral College) and is listed with direct false. Governor elections are state-run and are listed as one entry, with the next date left null."
+  }
+ ]
+}

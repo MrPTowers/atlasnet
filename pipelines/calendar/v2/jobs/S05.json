@@ -1,0 +1,502 @@
+{
+ "today": "2026-12-22",
+ "countries": [
+  {
+   "country": "Angola",
+   "iso3": "AGO",
+   "held": {
+    "legislative": {
+     "name": "2022 Angolan general election",
+     "date": "2022-08-24"
+    }
+   },
+   "politics": {
+    "system": "Unitary presidential republic",
+    "chambers": [
+     [
+      "National Assembly",
+      "unicameral",
+      220
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2022-08-24",
+      "what": "General election (National Assembly; president elected by parliament)"
+     },
+     "next": {
+      "date": "2027-08",
+      "what": "General election (no exact date set; due by August 2027)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "National Assembly",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2022-08-24",
+      "name": "2022 Angolan general election",
+      "certified": null,
+      "certified_by": "Constitutional Court"
+     },
+     "next": {
+      "date": "2027-08-24",
+      "earliest": null,
+      "latest": null,
+      "status": "scheduled",
+      "name": "2027 Angolan general election"
+     },
+     "system_note": "Closed-list proportional representation. The president heads the winning list and is chosen indirectly, so no direct presidential entry is given."
+    }
+   ],
+   "old_notes": "Date for 2027 comes from the Wikipedia 2027 calendar, not confirmed by the electoral commission in sources checked. Certification date for 2022 not verified. cert_lag_days is an estimate."
+  },
+  {
+   "country": "Cyprus",
+   "iso3": "CYP",
+   "held": {
+    "legislative": {
+     "name": "2026 Cypriot legislative election",
+     "date": "2026-05-24"
+    },
+    "presidential": {
+     "name": "2023 Cypriot presidential election",
+     "date": "2023-02-05"
+    }
+   },
+   "politics": {
+    "system": "Presidential republic",
+    "chambers": [
+     [
+      "House of Representatives",
+      "unicameral",
+      56
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-05-24",
+      "what": "Legislative election (House of Representatives)"
+     },
+     "next": {
+      "date": "2031-05",
+      "what": "Legislative election, legal deadline (five-year term from 24 May 2026; no date set)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "House of Representatives",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2026-05-24",
+      "name": "2026 Cypriot legislative election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "House of Representatives election (Wikipedia: May 2031)"
+     },
+     "system_note": "Proportional representation (preferential list), 56 seats (not verified)"
+    },
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2023-02-05",
+      "name": "2023 Cypriot presidential election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2028 Cypriot presidential election (Wikipedia: Feb 2028)"
+     },
+     "system_note": "Two-round: runoff between top two if no candidate reaches a majority in the first round"
+    }
+   ],
+   "old_notes": "Legislative election held 24 May 2026 per Wikipedia calendar and ATLAS. Certification not verified. Northern Cyprus is a separate, unrecognised entity and is excluded."
+  },
+  {
+   "country": "Greece",
+   "iso3": "GRC",
+   "held": {
+    "legislative": {
+     "name": "June 2023 Greek parliamentary election",
+     "date": "2023-06-25"
+    }
+   },
+   "politics": {
+    "system": "Parliamentary republic",
+    "chambers": [
+     [
+      "Hellenic Parliament",
+      "unicameral",
+      300
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2023-06-25",
+      "what": "Legislative election"
+     },
+     "next": {
+      "date": "2027-07-25",
+      "what": "Legislative election (legal deadline: 'on or before 25 July 2027'; no date set)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Hellenic Parliament",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2023-06-25",
+      "name": "2023 Greek legislative election",
+      "certified": null,
+      "certified_by": "Ministry of Interior (not verified)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": "2027-07-25",
+      "status": "due by",
+      "name": "Next Greek legislative election (due by 25 July 2027)"
+     },
+     "system_note": "Reinforced proportional representation: a bonus of seats for the leading party and a national threshold. The threshold figure was not checked. Early elections are possible."
+    }
+   ],
+   "old_notes": "The President is elected by Parliament and is not included as a direct election. Next date is a constitutional deadline; the actual date is unscheduled. cert_lag_days is an estimate."
+  },
+  {
+   "country": "Lebanon",
+   "iso3": "LBN",
+   "held": {
+    "legislative": {
+     "name": "2022 Lebanese general election",
+     "date": "2022-05-15"
+    }
+   },
+   "politics": {
+    "system": "Unitary parliamentary democratic republic",
+    "chambers": [
+     [
+      "Parliament of Lebanon",
+      "unicameral",
+      128
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-01-09",
+      "what": "Presidential election (Joseph Aoun elected by parliament)"
+     },
+     "next": {
+      "date": "2028-05",
+      "what": "Legislative election (postponed from May 2026 to May 2028 by parliament, 9 March 2026)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Parliament (Assembly of Representatives)",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2022-05-15",
+      "name": "2022 Lebanese parliamentary election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Parliamentary election (ATLAS: May 2028, postponed from May 2026; not verified)"
+     },
+     "system_note": "Confessional proportional system; parliament extended its own term"
+    },
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": false,
+     "term_years": 6,
+     "last": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "unscheduled",
+      "name": "Last presidential election by parliament (not verified this run)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "unscheduled",
+      "name": "Next presidential election (about 2031 by six-year term; not verified)"
+     },
+     "system_note": "Indirect: elected by the Parliament"
+    }
+   ],
+   "old_notes": "ATLAS says parliament extended its own term by two years on 9 Mar 2026, postponing the election from May 2026 to 2028; the Wikipedia calendar was not checked for this, so treat the date as unconfirmed. The presidential row is indirect and its last date was not verified in this run."
+  },
+  {
+   "country": "Nicaragua",
+   "iso3": "NIC",
+   "held": {
+    "legislative": {
+     "name": "2021 Nicaraguan general election (National Assembly)",
+     "date": "2021-11-07"
+    },
+    "presidential": {
+     "name": "2021 Nicaraguan general election (presidential)",
+     "date": "2021-11-07"
+    }
+   },
+   "politics": {
+    "system": "Unitary presidential republic under a co-presidency (socialist state)",
+    "chambers": [
+     [
+      "National Assembly",
+      "unicameral",
+      90
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2021-11-07",
+      "what": "General election (president and National Assembly)"
+     },
+     "next": {
+      "date": "2027-11",
+      "what": "General election (term extended by the Jan 2025 constitutional reform; due November 2027 per Wikipedia)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "presidential",
+     "body": "Co-presidency (President and Vice President combined under 2025 reform)",
+     "direct": true,
+     "term_years": 6,
+     "last": {
+      "date": "2021-11-07",
+      "name": "2021 Nicaraguan general election (presidential)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "unscheduled",
+      "name": "Next presidential election: Nov 2027 under 2025 reform, but later reforms in 2026 may move it to 2028 or abolish elections (not confirmed)"
+     },
+     "system_note": "Constitutional reforms (2025) created a co-presidency and lengthened terms to six years; further reform proposals (2026) would extend terms to seven years and bar opposition parties. Opposition exclusion is reported."
+    },
+    {
+     "type": "legislative",
+     "body": "National Assembly",
+     "direct": true,
+     "term_years": 6,
+     "last": {
+      "date": "2021-11-07",
+      "name": "2021 Nicaraguan general election (National Assembly)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "unscheduled",
+      "name": "Next National Assembly election: Nov 2027 under the 2025 reform; subject to 2026 reforms (not confirmed)"
+     },
+     "system_note": "Mixed system; 2025 reform extended the terms of officials elected in 2021."
+    }
+   ],
+   "old_notes": "The Nov 2026 general election was cancelled by a 2025 constitutional reform that moved the next vote to Nov 2027 (Wikipedia 2027 Nicaraguan general election; Rio Times). A further reform bill, first voted on 21 Sep 2026 and needing ratification in Jan 2027, may extend terms to seven years and shift the vote to Nov 2028; Vatican News (Jul 2026) quoted Ortega saying there will be no more elections. These reports conflict and none is confirmed, so next dates are null and status is unscheduled. Re-check before use."
+  },
+  {
+   "country": "Serbia",
+   "iso3": "SRB",
+   "held": {
+    "legislative": {
+     "name": "2026 Serbian parliamentary election",
+     "date": "2026-10-25"
+    },
+    "presidential": {
+     "name": "2022 Serbian presidential election",
+     "date": "2022-04-03"
+    },
+    "referendum": {
+     "name": "2022 Serbian constitutional referendum",
+     "date": "2022-01-16"
+    }
+   },
+   "politics": {
+    "system": "Parliamentary republic",
+    "chambers": [
+     [
+      "National Assembly",
+      "unicameral",
+      250
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-10-25",
+      "what": "Parliamentary election (National Assembly)"
+     },
+     "next": {
+      "date": "2026-12-27",
+      "what": "Presidential election (early, after Vučić resigned 27 Sept 2026)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "National Assembly",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2026-10-25",
+      "name": "2026 Serbian snap parliamentary election",
+      "certified": "2026-11-05",
+      "certified_by": "Republic Election Commission (RIK)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Next regular parliamentary election (4-year term from Oct 2026; Wikipedia list: Oct 2030)"
+     },
+     "system_note": "Proportional list system with a 3% threshold. Snap vote called after the president resigned."
+    },
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2022-04-03",
+      "name": "2022 Serbian presidential election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": "2026-12-27",
+      "earliest": null,
+      "latest": null,
+      "status": "scheduled",
+      "name": "2026 Serbian presidential election (early)"
+     },
+     "system_note": "Two-round system with majority needed; runoff rules per law (not checked). The 2026 vote is early after the president resigned on 27 Sep 2026."
+    }
+   ],
+   "old_notes": "Early presidential election called for Sun 27 Dec 2026 by Parliament Speaker Aleksandar Čupić, who acts as interim president (called 26 Nov 2026; 2026-11-26 per multiple sources). Vučić resigned 27 Sep 2026 to run for PM; the snap parliamentary vote on 25 Oct 2026 was won by the Student List. RIK declared final results on 5 Nov 2026 (cert date). Runoff rules and timing not checked; cert_lag_days (11) is the observed gap from 25 Oct to 5 Nov 2026, not a generic estimate."
+  },
+  {
+   "country": "Tunisia",
+   "iso3": "TUN",
+   "held": {
+    "presidential": {
+     "name": "2024 Tunisian presidential election",
+     "date": "2024-10-06"
+    },
+    "referendum": {
+     "name": "2022 Tunisian constitutional referendum",
+     "date": "2022-07-25"
+    }
+   },
+   "politics": {
+    "system": "Unitary presidential republic",
+    "chambers": [
+     [
+      "National Council of Regions and Districts",
+      "upper",
+      77
+     ],
+     [
+      "Assembly of the Representatives of the People",
+      "lower",
+      161
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2024-10-06",
+      "what": "Presidential election"
+     },
+     "next": {
+      "date": "2027",
+      "what": "Legislative election (end of the 2023–2027 parliamentary term; no date set)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2024-10-06",
+      "name": "2024 Tunisian presidential election",
+      "certified": null,
+      "certified_by": "Independent High Authority for Elections (ISIE)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2029 Tunisian presidential election (October 2029 per Wikipedia calendar)"
+     },
+     "system_note": "two-round: runoff if no candidate has a majority"
+    },
+    {
+     "type": "legislative",
+     "body": "Assembly of the Representatives of the People",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2022-12-17",
+      "name": "2022-23 Tunisian parliamentary election (first round; second round 29 January 2023)",
+      "certified": null,
+      "certified_by": "Independent High Authority for Elections (ISIE)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2027 Tunisian parliamentary election (December 2027 per Wikipedia calendar)"
+     },
+     "system_note": "individual candidacies in constituencies, with rounds as set by the electoral law (verify)"
+    }
+   ],
+   "old_notes": "Kais Saied re-elected in October 2024. The National Council of Regions and Districts is indirectly elected and not listed. Certification not verified."
+  }
+ ]
+}

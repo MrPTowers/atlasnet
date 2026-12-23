@@ -1,0 +1,496 @@
+{
+ "today": "2026-12-22",
+ "countries": [
+  {
+   "country": "Barbados",
+   "iso3": "BRB",
+   "held": {
+    "legislative": {
+     "name": "2022 Barbadian general election",
+     "date": "2022-01-19"
+    }
+   },
+   "politics": {
+    "system": "Parliamentary republic",
+    "chambers": [
+     [
+      "Senate of Barbados",
+      "upper",
+      21
+     ],
+     [
+      "House of Assembly of Barbados",
+      "lower",
+      30
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-02-11",
+      "what": "House of Assembly general election (11 February 2026; reports dated 12 February cover the results)"
+     },
+     "next": {
+      "date": "2031-02",
+      "what": "General election (legal deadline: Parliament stands dissolved five years after its first sitting, about 20 Feb 2026 + 5 years; no date set)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "House of Assembly",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2026-02-11",
+      "name": "2026 Barbadian general election",
+      "certified": null,
+      "certified_by": "Electoral and Boundaries Commission"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "unscheduled",
+      "name": "next general election (due within 5 years of first sitting, about 2031)"
+     },
+     "system_note": "first-past-the-post in single-member constituencies; early dissolution possible"
+    }
+   ],
+   "old_notes": "Senate is appointed, so it is not listed. Election date 11 February 2026 per the Wikipedia 2026 calendar; certification not verified."
+  },
+  {
+   "country": "Cayman Islands",
+   "iso3": "CYM",
+   "held": {
+    "legislative": {
+     "name": "2025 Caymanian general election",
+     "date": "2025-04-30"
+    },
+    "referendum": {
+     "name": "2025 Cayman Islands referendum",
+     "date": "2025-04-30"
+    }
+   },
+   "politics": {
+    "system": "British Overseas Territory; parliamentary dependency under a constitutional monarchy",
+    "chambers": [
+     [
+      "Parliament of the Cayman Islands",
+      "unicameral",
+      19
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-04-30",
+      "what": "General election (Parliament)"
+     },
+     "next": {
+      "date": "2029",
+      "what": "General election (legal deadline: Parliament dissolves four years after it first meets; no date set yet)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Parliament (Legislative Assembly)",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2025-04-30",
+      "name": "2025 Cayman Islands general election",
+      "certified": null,
+      "certified_by": "Elections Office"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2029 Cayman Islands general election (April 2029)"
+     },
+     "system_note": "Single-member constituencies (plurality). Details not checked against the official source."
+    }
+   ],
+   "old_notes": "The Governor is appointed, so no governor election. Certification date for 2025 not checked. cert_lag_days is an estimate."
+  },
+  {
+   "country": "Falkland Islands",
+   "iso3": "FLK",
+   "held": {
+    "referendum": {
+     "name": "2020 Falkland Islands electoral system referendum",
+     "date": "2020-09-24"
+    }
+   },
+   "politics": {
+    "system": "Overseas territory with self-government; unitary, non-party Legislative Assembly under a British monarch (no parties)",
+    "chambers": [
+     [
+      "Legislative Assembly of the Falkland Islands",
+      "unicameral",
+      12
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-12-11",
+      "what": "General election (legislative, 8 of 8 elected seats)"
+     },
+     "next": {
+      "date": "2030-01-24",
+      "what": "General election: legal deadline (no date set), per Wikipedia infobox 'before 24 January 2030'"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Legislative Assembly",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2025-12-11",
+      "name": "2025 Falkland Islands general election",
+      "certified": "2025-12-11",
+      "certified_by": "Returning Officer (Falkland Islands Government)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "due by",
+      "name": "General election (ATLAS hint: before 24 Jan 2030; not verified)"
+     },
+     "system_note": "Block voting, eight members (five Stanley, three Camp); no political parties; Governor may dissolve early"
+    }
+   ],
+   "old_notes": "Results were announced by the Returning Officer on 11 Dec 2025 per the Falkland Islands Government. The 2030 deadline comes from the ATLAS hint and was not verified; four years run from the first sitting of the new assembly, so the deadline may be earlier."
+  },
+  {
+   "country": "Isle of Man",
+   "iso3": "IMN",
+   "held": {
+    "legislative": {
+     "name": "2026 Manx general election",
+     "date": "2026-09-24"
+    }
+   },
+   "politics": {
+    "system": "Parliamentary constitutional monarchy",
+    "chambers": [
+     [
+      "House of Keys",
+      "lower",
+      24
+     ],
+     [
+      "Legislative Council of the Isle of Man",
+      "upper",
+      11
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-09-24",
+      "what": "House of Keys general election"
+     },
+     "next": {
+      "date": "2031",
+      "what": "House of Keys general election (five-year term; no date set)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "House of Keys",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2026-09-24",
+      "name": "2026 Manx general election (House of Keys)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2031 Manx general election (House of Keys; ATLAS input: 2031-09-25)"
+     },
+     "system_note": "Constituency-based (single-member and multi-member seats; 24 seats). The Legislative Council is chosen indirectly by the House of Keys and is not included."
+    }
+   ],
+   "old_notes": "The 2026 general election was held on 24 Sep 2026 per the Wikipedia calendar and a Manx Radio countdown article. Certification not checked. ATLAS input gives 2031-09-25 as next; that date is not verified here, so it is null. cert_lag_days (1) is an estimate."
+  },
+  {
+   "country": "Mozambique",
+   "iso3": "MOZ",
+   "held": {
+    "presidential": {
+     "name": "2024 Mozambican presidential election",
+     "date": "2024-10-09"
+    }
+   },
+   "politics": {
+    "system": "Semi-presidential republic",
+    "chambers": [
+     [
+      "Assembly of the Republic",
+      "unicameral",
+      250
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2024-10-09",
+      "what": "General election (presidential and legislative)"
+     },
+     "next": {
+      "date": "2029-10",
+      "what": "General election (presidential and legislative), due by October 2029"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2024-10-09",
+      "name": "2024 Mozambican presidential election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2029 Mozambican general election (Wikipedia list: Oct 2029)"
+     },
+     "system_note": "Single round, majority-based; the Frelimo government has held power since independence."
+    },
+    {
+     "type": "legislative",
+     "body": "Assembly of the Republic",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2024-10-09",
+      "name": "2024 Mozambican general election (Assembly)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2029 Mozambican general election (Wikipedia list: Oct 2029)"
+     },
+     "system_note": "Proportional list system in multi-member constituencies."
+    }
+   ],
+   "old_notes": "Results contested after the 2024 vote; the next general election is listed for Oct 2029 (month only). Certification date and results portal not checked."
+  },
+  {
+   "country": "Rwanda",
+   "iso3": "RWA",
+   "held": {
+    "legislative": {
+     "name": "2024 Rwandan general election (Chamber of Deputies)",
+     "date": "2024-07-15"
+    },
+    "presidential": {
+     "name": "2024 Rwandan presidential election",
+     "date": "2024-07-15"
+    }
+   },
+   "politics": {
+    "system": "Presidential republic",
+    "chambers": [
+     [
+      "Senate",
+      "upper",
+      26
+     ],
+     [
+      "Chamber of Deputies",
+      "lower",
+      80
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2024-07-15",
+      "what": "General election (presidential and Chamber of Deputies)"
+     },
+     "next": {
+      "date": "2029",
+      "what": "Presidential and Chamber of Deputies elections (five-year terms from 2024; no date set)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2024-07-15",
+      "name": "2024 Rwandan presidential election",
+      "certified": null,
+      "certified_by": "National Electoral Commission (NEC)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2029 Rwandan presidential election (expected July 2029)"
+     },
+     "system_note": "majority required; runoff if no candidate exceeds 50 percent (verify)"
+    },
+    {
+     "type": "legislative",
+     "body": "Chamber of Deputies",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2024-07-15",
+      "name": "2024 Rwandan parliamentary election",
+      "certified": null,
+      "certified_by": "National Electoral Commission (NEC)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2029 Rwandan parliamentary election (expected July 2029)"
+     },
+     "system_note": "mixed: most seats by direct vote; women, youth and disability seats are chosen by indirect electoral colleges"
+    }
+   ],
+   "old_notes": "Dominant-party system with political suppression reported by Wikipedia. The Senate is indirectly chosen and not listed. Certification not verified."
+  },
+  {
+   "country": "Suriname",
+   "iso3": "SUR",
+   "held": {
+    "legislative": {
+     "name": "2025 Surinamese general election",
+     "date": "2025-05-25"
+    }
+   },
+   "politics": {
+    "system": "Presidential republic (assembly-independent)",
+    "chambers": [
+     [
+      "National Assembly",
+      "unicameral",
+      51
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-05-25",
+      "what": "General election (National Assembly)"
+     },
+     "next": {
+      "date": "2030",
+      "what": "General election (five-year term; no date set)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "National Assembly",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2025-05-25",
+      "name": "2025 Surinamese general election",
+      "certified": null,
+      "certified_by": "General Election Commission (ABS)"
+     },
+     "next": {
+      "date": "2030-05-25",
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2030 Surinamese general election"
+     },
+     "system_note": "proportional representation, multi-member districts"
+    }
+   ],
+   "old_notes": "President is elected by the National Assembly, so excluded. Next date 25 May 2030 per Wikipedia's next-elections list. Certification not checked."
+  },
+  {
+   "country": "Vanuatu",
+   "iso3": "VUT",
+   "held": {
+    "legislative": {
+     "name": "2025 Vanuatuan general election",
+     "date": "2025-01-16"
+    },
+    "referendum": {
+     "name": "2024 constitutional referendum",
+     "date": "2024-05-29"
+    }
+   },
+   "politics": {
+    "system": "Unitary parliamentary republic",
+    "chambers": [
+     [
+      "Parliament of Vanuatu",
+      "unicameral",
+      52
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-01-16",
+      "what": "Legislative election"
+     },
+     "next": {
+      "date": "2029",
+      "what": "General election (no date set; four-year term from 2025)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Parliament of Vanuatu",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2025-01-16",
+      "name": "2025 Vanuatuan general election",
+      "certified": null,
+      "certified_by": "Electoral Commission (not verified)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": "2029-01-31",
+      "status": "due by",
+      "name": "2029 Vanuatuan general election (January 2029 per Wikipedia)"
+     },
+     "system_note": "Multi-member constituencies (details not checked). Early dissolution is possible."
+    }
+   ],
+   "old_notes": "The President is chosen by an electoral college and is not included. The Wikipedia calendar lists a presidential vote around July 2027 (indirect, not included). The 2029-01-31 latest date is computed from 'January 2029'. cert_lag_days is an estimate."
+  }
+ ]
+}

@@ -1,0 +1,483 @@
+{
+ "today": "2026-12-22",
+ "countries": [
+  {
+   "country": "Belgium",
+   "iso3": "BEL",
+   "held": {
+    "legislative": {
+     "name": "2024 Belgian federal election",
+     "date": "2024-06-09"
+    }
+   },
+   "politics": {
+    "system": "Federal parliamentary constitutional monarchy",
+    "chambers": [
+     [
+      "Senate",
+      "upper",
+      60
+     ],
+     [
+      "Chamber of Representatives",
+      "lower",
+      150
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2024-06-09",
+      "what": "Federal (Chamber of Representatives) election"
+     },
+     "next": {
+      "date": "2029",
+      "what": "Federal election due 2029 (five-year terms, no date set; may come earlier after the collapse)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Chamber of Representatives",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2024-06-09",
+      "name": "2024 Belgian federal election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2029 Belgian federal election, expected June 2029 per ATLAS record"
+     },
+     "system_note": "Proportional representation by province; early dissolutions have occurred, so not treated as fixed."
+    },
+    {
+     "type": "upper house",
+     "body": "Senate",
+     "direct": false,
+     "term_years": 4,
+     "last": {
+      "date": "2024-06-09",
+      "name": "2024 Belgian federal election (Senate component)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Next Senate component, expected 2029 per ATLAS record"
+     },
+     "system_note": "Since 2014 the Senate is mostly indirectly chosen by community parliaments (treated as indirect here; not checked)."
+    }
+   ],
+   "old_notes": "Senate direct/indirect status and term length are not verified here. The next federal election date is an ATLAS estimate (June 2029), not a scheduled date."
+  },
+  {
+   "country": "Equatorial Guinea",
+   "iso3": "GNQ",
+   "held": {
+    "presidential": {
+     "name": "2022 Equatorial Guinean presidential election",
+     "date": "2022-11-20"
+    }
+   },
+   "politics": {
+    "system": "Unitary presidential republic",
+    "chambers": [
+     [
+      "Senate",
+      "upper",
+      55
+     ],
+     [
+      "Chamber of Deputies",
+      "lower",
+      100
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2022-11-20",
+      "what": "Presidential and legislative (Senate and Chamber of Deputies) general election"
+     },
+     "next": {
+      "date": "2027",
+      "what": "Legislative (Senate and Chamber of Deputies) election; no date set, 2027 per Wikipedia (presidential due 2029)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Chamber of Deputies",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2022-11-20",
+      "name": "2022 Equatorial Guinean general election",
+      "certified": null,
+      "certified_by": "Electoral authority (not verified)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2027 Equatorial Guinean parliamentary election (November 2027 per Wikipedia)"
+     },
+     "system_note": "Details of the electoral system not checked."
+    },
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 7,
+     "last": {
+      "date": "2022-11-20",
+      "name": "2022 Equatorial Guinean general election (presidential)",
+      "certified": null,
+      "certified_by": "Electoral authority (not verified)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2029 presidential election"
+     },
+     "system_note": "Details not checked. ATLAS notes the presidential vote is due in 2029."
+    }
+   ],
+   "old_notes": "Dominant-party system with no official results page verified, so results_url points to Wikipedia. Presidential term length and 2022 details are from ATLAS and not checked. cert_lag_days is an estimate."
+  },
+  {
+   "country": "India",
+   "iso3": "IND",
+   "held": {
+    "legislative": {
+     "name": "2024 Indian general election (18th Lok Sabha)",
+     "date": "2024-04-19"
+    }
+   },
+   "politics": {
+    "system": "Federal parliamentary republic",
+    "chambers": [
+     [
+      "Rajya Sabha",
+      "upper",
+      245
+     ],
+     [
+      "Lok Sabha",
+      "lower",
+      543
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2024-06-04",
+      "what": "Lok Sabha election (results declared; polling 19 April to 1 June 2024)"
+     },
+     "next": {
+      "date": "2029",
+      "what": "Lok Sabha election (no date set; five-year term unless dissolved early)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Lok Sabha",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2024-06-04",
+      "name": "2024 Indian general election (results; voting 19 Apr-1 Jun 2024)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "due by",
+      "name": "2029 Indian general election, due by May-June 2029 per ATLAS record"
+     },
+     "system_note": "First-past-the-post single-member constituencies; the government can seek early dissolution."
+    },
+    {
+     "type": "upper house",
+     "body": "Rajya Sabha",
+     "direct": false,
+     "term_years": 6,
+     "last": {
+      "date": "2026-10-16",
+      "name": "2026 Rajya Sabha elections (October round, per calendar; held date not verified)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2027 Rajya Sabha elections (April and October rounds per calendar)"
+     },
+     "system_note": "Indirect election by state legislatures; one-third renewed in staggered rounds."
+    },
+    {
+     "type": "presidential",
+     "body": "President (electoral college)",
+     "direct": false,
+     "term_years": 5,
+     "last": {
+      "date": "2022-07-21",
+      "name": "2022 Indian presidential election (prior knowledge; not verified)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2027 Indian presidential election, expected July 2027 per calendar"
+     },
+     "system_note": "Indirect election by an electoral college of parliament and state legislatures."
+    }
+   ],
+   "old_notes": "Lok Sabha results 2024-06-04 per ATLAS record. The 2026 Rajya Sabha date is taken from the calendar, not verified as held. Presidential date from prior knowledge."
+  },
+  {
+   "country": "Mali",
+   "iso3": "MLI",
+   "held": {
+    "referendum": {
+     "name": "2023 Malian constitutional referendum",
+     "date": "2023-06-18"
+    }
+   },
+   "politics": {
+    "system": "Unitary presidential republic under a military junta",
+    "chambers": [
+     [
+      "National Transitional Council",
+      "unicameral",
+      133
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2020-04-19",
+      "what": "Legislative election (second round; first round 29 March 2020)"
+     },
+     "next": {
+      "date": null,
+      "what": "No election scheduled; Goïta's five-year term from 2025 is renewable without elections"
+     }
+    }
+   },
+   "old": [],
+   "old_notes": "Junta-led; no national election scheduled. Last legislative vote was the 2020 first round (29 Mar 2020), per ATLAS record; the National Assembly was dissolved after the Aug 2020 coup. The junta extended Goita's mandate by five years (renewable) in July 2025 per ATLAS record, not checked here. No transition date found."
+  },
+  {
+   "country": "Pakistan",
+   "iso3": "PAK",
+   "held": {
+    "legislative": {
+     "name": "2024 Pakistani general election",
+     "date": "2024-02-08"
+    }
+   },
+   "politics": {
+    "system": "Federal parliamentary Islamic republic",
+    "chambers": [
+     [
+      "Senate of Pakistan",
+      "upper",
+      96
+     ],
+     [
+      "National Assembly of Pakistan",
+      "lower",
+      336
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2024-02-08",
+      "what": "General election (National Assembly)"
+     },
+     "next": {
+      "date": "2029-02-28",
+      "what": "General election (legal deadline: National Assembly term ends by 28 Feb 2029; no date set)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "National Assembly",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2024-02-08",
+      "name": "2024 Pakistani general election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": "2029-02-28",
+      "status": "due by",
+      "name": "General election (due by 28 Feb 2029; Wikipedia: 28 Feb 2029)"
+     },
+     "system_note": "Mixed: first-past-the-post constituencies plus reserved seats allocated by party list"
+    },
+    {
+     "type": "upper house",
+     "body": "Senate",
+     "direct": false,
+     "term_years": 6,
+     "last": {
+      "date": null,
+      "name": "Senate half-election (not verified)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Senate half-election (ATLAS hint: 2027)"
+     },
+     "system_note": "Indirect: elected by provincial assemblies, with half renewed every three years"
+    },
+    {
+     "type": "presidential",
+     "body": "President (electoral college)",
+     "direct": false,
+     "term_years": 5,
+     "last": {
+      "date": "2024-03-09",
+      "name": "2024 Pakistani presidential election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Presidential election (Wikipedia: Mar 2029)"
+     },
+     "system_note": "Indirect: elected by Parliament and provincial assemblies"
+    }
+   ],
+   "old_notes": "Wikipedia gives 28 Feb 2029 for the next National Assembly election. The Senate and presidency are indirect and included with direct false; the Senate's last half-election was not verified."
+  },
+  {
+   "country": "South Sudan",
+   "iso3": "SSD",
+   "held": {},
+   "politics": {
+    "system": "Presidential republic under a transitional power-sharing government (RTGoNU)",
+    "chambers": [
+     [
+      "Council of States",
+      "upper",
+      100
+     ],
+     [
+      "National Legislative Assembly",
+      "lower",
+      550
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2010-04-11",
+      "what": "Southern Sudan general election (last national-level vote, before independence; voting 11-15 April 2010)"
+     },
+     "next": {
+      "date": "2027-02-11",
+      "what": "General election"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": null,
+     "last": {
+      "date": null,
+      "name": "April 2010 general election (exact day not in ATLAS record; no election since)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": "2027-02-11",
+      "earliest": null,
+      "latest": null,
+      "status": "scheduled",
+      "name": "2027 South Sudanese general election (President, Assembly, Council of States)"
+     },
+     "system_note": "Elections repeatedly postponed; the transitional period term is not checked."
+    },
+    {
+     "type": "legislative",
+     "body": "Transitional National Legislative Assembly",
+     "direct": true,
+     "term_years": null,
+     "last": {
+      "date": null,
+      "name": "April 2010 general election (exact day not in ATLAS record; no election since)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": "2027-02-11",
+      "earliest": null,
+      "latest": null,
+      "status": "scheduled",
+      "name": "2027 South Sudanese general election (Assembly)"
+     },
+     "system_note": "Elections repeatedly postponed; term not checked."
+    }
+   ],
+   "old_notes": "ATLAS record had 2026-12-22, which is stale. Al Jazeera (14 Nov 2026, cited in the 2027 calendar) reports the first national elections were postponed to February 2027, so 11 Feb 2027 is used. Council of States not covered. Certification not applicable. Postponements have been repeated."
+  },
+  {
+   "country": "Vatican",
+   "iso3": "VAT",
+   "held": {},
+   "politics": {
+    "system": "Unitary theocratic elective absolute monarchy",
+    "chambers": [],
+    "elections": {
+     "last": {
+      "date": "2025-05-08",
+      "what": "Papal conclave (election of Pope Leo XIV, head of state)"
+     },
+     "next": {
+      "date": null,
+      "what": "No scheduled election; the next papal election follows the death or resignation of the pope"
+     }
+    }
+   },
+   "old": [],
+   "old_notes": "The Pope is chosen by papal conclave, held only on a papal vacancy. Last conclave per ATLAS input: Robert Prevost elected Pope Leo XIV (2025-05-08); Wikipedia lists the conclave start as 7 May 2025. No conclave scheduled; no transition date."
+  }
+ ]
+}

@@ -1,0 +1,649 @@
+{
+ "today": "2026-12-22",
+ "countries": [
+  {
+   "country": "Armenia",
+   "iso3": "ARM",
+   "held": {
+    "legislative": {
+     "name": "2026 Armenian parliamentary election",
+     "date": "2026-06-07"
+    }
+   },
+   "politics": {
+    "system": "Unitary parliamentary republic",
+    "chambers": [
+     [
+      "National Assembly",
+      "unicameral",
+      105
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-06-07",
+      "what": "Parliamentary election (9th convocation)"
+     },
+     "next": {
+      "date": "2031",
+      "what": "Parliamentary election; no date set, five-year term from 2026 (legal deadline)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "National Assembly",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2026-06-07",
+      "name": "2026 Armenian parliamentary election",
+      "certified": null,
+      "certified_by": "Central Electoral Commission"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2031 Armenian parliamentary election"
+     },
+     "system_note": "proportional representation by national party lists with a threshold"
+    },
+    {
+     "type": "presidential",
+     "body": "President (elected by National Assembly)",
+     "direct": false,
+     "term_years": 7,
+     "last": {
+      "date": "2022-03-03",
+      "name": "2022 Armenian presidential election",
+      "certified": null,
+      "certified_by": "National Assembly"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "next presidential election by National Assembly (about 2029, 7-year term; not verified)"
+     },
+     "system_note": "indirect: elected by the National Assembly"
+    }
+   ],
+   "old_notes": "Last parliamentary election 7 June 2026 per the job and the Wikipedia 2026 calendar; certification not verified. Next parliamentary date given in the job as 2031 without a day."
+  },
+  {
+   "country": "Bulgaria",
+   "iso3": "BGR",
+   "held": {
+    "legislative": {
+     "name": "2026 Bulgarian parliamentary election",
+     "date": "2026-04-19"
+    },
+    "presidential": {
+     "name": "2026 Bulgarian presidential election",
+     "date": "2026-11-01"
+    },
+    "referendum": {
+     "name": "2016 Bulgarian referendum",
+     "date": "2016-11-06"
+    }
+   },
+   "politics": {
+    "system": "Unitary parliamentary republic",
+    "chambers": [
+     [
+      "National Assembly",
+      "unicameral",
+      240
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-11-01",
+      "what": "Presidential election, second round (first round 25 Oct 2026); the 2026 parliamentary election was 19 Apr 2026"
+     },
+     "next": {
+      "date": "2030",
+      "what": "Parliamentary election (legal deadline: four-year term from the 19 Apr 2026 election; no date set)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "National Assembly",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2026-04-19",
+      "name": "2026 Bulgarian parliamentary election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Next Bulgarian parliamentary election (Wikipedia lists 30 Jun 2030 as nominal date)"
+     },
+     "system_note": "Proportional representation by party lists; snap elections possible."
+    },
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2026-11-01",
+      "name": "2026 Bulgarian presidential election (runoff; first round 25 Oct 2026)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Next Bulgarian presidential election (Wikipedia lists Oct 2031)"
+     },
+     "system_note": "Two-round: runoff about a week after the first round if no candidate has a majority."
+    }
+   ],
+   "old_notes": "Presidential runoff of 1 Nov 2026 per ATLAS input; Wikipedia lists the first round as 25 Oct 2026. Certification not verified. cert_lag_days values are estimates."
+  },
+  {
+   "country": "Ecuador",
+   "iso3": "ECU",
+   "held": {
+    "legislative": {
+     "name": "2025 Ecuadorian general election (National Assembly)",
+     "date": "2025-02-09"
+    },
+    "presidential": {
+     "name": "2025 Ecuadorian presidential election",
+     "date": "2025-04-13"
+    },
+    "referendum": {
+     "name": "2025 constitutional referendum and popular consultation",
+     "date": "2025-11-16"
+    }
+   },
+   "politics": {
+    "system": "Unitary presidential constitutional republic",
+    "chambers": [
+     [
+      "National Assembly",
+      "unicameral",
+      151
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-04-13",
+      "what": "Presidential election runoff (general elections 2025; legislative first round 9 Feb 2025)"
+     },
+     "next": {
+      "date": "2029",
+      "what": "General election (legislative and presidential); no date set"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "National Assembly",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2025-02-09",
+      "name": "2025 Ecuadorian general election (legislative, first round)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "General election (Wikipedia: May 2029; ATLAS hint Feb 2029)"
+     },
+     "system_note": "Mixed: national and provincial lists by proportional representation; president may dissolve the Assembly (not verified)"
+    },
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2025-04-13",
+      "name": "2025 Ecuadorian general election (presidential runoff)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "General election (Wikipedia: May 2029; ATLAS hint Feb 2029)"
+     },
+     "system_note": "Two-round: runoff if no candidate wins a majority (or 40 percent with a 10-point lead) in the first round (not verified)"
+    }
+   ],
+   "old_notes": "The 2029 general election date conflicts between sources (Wikipedia May 2029, ATLAS Feb 2029). Certification not verified."
+  },
+  {
+   "country": "Indonesia",
+   "iso3": "IDN",
+   "held": {
+    "legislative": {
+     "name": "2024 Indonesian legislative election",
+     "date": "2024-02-14"
+    },
+    "presidential": {
+     "name": "2024 Indonesian presidential election",
+     "date": "2024-02-14"
+    }
+   },
+   "politics": {
+    "system": "Unitary presidential republic",
+    "chambers": [
+     [
+      "Regional Representative Council",
+      "upper",
+      152
+     ],
+     [
+      "House of Representatives",
+      "lower",
+      580
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2024-02-14",
+      "what": "Legislative and presidential elections"
+     },
+     "next": {
+      "date": "2029",
+      "what": "Legislative and presidential elections (no date set yet; five-year cycle)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2024-02-14",
+      "name": "2024 Indonesian presidential election",
+      "certified": null,
+      "certified_by": "General Election Commission (KPU)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2029 Indonesian general election (legislative and presidential)"
+     },
+     "system_note": "two-round; runoff if no pair exceeds 50% plus 20% of votes in >50% of provinces"
+    },
+    {
+     "type": "legislative",
+     "body": "House of Representatives (DPR)",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2024-02-14",
+      "name": "2024 Indonesian general election (legislative)",
+      "certified": null,
+      "certified_by": "General Election Commission (KPU)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2029 Indonesian general election (legislative)"
+     },
+     "system_note": "open-list proportional representation"
+    },
+    {
+     "type": "upper house",
+     "body": "Regional Representative Council (DPD)",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2024-02-14",
+      "name": "2024 Indonesian general election (DPD)",
+      "certified": null,
+      "certified_by": "General Election Commission (KPU)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2029 Indonesian general election (DPD)"
+     },
+     "system_note": "non-partisan, elected with the DPR on the same day"
+    }
+   ],
+   "old_notes": "Wikipedia's next-elections list shows 20 Oct 2029 for the 2029 presidential election, which looks like the inauguration date; the 5-year cycle and ATLAS input point to February 2029 polling. Date left null until confirmed by the KPU. Wikipedia's 2026 calendar also lists a vice-presidential election for 11 Dec 2026 tied to reports that the vice president may step down; unconfirmed and not included as a direct national election. Certification not checked."
+  },
+  {
+   "country": "Malta",
+   "iso3": "MLT",
+   "held": {
+    "legislative": {
+     "name": "2026 Maltese general election",
+     "date": "2026-05-30"
+    }
+   },
+   "politics": {
+    "system": "Unitary parliamentary republic",
+    "chambers": [
+     [
+      "Parliament of Malta",
+      "unicameral",
+      79
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-05-30",
+      "what": "General election (House of Representatives)"
+     },
+     "next": {
+      "date": "2031",
+      "what": "General election; no date set, legislature 2026-2031 (legal deadline)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "House of Representatives",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2026-05-30",
+      "name": "2026 Maltese general election",
+      "certified": null,
+      "certified_by": "Electoral Commission of Malta"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2031 Maltese general election"
+     },
+     "system_note": "single transferable vote in multi-member districts; early elections are common"
+    }
+   ],
+   "old_notes": "President is elected by the House of Representatives, so excluded. Wikipedia's next-elections list gives June 2031 (month only). Snap elections have been called (2026 vote was announced in April 2026), so fixed_term is false. Certification not checked."
+  },
+  {
+   "country": "Peru",
+   "iso3": "PER",
+   "held": {
+    "legislative": {
+     "name": "2026 Peruvian general election (Chamber of Deputies)",
+     "date": "2026-04-12"
+    },
+    "presidential": {
+     "name": "2026 Peruvian presidential election (runoff)",
+     "date": "2026-06-07"
+    },
+    "senate": {
+     "name": "2026 Peruvian Senate election",
+     "date": "2026-04-12"
+    },
+    "referendum": {
+     "name": "2018 Peruvian constitutional referendum",
+     "date": "2018-12-09"
+    }
+   },
+   "politics": {
+    "system": "Unitary semi-presidential republic",
+    "chambers": [
+     [
+      "Senate of Peru",
+      "upper",
+      60
+     ],
+     [
+      "Chamber of Deputies",
+      "lower",
+      130
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-06-07",
+      "what": "Presidential election, second round (general elections of 12 April 2026 and runoff)"
+     },
+     "next": {
+      "date": "2031",
+      "what": "General election (president and Congress); no day set in the Wikipedia infobox, year only"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2026-06-07",
+      "name": "2026 Peruvian presidential election (runoff)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2031 Peruvian general election (Wikipedia list: Apr 2031)"
+     },
+     "system_note": "Two-round system: runoff if no candidate gets more than 50% of valid votes in the first round. Runoff was 7 Jun 2026."
+    },
+    {
+     "type": "legislative",
+     "body": "Chamber of Deputies",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2026-04-12",
+      "name": "2026 Peruvian general election (Chamber of Deputies)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2031 Peruvian general election (Wikipedia list: Apr 2031)"
+     },
+     "system_note": "Bicameral congress from 2026; regional-list proportional representation."
+    },
+    {
+     "type": "upper house",
+     "body": "Senate",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2026-04-12",
+      "name": "2026 Peruvian general election (Senate)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2031 Peruvian general election (Wikipedia list: Apr 2031)"
+     },
+     "system_note": "Elected nationally on a single list alongside the Chamber of Deputies."
+    }
+   ],
+   "old_notes": "Keiko Fujimori won the June 2026 runoff, per the ATLAS input. The JNE proclamation date was not checked, so certified is null. cert_lag_days (40) is an estimate for the runoff, given the usual JNE proclamation timing."
+  },
+  {
+   "country": "Spain",
+   "iso3": "ESP",
+   "held": {
+    "legislative": {
+     "name": "2023 Spanish general election",
+     "date": "2023-07-23"
+    },
+    "senate": {
+     "name": "2023 Spanish Senate election",
+     "date": "2023-07-23"
+    }
+   },
+   "politics": {
+    "system": "Parliamentary monarchy",
+    "chambers": [
+     [
+      "Congress of Deputies",
+      "lower",
+      350
+     ],
+     [
+      "Senate of Spain",
+      "upper",
+      267
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-11-29",
+      "what": "General election (Congress and Senate); results provisional, not yet certified"
+     },
+     "next": {
+      "date": "2030-11",
+      "what": "General election (legal deadline: Congress term ends four years after the 2026 election, Constitution art. 68; no date set)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Congress of Deputies",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2026-11-29",
+      "name": "2026 Spanish general election (Congress and Senate)",
+      "certified": null,
+      "certified_by": "Central Electoral Commission (Junta Electoral Central)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "due by",
+      "name": "2030 Spanish general election"
+     },
+     "system_note": "closed-list proportional representation by province; the king's dissolution power allows early elections"
+    },
+    {
+     "type": "upper house",
+     "body": "Senate",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2026-11-29",
+      "name": "2026 Spanish general election (Senate)",
+      "certified": null,
+      "certified_by": "Central Electoral Commission (Junta Electoral Central)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "due by",
+      "name": "2030 Spanish general election (Senate)"
+     },
+     "system_note": "mostly directly elected by province (majoritarian); some seats appointed by regional parliaments, excluded from direct count"
+    }
+   ],
+   "old_notes": "Held 29 Nov 2026 per Wikipedia's 2026 calendar, and only 4 days before this check, so it is not yet certified (certified null); results not checked here. Next election is due by Nov 2030 (Wikipedia shows the month only), so latest is left null. cert_lag_days is an estimate."
+  },
+  {
+   "country": "United Kingdom",
+   "iso3": "GBR",
+   "held": {
+    "legislative": {
+     "name": "2024 United Kingdom general election",
+     "date": "2024-07-04"
+    },
+    "referendum": {
+     "name": "2016 European Union membership referendum",
+     "date": "2016-06-23"
+    }
+   },
+   "politics": {
+    "system": "Unitary parliamentary constitutional monarchy",
+    "chambers": [
+     [
+      "House of Lords",
+      "upper",
+      791
+     ],
+     [
+      "House of Commons of the United Kingdom",
+      "lower",
+      650
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2024-07-04",
+      "what": "General election"
+     },
+     "next": {
+      "date": "2029",
+      "what": "General election (no date set; Parliament dissolves automatically on its fifth anniversary)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "House of Commons",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2024-07-04",
+      "name": "2024 United Kingdom general election",
+      "certified": null,
+      "certified_by": "Returning officers (declared)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": "2029-08-15",
+      "status": "due by",
+      "name": "next UK general election (must be held by 15 August 2029 per Wikipedia list)"
+     },
+     "system_note": "first-past-the-post in single-member constituencies; the Prime Minister can call an early election"
+    }
+   ],
+   "old_notes": "House of Lords is appointed and not listed. Devolved parliaments are excluded as sub-national. Certification is not separately recorded; results were declared in the days after 4 July 2024."
+  }
+ ]
+}

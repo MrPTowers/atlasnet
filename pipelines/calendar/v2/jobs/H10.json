@@ -1,0 +1,556 @@
+{
+ "today": "2026-12-22",
+ "countries": [
+  {
+   "country": "Bermuda",
+   "iso3": "BMU",
+   "held": {
+    "legislative": {
+     "name": "2025 Bermudian general election",
+     "date": "2025-02-18"
+    },
+    "referendum": {
+     "name": "2016 same-sex marriage and civil union referendum",
+     "date": "2016-06-23"
+    }
+   },
+   "politics": {
+    "system": "Parliamentary constitutional monarchy (British Overseas Territory)",
+    "chambers": [
+     [
+      "Senate of Bermuda",
+      "upper",
+      11
+     ],
+     [
+      "House of Assembly of Bermuda",
+      "lower",
+      36
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-02-18",
+      "what": "House of Assembly general election"
+     },
+     "next": {
+      "date": "2030-02",
+      "what": "House of Assembly general election (legal deadline: five-year maximum term from the 2025 election; no fixed date)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "House of Assembly",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2025-02-18",
+      "name": "2025 Bermudian general election (House of Assembly)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "due by",
+      "name": "Next Bermudian general election (due by Feb 2030)"
+     },
+     "system_note": "Single-member constituencies; Parliament must be dissolved within five years of its first sitting."
+    }
+   ],
+   "old_notes": "The Senate is appointed, so it is omitted. Next election must be held within five years of the last (about Feb 2030, per ATLAS input); no exact date. Certification not verified; cert_lag_days is an estimate."
+  },
+  {
+   "country": "Colombia",
+   "iso3": "COL",
+   "held": {
+    "legislative": {
+     "name": "2026 Colombian Chamber of Representatives election (Congress election of 8 March 2026)",
+     "date": "2026-03-08"
+    },
+    "presidential": {
+     "name": "2026 Colombian presidential election",
+     "date": "2026-06-21"
+    },
+    "senate": {
+     "name": "2026 Colombian Senate election",
+     "date": "2026-03-08"
+    },
+    "referendum": {
+     "name": "2018 anti-corruption popular consultation",
+     "date": "2018-08-26"
+    }
+   },
+   "politics": {
+    "system": "Unitary presidential republic",
+    "chambers": [
+     [
+      "Senate of Colombia",
+      "upper",
+      103
+     ],
+     [
+      "Chamber of Representatives of Colombia",
+      "lower",
+      183
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-06-21",
+      "what": "Presidential election, second round (Abelardo de la Espriella won 49.7%)"
+     },
+     "next": {
+      "date": "2030",
+      "what": "Presidential election (four-year term from 7 Aug 2026; exact date not found)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Chamber of Representatives",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2026-03-08",
+      "name": "2026 Colombian parliamentary election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Congressional election (Wikipedia: Mar 2030)"
+     },
+     "system_note": "Party-list proportional representation by department, with special seats"
+    },
+    {
+     "type": "upper house",
+     "body": "Senate",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2026-03-08",
+      "name": "2026 Colombian parliamentary election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Congressional election (Wikipedia: Mar 2030)"
+     },
+     "system_note": "Nationwide party-list proportional representation plus special seats; elected together with the Chamber"
+    },
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2026-06-21",
+      "name": "2026 Colombian presidential election (runoff)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2030 Colombian presidential election (Wikipedia: May 2030)"
+     },
+     "system_note": "Two-round: runoff between top two if no candidate wins an absolute majority in the first round"
+    }
+   ],
+   "old_notes": "Presidential first round was 31 May 2026 and the runoff 21 Jun 2026 per the Wikipedia calendar; the vote shares in the ATLAS hint were not re-checked here. Certification dates not verified. Congressional elections are dated Mar 2030 by Wikipedia, which is month-only."
+  },
+  {
+   "country": "Greenland",
+   "iso3": "GRL",
+   "held": {
+    "legislative": {
+     "name": "2025 Greenlandic general election",
+     "date": "2025-03-11"
+    }
+   },
+   "politics": {
+    "system": "Devolved parliamentary government within a unitary constitutional monarchy (self-governing territory of Denmark)",
+    "chambers": [
+     [
+      "Inatsisartut",
+      "unicameral",
+      31
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-03-11",
+      "what": "Inatsisartut election"
+     },
+     "next": {
+      "date": "2029",
+      "what": "Inatsisartut election (term up to four years; no date set)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Inatsisartut",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2025-03-11",
+      "name": "2025 Greenlandic Inatsisartut election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "due by",
+      "name": "Next Inatsisartut election (due by March 2029)"
+     },
+     "system_note": "Proportional representation; early dissolution possible."
+    }
+   ],
+   "old_notes": "Next election due by March 2029 per ATLAS input; no exact date set. Certification not verified; cert_lag_days is an estimate."
+  },
+  {
+   "country": "Jersey",
+   "iso3": "JEY",
+   "held": {
+    "legislative": {
+     "name": "2026 Jersey general election",
+     "date": "2026-06-07"
+    }
+   },
+   "politics": {
+    "system": "Parliamentary constitutional monarchy",
+    "chambers": [
+     [
+      "States Assembly",
+      "unicameral",
+      54
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-06-07",
+      "what": "General election (States Assembly)"
+     },
+     "next": {
+      "date": "2030",
+      "what": "General election (States Assembly)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "States Assembly",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2026-06-07",
+      "name": "2026 Jersey general election",
+      "certified": null,
+      "certified_by": "Judicial Greffe (not verified)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2030 Jersey general election"
+     },
+     "system_note": "49 members: 9 Senators elected island-wide, 28 Deputies in 9 constituencies, and 12 Constables, one per parish. Six of the 12 Constable seats were uncontested in 2026."
+    }
+   ],
+   "old_notes": "Crown Dependency, not part of the UK. Counts ran into 8 June 2026 and a recount was held in St Helier. Certification date not found in sources, so certified is null. cert_lag_days is an estimate."
+  },
+  {
+   "country": "Netherlands",
+   "iso3": "NLD",
+   "held": {
+    "legislative": {
+     "name": "2025 Dutch general election",
+     "date": "2025-10-29"
+    },
+    "referendum": {
+     "name": "2018 Intelligence and Security Services Act referendum",
+     "date": "2018-03-21"
+    }
+   },
+   "politics": {
+    "system": "Unitary parliamentary constitutional monarchy",
+    "chambers": [
+     [
+      "Senate",
+      "upper",
+      75
+     ],
+     [
+      "House of Representatives",
+      "lower",
+      150
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-10-29",
+      "what": "Tweede Kamer (House of Representatives) election"
+     },
+     "next": {
+      "date": "2030-05-15",
+      "what": "Tweede Kamer election (regular, four-year cycle; earlier if the cabinet falls)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "House of Representatives (Tweede Kamer)",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2025-10-29",
+      "name": "2025 Dutch general election",
+      "certified": null,
+      "certified_by": "Electoral Council (Kiesraad, not verified)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": "2029-10-29",
+      "status": "due by",
+      "name": "Next Dutch general election (due by late 2029)"
+     },
+     "system_note": "Nationwide list proportional representation with 150 seats; the effective threshold is low. Early elections are common after cabinet collapse."
+    }
+   ],
+   "old_notes": "The Senate is indirectly elected by the Provincial States, so no direct Senate entry. Next Senate election expected around May 2027 after the March 2027 provincial elections (Wikipedia 2027 calendar). The Wikipedia list gives 15 May 2030 for the House, which does not match a 4-year term; the 2029 date is computed from the term and is not confirmed. cert_lag_days is an estimate."
+  },
+  {
+   "country": "Samoa",
+   "iso3": "WSM",
+   "held": {
+    "legislative": {
+     "name": "2025 Samoan general election",
+     "date": "2025-08-29"
+    }
+   },
+   "politics": {
+    "system": "Unitary parliamentary republic",
+    "chambers": [
+     [
+      "Legislative Assembly of Samoa",
+      "unicameral",
+      52
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-08-29",
+      "what": "General election (Legislative Assembly)"
+     },
+     "next": {
+      "date": "2030",
+      "what": "General election (legal deadline: five-year term from the 2025 return; date not set)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Legislative Assembly (Fono)",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2025-08-29",
+      "name": "2025 Samoan general election",
+      "certified": null,
+      "certified_by": "Electoral Commission of Samoa"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2030 Samoan general election"
+     },
+     "system_note": "first-past-the-post constituencies; plurality per seat"
+    }
+   ],
+   "old_notes": "Head of State (O le Ao o le Malo) is chosen indirectly, so excluded. Next election expected August 2030 per Wikipedia's next-elections list (month only). Certification not checked."
+  },
+  {
+   "country": "Tanzania",
+   "iso3": "TZA",
+   "held": {
+    "legislative": {
+     "name": "2020 Tanzanian general election",
+     "date": "2020-10-28"
+    },
+    "presidential": {
+     "name": "2025 Tanzanian presidential election",
+     "date": "2025-10-29"
+    }
+   },
+   "politics": {
+    "system": "unitary presidential democratic republic",
+    "chambers": [
+     [
+      "National Assembly",
+      "unicameral",
+      403
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-10-29",
+      "what": "General election (President, National Assembly, ward councillors)"
+     },
+     "next": {
+      "date": "2030",
+      "what": "General election (five-year term; next_election 2030 per the election article)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2025-10-29",
+      "name": "2025 Tanzanian general election (presidential)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2030 Tanzanian general election, expected about October 2030 per ATLAS record"
+     },
+     "system_note": "Direct election; runoff rules not checked. The Zanzibar presidency is elected the same day under separate rules."
+    },
+    {
+     "type": "legislative",
+     "body": "National Assembly (Bunge)",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2025-10-29",
+      "name": "2025 Tanzanian general election (National Assembly)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2030 Tanzanian general election, expected about October 2030 per ATLAS record"
+     },
+     "system_note": "First-past-the-post constituencies plus reserved seats (not checked)."
+    }
+   ],
+   "old_notes": "Certification not checked. Zanzibar House of Representatives and Zanzibar presidency are separate and not covered."
+  },
+  {
+   "country": "Zambia",
+   "iso3": "ZMB",
+   "held": {
+    "legislative": {
+     "name": "2021 Zambian general election (National Assembly)",
+     "date": "2021-08-12"
+    },
+    "presidential": {
+     "name": "2026 Zambian presidential election",
+     "date": "2026-08-13"
+    },
+    "referendum": {
+     "name": "2016 Zambian constitutional referendum",
+     "date": "2016-08-11"
+    }
+   },
+   "politics": {
+    "system": "Unitary presidential republic",
+    "chambers": [
+     [
+      "National Assembly of Zambia",
+      "unicameral",
+      167
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-08-13",
+      "what": "General election (presidential and National Assembly)"
+     },
+     "next": {
+      "date": "2031-08",
+      "what": "General election (presidential and National Assembly)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2026-08-13",
+      "name": "2026 Zambian general election (presidential)",
+      "certified": null,
+      "certified_by": "Electoral Commission of Zambia"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2031 Zambian general election"
+     },
+     "system_note": "two-round; runoff if no candidate exceeds 50% plus one vote in first round"
+    },
+    {
+     "type": "legislative",
+     "body": "National Assembly",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2026-08-13",
+      "name": "2026 Zambian general election (National Assembly)",
+      "certified": null,
+      "certified_by": "Electoral Commission of Zambia"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2031 Zambian general election (National Assembly)"
+     },
+     "system_note": "first-past-the-post single-member constituencies"
+    }
+   ],
+   "old_notes": "13 Aug 2026 date confirmed by Wikipedia's 2026 calendar. Local elections were held the same day and are excluded. Next expected August 2031 (ATLAS input, month only per Wikipedia's list). Certification not checked; the vote was about 4 months ago, so certification may already exist."
+  }
+ ]
+}

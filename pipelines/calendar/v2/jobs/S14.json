@@ -1,0 +1,409 @@
+{
+ "today": "2026-12-22",
+ "countries": [
+  {
+   "country": "British Virgin Islands",
+   "iso3": "VGB",
+   "held": {
+    "legislative": {
+     "name": "2023 British Virgin Islands general election",
+     "date": "2023-04-24"
+    }
+   },
+   "politics": {
+    "system": "Parliamentary constitutional monarchy (British Overseas Territory)",
+    "chambers": [
+     [
+      "House of Assembly of the British Virgin Islands",
+      "unicameral",
+      15
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2023-04-24",
+      "what": "General election"
+     },
+     "next": {
+      "date": "2027",
+      "what": "General election (no date set; the House must be dissolved within four years of its first sitting)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "House of Assembly",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2023-04-24",
+      "name": "2023 British Virgin Islands general election",
+      "certified": null,
+      "certified_by": "BVI Elections Office"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "due by",
+      "name": "2027 British Virgin Islands general election"
+     },
+     "system_note": "first-past-the-post constituencies; governor appointed by the UK"
+    }
+   ],
+   "old_notes": "Last date and the 'due by early 2027' deadline come from the ATLAS input only; not checked against Wikipedia lists (BVI does not appear in them). Next date left null; ATLAS's 2027-03 hint is unverified. Snap elections are possible. Certification not checked."
+  },
+  {
+   "country": "Eritrea",
+   "iso3": "ERI",
+   "held": {},
+   "politics": {
+    "system": "Unitary one-party presidential republic",
+    "chambers": [
+     [
+      "National Assembly",
+      "unicameral",
+      150
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": null,
+      "what": "No national legislative or presidential election has ever been held"
+     },
+     "next": {
+      "date": null,
+      "what": "No election scheduled; no legal deadline set"
+     }
+    }
+   },
+   "old": [],
+   "old_notes": "No national legislative or presidential election has been held since independence in 1993, per ATLAS input (not re-verified). No election scheduled. No announced transition date."
+  },
+  {
+   "country": "Iran",
+   "iso3": "IRN",
+   "held": {
+    "presidential": {
+     "name": "2024 Iranian presidential election",
+     "date": "2024-07-05"
+    }
+   },
+   "politics": {
+    "system": "Unitary presidential theocratic Islamic republic under an authoritarian dictatorship",
+    "chambers": [
+     [
+      "Islamic Consultative Assembly",
+      "unicameral",
+      290
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2024-07-05",
+      "what": "Presidential election (second round); legislative election 1 March 2024, second round 10 May 2024"
+     },
+     "next": {
+      "date": "2028",
+      "what": "Presidential and legislative elections (year only; no date set)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Islamic Consultative Assembly (Majlis)",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2024-05-10",
+      "name": "2024 Iranian legislative election (runoff; first round 2024-03-01)",
+      "certified": null,
+      "certified_by": "Guardian Council (not verified)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Majlis election (May 2028 per Wikipedia)"
+     },
+     "system_note": "Constituency voting with a runoff round when candidates do not reach the threshold. Candidates must be approved by the Guardian Council."
+    },
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2024-07-05",
+      "name": "2024 Iranian presidential election (runoff; first round 2024-06-28)",
+      "certified": null,
+      "certified_by": "Guardian Council (not verified)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2028 presidential election (June 2028 per Wikipedia)"
+     },
+     "system_note": "Two-round system (runoff if no candidate has a majority). Candidates must be approved by the Guardian Council."
+    }
+   ],
+   "old_notes": "The Wikipedia 2026 calendar lists a 2026 Supreme Leader selection (March 2026, Mojtaba Khamenei named successor), which is not a direct national election. Election dates are from Wikipedia and ATLAS and not confirmed by an official source. cert_lag_days is an estimate."
+  },
+  {
+   "country": "Marshall Islands",
+   "iso3": "MHL",
+   "held": {
+    "referendum": {
+     "name": "2025 Marshall Islands constitutional referendum",
+     "date": "2025-04-25"
+    }
+   },
+   "politics": {
+    "system": "Presidential republic (president elected by the Nitijela from among its members; non-partisan legislature)",
+    "chambers": [
+     [
+      "Nitijela",
+      "unicameral",
+      33
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2023-11-20",
+      "what": "Nitijela general election"
+     },
+     "next": {
+      "date": "2027-11-15",
+      "what": "Nitijela general election (scheduled per Wikipedia)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Nitijela",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2023-11-20",
+      "name": "2023 Marshallese general election",
+      "certified": null,
+      "certified_by": "Electoral Commission (not verified)"
+     },
+     "next": {
+      "date": "2027-11-15",
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2027 Marshallese general election"
+     },
+     "system_note": "Unicameral; candidates run as individuals because there are no formal political parties (per Wikipedia list). Details not checked."
+    }
+   ],
+   "old_notes": "The President is elected by the Nitijela (indirect, not included). The Council of Iroij is a traditional advisory body, not directly elected, so it is not included. ATLAS lists it as a chamber; this is a correction. cert_lag_days is an estimate."
+  },
+  {
+   "country": "Palau",
+   "iso3": "PLW",
+   "held": {
+    "presidential": {
+     "name": "2024 Palauan presidential election",
+     "date": "2024-11-05"
+    },
+    "referendum": {
+     "name": "2020 Palauan constitutional referendum",
+     "date": "2020-05-01"
+    }
+   },
+   "politics": {
+    "system": "Presidential republic (de facto non-partisan)",
+    "chambers": [
+     [
+      "Senate of Palau",
+      "upper",
+      15
+     ],
+     [
+      "House of Delegates of Palau",
+      "lower",
+      16
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2024-11-05",
+      "what": "General election (Senate, House of Delegates and presidency)"
+     },
+     "next": {
+      "date": "2028-11-07",
+      "what": "General election (4-year terms; date from Senate infobox)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2024-11-05",
+      "name": "2024 Palauan general election (presidential)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2028 Palauan general election, expected November 2028 per ATLAS record"
+     },
+     "system_note": "Popular election; runoff rules not checked."
+    },
+    {
+     "type": "legislative",
+     "body": "House of Delegates",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2024-11-05",
+      "name": "2024 Palauan general election (House of Delegates)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2028 Palauan general election, expected November 2028 per ATLAS record"
+     },
+     "system_note": "Electoral details not checked."
+    },
+    {
+     "type": "upper house",
+     "body": "Senate",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2024-11-05",
+      "name": "2024 Palauan general election (Senate)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2028 Palauan general election, expected November 2028 per ATLAS record"
+     },
+     "system_note": "Electoral details not checked."
+    }
+   ],
+   "old_notes": "Certification and results URL not checked. Term lengths are assumed from the 4-year cycle and not verified."
+  },
+  {
+   "country": "St-Barthélemy",
+   "iso3": "BLM",
+   "held": {},
+   "politics": {
+    "system": "Overseas collectivity of France with an elected unicameral Territorial Council",
+    "chambers": [
+     [
+      "Territorial Council of Saint Barthélemy",
+      "unicameral",
+      19
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2022-03-20",
+      "what": "Territorial Council election"
+     },
+     "next": {
+      "date": "2027-03-14",
+      "what": "Territorial Council election"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Territorial Council",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2022-03-27",
+      "name": "2022 Saint-Barthelemy Territorial Council election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Next Saint-Barthelemy Territorial Council election (Mar 2027, per ATLAS input)"
+     },
+     "system_note": "Local council election under French collectivity rules (two-round list system; not verified in detail)."
+    }
+   ],
+   "old_notes": "Term length (5 years) inferred from the 2022 and 2027 dates in ATLAS input. Certification not verified; cert_lag_days is an estimate."
+  },
+  {
+   "country": "Wallis and Futuna",
+   "iso3": "WLF",
+   "held": {},
+   "politics": {
+    "system": "Devolved parliamentary dependency",
+    "chambers": [
+     [
+      "Territorial Assembly of Wallis and Futuna",
+      "unicameral",
+      20
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2022-03-20",
+      "what": "Territorial Assembly election"
+     },
+     "next": {
+      "date": "2027-03",
+      "what": "Territorial Assembly election (mandate ends March 2027); no day set"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Territorial Assembly",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2022-03-20",
+      "name": "2022 Territorial Assembly election",
+      "certified": null,
+      "certified_by": "Prefecture (not verified)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2027 Territorial Assembly election (expected March 2027)"
+     },
+     "system_note": "list-based territorial election (details not verified in this run)"
+    }
+   ],
+   "old_notes": "Traditional kings are not elected. Results URL and certification not verified."
+  }
+ ]
+}

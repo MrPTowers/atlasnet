@@ -1,0 +1,535 @@
+{
+ "today": "2026-12-22",
+ "countries": [
+  {
+   "country": "Belize",
+   "iso3": "BLZ",
+   "held": {
+    "legislative": {
+     "name": "2025 Belizean general election",
+     "date": "2025-03-12"
+    },
+    "referendum": {
+     "name": "2019 referendum on taking Guatemala's territorial claim to the ICJ",
+     "date": "2019-05-08"
+    }
+   },
+   "politics": {
+    "system": "Parliamentary constitutional monarchy (bicameral National Assembly)",
+    "chambers": [
+     [
+      "House of Representatives",
+      "lower",
+      31
+     ],
+     [
+      "Senate",
+      "upper",
+      13
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-03-12",
+      "what": "Legislative election"
+     },
+     "next": {
+      "date": "2030",
+      "what": "Legislative election (5-year term; no date set)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "House of Representatives",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2025-03-12",
+      "name": "2025 Belizean general election",
+      "certified": null,
+      "certified_by": "Belize Elections and Boundaries Commission"
+     },
+     "next": {
+      "date": "2030-08-09",
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2030 Belizean general election"
+     },
+     "system_note": "first-past-the-post single-member constituencies; early dissolution possible"
+    }
+   ],
+   "old_notes": "Senate is appointed, so excluded. Next date 9 Aug 2030 from Wikipedia; ATLAS hint said 2030-03. Wikipedia used. Certification not checked."
+  },
+  {
+   "country": "Central African Republic",
+   "iso3": "CAF",
+   "held": {
+    "presidential": {
+     "name": "2025 Central African presidential election",
+     "date": "2025-12-28"
+    },
+    "referendum": {
+     "name": "2023 Central African constitutional referendum",
+     "date": "2023-07-30"
+    }
+   },
+   "politics": {
+    "system": "Semi-presidential republic",
+    "chambers": [
+     [
+      "National Assembly of the Central African Republic",
+      "lower",
+      140
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-12-28",
+      "what": "Presidential and legislative elections"
+     },
+     "next": {
+      "date": "2032",
+      "what": "Next presidential and legislative elections (seven-year terms from the Dec 2025 vote; no date set)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2025-12-28",
+      "name": "2025 Central African general election (presidential, first round)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Next Central African presidential election (Wikipedia lists Dec 2030)"
+     },
+     "system_note": "Two-round presidential system (runoff if no majority; not verified for this cycle)."
+    },
+    {
+     "type": "legislative",
+     "body": "National Assembly",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2026-04-26",
+      "name": "2025-26 Central African general election (National Assembly, second round)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Next Central African legislative election (ATLAS input: 2032)"
+     },
+     "system_note": "Mixed-member system with national and constituency seats (not verified in detail)."
+    }
+   ],
+   "old_notes": "Presidential first round 28 Dec 2025; legislative first round 28 Dec 2025 with second round 26 Apr 2026 per Wikipedia 2026 calendar. Presidential runoff status not verified. Civil war context. Certification not verified; cert_lag_days is an estimate."
+  },
+  {
+   "country": "Faroe Islands",
+   "iso3": "FRO",
+   "held": {
+    "legislative": {
+     "name": "2026 Faroese general election",
+     "date": "2026-03-26"
+    }
+   },
+   "politics": {
+    "system": "Self-governing territory of the Kingdom of Denmark; parliamentary representative democracy (constitutional monarchy)",
+    "chambers": [
+     [
+      "Løgting",
+      "unicameral",
+      33
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-03-26",
+      "what": "Legislative election (Løgting)"
+     },
+     "next": {
+      "date": "2030",
+      "what": "Løgting election (four-year term; no date set, so the legal deadline year)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Logting",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2026-03-26",
+      "name": "2026 Faroese Logting snap election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2030 Logting election, expected March 2030 per ATLAS record"
+     },
+     "system_note": "Proportional representation; snap elections possible. Electoral details not checked."
+    }
+   ],
+   "old_notes": "Snap election called by PM Johannesen in Feb 2026 per the 2026 calendar reference. Certification not checked. Results URL not verified."
+  },
+  {
+   "country": "Israel",
+   "iso3": "ISR",
+   "held": {
+    "legislative": {
+     "name": "2026 Israeli legislative election",
+     "date": "2026-10-27"
+    }
+   },
+   "politics": {
+    "system": "Unitary parliamentary republic",
+    "chambers": [
+     [
+      "Knesset",
+      "unicameral",
+      120
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-10-27",
+      "what": "Legislative election (Knesset, 26th)"
+     },
+     "next": {
+      "date": "2030-10-29",
+      "what": "Legislative election (legal deadline, no date set)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Knesset",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2026-10-27",
+      "name": "2026 Israeli legislative election (26th Knesset)",
+      "certified": null,
+      "certified_by": "Central Elections Committee"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "due by",
+      "name": "next Knesset election (due by late October 2030 unless early; exact day not verified)"
+     },
+     "system_note": "closed-list national proportional representation with an electoral threshold; early elections common"
+    }
+   ],
+   "old_notes": "Final results were published by the Central Elections Committee in early November 2026; neither bloc reached 61 seats (right-wing bloc 53, opposition bloc 48 per JNS). Coalition talks were ongoing in late November; an early repeat election is possible, which would reset the next date. The certified date and results URL were not confirmed in this run."
+  },
+  {
+   "country": "Myanmar",
+   "iso3": "MMR",
+   "held": {
+    "legislative": {
+     "name": "2025–2026 Myanmar general election",
+     "date": "2025-12-28"
+    },
+    "senate": {
+     "name": "2025–26 Myanmar general election (House of Nationalities)",
+     "date": "2025-12-28"
+    }
+   },
+   "politics": {
+    "system": "Unitary republic under the 2008 constitution (military-dominated since 2021)",
+    "chambers": [
+     [
+      "Amyotha Hluttaw",
+      "upper",
+      224
+     ],
+     [
+      "Pyithu Hluttaw",
+      "lower",
+      440
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-01-25",
+      "what": "General election (third and final phase; phases 28 Dec 2025, 11 Jan 2026)"
+     },
+     "next": {
+      "date": "2031",
+      "what": "General election (five-year term from the 2026 session; no date set)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "House of Representatives (Pyithu Hluttaw)",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2026-01-25",
+      "name": "2025-26 Myanmar general election (third phase; earlier phases 28 Dec 2025 and 11 Jan 2026)",
+      "certified": null,
+      "certified_by": "Union Election Commission (UEC)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2031 Myanmar general election"
+     },
+     "system_note": "elected seats plus military-appointed seats (about a quarter of the total); held in three phases"
+    },
+    {
+     "type": "upper house",
+     "body": "House of Nationalities (Amyotha Hluttaw)",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2026-01-25",
+      "name": "2025-26 Myanmar general election (third phase)",
+      "certified": null,
+      "certified_by": "Union Election Commission (UEC)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2031 Myanmar general election"
+     },
+     "system_note": "elected seats plus military-appointed seats"
+    },
+    {
+     "type": "presidential",
+     "body": "President (elected by Union Parliament)",
+     "direct": false,
+     "term_years": 5,
+     "last": {
+      "date": "2026-04-03",
+      "name": "2026 Myanmar presidential election (Min Aung Hlaing elected 429 of 584 votes)",
+      "certified": null,
+      "certified_by": "Union Parliament"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "next presidential election by Parliament (about 2031; not verified)"
+     },
+     "system_note": "indirect: elected by the combined houses of parliament"
+    }
+   ],
+   "old_notes": "Parliament elected Min Aung Hlaing president on 3 April 2026 per AP and Reuters reporting; the Wikipedia calendar lists 30 March for the president, which conflicts with those reports, so 3 April is used. Elections are widely described as sham. Certification not verified."
+  },
+  {
+   "country": "Saint Helena",
+   "iso3": "SHN",
+   "held": {
+    "referendum": {
+     "name": "2021 St Helena governance reform consultative poll",
+     "date": "2021-03-17"
+    }
+   },
+   "politics": {
+    "system": "British Overseas Territory with limited self-government: Governor-led Executive Council and unicameral elected Legislative Council",
+    "chambers": [
+     [
+      "Legislative Council",
+      "unicameral",
+      15
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-09-03",
+      "what": "General election (Legislative Council)"
+     },
+     "next": {
+      "date": "2029",
+      "what": "General election (four-year term, no date set)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Legislative Council",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2025-09-03",
+      "name": "2025 Saint Helena Legislative Council general election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Legislative Council general election (about Sep 2029; ATLAS hint)"
+     },
+     "system_note": "Elected members by constituency, with non-party members; Governor may dissolve (not verified)"
+    }
+   ],
+   "old_notes": "Last date from ATLAS hint, not checked. Chief Minister is chosen by the Legislative Council, not directly elected. Certification not verified."
+  },
+  {
+   "country": "Sweden",
+   "iso3": "SWE",
+   "held": {
+    "legislative": {
+     "name": "2026 Swedish general election",
+     "date": "2026-09-13"
+    }
+   },
+   "politics": {
+    "system": "Parliamentary constitutional monarchy",
+    "chambers": [
+     [
+      "Riksdag",
+      "unicameral",
+      349
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-09-13",
+      "what": "Riksdag general election"
+     },
+     "next": {
+      "date": "2030-09",
+      "what": "Riksdag general election (fixed four-year term; exact day not read)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Riksdag",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2026-09-13",
+      "name": "2026 Swedish general election",
+      "certified": null,
+      "certified_by": "Swedish Election Authority (Valmyndigheten)"
+     },
+     "next": {
+      "date": "2030-09-08",
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2030 Swedish general election (second Sunday of September 2030 per Wikipedia)"
+     },
+     "system_note": "Party-list proportional representation with 349 seats and a 4% threshold. The Riksdag may call early elections."
+    }
+   ],
+   "old_notes": "Final count 17 Sep 2026: the four left-leaning opposition parties won 176 of 349 seats and Kristersson submitted his resignation. After two rejected nominations, the Riksdag re-elected Kristersson on 30 Nov 2026 (127 for, 158 against, 63 abstentions) at the head of a centre-right minority government that now includes the Centre Party and excludes the Sweden Democrats. cert_lag_days is an estimate."
+  },
+  {
+   "country": "Venezuela",
+   "iso3": "VEN",
+   "held": {
+    "legislative": {
+     "name": "2025 Venezuelan parliamentary election",
+     "date": "2025-05-25"
+    },
+    "referendum": {
+     "name": "2023 Venezuelan consultative referendum on Guayana Esequiba",
+     "date": "2023-12-03"
+    }
+   },
+   "politics": {
+    "system": "Federal presidential republic",
+    "chambers": [
+     [
+      "National Assembly of Venezuela",
+      "unicameral",
+      285
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-05-25",
+      "what": "Legislative election (National Assembly)"
+     },
+     "next": {
+      "date": "2030",
+      "what": "Legislative election (year only, per Wikipedia)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "National Assembly",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2025-05-25",
+      "name": "2025 Venezuelan parliamentary election (opposition largely boycotted; results only partly recognised)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Legislative election (ATLAS: 2030; not verified)"
+     },
+     "system_note": "Mixed: list PR and constituency seats; contested result"
+    },
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 6,
+     "last": {
+      "date": "2024-07-28",
+      "name": "2024 Venezuelan presidential election (disputed)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "unscheduled",
+      "name": "No presidential election scheduled"
+     },
+     "system_note": "Single-round plurality; acting presidency, no election scheduled"
+    }
+   ],
+   "old_notes": "The presidency is acting under Delcy Rodríguez since the 3 Jan 2026 capture of Nicolás Maduro (ATLAS data, not verified this run). The 2024 result is disputed, and no official certification is confirmed. Check status before relying on any date."
+  }
+ ]
+}

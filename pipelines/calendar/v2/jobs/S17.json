@@ -1,0 +1,502 @@
+{
+ "today": "2026-12-22",
+ "countries": [
+  {
+   "country": "Burundi",
+   "iso3": "BDI",
+   "held": {
+    "legislative": {
+     "name": "2025 Burundian parliamentary election",
+     "date": "2025-06-05"
+    },
+    "presidential": {
+     "name": "2020 Burundian presidential election",
+     "date": "2020-05-20"
+    },
+    "referendum": {
+     "name": "2018 Burundian constitutional referendum",
+     "date": "2018-05-17"
+    }
+   },
+   "politics": {
+    "system": "Unitary presidential republic (president is head of state; a prime minister heads the government in the 2026 cabinet list)",
+    "chambers": [
+     [
+      "Senate",
+      "upper",
+      13
+     ],
+     [
+      "National Assembly",
+      "lower",
+      111
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-06-05",
+      "what": "Legislative election"
+     },
+     "next": {
+      "date": "2027",
+      "what": "Presidential election (scheduled 2027; no day set in the sources read)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 7,
+     "last": {
+      "date": "2020-05-20",
+      "name": "2020 Burundian presidential election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": "2027-05-03",
+      "earliest": null,
+      "latest": null,
+      "status": "scheduled",
+      "name": "2027 Burundian presidential election"
+     },
+     "system_note": "Single round; the 7-year term was set by the 2018 constitution and applies from June 2020."
+    },
+    {
+     "type": "legislative",
+     "body": "National Assembly",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2025-06-05",
+      "name": "2025 Burundian parliamentary election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2030 Burundian parliamentary election (Wikipedia list: Jul 2030)"
+     },
+     "system_note": "Proportional representation; dominant-party system with the CNDD-FDD."
+    },
+    {
+     "type": "upper house",
+     "body": "Senate",
+     "direct": false,
+     "term_years": 5,
+     "last": {
+      "date": "2025-07-23",
+      "name": "2025 Burundian Senate election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2030 Burundian Senate election (Wikipedia list: Jul 2030)"
+     },
+     "system_note": "Indirect: senators are chosen through a local-council electoral college (per ATLAS input and common description; not re-checked)."
+    }
+   ],
+   "old_notes": "The CENI published the 2027 presidential calendar (Wikipedia calendar: 3 May 2027; a CENI announcement dated 8 May 2026 is cited there). Next National Assembly and Senate dates are from the Wikipedia list (month only). The authority that certifies results is the Constitutional Court (not checked)."
+  },
+  {
+   "country": "Fiji",
+   "iso3": "FJI",
+   "held": {
+    "legislative": {
+     "name": "2022 Fijian general election",
+     "date": "2022-12-14"
+    }
+   },
+   "politics": {
+    "system": "Parliamentary republic",
+    "chambers": [
+     [
+      "Parliament of Fiji",
+      "unicameral",
+      55
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2022-12-14",
+      "what": "Legislative election (2022 Fijian general election)"
+     },
+     "next": {
+      "date": "2027-02-06",
+      "what": "General election (legal deadline, no date set)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Parliament of Fiji",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2022-12-14",
+      "name": "2022 Fijian general election",
+      "certified": null,
+      "certified_by": "Fiji Electoral Commission"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": "2027-02-06",
+      "status": "due by",
+      "name": "2027 Fijian general election"
+     },
+     "system_note": "open-list proportional representation (multi-member)"
+    }
+   ],
+   "old_notes": "Must be held by 6 Feb 2027 (Wikipedia lists that date); ATLAS says the writ is due by 24 Dec 2026, not checked. A constitutional referendum is scheduled for 9 Dec 2026 per Wikipedia's 2026 calendar (referendum, not an election). President is indirectly elected, so excluded. Certification not checked."
+  },
+  {
+   "country": "Jordan",
+   "iso3": "JOR",
+   "held": {
+    "legislative": {
+     "name": "2024 Jordanian general election",
+     "date": "2024-09-10"
+    }
+   },
+   "politics": {
+    "system": "constitutional monarchy",
+    "chambers": [
+     [
+      "Senate",
+      "upper",
+      69
+     ],
+     [
+      "House of Representatives",
+      "lower",
+      138
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2024-09-10",
+      "what": "Legislative election (House of Representatives)"
+     },
+     "next": {
+      "date": "2028-09",
+      "what": "General election (due by September 2028, four-year term)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "House of Representatives",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2024-09-10",
+      "name": "2024 Jordanian general election (House of Representatives)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Next Jordanian general election (Sep 2028, per Wikipedia)"
+     },
+     "system_note": "Mixed system of district seats and a national list; the King can dissolve Parliament."
+    }
+   ],
+   "old_notes": "The House of Notables (Senate) is appointed by the King, so it is omitted. Certification not verified; cert_lag_days is an estimate."
+  },
+  {
+   "country": "Micronesia",
+   "iso3": "FSM",
+   "held": {},
+   "politics": {
+    "system": "Federal presidential republic (non-partisan, assembly-independent), in free association with the US",
+    "chambers": [
+     [
+      "Congress of the Federated States of Micronesia",
+      "unicameral",
+      14
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-03-04",
+      "what": "Congress general election (10 single-seat senators)"
+     },
+     "next": {
+      "date": "2027-03-02",
+      "what": "Congress general election"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Congress of the Federated States of Micronesia",
+     "direct": true,
+     "term_years": 2,
+     "last": {
+      "date": "2025-03-04",
+      "name": "2025 Micronesian congressional election",
+      "certified": null,
+      "certified_by": "Election Commission (not verified)"
+     },
+     "next": {
+      "date": "2027-03-02",
+      "earliest": null,
+      "latest": null,
+      "status": "scheduled",
+      "name": "2027 Micronesian general election (Wikipedia calendar)"
+     },
+     "system_note": "single-member constituencies (plurality), per the job"
+    },
+    {
+     "type": "presidential",
+     "body": "President (elected by Congress)",
+     "direct": false,
+     "term_years": 4,
+     "last": {
+      "date": "2023-05-11",
+      "name": "2023 Micronesian presidential election",
+      "certified": null,
+      "certified_by": "Congress of the Federated States of Micronesia"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "next presidential election by the new Congress after March 2027 (date not verified)"
+     },
+     "system_note": "indirect: elected by Congress from among its members"
+    }
+   ],
+   "old_notes": "The 2027 Congress election is on 2 March 2027 per the Wikipedia calendar. Presidential entry is indirect and included for completeness."
+  },
+  {
+   "country": "Paraguay",
+   "iso3": "PRY",
+   "held": {
+    "legislative": {
+     "name": "2023 Paraguayan general election (Chamber of Deputies)",
+     "date": "2023-04-30"
+    },
+    "presidential": {
+     "name": "2023 Paraguayan general election (presidential)",
+     "date": "2023-04-30"
+    },
+    "senate": {
+     "name": "2023 Paraguayan Senate election",
+     "date": "2023-04-30"
+    }
+   },
+   "politics": {
+    "system": "Presidential constitutional republic (unitary)",
+    "chambers": [
+     [
+      "Senate of Paraguay",
+      "upper",
+      45
+     ],
+     [
+      "Chamber of Deputies of Paraguay",
+      "lower",
+      80
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2023-04-30",
+      "what": "General election (president, Senate, Chamber)"
+     },
+     "next": {
+      "date": "2028",
+      "what": "General election (year only; no date found)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2023-04-30",
+      "name": "2023 Paraguayan general election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2028 Paraguayan general election (April 2028, per ATLAS)"
+     },
+     "system_note": "Single-round plurality; no immediate re-election"
+    },
+    {
+     "type": "legislative",
+     "body": "Chamber of Deputies",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2023-04-30",
+      "name": "2023 Paraguayan general election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2028 Paraguayan general election (April 2028, per ATLAS)"
+     },
+     "system_note": "Proportional representation (open list); held at the same time as the presidential election"
+    },
+    {
+     "type": "upper house",
+     "body": "Senate",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2023-04-30",
+      "name": "2023 Paraguayan general election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2028 Paraguayan general election (April 2028, per ATLAS)"
+     },
+     "system_note": "National constituency, proportional representation; held at the same time as the general election"
+    }
+   ],
+   "old_notes": "Next date is ATLAS and Wikipedia list data and is not a confirmed day. The 2023 certification date was not found. cert_lag_days is an estimate."
+  },
+  {
+   "country": "St. Pierre and Miquelon",
+   "iso3": "SPM",
+   "held": {
+    "legislative": {
+     "name": "2022 Saint-Pierre and Miquelon territorial election (second round)",
+     "date": "2022-03-27"
+    }
+   },
+   "politics": {
+    "system": "Overseas collectivity of France with a unicameral territorial council",
+    "chambers": [
+     [
+      "Territorial Council of Saint Pierre and Miquelon",
+      "unicameral",
+      19
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2022-03-27",
+      "what": "Territorial council election (second round; first round 20 March 2022)"
+     },
+     "next": {
+      "date": "2027",
+      "what": "Territorial council election (five-year term)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Territorial Council",
+     "direct": true,
+     "term_years": 6,
+     "last": {
+      "date": "2022-03-20",
+      "name": "2022 Territorial Council election",
+      "certified": null,
+      "certified_by": "Prefecture (not verified)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2028 Territorial Council election (expected March 2028)"
+     },
+     "system_note": "list-based territorial election (details not verified in this run)"
+    }
+   ],
+   "old_notes": "The President of the Territorial Council is chosen by the council, so no separate direct election is listed. Deputies and senators sent to Paris are elected under French national rules and are excluded. Results URL and certification not verified."
+  },
+  {
+   "country": "Åland",
+   "iso3": "ALA",
+   "held": {
+    "legislative": {
+     "name": "2023 Ålandic legislative election",
+     "date": "2023-10-15"
+    }
+   },
+   "politics": {
+    "system": "Devolved parliamentary autonomous region",
+    "chambers": [
+     [
+      "Parliament of Åland",
+      "unicameral",
+      30
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2023-10-15",
+      "what": "Legislative election (Lagting)"
+     },
+     "next": {
+      "date": "2027-10-17",
+      "what": "Legislative election (Lagting)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Lagting (Parliament of Åland)",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2023-10-15",
+      "name": "2023 Åland parliamentary election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Next Åland parliamentary election (Oct 2027, per ATLAS input)"
+     },
+     "system_note": "Proportional representation (30 seats)."
+    }
+   ],
+   "old_notes": "Four-year term and 30-seat count from general knowledge, not checked against the sources. Certification not verified; cert_lag_days is an estimate."
+  }
+ ]
+}

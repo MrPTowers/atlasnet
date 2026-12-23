@@ -1,0 +1,488 @@
+{
+ "today": "2026-12-22",
+ "countries": [
+  {
+   "country": "Bahrain",
+   "iso3": "BHR",
+   "held": {},
+   "politics": {
+    "system": "Constitutional hereditary monarchy with a bicameral National Assembly",
+    "chambers": [
+     [
+      "Consultative Council",
+      "upper",
+      40
+     ],
+     [
+      "Council of Representatives",
+      "lower",
+      40
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2022-11-12",
+      "what": "Council of Representatives general election (runoffs 19 November 2022)"
+     },
+     "next": {
+      "date": "2027-12",
+      "what": "Council of Representatives and Consultative Council (term extended to December 2027)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Council of Representatives",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2022-11-12",
+      "name": "2022 Bahraini general election (runoff 19 Nov 2022)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": "2027-12-12",
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2027 Bahraini general election"
+     },
+     "system_note": "Single-member constituencies; runoff (second round) when no candidate reaches a majority"
+    }
+   ],
+   "old_notes": "The Wikipedia list of next general elections shows 12 Dec 2027; ATLAS data says 2027-11. The Wikipedia date is used here with status expected; confirm before relying on it. The Shura Council is appointed by the King, so it is not listed. cert_lag_days is an estimate."
+  },
+  {
+   "country": "Dominica",
+   "iso3": "DMA",
+   "held": {
+    "legislative": {
+     "name": "2026 Dominican general election",
+     "date": "2026-12-16"
+    }
+   },
+   "politics": {
+    "system": "Unitary parliamentary republic (Westminster-style, with an elected President as head of state)",
+    "chambers": [
+     [
+      "House of Assembly of Dominica",
+      "unicameral",
+      32
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-12-16",
+      "what": "General election (House of Assembly)"
+     },
+     "next": {
+      "date": "2030",
+      "what": "General election (legal deadline per Wikipedia infobox; term length conflicts across sources)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "House of Assembly",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2022-12-06",
+      "name": "2022 Dominican general election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": "2026-12-16",
+      "earliest": null,
+      "latest": null,
+      "status": "scheduled",
+      "name": "2026 Dominican general election"
+     },
+     "system_note": "Constituency-based seats (21 constituencies in 2022); the Prime Minister can advise the President to dissolve early."
+    },
+    {
+     "type": "presidential",
+     "body": "President (elected by House of Assembly)",
+     "direct": false,
+     "term_years": 5,
+     "last": {
+      "date": "2023-09-27",
+      "name": "2023 Dominican presidential election (by House of Assembly)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2028 Dominican presidential election (Wikipedia list: Sep 2028)"
+     },
+     "system_note": "Indirect: elected by parliament, a largely ceremonial office."
+    }
+   ],
+   "old_notes": "Early election called: PM Roosevelt Skerrit announced on 18 Nov 2026 that writs were issued and polling is Wed 16 Dec 2026 (nomination day 30 Nov 2026), per Caribbean and regional press (Rio Times, Jamaica Gleaner). The Wikipedia list also shows 16 Dec 2026. The ATLAS input said 2027; that is out of date. The 2022 result was not checked for final certification."
+  },
+  {
+   "country": "Haiti",
+   "iso3": "HTI",
+   "held": {
+    "presidential": {
+     "name": "2016 Haitian presidential election (first round, re-run)",
+     "date": "2016-11-20"
+    }
+   },
+   "politics": {
+    "system": "Semi-presidential republic (de jure)",
+    "chambers": [],
+    "elections": {
+     "last": {
+      "date": "2016",
+      "what": "Senate election (2016–17)"
+     },
+     "next": {
+      "date": null,
+      "what": "Legislative and presidential elections (postponed; no election date set)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2016-11-20",
+      "name": "November 2016 Haitian presidential election (Jovenel Moise elected)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "unscheduled",
+      "name": "Next Haitian presidential election (postponed; no date)"
+     },
+     "system_note": "Two-round presidential system; no elected president in office under the interim arrangement."
+    },
+    {
+     "type": "legislative",
+     "body": "Chamber of Deputies",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2015-08-09",
+      "name": "2015-16 Haitian parliamentary election (first round)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "unscheduled",
+      "name": "Next Haitian general election (postponed; no date)"
+     },
+     "system_note": "Direct election of deputies; the sitting legislature has lapsed in practice (not verified in detail)."
+    }
+   ],
+   "old_notes": "First round was set for 13 Dec 2026 but postponed on 6 Oct 2026 without a new date, per ATLAS input. Wikipedia's 2027 calendar lists 18 Jul 2027 as the general election, but that is superseded by the indefinite postponement reported by France 24 (7 Oct 2026). Senate is also directly elected but not included here; term and date not verified. Transitional arrangement; no transition date announced. cert_lag_days is an estimate."
+  },
+  {
+   "country": "Madagascar",
+   "iso3": "MDG",
+   "held": {
+    "presidential": {
+     "name": "2023 Malagasy presidential election",
+     "date": "2023-11-16"
+    }
+   },
+   "politics": {
+    "system": "Presidential republic under a military-led transitional presidency (Council of the Presidency for the Re-Foundation); bicameral parliament, Senate suspended",
+    "chambers": [
+     [
+      "Senate",
+      "upper",
+      18
+     ],
+     [
+      "National Assembly",
+      "lower",
+      163
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2024-05-29",
+      "what": "Legislative election"
+     },
+     "next": {
+      "date": "2029",
+      "what": "Legislative election"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "unscheduled",
+      "name": "Last presidential election (not verified this run; 2023 per memory)"
+     },
+     "next": {
+      "date": null,
+      "earliest": "2027-09-01",
+      "latest": "2027-09-30",
+      "status": "expected",
+      "name": "2027 Malagasy presidential election (September 2027 per Wikipedia 2027 calendar; transition roadmap)"
+     },
+     "system_note": "Two-round system; transition roadmap governs timing; term length not verified"
+    },
+    {
+     "type": "legislative",
+     "body": "National Assembly",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2024-05-29",
+      "name": "2024 Malagasy legislative election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "unscheduled",
+      "name": "Next legislative election (not scheduled under transition)"
+     },
+     "system_note": "Two-round system (not verified against the suspended constitution)"
+    }
+   ],
+   "old_notes": "The military-led transition suspended the constitution in Oct 2025. ATLAS gives a late-2027 presidential target, and the Wikipedia 2027 calendar lists September 2027. Treat it as a transition target, not a fixed schedule. No legislative election is scheduled."
+  },
+  {
+   "country": "North Macedonia",
+   "iso3": "MKD",
+   "held": {
+    "legislative": {
+     "name": "2024 North Macedonian parliamentary election",
+     "date": "2024-05-08"
+    },
+    "presidential": {
+     "name": "2024 North Macedonian presidential election",
+     "date": "2024-05-08"
+    },
+    "referendum": {
+     "name": "2018 Macedonian referendum (Prespa agreement, EU and NATO)",
+     "date": "2018-09-30"
+    }
+   },
+   "politics": {
+    "system": "Unitary parliamentary republic",
+    "chambers": [
+     [
+      "Assembly of North Macedonia",
+      "unicameral",
+      120
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2024-05-08",
+      "what": "Parliamentary election"
+     },
+     "next": {
+      "date": "2028",
+      "what": "Parliamentary election (four-year term; no date set)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Assembly (Sobranie)",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2024-05-08",
+      "name": "2024 North Macedonian parliamentary election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Next North Macedonian parliamentary election (May 2028, per Wikipedia)"
+     },
+     "system_note": "Proportional representation by party lists; early dissolution possible."
+    },
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2024-05-08",
+      "name": "2024 North Macedonian presidential election (runoff)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Next North Macedonian presidential election (about 2029; not verified)"
+     },
+     "system_note": "Two-round presidential system (runoff if no majority)."
+    }
+   ],
+   "old_notes": "Both last elections dated 2024-05-08 per ATLAS input and Wikipedia. Next presidential date not verified. Certification not verified; cert_lag_days is an estimate."
+  },
+  {
+   "country": "Solomon Islands",
+   "iso3": "SLB",
+   "held": {
+    "legislative": {
+     "name": "2024 Solomon Islands general election",
+     "date": "2024-04-17"
+    }
+   },
+   "politics": {
+    "system": "Unitary parliamentary constitutional monarchy (Westminster system)",
+    "chambers": [
+     [
+      "National Parliament of Solomon Islands",
+      "unicameral",
+      50
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2024-04-17",
+      "what": "General election (legislative)"
+     },
+     "next": {
+      "date": "2028-04",
+      "what": "General election (legislative), due by April 2028: no date set; four-year term from the 17 April 2024 election"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "National Parliament",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2024-04-17",
+      "name": "2024 Solomon Islands general election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "General election (2028, inferred from a four-year term)"
+     },
+     "system_note": "Single-member constituencies, first-past-the-post; the Prime Minister is chosen by Parliament"
+    }
+   ],
+   "old_notes": "Next date is inferred and not confirmed. Certification not found. cert_lag_days is an estimate."
+  },
+  {
+   "country": "Ukraine",
+   "iso3": "UKR",
+   "held": {
+    "legislative": {
+     "name": "2019 Ukrainian parliamentary election",
+     "date": "2019-07-21"
+    },
+    "presidential": {
+     "name": "2019 Ukrainian presidential election",
+     "date": "2019-04-21"
+    }
+   },
+   "politics": {
+    "system": "Unitary semi-presidential republic",
+    "chambers": [
+     [
+      "Verkhovna Rada",
+      "unicameral",
+      450
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2019-07-21",
+      "what": "Legislative election"
+     },
+     "next": {
+      "date": null,
+      "what": "Not scheduled (martial law)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Verkhovna Rada",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2019-07-21",
+      "name": "2019 Ukrainian parliamentary election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "unscheduled",
+      "name": "Not scheduled (postponed under martial law)"
+     },
+     "system_note": "Mixed: list PR and single-member constituencies; no elections under martial law"
+    },
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2019-04-21",
+      "name": "2019 Ukrainian presidential election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "unscheduled",
+      "name": "Not scheduled (postponed under martial law)"
+     },
+     "system_note": "Two-round system; no elections under martial law"
+    }
+   ],
+   "old_notes": "Martial law blocks scheduling. The 2019 presidential date is ATLAS data; the 2024-25 term was not held. Any reopening would need a new election law, so check after any ceasefire or martial-law change."
+  }
+ ]
+}

@@ -1,0 +1,468 @@
+{
+ "today": "2026-12-22",
+ "countries": [
+  {
+   "country": "Chad",
+   "iso3": "TCD",
+   "held": {
+    "presidential": {
+     "name": "2024 Chadian presidential election",
+     "date": "2024-05-06"
+    },
+    "referendum": {
+     "name": "2023 Chadian constitutional referendum",
+     "date": "2023-12-17"
+    }
+   },
+   "politics": {
+    "system": "Presidential republic (2023 constitution)",
+    "chambers": [
+     [
+      "Senate of Chad",
+      "upper",
+      69
+     ],
+     [
+      "National Assembly of Chad",
+      "lower",
+      188
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2024-12-29",
+      "what": "Legislative election"
+     },
+     "next": {
+      "date": "2029",
+      "what": "Legislative election (five-year term; no date set)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "National Assembly",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2024-12-29",
+      "name": "2024 Chadian parliamentary election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "National Assembly election (ATLAS: December 2029; not verified)"
+     },
+     "system_note": "Mixed electoral system; snap elections possible"
+    },
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2024-05-06",
+      "name": "2024 Chadian presidential election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Presidential election (ATLAS says 2030; not verified)"
+     },
+     "system_note": "Two-round system; term length not verified against a 2025-26 constitutional revision"
+    },
+    {
+     "type": "upper house",
+     "body": "Senate",
+     "direct": false,
+     "term_years": null,
+     "last": {
+      "date": "2025-02-25",
+      "name": "First Senate elections (indirect)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "unscheduled",
+      "name": "Next Senate election (no date known)"
+     },
+     "system_note": "Indirect: most seats chosen by local councillors, some presidentially appointed (23 of 69 seats appointed per ATLAS data)"
+    }
+   ],
+   "old_notes": "Senate term length not verified. Presidential last date is from the Wikipedia list; the ATLAS 2025 date refers to the Senate. cert_lag_days values are estimates."
+  },
+  {
+   "country": "French Polynesia",
+   "iso3": "PYF",
+   "held": {
+    "legislative": {
+     "name": "2023 French Polynesian legislative election",
+     "date": "2023-04-16"
+    }
+   },
+   "politics": {
+    "system": "Overseas collectivity of France with a territorial parliamentary government",
+    "chambers": [
+     [
+      "Assembly of French Polynesia",
+      "unicameral",
+      57
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2023-04-30",
+      "what": "Legislative election (second round; first round 16 April 2023)"
+     },
+     "next": {
+      "date": "2028",
+      "what": "Legislative election (no date set; due 2028, five-year term)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Assembly of French Polynesia",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2023-04-30",
+      "name": "2023 French Polynesian territorial assembly election (second round)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Territorial Assembly election (ATLAS: 2028; not verified)"
+     },
+     "system_note": "Territorial assembly elected by proportional representation with a majority bonus; two rounds (second round 2023)"
+    }
+   ],
+   "old_notes": "Territory of France. Not in the Wikipedia national lists; dates come from ATLAS data and were not verified this run. Certification not found. cert_lag_days is an estimate."
+  },
+  {
+   "country": "Kiribati",
+   "iso3": "KIR",
+   "held": {
+    "presidential": {
+     "name": "2024 Kiribati presidential election",
+     "date": "2024-10-25"
+    }
+   },
+   "politics": {
+    "system": "Unitary parliamentary republic with an executive president",
+    "chambers": [
+     [
+      "House of Assembly",
+      "unicameral",
+      45
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2024-10-25",
+      "what": "Presidential election (parliamentary election held 14 and 19 August 2024)"
+     },
+     "next": {
+      "date": "2028",
+      "what": "General and presidential elections (no date set; Wikipedia infobox gives 2028)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "House of Assembly (Maneaba ni Maungatabu)",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2024-08-14",
+      "name": "2024 Kiribati parliamentary election (first round; second round 19 August 2024)",
+      "certified": null,
+      "certified_by": "Electoral Commission (not verified)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2028 Kiribati parliamentary election (expected)"
+     },
+     "system_note": "single-member constituencies (plurality)"
+    },
+    {
+     "type": "presidential",
+     "body": "President (elected by the Maneaba)",
+     "direct": false,
+     "term_years": 4,
+     "last": {
+      "date": "2024-10-25",
+      "name": "2024 Kiribati presidential election (Maamau re-elected)",
+      "certified": null,
+      "certified_by": "House of Assembly"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2028 Kiribati presidential election (expected)"
+     },
+     "system_note": "indirect: elected by the House of Assembly from among its members"
+    }
+   ],
+   "old_notes": "Parliamentary and presidential elections were both held in 2024 per the job and the Wikipedia list. Results URL and certification not verified."
+  },
+  {
+   "country": "Mongolia",
+   "iso3": "MNG",
+   "held": {
+    "legislative": {
+     "name": "2024 Mongolian parliamentary election",
+     "date": "2024-06-28"
+    },
+    "presidential": {
+     "name": "2021 Mongolian presidential election",
+     "date": "2021-06-09"
+    }
+   },
+   "politics": {
+    "system": "Unitary semi-presidential republic",
+    "chambers": [
+     [
+      "State Great Khural",
+      "unicameral",
+      126
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2024-06-28",
+      "what": "Legislative (State Great Khural) election"
+     },
+     "next": {
+      "date": "2027-03",
+      "what": "Presidential election, due within four months of the President's removal on 19 Nov 2026 (no date set yet)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 6,
+     "last": {
+      "date": "2021-06-09",
+      "name": "2021 Mongolian presidential election",
+      "certified": null,
+      "certified_by": "General Election Commission"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2027 Mongolian presidential election"
+     },
+     "system_note": "plurality in one round, two-term limit"
+    },
+    {
+     "type": "legislative",
+     "body": "State Great Khural",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2024-06-28",
+      "name": "2024 Mongolian parliamentary election",
+      "certified": null,
+      "certified_by": "General Election Commission"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2028 Mongolian parliamentary election"
+     },
+     "system_note": "mixed system; 76 seats, proportional plus single-member districts"
+    }
+   ],
+   "old_notes": "Presidential election due March 2027 per Wikipedia's 2027 calendar (month only). Legislative next is June 2028 (month only in Wikipedia's list, expected). Certification not checked. cert_lag_days is an estimate."
+  },
+  {
+   "country": "Poland",
+   "iso3": "POL",
+   "held": {
+    "legislative": {
+     "name": "2023 Polish parliamentary election (Sejm)",
+     "date": "2023-10-15"
+    },
+    "presidential": {
+     "name": "2025 Polish presidential election",
+     "date": "2025-06-01"
+    },
+    "senate": {
+     "name": "2023 Polish Senate election",
+     "date": "2023-10-15"
+    },
+    "referendum": {
+     "name": "2023 Polish referendum (question 1: sale of state assets)",
+     "date": "2023-10-15"
+    }
+   },
+   "politics": {
+    "system": "Unitary parliamentary republic",
+    "chambers": [
+     [
+      "Senate of Poland",
+      "upper",
+      100
+     ],
+     [
+      "Sejm",
+      "lower",
+      460
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-06-01",
+      "what": "Presidential election (second round)"
+     },
+     "next": {
+      "date": "2027-11-11",
+      "what": "Sejm and Senate elections (legal deadline: on or before 11 November 2027; no date set)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Sejm",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2023-10-15",
+      "name": "2023 Polish parliamentary election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": "2027-11-11",
+      "status": "due by",
+      "name": "2027 Polish parliamentary election (Sejm and Senate), due by 2027-11-11 per ATLAS record"
+     },
+     "system_note": "Proportional representation (electoral details not checked). Early dissolution possible."
+    },
+    {
+     "type": "upper house",
+     "body": "Senate",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2023-10-15",
+      "name": "2023 Polish parliamentary election (Senate)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": "2027-11-11",
+      "status": "due by",
+      "name": "2027 Polish parliamentary election (Senate), due by 2027-11-11 per ATLAS record"
+     },
+     "system_note": "Single-member or small constituencies (not checked)."
+    },
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2025-06-01",
+      "name": "2025 Polish presidential election (runoff; Karol Nawrocki elected per ATLAS record)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2030 Polish presidential election (inferred from 5-year term)"
+     },
+     "system_note": "Two-round majority system."
+    }
+   ],
+   "old_notes": "Sejm and Senate due by 11 Nov 2027 per ATLAS record. Coalition details from the Wikipedia list are not included here. Certification not checked."
+  },
+  {
+   "country": "Syria",
+   "iso3": "SYR",
+   "held": {},
+   "politics": {
+    "system": "unitary presidential republic",
+    "chambers": [
+     [
+      "People's Assembly of Syria",
+      "unicameral",
+      210
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-10-05",
+      "what": "Parliamentary election (indirect; the infobox gives 5 Oct 2025 to 24 May 2026)"
+     },
+     "next": {
+      "date": "2030-03",
+      "what": "Parliamentary election (no date set; legal end of the transition, five years from the 2025 Constitutional Declaration of 13 March 2025, per the cabinet article)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "People's Assembly",
+     "direct": false,
+     "term_years": null,
+     "last": {
+      "date": "2025-10-05",
+      "name": "2025 Syrian People's Assembly election (indirect)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "unscheduled",
+      "name": "Next People's Assembly election (no date set; transitional period up to five years from 2025)"
+     },
+     "system_note": "Indirect: chosen by an electoral college; 70 further seats appointed by the President (per ATLAS)"
+    }
+   ],
+   "old_notes": "Under the transitional declaration, the presidency is not chosen by a direct vote in this period. The Wikipedia list shows a presidential date of Dec 2029, which predates the transition and is not used. No direct national election is currently scheduled. cert_lag_days is unknown."
+  }
+ ]
+}

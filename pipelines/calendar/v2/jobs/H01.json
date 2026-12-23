@@ -1,0 +1,534 @@
+{
+ "today": "2026-12-22",
+ "countries": [
+  {
+   "country": "Algeria",
+   "iso3": "DZA",
+   "held": {
+    "legislative": {
+     "name": "2026 Algerian legislative election",
+     "date": "2026-07-02"
+    },
+    "presidential": {
+     "name": "2024 Algerian presidential election",
+     "date": "2024-09-07"
+    },
+    "referendum": {
+     "name": "2020 Algerian constitutional referendum",
+     "date": "2020-11-01"
+    }
+   },
+   "politics": {
+    "system": "Unitary semi-presidential constitutional republic",
+    "chambers": [
+     [
+      "People's National Assembly",
+      "lower",
+      407
+     ],
+     [
+      "Council of the Nation",
+      "upper",
+      174
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-07-02",
+      "what": "Legislative election (People's National Assembly)"
+     },
+     "next": {
+      "date": "2031",
+      "what": "Legislative election (People's National Assembly); five-year term, no date set"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "People's National Assembly",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2026-07-02",
+      "name": "2026 Algerian parliamentary election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "People's National Assembly election (5-year cycle from 2026, about 2031; no date set)"
+     },
+     "system_note": "Party-list proportional representation with multi-member constituencies; dissolution and early polls possible"
+    },
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2024-09-07",
+      "name": "2024 Algerian presidential election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2029 Algerian presidential election (Wikipedia: Sep 2029)"
+     },
+     "system_note": "Absolute majority of votes needed; second round if no candidate reaches it (not checked against the constitution text)"
+    }
+   ],
+   "old_notes": "Last legislative election held 2 Jul 2026 per ATLAS and Wikipedia calendar; its certification was not verified. The Council of the Nation is indirectly elected and is excluded. Presidential term length per ATLAS hint (5 years)."
+  },
+  {
+   "country": "Bosnia and Herzegovina",
+   "iso3": "BIH",
+   "held": {
+    "legislative": {
+     "name": "2026 Bosnian general election (House of Representatives)",
+     "date": "2026-10-04"
+    }
+   },
+   "politics": {
+    "system": "Parliamentary republic with a collective three-member presidency (consociational)",
+    "chambers": [
+     [
+      "House of Peoples of Bosnia and Herzegovina",
+      "upper",
+      15
+     ],
+     [
+      "House of Representatives of Bosnia and Herzegovina",
+      "lower",
+      42
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-10-04",
+      "what": "General election (House of Representatives, Presidency)"
+     },
+     "next": {
+      "date": "2030-10-06",
+      "what": "General election"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "House of Representatives",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2026-10-04",
+      "name": "2026 Bosnian general election",
+      "certified": null,
+      "certified_by": "Central Election Commission of Bosnia and Herzegovina"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2030 Bosnian general election (expected October 2030)"
+     },
+     "system_note": "proportional representation in entity-based constituencies; the House of Peoples is indirectly elected and not listed"
+    },
+    {
+     "type": "presidential",
+     "body": "Presidency of Bosnia and Herzegovina (three members)",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2026-10-04",
+      "name": "2026 Bosnian general election (Presidency)",
+      "certified": null,
+      "certified_by": "Central Election Commission of Bosnia and Herzegovina"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2030 Bosnian general election (Presidency, expected October 2030)"
+     },
+     "system_note": "three-member collective presidency; members are elected directly from the Bosniak, Croat and Serb-majority pools"
+    }
+   ],
+   "old_notes": "The 2026 general election was held on 4 October 2026 per the Wikipedia 2026 calendar. Certification and final results not verified in this run."
+  },
+  {
+   "country": "Costa Rica",
+   "iso3": "CRI",
+   "held": {
+    "legislative": {
+     "name": "2026 Costa Rican legislative election",
+     "date": "2026-02-01"
+    },
+    "presidential": {
+     "name": "2026 Costa Rican presidential election",
+     "date": "2026-02-01"
+    }
+   },
+   "politics": {
+    "system": "Presidential representative democratic republic",
+    "chambers": [
+     [
+      "Legislative Assembly of Costa Rica",
+      "unicameral",
+      57
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-02-01",
+      "what": "General election (presidential and legislative)"
+     },
+     "next": {
+      "date": "2030",
+      "what": "General election (presidential and legislative); no day set yet, year only"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2026-02-01",
+      "name": "2026 Costa Rican general election (president)",
+      "certified": null,
+      "certified_by": "Supreme Electoral Tribunal (TSE), not verified"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Next Costa Rican general election (Feb 2030, per ATLAS input)"
+     },
+     "system_note": "Two-round: runoff if no candidate reaches the required share of valid votes."
+    },
+    {
+     "type": "legislative",
+     "body": "Legislative Assembly",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2026-02-01",
+      "name": "2026 Costa Rican general election (Legislative Assembly)",
+      "certified": null,
+      "certified_by": "Supreme Electoral Tribunal (TSE), not verified"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Next Costa Rican legislative election (Feb 2030, per ATLAS input)"
+     },
+     "system_note": "Proportional representation by provincial lists."
+    }
+   ],
+   "old_notes": "Elections held together on 1 Feb 2026 per Wikipedia 2026 calendar. Next date not set in sources; ATLAS input says Feb 2030. Certification not verified; cert_lag_days is an estimate."
+  },
+  {
+   "country": "Guyana",
+   "iso3": "GUY",
+   "held": {
+    "legislative": {
+     "name": "2025 Guyanese general election",
+     "date": "2025-09-01"
+    }
+   },
+   "politics": {
+    "system": "parliamentary republic",
+    "chambers": [
+     [
+      "National Assembly",
+      "unicameral",
+      65
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-09-01",
+      "what": "General and regional elections (National Assembly)"
+     },
+     "next": {
+      "date": "2030",
+      "what": "General election (legal: five-year term from the first sitting of the new National Assembly)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "National Assembly",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2025-09-01",
+      "name": "2025 Guyanese general election",
+      "certified": null,
+      "certified_by": "Guyana Elections Commission (GECOM)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2030 Guyanese general election (September 2030 per Wikipedia)"
+     },
+     "system_note": "Closed-list proportional representation (details not checked)."
+    }
+   ],
+   "old_notes": "The President is chosen indirectly by the National Assembly (leader of the winning party) and is not included. cert_lag_days is an estimate. Certification date not verified."
+  },
+  {
+   "country": "Liechtenstein",
+   "iso3": "LIE",
+   "held": {
+    "legislative": {
+     "name": "2025 Liechtenstein general election",
+     "date": "2025-02-09"
+    },
+    "referendum": {
+     "name": "December 2024 state pension fund referendum (SBPVG)",
+     "date": "2024-12-01"
+    }
+   },
+   "politics": {
+    "system": "Constitutional hereditary principality; parliamentary government under a semi-constitutional monarchy",
+    "chambers": [
+     [
+      "Landtag of Liechtenstein",
+      "unicameral",
+      25
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-02-09",
+      "what": "Landtag general election"
+     },
+     "next": {
+      "date": "2029",
+      "what": "Landtag general election (four-year term; no date set, year from the term)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Landtag",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2025-02-09",
+      "name": "2025 Liechtenstein Landtag election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2029 Landtag election, expected February 2029 per ATLAS record"
+     },
+     "system_note": "Proportional representation; single chamber. Electoral details not checked."
+    }
+   ],
+   "old_notes": "Certification and results URL not checked."
+  },
+  {
+   "country": "Niue",
+   "iso3": "NIU",
+   "held": {
+    "referendum": {
+     "name": "2024 Niuean constitutional referendum",
+     "date": "2024-08-31"
+    }
+   },
+   "politics": {
+    "system": "Unitary non-partisan parliamentary constitutional monarchy (self-governing in free association with New Zealand)",
+    "chambers": [
+     [
+      "Niue Assembly",
+      "unicameral",
+      20
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-05-02",
+      "what": "General election (Niue Assembly)"
+     },
+     "next": {
+      "date": "2029",
+      "what": "General election (Niue Assembly; term three years, no date set)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Legislative Assembly",
+     "direct": true,
+     "term_years": 3,
+     "last": {
+      "date": "2026-05-02",
+      "name": "2026 Niuean general election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2029 Niuean general election, expected May 2029 per ATLAS record"
+     },
+     "system_note": "Single chamber; elections on a 3-year term (not checked for details)."
+    }
+   ],
+   "old_notes": "Election on 2 May 2026 per the 2026 calendar and ATLAS record. Certification not checked. Results URL not verified."
+  },
+  {
+   "country": "Seychelles",
+   "iso3": "SYC",
+   "held": {
+    "legislative": {
+     "name": "2025 Seychellois general election (National Assembly)",
+     "date": "2025-09-27"
+    },
+    "presidential": {
+     "name": "2025 Seychellois presidential election",
+     "date": "2025-09-27"
+    }
+   },
+   "politics": {
+    "system": "Unitary presidential republic",
+    "chambers": [
+     [
+      "National Assembly",
+      "unicameral",
+      34
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-10-11",
+      "what": "Presidential election, second round (legislative election 25-27 September 2025)"
+     },
+     "next": {
+      "date": "2030-09",
+      "what": "National Assembly and presidential elections (not before 30 September 2030)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2025-10-10",
+      "name": "2025 Seychellois presidential election (runoff)",
+      "certified": null,
+      "certified_by": "Electoral Commission of Seychelles"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2030 Seychellois presidential election (expected)"
+     },
+     "system_note": "majority required; runoff between top two if no candidate exceeds 50 percent"
+    },
+    {
+     "type": "legislative",
+     "body": "National Assembly",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2025-09-25",
+      "name": "2025 Seychellois general election (first round)",
+      "certified": null,
+      "certified_by": "Electoral Commission of Seychelles"
+     },
+     "next": {
+      "date": null,
+      "earliest": "2030-09-30",
+      "latest": null,
+      "status": "expected",
+      "name": "2030 Seychellois general election (not before 30 September 2030)"
+     },
+     "system_note": "mixed: constituency seats plus proportional list seats"
+    }
+   ],
+   "old_notes": "Presidential runoff on 10 October 2025 per the job; the legislative election was held 25-27 September 2025 per the Wikipedia list. Certification not verified; results URL not confirmed."
+  },
+  {
+   "country": "Tonga",
+   "iso3": "TON",
+   "held": {},
+   "politics": {
+    "system": "Unitary semi-constitutional monarchy",
+    "chambers": [
+     [
+      "Legislative Assembly of Tonga",
+      "unicameral",
+      29
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-11-20",
+      "what": "Legislative election"
+     },
+     "next": {
+      "date": "2029",
+      "what": "Legislative election (legal deadline: by 2029)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Legislative Assembly",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2025-11-20",
+      "name": "2025 Tongan general election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "due by",
+      "name": "General election (due by 2029, per ATLAS)"
+     },
+     "system_note": "Partly directly elected: nine People's Representatives elected by constituency; nine nobles elected by the nobility, and the Cabinet is appointed"
+    }
+   ],
+   "old_notes": "Tonga has no party system (per the Wikipedia list). The Legislative Assembly is only partly elected, and the appointed members are not counted. Certification not found. cert_lag_days is an estimate."
+  }
+ ]
+}

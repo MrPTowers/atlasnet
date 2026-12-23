@@ -1,0 +1,430 @@
+{
+ "today": "2026-12-22",
+ "countries": [
+  {
+   "country": "Andorra",
+   "iso3": "AND",
+   "held": {
+    "legislative": {
+     "name": "2023 Andorran parliamentary election",
+     "date": "2023-04-02"
+    }
+   },
+   "politics": {
+    "system": "Parliamentary co-principality (unitary, co-princes as heads of state, Head of Government leads the Executive Council)",
+    "chambers": [
+     [
+      "General Council",
+      "unicameral",
+      28
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2023-04-02",
+      "what": "Legislative election"
+     },
+     "next": {
+      "date": "2027",
+      "what": "Legislative election (no day set)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "General Council (Consell General)",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2023-04-02",
+      "name": "2023 Andorran parliamentary election",
+      "certified": null,
+      "certified_by": "Andorran electoral authorities"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2027 Andorran parliamentary election"
+     },
+     "system_note": "unicameral; party-list/constituency system as set by Andorran electoral law"
+    }
+   ],
+   "old_notes": "Next date conflicts in sources: Wikipedia next-elections list gives 5 June 2027; the 2027 national electoral calendar lists April 2027 (month only). A 4-year term from 2 Apr 2023 points to April 2027. Left date null until resolved. Certification not checked. cert_lag_days is an estimate."
+  },
+  {
+   "country": "Cuba",
+   "iso3": "CUB",
+   "held": {
+    "referendum": {
+     "name": "2022 Cuban Family Code referendum",
+     "date": "2022-09-25"
+    }
+   },
+   "politics": {
+    "system": "One-party socialist republic",
+    "chambers": [
+     [
+      "National Assembly of People's Power",
+      "unicameral",
+      470
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2023-03-26",
+      "what": "Legislative election (National Assembly of People's Power)"
+     },
+     "next": {
+      "date": "2028",
+      "what": "Legislative election (5-year term; no date set)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "National Assembly of People's Power",
+     "direct": false,
+     "term_years": 5,
+     "last": {
+      "date": "2023-03-26",
+      "name": "2023 Cuban parliamentary election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2028 Cuban parliamentary election (Wikipedia list: Mar 2028)"
+     },
+     "system_note": "One-party state; a single slate of candidates per seat (non-competitive). Deputies are chosen indirectly by municipal assemblies, which are directly elected."
+    },
+    {
+     "type": "presidential",
+     "body": "President of the Council of State (elected by National Assembly)",
+     "direct": false,
+     "term_years": 5,
+     "last": {
+      "date": "2023-04-19",
+      "name": "2023 Cuban presidential election (by National Assembly)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2028 Cuban presidential election (by National Assembly; Wikipedia list: Apr 2028)"
+     },
+     "system_note": "Indirect: the Assembly elects the head of state. Non-competitive."
+    }
+   ],
+   "old_notes": "One-party state, so this is a non-competitive vote. No transition date announced in the sources checked. cert_lag_days (2) is an estimate."
+  },
+  {
+   "country": "Ghana",
+   "iso3": "GHA",
+   "held": {
+    "legislative": {
+     "name": "2024 Ghanaian general election",
+     "date": "2024-12-07"
+    },
+    "presidential": {
+     "name": "2024 Ghanaian presidential election",
+     "date": "2024-12-07"
+    }
+   },
+   "politics": {
+    "system": "Unitary presidential constitutional republic",
+    "chambers": [
+     [
+      "Parliament of Ghana",
+      "unicameral",
+      276
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2024-12-07",
+      "what": "General election (presidential and legislative)"
+     },
+     "next": {
+      "date": "2028-12",
+      "what": "General election (no date set; four-year term from 7 Dec 2024)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2024-12-07",
+      "name": "2024 Ghanaian general election (presidential)",
+      "certified": null,
+      "certified_by": "Electoral Commission of Ghana"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2028 Ghanaian general election"
+     },
+     "system_note": "two-round; runoff if no candidate exceeds 50% in first round"
+    },
+    {
+     "type": "legislative",
+     "body": "Parliament of Ghana",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2024-12-07",
+      "name": "2024 Ghanaian general election (parliamentary)",
+      "certified": null,
+      "certified_by": "Electoral Commission of Ghana"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2028 Ghanaian general election"
+     },
+     "system_note": "single-member constituencies, first-past-the-post"
+    }
+   ],
+   "old_notes": "Election is held in December every four years; ATLAS hint 7 Dec 2028 was not confirmed as a date. Wikipedia's next-elections list shows 7 Jan 2029, which appears to be the inauguration date rather than polling day, so next.date left null. Certification not checked."
+  },
+  {
+   "country": "Latvia",
+   "iso3": "LVA",
+   "held": {
+    "legislative": {
+     "name": "2026 Latvian parliamentary election",
+     "date": "2026-10-03"
+    }
+   },
+   "politics": {
+    "system": "Unitary parliamentary republic",
+    "chambers": [
+     [
+      "Saeima",
+      "unicameral",
+      100
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-10-03",
+      "what": "Legislative election (Saeima)"
+     },
+     "next": {
+      "date": "2030",
+      "what": "Saeima election (legal deadline: four-year term of the 15th Saeima, which began 3 Nov 2026; no date set)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Saeima",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2026-10-03",
+      "name": "2026 Latvian Saeima election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "due by",
+      "name": "Next Saeima election (due by Oct 2030, per ATLAS input)"
+     },
+     "system_note": "Proportional representation by party lists in multi-member constituencies; early dissolution possible."
+    },
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": false,
+     "term_years": 4,
+     "last": {
+      "date": "2023-05-31",
+      "name": "2023 Latvian presidential election (by the Saeima)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Next Latvian presidential election (by the Saeima, 2027, per ATLAS input)"
+     },
+     "system_note": "Indirect: elected by the Saeima."
+    }
+   ],
+   "old_notes": "Saeima election on 3 Oct 2026 per ATLAS input and Wikipedia; certification not verified. The presidential term length (4 years) is from general knowledge, not checked against the source. cert_lag_days values are estimates."
+  },
+  {
+   "country": "Nauru",
+   "iso3": "NRU",
+   "held": {
+    "referendum": {
+     "name": "2025 Nauruan constitutional referendum",
+     "date": "2025-10-11"
+    }
+   },
+   "politics": {
+    "system": "Unitary parliamentary republic with an executive presidency, non-partisan",
+    "chambers": [
+     [
+      "Parliament of Nauru",
+      "unicameral",
+      19
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-10-11",
+      "what": "Parliamentary election (all 19 seats)"
+     },
+     "next": {
+      "date": "2028",
+      "what": "Parliamentary election (three-year term; date not set)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Parliament of Nauru",
+     "direct": true,
+     "term_years": 3,
+     "last": {
+      "date": "2025-10-11",
+      "name": "2025 Nauruan parliamentary election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2028 Nauruan parliamentary election (3-year term per ATLAS record)"
+     },
+     "system_note": "Multi-member constituencies (not checked). Early elections possible."
+    }
+   ],
+   "old_notes": "Wikipedia infobox in the ATLAS record says 2029, while the 3-year term gives 2028. Verify the next date. The presidency is chosen by parliament and not covered. Certification not checked."
+  },
+  {
+   "country": "Saudi Arabia",
+   "iso3": "SAU",
+   "held": {},
+   "politics": {
+    "system": "Unitary Islamic absolute monarchy",
+    "chambers": [
+     [
+      "Consultative Assembly of Saudi Arabia",
+      "unicameral",
+      150
+     ]
+    ],
+    "elections": {}
+   },
+   "old": [],
+   "old_notes": "No national elections; only partial municipal elections, which are not national and are not listed. The Consultative Assembly (Shura Council) is appointed. No election scheduled."
+  },
+  {
+   "country": "Trinidad and Tobago",
+   "iso3": "TTO",
+   "held": {
+    "legislative": {
+     "name": "2025 Trinidad and Tobago general election",
+     "date": "2025-04-28"
+    }
+   },
+   "politics": {
+    "system": "Unitary parliamentary republic",
+    "chambers": [
+     [
+      "Senate",
+      "upper",
+      31
+     ],
+     [
+      "House of Representatives",
+      "lower",
+      41
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-04-28",
+      "what": "General election (House of Representatives)"
+     },
+     "next": {
+      "date": "2030",
+      "what": "General election; no date set, legal deadline is a five-year maximum term from the first sitting after 2025"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "House of Representatives",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2025-04-28",
+      "name": "2025 Trinidad and Tobago general election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "due by",
+      "name": "Next general election (due within about 5 years; Wikipedia list: Apr 2030)"
+     },
+     "system_note": "Constituency (first past the post) seats; the PM may call an early vote."
+    },
+    {
+     "type": "presidential",
+     "body": "President (elected by electoral college)",
+     "direct": false,
+     "term_years": 5,
+     "last": {
+      "date": "2023-01-20",
+      "name": "2023 Trinidad and Tobago presidential election (by electoral college)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2028 Trinidad and Tobago presidential election (Wikipedia list: Jan 2028)"
+     },
+     "system_note": "Indirect: elected by an electoral college of members of both houses, a largely ceremonial office."
+    }
+   ],
+   "old_notes": "Next House election due within about five years of Apr 2025 (Wikipedia list: Apr 2030); date null. The Senate is appointed and is not included. Certification not checked; cert_lag_days (14) is an estimate."
+  }
+ ]
+}

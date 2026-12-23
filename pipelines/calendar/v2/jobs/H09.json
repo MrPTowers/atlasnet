@@ -1,0 +1,618 @@
+{
+ "today": "2026-12-22",
+ "countries": [
+  {
+   "country": "Benin",
+   "iso3": "BEN",
+   "held": {
+    "legislative": {
+     "name": "2026 Beninese parliamentary election",
+     "date": "2026-01-11"
+    },
+    "presidential": {
+     "name": "2026 Beninese presidential election",
+     "date": "2026-04-12"
+    }
+   },
+   "politics": {
+    "system": "Presidential republic",
+    "chambers": [
+     [
+      "Senate",
+      "upper",
+      25
+     ],
+     [
+      "National Assembly",
+      "lower",
+      109
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-04-12",
+      "what": "Presidential election (two-round system; first round won outright)"
+     },
+     "next": {
+      "date": "2033-01-11",
+      "what": "Legislative election (next scheduled; presidential term also 7 years)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "National Assembly",
+     "direct": true,
+     "term_years": 7,
+     "last": {
+      "date": "2026-01-11",
+      "name": "2026 Beninese parliamentary election",
+      "certified": null,
+      "certified_by": "Constitutional Court"
+     },
+     "next": {
+      "date": "2033-01-11",
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2033 Beninese legislative election"
+     },
+     "system_note": "Proportional list system (details not checked). Term was extended from 5 to 7 years by the November 2025 constitutional revision."
+    },
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 7,
+     "last": {
+      "date": "2026-04-12",
+      "name": "2026 Beninese presidential election",
+      "certified": null,
+      "certified_by": "Constitutional Court"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2033 Beninese presidential election (May 2033, day not given)"
+     },
+     "system_note": "Two-round system with a runoff if no candidate has a majority (general rule, not checked against the electoral code). Two-term limit remains."
+    }
+   ],
+   "old_notes": "ATLAS lists a Senate as a chamber. The November 2025 revision created a Senate, but its members are appointed or are former office-holders, so it has no direct election and is not included. Constitutional revision was upheld by the Constitutional Court on 12 Dec 2025. Wadagni result (94.27%) is from ATLAS, not checked. cert_lag_days is an estimate."
+  },
+  {
+   "country": "Chile",
+   "iso3": "CHL",
+   "held": {
+    "legislative": {
+     "name": "2025 Chilean parliamentary election (Chamber of Deputies)",
+     "date": "2025-11-16"
+    },
+    "presidential": {
+     "name": "2025 Chilean presidential election (runoff)",
+     "date": "2025-12-14"
+    },
+    "senate": {
+     "name": "2025 Chilean Senate election",
+     "date": "2025-11-16"
+    },
+    "referendum": {
+     "name": "2023 Chilean constitutional referendum",
+     "date": "2023-12-17"
+    }
+   },
+   "politics": {
+    "system": "Unitary presidential republic",
+    "chambers": [
+     [
+      "Senate of Chile",
+      "upper",
+      50
+     ],
+     [
+      "Chamber of Deputies of Chile",
+      "lower",
+      155
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-12-14",
+      "what": "Presidential election runoff (legislative and presidential first round held 2025-11-16)"
+     },
+     "next": {
+      "date": "2029",
+      "what": "Presidential and legislative elections (scheduled every four years; exact date not confirmed)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2025-12-14",
+      "name": "2025 Chilean presidential election (runoff)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2029 Chilean general election (president and Congress)"
+     },
+     "system_note": "Two-round system: runoff about four weeks after the first round if no majority. The 2025 runoff was 14 Dec 2025."
+    },
+    {
+     "type": "legislative",
+     "body": "Chamber of Deputies",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2025-11-16",
+      "name": "2025 Chilean general election (first round, legislative)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2029 Chilean general election (president and Congress)"
+     },
+     "system_note": "Proportional system by district; held with the presidential first round."
+    },
+    {
+     "type": "upper house",
+     "body": "Senate",
+     "direct": true,
+     "term_years": 8,
+     "last": {
+      "date": "2025-11-16",
+      "name": "2025 Chilean general election (first round, legislative)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2029 Chilean general election (president and Congress)"
+     },
+     "system_note": "Half renewed every four years; elected in regional constituencies."
+    }
+   ],
+   "old_notes": "Last presidential runoff (14 Dec 2025) and legislative vote (16 Nov 2025) match the ATLAS input. Wikipedia lists the next general election as Nov 2029 (month only), so dates are null. Certification and cert_lag_days (30) are estimates."
+  },
+  {
+   "country": "Gabon",
+   "iso3": "GAB",
+   "held": {
+    "presidential": {
+     "name": "2025 Gabonese presidential election",
+     "date": "2025-04-12"
+    },
+    "referendum": {
+     "name": "2024 Gabonese constitutional referendum",
+     "date": "2024-11-16"
+    }
+   },
+   "politics": {
+    "system": "Unitary presidential republic",
+    "chambers": [
+     [
+      "Senate of Gabon",
+      "upper",
+      70
+     ],
+     [
+      "National Assembly of Gabon",
+      "lower",
+      145
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-09-27",
+      "what": "Legislative election (first round; runoffs and re-runs to 2 November 2025)"
+     },
+     "next": {
+      "date": "2030",
+      "what": "Legislative election (five-year term from 2025; no date set)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 7,
+     "last": {
+      "date": "2025-04-12",
+      "name": "2025 Gabonese presidential election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2032 Gabonese presidential election (Wikipedia list: May 2032)"
+     },
+     "system_note": "Single round by majority in the 2025 vote held after the 2023 coup. Results contested (alleged fraud per Wikipedia)."
+    },
+    {
+     "type": "legislative",
+     "body": "National Assembly",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2025-09-27",
+      "name": "2025 Gabonese parliamentary election (first round; second round 18 Oct 2025 per ATLAS input)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2030 Gabonese parliamentary election (Wikipedia list: Nov 2030; ATLAS input: Sep 2030)"
+     },
+     "system_note": "Two-round constituency vote. Last vote ran 27 Sep 2025 (first round) to 18 Oct 2025 (second round), per the ATLAS input; second-round date not checked against a source."
+    },
+    {
+     "type": "upper house",
+     "body": "Senate",
+     "direct": false,
+     "term_years": 6,
+     "last": {
+      "date": "2025-11-29",
+      "name": "2025 Gabonese Senate election (second round, indirect)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "unscheduled",
+      "name": "Next Senate partial renewal (schedule not verified)"
+     },
+     "system_note": "Indirect: senators are chosen by local councillors and similar electoral colleges."
+    }
+   ],
+   "old_notes": "Post-transition government after the 2023 coup. The presidential term runs 7 years from April 2025, so the next vote is due in 2032. The Senate's next partial renewal schedule was not verified."
+  },
+  {
+   "country": "Jamaica",
+   "iso3": "JAM",
+   "held": {
+    "legislative": {
+     "name": "2025 Jamaican general election",
+     "date": "2025-09-03"
+    }
+   },
+   "politics": {
+    "system": "Unitary parliamentary constitutional monarchy",
+    "chambers": [
+     [
+      "Senate",
+      "upper",
+      21
+     ],
+     [
+      "House of Representatives",
+      "lower",
+      63
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-09-03",
+      "what": "Legislative election"
+     },
+     "next": {
+      "date": "2030-09-03",
+      "what": "Legislative election (date in Wikipedia infobox; five-year term)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "House of Representatives",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2025-09-03",
+      "name": "2025 Jamaican general election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "due by",
+      "name": "2030 Jamaican general election, due by 2030 per ATLAS record"
+     },
+     "system_note": "First-past-the-post constituencies; the prime minister may call early elections within five years."
+    }
+   ],
+   "old_notes": "Senate is appointed, so not covered. Certification not checked."
+  },
+  {
+   "country": "Nepal",
+   "iso3": "NPL",
+   "held": {
+    "legislative": {
+     "name": "2026 Nepalese general election",
+     "date": "2026-03-05"
+    }
+   },
+   "politics": {
+    "system": "Federal parliamentary republic",
+    "chambers": [
+     [
+      "National Assembly",
+      "upper",
+      59
+     ],
+     [
+      "House of Representatives",
+      "lower",
+      275
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-03-05",
+      "what": "Early general election (House of Representatives, 275 seats)"
+     },
+     "next": {
+      "date": "2031-03",
+      "what": "General election (House of Representatives, five-year term from 5 March 2026)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "House of Representatives",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2026-03-05",
+      "name": "2026 Nepalese general election (House of Representatives, snap)",
+      "certified": null,
+      "certified_by": "Election Commission of Nepal"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2031 Nepalese House of Representatives election"
+     },
+     "system_note": "mixed: first-past-the-post constituencies plus proportional list; snap election held 5 Mar 2026"
+    }
+   ],
+   "old_notes": "President is indirectly elected (last 9 Mar 2023), so excluded; next presidential due March 2028 per Wikipedia. National Assembly is indirect, so excluded. Certification not checked. cert_lag_days is an estimate."
+  },
+  {
+   "country": "Saint Lucia",
+   "iso3": "LCA",
+   "held": {
+    "legislative": {
+     "name": "2025 Saint Lucian general election",
+     "date": "2025-12-01"
+    }
+   },
+   "politics": {
+    "system": "Parliamentary constitutional monarchy",
+    "chambers": [
+     [
+      "Senate of Saint Lucia",
+      "upper",
+      11
+     ],
+     [
+      "House of Assembly of Saint Lucia",
+      "lower",
+      17
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-12-01",
+      "what": "Legislative election (House of Assembly)"
+     },
+     "next": {
+      "date": "2030",
+      "what": "Legislative election (five-year House term; no date set)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "House of Assembly",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2025-12-01",
+      "name": "2025 Saint Lucian general election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "due by",
+      "name": "2030 Saint Lucian general election, due by about December 2030 per ATLAS record"
+     },
+     "system_note": "First-past-the-post single-member constituencies; the prime minister may call early elections."
+    }
+   ],
+   "old_notes": "Senate is appointed, so not covered. Certification not checked. Exact due date not verified."
+  },
+  {
+   "country": "São Tomé and Príncipe",
+   "iso3": "STP",
+   "held": {
+    "legislative": {
+     "name": "2026 São Toméan parliamentary election",
+     "date": "2026-09-27"
+    },
+    "presidential": {
+     "name": "2026 São Toméan presidential election",
+     "date": "2026-07-19"
+    }
+   },
+   "politics": {
+    "system": "Unitary state, semi-presidential republic",
+    "chambers": [
+     [
+      "National Assembly",
+      "unicameral",
+      55
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-09-27",
+      "what": "Legislative election"
+     },
+     "next": {
+      "date": "2030",
+      "what": "Legislative election"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2026-07-19",
+      "name": "2026 São Toméan presidential election (first round)",
+      "certified": "2026-07-28",
+      "certified_by": "Constitutional Court"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2031 São Toméan presidential election (Wikipedia list: Jul 2031)"
+     },
+     "system_note": "Two-round system with a majority threshold. Incumbent Carlos Vila Nova won the first round on 19 Jul 2026, so no runoff."
+    },
+    {
+     "type": "legislative",
+     "body": "National Assembly",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2026-09-27",
+      "name": "2026 São Toméan parliamentary election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2030 São Toméan parliamentary election (Wikipedia list: Sep 2030)"
+     },
+     "system_note": "55 seats by proportional representation in constituencies. MLSTP won 24 seats, short of the 28 needed for a majority; the PM was reappointed (Africanews, 13 Nov 2026)."
+    }
+   ],
+   "old_notes": "Presidential first round 19 Jul 2026; Constitutional Court confirmed the result on 28 Jul 2026 (Observador). Legislative vote 27 Sep 2026 with record low turnout; provisional results only, final certification not checked. cert_lag_days values are estimates except the presidential one (9 days, observed)."
+  },
+  {
+   "country": "Vietnam",
+   "iso3": "VNM",
+   "held": {},
+   "politics": {
+    "system": "Unitary communist state",
+    "chambers": [
+     [
+      "National Assembly of Vietnam",
+      "unicameral",
+      500
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-03-15",
+      "what": "Legislative election (National Assembly)"
+     },
+     "next": {
+      "date": "2031",
+      "what": "Legislative election (National Assembly)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "National Assembly",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2026-03-15",
+      "name": "2026 Vietnamese legislative election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2031 Vietnamese legislative election (Wikipedia list: Mar 2031)"
+     },
+     "system_note": "Single-party system with candidates vetted by the Fatherland Front; voters choose among candidates (multi-candidate, non-party)."
+    },
+    {
+     "type": "presidential",
+     "body": "President (elected by National Assembly)",
+     "direct": false,
+     "term_years": 5,
+     "last": {
+      "date": "2026-04-07",
+      "name": "2026 Vietnamese presidential election (by National Assembly)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2031 Vietnamese presidential election (Wikipedia list: Apr 2031)"
+     },
+     "system_note": "Indirect: elected by the National Assembly after the legislative vote."
+    }
+   ],
+   "old_notes": "One-party state; the vote is not competitive for power. The NA term was shortened by National Assembly decision in 2025 to hold the 2026 vote (per a Vietnam News source cited on Wikipedia). cert_lag_days (10) is an estimate."
+  }
+ ]
+}

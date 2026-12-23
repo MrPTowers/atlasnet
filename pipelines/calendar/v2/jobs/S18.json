@@ -1,0 +1,450 @@
+{
+ "today": "2026-12-22",
+ "countries": [
+  {
+   "country": "Cambodia",
+   "iso3": "KHM",
+   "held": {
+    "legislative": {
+     "name": "2023 Cambodian general election (National Assembly)",
+     "date": "2023-07-23"
+    }
+   },
+   "politics": {
+    "system": "Unitary parliamentary constitutional monarchy",
+    "chambers": [
+     [
+      "Senate",
+      "upper",
+      62
+     ],
+     [
+      "National Assembly",
+      "lower",
+      125
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2023-07-23",
+      "what": "National Assembly (general) election"
+     },
+     "next": {
+      "date": "2028-07",
+      "what": "National Assembly election (constitution: fourth Sunday of July; infobox gives 23 or 30 July 2028)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "National Assembly",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2023-07-23",
+      "name": "2023 Cambodian general election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": "2028-07-30",
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "National Assembly election (Wikipedia: 30 Jul 2028)"
+     },
+     "system_note": "Party-list proportional representation by province; dominant-party system"
+    },
+    {
+     "type": "upper house",
+     "body": "Senate",
+     "direct": false,
+     "term_years": 5,
+     "last": {
+      "date": "2024-02-25",
+      "name": "Senate election (indirect)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Senate election (about 2029; not verified)"
+     },
+     "system_note": "Indirect: two-thirds chosen by commune councils, one-third by National Assembly and King (not verified)"
+    }
+   ],
+   "old_notes": "Wikipedia lists the next National Assembly election as 30 Jul 2028, while ATLAS hint has 23 Jul 2028. The Senate is indirectly elected and is included with direct false. Senate cycle not verified."
+  },
+  {
+   "country": "Finland",
+   "iso3": "FIN",
+   "held": {
+    "legislative": {
+     "name": "2023 Finnish parliamentary election",
+     "date": "2023-04-02"
+    },
+    "presidential": {
+     "name": "2024 Finnish presidential election",
+     "date": "2024-02-11"
+    }
+   },
+   "politics": {
+    "system": "Unitary parliamentary republic",
+    "chambers": [
+     [
+      "Parliament of Finland",
+      "unicameral",
+      200
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2023-04-02",
+      "what": "Parliamentary election"
+     },
+     "next": {
+      "date": "2027-04-18",
+      "what": "Parliamentary election"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Parliament of Finland (Eduskunta)",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2023-04-02",
+      "name": "2023 Finnish parliamentary election",
+      "certified": null,
+      "certified_by": "Ministry of Justice (not verified)"
+     },
+     "next": {
+      "date": "2027-04-18",
+      "earliest": null,
+      "latest": null,
+      "status": "scheduled",
+      "name": "2027 Finnish parliamentary election"
+     },
+     "system_note": "Open-list proportional representation in multi-member constituencies (D'Hondt). Early elections are possible."
+    },
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 6,
+     "last": {
+      "date": "2024-02-11",
+      "name": "2024 Finnish presidential election (runoff)",
+      "certified": null,
+      "certified_by": "Ministry of Justice (not verified)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2030 presidential election"
+     },
+     "system_note": "Two-round system with a runoff if no candidate has a majority."
+    }
+   ],
+   "old_notes": "The 2024 presidential date (runoff 11 Feb 2024) is from general knowledge, not from a source checked here, and the next presidential date is not confirmed. cert_lag_days is an estimate. Parliamentary schedule from the vaalit.fi reference cited in the Wikipedia 2027 calendar."
+  },
+  {
+   "country": "Kazakhstan",
+   "iso3": "KAZ",
+   "held": {
+    "legislative": {
+     "name": "2026 Kazakh legislative election (Kurultai)",
+     "date": "2026-08-23"
+    },
+    "presidential": {
+     "name": "2022 Kazakh presidential election (early election)",
+     "date": "2022-11-20"
+    },
+    "referendum": {
+     "name": "2026 Kazakh constitutional referendum",
+     "date": "2026-03-15"
+    }
+   },
+   "politics": {
+    "system": "Unitary presidential republic",
+    "chambers": [
+     [
+      "Kurultai",
+      "unicameral",
+      145
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-08-23",
+      "what": "Kurultai (legislative) election"
+     },
+     "next": {
+      "date": "2031-06",
+      "what": "Kurultai (legislative) election, no date set: legal deadline no later than June 2031"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Kurultai",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2026-08-23",
+      "name": "2026 Kazakh Kurultai election (first election under new constitution)",
+      "certified": "2026-08-25",
+      "certified_by": "Central Election Commission (final results announced)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Kurultai election (about 2031 by five-year term; not verified)"
+     },
+     "system_note": "Unicameral 145-seat parliament, proportional list system with several parties; early elections possible"
+    },
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 7,
+     "last": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "unscheduled",
+      "name": "Last presidential election (not in ATLAS data)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Presidential election (ATLAS: 2029; not verified)"
+     },
+     "system_note": "Single term of seven years per ATLAS data under the 2026 constitution (not verified against the text)"
+    }
+   ],
+   "old_notes": "Preliminary results (Adilet 71.17%) were announced 24 Aug 2026 and final results on 25 Aug 2026 with 110 of 145 seats for Adilet, per news reports. First session was convened for 28 Aug 2026. The presidential last date is not in ATLAS data, so it is null."
+  },
+  {
+   "country": "Moldova",
+   "iso3": "MDA",
+   "held": {
+    "legislative": {
+     "name": "2025 Moldovan parliamentary election",
+     "date": "2025-09-28"
+    },
+    "presidential": {
+     "name": "2024 Moldovan presidential election",
+     "date": "2024-11-03"
+    },
+    "referendum": {
+     "name": "2024 European Union membership constitutional referendum",
+     "date": "2024-10-20"
+    }
+   },
+   "politics": {
+    "system": "Unitary parliamentary republic",
+    "chambers": [
+     [
+      "Parliament of Moldova",
+      "unicameral",
+      101
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-09-28",
+      "what": "Parliamentary election"
+     },
+     "next": {
+      "date": "2029",
+      "what": "Parliamentary election (due by 2029, no date set)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Parliament of Moldova",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2025-09-28",
+      "name": "2025 Moldovan parliamentary election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Parliamentary election (Wikipedia: Sep 2029)"
+     },
+     "system_note": "Closed-list proportional representation, nationwide"
+    },
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2024-11-03",
+      "name": "2024 Moldovan presidential election (runoff; first round 20 Oct 2024)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Presidential election (Wikipedia: Nov 2028)"
+     },
+     "system_note": "Two-round: runoff between top two if no absolute majority in the first round (not verified)"
+    }
+   ],
+   "old_notes": "Presidential runoff date 3 Nov 2024 is recalled rather than read from a source; the Wikipedia list gives the first round 20 Oct 2024. Certification not verified. ATLAS hint lists a presidential election in 2028 and Wikipedia gives month-only dates."
+  },
+  {
+   "country": "Philippines",
+   "iso3": "PHL",
+   "held": {
+    "legislative": {
+     "name": "2025 Philippine House of Representatives election",
+     "date": "2025-05-12"
+    },
+    "presidential": {
+     "name": "2022 Philippine presidential election",
+     "date": "2022-05-09"
+    },
+    "senate": {
+     "name": "2025 Philippine Senate election",
+     "date": "2025-05-12"
+    }
+   },
+   "politics": {
+    "system": "Unitary presidential republic",
+    "chambers": [
+     [
+      "Senate of the Philippines",
+      "upper",
+      24
+     ],
+     [
+      "House of Representatives of the Philippines",
+      "lower",
+      318
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-05-12",
+      "what": "General election (midterm: House, 12 Senate seats, local)"
+     },
+     "next": {
+      "date": "2028-05",
+      "what": "General election (terms run to 2028-06-30; exact date not given in source)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 6,
+     "last": {
+      "date": "2022-05-09",
+      "name": "2022 Philippine presidential election",
+      "certified": null,
+      "certified_by": "Commission on Elections (COMELEC)"
+     },
+     "next": {
+      "date": "2028-05-08",
+      "earliest": null,
+      "latest": null,
+      "status": "scheduled",
+      "name": "2028 Philippine presidential election"
+     },
+     "system_note": "plurality; no runoff; one term only"
+    },
+    {
+     "type": "legislative",
+     "body": "House of Representatives",
+     "direct": true,
+     "term_years": 3,
+     "last": {
+      "date": "2025-05-12",
+      "name": "2025 Philippine general election (midterm)",
+      "certified": null,
+      "certified_by": "Commission on Elections (COMELEC)"
+     },
+     "next": {
+      "date": "2028-05-08",
+      "earliest": null,
+      "latest": null,
+      "status": "scheduled",
+      "name": "2028 Philippine general election"
+     },
+     "system_note": "mixed: district seats plus party-list seats"
+    },
+    {
+     "type": "upper house",
+     "body": "Senate",
+     "direct": true,
+     "term_years": 6,
+     "last": {
+      "date": "2025-05-12",
+      "name": "2025 Philippine general election (midterm)",
+      "certified": null,
+      "certified_by": "Commission on Elections (COMELEC)"
+     },
+     "next": {
+      "date": "2028-05-08",
+      "earliest": null,
+      "latest": null,
+      "status": "scheduled",
+      "name": "2028 Philippine general election (half of the Senate)"
+     },
+     "system_note": "nationwide at-large; half the seats are elected every three years"
+    }
+   ],
+   "old_notes": "Local elections are held the same day and are excluded. Certification not verified."
+  },
+  {
+   "country": "Sudan",
+   "iso3": "SDN",
+   "held": {},
+   "politics": {
+    "system": "Federal republic under a military junta",
+    "chambers": [],
+    "elections": {
+     "last": {
+      "date": "2015-04-13",
+      "what": "General election (presidential and National Assembly), held 13-16 April 2015"
+     },
+     "next": {
+      "date": null,
+      "what": "No election scheduled"
+     }
+    }
+   },
+   "old": [],
+   "old_notes": "No national election scheduled; civil war and military-led transitional government. Last general election listed as April 2015 per ATLAS record (prior knowledge, not verified in this run). No transition date found."
+  }
+ ]
+}

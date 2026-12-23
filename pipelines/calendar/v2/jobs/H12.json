@@ -1,0 +1,527 @@
+{
+ "today": "2026-12-22",
+ "countries": [
+  {
+   "country": "Bolivia",
+   "iso3": "BOL",
+   "held": {
+    "presidential": {
+     "name": "2025 Bolivian presidential election (runoff)",
+     "date": "2025-10-19"
+    },
+    "referendum": {
+     "name": "2016 Bolivian constitutional referendum",
+     "date": "2016-02-21"
+    }
+   },
+   "politics": {
+    "system": "Unitary presidential representative democratic republic",
+    "chambers": [
+     [
+      "Chamber of Senators",
+      "upper",
+      36
+     ],
+     [
+      "Chamber of Deputies",
+      "lower",
+      130
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-10-19",
+      "what": "Presidential election runoff (the first round and legislative election were 17 August 2025)"
+     },
+     "next": {
+      "date": "2030",
+      "what": "General election (year only: no date set; 5-year term from 8 November 2025)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2025-10-19",
+      "name": "2025 Bolivian presidential election (runoff)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2030 Bolivian general election (president and legislature)"
+     },
+     "system_note": "Two-round system: runoff if no candidate reaches the threshold in the first round."
+    },
+    {
+     "type": "legislative",
+     "body": "Chamber of Deputies",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2025-08-17",
+      "name": "2025 Bolivian general election (legislative)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2030 Bolivian general election (president and legislature)"
+     },
+     "system_note": "Mixed system with plurinational and single-member seats."
+    },
+    {
+     "type": "upper house",
+     "body": "Chamber of Senators",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2025-08-17",
+      "name": "2025 Bolivian general election (legislative)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2030 Bolivian general election (president and legislature)"
+     },
+     "system_note": "Elected alongside the Chamber of Deputies on the same date."
+    }
+   ],
+   "old_notes": "Wikipedia lists the next general election for Nov 2030 (month only, so date null). The 2025 legislative vote was on 17 Aug 2025 and the presidential runoff on 19 Oct 2025, as the ATLAS input says. Certification and cert_lag_days (14) are estimates."
+  },
+  {
+   "country": "Cook Islands",
+   "iso3": "COK",
+   "held": {
+    "legislative": {
+     "name": "2026 Cook Islands general election",
+     "date": "2026-08-12"
+    },
+    "referendum": {
+     "name": "2022 Cook Islands medical cannabis referendum",
+     "date": "2022-08-01"
+    }
+   },
+   "politics": {
+    "system": "Parliamentary constitutional monarchy (self-governing, in free association with New Zealand)",
+    "chambers": [
+     [
+      "Parliament of the Cook Islands",
+      "unicameral",
+      24
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-08-12",
+      "what": "Legislative election (final result declared 26 Aug 2026, Gazette 17/2026)"
+     },
+     "next": {
+      "date": "2030",
+      "what": "Legislative election (year only; no date found)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Parliament of the Cook Islands",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2026-08-12",
+      "name": "2026 Cook Islands general election",
+      "certified": null,
+      "certified_by": "Chief Electoral Officer"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2030 Cook Islands general election (August 2030 per Wikipedia, day not given)"
+     },
+     "system_note": "Unicameral, 24 seats in single-member constituencies (plurality)."
+    }
+   ],
+   "old_notes": "Polling in Nassau was delayed to 13 Aug 2026. Reuters reported official results on 26 Aug 2026 with the Cook Islands Party at 13 of 24 seats. The gazette or formal certification date was not found in sources, so certified is null. Prime Minister is chosen by parliament, not directly elected. cert_lag_days is an estimate."
+  },
+  {
+   "country": "Guernsey",
+   "iso3": "GGY",
+   "held": {
+    "legislative": {
+     "name": "2025 Guernsey general election",
+     "date": "2025-06-18"
+    },
+    "referendum": {
+     "name": "2018 Guernsey electoral system referendum",
+     "date": "2018-10-10"
+    }
+   },
+   "politics": {
+    "system": "parliamentary representative democratic British Crown dependency",
+    "chambers": [
+     [
+      "States of Guernsey",
+      "unicameral",
+      40
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-06-18",
+      "what": "General election"
+     },
+     "next": {
+      "date": "2030",
+      "what": "General election"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "States of Deliberation (People's Deputies)",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2025-06-18",
+      "name": "2025 Guernsey general election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "General election (sources say June 2029)"
+     },
+     "system_note": "Island-wide multi-member election of People's Deputies; by-elections fill vacancies (system details not verified)"
+    }
+   ],
+   "old_notes": "Unicameral. Sources read give June 2029 for the next general election, which matches the ATLAS hint; one Wikipedia-derived reference gives 2030 and was not followed. A by-election for the island-wide seat was scheduled for early 2026 and is not covered here."
+  },
+  {
+   "country": "Liberia",
+   "iso3": "LBR",
+   "held": {
+    "legislative": {
+     "name": "2023 Liberian general election (House of Representatives)",
+     "date": "2023-10-10"
+    },
+    "presidential": {
+     "name": "2023 Liberian presidential election (runoff)",
+     "date": "2023-11-14"
+    },
+    "senate": {
+     "name": "2023 Liberian Senate election",
+     "date": "2023-10-10"
+    },
+    "referendum": {
+     "name": "2020 Liberian constitutional referendum",
+     "date": "2020-12-08"
+    }
+   },
+   "politics": {
+    "system": "Unitary presidential republic",
+    "chambers": [
+     [
+      "Senate of Liberia",
+      "upper",
+      30
+     ],
+     [
+      "House of Representatives",
+      "lower",
+      73
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2023-11-14",
+      "what": "Presidential election runoff (legislative and Senate election held 10 October 2023)"
+     },
+     "next": {
+      "date": "2029-10",
+      "what": "General election (legislative and presidential; legal deadline, by October 2029)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 6,
+     "last": {
+      "date": "2023-11-14",
+      "name": "2023 Liberian presidential runoff (general election 10 October 2023)",
+      "certified": null,
+      "certified_by": "National Elections Commission (NEC)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2029 Liberian general election (October 2029)"
+     },
+     "system_note": "majority required; a runoff between the top two is held if no candidate exceeds 50 percent"
+    },
+    {
+     "type": "legislative",
+     "body": "House of Representatives",
+     "direct": true,
+     "term_years": 6,
+     "last": {
+      "date": "2023-10-10",
+      "name": "2023 Liberian general election",
+      "certified": null,
+      "certified_by": "National Elections Commission (NEC)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2029 Liberian general election (October 2029)"
+     },
+     "system_note": "constituency elections (term length to verify)"
+    },
+    {
+     "type": "upper house",
+     "body": "Senate",
+     "direct": true,
+     "term_years": 9,
+     "last": {
+      "date": "2023-10-10",
+      "name": "2023 Liberian general election",
+      "certified": null,
+      "certified_by": "National Elections Commission (NEC)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2029 Liberian general election (October 2029)"
+     },
+     "system_note": "one senator per county (term length to verify)"
+    }
+   ],
+   "old_notes": "Joseph Boakai was elected in the 2023 runoff. The 2029 date is an inferred October 2029 from the Wikipedia calendar. Certification not verified."
+  },
+  {
+   "country": "New Zealand",
+   "iso3": "NZL",
+   "held": {
+    "legislative": {
+     "name": "2026 New Zealand general election",
+     "date": "2026-11-07"
+    },
+    "referendum": {
+     "name": "2020 New Zealand cannabis referendum",
+     "date": "2020-10-17"
+    }
+   },
+   "politics": {
+    "system": "Independent unitary parliamentary democracy under a constitutional monarchy",
+    "chambers": [
+     [
+      "New Zealand Parliament",
+      "unicameral",
+      130
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-11-07",
+      "what": "General election"
+     },
+     "next": {
+      "date": "2030-01-19",
+      "what": "General election, legal deadline (no date set; Parliament must sit no later than this date; an earlier snap election is possible)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "House of Representatives",
+     "direct": true,
+     "term_years": 3,
+     "last": {
+      "date": "2026-11-07",
+      "name": "2026 New Zealand general election",
+      "certified": "2026-11-27",
+      "certified_by": "Electoral Commission (Gazette notice; judicial recounts possible)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "due by",
+      "name": "General election (due by late 2029, per ATLAS). Wikipedia list shows 19 Jan 2030, which is not consistent with a three-year term."
+     },
+     "system_note": "Mixed-member proportional; the Prime Minister can set the date within the three-year term"
+    }
+   ],
+   "old_notes": "Official results were declared by Gazette Notice on 27 Nov 2026. Final results left no bloc with a majority, with special votes changing the count, and remain open to judicial recounts. The next-election date is unresolved, so latest is left null. cert_lag_days is 20 days, measured from election day to the gazetted results."
+  },
+  {
+   "country": "Senegal",
+   "iso3": "SEN",
+   "held": {
+    "legislative": {
+     "name": "2024 Senegalese parliamentary election",
+     "date": "2024-11-17"
+    },
+    "presidential": {
+     "name": "2024 Senegalese presidential election",
+     "date": "2024-03-24"
+    },
+    "referendum": {
+     "name": "2016 Senegalese constitutional referendum",
+     "date": "2016-03-20"
+    }
+   },
+   "politics": {
+    "system": "Presidential republic (Prime Minister appointed by the president)",
+    "chambers": [
+     [
+      "National Assembly",
+      "unicameral",
+      165
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2024-11-17",
+      "what": "Legislative election"
+     },
+     "next": {
+      "date": "2029",
+      "what": "Legislative election (five-year term; no date set)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "National Assembly",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2024-11-17",
+      "name": "2024 Senegalese parliamentary election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Legislative election (about November 2029, per ATLAS)"
+     },
+     "system_note": "Mixed system: national list PR and departmental constituencies; the President can dissolve the Assembly"
+    },
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2024-03-24",
+      "name": "2024 Senegalese presidential election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Presidential election (March 2029, per ATLAS)"
+     },
+     "system_note": "Two-round system; runoff if no majority in first round"
+    }
+   ],
+   "old_notes": "ATLAS lists presidential due 2029-03; the Wikipedia list shows the legislative date and presidential year without a day. cert_lag_days values are estimates."
+  },
+  {
+   "country": "Togo",
+   "iso3": "TGO",
+   "held": {
+    "presidential": {
+     "name": "2020 Togolese presidential election",
+     "date": "2020-02-22"
+    }
+   },
+   "politics": {
+    "system": "Unitary parliamentary republic under an authoritarian dictatorship",
+    "chambers": [
+     [
+      "Senate of Togo",
+      "upper",
+      61
+     ],
+     [
+      "National Assembly",
+      "lower",
+      113
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-05-03",
+      "what": "Presidential election (President of the Republic elected by Parliament)"
+     },
+     "next": {
+      "date": "2030",
+      "what": "Legislative election (6-year term from 29 April 2024; year only, no date set)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "National Assembly",
+     "direct": true,
+     "term_years": 6,
+     "last": {
+      "date": "2024-04-29",
+      "name": "2024 Togolese legislative and regional elections",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Next Togolese legislative election (Apr 2030, inferred per ATLAS input)"
+     },
+     "system_note": "Legislative elections under the 2024 constitution; early dissolution possible (not verified)."
+    }
+   ],
+   "old_notes": "Six-year term and Apr 2030 date are inferred in the ATLAS input, not stated in sources. The Senate and the presidency are chosen indirectly, so not listed. Wikipedia lists a 2025 presidential election (3 May 2025); its mechanism was not verified. Certification not verified; cert_lag_days is an estimate."
+  }
+ ]
+}

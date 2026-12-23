@@ -1,0 +1,488 @@
+{
+ "today": "2026-12-22",
+ "countries": [
+  {
+   "country": "Albania",
+   "iso3": "ALB",
+   "held": {
+    "legislative": {
+     "name": "2025 Albanian parliamentary election",
+     "date": "2025-05-11"
+    }
+   },
+   "politics": {
+    "system": "Unitary parliamentary constitutional republic",
+    "chambers": [
+     [
+      "Parliament of Albania",
+      "unicameral",
+      140
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-05-11",
+      "what": "Parliamentary election"
+     },
+     "next": {
+      "date": "2029-05-13",
+      "what": "Parliamentary election (legal deadline: on or before 13 May 2029; no date set)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Parliament (Kuvendi)",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2025-05-11",
+      "name": "2025 Albanian parliamentary election",
+      "certified": null,
+      "certified_by": "Central Election Commission (CEC)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": "2029-06-25",
+      "status": "due by",
+      "name": "2029 Albanian parliamentary election"
+     },
+     "system_note": "proportional representation in multi-member constituencies"
+    },
+    {
+     "type": "presidential",
+     "body": "President (elected by Parliament)",
+     "direct": false,
+     "term_years": 5,
+     "last": {
+      "date": "2022-05-16",
+      "name": "2022 Albanian presidential election",
+      "certified": null,
+      "certified_by": "Parliament of Albania"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "unscheduled",
+      "name": "next presidential election by Parliament (5-year term from 2022; date not verified)"
+     },
+     "system_note": "indirect: elected by Parliament, not by voters"
+    }
+   ],
+   "old_notes": "Parliamentary elections due by June 2029. The 2025 vote was followed by fraud allegations and protests per Wikipedia; certification date not verified in this run. Presidential entry is indirect and included for completeness."
+  },
+  {
+   "country": "Congo",
+   "iso3": "COG",
+   "held": {
+    "presidential": {
+     "name": "2026 Republic of the Congo presidential election",
+     "date": "2026-03-15"
+    }
+   },
+   "politics": {
+    "system": "Unitary semi-presidential republic",
+    "chambers": [
+     [
+      "Senate",
+      "upper",
+      72
+     ],
+     [
+      "National Assembly",
+      "lower",
+      151
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-03-15",
+      "what": "Presidential election"
+     },
+     "next": {
+      "date": "2027",
+      "what": "Legislative election (National Assembly, 5-year term from July 2022; no date set)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2026-03-15",
+      "name": "2026 Republic of the Congo presidential election",
+      "certified": null,
+      "certified_by": "Constitutional Court"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "unscheduled",
+      "name": "next Republic of the Congo presidential election"
+     },
+     "system_note": "two-round; runoff if no candidate exceeds 50% in first round"
+    },
+    {
+     "type": "legislative",
+     "body": "National Assembly",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2022-07-10",
+      "name": "2022 Republic of the Congo parliamentary election",
+      "certified": null,
+      "certified_by": "Constitutional Court"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2027 Republic of the Congo parliamentary election"
+     },
+     "system_note": "two-round majoritarian system (single-member constituencies)"
+    }
+   ],
+   "old_notes": "Presidential 2026 date (15 Mar) from Wikipedia's 2026 calendar; ATLAS input says rounds 12 and 15 March, not rechecked. Wikipedia's 2027 calendar lists the legislative election for July 2027 (month only). Senate is indirectly elected, so excluded. Presidential next date not verified (5-year term implies about 2031). Certification not checked."
+  },
+  {
+   "country": "Georgia",
+   "iso3": "GEO",
+   "held": {
+    "legislative": {
+     "name": "2024 Georgian parliamentary election",
+     "date": "2024-10-26"
+    },
+    "presidential": {
+     "name": "2018 Georgian presidential election",
+     "date": "2018-11-28"
+    }
+   },
+   "politics": {
+    "system": "Unitary parliamentary republic",
+    "chambers": [
+     [
+      "Parliament of Georgia",
+      "unicameral",
+      150
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2024-12-14",
+      "what": "Presidential election (indirect, by Electoral College); parliamentary election 26 Oct 2024"
+     },
+     "next": {
+      "date": "2028",
+      "what": "Parliamentary election (due by 2028; no date set)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Parliament of Georgia",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2024-10-26",
+      "name": "2024 Georgian parliamentary election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Parliamentary election (Wikipedia: Oct 2028, not scheduled)"
+     },
+     "system_note": "Mixed-member proportional representation (half proportional, half single-member constituencies)"
+    },
+    {
+     "type": "presidential",
+     "body": "President (electoral college)",
+     "direct": false,
+     "term_years": 5,
+     "last": {
+      "date": "2024-12-14",
+      "name": "2024 Georgian presidential election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Presidential election (Wikipedia: Dec 2029)"
+     },
+     "system_note": "Indirect: chosen by an electoral college since the 2024 constitutional change"
+    }
+   ],
+   "old_notes": "Wikipedia lists the next parliamentary election as TBD for Oct 2028. The presidency is indirectly elected and is included with direct false. Certification not verified."
+  },
+  {
+   "country": "Kuwait",
+   "iso3": "KWT",
+   "held": {},
+   "politics": {
+    "system": "Unitary semi-constitutional monarchy",
+    "chambers": [],
+    "elections": {
+     "last": {
+      "date": "2024-04-04",
+      "what": "Legislative election (National Assembly)"
+     },
+     "next": {
+      "date": "2028-05",
+      "what": "Legislative election, due after the four-year suspension of the National Assembly (suspended 10 May 2024); no date set"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "National Assembly",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2024-04-04",
+      "name": "2024 Kuwaiti National Assembly election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "unscheduled",
+      "name": "None scheduled; National Assembly suspended"
+     },
+     "system_note": "Assembly dissolved 10 May 2024 and suspended for up to four years per ATLAS record. No election currently scheduled."
+    }
+   ],
+   "old_notes": "Parliament suspended since May 2024 per ATLAS record; no date for resumption or a new election. Check for any emiri decree that ends the suspension."
+  },
+  {
+   "country": "Morocco",
+   "iso3": "MAR",
+   "held": {
+    "legislative": {
+     "name": "2021 Moroccan general election",
+     "date": "2021-09-08"
+    }
+   },
+   "politics": {
+    "system": "Unitary parliamentary constitutional monarchy (bicameral Parliament)",
+    "chambers": [
+     [
+      "House of Representatives",
+      "lower",
+      395
+     ],
+     [
+      "House of Councillors",
+      "upper",
+      120
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-09-23",
+      "what": "Legislative election"
+     },
+     "next": {
+      "date": "2031",
+      "what": "Legislative election (5-year term; no date set)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "House of Representatives",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2026-09-23",
+      "name": "2026 Moroccan general election (House of Representatives)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Next House of Representatives election (ATLAS: September 2031; not verified)"
+     },
+     "system_note": "Mixed system: list PR and constituency seats"
+    },
+    {
+     "type": "upper house",
+     "body": "House of Councillors",
+     "direct": false,
+     "term_years": 6,
+     "last": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "unscheduled",
+      "name": "Last House of Councillors election (not verified this run)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "House of Councillors election (ATLAS: about October 2027; not verified)"
+     },
+     "system_note": "Indirect: chosen by regional, prefectoral and professional electoral colleges"
+    }
+   ],
+   "old_notes": "The 23 Sep 2026 date is from the Wikipedia 2026 calendar. The 2026 result is not yet certified in any source checked, so certified is null. The 2027 date is approximate. cert_lag_days values are estimates."
+  },
+  {
+   "country": "Qatar",
+   "iso3": "QAT",
+   "held": {
+    "referendum": {
+     "name": "2024 Qatari constitutional referendum",
+     "date": "2024-11-05"
+    }
+   },
+   "politics": {
+    "system": "Absolute monarchy (unitary, Emir and appointed Council of Ministers)",
+    "chambers": [
+     [
+      "Shura Council of Qatar",
+      "unicameral",
+      45
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2021-10-02",
+      "what": "Shura Council election (30 of 45 seats; the last elections, all seats appointed since Nov 2024)"
+     },
+     "next": {
+      "date": null,
+      "what": "None scheduled: all 45 Shura seats appointed by the Emir since November 2024"
+     }
+    }
+   },
+   "old": [],
+   "old_notes": "Per ATLAS input, the 2021 Shura Council election was the only one held, and after the 2024 constitutional amendment all 45 members are appointed. No election scheduled. No announced transition date."
+  },
+  {
+   "country": "Tajikistan",
+   "iso3": "TJK",
+   "held": {
+    "presidential": {
+     "name": "2020 Tajikistani presidential election",
+     "date": "2020-10-11"
+    },
+    "referendum": {
+     "name": "2016 Tajik constitutional referendum",
+     "date": "2016-05-22"
+    }
+   },
+   "politics": {
+    "system": "Unitary presidential republic",
+    "chambers": [
+     [
+      "National Assembly of Tajikistan",
+      "upper",
+      33
+     ],
+     [
+      "Assembly of Representatives",
+      "lower",
+      63
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-03-02",
+      "what": "Legislative election (Assembly of Representatives)"
+     },
+     "next": {
+      "date": "2030",
+      "what": "Legislative election (Assembly of Representatives), scheduled per Wikipedia (five-year term)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Assembly of Representatives (Majlisi Namoyandagon)",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2025-03-02",
+      "name": "2025 Tajik parliamentary election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Assembly of Representatives election (Wikipedia: Mar 2030)"
+     },
+     "system_note": "Mixed: majoritarian constituencies plus party-list seats; dominant-party system"
+    },
+    {
+     "type": "upper house",
+     "body": "National Assembly (Majlisi Milli)",
+     "direct": false,
+     "term_years": 5,
+     "last": {
+      "date": null,
+      "name": "National Assembly indirect selection (not verified)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "National Assembly selection (not verified)"
+     },
+     "system_note": "Indirect: chosen by local deputies and presidential appointees (not verified)"
+    },
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 7,
+     "last": {
+      "date": "2020-10-11",
+      "name": "2020 Tajik presidential election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2027 Tajik presidential election (Wikipedia: Oct 2027)"
+     },
+     "system_note": "Not verified in sources read; elections are not competitive"
+    }
+   ],
+   "old_notes": "Wikipedia gives Oct 2027 for the presidential election, against an ATLAS hint of Nov 2027. Upper-house selection details were not verified; results_url not checked for this country."
+  }
+ ]
+}

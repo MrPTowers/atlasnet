@@ -1,0 +1,465 @@
+{
+ "today": "2026-12-22",
+ "countries": [
+  {
+   "country": "Burkina Faso",
+   "iso3": "BFA",
+   "held": {},
+   "politics": {
+    "system": "Unitary semi-presidential republic under a military junta",
+    "chambers": [
+     [
+      "Transitional Legislative Assembly",
+      "unicameral",
+      71
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2020-11-22",
+      "what": "Presidential and legislative elections"
+     },
+     "next": {
+      "date": "2029-07-02",
+      "what": "End of transition elections (legal deadline: transition of 60 months from 2 July 2024; may be earlier if security allows)"
+     }
+    }
+   },
+   "old": [],
+   "old_notes": "No national elections are currently held. The military junta took power in the September 2022 coup; the last general election was 22 Nov 2020 (pre-coup), per Wikipedia. The legislature is a transitional assembly. ATLAS data gives an end-of-transition target of July 2029 that was not confirmed in this run, so no date is set. Check after any junta announcement."
+  },
+  {
+   "country": "Eswatini",
+   "iso3": "SWZ",
+   "held": {},
+   "politics": {
+    "system": "Unitary absolute monarchy (elective), no political parties",
+    "chambers": [
+     [
+      "Senate of Eswatini",
+      "upper",
+      31
+     ],
+     [
+      "House of Assembly of Eswatini",
+      "lower",
+      76
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2023-09-29",
+      "what": "House of Assembly (general) election"
+     },
+     "next": {
+      "date": "2028",
+      "what": "House of Assembly (general) election, five-year term; no date set"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "House of Assembly",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2023-09-29",
+      "name": "2023 Swazi general election (House of Assembly)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2028 Swazi House of Assembly election (Wikipedia list: Oct 2028; ATLAS input inferred Sep 2028)"
+     },
+     "system_note": "Non-party: constituency (tinkhundla) vote, with a further group of MPs appointed by the King. Powers limited; the King holds executive authority."
+    }
+   ],
+   "old_notes": "Absolute monarchy with a non-party parliament, so the vote is not a competitive contest for power. The Senate is largely appointed and/or indirectly chosen and is not included. The next-election date is inferred from the five-year term; Wikipedia lists Oct 2028 and ATLAS says Sep 2028, so the date is null. cert_lag_days (5) is an estimate."
+  },
+  {
+   "country": "Japan",
+   "iso3": "JPN",
+   "held": {
+    "legislative": {
+     "name": "2026 Japanese general election",
+     "date": "2026-02-08"
+    },
+    "senate": {
+     "name": "2025 Japanese House of Councillors election",
+     "date": "2025-07-20"
+    }
+   },
+   "politics": {
+    "system": "Unitary parliamentary constitutional monarchy",
+    "chambers": [
+     [
+      "Senate",
+      "upper",
+      248
+     ],
+     [
+      "House of Representatives",
+      "lower",
+      465
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-02-08",
+      "what": "House of Representatives general election"
+     },
+     "next": {
+      "date": "2030-02-08",
+      "what": "House of Representatives general election (legal deadline, no date set)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "House of Representatives",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2026-02-08",
+      "name": "2026 Japanese general election (House of Representatives)",
+      "certified": null,
+      "certified_by": "Ministry of Internal Affairs and Communications"
+     },
+     "next": {
+      "date": "2030-02-08",
+      "earliest": null,
+      "latest": "2030-02-08",
+      "status": "due by",
+      "name": "next Japanese House of Representatives election"
+     },
+     "system_note": "mixed-member system: single-member districts plus proportional blocs; dissolution possible at any time"
+    },
+    {
+     "type": "upper house",
+     "body": "House of Councillors",
+     "direct": true,
+     "term_years": 6,
+     "last": {
+      "date": null,
+      "name": "2025 House of Councillors election (exact date not checked)",
+      "certified": null,
+      "certified_by": "Ministry of Internal Affairs and Communications"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2028 House of Councillors election"
+     },
+     "system_note": "half of seats up every three years; mix of prefectural constituencies and national proportional list"
+    }
+   ],
+   "old_notes": "House of Representatives 2026 date and next due date (8 Feb 2030) confirmed by Wikipedia. The House of Councillors last-held date was not verified in this run and is left null. The next date is only an expected 2028 summer election (ATLAS input says July 2028, not confirmed). Certification not checked."
+  },
+  {
+   "country": "Mexico",
+   "iso3": "MEX",
+   "held": {
+    "legislative": {
+     "name": "2024 Mexican Chamber of Deputies election",
+     "date": "2024-06-02"
+    },
+    "presidential": {
+     "name": "2024 Mexican presidential election",
+     "date": "2024-06-02"
+    },
+    "senate": {
+     "name": "2024 Mexican Senate election",
+     "date": "2024-06-02"
+    },
+    "referendum": {
+     "name": "2022 presidential recall referendum",
+     "date": "2022-04-10"
+    }
+   },
+   "politics": {
+    "system": "Federal presidential republic",
+    "chambers": [
+     [
+      "Senate of the Republic",
+      "upper",
+      128
+     ],
+     [
+      "Chamber of Deputies",
+      "lower",
+      500
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2024-06-02",
+      "what": "General election (president, Senate, Chamber of Deputies)"
+     },
+     "next": {
+      "date": "2027-06-06",
+      "what": "Chamber of Deputies (midterm) election"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 6,
+     "last": {
+      "date": "2024-06-02",
+      "name": "2024 Mexican general election (presidential)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2030 Mexican general election (president and Senate; Wikipedia list: Jun 2030)"
+     },
+     "system_note": "Single round, plurality. Non-consecutive re-election is barred."
+    },
+    {
+     "type": "legislative",
+     "body": "Chamber of Deputies",
+     "direct": true,
+     "term_years": 3,
+     "last": {
+      "date": "2024-06-02",
+      "name": "2024 Mexican general election (Chamber of Deputies)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": "2027-06-06",
+      "earliest": null,
+      "latest": null,
+      "status": "scheduled",
+      "name": "2027 Mexican legislative election (federal midterm)"
+     },
+     "system_note": "Mixed-member: 300 single-member districts plus 200 proportional seats. Midterm in 2027."
+    },
+    {
+     "type": "upper house",
+     "body": "Senate of the Republic",
+     "direct": true,
+     "term_years": 6,
+     "last": {
+      "date": "2024-06-02",
+      "name": "2024 Mexican general election (Senate)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2030 Mexican general election (president and Senate; Wikipedia list: Jun 2030)"
+     },
+     "system_note": "Mixed: 96 seats by state (majority and first-minority seats, three per state), plus 32 proportional seats."
+    }
+   ],
+   "old_notes": "The 2027 federal midterm for the Chamber of Deputies is listed for 6 June 2027. The Senate and presidency are next due in June 2030. Certification dates not checked."
+  },
+  {
+   "country": "Papua New Guinea",
+   "iso3": "PNG",
+   "held": {
+    "legislative": {
+     "name": "2022 Papua New Guinean general election",
+     "date": "2022-07-04"
+    }
+   },
+   "politics": {
+    "system": "Parliamentary constitutional monarchy (Commonwealth realm)",
+    "chambers": [
+     [
+      "National Parliament of Papua New Guinea",
+      "unicameral",
+      118
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2022-07",
+      "what": "General election (polling 4 to 22 July 2022 per the election article; infobox says 9 to 22 July)"
+     },
+     "next": {
+      "date": "2027",
+      "what": "General election (five-year term from 2022; no date set)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "National Parliament",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2022-07-22",
+      "name": "2022 Papua New Guinean general election (polling 9-22 July 2022)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Next Papua New Guinean general election (Jul 2027, per Wikipedia)"
+     },
+     "system_note": "Limited preferential voting in single-member electorates; the Parliament can be dissolved early."
+    }
+   ],
+   "old_notes": "Wikipedia lists the next election as July 2027; ATLAS input says Jun 2027. No exact date confirmed. Certification not verified; cert_lag_days is an estimate."
+  },
+  {
+   "country": "St. Kitts and Nevis",
+   "iso3": "KNA",
+   "held": {
+    "legislative": {
+     "name": "2022 Saint Kitts and Nevis general election",
+     "date": "2022-08-05"
+    }
+   },
+   "politics": {
+    "system": "Federal parliamentary constitutional monarchy",
+    "chambers": [
+     [
+      "National Assembly",
+      "unicameral",
+      15
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2022-08-05",
+      "what": "Legislative election"
+     },
+     "next": {
+      "date": "2027",
+      "what": "Legislative election (due by 2027; five-year term from the first sitting, 6 Aug 2022; no date set)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "National Assembly",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2022-08-05",
+      "name": "2022 Saint Kitts and Nevis general election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "due by",
+      "name": "2027 Saint Kitts and Nevis general election (due within 5 years of 2022; Wikipedia list: Aug 2027)"
+     },
+     "system_note": "Constituency (first past the post) seats on St Kitts and Nevis; Senators are appointed and are not included. Parliament's life is up to 5 years from its first sitting; the PM may call an early vote."
+    }
+   ],
+   "old_notes": "Due by about Aug 2027 (five years after the 2022 poll, per Wikipedia), so no exact date is given. Results URL not checked. cert_lag_days (3) is an estimate."
+  },
+  {
+   "country": "Yemen",
+   "iso3": "YEM",
+   "held": {
+    "legislative": {
+     "name": "2003 Yemeni parliamentary election",
+     "date": "2003-04-27"
+    },
+    "presidential": {
+     "name": "2012 Yemeni presidential election",
+     "date": "2012-02-21"
+    }
+   },
+   "politics": {
+    "system": "representative democracy and republic with a semi-presidential system",
+    "chambers": [
+     [
+      "Shura Council",
+      "upper",
+      111
+     ],
+     [
+      "House of Representatives",
+      "lower",
+      301
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2012",
+      "what": "Presidential election (last national election; last parliamentary election was 2003)"
+     },
+     "next": {
+      "date": null,
+      "what": "No election date set"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "House of Representatives",
+     "direct": true,
+     "term_years": 6,
+     "last": {
+      "date": "2003-04-27",
+      "name": "2003 Yemeni parliamentary election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "unscheduled",
+      "name": "None scheduled; elections indefinitely postponed"
+     },
+     "system_note": "Elections indefinitely postponed amid civil war; term length from prior knowledge, not checked."
+    },
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 7,
+     "last": {
+      "date": "2012-02-21",
+      "name": "2012 Yemeni presidential election (single candidate)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "unscheduled",
+      "name": "None scheduled; elections indefinitely postponed"
+     },
+     "system_note": "Last election single-candidate; term length from prior knowledge, not checked."
+    }
+   ],
+   "old_notes": "No elections scheduled; civil war with a rival Houthi administration. Shura Council not covered (partly appointed). Certification not applicable."
+  }
+ ]
+}

@@ -1,0 +1,611 @@
+{
+ "today": "2026-12-22",
+ "countries": [
+  {
+   "country": "Azerbaijan",
+   "iso3": "AZE",
+   "held": {
+    "legislative": {
+     "name": "2024 Azerbaijani parliamentary election",
+     "date": "2024-09-01"
+    },
+    "presidential": {
+     "name": "2024 Azerbaijani presidential election",
+     "date": "2024-02-07"
+    },
+    "referendum": {
+     "name": "2016 Azerbaijani constitutional referendum",
+     "date": "2016-09-26"
+    }
+   },
+   "politics": {
+    "system": "Unitary semi-presidential republic",
+    "chambers": [
+     [
+      "National Assembly",
+      "unicameral",
+      125
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2024-09-01",
+      "what": "Parliamentary election"
+     },
+     "next": {
+      "date": "2029",
+      "what": "Parliamentary election (legal deadline: five-year term from the 2024 election; no date set)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Milli Majlis (National Assembly)",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2024-09-01",
+      "name": "2024 Azerbaijani parliamentary election",
+      "certified": null,
+      "certified_by": "Central Election Commission"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Parliamentary election (2029)"
+     },
+     "system_note": "Majoritarian single-member constituencies. Snap elections are possible (the last one was a snap poll)."
+    },
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 7,
+     "last": {
+      "date": "2024-02-07",
+      "name": "2024 Azerbaijani presidential election",
+      "certified": null,
+      "certified_by": "Central Election Commission"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Presidential election (around 2031, computed from a 7-year term)"
+     },
+     "system_note": "Single round, simple plurality."
+    }
+   ],
+   "old_notes": "Dominant-party system. Next presidential date is computed from the 7-year term and not confirmed. cert_lag_days is an estimate. Certification dates not verified."
+  },
+  {
+   "country": "Cabo Verde",
+   "iso3": "CPV",
+   "held": {
+    "legislative": {
+     "name": "2026 Cape Verdean parliamentary election",
+     "date": "2026-05-17"
+    },
+    "presidential": {
+     "name": "2026 Cape Verdean presidential election",
+     "date": "2026-11-15"
+    }
+   },
+   "politics": {
+    "system": "Unitary semi-presidential republic",
+    "chambers": [
+     [
+      "National Assembly",
+      "unicameral",
+      72
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-11-15",
+      "what": "Presidential election"
+     },
+     "next": {
+      "date": "2031",
+      "what": "Legislative and presidential elections (no exact date set)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "National Assembly",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2026-05-17",
+      "name": "2026 Cape Verdean parliamentary election",
+      "certified": null,
+      "certified_by": "National Electoral Commission (CNE)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2031 Cape Verdean parliamentary election"
+     },
+     "system_note": "proportional representation with multi-member constituencies"
+    },
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2026-11-15",
+      "name": "2026 Cape Verdean presidential election",
+      "certified": "2026-11-21",
+      "certified_by": "National Electoral Commission (CNE)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2031 Cape Verdean presidential election"
+     },
+     "system_note": "majority required in first round; a second round is held if no candidate exceeds 50 percent"
+    }
+   ],
+   "old_notes": "José Maria Neves won re-election in the first round with about 64 percent. The CNE proclaimed the result on 21 November 2026 per APA reporting. The job listed the legislative election as next in 2031, but the 17 May 2026 legislative election is the most recent one, so this file records it as last. Results URL not verified."
+  },
+  {
+   "country": "Egypt",
+   "iso3": "EGY",
+   "held": {
+    "presidential": {
+     "name": "2023 Egyptian presidential election",
+     "date": "2023-12-10"
+    },
+    "referendum": {
+     "name": "2019 Egyptian constitutional referendum",
+     "date": "2019-04-22"
+    }
+   },
+   "politics": {
+    "system": "Semi-presidential republic (bicameral legislature)",
+    "chambers": [
+     [
+      "Senate",
+      "upper",
+      300
+     ],
+     [
+      "House of Representatives",
+      "lower",
+      596
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-11-25",
+      "what": "Legislative election (House of Representatives, final round)"
+     },
+     "next": {
+      "date": "2030",
+      "what": "Presidential election (six-year term from 2024); legislative due 2030"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "House of Representatives",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2025-11-25",
+      "name": "2025 Egyptian House of Representatives election (final phase per ATLAS record)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2030 Egyptian parliamentary election"
+     },
+     "system_note": "Mixed individual and list system; 2025 vote was held in phases."
+    },
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 6,
+     "last": {
+      "date": "2023-12-10",
+      "name": "2023 Egyptian presidential election (prior knowledge; not verified)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2030 Egyptian presidential election (inferred)"
+     },
+     "system_note": "Two-round if no majority (not checked). Last presidential date from prior knowledge, not checked."
+    }
+   ],
+   "old_notes": "Shura Council (Senate) not covered: partly appointed, last date not checked. Certification not checked."
+  },
+  {
+   "country": "Iraq",
+   "iso3": "IRQ",
+   "held": {
+    "legislative": {
+     "name": "2025 Iraqi parliamentary election",
+     "date": "2025-11-11"
+    }
+   },
+   "politics": {
+    "system": "Federal parliamentary constitutional republic",
+    "chambers": [
+     [
+      "Council of Representatives",
+      "unicameral",
+      329
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-11-11",
+      "what": "Legislative election (certified by the Federal Supreme Court on 14 Dec 2025)"
+     },
+     "next": {
+      "date": "2029",
+      "what": "Legislative election (legal deadline: by 2029)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Council of Representatives",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2025-11-11",
+      "name": "2025 Iraqi parliamentary election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Next Iraqi parliamentary election (Nov 2029, per ATLAS input)"
+     },
+     "system_note": "Proportional representation with governorate-level constituencies; early dissolution possible."
+    }
+   ],
+   "old_notes": "The President is chosen by the Council of Representatives (indirect), so it is not listed. Certification not verified; cert_lag_days is an estimate."
+  },
+  {
+   "country": "Mauritius",
+   "iso3": "MUS",
+   "held": {
+    "legislative": {
+     "name": "2024 Mauritian general election",
+     "date": "2024-11-10"
+    }
+   },
+   "politics": {
+    "system": "Parliamentary republic (Westminster system)",
+    "chambers": [
+     [
+      "National Assembly",
+      "unicameral",
+      66
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2024-11-10",
+      "what": "National Assembly (general) election"
+     },
+     "next": {
+      "date": "2029",
+      "what": "National Assembly (general) election; no date set, five-year term from the first sitting on 29 Nov 2024 (legal deadline)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "National Assembly",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2024-11-10",
+      "name": "2024 Mauritian general election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "due by",
+      "name": "General election (due by November 2029, per ATLAS)"
+     },
+     "system_note": "Best-loser system and multi-member constituencies; early dissolution possible"
+    }
+   ],
+   "old_notes": "The President is chosen by the National Assembly and is not listed. Certification not found. cert_lag_days is an estimate."
+  },
+  {
+   "country": "Portugal",
+   "iso3": "PRT",
+   "held": {
+    "legislative": {
+     "name": "2025 Portuguese legislative election",
+     "date": "2025-05-18"
+    },
+    "presidential": {
+     "name": "2026 Portuguese presidential election",
+     "date": "2026-02-08"
+    }
+   },
+   "politics": {
+    "system": "Unitary semi-presidential republic",
+    "chambers": [
+     [
+      "Assembly of the Republic",
+      "unicameral",
+      230
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-02-08",
+      "what": "Presidential election (runoff; won by António José Seguro)"
+     },
+     "next": {
+      "date": "2029",
+      "what": "Legislative election (no date set; four-year term from the 18 May 2025 election, unless the President dissolves the Assembly early)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Assembly of the Republic",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2025-05-18",
+      "name": "2025 Portuguese legislative election",
+      "certified": null,
+      "certified_by": "Constitutional Court"
+     },
+     "next": {
+      "date": "2029-10-14",
+      "earliest": null,
+      "latest": "2029-10-14",
+      "status": "due by",
+      "name": "2029 Portuguese legislative election"
+     },
+     "system_note": "proportional representation in multi-member districts; early dissolution possible"
+    },
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2026-02-08",
+      "name": "2026 Portuguese presidential election (runoff; first round 18 Jan 2026)",
+      "certified": null,
+      "certified_by": "Constitutional Court"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2031 Portuguese presidential election"
+     },
+     "system_note": "two-round; runoff if no candidate exceeds 50% in first round"
+    }
+   ],
+   "old_notes": "Presidential last date is the runoff (8 Feb 2026), shown in Wikipedia's 2026 calendar; Wikipedia's next-elections list gives Jan 2031 for the presidential (month only). Legislative next 14 Oct 2029 is the latest possible date. Certification not checked."
+  },
+  {
+   "country": "Sri Lanka",
+   "iso3": "LKA",
+   "held": {
+    "legislative": {
+     "name": "2024 Sri Lankan parliamentary election",
+     "date": "2024-11-14"
+    },
+    "presidential": {
+     "name": "2024 Sri Lankan presidential election",
+     "date": "2024-09-21"
+    }
+   },
+   "politics": {
+    "system": "Unitary semi-presidential republic",
+    "chambers": [
+     [
+      "Parliament of Sri Lanka",
+      "unicameral",
+      225
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2024-11-14",
+      "what": "Parliamentary election"
+     },
+     "next": {
+      "date": "2030-02-21",
+      "what": "Parliamentary election (legal deadline as given in the article; no date set)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Parliament of Sri Lanka",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2024-11-14",
+      "name": "2024 Sri Lankan parliamentary election",
+      "certified": null,
+      "certified_by": "Election Commission (not verified)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": "2030-02-21",
+      "status": "due by",
+      "name": "Next Sri Lankan parliamentary election (due by 21 February 2030)"
+     },
+     "system_note": "Mixed system: 196 district seats and 29 national-list seats, 225 in total. The president may dissolve early; automatic dissolution is five years after the first sitting (21 Nov 2024), so the latest date is 21 Feb 2030."
+    },
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2024-09-21",
+      "name": "2024 Sri Lankan presidential election",
+      "certified": null,
+      "certified_by": "Election Commission (not verified)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2029 presidential election (September 2029 per Wikipedia)"
+     },
+     "system_note": "Two-round system with preference votes (runoff if no candidate has a majority)."
+    }
+   ],
+   "old_notes": "ATLAS gives the parliamentary next date as 2029-11 (inferred). Wikipedia states the latest possible date is 21 Feb 2030 and that automatic dissolution falls on 21 Nov 2029; the latest date here follows Wikipedia. cert_lag_days is an estimate."
+  },
+  {
+   "country": "Uruguay",
+   "iso3": "URY",
+   "held": {
+    "legislative": {
+     "name": "2024 Uruguayan general election (Chamber of Representatives)",
+     "date": "2024-10-27"
+    },
+    "presidential": {
+     "name": "2024 Uruguayan presidential election",
+     "date": "2024-11-24"
+    },
+    "referendum": {
+     "name": "2024 constitutional plebiscite on night-time police raids",
+     "date": "2024-10-27"
+    }
+   },
+   "politics": {
+    "system": "Unitary presidential constitutional republic",
+    "chambers": [
+     [
+      "Senate of Uruguay",
+      "upper",
+      30
+     ],
+     [
+      "Chamber of Representatives of Uruguay",
+      "lower",
+      99
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2024-10-27",
+      "what": "General election (legislative and presidential first round; runoff 24 November 2024)"
+     },
+     "next": {
+      "date": "2029-10-27",
+      "what": "General election (legislative and presidential)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2024-11-24",
+      "name": "2024 Uruguayan presidential runoff (Yamandu Orsi)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2029 Uruguayan general election, expected October 2029 per ATLAS record"
+     },
+     "system_note": "Two-round: runoff if no candidate reaches the required threshold. Last runoff 2024-11-24."
+    },
+    {
+     "type": "legislative",
+     "body": "Chamber of Representatives",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2024-10-27",
+      "name": "2024 Uruguayan general election (first round)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2029 Uruguayan general election, expected October 2029 per ATLAS record"
+     },
+     "system_note": "Proportional representation."
+    },
+    {
+     "type": "upper house",
+     "body": "Senate",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2024-10-27",
+      "name": "2024 Uruguayan general election (Senate)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2029 Uruguayan general election (Senate), expected October 2029 per ATLAS record"
+     },
+     "system_note": "National list vote; electoral details not checked."
+    }
+   ],
+   "old_notes": "Certification not checked. Next date is an ATLAS estimate, not a scheduled date."
+  }
+ ]
+}

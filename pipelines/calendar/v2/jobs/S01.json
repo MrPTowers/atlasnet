@@ -1,0 +1,492 @@
+{
+ "today": "2026-12-22",
+ "countries": [
+  {
+   "country": "Afghanistan",
+   "iso3": "AFG",
+   "held": {},
+   "politics": {
+    "system": "Unitary theocratic emirate under the Taliban (Islamic Emirate); no elected legislature",
+    "chambers": [],
+    "elections": {
+     "last": {
+      "date": "2019-09-28",
+      "what": "Presidential election (last national election, under the former republic)"
+     },
+     "next": {
+      "date": null,
+      "what": "No national election scheduled under the Islamic Emirate"
+     }
+    }
+   },
+   "old": [],
+   "old_notes": "No national elections under the Taliban since August 2021, so elections is empty. Last national votes: 2018 parliamentary election (Wikipedia list: 20 Oct 2018) and 2019 presidential election (28 Sep 2019, from memory, not re-checked). No transition or election date found; this pass did not search Afghanistan news, so a recent announcement could be missed."
+  },
+  {
+   "country": "China",
+   "iso3": "CHN",
+   "held": {},
+   "politics": {
+    "system": "Unitary one-party socialist republic",
+    "chambers": [
+     [
+      "National People's Congress",
+      "unicameral",
+      2847
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2023-03-10",
+      "what": "National People's Congress election (14th NPC; deputies elected Dec 2022 to Jan 2023, first session 10 Mar 2023)"
+     },
+     "next": {
+      "date": "2028-03",
+      "what": "15th National People's Congress election (deputies late 2027 to early 2028; session March 2028)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "National People's Congress",
+     "direct": false,
+     "term_years": 5,
+     "last": {
+      "date": "2023-03-05",
+      "name": "14th National People's Congress (first session)",
+      "certified": null,
+      "certified_by": "National People's Congress"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "15th NPC indirect deputy elections (expected Dec 2027 to Feb 2028; NPC convenes March 2028)"
+     },
+     "system_note": "indirect, multi-tier: deputies are chosen by lower people's congresses; the Chinese Communist Party controls candidacy, so there is no competitive national contest"
+    }
+   ],
+   "old_notes": "One-party state with no competitive national vote. The Local people's congress elections that feed the NPC are not announced publicly with a national day, so the next date is only an estimate from the job. The last date is the NPC opening day, not the deputy-election day; that was not verified."
+  },
+  {
+   "country": "Gambia",
+   "iso3": "GMB",
+   "held": {
+    "legislative": {
+     "name": "2022 Gambian parliamentary election",
+     "date": "2022-04-09"
+    },
+    "presidential": {
+     "name": "2026 Gambian presidential election",
+     "date": "2026-12-05"
+    }
+   },
+   "politics": {
+    "system": "Unitary presidential republic",
+    "chambers": [
+     [
+      "National Assembly of the Gambia",
+      "unicameral",
+      58
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-12-05",
+      "what": "Presidential election (IEC declared Barrow the winner on 6 Dec 2026, per Wikipedia citing AP/Reuters; no separate IEC certificate found)"
+     },
+     "next": {
+      "date": "2027-04-10",
+      "what": "National Assembly election (IEC calendar 2026-2027)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2021-12-04",
+      "name": "2021 Gambian presidential election",
+      "certified": null,
+      "certified_by": "Independent Electoral Commission (IEC)"
+     },
+     "next": {
+      "date": "2026-12-05",
+      "earliest": null,
+      "latest": null,
+      "status": "scheduled",
+      "name": "2026 Gambian presidential election (Barrow seeking a third term)"
+     },
+     "system_note": "a second round is held if no candidate exceeds 50 percent (verify against the constitution)"
+    },
+    {
+     "type": "legislative",
+     "body": "National Assembly",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2022-04-09",
+      "name": "2022 Gambian parliamentary election",
+      "certified": null,
+      "certified_by": "Independent Electoral Commission (IEC)"
+     },
+     "next": {
+      "date": "2027-04-10",
+      "earliest": null,
+      "latest": null,
+      "status": "scheduled",
+      "name": "2027 Gambian parliamentary election"
+     },
+     "system_note": "constituency elections plus appointed members (verify)"
+    }
+   ],
+   "old_notes": "Presidential vote is on Saturday 5 December 2026, two days from the date of this run. IEC cleared eight candidates after one withdrew on 19 November, per beninwebtv reporting. Results should be checked after polls close; certified date not yet known. The parliamentary date of 10 April 2027 is from the IEC announcement."
+  },
+  {
+   "country": "Kosovo",
+   "iso3": "XKX",
+   "held": {
+    "legislative": {
+     "name": "2026 Kosovan parliamentary election",
+     "date": "2026-06-07"
+    }
+   },
+   "politics": {
+    "system": "Unitary parliamentary republic",
+    "chambers": [
+     [
+      "Assembly of Kosovo",
+      "unicameral",
+      120
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-06-07",
+      "what": "Legislative election"
+     },
+     "next": {
+      "date": "2030-07-07",
+      "what": "Legislative election (legal deadline: on or before 7 July 2030, per Assembly term; no date set)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Assembly of the Republic of Kosovo",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2026-06-07",
+      "name": "2026 Kosovan parliamentary election (snap)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": "2030-08-11",
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Regular parliamentary election (Wikipedia: 11 Aug 2030; ATLAS: due 2030)"
+     },
+     "system_note": "Proportional representation with a set number of seats reserved for minority communities; dissolution and snap polls possible"
+    },
+    {
+     "type": "presidential",
+     "body": "President (elected by Assembly)",
+     "direct": false,
+     "term_years": 5,
+     "last": {
+      "date": null,
+      "name": "Last presidential election by the Assembly (not verified)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": "2026-10-06",
+      "status": "due by",
+      "name": "2026 Kosovan presidential election (deadline 6 Oct 2026)"
+     },
+     "system_note": "Indirect: elected by the Assembly; a court order required the Assembly to elect a president by 6 Oct 2026"
+    }
+   ],
+   "old_notes": "The 6 Oct 2026 presidential deadline has passed as of 3 Dec 2026, and the outcome (vote held or not, or a new process) was not verified. Kosovo's status is disputed; this is listed under its own name. The snap election of 7 Jun 2026 is taken from Wikipedia and ATLAS."
+  },
+  {
+   "country": "Montenegro",
+   "iso3": "MNE",
+   "held": {
+    "legislative": {
+     "name": "2023 Montenegrin parliamentary election",
+     "date": "2023-06-11"
+    },
+    "presidential": {
+     "name": "2023 Montenegrin presidential election",
+     "date": "2023-04-02"
+    }
+   },
+   "politics": {
+    "system": "Unitary parliamentary republic",
+    "chambers": [
+     [
+      "Parliament of Montenegro",
+      "unicameral",
+      81
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2023-06-11",
+      "what": "Legislative election"
+     },
+     "next": {
+      "date": "2027-06-30",
+      "what": "Legislative election (legal deadline, no date set)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Parliament of Montenegro",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2023-06-11",
+      "name": "2023 Montenegrin parliamentary election",
+      "certified": null,
+      "certified_by": "State Election Commission (DIK, not verified)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": "2027-06-30",
+      "status": "due by",
+      "name": "2027 Montenegrin parliamentary election (due by 30 June 2027)"
+     },
+     "system_note": "Proportional representation with closed lists. Early elections are possible."
+    },
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2023-03-19",
+      "name": "2023 Montenegrin presidential election (first round per Wikipedia list; a runoff may have followed)",
+      "certified": null,
+      "certified_by": "State Election Commission (DIK, not verified)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2028 presidential election (April 2028 per Wikipedia)"
+     },
+     "system_note": "Two-round system (runoff if no candidate has a majority)."
+    }
+   ],
+   "old_notes": "The presidential last date is the first round from the Wikipedia list, and the runoff date was not checked. cert_lag_days is an estimate."
+  },
+  {
+   "country": "Puerto Rico",
+   "iso3": "PRI",
+   "held": {
+    "legislative": {
+     "name": "2024 Puerto Rico House of Representatives election",
+     "date": "2024-11-05"
+    },
+    "presidential": {
+     "name": "2024 Puerto Rico gubernatorial election",
+     "date": "2024-11-05"
+    },
+    "senate": {
+     "name": "2024 Puerto Rico Senate election",
+     "date": "2024-11-05"
+    },
+    "referendum": {
+     "name": "2024 Puerto Rican status plebiscite",
+     "date": "2024-11-05"
+    }
+   },
+   "politics": {
+    "system": "Unincorporated United States territory with a commonwealth government (elected governor, bicameral legislature)",
+    "chambers": [
+     [
+      "Senate of Puerto Rico",
+      "upper",
+      28
+     ],
+     [
+      "House of Representatives of Puerto Rico",
+      "lower",
+      53
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2024-11-05",
+      "what": "General election (governor, legislature, resident commissioner)"
+     },
+     "next": {
+      "date": "2028-11",
+      "what": "General election (governor and legislature; no date set, four-year term)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "governor",
+     "body": "Governor",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2024-11-05",
+      "name": "2024 Puerto Rican general election (Governor)",
+      "certified": null,
+      "certified_by": "State Elections Commission (CEE, not verified)"
+     },
+     "next": {
+      "date": "2028-11-07",
+      "earliest": null,
+      "latest": null,
+      "status": "scheduled",
+      "name": "2028 Puerto Rican general election"
+     },
+     "system_note": "Single round, plurality. Details not checked."
+    },
+    {
+     "type": "legislative",
+     "body": "Legislative Assembly (Senate and House of Representatives)",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2024-11-05",
+      "name": "2024 Puerto Rican general election (Legislative Assembly)",
+      "certified": null,
+      "certified_by": "State Elections Commission (CEE, not verified)"
+     },
+     "next": {
+      "date": "2028-11-07",
+      "earliest": null,
+      "latest": null,
+      "status": "scheduled",
+      "name": "2028 Puerto Rican general election"
+     },
+     "system_note": "Mixed at-large and district seats (details not checked)."
+    }
+   ],
+   "old_notes": "The Resident Commissioner in US Congress is a federal office and is not included. Certification dates not verified. cert_lag_days is an estimate."
+  },
+  {
+   "country": "Taiwan",
+   "iso3": "TWN",
+   "held": {
+    "legislative": {
+     "name": "2024 Taiwanese legislative election",
+     "date": "2024-01-13"
+    },
+    "presidential": {
+     "name": "2024 Taiwanese presidential election",
+     "date": "2024-01-13"
+    },
+    "referendum": {
+     "name": "2026 Taiwanese referendum (Proposal No. 22, nuclear power)",
+     "date": "2026-11-28"
+    }
+   },
+   "politics": {
+    "system": "Unitary semi-presidential republic",
+    "chambers": [
+     [
+      "Legislative Yuan",
+      "unicameral",
+      113
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2024-01-13",
+      "what": "Legislative election (with presidential election)"
+     },
+     "next": {
+      "date": "2028-01",
+      "what": "Legislative election (legal deadline: on or before January 2028)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Legislative Yuan",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2024-01-13",
+      "name": "2024 Taiwanese legislative election",
+      "certified": null,
+      "certified_by": "Central Election Commission (CEC)"
+     },
+     "next": {
+      "date": "2028-01-15",
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2028 Taiwanese legislative election (15 January 2028 per Wikipedia list)"
+     },
+     "system_note": "mixed-member: district seats plus party-list seats"
+    },
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2024-01-13",
+      "name": "2024 Taiwanese presidential election",
+      "certified": null,
+      "certified_by": "Central Election Commission (CEC)"
+     },
+     "next": {
+      "date": "2028-01-15",
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2028 Taiwanese presidential election (15 January 2028 per Wikipedia list)"
+     },
+     "system_note": "plurality; no runoff"
+    },
+    {
+     "type": "referendum-only",
+     "body": "National referendum on the nuclear-free energy policy (held with local elections)",
+     "direct": true,
+     "term_years": null,
+     "last": {
+      "date": "2026-11-28",
+      "name": "2026 Taiwanese nuclear-policy referendum",
+      "certified": null,
+      "certified_by": "Central Election Commission (CEC)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "unscheduled",
+      "name": "no further national referendum scheduled"
+     },
+     "system_note": "referendum approval thresholds set by the Referendum Act (not verified in this run)"
+    }
+   ],
+   "old_notes": "The 28 November 2026 nine-in-one local elections are excluded as sub-national. The referendum was held that day per Focus Taiwan reporting; results were not verified in this run, so the certified field is null. Voter eligibility for the referendum is above 20 million per the CEC."
+  }
+ ]
+}

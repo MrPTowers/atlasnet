@@ -1,0 +1,470 @@
+{
+ "today": "2026-12-22",
+ "countries": [
+  {
+   "country": "Cameroon",
+   "iso3": "CMR",
+   "held": {
+    "presidential": {
+     "name": "2025 Cameroonian presidential election",
+     "date": "2025-10-12"
+    }
+   },
+   "politics": {
+    "system": "Unitary presidential republic (dominant-party, authoritarian)",
+    "chambers": [
+     [
+      "Senate",
+      "upper",
+      100
+     ],
+     [
+      "National Assembly",
+      "lower",
+      180
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-10-12",
+      "what": "Presidential election"
+     },
+     "next": {
+      "date": "2027-02-07",
+      "what": "Legislative election (all 180 seats)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 7,
+     "last": {
+      "date": "2025-10-12",
+      "name": "2025 Cameroonian presidential election (disputed)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Next presidential election, expected about 2032 (inferred)"
+     },
+     "system_note": "Two-round majority system. Term length inferred (not checked)."
+    },
+    {
+     "type": "legislative",
+     "body": "National Assembly",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2020-02-09",
+      "name": "2020 Cameroonian parliamentary election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": "2027-02-07",
+      "earliest": null,
+      "latest": null,
+      "status": "scheduled",
+      "name": "2027 Cameroonian legislative election (and municipal)"
+     },
+     "system_note": "Mixed majoritarian and proportional system (not checked). Legislative election postponement talk exists."
+    }
+   ],
+   "old_notes": "Legislative election scheduled 7 Feb 2027 per the 2027 calendar. A July 2026 article reports that SDF rejects any delay, so a postponement has been discussed. Senate is indirectly elected and not covered. Certification not checked."
+  },
+  {
+   "country": "France",
+   "iso3": "FRA",
+   "held": {
+    "legislative": {
+     "name": "2024 French legislative election",
+     "date": "2024-06-30"
+    },
+    "presidential": {
+     "name": "2022 French presidential election",
+     "date": "2022-04-24"
+    }
+   },
+   "politics": {
+    "system": "Semi-presidential republic",
+    "chambers": [
+     [
+      "Senate",
+      "upper",
+      348
+     ],
+     [
+      "National Assembly",
+      "lower",
+      577
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2024-07-07",
+      "what": "Legislative election (second round)"
+     },
+     "next": {
+      "date": "2027-04-18",
+      "what": "Presidential election (first round, scheduled)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2022-04-24",
+      "name": "2022 French presidential election (runoff)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Next French presidential election (April 2027, per ATLAS input)"
+     },
+     "system_note": "Two-round: runoff two weeks after the first round if no majority."
+    },
+    {
+     "type": "legislative",
+     "body": "National Assembly",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2024-07-07",
+      "name": "2024 French legislative election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "unscheduled",
+      "name": "Next French National Assembly election (no date; dissolution possible)"
+     },
+     "system_note": "Two-round majoritarian voting in single-member constituencies; the President can dissolve the Assembly."
+    },
+    {
+     "type": "upper house",
+     "body": "Senate",
+     "direct": false,
+     "term_years": 6,
+     "last": {
+      "date": "2026-09-27",
+      "name": "2026 French Senate election (half renewal)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Next French Senate half renewal (about 2029; not verified)"
+     },
+     "system_note": "Indirect: chosen by an electoral college of local officials; half renewed every three years."
+    }
+   ],
+   "old_notes": "Last National Assembly election 7 Jul 2024; last presidential 2022. Senate result per ATLAS input (27 Sep 2026); next Senate renewal date not verified. Certification not verified; cert_lag_days is an estimate."
+  },
+  {
+   "country": "Kenya",
+   "iso3": "KEN",
+   "held": {
+    "presidential": {
+     "name": "2022 Kenyan presidential election",
+     "date": "2022-08-09"
+    }
+   },
+   "politics": {
+    "system": "Unitary presidential republic",
+    "chambers": [
+     [
+      "Senate of Kenya",
+      "upper",
+      67
+     ],
+     [
+      "National Assembly",
+      "lower",
+      349
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2022-08-09",
+      "what": "General election (presidential and legislative)"
+     },
+     "next": {
+      "date": "2027-08-10",
+      "what": "General election"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2022-08-09",
+      "name": "2022 Kenyan general election (presidential)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": "2027-08-10",
+      "earliest": null,
+      "latest": null,
+      "status": "scheduled",
+      "name": "2027 Kenyan general election"
+     },
+     "system_note": "Two-round system: runoff if no candidate gets 50%+1 of votes and 25% in at least 24 of 47 counties."
+    },
+    {
+     "type": "legislative",
+     "body": "National Assembly",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2022-08-09",
+      "name": "2022 Kenyan general election (National Assembly)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": "2027-08-10",
+      "earliest": null,
+      "latest": null,
+      "status": "scheduled",
+      "name": "2027 Kenyan general election"
+     },
+     "system_note": "Constituency (first past the post) plus party-list seats."
+    },
+    {
+     "type": "upper house",
+     "body": "Senate",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2022-08-09",
+      "name": "2022 Kenyan general election (Senate)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": "2027-08-10",
+      "earliest": null,
+      "latest": null,
+      "status": "scheduled",
+      "name": "2027 Kenyan general election"
+     },
+     "system_note": "County-based senators plus party-list seats; elected on the same day as the National Assembly."
+    }
+   ],
+   "old_notes": "IEBC timeline lists 10 Aug 2027 for the general election (per the Wikipedia 2027 calendar, which cites an IEBC release of 2026-06-24). Certification lag (7 days) is an estimate."
+  },
+  {
+   "country": "Monaco",
+   "iso3": "MCO",
+   "held": {
+    "legislative": {
+     "name": "2023 Monegasque general election",
+     "date": "2023-02-05"
+    }
+   },
+   "politics": {
+    "system": "Semi-constitutional monarchy",
+    "chambers": [
+     [
+      "National Council",
+      "unicameral",
+      24
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2023-02-05",
+      "what": "National Council election"
+     },
+     "next": {
+      "date": "2028",
+      "what": "National Council election, due 2028; no date set"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "National Council",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2023-02-05",
+      "name": "2023 Monegasque National Council election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2028 National Council election, expected February 2028 per ATLAS record"
+     },
+     "system_note": "Mixed majoritarian and proportional system (not checked)."
+    }
+   ],
+   "old_notes": "Certification and results URL not checked."
+  },
+  {
+   "country": "Pitcairn Is.",
+   "iso3": "PCN",
+   "held": {},
+   "politics": {
+    "system": "Dependent territory under a constitutional monarchy (British Overseas Territory)",
+    "chambers": [
+     [
+      "Island Council",
+      "unicameral",
+      7
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-11-05",
+      "what": "General election (Mayor and Island Council)"
+     },
+     "next": {
+      "date": "2028",
+      "what": "General election (3-year term; no date set)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Island Council",
+     "direct": true,
+     "term_years": 2,
+     "last": {
+      "date": "2025-11-05",
+      "name": "2025 Pitcairnese general election (mayor and Island Council)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Mayor and Island Council election (date not confirmed)"
+     },
+     "system_note": "Single transferable vote for councillors (per Wikipedia 2008 article); mayor and deputy mayor elected separately; non-party"
+    }
+   ],
+   "old_notes": "The mayor (3-year term per ATLAS) was elected in the same 5 Nov 2025 general election, with Shawn Christian elected mayor per Wikipedia; the mayoralty is not listed separately because the schema has no mayor type. The next date is unconfirmed. Certification not verified."
+  },
+  {
+   "country": "Switzerland",
+   "iso3": "CHE",
+   "held": {
+    "legislative": {
+     "name": "2023 Swiss federal election (National Council)",
+     "date": "2023-10-22"
+    },
+    "senate": {
+     "name": "2023 Swiss Council of States election",
+     "date": "2023-10-22"
+    },
+    "referendum": {
+     "name": "2026 Swiss neutrality initiative referendum",
+     "date": "2026-09-27"
+    }
+   },
+   "politics": {
+    "system": "Federal assembly-independent directorial republic",
+    "chambers": [
+     [
+      "Council of States",
+      "upper",
+      46
+     ],
+     [
+      "National Council",
+      "lower",
+      200
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2023-10-22",
+      "what": "Federal election (National Council and Council of States)"
+     },
+     "next": {
+      "date": "2027-10-24",
+      "what": "National Council election"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "National Council",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2023-10-22",
+      "name": "2023 Swiss federal election (National Council)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": "2027-10-24",
+      "earliest": null,
+      "latest": null,
+      "status": "scheduled",
+      "name": "2027 Swiss federal election (National Council)"
+     },
+     "system_note": "Proportional representation by canton; fixed four-year term."
+    },
+    {
+     "type": "upper house",
+     "body": "Council of States",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2023-10-22",
+      "name": "2023 Swiss federal election (Council of States)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": "2027-10-24",
+      "earliest": null,
+      "latest": null,
+      "status": "scheduled",
+      "name": "2027 Swiss federal election (Council of States)"
+     },
+     "system_note": "Cantonal elections (two seats per canton, most cantons by majority vote; timing varies by canton)."
+    }
+   ],
+   "old_notes": "Federal Council election (indirect, by the Federal Assembly) is set for 9 Dec 2026, per Wikipedia 2026 calendar, citing AFP reporting that President Guy Parmelin will step down at the end of 2026. It is not in elections because it is indirect; ATLAS should track it separately. Certification not verified; cert_lag_days is an estimate."
+  }
+ ]
+}

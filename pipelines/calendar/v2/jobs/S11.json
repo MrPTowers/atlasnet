@@ -1,0 +1,586 @@
+{
+ "today": "2026-12-22",
+ "countries": [
+  {
+   "country": "Bangladesh",
+   "iso3": "BGD",
+   "held": {
+    "legislative": {
+     "name": "2026 Bangladeshi general election",
+     "date": "2026-02-12"
+    },
+    "referendum": {
+     "name": "2026 July National Charter constitutional referendum",
+     "date": "2026-02-12"
+    }
+   },
+   "politics": {
+    "system": "Unitary parliamentary republic",
+    "chambers": [
+     [
+      "Jatiya Sangsad",
+      "unicameral",
+      350
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-08-20",
+      "what": "Presidential election (elected by parliament)"
+     },
+     "next": {
+      "date": "2031",
+      "what": "Legislative (Jatiya Sangsad) election, due by 2031; no date set"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Jatiya Sangsad (House of the Nation)",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2026-02-12",
+      "name": "2026 Bangladeshi general election (13th Jatiya Sangsad)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "due by",
+      "name": "14th Jatiya Sangsad general election"
+     },
+     "system_note": "Single-member constituencies (first past the post); 50 seats reserved for women elected by the house. The 13th parliament came from the 12 Feb 2026 election; one Chattogram-4 result was still pending a court order at the presidential vote."
+    },
+    {
+     "type": "referendum-only",
+     "body": "Constitutional referendum",
+     "direct": true,
+     "term_years": null,
+     "last": {
+      "date": "2026-02-12",
+      "name": "2026 Bangladeshi constitutional referendum",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "unscheduled",
+      "name": "No further referendum date known"
+     },
+     "system_note": "Held alongside the general election on the same day; no term."
+    },
+    {
+     "type": "presidential",
+     "body": "President (elected by Jatiya Sangsad)",
+     "direct": false,
+     "term_years": 5,
+     "last": {
+      "date": "2026-08-20",
+      "name": "2026 Bangladeshi presidential election (23rd president)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "unscheduled",
+      "name": "Next presidential election (5-year term from 2026; date not checked)"
+     },
+     "system_note": "Indirect: elected by members of parliament. The 2026 vote was the first contested presidential vote in 35 years after President Shahabuddin resigned on 24 July 2026."
+    }
+   ],
+   "old_notes": "Parliamentary term is 5 years from the first sitting, so the next general election is due by about Feb 2031 (ATLAS input says 2031-02; Wikipedia list says Mar 2031). The 2026 presidential result was gazetted the next day (cert_lag 1 is that gazette, not a final certification). The certified date for the general election is unchecked. cert_lag_days values are estimates unless noted."
+  },
+  {
+   "country": "Dominican Republic",
+   "iso3": "DOM",
+   "held": {
+    "legislative": {
+     "name": "2024 Dominican general election (Chamber of Deputies)",
+     "date": "2024-05-19"
+    },
+    "presidential": {
+     "name": "2024 Dominican presidential election",
+     "date": "2024-05-19"
+    },
+    "senate": {
+     "name": "2024 Dominican Republic Senate election",
+     "date": "2024-05-19"
+    }
+   },
+   "politics": {
+    "system": "Unitary presidential constitutional republic",
+    "chambers": [
+     [
+      "Senate of the Dominican Republic",
+      "upper",
+      32
+     ],
+     [
+      "Chamber of Deputies of the Dominican Republic",
+      "lower",
+      190
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2024-05-19",
+      "what": "General election (presidential and congressional)"
+     },
+     "next": {
+      "date": "2028-05-21",
+      "what": "General election (presidential, senatorial, deputies); first round, second round 25 June 2028 if needed"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2024-05-19",
+      "name": "2024 Dominican Republic general election",
+      "certified": null,
+      "certified_by": "Central Electoral Board (JCE)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2028 Dominican general election (expected May 2028)"
+     },
+     "system_note": "majority required; a second round is held if no candidate exceeds 50 percent"
+    },
+    {
+     "type": "legislative",
+     "body": "Chamber of Deputies",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2024-05-19",
+      "name": "2024 Dominican Republic general election",
+      "certified": null,
+      "certified_by": "Central Electoral Board (JCE)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2028 Dominican general election (expected May 2028)"
+     },
+     "system_note": "proportional representation by province"
+    },
+    {
+     "type": "upper house",
+     "body": "Senate",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2024-05-19",
+      "name": "2024 Dominican Republic general election",
+      "certified": null,
+      "certified_by": "Central Electoral Board (JCE)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2028 Dominican general election (expected May 2028)"
+     },
+     "system_note": "one senator per province, plurality"
+    }
+   ],
+   "old_notes": "The Wikipedia 2026 calendar lists a 16 December 2026 general election, but that entry is for Dominica (the Commonwealth of Dominica), not the Dominican Republic, so it is excluded here. Certification not verified."
+  },
+  {
+   "country": "Hong Kong",
+   "iso3": "HKG",
+   "held": {
+    "legislative": {
+     "name": "2025 Hong Kong legislative election",
+     "date": "2025-12-07"
+    }
+   },
+   "politics": {
+    "system": "Devolved executive-led government within a unitary state",
+    "chambers": [
+     [
+      "Legislative Council of Hong Kong",
+      "unicameral",
+      90
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-12-07",
+      "what": "Legislative Council general election"
+     },
+     "next": {
+      "date": "2029",
+      "what": "Legislative Council general election (4-year term; year from Wikipedia, no date set)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Legislative Council",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2025-12-07",
+      "name": "2025 Hong Kong Legislative Council election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Next Legislative Council election (Dec 2029 per ATLAS input)"
+     },
+     "system_note": "Mixed: geographical constituencies elected directly; functional constituencies and the Election Committee are not direct popular votes, so direct is true only for the geographical seats."
+    },
+    {
+     "type": "governor",
+     "body": "Chief Executive (elected by Election Committee)",
+     "direct": false,
+     "term_years": 5,
+     "last": {
+      "date": "2022-05-08",
+      "name": "2022 Hong Kong Chief Executive election (by Election Committee)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2027 Hong Kong Chief Executive election (ATLAS input: Mar 2027)"
+     },
+     "system_note": "Indirect: chosen by the 1,500-member Election Committee; candidates vetted under the national security framework."
+    }
+   ],
+   "old_notes": "Next Chief Executive election listed as Mar 2027 (ATLAS input, month only). The 2025 LegCo election date comes from the ATLAS input and was not checked against a second source. The 2022 CE result date is from memory. Certification not checked."
+  },
+  {
+   "country": "Malaysia",
+   "iso3": "MYS",
+   "held": {
+    "legislative": {
+     "name": "2022 Malaysian general election",
+     "date": "2022-11-19"
+    }
+   },
+   "politics": {
+    "system": "Federal parliamentary constitutional monarchy",
+    "chambers": [
+     [
+      "Dewan Negara",
+      "upper",
+      70
+     ],
+     [
+      "Dewan Rakyat",
+      "lower",
+      222
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2022-11-19",
+      "what": "General election (GE15, Dewan Rakyat)"
+     },
+     "next": {
+      "date": "2028",
+      "what": "General election (GE16); no date set; Dewan Rakyat term limited to five years"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Dewan Rakyat (House of Representatives)",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2022-11-19",
+      "name": "2022 Malaysian general election",
+      "certified": null,
+      "certified_by": "Election Commission of Malaysia (SPR)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": "2028-02-17",
+      "status": "due by",
+      "name": "next Malaysian general election (due by 17 February 2028)"
+     },
+     "system_note": "first-past-the-post in single-member constituencies; the prime minister may request early dissolution"
+    }
+   ],
+   "old_notes": "The Dewan Negara is indirectly elected and not listed. The Wikipedia list gives 17 February 2028 as the latest date. Certification not verified."
+  },
+  {
+   "country": "Northern Mariana Islands",
+   "iso3": "MNP",
+   "held": {
+    "legislative": {
+     "name": "2026 Northern Mariana Islands general election (House of Representatives)",
+     "date": "2026-11-03"
+    },
+    "presidential": {
+     "name": "2026 Northern Mariana Islands gubernatorial election",
+     "date": "2026-11-20"
+    },
+    "senate": {
+     "name": "2026 Northern Mariana Islands Senate election",
+     "date": "2026-11-03"
+    }
+   },
+   "politics": {
+    "system": "Unincorporated territory and commonwealth of the United States; governor-led executive with a bicameral legislature",
+    "chambers": [
+     [
+      "Northern Mariana Islands Senate",
+      "upper",
+      9
+     ],
+     [
+      "Northern Mariana Islands House of Representatives",
+      "lower",
+      20
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-11-03",
+      "what": "General election (Governor and Lieutenant Governor runoff, Delegate, 6 of 9 Senate seats, all 20 House seats); certified 6 November 2026 per the CEC"
+     },
+     "next": {
+      "date": "2028",
+      "what": "General election (biennial cycle; exact date not stated on the pages read)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "governor",
+     "body": "Governor of the Northern Mariana Islands",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2026-11-03",
+      "name": "2026 Northern Mariana Islands gubernatorial election (general)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": "2026-11-20",
+      "earliest": null,
+      "latest": null,
+      "status": "scheduled",
+      "name": "Gubernatorial runoff (Wikipedia: 20 Nov 2026; Green Papers says 17 Nov, presumably)"
+     },
+     "system_note": "Runoff between the top two if no candidate has a majority"
+    },
+    {
+     "type": "legislative",
+     "body": "House of Representatives",
+     "direct": true,
+     "term_years": 2,
+     "last": {
+      "date": "2026-11-03",
+      "name": "2026 Northern Mariana Islands general election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "House of Representatives election (November 2028 per ATLAS)"
+     },
+     "system_note": "Multi-member districts; all seats elected every two years"
+    },
+    {
+     "type": "upper house",
+     "body": "Senate",
+     "direct": true,
+     "term_years": 2,
+     "last": {
+      "date": "2026-11-03",
+      "name": "2026 Northern Mariana Islands general election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Senate election (November 2028, expected)"
+     },
+     "system_note": "Nine seats, multi-member districts; six seats up in 2026 per Wikipedia snippet"
+    }
+   ],
+   "old_notes": "Governor and attorney general runoffs were set after the 3 Nov 2026 vote, per the Wikipedia article. Results were not certified in any source checked, so certified is null. The non-voting U.S. House delegate seat is federal and was not included. The governor's runoff date conflicts between Wikipedia (20 Nov) and The Green Papers (17 Nov, presumably); verify before relying on it."
+  },
+  {
+   "country": "Somalia",
+   "iso3": "SOM",
+   "held": {},
+   "politics": {
+    "system": "Federal parliamentary republic",
+    "chambers": [
+     [
+      "Senate of Somalia",
+      "upper",
+      54
+     ],
+     [
+      "House of the People",
+      "lower",
+      275
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2022-05-15",
+      "what": "Presidential election (indirect, by the Federal Parliament); legislative election ended 31 March 2022"
+     },
+     "next": {
+      "date": "2027-04-15",
+      "what": "Parliamentary elections for both houses (INEBC plan); presidential vote planned 15 May 2027"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "House of the People",
+     "direct": false,
+     "term_years": 4,
+     "last": {
+      "date": "2021-07-29",
+      "name": "2021-2022 Somali parliamentary election (indirect)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "due by",
+      "name": "Next House of the People election (court-ordered; no date set)"
+     },
+     "system_note": "Indirect: chosen by clan-based electoral colleges under the 4.5 formula; the vote is disputed and one-person-one-vote was deferred."
+    },
+    {
+     "type": "upper house",
+     "body": "Upper House (Senate)",
+     "direct": false,
+     "term_years": 4,
+     "last": null,
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "due by",
+      "name": "Next Senate election (court-ordered; no date set)"
+     },
+     "system_note": "Indirect: members chosen by the federal member states; not chosen through direct vote."
+    },
+    {
+     "type": "presidential",
+     "body": "President (elected by parliament)",
+     "direct": false,
+     "term_years": 4,
+     "last": {
+      "date": "2022-05-15",
+      "name": "2022 Somali presidential election (by parliament)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "due by",
+      "name": "Next presidential election (court-ordered; no date set)"
+     },
+     "system_note": "Indirect: elected by the federal parliament. Term runs out per Supreme Court ruling of 5 Nov 2026 (term ended 15 May 2026)."
+    }
+   ],
+   "old_notes": "Constitutional crisis. Parliament's mandate expired 14 Apr 2026 and the president's on 15 May 2026, per the Supreme Court ruling of 5 Nov 2026 (reported by Rio Times and ConstitutionNet). The court ordered rival camps to agree on an election framework within 30 days and hold elections within 90 days; compliance not confirmed. Government-backed term extensions (to 2027) were ruled unconstitutional by the court; the opposition (Somali Future Council) also disputes the process and a new speaker's election in Aug 2026. The Upper House 2021-22 last-election date is not verified (null). Certification and cert_lag_days not applicable."
+  },
+  {
+   "country": "United Arab Emirates",
+   "iso3": "ARE",
+   "held": {},
+   "politics": {
+    "system": "Federal semi-presidential elective semi-constitutional monarchy",
+    "chambers": [
+     [
+      "Federal Supreme Council",
+      "unicameral",
+      7
+     ],
+     [
+      "Federal National Council",
+      "unicameral",
+      40
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2023-10-07",
+      "what": "Federal National Council election"
+     },
+     "next": {
+      "date": "2027-10-07",
+      "what": "Federal National Council election"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Federal National Council",
+     "direct": false,
+     "term_years": 4,
+     "last": {
+      "date": "2023-10-07",
+      "name": "2023 Emirati parliamentary election (Federal National Council)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2027 Emirati parliamentary election (Wikipedia list: Oct 2027)"
+     },
+     "system_note": "Half of members are indirectly elected by an electoral college; the other half are appointed. Advisory, not a legislature with power over the rulers."
+    }
+   ],
+   "old_notes": "No direct national election for the presidency; the President and Vice President are chosen by the rulers of the emirates and not by vote. Next FNC election listed for Oct 2027 (month only). cert_lag_days (14) is an estimate."
+  }
+ ]
+}

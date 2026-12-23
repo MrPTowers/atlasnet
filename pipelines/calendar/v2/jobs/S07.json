@@ -1,0 +1,455 @@
+{
+ "today": "2026-12-22",
+ "countries": [
+  {
+   "country": "Aruba",
+   "iso3": "ABW",
+   "held": {},
+   "politics": {
+    "system": "Parliamentary constitutional state, constituent country of the Kingdom of the Netherlands (Governor as King's representative)",
+    "chambers": [
+     [
+      "Parliament of Aruba",
+      "unicameral",
+      21
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2024-12-06",
+      "what": "General election (Parliament of Aruba)"
+     },
+     "next": {
+      "date": "2028-12",
+      "what": "General election: four-year term from 6 Dec 2024; no date set (month is an estimate of the legal deadline)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Parliament of Aruba (Staten)",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2024-12-06",
+      "name": "2024 Aruban general election (early)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Parliamentary election (4-year cycle, about Dec 2028; not scheduled)"
+     },
+     "system_note": "Open-list proportional representation (D'Hondt), 21 seats; early elections have occurred"
+    }
+   ],
+   "old_notes": "Aruba is a constituent country of the Kingdom of the Netherlands, not a sovereign state. The 6 Dec 2024 election was early; new government sworn in 28 Mar 2025 per Wikipedia. Certification not verified."
+  },
+  {
+   "country": "Côte d'Ivoire",
+   "iso3": "CIV",
+   "held": {
+    "legislative": {
+     "name": "2025 Ivorian parliamentary election",
+     "date": "2025-12-27"
+    },
+    "presidential": {
+     "name": "2025 Ivorian presidential election",
+     "date": "2025-10-25"
+    },
+    "referendum": {
+     "name": "2016 constitutional referendum",
+     "date": "2016-10-30"
+    }
+   },
+   "politics": {
+    "system": "Unitary presidential republic",
+    "chambers": [
+     [
+      "National Assembly",
+      "lower",
+      255
+     ],
+     [
+      "Senate",
+      "upper",
+      99
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-12-27",
+      "what": "Legislative election (National Assembly)"
+     },
+     "next": {
+      "date": "2030",
+      "what": "Presidential election (five-year term, no date set; legal deadline 2030)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": null,
+      "name": "2025 Ivorian presidential election (October 2025)",
+      "certified": null,
+      "certified_by": "Constitutional Council"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2030 Ivorian presidential election"
+     },
+     "system_note": "two-round; runoff if no candidate exceeds 50% in first round"
+    },
+    {
+     "type": "legislative",
+     "body": "National Assembly",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2025-12-27",
+      "name": "2025 Ivorian legislative election",
+      "certified": null,
+      "certified_by": "Constitutional Council"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2030 Ivorian legislative election"
+     },
+     "system_note": "majoritarian two-round constituencies"
+    }
+   ],
+   "old_notes": "Neither date was confirmed in the Wikipedia calendar pages consulted; the legislative date comes from the ATLAS input and the presidential last date was left null because only the month is known from input. Senate is partly indirect, so excluded. Certification not checked."
+  },
+  {
+   "country": "Guatemala",
+   "iso3": "GTM",
+   "held": {
+    "legislative": {
+     "name": "2023 Guatemalan legislative election",
+     "date": "2023-06-25"
+    },
+    "presidential": {
+     "name": "2023 Guatemalan presidential election",
+     "date": "2023-08-20"
+    },
+    "referendum": {
+     "name": "2018 Guatemalan consultation on the territorial dispute with Belize",
+     "date": "2018-04-15"
+    }
+   },
+   "politics": {
+    "system": "presidential representative democratic republic",
+    "chambers": [
+     [
+      "Congress of the Republic of Guatemala",
+      "unicameral",
+      160
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2023-08-20",
+      "what": "Presidential election (second round)"
+     },
+     "next": {
+      "date": "2027-06-27",
+      "what": "General election (first round; preliminary TSE calendar)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2023-08-20",
+      "name": "2023 Guatemalan presidential runoff",
+      "certified": null,
+      "certified_by": "Supreme Electoral Tribunal (TSE)"
+     },
+     "next": {
+      "date": "2027-06-27",
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2027 Guatemalan general election (presidential and congressional, 27 June 2027 per Wikipedia calendar)"
+     },
+     "system_note": "two-round: runoff held about two months after the first round if no candidate has a majority (2023: 25 June, then 20 August)"
+    },
+    {
+     "type": "legislative",
+     "body": "Congress of the Republic",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2023-06-25",
+      "name": "2023 Guatemalan general election (first round)",
+      "certified": null,
+      "certified_by": "Supreme Electoral Tribunal (TSE)"
+     },
+     "next": {
+      "date": "2027-06-27",
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2027 Guatemalan general election (27 June 2027 per Wikipedia calendar)"
+     },
+     "system_note": "proportional representation by department plus a national list"
+    }
+   ],
+   "old_notes": "Congressional and presidential elections were held together on 25 June 2023, with a presidential runoff on 20 August 2023. Certification dates not verified. The 2027 date is taken from the Wikipedia calendar, which cites a Guatemalan source."
+  },
+  {
+   "country": "Libya",
+   "iso3": "LBY",
+   "held": {},
+   "politics": {
+    "system": "Unitary republic under a provisional government (GNU)",
+    "chambers": [
+     [
+      "High Council of State",
+      "unicameral",
+      145
+     ],
+     [
+      "House of Representatives",
+      "unicameral",
+      200
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2014-06-25",
+      "what": "Legislative election (House of Representatives)"
+     },
+     "next": {
+      "date": "2027-02-17",
+      "what": "Legislative election (House of Representatives), legal deadline ('by 17 February 2027'), no date set"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "House of Representatives",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2014-06-25",
+      "name": "2014 Libyan parliamentary election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": "2027-02-17",
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "House of Representatives election (Wikipedia and 2027 calendar: 17 Feb 2027)"
+     },
+     "system_note": "Electoral law and constitutional basis contested; no current agreed framework was verified"
+    }
+   ],
+   "old_notes": "ATLAS says no national election scheduled. Wikipedia's 'next' list and 2027 calendar both give 17 Feb 2027 for parliament and a presidency. That date is not confirmed by any official source read, and Libya has no directly elected presidency under a settled constitution, so the presidential election is excluded. Treat the 2027 date as unconfirmed and check for postponement."
+  },
+  {
+   "country": "Nigeria",
+   "iso3": "NGA",
+   "held": {
+    "legislative": {
+     "name": "2023 Nigerian House of Representatives election",
+     "date": "2023-02-25"
+    },
+    "presidential": {
+     "name": "2023 Nigerian presidential election",
+     "date": "2023-02-25"
+    }
+   },
+   "politics": {
+    "system": "Federal presidential constitutional republic",
+    "chambers": [
+     [
+      "Senate of Nigeria",
+      "upper",
+      109
+     ],
+     [
+      "House of Representatives",
+      "lower",
+      360
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2023-02-25",
+      "what": "Presidential and National Assembly elections"
+     },
+     "next": {
+      "date": "2027-01-16",
+      "what": "Presidential and National Assembly elections (INEC date)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2023-02-25",
+      "name": "2023 Nigerian general election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": "2027-01-16",
+      "earliest": null,
+      "latest": null,
+      "status": "scheduled",
+      "name": "2027 Nigerian general election (presidential)"
+     },
+     "system_note": "Majority of votes plus at least 25 percent in two-thirds of the states; otherwise a runoff"
+    },
+    {
+     "type": "legislative",
+     "body": "House of Representatives",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2023-02-25",
+      "name": "2023 Nigerian general election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": "2027-01-16",
+      "earliest": null,
+      "latest": null,
+      "status": "scheduled",
+      "name": "2027 Nigerian general election (House of Representatives)"
+     },
+     "system_note": "First-past-the-post in single-member constituencies"
+    },
+    {
+     "type": "upper house",
+     "body": "Senate",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2023-02-25",
+      "name": "2023 Nigerian general election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": "2027-01-16",
+      "earliest": null,
+      "latest": null,
+      "status": "scheduled",
+      "name": "2027 Nigerian general election (Senate)"
+     },
+     "system_note": "First-past-the-post, three seats per state plus FCT"
+    }
+   ],
+   "old_notes": "INEC moved the 2027 date to 16 Jan 2027 per the ATLAS hint and Wikipedia; this is recorded as scheduled. State governor elections are not national and are excluded. Certification not verified."
+  },
+  {
+   "country": "Sint Maarten",
+   "iso3": "SXM",
+   "held": {
+    "legislative": {
+     "name": "August 2024 Sint Maarten general election",
+     "date": "2024-08-19"
+    }
+   },
+   "politics": {
+    "system": "Parliamentary constitutional monarchy, constituent country of the Kingdom of the Netherlands",
+    "chambers": [
+     [
+      "Parliament of Sint Maarten",
+      "unicameral",
+      15
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2024-08-19",
+      "what": "General election (parliament)"
+     },
+     "next": {
+      "date": "2028-08",
+      "what": "General election (parliament), legal deadline from the four-year term"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Parliament of Sint Maarten",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2024-08-19",
+      "name": "2024 Sint Maarten snap parliamentary election",
+      "certified": null,
+      "certified_by": "Electoral Council of Sint Maarten"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2028 Sint Maarten parliamentary election"
+     },
+     "system_note": "proportional representation, single national district; snap election held 19 Aug 2024"
+    }
+   ],
+   "old_notes": "Next date (Aug 2028) is inferred from a 4-year term, not from a published schedule; left null. Snap elections have occurred, so fixed_term is false. Not in Wikipedia's calendars consulted. Certification not checked."
+  },
+  {
+   "country": "Turkmenistan",
+   "iso3": "TKM",
+   "held": {},
+   "politics": {
+    "system": "presidential republic",
+    "chambers": [
+     [
+      "Assembly of Turkmenistan",
+      "unicameral",
+      125
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2023-03-26",
+      "what": "Legislative election (Mejlis)"
+     },
+     "next": {
+      "date": "2028",
+      "what": "Legislative election (Mejlis), next scheduled"
+     }
+    }
+   },
+   "old": [],
+   "old_notes": "Effectively one-party with no competitive national vote, so no entries under the rules. Last Mejlis (Assembly) election 2023-03-26 per ATLAS record; next Mejlis election expected 2028 (5-year term). Last presidential election 2022-03-12 per Wikipedia list; next presidential due 2029 per ATLAS record. Neither date is verified as scheduled."
+  }
+ ]
+}

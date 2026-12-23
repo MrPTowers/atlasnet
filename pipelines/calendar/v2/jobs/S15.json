@@ -1,0 +1,437 @@
+{
+ "today": "2026-12-22",
+ "countries": [
+  {
+   "country": "Brunei",
+   "iso3": "BRN",
+   "held": {},
+   "politics": {
+    "system": "Absolute monarchy (Sultanate); no elected legislature",
+    "chambers": [
+     [
+      "Legislative Council of Brunei",
+      "unicameral",
+      34
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "1965-03-20",
+      "what": "General (Legislative Council) election, the last national election"
+     },
+     "next": {
+      "date": null,
+      "what": "No election scheduled; Council members are appointed by the Sultan for five-year terms (no legal date set)"
+     }
+    }
+   },
+   "old": [],
+   "old_notes": "No national elections. The Legislative Council is appointed by the Sultan. ATLAS records the last legislative election as 1962; the Wikipedia list shows a 1965 entry, which was not verified. No election is scheduled and no transition date is known."
+  },
+  {
+   "country": "Estonia",
+   "iso3": "EST",
+   "held": {
+    "legislative": {
+     "name": "2023 Estonian parliamentary election",
+     "date": "2023-03-05"
+    }
+   },
+   "politics": {
+    "system": "Unitary parliamentary republic",
+    "chambers": [
+     [
+      "Riigikogu",
+      "unicameral",
+      101
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-09-02",
+      "what": "Presidential election (by the Riigikogu), first round; Ülle Madise elected"
+     },
+     "next": {
+      "date": "2027-03-07",
+      "what": "Riigikogu (parliamentary) election"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Riigikogu",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2023-03-05",
+      "name": "2023 Estonian parliamentary election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": "2027-03-07",
+      "earliest": null,
+      "latest": null,
+      "status": "scheduled",
+      "name": "2027 Estonian parliamentary election"
+     },
+     "system_note": "Proportional representation, national and constituency lists"
+    },
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": false,
+     "term_years": 5,
+     "last": {
+      "date": "2026-09-02",
+      "name": "2026 Estonian presidential election (indirect, by Riigikogu; Ülle Madise elected)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Presidential election (about 2031 by five-year term; not verified)"
+     },
+     "system_note": "Indirect: elected by the Riigikogu, with an electoral college if needed"
+    }
+   ],
+   "old_notes": "The 2026 presidential vote is from the Wikipedia 2026 calendar and ATLAS data; the swearing-in date in ATLAS was not verified. Certification not found. The 2027 date is from the Wikipedia list."
+  },
+  {
+   "country": "Italy",
+   "iso3": "ITA",
+   "held": {
+    "legislative": {
+     "name": "2022 Italian general election",
+     "date": "2022-09-25"
+    },
+    "senate": {
+     "name": "2022 Italian Senate election",
+     "date": "2022-09-25"
+    },
+    "referendum": {
+     "name": "2026 constitutional referendum on the judiciary",
+     "date": "2026-03-22"
+    }
+   },
+   "politics": {
+    "system": "Unitary parliamentary republic",
+    "chambers": [
+     [
+      "Senate of the Republic",
+      "upper",
+      205
+     ],
+     [
+      "Chamber of Deputies",
+      "lower",
+      400
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2022-09-25",
+      "what": "General election (Chamber of Deputies and Senate)"
+     },
+     "next": {
+      "date": "2027-12-22",
+      "what": "General election, legal deadline (no date set)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Chamber of Deputies",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2022-09-25",
+      "name": "2022 Italian general election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": "2027-12-22",
+      "status": "due by",
+      "name": "General election (must be held by 22 Dec 2027)"
+     },
+     "system_note": "Mixed-member proportional system; parliament can be dissolved early by the President"
+    },
+    {
+     "type": "upper house",
+     "body": "Senate of the Republic",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2022-09-25",
+      "name": "2022 Italian general election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": "2027-12-22",
+      "status": "due by",
+      "name": "General election (must be held by 22 Dec 2027)"
+     },
+     "system_note": "Mixed-member proportional system; elected together with the Chamber"
+    },
+    {
+     "type": "presidential",
+     "body": "President (parliament and regional delegates)",
+     "direct": false,
+     "term_years": 7,
+     "last": {
+      "date": "2022-01-24",
+      "name": "2022 Italian presidential election (voting began 24 Jan; final vote 29 Jan, not verified)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Presidential election (Wikipedia: Jan 2029)"
+     },
+     "system_note": "Indirect: chosen by joint session of Parliament with regional delegates"
+    }
+   ],
+   "old_notes": "Wikipedia and the ATLAS hint both have the legislature due by 22 Dec 2027, not the Sept 2027 month in the hint. The presidential last-election date is uncertain as noted. Certification not verified."
+  },
+  {
+   "country": "Mauritania",
+   "iso3": "MRT",
+   "held": {
+    "legislative": {
+     "name": "2023 Mauritanian parliamentary election",
+     "date": "2023-05-13"
+    },
+    "presidential": {
+     "name": "2024 Mauritanian presidential election",
+     "date": "2024-06-29"
+    },
+    "referendum": {
+     "name": "2017 Mauritanian constitutional referendum",
+     "date": "2017-08-05"
+    }
+   },
+   "politics": {
+    "system": "Unitary presidential republic (unicameral legislature)",
+    "chambers": [
+     [
+      "National Assembly",
+      "unicameral",
+      176
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2024-06-29",
+      "what": "Presidential election"
+     },
+     "next": {
+      "date": "2028",
+      "what": "Legislative election (National Assembly, five-year term from May 2023; no date set)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "National Assembly",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2023-05-27",
+      "name": "2023 Mauritanian parliamentary election (runoff; first round 13 May 2023)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Next Mauritanian parliamentary election (Jun 2028, per Wikipedia)"
+     },
+     "system_note": "Mixed-member system; two-round voting in constituencies (not verified in detail)."
+    },
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2024-06-29",
+      "name": "2024 Mauritanian presidential election (Ghazouani re-elected)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Next Mauritanian presidential election (Jun 2029, per Wikipedia)"
+     },
+     "system_note": "Two-round presidential system (runoff if no majority)."
+    }
+   ],
+   "old_notes": "Last legislative election dates per ATLAS input and Wikipedia (first round 13 May, runoff 27 May 2023). Certification not verified; cert_lag_days values are estimates."
+  },
+  {
+   "country": "Palestine",
+   "iso3": "PSE",
+   "held": {
+    "legislative": {
+     "name": "2006 Palestinian legislative election",
+     "date": "2006-01-25"
+    },
+    "presidential": {
+     "name": "2005 Palestinian presidential election",
+     "date": "2005-01-09"
+    }
+   },
+   "politics": {
+    "system": "Semi-presidential parliamentary republic (Basic Law; legislature suspended, executive by decree)",
+    "chambers": [],
+    "elections": {
+     "last": {
+      "date": "2006-01-25",
+      "what": "Legislative election (Palestinian Legislative Council)"
+     },
+     "next": {
+      "date": "2027",
+      "what": "Legislative election (Wikipedia infobox placeholder; no date set)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2005-01-09",
+      "name": "2005 Palestinian presidential election",
+      "certified": null,
+      "certified_by": "Central Elections Commission"
+     },
+     "next": {
+      "date": "2027-09-11",
+      "earliest": null,
+      "latest": null,
+      "status": "scheduled",
+      "name": "2027 Palestinian presidential election"
+     },
+     "system_note": "plurality in one round; no election since 2005"
+    },
+    {
+     "type": "legislative",
+     "body": "Palestinian Legislative Council (PLC)",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2006-01-25",
+      "name": "2006 Palestinian legislative election",
+      "certified": null,
+      "certified_by": "Central Elections Commission"
+     },
+     "next": {
+      "date": "2027-09-11",
+      "earliest": null,
+      "latest": null,
+      "status": "scheduled",
+      "name": "2027 Palestinian legislative election"
+     },
+     "system_note": "mixed: constituency plus proportional; legislature suspended"
+    }
+   ],
+   "old_notes": "ATLAS input said no date had been set, but Wikipedia's next-elections list and 2027 calendar give 11 Sep 2027 for both, citing an announcement that the legislative vote was scrapped in favour of a combined presidential and legislative vote. Recorded as scheduled, but the announcement is not yet implemented and the date could change. Legislature suspended. Certification not applicable."
+  },
+  {
+   "country": "St-Martin",
+   "iso3": "MAF",
+   "held": {
+    "legislative": {
+     "name": "2022 Saint-Martin territorial election",
+     "date": "2022-03-20"
+    }
+   },
+   "politics": {
+    "system": "Overseas collectivity of France (territorial council with a president)",
+    "chambers": [
+     [
+      "Politics of the Collectivity of Saint Martin",
+      "unicameral",
+      23
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2022-03-20",
+      "what": "Territorial Council election (first round; runoff 27 March 2022)"
+     },
+     "next": {
+      "date": "2027-03-14",
+      "what": "Territorial Council election (runoff 21 March 2027)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Territorial Council",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2022-03-27",
+      "name": "2022 Saint-Martin territorial council election (second round)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Territorial Council election (March 2027, per ATLAS)"
+     },
+     "system_note": "Territorial council elected by two-round system (second round 2022)"
+    }
+   ],
+   "old_notes": "Territory of France; not in the Wikipedia national lists, so dates come from ATLAS data and were not verified this run. Certification not found. cert_lag_days is an estimate."
+  },
+  {
+   "country": "Western Sahara",
+   "iso3": "ESH",
+   "held": {},
+   "politics": {
+    "system": null,
+    "chambers": [],
+    "elections": {
+     "last": {
+      "date": null,
+      "what": null
+     },
+     "next": {
+      "date": null,
+      "what": null
+     }
+    }
+   },
+   "old": [],
+   "old_notes": "No territory-wide election: the Sahrawi National Council is chosen indirectly through Polisario congresses, and this is not a recognised national legislature. Last renewal date not confirmed (Wikipedia infobox April 2023; ATLAS hint suggests a later renewal). Western Sahara has no national elections as defined here, so elections is empty; any future Polisario congress is not a fixed date."
+  }
+ ]
+}

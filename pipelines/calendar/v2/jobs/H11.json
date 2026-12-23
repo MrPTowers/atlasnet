@@ -1,0 +1,532 @@
+{
+ "today": "2026-12-22",
+ "countries": [
+  {
+   "country": "Bhutan",
+   "iso3": "BTN",
+   "held": {
+    "legislative": {
+     "name": "2023-24 Bhutanese National Assembly election",
+     "date": "2024-01-09"
+    }
+   },
+   "politics": {
+    "system": "Unitary parliamentary constitutional monarchy",
+    "chambers": [
+     [
+      "National Council",
+      "upper",
+      25
+     ],
+     [
+      "National Assembly",
+      "lower",
+      47
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2024-01-09",
+      "what": "National Assembly election (final round; first round 30 November 2023)"
+     },
+     "next": {
+      "date": "2029",
+      "what": "National Assembly election (five-year term; no date set)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "National Assembly",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2024-01-09",
+      "name": "2023-24 Bhutanese National Assembly election (final round)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "National Assembly election (ATLAS: 2028; date not verified)"
+     },
+     "system_note": "Two-round system; final round held after a first round when needed"
+    }
+   ],
+   "old_notes": "The National Council elections listed in ATLAS data were not verified in this run and are not included. Next date is year-level only. cert_lag_days is an estimate."
+  },
+  {
+   "country": "Comoros",
+   "iso3": "COM",
+   "held": {
+    "legislative": {
+     "name": "2025 Comorian parliamentary election",
+     "date": "2025-01-12"
+    },
+    "presidential": {
+     "name": "2024 Comorian presidential election",
+     "date": "2024-01-14"
+    },
+    "referendum": {
+     "name": "2018 Comorian constitutional referendum",
+     "date": "2018-07-30"
+    }
+   },
+   "politics": {
+    "system": "Unitary presidential republic",
+    "chambers": [
+     [
+      "Assembly of the Union of the Comoros",
+      "unicameral",
+      33
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-01-30",
+      "what": "Legislative election (first round 12 Jan 2025, second round 30 Jan 2025)"
+     },
+     "next": {
+      "date": "2029",
+      "what": "Presidential election (five-year term from 2024; legislative term 5 years)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Assembly of the Union",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2025-01-12",
+      "name": "2025 Comorian legislative election (first round)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2030 Comorian legislative election"
+     },
+     "system_note": "Two-round majoritarian; constituencies annulled in 2025 were re-run 2025-01-30."
+    },
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2024-01-14",
+      "name": "2024 Comorian presidential election (prior knowledge; not verified)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2029 Comorian presidential election (inferred)"
+     },
+     "system_note": "Two-round system (not checked). Last presidential date from prior knowledge, not verified in this run."
+    }
+   ],
+   "old_notes": "Legislative last election per ATLAS record. The presidential entry is from prior knowledge only and should be verified. Results URL not verified."
+  },
+  {
+   "country": "Grenada",
+   "iso3": "GRD",
+   "held": {
+    "legislative": {
+     "name": "2022 Grenadian general election",
+     "date": "2022-06-23"
+    },
+    "referendum": {
+     "name": "2016 constitutional referendum (Name of State)",
+     "date": "2016-11-24"
+    }
+   },
+   "politics": {
+    "system": "Parliamentary constitutional monarchy (Commonwealth realm)",
+    "chambers": [
+     [
+      "Senate",
+      "upper",
+      13
+     ],
+     [
+      "House of Representatives",
+      "lower",
+      16
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-11-05",
+      "what": "House of Representatives general election (provisional, not certified)"
+     },
+     "next": {
+      "date": "2031",
+      "what": "House of Representatives general election (legal deadline: at most five years)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "House of Representatives",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2026-11-05",
+      "name": "2026 Grenadian general election",
+      "certified": null,
+      "certified_by": "Parliamentary Elections Office (provisional results only)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "due by",
+      "name": "General election (ATLAS: 2031-11; not verified)"
+     },
+     "system_note": "Single-member constituencies (15); first-past-the-post; early dissolution possible"
+    }
+   ],
+   "old_notes": "The 5 Nov 2026 election is confirmed by the Wikipedia 2026 calendar and news reports. News reports (6 Nov 2026) give provisional results: NDC 14 of 15 seats, NNP holding St George North-West. Official declaration not found, so certified is null. The Senate is appointed and is not listed. cert_lag_days is an estimate."
+  },
+  {
+   "country": "Laos",
+   "iso3": "LAO",
+   "held": {},
+   "politics": {
+    "system": "Communist state",
+    "chambers": [
+     [
+      "National Assembly of Laos",
+      "unicameral",
+      175
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-02-22",
+      "what": "Legislative election (National Assembly)"
+     },
+     "next": {
+      "date": "2031",
+      "what": "Legislative election (five-year term); no date set yet, year from the term"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "National Assembly",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2026-02-22",
+      "name": "2026 Laotian parliamentary election (10th legislature)",
+      "certified": null,
+      "certified_by": "National Election Commission (not verified)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2031 National Assembly election (February 2031 per Wikipedia)"
+     },
+     "system_note": "Single-party state. Candidates are vetted and run within the Lao People's Revolutionary Party framework; contests are between approved candidates."
+    }
+   ],
+   "old_notes": "The President was elected by the National Assembly on 23 March 2026 (indirect, not included). Results page not verified. cert_lag_days is an estimate."
+  },
+  {
+   "country": "New Caledonia",
+   "iso3": "NCL",
+   "held": {
+    "legislative": {
+     "name": "2026 New Caledonian legislative election",
+     "date": "2026-06-28"
+    },
+    "referendum": {
+     "name": "2021 New Caledonian independence referendum",
+     "date": "2021-12-12"
+    }
+   },
+   "politics": {
+    "system": "Sui generis collectivity of France with a parliamentary territorial government",
+    "chambers": [
+     [
+      "Congress of New Caledonia",
+      "unicameral",
+      54
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-06-28",
+      "what": "Legislative (Congress) election"
+     },
+     "next": {
+      "date": "2031",
+      "what": "Congress election (no date set; five-year terms from June 2026)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Congress of New Caledonia",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2026-06-28",
+      "name": "2026 New Caledonian provincial elections (electing the Congress)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Next New Caledonian provincial elections (Jun 2031, per ATLAS input)"
+     },
+     "system_note": "Provincial elections elect the Congress by proportional lists; the vote has been postponed before."
+    }
+   ],
+   "old_notes": "Provincial elections on 28 Jun 2026 per Wikipedia 2026 calendar, citing the convocation of that date. Certification not verified; cert_lag_days is an estimate. Sui generis status; the government is elected by Congress and is not a separate vote."
+  },
+  {
+   "country": "San Marino",
+   "iso3": "SMR",
+   "held": {
+    "legislative": {
+     "name": "2024 Sammarinese general election",
+     "date": "2024-06-09"
+    },
+    "referendum": {
+     "name": "2021 Sammarinese abortion referendum",
+     "date": "2021-09-26"
+    }
+   },
+   "politics": {
+    "system": "Unitary parliamentary republic with two joint heads of state (Captains Regent)",
+    "chambers": [
+     [
+      "Great and General Council",
+      "unicameral",
+      60
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2024-06-09",
+      "what": "General election (Great and General Council)"
+     },
+     "next": {
+      "date": "2029-06",
+      "what": "General election; no date set, legal deadline five years after 9 June 2024"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Grand and General Council",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2024-06-09",
+      "name": "2024 San Marino general election",
+      "certified": null,
+      "certified_by": "Electoral authority (not verified)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2029 San Marino general election (5-year term, inferred)"
+     },
+     "system_note": "Proportional representation with a majority bonus (details not checked). Early dissolution is possible."
+    }
+   ],
+   "old_notes": "The Captains Regent are chosen indirectly and are not included. Next date is inferred from the term and not confirmed. cert_lag_days is an estimate."
+  },
+  {
+   "country": "Thailand",
+   "iso3": "THA",
+   "held": {
+    "legislative": {
+     "name": "2026 Thai general election",
+     "date": "2026-02-08"
+    },
+    "referendum": {
+     "name": "2026 constitutional referendum",
+     "date": "2026-02-08"
+    }
+   },
+   "politics": {
+    "system": "Unitary parliamentary constitutional monarchy",
+    "chambers": [
+     [
+      "Senate of Thailand",
+      "upper",
+      200
+     ],
+     [
+      "House of Representatives",
+      "lower",
+      500
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-02-08",
+      "what": "House of Representatives (general) election"
+     },
+     "next": {
+      "date": "2030-03-25",
+      "what": "House of Representatives election (legal deadline: 'By 25 March 2030')"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "House of Representatives",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2026-02-08",
+      "name": "2026 Thai general election",
+      "certified": null,
+      "certified_by": "Election Commission of Thailand"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": "2030-03-25",
+      "status": "due by",
+      "name": "2030 Thai general election"
+     },
+     "system_note": "mixed-member: constituency plus party-list; dissolution possible at any time"
+    }
+   ],
+   "old_notes": "Senate is not directly elected (appointed under the current constitution), so excluded. The 8 Feb 2026 vote was held with a constitutional referendum (referendum, not counted). Next due by 25 Mar 2030 per Wikipedia's next-elections list (listed there as 25 Mar 2030). Certification not checked; cert_lag_days is an estimate."
+  },
+  {
+   "country": "Zimbabwe",
+   "iso3": "ZWE",
+   "held": {
+    "legislative": {
+     "name": "2023 Zimbabwean general election (National Assembly)",
+     "date": "2023-08-23"
+    },
+    "presidential": {
+     "name": "2023 Zimbabwean presidential election",
+     "date": "2023-08-23"
+    }
+   },
+   "politics": {
+    "system": "Unitary assembly-independent republic",
+    "chambers": [
+     [
+      "Senate of Zimbabwe",
+      "upper",
+      90
+     ],
+     [
+      "National Assembly of Zimbabwe",
+      "lower",
+      280
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2023-08-23",
+      "what": "General election (National Assembly, Senate and presidential)"
+     },
+     "next": {
+      "date": "2030-08-05",
+      "what": "General election (legal deadline: no later than 5 August 2030)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "National Assembly",
+     "direct": true,
+     "term_years": 7,
+     "last": {
+      "date": "2023-08-23",
+      "name": "2023 Zimbabwean general election",
+      "certified": null,
+      "certified_by": "Zimbabwe Electoral Commission (ZEC)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Harmonised elections (2030, postponed from 2028)"
+     },
+     "system_note": "Constituency seats plus reserved seats; details not checked. Term extended from 5 to 7 years by Constitutional Amendment No. 3, signed 7 July 2026."
+    },
+    {
+     "type": "upper house",
+     "body": "Senate",
+     "direct": true,
+     "term_years": 7,
+     "last": {
+      "date": "2023-08-23",
+      "name": "2023 Zimbabwean general election (Senate)",
+      "certified": null,
+      "certified_by": "Zimbabwe Electoral Commission (ZEC)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Harmonised elections (2030, postponed from 2028)"
+     },
+     "system_note": "Partly directly elected by province (details not checked). Amendment No. 3 expands the Senate from 80 to 90 members."
+    },
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": false,
+     "term_years": 7,
+     "last": {
+      "date": "2023-08-23",
+      "name": "2023 Zimbabwean presidential election (direct)",
+      "certified": null,
+      "certified_by": "Zimbabwe Electoral Commission (ZEC)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2030 presidential selection (by Parliament)"
+     },
+     "system_note": "Amendment No. 3 abolishes the popular presidential vote; Parliament will elect the president. The last direct vote was 2023-08-23. Listed here as a change, not a direct election."
+    }
+   ],
+   "old_notes": "ATLAS and Wikipedia gave 2028 (Wikipedia list shows 2030 for the parliamentary vote). Constitutional Amendment No. 3 (signed 7 July 2026) postpones the 2028 harmonised elections to 2030 and extends President Mnangagwa's term; Human Rights Watch and Al Jazeera reported it. The month of the 2030 vote is not given in sources. Reports in July 2026 say ZANU PF officials want his tenure extended further to 2037. Legal challenges were reported. cert_lag_days is an estimate."
+  }
+ ]
+}

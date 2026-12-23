@@ -1,0 +1,492 @@
+{
+ "today": "2026-12-22",
+ "countries": [
+  {
+   "country": "Austria",
+   "iso3": "AUT",
+   "held": {
+    "legislative": {
+     "name": "2024 Austrian legislative election",
+     "date": "2024-09-29"
+    },
+    "presidential": {
+     "name": "2022 Austrian presidential election",
+     "date": "2022-10-09"
+    }
+   },
+   "politics": {
+    "system": "Federal parliamentary republic",
+    "chambers": [
+     [
+      "Federal Council",
+      "upper",
+      60
+     ],
+     [
+      "National Council",
+      "lower",
+      183
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2024-09-29",
+      "what": "Legislative election (National Council)"
+     },
+     "next": {
+      "date": "2029",
+      "what": "Legislative election (National Council); no date set, five-year term from the 2024 election (legal deadline)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "National Council (Nationalrat)",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2024-09-29",
+      "name": "2024 Austrian legislative election",
+      "certified": null,
+      "certified_by": "Federal Electoral Authority (Bundeswahlbehörde)"
+     },
+     "next": {
+      "date": "2029-10-24",
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2029 Austrian legislative election"
+     },
+     "system_note": "proportional representation; early dissolution possible"
+    },
+    {
+     "type": "presidential",
+     "body": "Federal President (Bundespräsident)",
+     "direct": true,
+     "term_years": 6,
+     "last": {
+      "date": "2022-10-09",
+      "name": "2022 Austrian presidential election",
+      "certified": null,
+      "certified_by": "Federal Electoral Authority (Bundeswahlbehörde)"
+     },
+     "next": {
+      "date": "2028-10-17",
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2028 Austrian presidential election"
+     },
+     "system_note": "absolute majority required; runoff if no candidate exceeds 50% in first round"
+    }
+   ],
+   "old_notes": "Federal Council (Bundesrat) is indirectly elected by the Länder, so excluded. ATLAS hint gave 2029-09; Wikipedia gives 24 Oct 2029 and was used. Presidential election added (not in ATLAS input). Certification not checked; cert_lag_days is an estimate."
+  },
+  {
+   "country": "Djibouti",
+   "iso3": "DJI",
+   "held": {
+    "legislative": {
+     "name": "2023 Djiboutian parliamentary election",
+     "date": "2023-02-24"
+    },
+    "presidential": {
+     "name": "2026 Djiboutian presidential election",
+     "date": "2026-04-10"
+    }
+   },
+   "politics": {
+    "system": "Unitary presidential republic",
+    "chambers": [
+     [
+      "National Assembly",
+      "unicameral",
+      65
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-04-10",
+      "what": "Presidential election"
+     },
+     "next": {
+      "date": "2028-02",
+      "what": "Legislative election (legal deadline: by February 2028; no date set)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2026-04-10",
+      "name": "2026 Djiboutian presidential election (Guelleh re-elected, per ATLAS ~97.8%)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "unscheduled",
+      "name": "Next presidential election (not set)"
+     },
+     "system_note": "Single-round plurality; term length not verified"
+    },
+    {
+     "type": "legislative",
+     "body": "National Assembly",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2023-02-24",
+      "name": "2023 Djiboutian parliamentary election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Legislative election (ATLAS: February 2028; not verified)"
+     },
+     "system_note": "Single-round, multi-member constituencies (not verified)"
+    }
+   ],
+   "old_notes": "The presidential date of 10 Apr 2026 is from the Wikipedia 2026 calendar. Presidential certification is not confirmed. cert_lag_days values are estimates."
+  },
+  {
+   "country": "Guinea-Bissau",
+   "iso3": "GNB",
+   "held": {
+    "legislative": {
+     "name": "2023 Guinea-Bissau parliamentary election",
+     "date": "2023-06-04"
+    },
+    "presidential": {
+     "name": "2019 Guinea-Bissau presidential election",
+     "date": "2019-12-29"
+    },
+    "referendum": {
+     "name": "2026 constitutional referendum",
+     "date": "2026-08-30"
+    }
+   },
+   "politics": {
+    "system": "Unitary semi-presidential republic under a military junta",
+    "chambers": [
+     [
+      "National Transitional Council",
+      "unicameral",
+      65
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2023-06-04",
+      "what": "Legislative election (the 23 Nov 2025 presidential and legislative election was annulled after the coup, so it is not used)"
+     },
+     "next": {
+      "date": "2028-11-26",
+      "what": "Presidential and legislative elections, postponed from 6 December 2026 by decree of Transitional President Horta N'Tam (27 Nov 2026)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2025-11-23",
+      "name": "2025 Guinea-Bissau presidential election (interrupted by coup)",
+      "certified": null,
+      "certified_by": "National Electoral Commission (no results declared)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2028 Guinea-Bissau general election"
+     },
+     "system_note": "two-round; currently suspended under the military transition"
+    },
+    {
+     "type": "legislative",
+     "body": "National Assembly (dissolved under the transition; now National Transitional Council)",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2025-11-23",
+      "name": "2025 Guinea-Bissau parliamentary election (interrupted by coup)",
+      "certified": null,
+      "certified_by": "National Electoral Commission (no results declared)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2028 Guinea-Bissau general election"
+     },
+     "system_note": "proportional representation"
+    }
+   ],
+   "old_notes": "Military transitional regime after the 26 Nov 2025 coup; no results were declared for the 23 Nov 2025 vote. ATLAS says the junta postponed elections from 6 Dec 2026 to 26 Nov 2028; Wikipedia's next-elections list shows only Nov 2028 (month), so the day is unconfirmed and date is null. Wikipedia's 2026 calendar lists a constitutional referendum for 30 Aug 2026; outcome and schedule not checked. Certification not applicable."
+  },
+  {
+   "country": "Luxembourg",
+   "iso3": "LUX",
+   "held": {
+    "legislative": {
+     "name": "2023 Luxembourg general election",
+     "date": "2023-10-08"
+    }
+   },
+   "politics": {
+    "system": "Unitary parliamentary constitutional monarchy",
+    "chambers": [
+     [
+      "Chamber of Deputies",
+      "unicameral",
+      60
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2023-10-08",
+      "what": "Legislative election (Chamber of Deputies)"
+     },
+     "next": {
+      "date": "2028-10",
+      "what": "Legislative election (Chamber of Deputies); five-year term, no date set"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Chamber of Deputies",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2023-10-08",
+      "name": "2023 Luxembourg general election",
+      "certified": null,
+      "certified_by": "Electoral authority (not verified)"
+     },
+     "next": {
+      "date": "2028-10-08",
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2028 Luxembourg general election"
+     },
+     "system_note": "Closed-list proportional representation in four constituencies, with panachage."
+    }
+   ],
+   "old_notes": "The Grand Duke is hereditary head of state, so no presidential election. Certification date not checked. cert_lag_days is an estimate."
+  },
+  {
+   "country": "North Korea",
+   "iso3": "PRK",
+   "held": {},
+   "politics": {
+    "system": "Unitary one-party socialist republic",
+    "chambers": [
+     [
+      "Supreme People's Assembly",
+      "unicameral",
+      687
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-03-15",
+      "what": "Supreme People's Assembly election (15th), 15 March 2026"
+     },
+     "next": {
+      "date": "2031",
+      "what": "Supreme People's Assembly election (five-year term; no date set)"
+     }
+    }
+   },
+   "old": [],
+   "old_notes": "No competitive national elections; the Supreme People's Assembly vote is single-candidate in a one-party state, so elections is empty. The 15th Supreme People's Assembly election was held 2026-03-15 (ATLAS, Wikipedia calendar). Kim Jong Un was reappointed President of State Affairs on 22 March 2026 per the Wikipedia 2026 calendar. Next SPA election expected around 2031 (5-year term, inferred by ATLAS)."
+  },
+  {
+   "country": "Slovenia",
+   "iso3": "SVN",
+   "held": {
+    "legislative": {
+     "name": "2026 Slovenian parliamentary election",
+     "date": "2026-03-22"
+    },
+    "presidential": {
+     "name": "2022 Slovenian presidential election",
+     "date": "2022-11-13"
+    },
+    "referendum": {
+     "name": "2026 Slovenian referendum on the Intervention Measures for Development Act",
+     "date": "2026-12-06"
+    }
+   },
+   "politics": {
+    "system": "Unitary parliamentary republic",
+    "chambers": [
+     [
+      "National Council",
+      "upper",
+      40
+     ],
+     [
+      "National Assembly",
+      "lower",
+      90
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-03-22",
+      "what": "Parliamentary election (National Assembly)"
+     },
+     "next": {
+      "date": "2030-03-22",
+      "what": "Parliamentary election (legal deadline; no date set)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "National Assembly",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2026-03-22",
+      "name": "2026 Slovenian parliamentary election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Next Slovenian parliamentary election (Wikipedia lists 22 Mar 2030 as nominal date)"
+     },
+     "system_note": "Proportional representation with a 4% threshold; early dissolution possible."
+    },
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2022-10-23",
+      "name": "2022 Slovenian presidential election (first round)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Next Slovenian presidential election (Oct 2027, per Wikipedia)"
+     },
+     "system_note": "Two-round presidential system (runoff if no majority)."
+    }
+   ],
+   "old_notes": "ATLAS input says the National Council (indirectly elected upper house) is due Nov 2027; no last date given, so it is not listed. Presidential term ends late 2027. Certification not verified; cert_lag_days values are estimates."
+  },
+  {
+   "country": "U.S. Virgin Islands",
+   "iso3": "VIR",
+   "held": {
+    "legislative": {
+     "name": "2026 United States Virgin Islands legislative election",
+     "date": "2026-11-03"
+    },
+    "presidential": {
+     "name": "2026 United States Virgin Islands gubernatorial election",
+     "date": "2026-11-03"
+    },
+    "referendum": {
+     "name": "2020 constitutional convention referendum",
+     "date": "2020-11-03"
+    }
+   },
+   "politics": {
+    "system": "Devolved presidential constitutional dependency",
+    "chambers": [
+     [
+      "Legislature of the Virgin Islands",
+      "unicameral",
+      15
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-11-03",
+      "what": "General election (Legislature, governor)"
+     },
+     "next": {
+      "date": "2028-11-07",
+      "what": "General election (Legislature)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "governor",
+     "body": "Governor",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2026-11-03",
+      "name": "2026 Virgin Islands gubernatorial election",
+      "certified": null,
+      "certified_by": "Elections System of the Virgin Islands"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2030 Virgin Islands gubernatorial election"
+     },
+     "system_note": "Two-round system: a runoff if no candidate reaches a majority; a 17 Nov 2026 runoff was listed by The Green Papers."
+    },
+    {
+     "type": "legislative",
+     "body": "Legislature of the Virgin Islands (unicameral)",
+     "direct": true,
+     "term_years": 2,
+     "last": {
+      "date": "2026-11-03",
+      "name": "2026 Virgin Islands general election (Legislature)",
+      "certified": null,
+      "certified_by": "Elections System of the Virgin Islands"
+     },
+     "next": {
+      "date": "2028-11-07",
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2028 Virgin Islands general election (Legislature)"
+     },
+     "system_note": "Unicameral, 15 senators elected island-wide and by district (details not checked)."
+    }
+   ],
+   "old_notes": "The governor result is not verified: the AP results tool was unavailable and no official certification was found. A press report dated 3 Nov 2026 described Stacey Plaskett as governor-elect, but The Green Papers listed a possible 17 Nov 2026 runoff, so the runoff status must be checked before relying on this. The US Delegate to Congress is a federal office and is not included. cert_lag_days is an estimate."
+  }
+ ]
+}

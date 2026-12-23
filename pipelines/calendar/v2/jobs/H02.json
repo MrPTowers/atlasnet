@@ -1,0 +1,497 @@
+{
+ "today": "2026-12-22",
+ "countries": [
+  {
+   "country": "Anguilla",
+   "iso3": "AIA",
+   "held": {
+    "legislative": {
+     "name": "2025 Anguillian general election",
+     "date": "2025-02-26"
+    }
+   },
+   "politics": {
+    "system": "British Overseas Territory with a parliamentary government (Premier and Executive Council under the Governor)",
+    "chambers": [
+     [
+      "House of Assembly",
+      "unicameral",
+      13
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-02-26",
+      "what": "General election (House of Assembly)"
+     },
+     "next": {
+      "date": "2030",
+      "what": "General election (no date set; five-year term)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "House of Assembly",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2025-02-26",
+      "name": "2025 Anguilla general election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "due by",
+      "name": "Next Anguilla general election (due by Feb 2030, five years from last)"
+     },
+     "system_note": "Constituency elections; early dissolution possible under Westminster-style rules (not verified locally)."
+    }
+   ],
+   "old_notes": "ATLAS input gives the next election as due within five years of the last (about Feb 2030); no exact date set. Certification not verified; cert_lag_days is an estimate. Territory, so no national-level elections apply."
+  },
+  {
+   "country": "Botswana",
+   "iso3": "BWA",
+   "held": {
+    "legislative": {
+     "name": "2024 Botswana general election",
+     "date": "2024-10-30"
+    }
+   },
+   "politics": {
+    "system": "Unitary parliamentary republic (president is head of state and government)",
+    "chambers": [
+     [
+      "Parliament of Botswana",
+      "unicameral",
+      69
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2024-10-30",
+      "what": "General election (National Assembly)"
+     },
+     "next": {
+      "date": "2029-11",
+      "what": "General election (legal deadline: parliament dissolves five years after its first sitting on 7 Nov 2024)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "National Assembly",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2024-10-30",
+      "name": "2024 Botswana general election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "General election (Wikipedia lists 7 Jan 2030; ATLAS hint Oct 2029 conflicts)"
+     },
+     "system_note": "First-past-the-post in single-member constituencies; mixed with specially elected seats (not verified)"
+    },
+    {
+     "type": "presidential",
+     "body": "President (elected by National Assembly)",
+     "direct": false,
+     "term_years": 5,
+     "last": {
+      "date": "2024-10-30",
+      "name": "President elected by National Assembly after the 2024 general election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Presidential choice by National Assembly after the next general election"
+     },
+     "system_note": "Indirect: chosen by National Assembly members after the general election"
+    }
+   ],
+   "old_notes": "Wikipedia 'next general elections' gives 7 Jan 2030 while ATLAS hint says Oct 2029. Both are unconfirmed; check before use. Last-result dates use the general election date; certification not verified."
+  },
+  {
+   "country": "Curaçao",
+   "iso3": "CUW",
+   "held": {
+    "legislative": {
+     "name": "2025 Curaçao general election",
+     "date": "2025-03-21"
+    }
+   },
+   "politics": {
+    "system": "Constituent country of the Kingdom of the Netherlands; parliamentary representative democracy",
+    "chambers": [
+     [
+      "Parliament of Curaçao",
+      "unicameral",
+      21
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-03-21",
+      "what": "Legislative election"
+     },
+     "next": {
+      "date": "2029",
+      "what": "Legislative election (no date set; four-year term)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Estates of Curaçao (Staten van Curaçao)",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2025-03-21",
+      "name": "2025 Curaçao general election",
+      "certified": null,
+      "certified_by": "Electoral Council of Curaçao (not verified)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2029 Curaçao general election (expected March 2029)"
+     },
+     "system_note": "proportional representation"
+    }
+   ],
+   "old_notes": "Constituent country within the Kingdom of the Netherlands; no national election beyond the Estates. Certification and results URL not verified in this run."
+  },
+  {
+   "country": "Honduras",
+   "iso3": "HND",
+   "held": {
+    "legislative": {
+     "name": "2025 Honduran general election (National Congress)",
+     "date": "2025-11-30"
+    },
+    "presidential": {
+     "name": "2025 Honduran presidential election",
+     "date": "2025-11-30"
+    }
+   },
+   "politics": {
+    "system": "Unitary presidential republic",
+    "chambers": [
+     [
+      "National Congress of Honduras",
+      "unicameral",
+      128
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-11-30",
+      "what": "General election (President, National Congress, PARLACEN)"
+     },
+     "next": {
+      "date": "2029-11",
+      "what": "General election (President, National Congress); Wikipedia gives \"By late November 2029\", no exact date set"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2025-11-30",
+      "name": "2025 Honduran general election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2029 Honduran general election (November 2029 per ATLAS)"
+     },
+     "system_note": "Single-round plurality"
+    },
+    {
+     "type": "legislative",
+     "body": "National Congress",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2025-11-30",
+      "name": "2025 Honduran general election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2029 Honduran general election (November 2029 per ATLAS)"
+     },
+     "system_note": "Unicameral National Congress; multi-member constituencies"
+    }
+   ],
+   "old_notes": "Certification not found; the 2025 counting process may have been disputed, so verify before using certified dates. cert_lag_days is an estimate."
+  },
+  {
+   "country": "Macao",
+   "iso3": "MAC",
+   "held": {
+    "legislative": {
+     "name": "2025 Macanese legislative election",
+     "date": "2025-09-14"
+    }
+   },
+   "politics": {
+    "system": "Special administrative region of the People's Republic of China with a chief executive system and a unicameral Legislative Assembly; no party government",
+    "chambers": [
+     [
+      "Legislative Assembly of Macau",
+      "unicameral",
+      33
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-09-14",
+      "what": "Legislative Assembly election"
+     },
+     "next": {
+      "date": "2029",
+      "what": "Legislative Assembly election (year only; no date set on the source)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Legislative Assembly",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2025-09-14",
+      "name": "2025 Macanese Legislative Assembly election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Next Macanese Legislative Assembly election (Sep 2029, per ATLAS input)"
+     },
+     "system_note": "Mixed system: directly elected, indirectly elected (functional constituencies) and appointed seats; only the directly elected part is a direct vote."
+    }
+   ],
+   "old_notes": "Chief Executive is selected by an election committee, not listed. Certification not verified; cert_lag_days is an estimate."
+  },
+  {
+   "country": "Norway",
+   "iso3": "NOR",
+   "held": {
+    "legislative": {
+     "name": "2025 Norwegian parliamentary election",
+     "date": "2025-09-08"
+    }
+   },
+   "politics": {
+    "system": "Unitary parliamentary constitutional monarchy",
+    "chambers": [
+     [
+      "Storting",
+      "unicameral",
+      169
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-09-08",
+      "what": "Storting (parliamentary) election"
+     },
+     "next": {
+      "date": "2029",
+      "what": "Storting (parliamentary) election"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Storting",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2025-09-08",
+      "name": "2025 Norwegian parliamentary election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2029 Norwegian parliamentary election (Wikipedia list: Sep 2029)"
+     },
+     "system_note": "Party-list proportional representation in 19 multi-member constituencies; fixed four-year cycle."
+    }
+   ],
+   "old_notes": "Next election listed for September 2029 (month only). The Labour (Ap) government has been a minority since the 2025 vote. Certification date not checked; cert_lag_days (21) is an estimate."
+  },
+  {
+   "country": "Singapore",
+   "iso3": "SGP",
+   "held": {
+    "legislative": {
+     "name": "2025 Singaporean general election",
+     "date": "2025-05-03"
+    },
+    "presidential": {
+     "name": "2023 Singaporean presidential election",
+     "date": "2023-09-01"
+    }
+   },
+   "politics": {
+    "system": "Unitary parliamentary republic (Westminster system)",
+    "chambers": [
+     [
+      "Parliament of Singapore",
+      "unicameral",
+      108
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-05-03",
+      "what": "Parliamentary general election"
+     },
+     "next": {
+      "date": "2030-09",
+      "what": "General election: Parliament's five-year maximum term ends about Sept 2030 (first sitting 5 Sep 2025); an election must follow within three months"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Parliament of Singapore",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2025-05-03",
+      "name": "2025 Singaporean general election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": "2030-12-05",
+      "status": "due by",
+      "name": "2030 Singaporean general election, due by 5 Dec 2030 per ATLAS record"
+     },
+     "system_note": "Group representation constituencies and single-member constituencies; the prime minister may call early elections."
+    },
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 6,
+     "last": {
+      "date": "2023-09-01",
+      "name": "2023 Singaporean presidential election (prior knowledge; not verified)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2029 Singaporean presidential election (inferred from 6-year term)"
+     },
+     "system_note": "Elected presidency with candidate eligibility checks; may be uncontested. Last date from prior knowledge, not checked."
+    }
+   ],
+   "old_notes": "Parliament due by 5 Dec 2030 per ATLAS record. Presidential date from prior knowledge and not verified. Certification not checked."
+  },
+  {
+   "country": "Turks and Caicos Islands",
+   "iso3": "TCA",
+   "held": {
+    "legislative": {
+     "name": "2025 Turks and Caicos Islands general election",
+     "date": "2025-02-07"
+    }
+   },
+   "politics": {
+    "system": "Dependency under constitutional monarchy",
+    "chambers": [
+     [
+      "Parliament of the Turks and Caicos Islands",
+      "unicameral",
+      21
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-02-07",
+      "what": "Legislative election"
+     },
+     "next": {
+      "date": "2030",
+      "what": "Legislative election (no date set; Wikipedia gives 2030)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "House of Assembly",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2025-02-07",
+      "name": "2025 Turks and Caicos general election (House of Assembly)",
+      "certified": null,
+      "certified_by": "Electoral Office of the Turks and Caicos Islands"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2030 Turks and Caicos general election"
+     },
+     "system_note": "first-past-the-post constituencies; governor appointed by the UK"
+    }
+   ],
+   "old_notes": "Last date comes from the ATLAS input and was not verified in Wikipedia's calendars; next (expected 2030) left null. Certification not checked."
+  }
+ ]
+}

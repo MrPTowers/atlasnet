@@ -1,0 +1,562 @@
+{
+ "today": "2026-12-22",
+ "countries": [
+  {
+   "country": "Bahamas",
+   "iso3": "BHS",
+   "held": {
+    "legislative": {
+     "name": "2026 Bahamian general election",
+     "date": "2026-05-12"
+    },
+    "referendum": {
+     "name": "2016 Bahamian constitutional referendum",
+     "date": "2016-06-07"
+    }
+   },
+   "politics": {
+    "system": "Parliamentary constitutional monarchy",
+    "chambers": [
+     [
+      "Senate of the Bahamas",
+      "upper",
+      16
+     ],
+     [
+      "House of Assembly",
+      "lower",
+      41
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-05-12",
+      "what": "General election (House of Assembly, 41 seats)"
+     },
+     "next": {
+      "date": "2031",
+      "what": "General election (no date set; House term is five years from first sitting, so due by 2031)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "House of Assembly",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2026-05-12",
+      "name": "2026 Bahamian general election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "due by",
+      "name": "Next Bahamian general election (due by May 2031)"
+     },
+     "system_note": "Single-member constituencies, first past the post; the Prime Minister may call early elections."
+    }
+   ],
+   "old_notes": "The Senate is appointed, not elected, so it is omitted from elections. Election held 12 May 2026 per Wikipedia 2026 calendar; certification not verified. Next due by May 2031 (no exact date). cert_lag_days is an estimate."
+  },
+  {
+   "country": "Canada",
+   "iso3": "CAN",
+   "held": {
+    "legislative": {
+     "name": "2025 Canadian federal election",
+     "date": "2025-04-28"
+    }
+   },
+   "politics": {
+    "system": "Federal parliamentary constitutional monarchy",
+    "chambers": [
+     [
+      "Senate of Canada",
+      "upper",
+      105
+     ],
+     [
+      "House of Commons of Canada",
+      "lower",
+      343
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-04-28",
+      "what": "Federal general election"
+     },
+     "next": {
+      "date": "2029-10-15",
+      "what": "Federal general election (fixed date: third Monday in October of the fourth calendar year after the last election; no earlier dissolution)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "House of Commons",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2025-04-28",
+      "name": "2025 Canadian federal election",
+      "certified": null,
+      "certified_by": "Elections Canada"
+     },
+     "next": {
+      "date": "2029-10-15",
+      "earliest": null,
+      "latest": null,
+      "status": "scheduled",
+      "name": "2029 Canadian federal election"
+     },
+     "system_note": "first-past-the-post single-member ridings; fixed-date rule (third Monday of October in the fourth year) but the prime minister can request early dissolution"
+    }
+   ],
+   "old_notes": "Senate is appointed, so excluded. Next date 15 Oct 2029 matches Wikipedia and the third-Monday rule. fixed_term is false because early elections are possible. Certification of the 2025 election not checked (certified left null). cert_lag_days is an estimate."
+  },
+  {
+   "country": "Ethiopia",
+   "iso3": "ETH",
+   "held": {},
+   "politics": {
+    "system": "Federal parliamentary republic",
+    "chambers": [
+     [
+      "House of Federation",
+      "upper",
+      112
+     ],
+     [
+      "House of Peoples' Representatives",
+      "lower",
+      547
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-06-01",
+      "what": "General election (House of Peoples' Representatives)"
+     },
+     "next": {
+      "date": "2031",
+      "what": "General election (House of Peoples' Representatives), term of five years"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "House of Peoples' Representatives",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2026-06-01",
+      "name": "2026 Ethiopian general election (7th)",
+      "certified": null,
+      "certified_by": "National Election Board of Ethiopia"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2031 Ethiopian general election (expected June 2031)"
+     },
+     "system_note": "first-past-the-post in single-member constituencies"
+    },
+    {
+     "type": "presidential",
+     "body": "President (elected by House of Peoples' Representatives)",
+     "direct": false,
+     "term_years": 6,
+     "last": {
+      "date": "2024-10-07",
+      "name": "2024 Ethiopian presidential election",
+      "certified": null,
+      "certified_by": "House of Peoples' Representatives"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "unscheduled",
+      "name": "next presidential election by parliament (6-year term from 2024; date not verified)"
+     },
+     "system_note": "indirect: elected by the House of Peoples' Representatives"
+    }
+   ],
+   "old_notes": "Dominant-party system with political suppression reported by Wikipedia. The House of Federation is indirectly elected and not listed. Certification not verified."
+  },
+  {
+   "country": "Ireland",
+   "iso3": "IRL",
+   "held": {
+    "legislative": {
+     "name": "2024 Irish general election",
+     "date": "2024-11-29"
+    },
+    "presidential": {
+     "name": "2025 Irish presidential election",
+     "date": "2025-10-24"
+    },
+    "referendum": {
+     "name": "2024 Thirty-ninth Amendment (Family) referendum",
+     "date": "2024-03-08"
+    }
+   },
+   "politics": {
+    "system": "Unitary parliamentary republic",
+    "chambers": [
+     [
+      "Seanad Éireann",
+      "upper",
+      60
+     ],
+     [
+      "Dáil Éireann",
+      "lower",
+      174
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-10-24",
+      "what": "Presidential election"
+     },
+     "next": {
+      "date": "2029",
+      "what": "Dáil general election (no date set; legal deadline: five years after the 34th Dáil first met on 18 December 2024)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Dáil Éireann",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2024-11-29",
+      "name": "2024 Irish general election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "due by",
+      "name": "General election (due by about December 2029, per ATLAS)"
+     },
+     "system_note": "Proportional representation by single transferable vote; early dissolution by the Taoiseach possible"
+    },
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 7,
+     "last": {
+      "date": "2025-10-24",
+      "name": "2025 Irish presidential election (Catherine Connolly elected)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Presidential election (about 2032 by seven-year term; not verified)"
+     },
+     "system_note": "Single-round plurality; a seven-year term limited to two terms"
+    }
+   ],
+   "old_notes": "The Seanad is elected indirectly by panels and is not listed. The 2026 Dáil by-elections in ATLAS data were not verified and are not listed. Certification not found. cert_lag_days values are estimates."
+  },
+  {
+   "country": "Montserrat",
+   "iso3": "MSR",
+   "held": {
+    "legislative": {
+     "name": "2024 Montserratian general election",
+     "date": "2024-10-24"
+    }
+   },
+   "politics": {
+    "system": "British Overseas Territory with a unicameral parliamentary Legislative Assembly (Premier as head of government)",
+    "chambers": [
+     [
+      "Legislative Assembly of Montserrat",
+      "unicameral",
+      11
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2024-10-24",
+      "what": "Legislative Assembly general election"
+     },
+     "next": {
+      "date": "2029",
+      "what": "General election due 2029 (five-year terms, no date set)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Legislative Assembly",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2024-10-24",
+      "name": "2024 Montserrat general election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "due by",
+      "name": "Next Montserrat general election (due by about Oct 2029)"
+     },
+     "system_note": "Constituency-based elections; early dissolution possible (not verified locally)."
+    }
+   ],
+   "old_notes": "Wikipedia lists the next election as TBA; ATLAS input gives Oct 2029 as the due date. Certification not verified; cert_lag_days is an estimate."
+  },
+  {
+   "country": "Russia",
+   "iso3": "RUS",
+   "held": {
+    "legislative": {
+     "name": "2026 Russian legislative election (State Duma)",
+     "date": "2026-09-20"
+    },
+    "presidential": {
+     "name": "2024 Russian presidential election",
+     "date": "2024-03-17"
+    },
+    "referendum": {
+     "name": "2020 All-Russian vote on constitutional amendments",
+     "date": "2020-07-01"
+    }
+   },
+   "politics": {
+    "system": "Federal semi-presidential republic",
+    "chambers": [
+     [
+      "Federation Council",
+      "upper",
+      178
+     ],
+     [
+      "State Duma",
+      "lower",
+      450
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-09-18",
+      "what": "Legislative election (State Duma), held 18–20 Sep 2026"
+     },
+     "next": {
+      "date": "2031-09",
+      "what": "Legislative election (State Duma), due September 2031 or earlier"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "State Duma",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2026-09-20",
+      "name": "2026 Russian State Duma election (voting 18-20 Sep 2026)",
+      "certified": "2026-09-25",
+      "certified_by": "Central Election Commission (final results announced)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2031 Russian State Duma election (Wikipedia list: Sep 2031)"
+     },
+     "system_note": "Mixed: 225 seats by party lists (5% threshold) and 225 single-member constituencies. Winners of the 2026 vote included United Russia with 349 of 450 seats."
+    },
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 6,
+     "last": {
+      "date": "2024-03-15",
+      "name": "2024 Russian presidential election (voting 15-17 Mar 2024)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2030 Russian presidential election (Wikipedia list: Mar 2030)"
+     },
+     "system_note": "Two-round system: runoff if no majority. Last vote was 15-17 Mar 2024."
+    }
+   ],
+   "old_notes": "The Federation Council is indirectly elected by regional bodies and is not included. Elections are not competitive in a meaningful sense (Wikipedia calls them sham elections). The 2026 Duma vote was held 18-20 Sep; final results were announced by the CEC on 25 Sep 2026 (per reports). cert_lag_days is an estimate."
+  },
+  {
+   "country": "St. Vincent and the Grenadines",
+   "iso3": "VCT",
+   "held": {
+    "legislative": {
+     "name": "2025 Vincentian general election",
+     "date": "2025-11-27"
+    }
+   },
+   "politics": {
+    "system": "Unitary parliamentary constitutional monarchy",
+    "chambers": [
+     [
+      "House of Assembly of Saint Vincent and the Grenadines",
+      "unicameral",
+      23
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-11-27",
+      "what": "General election (House of Assembly)"
+     },
+     "next": {
+      "date": "2030",
+      "what": "General election (no date set; five-year parliament)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "House of Assembly",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2025-11-27",
+      "name": "2025 Vincentian general election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "General election (Wikipedia: Dec 2030; ATLAS hint Nov 2030)"
+     },
+     "system_note": "First-past-the-post in constituencies; early dissolution possible"
+    }
+   ],
+   "old_notes": "The Senate is appointed and excluded. Next date is month-only per Wikipedia, which gives Dec 2030, against an ATLAS hint of Nov 2030. Certification not verified."
+  },
+  {
+   "country": "Uzbekistan",
+   "iso3": "UZB",
+   "held": {
+    "legislative": {
+     "name": "2024 Uzbekistani parliamentary election",
+     "date": "2024-10-27"
+    },
+    "presidential": {
+     "name": "2023 Uzbek presidential election",
+     "date": "2023-07-09"
+    },
+    "referendum": {
+     "name": "2023 Uzbek constitutional referendum",
+     "date": "2023-04-30"
+    }
+   },
+   "politics": {
+    "system": "Unitary semi-presidential republic",
+    "chambers": [
+     [
+      "Senate of Uzbekistan",
+      "upper",
+      100
+     ],
+     [
+      "Legislative Chamber of Uzbekistan",
+      "lower",
+      150
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2024-10-27",
+      "what": "Legislative Chamber election"
+     },
+     "next": {
+      "date": "2029-10",
+      "what": "Legislative Chamber election (5-year term; Wikipedia gives October 2029)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Legislative Chamber",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2024-10-27",
+      "name": "2024 Uzbek parliamentary election (Legislative Chamber)",
+      "certified": null,
+      "certified_by": "Central Election Commission"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2029 Uzbek Legislative Chamber election"
+     },
+     "system_note": "mixed: single-member districts plus party-list"
+    },
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 7,
+     "last": {
+      "date": "2023-07-09",
+      "name": "2023 Uzbek presidential election",
+      "certified": null,
+      "certified_by": "Central Election Commission"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2030 Uzbek presidential election"
+     },
+     "system_note": "majoritarian, one round"
+    }
+   ],
+   "old_notes": "Senate is indirectly elected, so excluded. Next Legislative Chamber expected Oct 2029 and presidential expected Jul 2030 (both month only per Wikipedia). Certification not checked."
+  }
+ ]
+}

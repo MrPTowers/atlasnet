@@ -1,0 +1,44 @@
+{
+ "country": "Tuvalu",
+ "iso3": "TUV",
+ "system": "Constitutional monarchy",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Parliament of Tuvalu",
+   "direct": true,
+   "term_years": 4,
+   "system_note": null,
+   "last": {
+    "date": "2024-01-26",
+    "name": "2024 Tuvaluan general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2028-05-26",
+    "status": "due by",
+    "name": "2028 Tuvaluan general election",
+    "rule": "Constitution ss. 90 and 121: Parliament is dissolved four years after its first sitting; the general election follows one to three months after dissolution.",
+    "source": "https://www.constituteproject.org/constitution/Tuvalu_2023?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Counted from 26 February 2024, when the new Parliament chose the Prime Minister. Parliament can be dissolved earlier."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Tuvalu_2023?lang=en",
+  "https://www.rnz.co.nz/news/pacific/510174/feleti-teo-elected-new-tuvalu-pm-unopposed",
+  "https://en.wikipedia.org/wiki/2028_Tuvaluan_general_election",
+  "https://en.wikipedia.org/wiki/2024_Tuvaluan_general_election"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "First sitting date is inferred: RNZ reports the PM election on 26 February 2024 but does not call it the first sitting. data.ipu.org returned 403.",
+  "Wikipedia says the election is due 'by January 2028', which does not match the four-years-from-first-sitting rule."
+ ]
+}

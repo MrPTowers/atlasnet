@@ -1,0 +1,596 @@
+{
+ "today": "2026-12-22",
+ "countries": [
+  {
+   "country": "Antigua and Barbuda",
+   "iso3": "ATG",
+   "held": {
+    "legislative": {
+     "name": "2026 Antiguan general election",
+     "date": "2026-04-30"
+    },
+    "referendum": {
+     "name": "2018 Caribbean Court of Justice constitutional referendum",
+     "date": "2018-11-06"
+    }
+   },
+   "politics": {
+    "system": "Parliamentary constitutional monarchy (unitary, bicameral)",
+    "chambers": [
+     [
+      "House of Representatives",
+      "lower",
+      19
+     ],
+     [
+      "Senate",
+      "upper",
+      17
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-04-30",
+      "what": "House of Representatives general election"
+     },
+     "next": {
+      "date": "2031",
+      "what": "House of Representatives general election (five-year term; no date set)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "House of Representatives",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2026-04-30",
+      "name": "2026 Antiguan general election (snap)",
+      "certified": null,
+      "certified_by": "Electoral Commission (not verified)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "due by",
+      "name": "General election, due within five years of first sitting of the new House (ATLAS says 2031; exact deadline not verified)"
+     },
+     "system_note": "First-past-the-post, single-member constituencies; snap elections possible on dissolution"
+    }
+   ],
+   "old_notes": "Last election held 30 Apr 2026 per the Wikipedia 2026 calendar; certification not found, so certified is null. The Senate is appointed (not directly elected), so it is not listed. cert_lag_days is an estimate."
+  },
+  {
+   "country": "Brazil",
+   "iso3": "BRA",
+   "held": {
+    "legislative": {
+     "name": "2026 Brazilian general election (Chamber of Deputies)",
+     "date": "2026-10-04"
+    },
+    "presidential": {
+     "name": "2026 Brazilian presidential election",
+     "date": "2026-10-25"
+    },
+    "senate": {
+     "name": "2026 Brazilian Federal Senate election",
+     "date": "2026-10-04"
+    }
+   },
+   "politics": {
+    "system": "Federal presidential constitutional republic",
+    "chambers": [
+     [
+      "Federal Senate",
+      "upper",
+      81
+     ],
+     [
+      "Chamber of Deputies",
+      "lower",
+      513
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-10-04",
+      "what": "General election (first round; runoff 2026-10-25), president, National Congress, governors"
+     },
+     "next": {
+      "date": "2030-10",
+      "what": "General election (president, National Congress, governors), four-year term"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2026-10-25",
+      "name": "2026 Brazilian presidential election (runoff). ATLAS record says Lula re-elected over Flavio Bolsonaro; not verified here.",
+      "certified": null,
+      "certified_by": "Superior Electoral Court (TSE)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2030 Brazilian general election, expected October 2030"
+     },
+     "system_note": "Two-round: runoff held if no candidate has an absolute majority in the first round. Last runoff 2026-10-25 per ATLAS record."
+    },
+    {
+     "type": "legislative",
+     "body": "Chamber of Deputies",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2026-10-04",
+      "name": "2026 Brazilian general election (first round, congressional)",
+      "certified": null,
+      "certified_by": "Superior Electoral Court (TSE)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2030 Brazilian general election"
+     },
+     "system_note": "Open-list proportional representation."
+    },
+    {
+     "type": "upper house",
+     "body": "Federal Senate",
+     "direct": true,
+     "term_years": 8,
+     "last": {
+      "date": "2026-10-04",
+      "name": "2026 Brazilian general election (Senate component)",
+      "certified": null,
+      "certified_by": "Superior Electoral Court (TSE)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2030 Brazilian general election (Senate component)"
+     },
+     "system_note": "Two-thirds or one-third of seats renewed at each general election (staggered; not checked in detail)."
+    }
+   ],
+   "old_notes": "Last runoff 2026-10-25 and first-round congressional vote 2026-10-04 per ATLAS record and the 2026 calendar. Winner named from the ATLAS record only. Certification not checked."
+  },
+  {
+   "country": "Denmark",
+   "iso3": "DNK",
+   "held": {
+    "legislative": {
+     "name": "2026 Danish general election",
+     "date": "2026-03-24"
+    },
+    "referendum": {
+     "name": "2022 Danish EU defence opt-out referendum",
+     "date": "2022-06-01"
+    }
+   },
+   "politics": {
+    "system": "Unitary parliamentary constitutional monarchy",
+    "chambers": [
+     [
+      "Folketing",
+      "unicameral",
+      179
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-03-24",
+      "what": "Legislative election (Folketing)"
+     },
+     "next": {
+      "date": "2030-03-23",
+      "what": "General election (legal deadline, no date set)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Folketing",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2026-03-24",
+      "name": "2026 Danish general election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": "2030-03-23",
+      "status": "due by",
+      "name": "Next Danish general election (latest possible date)"
+     },
+     "system_note": "Proportional representation by party lists with a 2% threshold; the Prime Minister can call early elections."
+    }
+   ],
+   "old_notes": "Latest possible date 23 Mar 2030 per Wikipedia. Certification not verified; cert_lag_days is an estimate. Early election possible."
+  },
+  {
+   "country": "Hungary",
+   "iso3": "HUN",
+   "held": {
+    "legislative": {
+     "name": "2026 Hungarian parliamentary election",
+     "date": "2026-04-12"
+    },
+    "referendum": {
+     "name": "2022 child protection (sexual orientation and gender) referendum",
+     "date": "2022-04-03"
+    }
+   },
+   "politics": {
+    "system": "Unitary parliamentary republic",
+    "chambers": [
+     [
+      "National Assembly",
+      "unicameral",
+      199
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-04-12",
+      "what": "Legislative election (polling day 12 April 2026)"
+     },
+     "next": {
+      "date": "2030-05",
+      "what": "Legislative election (legal deadline: by May 2030)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "National Assembly",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2026-04-12",
+      "name": "2026 Hungarian parliamentary election",
+      "certified": null,
+      "certified_by": "National Election Office (NVI)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2030 Hungarian parliamentary election (Wikipedia calendar: May 2030)"
+     },
+     "system_note": "mixed-member: single-member constituencies plus national list; early dissolution possible"
+    },
+    {
+     "type": "presidential",
+     "body": "President of the Republic (elected by National Assembly)",
+     "direct": false,
+     "term_years": 5,
+     "last": {
+      "date": "2026-08-11",
+      "name": "2026 Hungarian presidential election (András Baka elected by Parliament)",
+      "certified": null,
+      "certified_by": "National Assembly"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "unscheduled",
+      "name": "next presidential election by Parliament (5-year term from 2026; date not verified)"
+     },
+     "system_note": "indirect: elected by the National Assembly"
+    }
+   ],
+   "old_notes": "Tisza won the April 2026 election. Parliament voted in July 2026 to remove President Tamás Sulyok by constitutional amendment, and Baka was elected on 11 August 2026 with Fidesz boycotting; Baka was due to take office 19 August. The presidential entry is indirect and listed for completeness. Certification not verified."
+  },
+  {
+   "country": "Malawi",
+   "iso3": "MWI",
+   "held": {
+    "legislative": {
+     "name": "2025 Malawian general election",
+     "date": "2025-09-16"
+    },
+    "presidential": {
+     "name": "2025 Malawian presidential election",
+     "date": "2025-09-16"
+    }
+   },
+   "politics": {
+    "system": "Presidential republic (unitary)",
+    "chambers": [
+     [
+      "National Assembly",
+      "unicameral",
+      229
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-09-16",
+      "what": "General election (President and National Assembly)"
+     },
+     "next": {
+      "date": "2030-09-17",
+      "what": "General election (President and National Assembly), per electoral commission countdown"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2025-09-16",
+      "name": "2025 Malawian general election (presidential)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": "2030-09-17",
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2030 Malawian general election (Wikipedia list: 17 Sep 2030)"
+     },
+     "system_note": "Two-round system: runoff if no candidate reaches 50% plus one vote."
+    },
+    {
+     "type": "legislative",
+     "body": "National Assembly",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2025-09-16",
+      "name": "2025 Malawian general election (National Assembly)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": "2030-09-17",
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2030 Malawian general election (Wikipedia list: 17 Sep 2030)"
+     },
+     "system_note": "Single-member constituencies (first past the post)."
+    }
+   ],
+   "old_notes": "Last general election 16 Sep 2025 (presidential and parliamentary), per ATLAS input and Wikipedia list. Next listed for 17 Sep 2030 as an expected date from the five-year term. Certification and results portal not checked; cert_lag_days (7) is an estimate."
+  },
+  {
+   "country": "Panama",
+   "iso3": "PAN",
+   "held": {
+    "legislative": {
+     "name": "2024 Panamanian general election (National Assembly)",
+     "date": "2024-05-05"
+    },
+    "presidential": {
+     "name": "2024 Panamanian presidential election",
+     "date": "2024-05-05"
+    }
+   },
+   "politics": {
+    "system": "Unitary presidential constitutional republic",
+    "chambers": [
+     [
+      "National Assembly",
+      "unicameral",
+      71
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2024-05-05",
+      "what": "General election (president, National Assembly, local)"
+     },
+     "next": {
+      "date": "2029-05",
+      "what": "General election (constitutional term; date not yet set in source)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "National Assembly",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2024-05-05",
+      "name": "2024 Panamanian general election (legislative)",
+      "certified": null,
+      "certified_by": "Electoral Tribunal (not verified)"
+     },
+     "next": {
+      "date": "2029-05-06",
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2029 Panamanian general election (May 2029 per Wikipedia)"
+     },
+     "system_note": "Multi-member districts. Details not checked against the electoral code."
+    },
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2024-05-05",
+      "name": "2024 Panamanian general election (presidential)",
+      "certified": null,
+      "certified_by": "Electoral Tribunal (not verified)"
+     },
+     "next": {
+      "date": "2029-05-06",
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2029 Panamanian presidential election"
+     },
+     "system_note": "Plurality; no runoff."
+    }
+   ],
+   "old_notes": "Plurality and multi-member details are from general knowledge, not from a source checked here. cert_lag_days is an estimate. Certification dates not verified."
+  },
+  {
+   "country": "South Africa",
+   "iso3": "ZAF",
+   "held": {
+    "legislative": {
+     "name": "2024 South African general election",
+     "date": "2024-05-29"
+    }
+   },
+   "politics": {
+    "system": "Parliamentary republic",
+    "chambers": [
+     [
+      "National Council of Provinces",
+      "upper",
+      90
+     ],
+     [
+      "National Assembly",
+      "lower",
+      400
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2024-05-29",
+      "what": "National and provincial general election"
+     },
+     "next": {
+      "date": "2029-08-26",
+      "what": "General election (constitutional deadline, no date set)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "National Assembly",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2024-05-29",
+      "name": "2024 South African general election",
+      "certified": null,
+      "certified_by": "Electoral Commission of South Africa (IEC)"
+     },
+     "next": {
+      "date": "2029-09-12",
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2029 South African general election (Wikipedia list gives 12 September 2029)"
+     },
+     "system_note": "closed-list proportional representation at national level; early dissolution possible"
+    }
+   ],
+   "old_notes": "The National Council of Provinces is indirectly elected and not listed. The president is elected by the National Assembly and is not listed. Certification not verified."
+  },
+  {
+   "country": "Uganda",
+   "iso3": "UGA",
+   "held": {
+    "legislative": {
+     "name": "2026 Ugandan general election (Parliament)",
+     "date": "2026-01-15"
+    },
+    "presidential": {
+     "name": "2026 Ugandan presidential election",
+     "date": "2026-01-15"
+    }
+   },
+   "politics": {
+    "system": "Unitary presidential republic under an authoritarian dictatorship",
+    "chambers": [
+     [
+      "Parliament of Uganda",
+      "unicameral",
+      529
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-01-15",
+      "what": "Presidential and parliamentary general election"
+     },
+     "next": {
+      "date": "2031",
+      "what": "General election (no date set)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2026-01-15",
+      "name": "2026 Ugandan general election (presidential)",
+      "certified": null,
+      "certified_by": "Electoral Commission (not verified)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Next Ugandan general election (ATLAS input: 15 Jan 2031, not verified)"
+     },
+     "system_note": "Requires more than 50% of votes; otherwise a runoff."
+    },
+    {
+     "type": "legislative",
+     "body": "Parliament of Uganda",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2026-01-15",
+      "name": "2026 Ugandan general election (parliamentary)",
+      "certified": null,
+      "certified_by": "Electoral Commission (not verified)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Next Ugandan general election (ATLAS input: 15 Jan 2031, not verified)"
+     },
+     "system_note": "First past the post in single-member constituencies, with special seats for groups such as women and youth."
+    }
+   ],
+   "old_notes": "Election held 15 Jan 2026 per Wikipedia 2026 calendar. Certification not verified; cert_lag_days is an estimate. The 2031 date is from ATLAS input and not verified."
+  }
+ ]
+}

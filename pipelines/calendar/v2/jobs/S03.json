@@ -1,0 +1,627 @@
+{
+ "today": "2026-12-22",
+ "countries": [
+  {
+   "country": "American Samoa",
+   "iso3": "ASM",
+   "held": {
+    "presidential": {
+     "name": "2024 American Samoan gubernatorial election",
+     "date": "2024-11-19"
+    },
+    "referendum": {
+     "name": "2024 American Samoa constitutional referendum",
+     "date": "2024-11-05"
+    }
+   },
+   "politics": {
+    "system": "Unincorporated organized territory of the United States with an elected governor and a non-partisan bicameral legislature (Fono)",
+    "chambers": [
+     [
+      "American Samoa Senate",
+      "upper",
+      18
+     ],
+     [
+      "American Samoa House of Representatives",
+      "lower",
+      21
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2024-11-05",
+      "what": "Gubernatorial and legislative (Fono) general election, first round; runoff 19 Nov 2024"
+     },
+     "next": {
+      "date": "2028",
+      "what": "General election (governor and Fono)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Fono House of Representatives",
+     "direct": true,
+     "term_years": 2,
+     "last": {
+      "date": "2026-11-03",
+      "name": "2026 American Samoa general election (Fono House)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "scheduled",
+      "name": "2028 American Samoa general election (Fono House), 2028-11-07 per ATLAS record"
+     },
+     "system_note": "Non-partisan elections. Fono Senate (upper house) not covered here; not checked."
+    },
+    {
+     "type": "legislative",
+     "body": "US House of Representatives (Delegate)",
+     "direct": true,
+     "term_years": 2,
+     "last": {
+      "date": "2026-11-03",
+      "name": "2026 American Samoa US House Delegate election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "scheduled",
+      "name": "2028 US House Delegate election, 2028-11-07 per ATLAS record"
+     },
+     "system_note": "Non-voting delegate to the US House; plurality vote (not checked)."
+    },
+    {
+     "type": "governor",
+     "body": "Governor",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2024-11-05",
+      "name": "2024 American Samoa gubernatorial election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "scheduled",
+      "name": "2028 American Samoa gubernatorial election, 2028-11-07 per ATLAS record"
+     },
+     "system_note": "Governor and Lieutenant Governor elected jointly; last governor date is from prior knowledge, not checked against a source in this run."
+    }
+   ],
+   "old_notes": "Last general election 2026-11-03 per ATLAS record; no certification date found, so certified is null. Certification lag is an estimate. results_url not verified. Fono Senate not covered."
+  },
+  {
+   "country": "Croatia",
+   "iso3": "HRV",
+   "held": {
+    "legislative": {
+     "name": "2024 Croatian parliamentary election",
+     "date": "2024-04-17"
+    },
+    "presidential": {
+     "name": "2024–25 Croatian presidential election",
+     "date": "2025-01-12"
+    }
+   },
+   "politics": {
+    "system": "Unitary parliamentary republic",
+    "chambers": [
+     [
+      "Croatian Parliament",
+      "unicameral",
+      151
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-01-12",
+      "what": "Presidential election (runoff); later than the 2024-04-17 parliamentary election"
+     },
+     "next": {
+      "date": "2028-04-30",
+      "what": "Parliamentary election (legal deadline; 'due by 30 April 2028')"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Sabor (Croatian Parliament)",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2024-04-17",
+      "name": "2024 Croatian parliamentary election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": "2028-04-30",
+      "status": "due by",
+      "name": "2028 Croatian parliamentary election"
+     },
+     "system_note": "Proportional representation with multi-member constituencies"
+    },
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2025-01-12",
+      "name": "2024-25 Croatian presidential election (runoff)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Presidential election (about early 2030 by term length; not verified)"
+     },
+     "system_note": "Two-round system; runoff if no majority in first round"
+    }
+   ],
+   "old_notes": "The 2028 legislative deadline (30 Apr 2028) is from the Wikipedia list. Presidential next date is inferred from the five-year term and not verified. cert_lag_days values are estimates."
+  },
+  {
+   "country": "Germany",
+   "iso3": "DEU",
+   "held": {
+    "legislative": {
+     "name": "2025 German federal election",
+     "date": "2025-02-23"
+    }
+   },
+   "politics": {
+    "system": "Federal parliamentary republic",
+    "chambers": [
+     [
+      "Bundestag",
+      "unicameral",
+      630
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-02-23",
+      "what": "Federal election (Bundestag)"
+     },
+     "next": {
+      "date": "2029",
+      "what": "Federal election: term is four years; election due 46 to 48 months after the term began (Basic Law Art. 39(1)), i.e. early 2029, no date set"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Bundestag",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2025-02-23",
+      "name": "2025 German federal election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2029 German federal election, expected by early 2029 per ATLAS record"
+     },
+     "system_note": "Mixed-member proportional representation with a 5% threshold (or three direct seats). Early dissolution possible."
+    },
+    {
+     "type": "presidential",
+     "body": "Federal Convention (Bundesversammlung)",
+     "direct": false,
+     "term_years": 5,
+     "last": {
+      "date": "2022-02-13",
+      "name": "2022 German presidential election (prior knowledge; not verified)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": "2027-01-30",
+      "earliest": null,
+      "latest": null,
+      "status": "scheduled",
+      "name": "2027 German presidential election"
+     },
+     "system_note": "Indirect election by the Federal Convention."
+    }
+   ],
+   "old_notes": "Bundesrat not covered (not directly elected). Next presidential date per the 2027 calendar (30 January). Certification not checked."
+  },
+  {
+   "country": "Kyrgyzstan",
+   "iso3": "KGZ",
+   "held": {
+    "legislative": {
+     "name": "2025 Kyrgyz parliamentary election",
+     "date": "2025-11-30"
+    },
+    "presidential": {
+     "name": "2021 Kyrgyz presidential election",
+     "date": "2021-01-10"
+    },
+    "referendum": {
+     "name": "2021 Kyrgyz constitutional referendum (April)",
+     "date": "2021-04-11"
+    }
+   },
+   "politics": {
+    "system": "Unitary presidential republic",
+    "chambers": [
+     [
+      "Supreme Council",
+      "unicameral",
+      90
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-11-30",
+      "what": "Legislative election (Supreme Council)"
+     },
+     "next": {
+      "date": "2030",
+      "what": "Legislative election (Supreme Council), by 2030 per Wikipedia"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 6,
+     "last": {
+      "date": "2021-01-10",
+      "name": "2021 Kyrgyz presidential election",
+      "certified": null,
+      "certified_by": "Central Election Commission"
+     },
+     "next": {
+      "date": "2027-01-27",
+      "earliest": null,
+      "latest": null,
+      "status": "scheduled",
+      "name": "2027 Kyrgyz presidential election"
+     },
+     "system_note": "majoritarian: plurality or runoff if needed under current rules"
+    },
+    {
+     "type": "legislative",
+     "body": "Supreme Council (Jogorku Kenesh)",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2025-11-30",
+      "name": "2025 Kyrgyz early parliamentary election",
+      "certified": null,
+      "certified_by": "Central Election Commission"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2031 Kyrgyz parliamentary election"
+     },
+     "system_note": "proportional representation, single national list; early elections have occurred"
+    }
+   ],
+   "old_notes": "Presidential 27 Jan 2027 per Wikipedia's 2027 calendar and next-elections list. Early parliamentary elections are possible, so fixed_term is false for the legislature. Wikipedia lists the next parliamentary election as Feb 2031 (month only). Certification not checked."
+  },
+  {
+   "country": "Namibia",
+   "iso3": "NAM",
+   "held": {
+    "legislative": {
+     "name": "2024 Namibian general election",
+     "date": "2024-11-27"
+    },
+    "presidential": {
+     "name": "2024 Namibian presidential election",
+     "date": "2024-11-27"
+    }
+   },
+   "politics": {
+    "system": "Unitary semi-presidential republic",
+    "chambers": [
+     [
+      "National Council",
+      "upper",
+      42
+     ],
+     [
+      "National Assembly",
+      "lower",
+      104
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2024-11-27",
+      "what": "National Assembly and presidential election (held 27-30 November 2024)"
+     },
+     "next": {
+      "date": "2029",
+      "what": "National Assembly and presidential election (five-year term; no date set)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "National Assembly",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2024-11-27",
+      "name": "2024 Namibian general election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "National Assembly election (Wikipedia: Mar 2030; ATLAS hint Nov 2029, conflicting)"
+     },
+     "system_note": "Closed-list proportional representation, nationwide"
+    },
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2024-11-27",
+      "name": "2024 Namibian presidential election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Presidential election (Wikipedia: Mar 2030; ATLAS hint Nov 2029)"
+     },
+     "system_note": "Absolute majority needed; runoff if none (not verified)"
+    },
+    {
+     "type": "upper house",
+     "body": "National Council",
+     "direct": false,
+     "term_years": 5,
+     "last": {
+      "date": null,
+      "name": "National Council members chosen after 26 Nov 2025 regional and local elections (not verified)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "National Council (follows the next regional elections)"
+     },
+     "system_note": "Indirect: members chosen by regional councils after regional elections"
+    }
+   ],
+   "old_notes": "Regional and local elections on 26 Nov 2025 are not national and are excluded from the entries above. Wikipedia and ATLAS disagree on the next national date (Mar 2030 vs Nov 2029). Certification not verified."
+  },
+  {
+   "country": "Romania",
+   "iso3": "ROU",
+   "held": {
+    "legislative": {
+     "name": "2024 Romanian parliamentary election",
+     "date": "2024-12-01"
+    },
+    "presidential": {
+     "name": "2025 Romanian presidential election",
+     "date": "2025-05-18"
+    },
+    "senate": {
+     "name": "2024 Romanian Senate election",
+     "date": "2024-12-01"
+    },
+    "referendum": {
+     "name": "2019 justice referendum",
+     "date": "2019-05-26"
+    }
+   },
+   "politics": {
+    "system": "Unitary semi-presidential republic",
+    "chambers": [
+     [
+      "Senate of Romania",
+      "upper",
+      134
+     ],
+     [
+      "Chamber of Deputies",
+      "lower",
+      330
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-05-18",
+      "what": "Presidential election (second round)"
+     },
+     "next": {
+      "date": "2028-11-26",
+      "what": "Legislative election (on or before; legal deadline, no date set)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Chamber of Deputies",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2024-12-01",
+      "name": "2024 Romanian legislative election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": "2028-11-30",
+      "status": "due by",
+      "name": "2028 Romanian parliamentary election (Wikipedia list: 30 Nov 2028; ATLAS says 26 Nov 2028)"
+     },
+     "system_note": "Proportional representation; the Senate is elected on the same day"
+    },
+    {
+     "type": "upper house",
+     "body": "Senate",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2024-12-01",
+      "name": "2024 Romanian legislative election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": "2028-11-30",
+      "status": "due by",
+      "name": "2028 Romanian parliamentary election"
+     },
+     "system_note": "Proportional representation; elected at the same time as the Chamber of Deputies"
+    },
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2025-05-18",
+      "name": "2025 Romanian presidential election (runoff)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Presidential election (about 2030 by five-year term; not verified)"
+     },
+     "system_note": "Two-round system; runoff if no majority in first round"
+    }
+   ],
+   "old_notes": "The 2028 legislative date conflicts between the Wikipedia list (30 Nov 2028) and ATLAS (26 Nov 2028); the later Wikipedia date is used as latest. cert_lag_days values are estimates."
+  },
+  {
+   "country": "Timor-Leste",
+   "iso3": "TLS",
+   "held": {
+    "legislative": {
+     "name": "2023 East Timorese parliamentary election",
+     "date": "2023-05-21"
+    },
+    "presidential": {
+     "name": "2022 East Timorese presidential election",
+     "date": "2022-04-19"
+    }
+   },
+   "politics": {
+    "system": "Unitary semi-presidential republic",
+    "chambers": [
+     [
+      "National Parliament of Timor-Leste",
+      "unicameral",
+      65
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2023-05-21",
+      "what": "Legislative election"
+     },
+     "next": {
+      "date": "2028",
+      "what": "Legislative election (five-year term; the VI Legislatura runs 2023–2028, no date set)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "National Parliament",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2023-05-21",
+      "name": "2023 East Timorese parliamentary election",
+      "certified": null,
+      "certified_by": "Electoral authority (not verified)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2028 East Timorese parliamentary election (May 2028 per Wikipedia)"
+     },
+     "system_note": "Closed-list proportional representation in a single national constituency (65 seats)."
+    },
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2022-03-19",
+      "name": "2022 East Timorese presidential election (first round per Wikipedia list; a runoff may have followed)",
+      "certified": null,
+      "certified_by": "Electoral authority (not verified)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2027 East Timorese presidential election (March 2027 per Wikipedia)"
+     },
+     "system_note": "Two-round system (runoff if no candidate has a majority)."
+    }
+   ],
+   "old_notes": "The presidential last date is the first round per the Wikipedia list; the runoff date was not checked. cert_lag_days is an estimate."
+  }
+ ]
+}

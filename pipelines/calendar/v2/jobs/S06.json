@@ -1,0 +1,551 @@
+{
+ "today": "2026-12-22",
+ "countries": [
+  {
+   "country": "Argentina",
+   "iso3": "ARG",
+   "held": {
+    "legislative": {
+     "name": "2025 Argentine legislative election",
+     "date": "2025-10-26"
+    },
+    "presidential": {
+     "name": "2023 Argentine general election",
+     "date": "2023-11-19"
+    },
+    "senate": {
+     "name": "2025 Argentine Senate election",
+     "date": "2025-10-26"
+    }
+   },
+   "politics": {
+    "system": "Federal presidential republic",
+    "chambers": [
+     [
+      "Argentine Senate",
+      "upper",
+      72
+     ],
+     [
+      "Argentine Chamber of Deputies",
+      "lower",
+      257
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-10-26",
+      "what": "Legislative election"
+     },
+     "next": {
+      "date": "2027-10-24",
+      "what": "General election (legislative and presidential)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2023-11-19",
+      "name": "2023 Argentine presidential election (runoff)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": "2027-10-24",
+      "earliest": null,
+      "latest": null,
+      "status": "scheduled",
+      "name": "2027 Argentine general election"
+     },
+     "system_note": "Two-round system: runoff if no candidate clears the required threshold in the first round; timing per electoral law (not checked)."
+    },
+    {
+     "type": "legislative",
+     "body": "Chamber of Deputies",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2025-10-26",
+      "name": "2025 Argentine legislative election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": "2027-10-24",
+      "earliest": null,
+      "latest": null,
+      "status": "scheduled",
+      "name": "2027 Argentine general election"
+     },
+     "system_note": "Half of the chamber renewed every two years; national list-based proportional representation by province."
+    },
+    {
+     "type": "upper house",
+     "body": "Senate",
+     "direct": true,
+     "term_years": 6,
+     "last": {
+      "date": "2025-10-26",
+      "name": "2025 Argentine legislative election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": "2027-10-24",
+      "earliest": null,
+      "latest": null,
+      "status": "scheduled",
+      "name": "2027 Argentine general election"
+     },
+     "system_note": "One third renewed every two years; three seats per province plus the capital."
+    }
+   ],
+   "old_notes": "The 2027 general election (president, half of Deputies, one third of Senate) is listed for 24 Oct 2027 in the Wikipedia calendar. Certification dates and the official results portal were not checked in this pass, so results_url is null."
+  },
+  {
+   "country": "Czechia",
+   "iso3": "CZE",
+   "held": {
+    "legislative": {
+     "name": "2025 Czech legislative election",
+     "date": "2025-10-03"
+    },
+    "presidential": {
+     "name": "2023 Czech presidential election",
+     "date": "2023-01-27"
+    },
+    "senate": {
+     "name": "2026 Czech Senate election",
+     "date": "2026-10-09"
+    }
+   },
+   "politics": {
+    "system": "Unitary parliamentary republic",
+    "chambers": [
+     [
+      "Senate of the Czech Republic",
+      "upper",
+      81
+     ],
+     [
+      "Chamber of Deputies of the Czech Republic",
+      "lower",
+      200
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-10-17",
+      "what": "Senate election (second round; 27 of 81 seats). Certification not confirmed on the sources read"
+     },
+     "next": {
+      "date": "2028",
+      "what": "Senate election (27 seats); the Chamber of Deputies is due by 2029"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Chamber of Deputies",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2025-10-03",
+      "name": "2025 Czech legislative election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "due by",
+      "name": "2029 Czech legislative election, due by Oct 2029 per ATLAS record"
+     },
+     "system_note": "Proportional representation with regional lists; early dissolution possible."
+    },
+    {
+     "type": "upper house",
+     "body": "Senate",
+     "direct": true,
+     "term_years": 6,
+     "last": {
+      "date": "2026-10-09",
+      "name": "2026 Czech Senate election (first round; runoffs 16-17 Oct 2026 per calendar)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2028 Czech Senate election (one-third)"
+     },
+     "system_note": "One-third renewed every two years; two-round majoritarian in single-member districts."
+    },
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2023-01-13",
+      "name": "2023 Czech presidential election (prior knowledge; not verified)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2028 Czech presidential election, expected January 2028 per ATLAS record"
+     },
+     "system_note": "Direct two-round election. Last presidential date from prior knowledge, not checked."
+    }
+   ],
+   "old_notes": "Senate first round 2026-10-09 and runoffs 16-17 Oct 2026 per the 2026 calendar. Certification not checked. Presidential date is from prior knowledge."
+  },
+  {
+   "country": "Guam",
+   "iso3": "GUM",
+   "held": {
+    "legislative": {
+     "name": "2024 Guamanian legislative election",
+     "date": "2024-11-05"
+    },
+    "presidential": {
+     "name": "2022 Guamanian gubernatorial election",
+     "date": "2022-11-08"
+    }
+   },
+   "politics": {
+    "system": "Devolved presidential dependency within a federal republic",
+    "chambers": [
+     [
+      "Legislature of Guam",
+      "unicameral",
+      15
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-11-03",
+      "what": "Gubernatorial election (unofficial results, not yet certified)"
+     },
+     "next": {
+      "date": "2028-11",
+      "what": "Legislative election (Legislature of Guam; Guam law sets the first Tuesday of November)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "governor",
+     "body": "Governor of Guam",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2026-11-03",
+      "name": "2026 Guam gubernatorial election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2030 Guam gubernatorial election (4-year term; date not checked)"
+     },
+     "system_note": "Governor and lieutenant governor run as a joint slate; a runoff is held if no slate gets a majority (Guam Code per The Green Papers, not re-checked)."
+    },
+    {
+     "type": "legislative",
+     "body": "Legislature of Guam",
+     "direct": true,
+     "term_years": 2,
+     "last": {
+      "date": "2026-11-03",
+      "name": "2026 Guamanian legislative election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2028 Guam legislative election (2-year terms; ATLAS input: Nov 2028)"
+     },
+     "system_note": "Unicameral; 15 senators in 2026, elected at-large in one district (not checked)."
+    },
+    {
+     "type": "legislative",
+     "body": "US House of Representatives (Guam delegate, non-voting)",
+     "direct": true,
+     "term_years": 2,
+     "last": {
+      "date": "2026-11-03",
+      "name": "2026 United States House of Representatives election in Guam",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2028 Guam delegate election (2-year term; ATLAS input: Nov 2028)"
+     },
+     "system_note": "Non-voting delegate to the US House; a federal seat held by Guam voters."
+    }
+   ],
+   "old_notes": "The Nov 3 2026 results were reported as unofficial (Guam Election Commission unofficial summary dated 4 Nov 2026, per Wikipedia). Official certification not confirmed, so certified is null. Reports say Republican Vicente Ada won the governorship; the Wikipedia page is the source. Dates after 2026 are based on the 2-year and 4-year terms; ATLAS input lists 2028-11."
+  },
+  {
+   "country": "Lesotho",
+   "iso3": "LSO",
+   "held": {
+    "legislative": {
+     "name": "2022 Lesotho general election",
+     "date": "2022-10-07"
+    }
+   },
+   "politics": {
+    "system": "Unitary parliamentary constitutional monarchy",
+    "chambers": [
+     [
+      "Senate of Lesotho",
+      "upper",
+      33
+     ],
+     [
+      "National Assembly",
+      "lower",
+      120
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2022-10-07",
+      "what": "General election (National Assembly)"
+     },
+     "next": {
+      "date": "2027-10",
+      "what": "General election (National Assembly); no date set, legal deadline five years after 7 October 2022"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "National Assembly",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2022-10-07",
+      "name": "2022 Lesotho general election (National Assembly)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2027 Lesotho general election (expected Oct 2027)"
+     },
+     "system_note": "Mixed-member proportional system (constituency and PR seats)."
+    }
+   ],
+   "old_notes": "Next general election is listed as Oct 2027 (Wikipedia list and 2027 calendar), so the exact date is null. The Senate is indirectly chosen (principal chiefs and appointees) and is not included. Results URL not verified."
+  },
+  {
+   "country": "Niger",
+   "iso3": "NER",
+   "held": {},
+   "politics": {
+    "system": "Unitary semi-presidential republic under a military junta",
+    "chambers": [],
+    "elections": {
+     "last": {
+      "date": "2021-02-21",
+      "what": "Presidential election (second round)"
+     },
+     "next": {
+      "date": "2030",
+      "what": "End of the five-year transition from the March 2025 charter (no election date set)"
+     }
+    }
+   },
+   "old": [],
+   "old_notes": "No national elections are scheduled. The junta's charter, as stated in the job, allows a transition of up to five years from March 2025, so no date exists. Last competitive national elections were in 2020-21 (presidential runoff 21 February 2021, per the job). Do not treat any date as scheduled."
+  },
+  {
+   "country": "Sierra Leone",
+   "iso3": "SLE",
+   "held": {
+    "legislative": {
+     "name": "2023 Sierra Leonean parliamentary election",
+     "date": "2023-06-24"
+    },
+    "presidential": {
+     "name": "2023 Sierra Leonean presidential election",
+     "date": "2023-06-24"
+    }
+   },
+   "politics": {
+    "system": "Presidential republic",
+    "chambers": [
+     [
+      "Parliament of Sierra Leone",
+      "unicameral",
+      149
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2023-06-24",
+      "what": "General election (presidential and parliamentary)"
+     },
+     "next": {
+      "date": "2028",
+      "what": "General election (presidential and parliamentary); no date set, 2028 per Wikipedia (five-year term)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Parliament",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2023-06-24",
+      "name": "2023 Sierra Leonean general election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "General election (Wikipedia: Jun 2028)"
+     },
+     "system_note": "First-past-the-post in single-member constituencies, plus proportional seats (not verified)"
+    },
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2023-06-24",
+      "name": "2023 Sierra Leonean general election (presidential)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "General election (Wikipedia: Jun 2028)"
+     },
+     "system_note": "Absolute majority (55 percent per the constitution as recalled, not verified); runoff if not met"
+    }
+   ],
+   "old_notes": "Next date is month-only in Wikipedia. Certification not verified."
+  },
+  {
+   "country": "Turkey",
+   "iso3": "TUR",
+   "held": {
+    "legislative": {
+     "name": "2023 Turkish parliamentary election",
+     "date": "2023-05-14"
+    },
+    "presidential": {
+     "name": "2023 Turkish presidential election",
+     "date": "2023-05-28"
+    },
+    "referendum": {
+     "name": "2017 Turkish constitutional referendum",
+     "date": "2017-04-16"
+    }
+   },
+   "politics": {
+    "system": "Unitary presidential republic",
+    "chambers": [
+     [
+      "Grand National Assembly of Turkey",
+      "unicameral",
+      600
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2023-05-28",
+      "what": "Presidential election (second round); legislative election was held 14 May 2023"
+     },
+     "next": {
+      "date": "2028",
+      "what": "Presidential and legislative elections (year only; no date set)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Grand National Assembly",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2023-05-14",
+      "name": "2023 Turkish parliamentary election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": "2028-05-07",
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Grand National Assembly election (Wikipedia: 7 May 2028)"
+     },
+     "system_note": "D'Hondt proportional representation with a national threshold; early elections possible"
+    },
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2023-05-28",
+      "name": "2023 Turkish presidential election (runoff)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": "2028-05-14",
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2028 Turkish presidential election (Wikipedia: 14 May 2028)"
+     },
+     "system_note": "Two-round: runoff between top two if no candidate reaches 50 percent plus one in the first round"
+    }
+   ],
+   "old_notes": "Wikipedia dates the next legislative vote 7 May 2028 and the presidential vote 14 May 2028. The ATLAS hint says no later than 7 May 2028. Certification not verified."
+  }
+ ]
+}

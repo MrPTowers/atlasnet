@@ -1,0 +1,461 @@
+{
+ "today": "2026-12-22",
+ "countries": [
+  {
+   "country": "Australia",
+   "iso3": "AUS",
+   "held": {
+    "legislative": {
+     "name": "2025 Australian federal election",
+     "date": "2025-05-03"
+    },
+    "senate": {
+     "name": "2025 Australian half-Senate election",
+     "date": "2025-05-03"
+    },
+    "referendum": {
+     "name": "2023 Indigenous Voice to Parliament referendum",
+     "date": "2023-10-14"
+    }
+   },
+   "politics": {
+    "system": "Federal parliamentary constitutional monarchy (bicameral)",
+    "chambers": [
+     [
+      "Australian Senate",
+      "upper",
+      76
+     ],
+     [
+      "Australian House of Representatives",
+      "lower",
+      150
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2025-05-03",
+      "what": "Federal election (House of Representatives and half Senate)"
+     },
+     "next": {
+      "date": "2028",
+      "what": "Federal election; no date set. House of Representatives expires three years after its first sitting (22 July 2025), so by 21 July 2028 (Constitution s.28)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "House of Representatives",
+     "direct": true,
+     "term_years": 3,
+     "last": {
+      "date": "2025-05-03",
+      "name": "2025 Australian federal election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": "2028-09-23",
+      "status": "due by",
+      "name": "2028 Australian federal election (House), due by 23 Sep 2028 per ATLAS record"
+     },
+     "system_note": "Preferential (instant-runoff) voting in single-member divisions; compulsory voting. Early dissolution possible."
+    },
+    {
+     "type": "upper house",
+     "body": "Senate",
+     "direct": true,
+     "term_years": 6,
+     "last": {
+      "date": "2025-05-03",
+      "name": "2025 Australian federal election (half-Senate)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": "2028-05-20",
+      "status": "due by",
+      "name": "2028 half-Senate election, due by 20 May 2028 per ATLAS record"
+     },
+     "system_note": "Half of the Senate renewed at each election; state-based proportional voting (single transferable vote). Election date not verified."
+    }
+   ],
+   "old_notes": "Certification and cert lag not checked in this run. House and Senate dates are ATLAS record bounds, not verified against a source."
+  },
+  {
+   "country": "DR Congo",
+   "iso3": "COD",
+   "held": {
+    "presidential": {
+     "name": "2023 Democratic Republic of the Congo presidential election",
+     "date": "2023-12-20"
+    }
+   },
+   "politics": {
+    "system": "Unitary semi-presidential republic",
+    "chambers": [
+     [
+      "Senate",
+      "upper",
+      109
+     ],
+     [
+      "National Assembly",
+      "lower",
+      500
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2023-12-20",
+      "what": "General election (presidential, legislative, provincial)"
+     },
+     "next": {
+      "date": "2028",
+      "what": "General election (presidential and legislative); term ends 2028, no date set"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "National Assembly",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2023-12-20",
+      "name": "2023 Democratic Republic of the Congo general election",
+      "certified": null,
+      "certified_by": "Independent National Electoral Commission (CENI)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2028 general election (December 2028 per Wikipedia)"
+     },
+     "system_note": "Proportional representation (details not checked). A special round was held in some constituencies on 2024-12-15 (ATLAS)."
+    },
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2023-12-20",
+      "name": "2023 Democratic Republic of the Congo general election",
+      "certified": null,
+      "certified_by": "Constitutional Court"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2028 presidential election (December 2028 per Wikipedia)"
+     },
+     "system_note": "Two-round system (runoff if no candidate reaches a majority)."
+    }
+   ],
+   "old_notes": "The Senate is chosen indirectly and is not included. Public reports of a possible third term or a delayed 2028 vote were found in a news headline but not verified. cert_lag_days is an estimate."
+  },
+  {
+   "country": "Guinea",
+   "iso3": "GIN",
+   "held": {
+    "presidential": {
+     "name": "2025 Guinean presidential election",
+     "date": "2025-12-28"
+    },
+    "referendum": {
+     "name": "2025 Guinean constitutional referendum",
+     "date": "2025-09-21"
+    }
+   },
+   "politics": {
+    "system": "Unitary presidential republic",
+    "chambers": [
+     [
+      "Senate of Guinea",
+      "upper",
+      87
+     ],
+     [
+      "National Assembly",
+      "lower",
+      147
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2026-05-31",
+      "what": "Legislative election"
+     },
+     "next": {
+      "date": null,
+      "what": "No date found for the next national legislative or presidential election"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "National Assembly",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2026-05-31",
+      "name": "2026 Guinean legislative election (per ATLAS record)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Next legislative election, expected 2031 (inferred)"
+     },
+     "system_note": "Electoral details not checked. Earlier scheduled dates were postponed; treated as not fixed."
+    },
+    {
+     "type": "upper house",
+     "body": "Senate",
+     "direct": false,
+     "term_years": null,
+     "last": {
+      "date": null,
+      "name": "No earlier Senate election recorded in sources checked",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": "2026-12-20",
+      "earliest": null,
+      "latest": null,
+      "status": "scheduled",
+      "name": "2026 Guinean Senate election"
+     },
+     "system_note": "Indirect election (method not checked)."
+    }
+   ],
+   "old_notes": "2026 calendar lists a Guinean Senate election on 20 Dec 2026 and a National Assembly vote on 31 May 2026. Certification not checked. Presidential election not covered. Wikipedia list reference is stale for this country."
+  },
+  {
+   "country": "Lithuania",
+   "iso3": "LTU",
+   "held": {
+    "legislative": {
+     "name": "2024 Lithuanian parliamentary election",
+     "date": "2024-10-13"
+    },
+    "presidential": {
+     "name": "2024 Lithuanian presidential election",
+     "date": "2024-05-26"
+    },
+    "referendum": {
+     "name": "2024 Lithuanian constitutional referendum",
+     "date": "2024-05-12"
+    }
+   },
+   "politics": {
+    "system": "Unitary semi-presidential republic",
+    "chambers": [
+     [
+      "Seimas",
+      "unicameral",
+      141
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2024-10-13",
+      "what": "Parliamentary election (first round; runoff 27 Oct 2024)"
+     },
+     "next": {
+      "date": "2028-10-08",
+      "what": "Parliamentary election (expected date per Wikipedia; four-year term)"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "Seimas",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2024-10-27",
+      "name": "2024 Lithuanian parliamentary election (second round; first round 13 Oct 2024)",
+      "certified": null,
+      "certified_by": "Central Electoral Commission"
+     },
+     "next": {
+      "date": "2028-10-08",
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2028 Lithuanian parliamentary election"
+     },
+     "system_note": "mixed-member: 71 single-member constituencies (two-round) plus 70 by proportional list; the 2024 vote was decided in a second round"
+    },
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2024-05-12",
+      "name": "2024 Lithuanian presidential election",
+      "certified": null,
+      "certified_by": "Central Electoral Commission"
+     },
+     "next": {
+      "date": "2029-05-13",
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2029 Lithuanian presidential election"
+     },
+     "system_note": "two-round; runoff if no candidate exceeds 50% in first round"
+    }
+   ],
+   "old_notes": "ATLAS input gave the 2024 last date as the second round; Wikipedia's list gives 13 Oct 2024 as the first round, so both are noted. Next dates from Wikipedia's next-elections list. Certification not checked."
+  },
+  {
+   "country": "Norfolk Island",
+   "iso3": "NFK",
+   "held": {},
+   "politics": {
+    "system": "Non-self-governing territory of Australia, administered by an appointed Administrator",
+    "chambers": [],
+    "elections": {
+     "last": {
+      "date": null,
+      "what": "no national election held in the territory"
+     },
+     "next": {
+      "date": null,
+      "what": "no national election"
+     }
+    }
+   },
+   "old": [],
+   "old_notes": "No current elected national or territorial legislature; the Norfolk Island Regional Council was abolished after its 2016 election. ATLAS input mentions a 20 Mar 2027 election of a five-member Transition Assembly (advisory body). Not verified in Wikipedia calendars consulted and not listed as an election here because it is advisory. Check Australian federal sources before relying on it."
+  },
+  {
+   "country": "Slovakia",
+   "iso3": "SVK",
+   "held": {
+    "legislative": {
+     "name": "2023 Slovak parliamentary election",
+     "date": "2023-09-30"
+    },
+    "presidential": {
+     "name": "2024 Slovak presidential election",
+     "date": "2024-04-06"
+    },
+    "referendum": {
+     "name": "2026 Slovak referendum",
+     "date": "2026-07-04"
+    }
+   },
+   "politics": {
+    "system": "Unitary parliamentary republic",
+    "chambers": [
+     [
+      "National Council of Slovakia",
+      "unicameral",
+      150
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2023-09-30",
+      "what": "Legislative election (National Council)"
+     },
+     "next": {
+      "date": "2027-09-25",
+      "what": "Legislative election; legal deadline (by 25 Sep 2027), no date set"
+     }
+    }
+   },
+   "old": [
+    {
+     "type": "legislative",
+     "body": "National Council (Narodna rada)",
+     "direct": true,
+     "term_years": 4,
+     "last": {
+      "date": "2023-09-30",
+      "name": "2023 Slovak parliamentary election",
+      "certified": null,
+      "certified_by": "Statistical Office (not verified)"
+     },
+     "next": {
+      "date": "2027-09-25",
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2027 Slovak parliamentary election"
+     },
+     "system_note": "Closed-list proportional representation in a single nationwide constituency with a threshold (figure not checked). Early elections are possible."
+    },
+    {
+     "type": "presidential",
+     "body": "President",
+     "direct": true,
+     "term_years": 5,
+     "last": {
+      "date": "2024-04-06",
+      "name": "2024 Slovak presidential election (runoff; first round 2024-03-23)",
+      "certified": null,
+      "certified_by": "Statistical Office (not verified)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2029 presidential election (March 2029 per Wikipedia)"
+     },
+     "system_note": "Two-round system (runoff if no candidate has a majority)."
+    }
+   ],
+   "old_notes": "The 2024 presidential last date is the runoff per ATLAS. Results pages are Wikipedia, since no official page was verified. cert_lag_days is an estimate."
+  },
+  {
+   "country": "Tuvalu",
+   "iso3": "TUV",
+   "held": {},
+   "politics": {
+    "system": "Constitutional monarchy",
+    "chambers": [
+     [
+      "Parliament of Tuvalu",
+      "unicameral",
+      16
+     ]
+    ],
+    "elections": {
+     "last": {
+      "date": "2024-01-26",
+      "what": "General election"
+     },
+     "next": {
+      "date": "2028",
+      "what": "Legislative election (four-year term; no date set)"
+     }
+    }
+   },
+   "old": [],
+   "old_notes": null
+  }
+ ]
+}
