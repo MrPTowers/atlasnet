@@ -1,0 +1,79 @@
+[
+ {
+  "country": "Ireland",
+  "file": "pipelines/commentary/facts/gov-ireland.json",
+  "size": "full",
+  "system": "Unitary parliamentary republic",
+  "ruling": "Fianna Fáil–Fine Gael coalition with independent TDs (35th government)",
+  "leaders": {
+   "headOfState": "Catherine Connolly",
+   "headOfGovernment": "Micheál Martin"
+  }
+ },
+ {
+  "country": "Isle of Man",
+  "file": "pipelines/commentary/facts/gov-isle-of-man.json",
+  "size": "short",
+  "system": "Parliamentary constitutional monarchy",
+  "ruling": "Council of Ministers of independent members (no party in government)",
+  "leaders": {
+   "headOfState": "Charles III",
+   "headOfGovernment": "Chris Thomas"
+  }
+ },
+ {
+  "country": "Jersey",
+  "file": "pipelines/commentary/facts/gov-jersey.json",
+  "size": "short",
+  "system": "Parliamentary constitutional monarchy",
+  "ruling": null,
+  "leaders": {
+   "headOfState": "Charles III",
+   "headOfGovernment": "Lyndon Farnham"
+  }
+ },
+ {
+  "country": "Guernsey",
+  "file": "pipelines/commentary/facts/gov-guernsey.json",
+  "size": "short",
+  "system": "parliamentary representative democratic British Crown dependency",
+  "ruling": "No ruling party: independent deputies govern through committees",
+  "leaders": {
+   "headOfState": "Richard Cripwell",
+   "headOfGovernment": "Lindsay de Sausmarez"
+  }
+ },
+ {
+  "country": "Monaco",
+  "file": "pipelines/commentary/facts/gov-monaco.json",
+  "size": "short",
+  "system": "Semi-constitutional monarchy",
+  "ruling": "Monegasque National Union",
+  "leaders": {
+   "headOfState": "Albert II",
+   "headOfGovernment": "Christophe Mirmand"
+  }
+ },
+ {
+  "country": "San Marino",
+  "file": "pipelines/commentary/facts/gov-san-marino.json",
+  "size": "short",
+  "system": "Unitary parliamentary republic with two joint heads of state (Captains Regent)",
+  "ruling": "Coalition: PDCS, Libera–PS, PSD and AR (Congress of State)",
+  "leaders": {
+   "headOfState": "Gerardo Giovagnoli and William Casali",
+   "headOfGovernment": "Luca Beccari"
+  }
+ },
+ {
+  "country": "Vatican",
+  "file": "pipelines/commentary/facts/gov-vatican.json",
+  "size": "short",
+  "system": "Unitary theocratic elective absolute monarchy",
+  "ruling": "Pope (absolute monarchy; no political parties)",
+  "leaders": {
+   "headOfState": "Leo XIV",
+   "headOfGovernment": "Raffaella Petrini"
+  }
+ }
+]

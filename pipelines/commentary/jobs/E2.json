@@ -1,0 +1,67 @@
+[
+ {
+  "country": "Netherlands",
+  "file": "pipelines/commentary/facts/gov-netherlands.json",
+  "size": "full",
+  "system": "Unitary parliamentary constitutional monarchy",
+  "ruling": "Jetten cabinet: minority coalition of D66, VVD and CDA",
+  "leaders": {
+   "headOfState": "Willem-Alexander",
+   "headOfGovernment": "Rob Jetten"
+  }
+ },
+ {
+  "country": "Belgium",
+  "file": "pipelines/commentary/facts/gov-belgium.json",
+  "size": "full",
+  "system": "Federal parliamentary constitutional monarchy",
+  "ruling": "Arizona coalition: N-VA, MR, Les Engagés, Vooruit, CD&V (caretaker)",
+  "leaders": {
+   "headOfState": "Philippe",
+   "headOfGovernment": "Bart De Wever"
+  }
+ },
+ {
+  "country": "Luxembourg",
+  "file": "pipelines/commentary/facts/gov-luxembourg.json",
+  "size": "short",
+  "system": "Unitary parliamentary constitutional monarchy",
+  "ruling": "CSV and DP coalition (Frieden government)",
+  "leaders": {
+   "headOfState": "Guillaume",
+   "headOfGovernment": "Luc Frieden"
+  }
+ },
+ {
+  "country": "Austria",
+  "file": "pipelines/commentary/facts/gov-austria.json",
+  "size": "full",
+  "system": "Federal parliamentary republic",
+  "ruling": "ÖVP–SPÖ–NEOS coalition (Stocker government)",
+  "leaders": {
+   "headOfState": "Alexander Van der Bellen",
+   "headOfGovernment": "Christian Stocker"
+  }
+ },
+ {
+  "country": "Switzerland",
+  "file": "pipelines/commentary/facts/gov-switzerland.json",
+  "size": "full",
+  "system": "Federal assembly-independent directorial republic",
+  "ruling": "Federal Council: SVP, FDP, SP and The Centre",
+  "leaders": {
+   "headOfState": "Guy Parmelin"
+  }
+ },
+ {
+  "country": "Liechtenstein",
+  "file": "pipelines/commentary/facts/gov-liechtenstein.json",
+  "size": "short",
+  "system": "Constitutional hereditary principality; parliamentary government under a semi-constitutional monarchy",
+  "ruling": "Patriotic Union (VU) and Progressive Citizens' Party (FBP) coalition",
+  "leaders": {
+   "headOfState": "Hans-Adam II",
+   "headOfGovernment": "Brigitte Haas"
+  }
+ }
+]

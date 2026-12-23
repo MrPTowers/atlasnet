@@ -1,5 +1,5 @@
-"""Build site/data/commentary/{conflicts,alliances}.json entries from pipelines/commentary/texts/*.txt.
-A text file holds blocks: '## conflicts|alliances <id>' then paragraphs. Citations: {n} = entry n of facts/<id>.json,
+"""Build site/data/commentary/{conflicts,alliances,politics}.json entries from pipelines/commentary/texts/*.txt.
+A text file holds blocks: '## conflicts|alliances <id>' or '## politics <country name>' (facts/gov-<country-name>.json) then paragraphs. Citations: {n} = entry n of facts/<id>.json,
 {other-id:n} = entry n of another fact file, {t:key} = theory.json. They are numbered in order of first use.
 Usage: python3 pipelines/commentary/build.py [--date YYYY-MM-DD]"""
 import glob
@@ -45,15 +45,17 @@ def build(i, body):
 
 
 def main():
-    out = {k: json.load(open(f'site/data/commentary/{k}.json')) for k in ('conflicts', 'alliances')}
+    out = {k: json.load(open(f'site/data/commentary/{k}.json')) for k in ('conflicts', 'alliances', 'politics')}
     ids = {'conflicts': {c['id'] for c in json.load(open('site/data/conflicts.json'))['conflicts']},
-           'alliances': {g['id'] for g in json.load(open('site/data/alliances.json'))['groups']}}
+           'alliances': {g['id'] for g in json.load(open('site/data/alliances.json'))['groups']},
+           'politics': set(json.load(open('site/data/politics.json'))['countries'])}
     for f in sorted(glob.glob(P + 'texts/*.txt')):
         for b in re.split(r'(?m)^## ', open(f).read())[1:]:
             head, body = b.split('\n', 1)
-            kind, i = head.split()
+            kind, i = head.split(' ', 1)
+            i = i.strip()
             assert i in ids[kind], i
-            e = build(i, body)
+            e = build('gov-' + i.lower().replace(' ', '-') if kind == 'politics' else i, body)
             old = out[kind]['items'].get(i)
             if old and old['text'] == e['text'] and old['sources'] == e['sources']:
                 e['date'] = old['date']

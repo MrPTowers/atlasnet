@@ -1,0 +1,35 @@
+[
+ {
+  "country": "Taiwan",
+  "file": "pipelines/commentary/facts/gov-taiwan.json",
+  "size": "full",
+  "system": "Unitary semi-presidential republic",
+  "ruling": "Democratic Progressive Party (DPP)",
+  "leaders": {
+   "headOfState": "Lai Ching-te",
+   "headOfGovernment": "Cho Jung-tai"
+  }
+ },
+ {
+  "country": "Hong Kong",
+  "file": "pipelines/commentary/facts/gov-hong-kong.json",
+  "size": "short",
+  "system": "Devolved executive-led government within a unitary state",
+  "ruling": "No ruling party (executive-led government)",
+  "leaders": {
+   "headOfState": "Xi Jinping",
+   "headOfGovernment": "John Lee"
+  }
+ },
+ {
+  "country": "Macao",
+  "file": "pipelines/commentary/facts/gov-macao.json",
+  "size": "short",
+  "system": "Special administrative region of the People's Republic of China with a chief executive system and a unicameral Legislative Assembly; no party government",
+  "ruling": "Chief Executive Sam Hou Fai (appointed by Beijing; no ruling party)",
+  "leaders": {
+   "headOfState": "Xi Jinping",
+   "headOfGovernment": "Sam Hou Fai"
+  }
+ }
+]
