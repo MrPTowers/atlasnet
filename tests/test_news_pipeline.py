@@ -14,8 +14,9 @@ CMT = {'text': f'Workers struck [1] and wages fell [2]. {WORDS}.\n\nThe ministry
 
 def story(i, cat='other', level=1, **kw):
     s = {'id': f's{i}', 'cat': cat, 'level': level, 'place': 'Paris, France', 'lat': 48.85, 'lng': 2.35, 'countries': ['France'],
-         'headline': 'h', 'summary': 's', 'why': 'w', 'sources': [{'name': 'Src', 'url': U}]}
+         'headline': 'h', 'summary': 's', 'why': 'w', 'sources': [{'name': 'Src', 'url': U, 'date': '2026-12-20'}]}
     if level > 1:
+        s['sources'].append({'name': 'Two', 'url': 'https://example.com/', 'date': '2026-12-10'})
         s['commentary'] = copy.deepcopy(CMT)
     s.update(kw)
     return s
@@ -47,7 +48,35 @@ def test_unknown_cat_country_and_count():
     d['stories'][1]['countries'] = ['Gaul']
     e = errs(d)
     assert any('unknown cat' in x for x in e) and any("'Gaul'" in x for x in e)
-    assert any('stories (16-24)' in x for x in errs(day(n=10, quota=5)))
+    assert any('stories (16-24' in x for x in errs(day(n=10, quota=5)))
+
+
+def test_short_day_needs_a_reason():
+    assert any('shortDay' in e for e in errs(day(n=10)))
+    assert errs(day(n=10, shortDay='Holiday: few fresh, checkable stories.')) == []
+    assert any('stories (16-24' in e for e in errs(day(n=7, shortDay='x')))
+    assert 'shortDay' not in M.merge({'days': []}, day(n=10, shortDay='x'))['days'][0]
+
+
+def test_sources_are_dated_and_fresh():
+    d = day()
+    src = d['stories'][0]['sources'][0]
+    src['date'] = '2026-12-18'
+    assert errs(d) == []
+    src['date'] = '2026-12-17'
+    assert any('4 days old' in e for e in errs(d))
+    src['date'] = '2026-12-25'
+    assert any('dated after the day' in e for e in errs(d))
+    del src['date']
+    assert any('publication date' in e for e in errs(d))
+
+
+def test_major_stories_need_two_outlets():
+    d = day()
+    d['stories'][6] = story(6, level=2)
+    assert errs(d) == []
+    d['stories'][6]['sources'][1]['url'] = U + 'other-page'
+    assert any('2 different outlets' in e for e in errs(d))
 
 
 def test_commentary_required_for_major_only():
@@ -78,7 +107,7 @@ def test_state_media_must_be_attributed():
     assert any('state media [1]' in x for x in errs(d))
     s['commentary']['text'] = s['commentary']['text'].replace('Workers struck [1]', 'Beijing says workers struck [1]')
     assert errs(d) == []
-    s['sources'] = [{'name': 'TASS', 'url': 'https://tass.com/x'}]
+    s['sources'] = [{'name': 'TASS', 'url': 'https://tass.com/x', 'date': '2026-12-21'}]
     assert any('every source is state media' in x for x in errs(d))
 
 

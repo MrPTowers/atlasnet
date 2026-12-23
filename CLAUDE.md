@@ -63,7 +63,7 @@ pipelines/
   calendar/   CALENDAR.md (helper rules), merge.py, calendar_status.py, election-calendar.md
   heraldry/   fetch.py [countries.json] (Wikidata P94/P237/P158 -> Commons thumbnails, manifest.json, gaps.md), greyscale.py (raw -> grey/<country>.png), build_site.py (grey PNGs -> sheets + arms.json)
   map/        build_countries.py (Natural Earth 1:50m shapes for fills/picking), build_boot_image.py (earth-gray.jpg), build_places_lists.py (cities.json, country-names.json), build_regions_all.py (every region file via the three region builders; keeps fallback ids), build_borders10.py (1:10m lines), build_tiles.py (relief tile packs), places.py (main-landmass centres + capitals -> capitals.json; used by heraldry/build_site.py)
-  news/       NEWS.md (nightly rules: ~20 stories, quota of 5+ labour/climate, factual story fields, cited commentary on level 2-3, state media only as a quoted government view), merge_news.py (validates a day file in news/work/ and merges it into site/data/news.json, newest 7 days); make_news.py = old initial builder
+  news/       NEWS.md (nightly rules: ~20 stories, quota of 5+ labour/climate, factual story fields, nothing older than 3 days, two outlets and cited commentary on level 2-3, state media only as a quoted government view), merge_news.py (validates a day file in news/work/ and merges it into site/data/news.json, newest 7 days); make_news.py = old initial builder
 tests/        Playwright screenshot + frame-timing scripts (headless Chrome + SwiftShader); perf_tiles.py compares an old index.html with the current one; perf_fly.py times camera flights between selected countries (frame times, createImageBitmap, unpainted-tile frames; `gpu` uses the real GPU);
               pytest suites: test_ally_ui.py (Alliances, needs the :8765 server), test_arms_ui.py + test_arms_pipeline.py (coat of arms; perf_arms.py times it), test_stack_ui.py (stacked markers; perf_stack.py times cycling), test_alliances_pipeline.py, test_mil_merge.py; perf_ally.py times timeline play;
               test_conflicts_pipeline.py + test_conflicts_v2_pipeline.py + test_conf_ui.py (Conflict mode; perf_conf.py times enter/select/deselect); test_patch_ui.py (selection and timeline patches instead of full repaints);
@@ -116,7 +116,7 @@ Uriel's upstream tasks (nightly news, monthly conflict refresh, monthly politics
 | ATLAS nightly news (socialist edition) | daily 7:30 PM | Sonnet 5.5 orchestrator + Haiku helpers, no connectors; follows pipelines/news/NEWS.md, validates with merge_news.py, commits site/data/news.json + the day file to `main` and pushes (no Claude credit) |
 | ATLAS weekly conflicts check (socialist edition) | Mondays 9:00 AM (from 2026-12-28) | Sonnet 5.5, no connectors; follows pipelines/conflicts/v2/WEEKLY.md: 8 entries per run, longest unchecked first, plus up to 2 new conflicts, as one pull request for MrPTowers to review (never merges, never pushes to `main`) |
 
-Both run in the "Default" cloud environment, which must allow all network domains: with the restricted setting no source opens and the runs stop (#11).
+Both run in the "ATLAS" cloud environment (network access: Full; with a restricted environment such as "Default" no source opens and the runs stop, #11). They also need the Claude GitHub App installed on `MrPTowers/atlasnet`, or their pushes are refused.
 
 Planned, each to be confirmed with MrPTowers before creating:
 

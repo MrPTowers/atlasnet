@@ -16,6 +16,8 @@ SITE = ROOT / 'site'
 CATS = {'conflict', 'diplomacy', 'trade', 'elections', 'labour', 'climate', 'other'}
 QUOTA_CATS = {'labour', 'climate'}
 QUOTA = 5
+MAX_AGE = 3        # days between a story's newest source and the day's date
+MIN_STORIES = 8    # under 16 needs a shortDay reason
 STATE_MEDIA = {'granma.cu', 'xinhuanet.com', 'news.cn', 'globaltimes.cn', 'chinadaily.com.cn', 'cgtn.com', 'kcna.kp',
                'rt.com', 'tass.com', 'tass.ru', 'sputnikglobe.com', 'presstv.ir', 'irna.ir', 'sana.sy', 'telesurtv.net',
                'prensa-latina.cu'}
@@ -46,6 +48,19 @@ def check_sources(src, where, errs):
         if not isinstance(x, dict) or not x.get('name') or not good_url(x.get('url')):
             errs.append(f'{where}: source {i + 1} needs a name and an http(s) url')
     return src
+
+
+def check_dates(src, where, today, errs):
+    ages = []
+    for i, x in enumerate(src):
+        try:
+            ages.append((today - datetime.strptime(x['date'], '%Y-%m-%d').date()).days)
+        except (KeyError, TypeError, ValueError):
+            errs.append(f'{where}: source {i + 1} needs its publication date (YYYY-MM-DD)')
+    if ages and min(ages) < -1:
+        errs.append(f'{where}: a source is dated after the day')
+    elif ages and min(ages) > MAX_AGE:
+        errs.append(f'{where}: newest source is {min(ages)} days old (at most {MAX_AGE})')
 
 
 def sentences(text):
@@ -91,8 +106,13 @@ def validate(day, names, conflicts):
     st = day.get('stories')
     if not isinstance(st, list) or not st:
         return ['day: no stories']
-    if not 16 <= len(st) <= 24:
-        errs.append(f'day: {len(st)} stories (16-24)')
+    try:
+        today = datetime.strptime(date, '%Y-%m-%d').date()
+    except ValueError:
+        return ['day: date is not a real date']
+    short = isinstance(day.get('shortDay'), str) and day['shortDay'].strip()
+    if not (MIN_STORIES if short else 16) <= len(st) <= 24:
+        errs.append(f'day: {len(st)} stories (16-24; {MIN_STORIES}-15 only with a shortDay reason)')
     ids = set()
     for k, s in enumerate(st):
         w = f'story {k + 1} ({s.get("id", "?")})'
@@ -122,6 +142,9 @@ def validate(day, names, conflicts):
         src = check_sources(s.get('sources'), w, errs)
         if src and all(is_state(x.get('url', '')) for x in src):
             errs.append(f'{w}: every source is state media; add an independent one')
+        check_dates(src, w, today, errs)
+        if s.get('level') in (2, 3) and src and len({host(x.get('url', '')) for x in src if isinstance(x, dict)}) < 2:
+            errs.append(f'{w}: level {s["level"]} story needs sources from 2 different outlets')
         for cid in s.get('conflict') or []:
             c = conflicts.get(cid)
             if c is None:
@@ -147,7 +170,7 @@ def validate(day, names, conflicts):
 def merge(news, day, now=None):
     now = now or datetime.now(AST)
     by = {d['date']: d for d in news.get('days', [])}
-    out = {k: v for k, v in day.items() if k != 'quotaShort'}
+    out = {k: v for k, v in day.items() if k not in ('quotaShort', 'shortDay')}
     for s in out['stories']:
         s.setdefault('space', False)
         s.setdefault('thread', [])

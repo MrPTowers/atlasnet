@@ -4,7 +4,7 @@ The nightly run (cloud scheduled task, 7:30 PM America/Puerto_Rico) builds one d
 
 ## Roles
 
-- **Orchestrator (Sonnet 5.5, the scheduled task's model):** splits the world into helper jobs, picks the day's ~20 stories, checks every helper claim against its source, writes `pipelines/news/work/<date>.json`, runs `merge_news.py`, commits.
+- **Orchestrator (Sonnet 5.5, the scheduled task's model):** splits the world into helper jobs, picks the day's ~20 stories, sets their levels, opens the sources and checks the helpers' claims (see Checking), writes `pipelines/news/work/<date>.json`, runs `merge_news.py`, commits.
 - **Helpers (Haiku, `effort: low`, parallel, background):** one job per region or topic. Each returns candidate stories in the schema below, with a source URL for every claim. Helpers must not create reminders or scheduled tasks.
   Suggested jobs: Americas, Europe, Middle East & North Africa, Sub-Saharan Africa, Asia-Pacific, Labour & social (worldwide), Climate & environment (worldwide), Commentary (writes the commentary for the chosen level 2–3 stories, after selection).
 
@@ -15,10 +15,20 @@ The nightly run (cloud scheduled task, 7:30 PM America/Puerto_Rico) builds one d
 
 ## Story selection
 
-- About 20 stories a day (16–24). Levels: 3 = major (global significance, mass casualties, change of government), 2 = significant, 1 = minor.
+- About 20 stories a day (16–24). A quiet day may have fewer (never under 8): set `shortDay` in the day file to a sentence saying why. Never fill up with old or unchecked stories.
+- **Nothing older than 3 days.** The event, or a real new development in it, happened within 3 days of the day's date, and at least one source was published in that window. A feature, anniversary piece or round-up published now about older events does not count. Every story source carries its publication date (`date`); open the page to read it, never guess it from a search result.
+- Levels: 3 = major (global significance, mass casualties, change of government), 2 = significant, 1 = minor. **Set every level from the event alone, before any commentary is considered.** Never lower a level because commentary or a second source is missing: find it, or drop the story and name it in the final report.
+- **Level 2 and 3 stories need at least two sources from different outlets.** Two sites carrying the same agency text count as one.
 - **Quota: at least 5 stories in `labour` or `climate`.** Inequality stories (wealth, tax, housing, welfare, poverty) are filed under `labour`. If a day really has fewer than 5 sourced stories in those categories, set `quotaShort` in the day file to a sentence saying why; the validator otherwise refuses the day.
 - Weight toward stories that matter to working people: strikes and labour disputes, wages and cost of living, housing, public services, privatisation, union rights, inequality and tax justice, climate impacts and policy, the human cost of wars, arms sales, sanctions' effects on civilians, decolonisation and self-determination.
 - Still cover the day's major world news (wars, elections, diplomacy, trade). The quota adds to the news, it doesn't replace it.
+
+## Checking (orchestrator, before the merge)
+
+- Level 2 and 3: open every story source and compare each figure, name, date and quote with the page. Level 1: open at least one source.
+- A claim the page doesn't support is corrected or removed; a story whose page can't be opened needs another source or is dropped.
+- Where sources give different figures, name both and who gives them.
+- The final report lists what was dropped and why.
 
 ## Categories (`cat`)
 
@@ -39,7 +49,7 @@ The nightly run (cloud scheduled task, 7:30 PM America/Puerto_Rico) builds one d
  "place": "City, Country", "lat": 48.85, "lng": 2.35,
  "countries": ["France"],
  "headline": "...", "summary": "3–4 sentences, factual", "why": "1 sentence, factual",
- "sources": [{"name": "Outlet", "url": "https://..."}],
+ "sources": [{"name": "Outlet", "url": "https://...", "date": "YYYY-MM-DD"}],
  "space": false, "thread": [],
  "conflict": ["conflict-id"],
  "commentary": {"text": "Paragraph one [1] ... [2].\n\nParagraph two ... [3].", "date": "YYYY-MM-DD",
@@ -61,7 +71,7 @@ The nightly run (cloud scheduled task, 7:30 PM America/Puerto_Rico) builds one d
 
 ## Day file and merge
 
-`pipelines/news/work/<date>.json` = `{"date": "YYYY-MM-DD", "stories": [...], "quotaShort": null}`. Then:
+`pipelines/news/work/<date>.json` = `{"date": "YYYY-MM-DD", "stories": [...], "quotaShort": null, "shortDay": null}`. Then:
 
 ```
 python pipelines/news/merge_news.py pipelines/news/work/<date>.json
