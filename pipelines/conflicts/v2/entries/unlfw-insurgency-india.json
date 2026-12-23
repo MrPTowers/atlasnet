@@ -1,0 +1,78 @@
+{
+ "id": "unlfw-insurgency-india",
+ "aliases": [],
+ "ucdp": [
+  13653
+ ],
+ "name": "India: northeast insurgency (UNLFW)",
+ "type": "intrastate",
+ "countries": [
+  "India"
+ ],
+ "centre": [
+  93.9,
+  24.8
+ ],
+ "start": {
+  "date": "2015-04-19",
+  "label": "start recorded by the Uppsala conflict database",
+  "src": "https://ucdp.uu.se/conflict/13653"
+ },
+ "roots": null,
+ "phase": null,
+ "summary": "The Government of India faces the United Liberation Front of Western Southeast Asia (UNLFW), an umbrella of separatist armed groups in Northeast India and West Bengal. Reporting from 2026 found arrests and weapons seizures in Manipur, but these concern separate UNLF factions (UNLF-P, Koireng-led UNLF), not confirmed UNLFW operations.",
+ "summarySrc": [
+  "https://ucdp.uu.se/conflict/13653",
+  "https://www.thesangaiexpress.com/Encyc/2026/2/9/by-our-staff-reporter-imphal-feb-8-the-military-affairs-committee-mac-of-koireng-led-unlf-has-claimed-that-the.html"
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "role": "blue",
+   "basis": "The General Assembly accepted the credentials of India's government for its 80th session (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "Government of India",
+     "n": "India",
+     "kind": "state",
+     "src": "https://ucdp.uu.se/conflict/13653"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "role": "red",
+   "basis": "Armed group fighting the government that holds India's UN seat (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "United Liberation Front of Western Southeast Asia (UNLFW)",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://ucdp.uu.se/conflict/13653"
+    }
+   ]
+  }
+ ],
+ "backers": [],
+ "support": [],
+ "casualties": [],
+ "control": {
+  "method": "none",
+  "asOf": null,
+  "rest": null,
+  "restSrc": null,
+  "srcName": null,
+  "src": null,
+  "licence": null,
+  "areas": []
+ },
+ "sources": [
+  "https://ucdp.uu.se/conflict/13653",
+  "https://www.thesangaiexpress.com/Encyc/2026/2/9/by-our-staff-reporter-imphal-feb-8-the-military-affairs-committee-mac-of-koireng-led-unlf-has-claimed-that-the.html"
+ ],
+ "frozenBasis": null,
+ "checked": "2026-12-05",
+ "notes": null
+}

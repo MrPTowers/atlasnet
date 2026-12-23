@@ -1,0 +1,94 @@
+{
+ "id": "israel-and-yemen-houthi-controlled-yemen-strikes-and-missile-attacks",
+ "aliases": [],
+ "ucdp": [
+  16470
+ ],
+ "name": "Israel–Houthi strikes",
+ "type": "interstate",
+ "countries": [
+  "Israel",
+  "Yemen"
+ ],
+ "centre": [
+  44.2,
+  15.4
+ ],
+ "start": {
+  "date": "2023-10",
+  "label": "Houthis begin launching missiles and drones towards Israel after the Gaza war starts",
+  "src": "https://www.aljazeera.com/news/2023/10/31/israel-says-it-shot-down-aerial-target-near-red-sea-city-of-eilat"
+ },
+ "roots": null,
+ "phase": null,
+ "summary": "The Houthis have fired missiles and drones at Israel since October 2023, after the war in Gaza began, and Israel has struck Houthi-held Yemen. Attacks paused after the Gaza ceasefire of October 2025 and resumed on 28 March 2026.",
+ "summarySrc": [
+  "https://www.congress.gov/crs_external_products/IF/HTML/IF12581.html",
+  "https://www.aljazeera.com/news/2023/10/31/israel-says-it-shot-down-aerial-target-near-red-sea-city-of-eilat"
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "role": "grey1",
+   "basis": null,
+   "basisSrc": null,
+   "parties": [
+    {
+     "name": "Israel",
+     "n": "Israel",
+     "kind": "state",
+     "src": "https://ucdp.uu.se/conflict/16470"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "role": "grey2",
+   "basis": null,
+   "basisSrc": null,
+   "parties": [
+    {
+     "name": "Houthi authorities (Ansar Allah), recorded by UCDP as Government of Yemen (North Yemen)",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://www.aljazeera.com/news/2026/9/5/at-least-four-killed-in-houthi-missile-strike-near-yemens-taiz"
+    }
+   ]
+  }
+ ],
+ "backers": [],
+ "support": [],
+ "casualties": [
+  {
+   "type": "civilians_killed",
+   "value": 4,
+   "low": null,
+   "high": null,
+   "period": "single Houthi missile strike on a road south of Taiz, 2026-09-05",
+   "asOf": "2026-09-05",
+   "srcName": "Saba (Yemen state news agency), cited by Al Jazeera",
+   "src": "https://www.aljazeera.com/news/2026/9/5/at-least-four-killed-in-houthi-missile-strike-near-yemens-taiz"
+  }
+ ],
+ "control": {
+  "method": "none",
+  "asOf": null,
+  "rest": null,
+  "restSrc": null,
+  "srcName": null,
+  "src": null,
+  "licence": null,
+  "areas": []
+ },
+ "sources": [
+  "https://www.aljazeera.com/news/2026/9/5/at-least-four-killed-in-houthi-missile-strike-near-yemens-taiz",
+  "https://www.timesofisrael.com/houthis-strike-besieged-city-in-yemen-that-un-warns-is-at-grave-risk/",
+  "https://www.aljazeera.com/news/2026/8/7/two-civilians-killed-in-houthi-strike-on-marib-says-yemens-government",
+  "https://ucdp.uu.se/conflict/16470",
+  "https://www.aljazeera.com/news/2023/10/31/israel-says-it-shot-down-aerial-target-near-red-sea-city-of-eilat",
+  "https://www.congress.gov/crs_external_products/IF/HTML/IF12581.html"
+ ],
+ "frozenBasis": null,
+ "checked": "2026-12-05",
+ "notes": "Attacks stopped after the October 2025 Gaza ceasefire and resumed on 28 March 2026 (CRS, https://www.congress.gov/crs_external_products/IF/HTML/IF12581.html), so the fighting has had a break; if the rule is applied strictly the start would be 2026-03. No Houthi attack on Israel or Israeli strike on Yemen in late 2026 was found: owner may want to check whether this is still active. The current summary's Taiz items concern the Yemeni war, not Israel."
+}

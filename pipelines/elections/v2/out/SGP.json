@@ -1,0 +1,259 @@
+{
+ "iso3": "SGP",
+ "country": "Singapore",
+ "legislative": {
+  "name": "2025 Singaporean general election",
+  "date": "2025-05-03",
+  "body": "Parliament of Singapore",
+  "vote": "Party vote by constituency (GRC and SMC results summed nationally); 'Others' includes SUP, PPP, NSP and independents",
+  "certified": "2025-05-03, Elections Department Singapore (final results, eld.gov.sg/finalresults2025.html)",
+  "national": [
+   {
+    "party": "People's Action Party",
+    "short": "PAP",
+    "pct": 65.57,
+    "votes": 1570803,
+    "color": "#2C59AC"
+   },
+   {
+    "party": "Workers' Party",
+    "short": "WP",
+    "pct": 14.99,
+    "votes": 359161,
+    "color": "#EE0000"
+   },
+   {
+    "party": "Progress Singapore Party",
+    "short": "PSP",
+    "pct": 4.88,
+    "votes": 117005,
+    "color": "#FF8889"
+   },
+   {
+    "party": "Red Dot United",
+    "short": "RDU",
+    "pct": 3.96,
+    "votes": 94955,
+    "color": "#DC6698"
+   },
+   {
+    "party": "Singapore Democratic Party",
+    "short": "SDP",
+    "pct": 3.72,
+    "votes": 89053,
+    "color": "#BC0001"
+   },
+   {
+    "party": "People's Alliance for Reform",
+    "short": "PAR",
+    "pct": 2.51,
+    "votes": 60207,
+    "color": "#6E0722"
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 1.96,
+    "votes": 47063,
+    "color": "#5B636B"
+   },
+   {
+    "party": "Singapore Democratic Alliance",
+    "short": "SDA",
+    "pct": 1.22,
+    "votes": 29213,
+    "color": "#CB00CC"
+   },
+   {
+    "party": "Singapore People's Party",
+    "short": "SPP",
+    "pct": 1.18,
+    "votes": 28205,
+    "color": "#AA0099"
+   }
+  ],
+  "regions": {
+   "SG-01": {
+    "total": 619103,
+    "results": [
+     {
+      "short": "PAP",
+      "pct": 75.69,
+      "votes": 468628
+     },
+     {
+      "short": "PAR",
+      "pct": 9.72,
+      "votes": 60207
+     },
+     {
+      "short": "Others",
+      "pct": 5.85,
+      "votes": 36197
+     },
+     {
+      "short": "SPP",
+      "pct": 4.56,
+      "votes": 28205
+     },
+     {
+      "short": "WP",
+      "pct": 2.15,
+      "votes": 13337
+     },
+     {
+      "short": "PSP",
+      "pct": 2.02,
+      "votes": 12529
+     }
+    ]
+   },
+   "SG-02": {
+    "total": 484019,
+    "results": [
+     {
+      "short": "PAP",
+      "pct": 53.85,
+      "votes": 260635
+     },
+     {
+      "short": "WP",
+      "pct": 39.94,
+      "votes": 193326
+     },
+     {
+      "short": "SDA",
+      "pct": 6.04,
+      "votes": 29213
+     },
+     {
+      "short": "Others",
+      "pct": 0.17,
+      "votes": 845
+     }
+    ]
+   },
+   "SG-03": {
+    "total": 537594,
+    "results": [
+     {
+      "short": "PAP",
+      "pct": 71.87,
+      "votes": 386363
+     },
+     {
+      "short": "SDP",
+      "pct": 16.57,
+      "votes": 89053
+     },
+     {
+      "short": "RDU",
+      "pct": 11.03,
+      "votes": 59300
+     },
+     {
+      "short": "Others",
+      "pct": 0.54,
+      "votes": 2878
+     }
+    ]
+   },
+   "SG-04": {
+    "total": 316146,
+    "results": [
+     {
+      "short": "PAP",
+      "pct": 49.5,
+      "votes": 156505
+     },
+     {
+      "short": "WP",
+      "pct": 48.24,
+      "votes": 152498
+     },
+     {
+      "short": "Others",
+      "pct": 2.26,
+      "votes": 7143
+     }
+    ]
+   },
+   "SG-05": {
+    "total": 438803,
+    "results": [
+     {
+      "short": "PAP",
+      "pct": 68.07,
+      "votes": 298672
+     },
+     {
+      "short": "PSP",
+      "pct": 23.81,
+      "votes": 104476
+     },
+     {
+      "short": "RDU",
+      "pct": 8.13,
+      "votes": 35655
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://www.eld.gov.sg/finalresults2025.html",
+   "https://en.wikipedia.org/wiki/Community_Development_Council",
+   "https://en.wikipedia.org/wiki/2025_Singaporean_general_election"
+  ],
+  "notes": "Newer election: none (GE2025 on 3 May 2025 is the latest). ELD final results page re-read and parsed per constituency (33 constituencies; Marine Parade-Braddell Heights was uncontested so has no votes): national party sums match current exactly (valid 2,395,665; PAP 1,570,803; Others 47,063 = PPP 15,525 + SUP 15,874 + NSP 3,127 + independents 12,537). Regions: the five CDC districts are unions of whole constituencies; mapping taken from en.wikipedia 'Community Development Council' (constituencies per CDC as of 23 May 2025); official pa.gov.sg and cdc.gov.sg returned HTTP 403, so the mapping rests on Wikipedia only. Constituency votes summed per CDC; all 5 regions filled, covering all 2,395,665 valid votes. SG-04 South East excludes the uncontested Marine Parade-Braddell Heights GRC (no ballots cast), so its total understates its electorate. Region 'Others' = PPP, SUP, NSP and independents.",
+  "sourceType": "official"
+ },
+ "presidential": {
+  "name": "2023 Singaporean presidential election",
+  "date": "2023-09-01",
+  "round": "single round",
+  "certified": "2023-09-01, Elections Department Singapore (total votes press release 2023-09-12)",
+  "national": [
+   {
+    "party": "Independent",
+    "short": "Tharman",
+    "candidate": "Tharman Shanmugaratnam",
+    "pct": 70.41,
+    "votes": 1749261,
+    "color": "#9AA3AB"
+   },
+   {
+    "party": "Independent",
+    "short": "Ng",
+    "candidate": "Ng Kok Song",
+    "pct": 15.72,
+    "votes": 390636,
+    "color": "#9AA3AB"
+   },
+   {
+    "party": "Independent",
+    "short": "Tan",
+    "candidate": "Tan Kin Lian",
+    "pct": 13.87,
+    "votes": 344584,
+    "color": "#9AA3AB"
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2023_Singaporean_presidential_election",
+   "https://www.eld.gov.sg/press/2023/PR%20on%20Total%20Votes%20Cast%20for%20PE2023.pdf"
+  ],
+  "notes": "Newer election: none (PE2023 is the latest; next due 2029). ELD press release of 12 Sep 2023 (opened and read) gives Ng 390,636 / 15.72%, Tharman 1,749,261 / 70.41%, Tan 344,584 / 13.87%, matching current; total votes cast 2,534,711 incl. 50,230 rejected, so valid 2,484,481. Regions: no breakdown by constituency or CDC found in pages that could be opened (ELD results pages for PE2023 not located; en.wikipedia has none), regions stays {}.",
+  "sourceType": "official"
+ },
+ "changes": [
+  {
+   "election": "legislative",
+   "what": "regions added (5 of 5 CDC districts, 100% of valid votes)",
+   "old": null,
+   "new": null,
+   "source": "https://www.eld.gov.sg/finalresults2025.html"
+  }
+ ],
+ "checked": "2026-12-22"
+}

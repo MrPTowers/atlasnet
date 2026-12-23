@@ -1,0 +1,275 @@
+{
+ "iso3": "LBR",
+ "country": "Liberia",
+ "referendum": {
+  "name": "2020 Liberian constitutional referendum",
+  "date": "2020-12-08",
+  "question": "Cut the time the Elections Commission has to investigate election complaints from 30 to 15 days?",
+  "turnout": 33.53,
+  "rule": "Two-thirds of valid votes needed",
+  "outcome": "rejected",
+  "others": [
+   "Allow dual citizenship: Yes 51.43%, No 48.57%",
+   "Move election day to November: Yes 56.75%, No 43.25%",
+   "Shorter presidential term: Yes 54.24%, No 45.76%",
+   "Shorter Senate terms: Yes 54.99%, No 45.01%",
+   "Shorter term for Senate President: Yes 54.80%, No 45.20%",
+   "Shorter House terms: Yes 55.03%, No 44.97%",
+   "Shorter term for House Speaker: Yes 54.39%, No 45.61%"
+  ],
+  "context": "",
+  "contextSource": "",
+  "newerUncertified": "",
+  "certified": "2021-04-01, National Elections Commission (final results date as reported by AFP, cited by Wikipedia)",
+  "sourceType": "wikipedia",
+  "national": [
+   {
+    "party": "Yes",
+    "short": "Yes",
+    "pct": 50.2,
+    "votes": 176789
+   },
+   {
+    "party": "No",
+    "short": "No",
+    "pct": 49.8,
+    "votes": 175347
+   }
+  ],
+  "regions": {
+   "LR-BM": {
+    "total": 11255,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 39.36,
+      "votes": 4430
+     },
+     {
+      "short": "No",
+      "pct": 60.64,
+      "votes": 6825
+     }
+    ]
+   },
+   "LR-BG": {
+    "total": 21604,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 53.24,
+      "votes": 11501
+     },
+     {
+      "short": "No",
+      "pct": 46.76,
+      "votes": 10103
+     }
+    ]
+   },
+   "LBR-2": {
+    "total": 5440,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 46.84,
+      "votes": 2548
+     },
+     {
+      "short": "No",
+      "pct": 53.16,
+      "votes": 2892
+     }
+    ]
+   },
+   "LR-GB": {
+    "total": 6053,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 56.42,
+      "votes": 3415
+     },
+     {
+      "short": "No",
+      "pct": 43.58,
+      "votes": 2638
+     }
+    ]
+   },
+   "LR-CM": {
+    "total": 7497,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 53.79,
+      "votes": 4033
+     },
+     {
+      "short": "No",
+      "pct": 46.21,
+      "votes": 3464
+     }
+    ]
+   },
+   "LR-GG": {
+    "total": 9356,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 64.94,
+      "votes": 6076
+     },
+     {
+      "short": "No",
+      "pct": 35.06,
+      "votes": 3280
+     }
+    ]
+   },
+   "LR-GK": {
+    "total": 5121,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 44.19,
+      "votes": 2263
+     },
+     {
+      "short": "No",
+      "pct": 55.81,
+      "votes": 2858
+     }
+    ]
+   },
+   "LR-LO": {
+    "total": 25369,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 54.43,
+      "votes": 13808
+     },
+     {
+      "short": "No",
+      "pct": 45.57,
+      "votes": 11561
+     }
+    ]
+   },
+   "LR-MG": {
+    "total": 23195,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 51.45,
+      "votes": 11933
+     },
+     {
+      "short": "No",
+      "pct": 48.55,
+      "votes": 11262
+     }
+    ]
+   },
+   "LR-MY": {
+    "total": 8840,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 64.86,
+      "votes": 5734
+     },
+     {
+      "short": "No",
+      "pct": 35.14,
+      "votes": 3106
+     }
+    ]
+   },
+   "LR-MO": {
+    "total": 182295,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 48.31,
+      "votes": 88072
+     },
+     {
+      "short": "No",
+      "pct": 51.69,
+      "votes": 94223
+     }
+    ]
+   },
+   "LR-NI": {
+    "total": 33377,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 44.79,
+      "votes": 14949
+     },
+     {
+      "short": "No",
+      "pct": 55.21,
+      "votes": 18428
+     }
+    ]
+   },
+   "LR-RI": {
+    "total": 2338,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 58.51,
+      "votes": 1368
+     },
+     {
+      "short": "No",
+      "pct": 41.49,
+      "votes": 970
+     }
+    ]
+   },
+   "LBR-6": {
+    "total": 3027,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 60.03,
+      "votes": 1817
+     },
+     {
+      "short": "No",
+      "pct": 39.97,
+      "votes": 1210
+     }
+    ]
+   },
+   "LR-SI": {
+    "total": 7369,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 65.71,
+      "votes": 4842
+     },
+     {
+      "short": "No",
+      "pct": 34.29,
+      "votes": 2527
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/2020_Liberian_constitutional_referendum",
+   "https://www.sudd.ch/event.php?lang=en&id=lr032020"
+  ],
+  "notes": "Eight amendments voted separately; this one had the most ballots cast (830,401; next 830,391 for the election-day question). 478,265 of them (57.6%) were invalid or blank; valid 352,136. All eight got a majority but missed two-thirds. The NEC results page (necliberia.org/results/referendum.php) answered with a browser check, not bypassed; nec.gov.lr shows no figures. National figures from Wikipedia (citing NEC), matched by sudd.ch. County figures from sudd.ch (academic database, sources listed as NEC and the official gazette); 15 of 15 counties, sums equal the national totals. sudd.ch lists no Liberian national referendum after 8 December 2020."
+ },
+ "referendum_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

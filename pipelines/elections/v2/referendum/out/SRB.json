@@ -1,0 +1,419 @@
+{
+ "iso3": "SRB",
+ "country": "Serbia",
+ "referendum": {
+  "name": "2022 Serbian constitutional referendum",
+  "date": "2022-01-16",
+  "question": "Do you support confirming the act amending the Constitution of the Republic of Serbia?",
+  "turnout": 30.65,
+  "rule": "",
+  "outcome": "approved",
+  "others": [],
+  "context": "",
+  "contextSource": "",
+  "newerUncertified": "",
+  "certified": "2022-02-04, Republic Electoral Commission (RIK)",
+  "sourceType": "official",
+  "national": [
+   {
+    "party": "Yes",
+    "short": "Yes",
+    "pct": 60.24,
+    "votes": 1189460
+   },
+   {
+    "party": "No",
+    "short": "No",
+    "pct": 39.76,
+    "votes": 785163
+   }
+  ],
+  "regions": {
+   "RS-00": {
+    "total": 430566,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 44.71,
+      "votes": 192493
+     },
+     {
+      "short": "No",
+      "pct": 55.29,
+      "votes": 238073
+     }
+    ]
+   },
+   "RS-01": {
+    "total": 41037,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 61.16,
+      "votes": 25099
+     },
+     {
+      "short": "No",
+      "pct": 38.84,
+      "votes": 15938
+     }
+    ]
+   },
+   "RS-05": {
+    "total": 54309,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 63.99,
+      "votes": 34753
+     },
+     {
+      "short": "No",
+      "pct": 36.01,
+      "votes": 19556
+     }
+    ]
+   },
+   "RS-03": {
+    "total": 33457,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 65.75,
+      "votes": 21997
+     },
+     {
+      "short": "No",
+      "pct": 34.25,
+      "votes": 11460
+     }
+    ]
+   },
+   "RS-02": {
+    "total": 54671,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 62.1,
+      "votes": 33951
+     },
+     {
+      "short": "No",
+      "pct": 37.9,
+      "votes": 20720
+     }
+    ]
+   },
+   "RS-04": {
+    "total": 86732,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 63.16,
+      "votes": 54778
+     },
+     {
+      "short": "No",
+      "pct": 36.84,
+      "votes": 31954
+     }
+    ]
+   },
+   "RS-06": {
+    "total": 186233,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 53.56,
+      "votes": 99755
+     },
+     {
+      "short": "No",
+      "pct": 46.44,
+      "votes": 86478
+     }
+    ]
+   },
+   "RS-07": {
+    "total": 96418,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 66.01,
+      "votes": 63650
+     },
+     {
+      "short": "No",
+      "pct": 33.99,
+      "votes": 32768
+     }
+    ]
+   },
+   "RS-08": {
+    "total": 98260,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 69.22,
+      "votes": 68016
+     },
+     {
+      "short": "No",
+      "pct": 30.78,
+      "votes": 30244
+     }
+    ]
+   },
+   "RS-09": {
+    "total": 49887,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 61.54,
+      "votes": 30702
+     },
+     {
+      "short": "No",
+      "pct": 38.46,
+      "votes": 19185
+     }
+    ]
+   },
+   "RS-12": {
+    "total": 63546,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 57.28,
+      "votes": 36398
+     },
+     {
+      "short": "No",
+      "pct": 42.72,
+      "votes": 27148
+     }
+    ]
+   },
+   "RS-16": {
+    "total": 82503,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 68.38,
+      "votes": 56419
+     },
+     {
+      "short": "No",
+      "pct": 31.62,
+      "votes": 26084
+     }
+    ]
+   },
+   "RS-17": {
+    "total": 55791,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 58.93,
+      "votes": 32878
+     },
+     {
+      "short": "No",
+      "pct": 41.07,
+      "votes": 22913
+     }
+    ]
+   },
+   "RS-18": {
+    "total": 82289,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 75.77,
+      "votes": 62352
+     },
+     {
+      "short": "No",
+      "pct": 24.23,
+      "votes": 19937
+     }
+    ]
+   },
+   "RS-11": {
+    "total": 53006,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 67.78,
+      "votes": 35927
+     },
+     {
+      "short": "No",
+      "pct": 32.22,
+      "votes": 17079
+     }
+    ]
+   },
+   "RS-10": {
+    "total": 45926,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 64.55,
+      "votes": 29647
+     },
+     {
+      "short": "No",
+      "pct": 35.45,
+      "votes": 16279
+     }
+    ]
+   },
+   "RS-14": {
+    "total": 33318,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 65.05,
+      "votes": 21672
+     },
+     {
+      "short": "No",
+      "pct": 34.95,
+      "votes": 11646
+     }
+    ]
+   },
+   "RS-15": {
+    "total": 25850,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 60.75,
+      "votes": 15705
+     },
+     {
+      "short": "No",
+      "pct": 39.25,
+      "votes": 10145
+     }
+    ]
+   },
+   "RS-20": {
+    "total": 95235,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 57.3,
+      "votes": 54567
+     },
+     {
+      "short": "No",
+      "pct": 42.7,
+      "votes": 40668
+     }
+    ]
+   },
+   "RS-21": {
+    "total": 23440,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 74.51,
+      "votes": 17465
+     },
+     {
+      "short": "No",
+      "pct": 25.49,
+      "votes": 5975
+     }
+    ]
+   },
+   "RS-22": {
+    "total": 26386,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 70.04,
+      "votes": 18482
+     },
+     {
+      "short": "No",
+      "pct": 29.96,
+      "votes": 7904
+     }
+    ]
+   },
+   "RS-23": {
+    "total": 74110,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 76.27,
+      "votes": 56525
+     },
+     {
+      "short": "No",
+      "pct": 23.73,
+      "votes": 17585
+     }
+    ]
+   },
+   "RS-24": {
+    "total": 60946,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 77.93,
+      "votes": 47494
+     },
+     {
+      "short": "No",
+      "pct": 22.07,
+      "votes": 13452
+     }
+    ]
+   },
+   "RS-13": {
+    "total": 54079,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 64.71,
+      "votes": 34994
+     },
+     {
+      "short": "No",
+      "pct": 35.29,
+      "votes": 19085
+     }
+    ]
+   },
+   "RS-19": {
+    "total": 60428,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 65.01,
+      "votes": 39284
+     },
+     {
+      "short": "No",
+      "pct": 34.99,
+      "votes": 21144
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://www.rik.parlament.gov.rs/extfile/sr/41886/Izvestaj%20o%20ukupnim%20rezultatima%20referenduma%202022..docx",
+   "https://www.rik.parlament.gov.rs/extfile/sr/41895/Tabela2_konacna_Nuts_.XLS",
+   "https://www.rik.parlament.gov.rs/tekst/41877/rezultati-referenduma.php",
+   "https://en.wikipedia.org/wiki/2022_Serbian_constitutional_referendum"
+  ],
+  "notes": "National figures from the RIK report on total results (4 Feb 2022; includes repeat voting of 23 Jan and 2 Feb): 6,510,323 registered, 1,995,215 voted, 19,930 invalid (1.0%), 1,974,623 valid. The amendments concerned the judiciary. No minimum turnout (majority of those voting). Regions: RIK table 2 by district. Votes abroad and in prisons (6,200 valid) belong to no region; Kosovo is not in the map regions. Context left empty: per Wikipedia the opposition was divided (some parties boycotted, others campaigned for No). No later republic referendum is listed on the RIK site."
+ },
+ "referendum_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

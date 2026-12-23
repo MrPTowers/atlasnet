@@ -1,0 +1,583 @@
+{
+ "job": "U02",
+ "countries": [
+  {
+   "iso3": "BRA",
+   "country": "Brazil",
+   "regions": [
+    {
+     "id": "BR-RS",
+     "name": "Rio Grande do Sul",
+     "also": [
+      "Estado do Rio Grande do Sul"
+     ]
+    },
+    {
+     "id": "BR-RR",
+     "name": "Roraima",
+     "also": [
+      "Estado de Roraima",
+      "Rio Branco"
+     ]
+    },
+    {
+     "id": "BR-PA",
+     "name": "Pará",
+     "also": [
+      "Estado do Para"
+     ]
+    },
+    {
+     "id": "BR-AC",
+     "name": "Acre",
+     "also": [
+      "Estado do Acre"
+     ]
+    },
+    {
+     "id": "BR-AP",
+     "name": "Amapá",
+     "also": [
+      "Estado do Amapa"
+     ]
+    },
+    {
+     "id": "BR-MS",
+     "name": "Mato Grosso do Sul",
+     "also": [
+      "Estado de Mato Grosso do Sul"
+     ]
+    },
+    {
+     "id": "BR-PR",
+     "name": "Paraná",
+     "also": [
+      "Estado do Parana"
+     ]
+    },
+    {
+     "id": "BR-SC",
+     "name": "Santa Catarina",
+     "also": [
+      "Estado de Santa Catarina",
+      "Santa Catharina"
+     ]
+    },
+    {
+     "id": "BR-AM",
+     "name": "Amazonas",
+     "also": [
+      "Amazone",
+      "Estado do Amazonas"
+     ]
+    },
+    {
+     "id": "BR-RO",
+     "name": "Rondônia",
+     "also": [
+      "Estado de Rondonia",
+      "Guaporé"
+     ]
+    },
+    {
+     "id": "BR-MT",
+     "name": "Mato Grosso",
+     "also": [
+      "Estado de Mato Grosso",
+      "Matto Grosso"
+     ]
+    },
+    {
+     "id": "BR-MA",
+     "name": "Maranhão",
+     "also": [
+      "Estado do Maranhao",
+      "São Luíz de Maranhão"
+     ]
+    },
+    {
+     "id": "BR-PI",
+     "name": "Piauí",
+     "also": [
+      "Estado do Piaui",
+      "Piauhy"
+     ]
+    },
+    {
+     "id": "BR-CE",
+     "name": "Ceará",
+     "also": [
+      "Estado do Ceara"
+     ]
+    },
+    {
+     "id": "BR-RN",
+     "name": "Rio Grande do Norte",
+     "also": [
+      "Estado do Rio Grande do Norte"
+     ]
+    },
+    {
+     "id": "BR-PB",
+     "name": "Paraíba",
+     "also": [
+      "Estado da Paraiba",
+      "Parahyba"
+     ]
+    },
+    {
+     "id": "BR-PE",
+     "name": "Pernambuco",
+     "also": [
+      "Estado de Pernambuco",
+      "Pernambouc"
+     ]
+    },
+    {
+     "id": "BR-AL",
+     "name": "Alagoas",
+     "also": [
+      "Estado de Alagoas"
+     ]
+    },
+    {
+     "id": "BR-SE",
+     "name": "Sergipe",
+     "also": [
+      "Estado de Sergipe"
+     ]
+    },
+    {
+     "id": "BR-BA",
+     "name": "Bahia",
+     "also": [
+      "Ba¡a",
+      "Estado da Bahia"
+     ]
+    },
+    {
+     "id": "BR-ES",
+     "name": "Espírito Santo",
+     "also": [
+      "Espiritu Santo",
+      "Estado do Espirito Santo"
+     ]
+    },
+    {
+     "id": "BR-RJ",
+     "name": "Rio de Janeiro",
+     "also": [
+      "Estado do Rio de Janeiro"
+     ]
+    },
+    {
+     "id": "BR-SP",
+     "name": "São Paulo",
+     "also": [
+      "Estado de Sao Paulo"
+     ]
+    },
+    {
+     "id": "BR-GO",
+     "name": "Goiás",
+     "also": [
+      "Estado de Goias",
+      "Goiáz",
+      "Goyáz"
+     ]
+    },
+    {
+     "id": "BR-DF",
+     "name": "Distrito Federal",
+     "also": [
+      "Federal"
+     ]
+    },
+    {
+     "id": "BR-MG",
+     "name": "Minas Gerais",
+     "also": [
+      "Estado de Minas Gerais",
+      "Minas",
+      "Minas Geraes"
+     ]
+    },
+    {
+     "id": "BR-TO",
+     "name": "Tocantins",
+     "also": [
+      "Estado de Tocantins"
+     ]
+    }
+   ],
+   "calendar": [
+    {
+     "type": "upper house",
+     "body": "Federal Senate",
+     "direct": true,
+     "term_years": 8,
+     "fixed_term": true,
+     "system_note": "Two-thirds or one-third of seats renewed at each general election (staggered; not checked in detail).",
+     "last": {
+      "date": "2026-10-04",
+      "name": "2026 Brazilian general election (Senate component)",
+      "certified": null,
+      "certified_by": "Superior Electoral Court (TSE)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2030 Brazilian general election (Senate component)"
+     },
+     "cert_lag_days": 30,
+     "results_url": "https://www.tse.jus.br/eleicoes/eleicoes-2026"
+    }
+   ],
+   "lowerHouseParties": [
+    {
+     "party": "Partido Liberal",
+     "short": "PL",
+     "color": "#42A46B"
+    },
+    {
+     "party": "Federation: PT / PCdoB / PV (Brasil da Esperança)",
+     "short": "PT/PCdoB/PV",
+     "color": "#B388EB"
+    },
+    {
+     "party": "Federation: União Brasil / Progressistas (União Progressista)",
+     "short": "UNIÃO/PP",
+     "color": null
+    },
+    {
+     "party": "Partido Social Democrático",
+     "short": "PSD",
+     "color": "#FF3300"
+    },
+    {
+     "party": "Republicanos",
+     "short": "REPUBLICANOS",
+     "color": "#0070C5"
+    },
+    {
+     "party": "Movimento Democrático Brasileiro",
+     "short": "MDB",
+     "color": "#30914D"
+    },
+    {
+     "party": "Podemos",
+     "short": "PODE",
+     "color": "#2DA933"
+    },
+    {
+     "party": "Federation: PSOL / REDE",
+     "short": "PSOL/REDE",
+     "color": "#7BDFF2"
+    },
+    {
+     "party": "Partido Socialista Brasileiro",
+     "short": "PSB",
+     "color": "#FFCC00"
+    },
+    {
+     "party": "Federation: PSDB / Cidadania",
+     "short": "PSDB/Cidadania",
+     "color": "#F2CC8F"
+    },
+    {
+     "party": "Partido Novo",
+     "short": "NOVO",
+     "color": "#F3701B"
+    },
+    {
+     "party": "Federation: PRD / Solidariedade (Renovação Solidária)",
+     "short": "PRD/SOLIDARIEDADE",
+     "color": null
+    },
+    {
+     "party": "Partido Democrático Trabalhista",
+     "short": "PDT",
+     "color": "#FFFF34"
+    },
+    {
+     "party": "Avante",
+     "short": "AVANTE",
+     "color": "#088F8F"
+    },
+    {
+     "party": "Partido Missão",
+     "short": "MISSÃO",
+     "color": null
+    },
+    {
+     "party": "Others",
+     "short": "Others",
+     "color": "#5B636B"
+    }
+   ]
+  },
+  {
+   "iso3": "CHL",
+   "country": "Chile",
+   "regions": [
+    {
+     "id": "CL-AP",
+     "name": "Arica y Parinacota",
+     "also": [
+      "Region de Arica y Parinacota"
+     ]
+    },
+    {
+     "id": "CL-TA",
+     "name": "Tarapacá",
+     "also": [
+      "Region de Tarapaca",
+      "Tarapaca"
+     ]
+    },
+    {
+     "id": "CL-AN",
+     "name": "Antofagasta",
+     "also": [
+      "Region de Antofagasta"
+     ]
+    },
+    {
+     "id": "CL-AT",
+     "name": "Atacama",
+     "also": [
+      "Region de Atacama"
+     ]
+    },
+    {
+     "id": "CL-CO",
+     "name": "Coquimbo",
+     "also": [
+      "Region de Coquimbo"
+     ]
+    },
+    {
+     "id": "CL-RM",
+     "name": "Región Metropolitana de Santiago",
+     "also": [
+      "RM",
+      "Region Metropolitana de Santiago",
+      "Región Metropolitana",
+      "Région Metropolitaine de Santiago",
+      "Santiago"
+     ]
+    },
+    {
+     "id": "CL-VS",
+     "name": "Valparaíso",
+     "also": [
+      "Aconcagua",
+      "Region de Valparaiso"
+     ]
+    },
+    {
+     "id": "CL-ML",
+     "name": "Maule",
+     "also": [
+      "Region del Maule",
+      "VII"
+     ]
+    },
+    {
+     "id": "CL-LI",
+     "name": "Libertador General Bernardo O'Higgins",
+     "also": [
+      "Libertador",
+      "O'Higgins",
+      "Region del Libertador General Bernardo O'Higgins"
+     ]
+    },
+    {
+     "id": "CL-NB",
+     "name": "Ñuble",
+     "also": []
+    },
+    {
+     "id": "CL-AR",
+     "name": "La Araucanía",
+     "also": [
+      "Araucanía",
+      "IX",
+      "Region de la Araucania"
+     ]
+    },
+    {
+     "id": "CL-BI",
+     "name": "Bío-Bío",
+     "also": [
+      "Biobío",
+      "Bíobío",
+      "Region del Biobio",
+      "VIII"
+     ]
+    },
+    {
+     "id": "CL-LR",
+     "name": "Los Ríos",
+     "also": [
+      "Region de Los Rios",
+      "XIV"
+     ]
+    },
+    {
+     "id": "CL-LL",
+     "name": "Los Lagos",
+     "also": [
+      "Region de Los Lagos",
+      "X"
+     ]
+    },
+    {
+     "id": "CL-AI",
+     "name": "Aisén del General Carlos Ibáñez del Campo",
+     "also": [
+      "Aisén",
+      "Aysén",
+      "Aysén del General Carlos Ibáñez del Campo",
+      "Region Aisen del General Carlos Ibanez del Campo"
+     ]
+    },
+    {
+     "id": "CL-MA",
+     "name": "Magallanes y Antártica Chilena",
+     "also": [
+      "Magalhães",
+      "Magellan and the Chilean Antarctic",
+      "Magellan et Antarctique Chilienne",
+      "Region de Magallanes y de la Antartica Chilena",
+      "Región de Magallanes y de la Antártica Chilena"
+     ]
+    }
+   ],
+   "calendar": [
+    {
+     "type": "upper house",
+     "body": "Senate",
+     "direct": true,
+     "term_years": 8,
+     "fixed_term": true,
+     "system_note": "Half renewed every four years; elected in regional constituencies.",
+     "last": {
+      "date": "2025-11-16",
+      "name": "2025 Chilean general election (first round, legislative)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2029 Chilean general election (president and Congress)"
+     },
+     "cert_lag_days": 30,
+     "results_url": "https://www.servel.cl"
+    }
+   ],
+   "lowerHouseParties": [
+    {
+     "party": "Partido Republicano de Chile",
+     "short": "PRCh",
+     "color": "#22446D"
+    },
+    {
+     "party": "Partido de la Gente",
+     "short": "PDG",
+     "color": "#181644"
+    },
+    {
+     "party": "Unión Demócrata Independiente",
+     "short": "UDI",
+     "color": "#29398A"
+    },
+    {
+     "party": "Renovación Nacional",
+     "short": "RN",
+     "color": "#0054D6"
+    },
+    {
+     "party": "Frente Amplio",
+     "short": "FA",
+     "color": "#d7263d"
+    },
+    {
+     "party": "Partido Nacional Libertario",
+     "short": "PNL",
+     "color": "#FBA211"
+    },
+    {
+     "party": "Partido Socialista de Chile",
+     "short": "PS",
+     "color": "#DC241F"
+    },
+    {
+     "party": "Partido Comunista de Chile",
+     "short": "PCCh",
+     "color": "#B388EB"
+    },
+    {
+     "party": "Others",
+     "short": "Others",
+     "color": "#5B636B"
+    },
+    {
+     "party": "Federación Regionalista Verde Social",
+     "short": "FRVS",
+     "color": "#83B926"
+    },
+    {
+     "party": "Partido Demócrata Cristiano",
+     "short": "PDC",
+     "color": "#1E90FF"
+    },
+    {
+     "party": "Partido por la Democracia",
+     "short": "PPD",
+     "color": "#f08a6c"
+    },
+    {
+     "party": "Partido Social Cristiano",
+     "short": "PSC",
+     "color": "#2B2E83"
+    },
+    {
+     "party": "Evolución Política",
+     "short": "EVO",
+     "color": "#81B29A"
+    },
+    {
+     "party": "Acción Humanista",
+     "short": "AH",
+     "color": "#2EC4B6"
+    },
+    {
+     "party": "Partido Liberal de Chile",
+     "short": "PL",
+     "color": "#42A46B"
+    },
+    {
+     "party": "Partido Radical",
+     "short": "PR",
+     "color": "#7BDFF2"
+    },
+    {
+     "party": "Partido Humanista",
+     "short": "PH",
+     "color": "#FF4500"
+    },
+    {
+     "party": "Demócratas",
+     "short": "DEM",
+     "color": "#F2CC8F"
+    }
+   ]
+  }
+ ]
+}

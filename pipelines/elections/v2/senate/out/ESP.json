@@ -1,0 +1,1724 @@
+{
+ "iso3": "ESP",
+ "country": "Spain",
+ "senate": {
+  "name": "2023 Spanish Senate election",
+  "date": "2023-07-23",
+  "body": "Senate",
+  "vote": "candidate votes (up to 3 each), by party",
+  "scope": "all 208 directly elected seats (senators appointed by regional parliaments are not part of this vote)",
+  "notUp": [],
+  "flags": [
+   "multi-vote"
+  ],
+  "newerUncertified": "2026-11-29, election held but the Junta Electoral Central summary of results had not been published in the BOE when checked (2026-12-22)",
+  "certified": "2023-08-30, Junta Electoral Central (BOE 2023-09-01; correction of 2023-09-14, BOE 2023-09-16)",
+  "sourceType": "official",
+  "national": [
+   {
+    "party": "People's Party",
+    "short": "PP",
+    "pct": 34.73,
+    "votes": 23536284,
+    "color": "#1D84CE"
+   },
+   {
+    "party": "Spanish Socialist Workers' Party",
+    "short": "PSOE",
+    "pct": 32.42,
+    "votes": 21970502,
+    "color": "#EF1C27"
+   },
+   {
+    "party": "Sumar (Unite)",
+    "short": "Sumar",
+    "pct": 11.14,
+    "votes": 7551962,
+    "color": "#d7263d"
+   },
+   {
+    "party": "Vox",
+    "short": "Vox",
+    "pct": 10.7,
+    "votes": 7249210,
+    "color": "#20407e"
+   },
+   {
+    "party": "Republican Left of Catalonia",
+    "short": "ERC",
+    "pct": 2.71,
+    "votes": 1836731,
+    "color": "#FFB232"
+   },
+   {
+    "party": "Together for Catalonia",
+    "short": "Junts",
+    "pct": 1.85,
+    "votes": 1251626,
+    "color": "#ED5975"
+   },
+   {
+    "party": "EH Bildu (Basque Country Gather)",
+    "short": "EH Bildu",
+    "pct": 1.49,
+    "votes": 1009097,
+    "color": "#B5CF18"
+   },
+   {
+    "party": "Basque Nationalist Party",
+    "short": "PNV",
+    "pct": 1.27,
+    "votes": 859968,
+    "color": "#4AAE4A"
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 3.69,
+    "votes": 2500891,
+    "color": "#5B636B"
+   }
+  ],
+  "regions": {
+   "ES-CE": {
+    "total": 62352,
+    "results": [
+     {
+      "short": "PP",
+      "pct": 38.39,
+      "votes": 23934
+     },
+     {
+      "short": "PSOE",
+      "pct": 33.58,
+      "votes": 20939
+     },
+     {
+      "short": "Sumar",
+      "pct": 2.89,
+      "votes": 1804
+     },
+     {
+      "short": "Vox",
+      "pct": 24.82,
+      "votes": 15475
+     },
+     {
+      "short": "Others",
+      "pct": 0.32,
+      "votes": 200
+     }
+    ]
+   },
+   "ES-ML": {
+    "total": 51252,
+    "results": [
+     {
+      "short": "PP",
+      "pct": 51.63,
+      "votes": 26462
+     },
+     {
+      "short": "PSOE",
+      "pct": 23.64,
+      "votes": 12116
+     },
+     {
+      "short": "Sumar",
+      "pct": 3.03,
+      "votes": 1554
+     },
+     {
+      "short": "Vox",
+      "pct": 15.71,
+      "votes": 8050
+     },
+     {
+      "short": "Others",
+      "pct": 5.99,
+      "votes": 3070
+     }
+    ]
+   },
+   "ES-NA": {
+    "total": 961040,
+    "results": [
+     {
+      "short": "PP",
+      "pct": 18.32,
+      "votes": 176048
+     },
+     {
+      "short": "PSOE",
+      "pct": 27.68,
+      "votes": 265990
+     },
+     {
+      "short": "Sumar",
+      "pct": 10.83,
+      "votes": 104081
+     },
+     {
+      "short": "EH Bildu",
+      "pct": 18.71,
+      "votes": 179767
+     },
+     {
+      "short": "Others",
+      "pct": 24.47,
+      "votes": 235154
+     }
+    ]
+   },
+   "ES-SS": {
+    "total": 1079407,
+    "results": [
+     {
+      "short": "PP",
+      "pct": 8.7,
+      "votes": 93878
+     },
+     {
+      "short": "PSOE",
+      "pct": 22.77,
+      "votes": 245757
+     },
+     {
+      "short": "Sumar",
+      "pct": 9.05,
+      "votes": 97666
+     },
+     {
+      "short": "Vox",
+      "pct": 1.78,
+      "votes": 19217
+     },
+     {
+      "short": "EH Bildu",
+      "pct": 32.29,
+      "votes": 348544
+     },
+     {
+      "short": "PNV",
+      "pct": 24.32,
+      "votes": 262535
+     },
+     {
+      "short": "Others",
+      "pct": 1.09,
+      "votes": 11810
+     }
+    ]
+   },
+   "ES-HU": {
+    "total": 338226,
+    "results": [
+     {
+      "short": "PP",
+      "pct": 39.79,
+      "votes": 134571
+     },
+     {
+      "short": "PSOE",
+      "pct": 34.92,
+      "votes": 118112
+     },
+     {
+      "short": "Sumar",
+      "pct": 10.34,
+      "votes": 34969
+     },
+     {
+      "short": "Vox",
+      "pct": 10.49,
+      "votes": 35469
+     },
+     {
+      "short": "Others",
+      "pct": 4.47,
+      "votes": 15105
+     }
+    ]
+   },
+   "ES-L": {
+    "total": 508212,
+    "results": [
+     {
+      "short": "PP",
+      "pct": 13.29,
+      "votes": 67543
+     },
+     {
+      "short": "PSOE",
+      "pct": 27.27,
+      "votes": 138586
+     },
+     {
+      "short": "Sumar",
+      "pct": 6.97,
+      "votes": 35442
+     },
+     {
+      "short": "Vox",
+      "pct": 5.84,
+      "votes": 29680
+     },
+     {
+      "short": "ERC",
+      "pct": 23.31,
+      "votes": 118455
+     },
+     {
+      "short": "Junts",
+      "pct": 20.44,
+      "votes": 103878
+     },
+     {
+      "short": "Others",
+      "pct": 2.88,
+      "votes": 14628
+     }
+    ]
+   },
+   "ES-GI": {
+    "total": 876149,
+    "results": [
+     {
+      "short": "PP",
+      "pct": 10.07,
+      "votes": 88263
+     },
+     {
+      "short": "PSOE",
+      "pct": 26.77,
+      "votes": 234543
+     },
+     {
+      "short": "Sumar",
+      "pct": 9.67,
+      "votes": 84723
+     },
+     {
+      "short": "Vox",
+      "pct": 5.82,
+      "votes": 50979
+     },
+     {
+      "short": "ERC",
+      "pct": 21.22,
+      "votes": 185879
+     },
+     {
+      "short": "Junts",
+      "pct": 23.1,
+      "votes": 202410
+     },
+     {
+      "short": "Others",
+      "pct": 3.35,
+      "votes": 29352
+     }
+    ]
+   },
+   "ES-BA": {
+    "total": 1111609,
+    "results": [
+     {
+      "short": "PP",
+      "pct": 39.57,
+      "votes": 439889
+     },
+     {
+      "short": "PSOE",
+      "pct": 40.33,
+      "votes": 448264
+     },
+     {
+      "short": "Sumar",
+      "pct": 6.5,
+      "votes": 72234
+     },
+     {
+      "short": "Vox",
+      "pct": 11.53,
+      "votes": 128172
+     },
+     {
+      "short": "Others",
+      "pct": 2.07,
+      "votes": 23050
+     }
+    ]
+   },
+   "ES-CA": {
+    "total": 1760062,
+    "results": [
+     {
+      "short": "PP",
+      "pct": 36.83,
+      "votes": 648284
+     },
+     {
+      "short": "PSOE",
+      "pct": 33.84,
+      "votes": 595642
+     },
+     {
+      "short": "Sumar",
+      "pct": 12.52,
+      "votes": 220397
+     },
+     {
+      "short": "Vox",
+      "pct": 13.33,
+      "votes": 234635
+     },
+     {
+      "short": "Others",
+      "pct": 3.47,
+      "votes": 61104
+     }
+    ]
+   },
+   "ES-OR": {
+    "total": 515528,
+    "results": [
+     {
+      "short": "PP",
+      "pct": 50.85,
+      "votes": 262160
+     },
+     {
+      "short": "PSOE",
+      "pct": 29.07,
+      "votes": 149888
+     },
+     {
+      "short": "Sumar",
+      "pct": 5.24,
+      "votes": 26995
+     },
+     {
+      "short": "Vox",
+      "pct": 4.12,
+      "votes": 21231
+     },
+     {
+      "short": "Others",
+      "pct": 10.72,
+      "votes": 55254
+     }
+    ]
+   },
+   "ES-CC": {
+    "total": 667894,
+    "results": [
+     {
+      "short": "PP",
+      "pct": 39.68,
+      "votes": 265015
+     },
+     {
+      "short": "PSOE",
+      "pct": 39.51,
+      "votes": 263874
+     },
+     {
+      "short": "Sumar",
+      "pct": 6.79,
+      "votes": 45369
+     },
+     {
+      "short": "Vox",
+      "pct": 11.63,
+      "votes": 77709
+     },
+     {
+      "short": "Others",
+      "pct": 2.38,
+      "votes": 15927
+     }
+    ]
+   },
+   "ES-SA": {
+    "total": 562384,
+    "results": [
+     {
+      "short": "PP",
+      "pct": 49.2,
+      "votes": 276719
+     },
+     {
+      "short": "PSOE",
+      "pct": 30.62,
+      "votes": 172190
+     },
+     {
+      "short": "Sumar",
+      "pct": 5.63,
+      "votes": 31639
+     },
+     {
+      "short": "Vox",
+      "pct": 12.08,
+      "votes": 67918
+     },
+     {
+      "short": "Others",
+      "pct": 2.47,
+      "votes": 13918
+     }
+    ]
+   },
+   "ES-ZA": {
+    "total": 290562,
+    "results": [
+     {
+      "short": "PP",
+      "pct": 46.12,
+      "votes": 133993
+     },
+     {
+      "short": "PSOE",
+      "pct": 33.45,
+      "votes": 97185
+     },
+     {
+      "short": "Sumar",
+      "pct": 5.13,
+      "votes": 14893
+     },
+     {
+      "short": "Vox",
+      "pct": 10.88,
+      "votes": 31625
+     },
+     {
+      "short": "Others",
+      "pct": 4.43,
+      "votes": 12866
+     }
+    ]
+   },
+   "ES-PO": {
+    "total": 1613569,
+    "results": [
+     {
+      "short": "PP",
+      "pct": 40.17,
+      "votes": 648182
+     },
+     {
+      "short": "PSOE",
+      "pct": 32.38,
+      "votes": 522393
+     },
+     {
+      "short": "Sumar",
+      "pct": 11.05,
+      "votes": 178285
+     },
+     {
+      "short": "Vox",
+      "pct": 4.07,
+      "votes": 65677
+     },
+     {
+      "short": "Others",
+      "pct": 12.33,
+      "votes": 199032
+     }
+    ]
+   },
+   "ES-H": {
+    "total": 713389,
+    "results": [
+     {
+      "short": "PP",
+      "pct": 37.97,
+      "votes": 270901
+     },
+     {
+      "short": "PSOE",
+      "pct": 37.14,
+      "votes": 264985
+     },
+     {
+      "short": "Sumar",
+      "pct": 9.83,
+      "votes": 70140
+     },
+     {
+      "short": "Vox",
+      "pct": 12.53,
+      "votes": 89364
+     },
+     {
+      "short": "Others",
+      "pct": 2.52,
+      "votes": 17999
+     }
+    ]
+   },
+   "ES-B": {
+    "total": 7360229,
+    "results": [
+     {
+      "short": "PP",
+      "pct": 14.37,
+      "votes": 1057440
+     },
+     {
+      "short": "PSOE",
+      "pct": 33.39,
+      "votes": 2457508
+     },
+     {
+      "short": "Sumar",
+      "pct": 13.84,
+      "votes": 1018990
+     },
+     {
+      "short": "Vox",
+      "pct": 6.31,
+      "votes": 464410
+     },
+     {
+      "short": "ERC",
+      "pct": 18.12,
+      "votes": 1333841
+     },
+     {
+      "short": "Junts",
+      "pct": 11.07,
+      "votes": 814955
+     },
+     {
+      "short": "Others",
+      "pct": 2.9,
+      "votes": 213085
+     }
+    ]
+   },
+   "ES-T": {
+    "total": 997160,
+    "results": [
+     {
+      "short": "PP",
+      "pct": 14.7,
+      "votes": 146598
+     },
+     {
+      "short": "PSOE",
+      "pct": 31.52,
+      "votes": 314310
+     },
+     {
+      "short": "Sumar",
+      "pct": 9.58,
+      "votes": 95557
+     },
+     {
+      "short": "Vox",
+      "pct": 8.44,
+      "votes": 84138
+     },
+     {
+      "short": "ERC",
+      "pct": 19.91,
+      "votes": 198556
+     },
+     {
+      "short": "Junts",
+      "pct": 13.08,
+      "votes": 130383
+     },
+     {
+      "short": "Others",
+      "pct": 2.77,
+      "votes": 27618
+     }
+    ]
+   },
+   "ES-CS": {
+    "total": 867686,
+    "results": [
+     {
+      "short": "PP",
+      "pct": 37.65,
+      "votes": 326722
+     },
+     {
+      "short": "PSOE",
+      "pct": 34.93,
+      "votes": 303091
+     },
+     {
+      "short": "Sumar",
+      "pct": 12.75,
+      "votes": 110592
+     },
+     {
+      "short": "Vox",
+      "pct": 13.4,
+      "votes": 116274
+     },
+     {
+      "short": "Others",
+      "pct": 1.27,
+      "votes": 11007
+     }
+    ]
+   },
+   "ES-V": {
+    "total": 4085259,
+    "results": [
+     {
+      "short": "PP",
+      "pct": 35.83,
+      "votes": 1463793
+     },
+     {
+      "short": "PSOE",
+      "pct": 34.76,
+      "votes": 1419944
+     },
+     {
+      "short": "Sumar",
+      "pct": 14.91,
+      "votes": 609121
+     },
+     {
+      "short": "Vox",
+      "pct": 12.9,
+      "votes": 526813
+     },
+     {
+      "short": "Others",
+      "pct": 1.61,
+      "votes": 65588
+     }
+    ]
+   },
+   "ES-A": {
+    "total": 2525403,
+    "results": [
+     {
+      "short": "PP",
+      "pct": 39.09,
+      "votes": 987289
+     },
+     {
+      "short": "PSOE",
+      "pct": 33.77,
+      "votes": 852855
+     },
+     {
+      "short": "Sumar",
+      "pct": 11.7,
+      "votes": 295543
+     },
+     {
+      "short": "Vox",
+      "pct": 13.91,
+      "votes": 351173
+     },
+     {
+      "short": "Others",
+      "pct": 1.53,
+      "votes": 38543
+     }
+    ]
+   },
+   "ES-MU": {
+    "total": 2135798,
+    "results": [
+     {
+      "short": "PP",
+      "pct": 41.76,
+      "votes": 892011
+     },
+     {
+      "short": "PSOE",
+      "pct": 26.71,
+      "votes": 570373
+     },
+     {
+      "short": "Sumar",
+      "pct": 8.33,
+      "votes": 178012
+     },
+     {
+      "short": "Vox",
+      "pct": 21.42,
+      "votes": 457517
+     },
+     {
+      "short": "Others",
+      "pct": 1.77,
+      "votes": 37885
+     }
+    ]
+   },
+   "ES-AL": {
+    "total": 908315,
+    "results": [
+     {
+      "short": "PP",
+      "pct": 41.82,
+      "votes": 379858
+     },
+     {
+      "short": "PSOE",
+      "pct": 29.51,
+      "votes": 268018
+     },
+     {
+      "short": "Sumar",
+      "pct": 6.53,
+      "votes": 59326
+     },
+     {
+      "short": "Vox",
+      "pct": 20.72,
+      "votes": 188247
+     },
+     {
+      "short": "Others",
+      "pct": 1.42,
+      "votes": 12866
+     }
+    ]
+   },
+   "ES-GR": {
+    "total": 1413179,
+    "results": [
+     {
+      "short": "PP",
+      "pct": 39.32,
+      "votes": 555601
+     },
+     {
+      "short": "PSOE",
+      "pct": 34.71,
+      "votes": 490544
+     },
+     {
+      "short": "Sumar",
+      "pct": 10.42,
+      "votes": 147231
+     },
+     {
+      "short": "Vox",
+      "pct": 13.74,
+      "votes": 194130
+     },
+     {
+      "short": "Others",
+      "pct": 1.82,
+      "votes": 25673
+     }
+    ]
+   },
+   "ES-MA": {
+    "total": 2187729,
+    "results": [
+     {
+      "short": "PP",
+      "pct": 40.48,
+      "votes": 885607
+     },
+     {
+      "short": "PSOE",
+      "pct": 31.66,
+      "votes": 692570
+     },
+     {
+      "short": "Sumar",
+      "pct": 11.61,
+      "votes": 253926
+     },
+     {
+      "short": "Vox",
+      "pct": 14.25,
+      "votes": 311781
+     },
+     {
+      "short": "Others",
+      "pct": 2.0,
+      "votes": 43845
+     }
+    ]
+   },
+   "ES-SE": {
+    "total": 2941999,
+    "results": [
+     {
+      "short": "PP",
+      "pct": 35.27,
+      "votes": 1037781
+     },
+     {
+      "short": "PSOE",
+      "pct": 37.82,
+      "votes": 1112663
+     },
+     {
+      "short": "Sumar",
+      "pct": 13.56,
+      "votes": 399017
+     },
+     {
+      "short": "Vox",
+      "pct": 11.52,
+      "votes": 338837
+     },
+     {
+      "short": "Others",
+      "pct": 1.83,
+      "votes": 53701
+     }
+    ]
+   },
+   "ES-C": {
+    "total": 1894169,
+    "results": [
+     {
+      "short": "PP",
+      "pct": 43.76,
+      "votes": 828849
+     },
+     {
+      "short": "PSOE",
+      "pct": 28.54,
+      "votes": 540616
+     },
+     {
+      "short": "Sumar",
+      "pct": 10.43,
+      "votes": 197637
+     },
+     {
+      "short": "Vox",
+      "pct": 4.13,
+      "votes": 78257
+     },
+     {
+      "short": "Others",
+      "pct": 13.14,
+      "votes": 248810
+     }
+    ]
+   },
+   "ES-LU": {
+    "total": 552344,
+    "results": [
+     {
+      "short": "PP",
+      "pct": 51.15,
+      "votes": 282503
+     },
+     {
+      "short": "PSOE",
+      "pct": 30.5,
+      "votes": 168443
+     },
+     {
+      "short": "Sumar",
+      "pct": 4.66,
+      "votes": 25762
+     },
+     {
+      "short": "Vox",
+      "pct": 3.6,
+      "votes": 19896
+     },
+     {
+      "short": "Others",
+      "pct": 10.09,
+      "votes": 55740
+     }
+    ]
+   },
+   "ES-O": {
+    "total": 1697212,
+    "results": [
+     {
+      "short": "PP",
+      "pct": 37.7,
+      "votes": 639844
+     },
+     {
+      "short": "PSOE",
+      "pct": 36.73,
+      "votes": 623444
+     },
+     {
+      "short": "Sumar",
+      "pct": 13.14,
+      "votes": 223031
+     },
+     {
+      "short": "Vox",
+      "pct": 10.47,
+      "votes": 177760
+     },
+     {
+      "short": "Others",
+      "pct": 1.95,
+      "votes": 33133
+     }
+    ]
+   },
+   "ES-S": {
+    "total": 986349,
+    "results": [
+     {
+      "short": "PP",
+      "pct": 45.04,
+      "votes": 444285
+     },
+     {
+      "short": "PSOE",
+      "pct": 34.73,
+      "votes": 342602
+     },
+     {
+      "short": "Sumar",
+      "pct": 7.88,
+      "votes": 77769
+     },
+     {
+      "short": "Vox",
+      "pct": 11.58,
+      "votes": 114170
+     },
+     {
+      "short": "Others",
+      "pct": 0.76,
+      "votes": 7523
+     }
+    ]
+   },
+   "ES-BI": {
+    "total": 1755817,
+    "results": [
+     {
+      "short": "PP",
+      "pct": 11.63,
+      "votes": 204180
+     },
+     {
+      "short": "PSOE",
+      "pct": 25.27,
+      "votes": 443738
+     },
+     {
+      "short": "Sumar",
+      "pct": 9.38,
+      "votes": 164634
+     },
+     {
+      "short": "Vox",
+      "pct": 2.22,
+      "votes": 39024
+     },
+     {
+      "short": "EH Bildu",
+      "pct": 21.62,
+      "votes": 379663
+     },
+     {
+      "short": "PNV",
+      "pct": 28.98,
+      "votes": 508813
+     },
+     {
+      "short": "Others",
+      "pct": 0.9,
+      "votes": 15765
+     }
+    ]
+   },
+   "ES-TF": {
+    "total": 879729,
+    "results": [
+     {
+      "short": "PP",
+      "pct": 29.05,
+      "votes": 255592
+     },
+     {
+      "short": "PSOE",
+      "pct": 34.49,
+      "votes": 303447
+     },
+     {
+      "short": "Sumar",
+      "pct": 8.5,
+      "votes": 74770
+     },
+     {
+      "short": "Vox",
+      "pct": 9.61,
+      "votes": 84549
+     },
+     {
+      "short": "Others",
+      "pct": 18.34,
+      "votes": 161371
+     }
+    ]
+   },
+   "ES-GC": {
+    "total": 859146,
+    "results": [
+     {
+      "short": "PP",
+      "pct": 30.5,
+      "votes": 262076
+     },
+     {
+      "short": "PSOE",
+      "pct": 37.87,
+      "votes": 325327
+     },
+     {
+      "short": "Sumar",
+      "pct": 8.18,
+      "votes": 70285
+     },
+     {
+      "short": "Vox",
+      "pct": 7.12,
+      "votes": 61171
+     },
+     {
+      "short": "Others",
+      "pct": 16.33,
+      "votes": 140287
+     }
+    ]
+   },
+   "ES-PM": {
+    "total": 848734,
+    "results": [
+     {
+      "short": "PP",
+      "pct": 37.57,
+      "votes": 318903
+     },
+     {
+      "short": "PSOE",
+      "pct": 29.35,
+      "votes": 249121
+     },
+     {
+      "short": "Sumar",
+      "pct": 14.7,
+      "votes": 124731
+     },
+     {
+      "short": "Vox",
+      "pct": 13.8,
+      "votes": 117162
+     },
+     {
+      "short": "Others",
+      "pct": 4.57,
+      "votes": 38817
+     }
+    ]
+   },
+   "ES-Z": {
+    "total": 1471680,
+    "results": [
+     {
+      "short": "PP",
+      "pct": 37.91,
+      "votes": 557927
+     },
+     {
+      "short": "PSOE",
+      "pct": 32.34,
+      "votes": 475967
+     },
+     {
+      "short": "Sumar",
+      "pct": 12.05,
+      "votes": 177340
+     },
+     {
+      "short": "Vox",
+      "pct": 13.13,
+      "votes": 193210
+     },
+     {
+      "short": "Others",
+      "pct": 4.57,
+      "votes": 67236
+     }
+    ]
+   },
+   "ES-LO": {
+    "total": 499663,
+    "results": [
+     {
+      "short": "PP",
+      "pct": 47.2,
+      "votes": 235851
+     },
+     {
+      "short": "PSOE",
+      "pct": 36.15,
+      "votes": 180630
+     },
+     {
+      "short": "Sumar",
+      "pct": 6.63,
+      "votes": 33134
+     },
+     {
+      "short": "Vox",
+      "pct": 8.46,
+      "votes": 42257
+     },
+     {
+      "short": "Others",
+      "pct": 1.56,
+      "votes": 7791
+     }
+    ]
+   },
+   "ES-VI": {
+    "total": 482712,
+    "results": [
+     {
+      "short": "PP",
+      "pct": 18.05,
+      "votes": 87136
+     },
+     {
+      "short": "PSOE",
+      "pct": 27.09,
+      "votes": 130754
+     },
+     {
+      "short": "Sumar",
+      "pct": 10.81,
+      "votes": 52177
+     },
+     {
+      "short": "Vox",
+      "pct": 3.5,
+      "votes": 16906
+     },
+     {
+      "short": "EH Bildu",
+      "pct": 20.95,
+      "votes": 101123
+     },
+     {
+      "short": "PNV",
+      "pct": 18.36,
+      "votes": 88620
+     },
+     {
+      "short": "Others",
+      "pct": 1.24,
+      "votes": 5996
+     }
+    ]
+   },
+   "ES-AB": {
+    "total": 630159,
+    "results": [
+     {
+      "short": "PP",
+      "pct": 42.56,
+      "votes": 268170
+     },
+     {
+      "short": "PSOE",
+      "pct": 35.66,
+      "votes": 224734
+     },
+     {
+      "short": "Sumar",
+      "pct": 6.89,
+      "votes": 43435
+     },
+     {
+      "short": "Vox",
+      "pct": 14.13,
+      "votes": 89060
+     },
+     {
+      "short": "Others",
+      "pct": 0.76,
+      "votes": 4760
+     }
+    ]
+   },
+   "ES-TE": {
+    "total": 215835,
+    "results": [
+     {
+      "short": "PP",
+      "pct": 36.2,
+      "votes": 78134
+     },
+     {
+      "short": "PSOE",
+      "pct": 28.45,
+      "votes": 61405
+     },
+     {
+      "short": "Sumar",
+      "pct": 5.33,
+      "votes": 11497
+     },
+     {
+      "short": "Vox",
+      "pct": 10.6,
+      "votes": 22887
+     },
+     {
+      "short": "Others",
+      "pct": 19.42,
+      "votes": 41912
+     }
+    ]
+   },
+   "ES-CU": {
+    "total": 324976,
+    "results": [
+     {
+      "short": "PP",
+      "pct": 42.28,
+      "votes": 137399
+     },
+     {
+      "short": "PSOE",
+      "pct": 37.98,
+      "votes": 123428
+     },
+     {
+      "short": "Sumar",
+      "pct": 6.02,
+      "votes": 19565
+     },
+     {
+      "short": "Vox",
+      "pct": 12.89,
+      "votes": 41890
+     },
+     {
+      "short": "Others",
+      "pct": 0.83,
+      "votes": 2694
+     }
+    ]
+   },
+   "ES-TO": {
+    "total": 1106660,
+    "results": [
+     {
+      "short": "PP",
+      "pct": 40.54,
+      "votes": 448593
+     },
+     {
+      "short": "PSOE",
+      "pct": 34.3,
+      "votes": 379584
+     },
+     {
+      "short": "Sumar",
+      "pct": 7.43,
+      "votes": 82245
+     },
+     {
+      "short": "Vox",
+      "pct": 16.66,
+      "votes": 184423
+     },
+     {
+      "short": "Others",
+      "pct": 1.07,
+      "votes": 11815
+     }
+    ]
+   },
+   "ES-LE": {
+    "total": 786429,
+    "results": [
+     {
+      "short": "PP",
+      "pct": 37.9,
+      "votes": 298071
+     },
+     {
+      "short": "PSOE",
+      "pct": 33.46,
+      "votes": 263169
+     },
+     {
+      "short": "Sumar",
+      "pct": 6.12,
+      "votes": 48106
+     },
+     {
+      "short": "Vox",
+      "pct": 10.13,
+      "votes": 79655
+     },
+     {
+      "short": "Others",
+      "pct": 12.39,
+      "votes": 97428
+     }
+    ]
+   },
+   "ES-SO": {
+    "total": 144691,
+    "results": [
+     {
+      "short": "PP",
+      "pct": 37.0,
+      "votes": 53532
+     },
+     {
+      "short": "PSOE",
+      "pct": 28.67,
+      "votes": 41481
+     },
+     {
+      "short": "Sumar",
+      "pct": 3.67,
+      "votes": 5315
+     },
+     {
+      "short": "Vox",
+      "pct": 8.59,
+      "votes": 12433
+     },
+     {
+      "short": "Others",
+      "pct": 22.07,
+      "votes": 31930
+     }
+    ]
+   },
+   "ES-BU": {
+    "total": 570211,
+    "results": [
+     {
+      "short": "PP",
+      "pct": 42.12,
+      "votes": 240151
+     },
+     {
+      "short": "PSOE",
+      "pct": 35.21,
+      "votes": 200778
+     },
+     {
+      "short": "Sumar",
+      "pct": 8.48,
+      "votes": 48331
+     },
+     {
+      "short": "Vox",
+      "pct": 11.09,
+      "votes": 63233
+     },
+     {
+      "short": "Others",
+      "pct": 3.11,
+      "votes": 17718
+     }
+    ]
+   },
+   "ES-AV": {
+    "total": 277635,
+    "results": [
+     {
+      "short": "PP",
+      "pct": 45.07,
+      "votes": 125140
+     },
+     {
+      "short": "PSOE",
+      "pct": 26.98,
+      "votes": 74907
+     },
+     {
+      "short": "Sumar",
+      "pct": 5.18,
+      "votes": 14375
+     },
+     {
+      "short": "Vox",
+      "pct": 12.02,
+      "votes": 33380
+     },
+     {
+      "short": "Others",
+      "pct": 10.75,
+      "votes": 29833
+     }
+    ]
+   },
+   "ES-P": {
+    "total": 269102,
+    "results": [
+     {
+      "short": "PP",
+      "pct": 44.51,
+      "votes": 119764
+     },
+     {
+      "short": "PSOE",
+      "pct": 36.36,
+      "votes": 97852
+     },
+     {
+      "short": "Sumar",
+      "pct": 4.48,
+      "votes": 12062
+     },
+     {
+      "short": "Vox",
+      "pct": 11.01,
+      "votes": 29618
+     },
+     {
+      "short": "Others",
+      "pct": 3.64,
+      "votes": 9806
+     }
+    ]
+   },
+   "ES-CR": {
+    "total": 805803,
+    "results": [
+     {
+      "short": "PP",
+      "pct": 43.19,
+      "votes": 348034
+     },
+     {
+      "short": "PSOE",
+      "pct": 36.68,
+      "votes": 295573
+     },
+     {
+      "short": "Sumar",
+      "pct": 5.88,
+      "votes": 47405
+     },
+     {
+      "short": "Vox",
+      "pct": 13.45,
+      "votes": 108352
+     },
+     {
+      "short": "Others",
+      "pct": 0.8,
+      "votes": 6439
+     }
+    ]
+   },
+   "ES-CO": {
+    "total": 1262060,
+    "results": [
+     {
+      "short": "PP",
+      "pct": 40.54,
+      "votes": 511580
+     },
+     {
+      "short": "PSOE",
+      "pct": 33.67,
+      "votes": 424934
+     },
+     {
+      "short": "Sumar",
+      "pct": 12.65,
+      "votes": 159650
+     },
+     {
+      "short": "Vox",
+      "pct": 11.65,
+      "votes": 147054
+     },
+     {
+      "short": "Others",
+      "pct": 1.49,
+      "votes": 18842
+     }
+    ]
+   },
+   "ES-GU": {
+    "total": 399441,
+    "results": [
+     {
+      "short": "PP",
+      "pct": 38.76,
+      "votes": 154817
+     },
+     {
+      "short": "PSOE",
+      "pct": 34.07,
+      "votes": 136095
+     },
+     {
+      "short": "Sumar",
+      "pct": 8.86,
+      "votes": 35371
+     },
+     {
+      "short": "Vox",
+      "pct": 17.19,
+      "votes": 68646
+     },
+     {
+      "short": "Others",
+      "pct": 1.13,
+      "votes": 4512
+     }
+    ]
+   },
+   "ES-J": {
+    "total": 1035302,
+    "results": [
+     {
+      "short": "PP",
+      "pct": 39.91,
+      "votes": 413138
+     },
+     {
+      "short": "PSOE",
+      "pct": 37.83,
+      "votes": 391692
+     },
+     {
+      "short": "Sumar",
+      "pct": 7.77,
+      "votes": 80416
+     },
+     {
+      "short": "Vox",
+      "pct": 12.44,
+      "votes": 128798
+     },
+     {
+      "short": "Others",
+      "pct": 2.05,
+      "votes": 21258
+     }
+    ]
+   },
+   "ES-M": {
+    "total": 10323279,
+    "results": [
+     {
+      "short": "PP",
+      "pct": 42.89,
+      "votes": 4427681
+     },
+     {
+      "short": "PSOE",
+      "pct": 29.56,
+      "votes": 3051941
+     },
+     {
+      "short": "Sumar",
+      "pct": 13.99,
+      "votes": 1444204
+     },
+     {
+      "short": "Vox",
+      "pct": 12.02,
+      "votes": 1241194
+     },
+     {
+      "short": "Others",
+      "pct": 1.53,
+      "votes": 158259
+     }
+    ]
+   },
+   "ES-SG": {
+    "total": 251048,
+    "results": [
+     {
+      "short": "PP",
+      "pct": 47.26,
+      "votes": 118644
+     },
+     {
+      "short": "PSOE",
+      "pct": 31.63,
+      "votes": 79398
+     },
+     {
+      "short": "Sumar",
+      "pct": 7.74,
+      "votes": 19439
+     },
+     {
+      "short": "Vox",
+      "pct": 12.16,
+      "votes": 30535
+     },
+     {
+      "short": "Others",
+      "pct": 1.21,
+      "votes": 3032
+     }
+    ]
+   },
+   "ES-VA": {
+    "total": 901693,
+    "results": [
+     {
+      "short": "PP",
+      "pct": 43.0,
+      "votes": 387748
+     },
+     {
+      "short": "PSOE",
+      "pct": 34.06,
+      "votes": 307102
+     },
+     {
+      "short": "Sumar",
+      "pct": 7.96,
+      "votes": 71770
+     },
+     {
+      "short": "Vox",
+      "pct": 12.77,
+      "votes": 115169
+     },
+     {
+      "short": "Others",
+      "pct": 2.21,
+      "votes": 19904
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://www.boe.es/boe/dias/2023/09/01/pdfs/BOE-A-2023-18907.pdf",
+   "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2023-19537",
+   "https://en.wikipedia.org/wiki/2026_Spanish_general_election"
+  ],
+  "notes": "Official BOE list of all Senate candidates (elected and not elected), 1152 candidates, parsed from the PDF and summed by party; percentages are of all candidate votes (each voter has up to 3 votes in mainland provinces, fewer on islands and in Ceuta and Melilla), not of voters or valid ballots. BOE correction BOE-A-2023-19537 applied (S. Llorente, Madrid: 1,007,322). Island constituencies added into Baleares, Las Palmas and Santa Cruz de Tenerife. PSOE includes PSC, PSdeG, PSE-EE, PSN and PSIB; PP includes PP/Partit Popular labels; Sumar includes Sumar-branded lists (Sumar Andalucia, En Comu Podem, Compromis-Sumar, Sumar Galicia, Aragon, Canarias, Mes), as in the lower-house file. Joint candidacies under other names (e.g. Eivissa i Formentera al Senat), UPN, BNG and PACMA (below 1% of candidate votes) are in Others. In Teruel the BOE lists the third PP seat under C. Bone Amela, proclaimed after an elected senator resigned early. The 2026 Senate election is not used: not certified."
+ },
+ "senate_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

@@ -1,0 +1,49 @@
+{
+ "iso3": "GRD",
+ "country": "Grenada",
+ "referendum": {
+  "name": "2016 constitutional referendum (Name of State)",
+  "date": "2016-11-24",
+  "question": "Should the official name of the State change from Grenada to Grenada, Carriacou and Petite Martinique?",
+  "turnout": 32.54,
+  "rule": "Two-thirds of valid votes needed",
+  "outcome": "rejected",
+  "others": [
+   "Caribbean Court of Justice and justice matters: Yes 43.27%, No 56.73% (rejected)",
+   "Elections and Boundaries Commission: Yes 40.32%, No 59.68% (rejected)",
+   "Ensuring a Leader of the Opposition: Yes 28.22%, No 71.78% (rejected)",
+   "Fixed date for elections: Yes 32.78%, No 67.22% (rejected)",
+   "Rights and freedoms: Yes 23.62%, No 76.38% (rejected)",
+   "Prime Minister's term limit: Yes 26.07%, No 73.93% (rejected)"
+  ],
+  "context": "",
+  "contextSource": "",
+  "newerUncertified": "2018-11-06, Caribbean Court of Justice referendum (rejected): only preliminary figures found",
+  "certified": "Certificate of results by the Supervisor of Elections (undated)",
+  "sourceType": "wikipedia",
+  "national": [
+   {
+    "party": "Yes",
+    "short": "Yes",
+    "pct": 43.71,
+    "votes": 9694
+   },
+   {
+    "party": "No",
+    "short": "No",
+    "pct": 56.29,
+    "votes": 12485
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2016_Grenadian_constitutional_referendum",
+   "https://peogrenada.org/wp-content/uploads/2026/08/Referendum-2016-Certificates.pdf",
+   "https://nowgrenada.com/2018/11/pm-mitchell-said-he-is-disappointed-with-the-outcome-of-the-referendum-poll/"
+  ],
+  "notes": "Seven questions; this one had the most votes cast (23,181; invalid/blank 1,002, 4.3%). The Elections Office certificates give only the seven questions added together by constituency, so per-question figures are Wikipedia's (citing the Elections Office); their sum matches the certificates (No 100,140 exactly; Yes 51,945 vs 51,946). No parish figures for a single question in the certificates, so national only. The 2018 referendum is later, but the figures found for it are preliminary."
+ },
+ "referendum_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

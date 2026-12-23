@@ -1,0 +1,83 @@
+{
+ "iso3": "NZL",
+ "country": "New Zealand",
+ "legislative": {
+  "name": "2026 New Zealand general election",
+  "date": "2026-11-07",
+  "body": "House of Representatives",
+  "vote": "party vote (MMP list vote)",
+  "certified": "2026-11-27, Electoral Commission (official count declared); writ returned 2026-12-07 after judicial recounts in Wairarapa and Hamilton East",
+  "national": [
+   {
+    "party": "New Zealand Labour Party",
+    "short": "Labour",
+    "pct": 29.88,
+    "votes": 863238,
+    "color": "#FF0000"
+   },
+   {
+    "party": "New Zealand National Party",
+    "short": "National",
+    "pct": 28.35,
+    "votes": 819012,
+    "color": "#86b6e8"
+   },
+   {
+    "party": "Green Party of Aotearoa New Zealand",
+    "short": "Green",
+    "pct": 14.06,
+    "votes": 406356,
+    "color": "#d7263d"
+   },
+   {
+    "party": "ACT New Zealand",
+    "short": "ACT",
+    "pct": 10.54,
+    "votes": 304521,
+    "color": "#FDE401"
+   },
+   {
+    "party": "New Zealand First",
+    "short": "NZ First",
+    "pct": 9.6,
+    "votes": 277565,
+    "color": "#000000"
+   },
+   {
+    "party": "The Opportunity Party",
+    "short": "Opportunity",
+    "pct": 6.06,
+    "votes": 175093,
+    "color": "#00B9BC"
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 1.51,
+    "votes": 43105,
+    "color": "#5B636B"
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/Results_of_the_2026_New_Zealand_general_election",
+   "https://en.wikipedia.org/wiki/2026_New_Zealand_general_election",
+   "https://www.rnz.co.nz/news/politics/3071065/return-of-the-writ-electoral-commission-signs-off-on-final-election-result"
+  ],
+  "notes": "Official site electionresults.govt.nz is blocked by Cloudflare (tried once with plain curl), so national party-vote figures come from Wikipedia's results page, which cites the official count declared 27 Nov 2026; every national figure matches the file ATLAS already had. Valid party votes 2,888,890; Others = valid votes minus the six named parties (43,105), including Te Pais Maori 18,310 (0.63%). Recounts: National's recounts in Wairarapa and Hamilton East (5 Dec) were confirmed by two District Court judges (Labour kept both seats, margins 71 and 189 votes); RNZ reports the Electoral Commission returned the writ and signed off the final result on 7 Dec 2026, so the earlier 'recount pending' caveat is resolved. Party vote totals were not affected. Regions left empty: results are by electorate (71) and list; electorates do not nest inside the regional-council/island units of the job file (many cross regional boundaries), so they cannot be added up into those regions, and no official party-vote breakdown by region was found.",
+  "sourceType": "wikipedia"
+ },
+ "presidential": null,
+ "presidential_reason": "Head of state is the monarch (represented by the Governor-General); no direct election.",
+ "legislative_reason": "",
+ "changes": [
+  {
+   "election": "legislative",
+   "what": "certification note: writ returned 7 Dec 2026, recounts upheld; sourceType set to wikipedia (official site blocked)",
+   "old": null,
+   "new": null,
+   "source": "https://www.rnz.co.nz/news/politics/3071065/return-of-the-writ-electoral-commission-signs-off-on-final-election-result"
+  }
+ ],
+ "checked": "2026-12-22"
+}

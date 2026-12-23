@@ -47,5 +47,5 @@ def test_crimea_and_sevastopol_in_ukraine(tmp_path):
 
 def test_other_countries_unchanged(tmp_path):
     ukr, rus, index = run(tmp_path)
-    # Russia's own file is untouched by the Ukraine rule (it still holds what Natural Earth lists under it)
-    assert {f['properties']['id'] for f in rus['features']} == {'UA-43', 'UA-40', 'RU-MOS', 'RU-TVE'}
+    # Crimea and Sevastopol are left out of Russia's file; the rest of it is unchanged
+    assert {f['properties']['id'] for f in rus['features']} == {'RU-MOS', 'RU-TVE'}

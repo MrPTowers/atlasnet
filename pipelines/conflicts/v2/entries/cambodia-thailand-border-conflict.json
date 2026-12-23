@@ -1,0 +1,107 @@
+{
+ "id": "cambodia-thailand-border-conflict",
+ "aliases": [],
+ "ucdp": [
+  294
+ ],
+ "name": "Cambodia–Thailand border conflict",
+ "type": "interstate",
+ "countries": [
+  "Thailand",
+  "Cambodia"
+ ],
+ "centre": [
+  103.6,
+  14.3
+ ],
+ "start": {
+  "date": "2025-07-24",
+  "label": "Heavy fighting breaks out along the disputed border",
+  "src": "https://asianews.network/one-year-after-renewed-cambodia-thailand-fighting-questions-remain-over-ceasefire/"
+ },
+ "roots": {
+  "date": "1975-12-15",
+  "label": "first fighting recorded by the Uppsala conflict database",
+  "src": "https://ucdp.uu.se/conflict/294"
+ },
+ "phase": {
+  "date": "2025-12-07",
+  "label": "Second round of fighting begins; it lasts until the ceasefire of 27 December 2025",
+  "src": "https://asianews.network/one-year-after-renewed-cambodia-thailand-fighting-questions-remain-over-ceasefire/"
+ },
+ "summary": "Thailand and Cambodia fought over their undemarcated border in July and December 2025, killing at least 150 people and displacing about a million. A ceasefire has held since 27 December 2025, but Thai troops remain in contested areas and patches of Cambodian territory, and more than 20,000 Cambodians could not return home. The World Court ruled in 1962 and 2013 that the area of the Preah Vihear temple is Cambodian.",
+ "summarySrc": [
+  "https://www.ecoi.net/en/file/local/2145939/359-cambodia-thailand-thaw.pdf",
+  "https://www.icj-cij.org/case/151"
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "role": "blue",
+   "basis": "The land held and most of the homes emptied are Cambodian",
+   "basisSrc": "https://www.ecoi.net/en/file/local/2145939/359-cambodia-thailand-thaw.pdf",
+   "parties": [
+    {
+     "name": "Cambodia",
+     "n": "Cambodia",
+     "kind": "state",
+     "src": "https://ucdp.uu.se/conflict/294"
+    }
+   ],
+   "editorial": true
+  },
+  {
+   "id": "b",
+   "role": "red",
+   "basis": "Thailand walked away from the peace accord, bombed deep inside Cambodia and holds Cambodian land. No UN or court text decides this; the full argument is in the commentary below",
+   "basisSrc": "https://www.ecoi.net/en/file/local/2145939/359-cambodia-thailand-thaw.pdf",
+   "parties": [
+    {
+     "name": "Thailand",
+     "n": "Thailand",
+     "kind": "state",
+     "src": "https://ucdp.uu.se/conflict/294"
+    }
+   ],
+   "editorial": true
+  }
+ ],
+ "backers": [],
+ "support": [],
+ "casualties": [
+  {
+   "type": "killed_total",
+   "value": 12,
+   "low": null,
+   "high": null,
+   "period": "July 2025 clashes (initial round)",
+   "asOf": "2025-07-28",
+   "srcName": "PBS NewsHour",
+   "src": "https://www.pbs.org/newshour/world/a-mine-exploded-along-the-thailand-cambodia-border-now-border-clashes-have-killed-at-least-12-people"
+  }
+ ],
+ "control": {
+  "method": "none",
+  "asOf": null,
+  "rest": null,
+  "restSrc": null,
+  "srcName": null,
+  "src": null,
+  "licence": null,
+  "areas": []
+ },
+ "sources": [
+  "https://ucdp.uu.se/conflict/294",
+  "https://www.aljazeera.com/news/2025/7/24/thai-military-reports-clash-with-cambodian-troops-at-disputed-border-area",
+  "https://www.aljazeera.com/news/2025/12/8/thailand-launches-air-raids-along-border-with-cambodia-after-deadly-clashes",
+  "https://www.aljazeera.com/news/2025/12/27/thailand-and-cambodia-agree-on-ceasefire-cambodia-defence-ministry-says",
+  "https://www.csis.org/blogs/latest-southeast-asia/latest-southeast-asia-thailand-cambodia-disputes-ongoing-one-year-after",
+  "https://www.ecoi.net/en/file/local/2145939/359-cambodia-thailand-thaw.pdf",
+  "https://asianews.network/one-year-after-renewed-cambodia-thailand-fighting-questions-remain-over-ceasefire/",
+  "https://www.pbs.org/newshour/world/a-mine-exploded-along-the-thailand-cambodia-border-now-border-clashes-have-killed-at-least-12-people",
+  "https://www.icj-cij.org/case/151"
+ ],
+ "frozenBasis": null,
+ "checked": "2026-12-05",
+ "notes": "Owner decision: whether the ICJ ruling on one temple area makes Thailand red for this conflict (judged no). A first deadly skirmish was on 28 May 2025 (https://rfa.org/english/cambodia/2025/05/28/cambodia-thailand-border-clash/). Fighting is not continuing: the December 2025 ceasefire is described as fragile as of 8 December 2026. The article gives 24-28 July without naming the year in the passage read; 24 July 2025 matches the existing entry."
+}

@@ -1,0 +1,80 @@
+{
+ "id": "pakistan-is",
+ "aliases": [],
+ "ucdp": [
+  13936
+ ],
+ "name": "Pakistan: Islamic State",
+ "type": "intrastate",
+ "countries": [
+  "Pakistan"
+ ],
+ "centre": [
+  69.3,
+  30.4
+ ],
+ "start": {
+  "date": "2016-02-12",
+  "label": "start recorded by the Uppsala conflict database",
+  "src": "https://ucdp.uu.se/conflict/13936"
+ },
+ "roots": null,
+ "phase": null,
+ "summary": "The Islamic State's Pakistan affiliate (IS-Khorasan) carries out attacks in Pakistan against state targets and religious minorities. Its most recent major attack in this research was a suicide bombing at a Shia mosque in Islamabad on 6 February 2026, which killed at least 31 people, and which the group claimed. Pakistani authorities announced arrests of suspects linked to the attack.",
+ "summarySrc": [
+  "https://www.ksat.com/news/world/2026/02/07/islamic-state-affiliate-claims-suicide-bombing-that-killed-31-at-shiite-mosque-in-pakistani-capital/",
+  "https://www.dawn.com/news/1975792"
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "role": "blue",
+   "basis": "The General Assembly accepted the credentials of Pakistan's government for its 80th session (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "Government of Pakistan",
+     "n": "Pakistan",
+     "kind": "state",
+     "src": "https://ucdp.uu.se/conflict/13936"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "role": "red",
+   "basis": "Armed group fighting the government that holds Pakistan's UN seat (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "Islamic State Khorasan Province (Islamic State in Pakistan)",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://www.ksat.com/news/world/2026/02/07/islamic-state-affiliate-claims-suicide-bombing-that-killed-31-at-shiite-mosque-in-pakistani-capital/"
+    }
+   ]
+  }
+ ],
+ "backers": [],
+ "support": [],
+ "casualties": [],
+ "control": {
+  "method": "none",
+  "asOf": null,
+  "rest": null,
+  "restSrc": null,
+  "srcName": null,
+  "src": null,
+  "licence": null,
+  "areas": []
+ },
+ "sources": [
+  "https://ucdp.uu.se/conflict/13936",
+  "https://www.ksat.com/news/world/2026/02/07/islamic-state-affiliate-claims-suicide-bombing-that-killed-31-at-shiite-mosque-in-pakistani-capital/",
+  "https://www.dawn.com/news/1975792",
+  "https://www.dawn.com/news/2004555"
+ ],
+ "frozenBasis": null,
+ "checked": "2026-12-05",
+ "notes": null
+}

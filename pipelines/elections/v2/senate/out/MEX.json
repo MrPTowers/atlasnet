@@ -1,0 +1,1519 @@
+{
+ "iso3": "MEX",
+ "country": "Mexico",
+ "senate": {
+  "name": "2024 Mexican Senate election",
+  "date": "2024-06-02",
+  "body": "Senate",
+  "vote": "single Senate ballot, party votes",
+  "scope": "all 128 seats (96 by state, 32 national list)",
+  "notUp": [],
+  "flags": [],
+  "newerUncertified": "",
+  "certified": "2024-08-23, INE General Council (INE/CG2130/2024)",
+  "sourceType": "official",
+  "national": [
+   {
+    "party": "National Regeneration Movement",
+    "short": "MORENA",
+    "pct": 42.48,
+    "votes": 24478569
+   },
+   {
+    "party": "National Action Party",
+    "short": "PAN",
+    "pct": 17.54,
+    "votes": 10105992
+   },
+   {
+    "party": "Institutional Revolutionary Party",
+    "short": "PRI",
+    "pct": 11.33,
+    "votes": 6529214
+   },
+   {
+    "party": "Citizens' Movement",
+    "short": "MC",
+    "pct": 11.33,
+    "votes": 6525965,
+    "color": "#FF8C00"
+   },
+   {
+    "party": "Ecologist Green Party of Mexico",
+    "short": "PVEM",
+    "pct": 9.3,
+    "votes": 5356776
+   },
+   {
+    "party": "Labor Party",
+    "short": "PT",
+    "pct": 5.58,
+    "votes": 3213877
+   },
+   {
+    "party": "Party of the Democratic Revolution",
+    "short": "PRD",
+    "pct": 2.36,
+    "votes": 1362705
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 0.08,
+    "votes": 47071,
+    "color": "#5B636B"
+   }
+  ],
+  "regions": {
+   "MX-AGU": {
+    "total": 647420,
+    "results": [
+     {
+      "short": "PAN",
+      "pct": 44.34,
+      "votes": 287086
+     },
+     {
+      "short": "MORENA",
+      "pct": 31.29,
+      "votes": 202584
+     },
+     {
+      "short": "PRI",
+      "pct": 7.8,
+      "votes": 50484
+     },
+     {
+      "short": "MC",
+      "pct": 6.9,
+      "votes": 44686
+     },
+     {
+      "short": "PVEM",
+      "pct": 3.91,
+      "votes": 25345
+     },
+     {
+      "short": "PT",
+      "pct": 2.91,
+      "votes": 18842
+     },
+     {
+      "short": "PRD",
+      "pct": 2.76,
+      "votes": 17887
+     },
+     {
+      "short": "Others",
+      "pct": 0.08,
+      "votes": 506
+     }
+    ]
+   },
+   "MX-BCN": {
+    "total": 1473401,
+    "results": [
+     {
+      "short": "MORENA",
+      "pct": 53.25,
+      "votes": 784547
+     },
+     {
+      "short": "PAN",
+      "pct": 15.72,
+      "votes": 231587
+     },
+     {
+      "short": "PVEM",
+      "pct": 10.92,
+      "votes": 160834
+     },
+     {
+      "short": "MC",
+      "pct": 8.77,
+      "votes": 129202
+     },
+     {
+      "short": "PT",
+      "pct": 5.26,
+      "votes": 77496
+     },
+     {
+      "short": "PRI",
+      "pct": 4.74,
+      "votes": 69779
+     },
+     {
+      "short": "PRD",
+      "pct": 1.24,
+      "votes": 18271
+     },
+     {
+      "short": "Others",
+      "pct": 0.11,
+      "votes": 1685
+     }
+    ]
+   },
+   "MX-BCS": {
+    "total": 329630,
+    "results": [
+     {
+      "short": "MORENA",
+      "pct": 42.53,
+      "votes": 140189
+     },
+     {
+      "short": "PAN",
+      "pct": 29.04,
+      "votes": 95724
+     },
+     {
+      "short": "MC",
+      "pct": 8.68,
+      "votes": 28612
+     },
+     {
+      "short": "PT",
+      "pct": 7.29,
+      "votes": 24035
+     },
+     {
+      "short": "PVEM",
+      "pct": 5.75,
+      "votes": 18949
+     },
+     {
+      "short": "PRI",
+      "pct": 4.98,
+      "votes": 16421
+     },
+     {
+      "short": "PRD",
+      "pct": 1.64,
+      "votes": 5420
+     },
+     {
+      "short": "Others",
+      "pct": 0.08,
+      "votes": 280
+     }
+    ]
+   },
+   "MX-CAM": {
+    "total": 437668,
+    "results": [
+     {
+      "short": "MORENA",
+      "pct": 41.51,
+      "votes": 181683
+     },
+     {
+      "short": "MC",
+      "pct": 34.84,
+      "votes": 152483
+     },
+     {
+      "short": "PRI",
+      "pct": 9.64,
+      "votes": 42174
+     },
+     {
+      "short": "PAN",
+      "pct": 4.68,
+      "votes": 20474
+     },
+     {
+      "short": "PT",
+      "pct": 4.47,
+      "votes": 19555
+     },
+     {
+      "short": "PVEM",
+      "pct": 4.08,
+      "votes": 17871
+     },
+     {
+      "short": "PRD",
+      "pct": 0.73,
+      "votes": 3191
+     },
+     {
+      "short": "Others",
+      "pct": 0.05,
+      "votes": 237
+     }
+    ]
+   },
+   "MX-COA": {
+    "total": 1552929,
+    "results": [
+     {
+      "short": "MORENA",
+      "pct": 39.63,
+      "votes": 615424
+     },
+     {
+      "short": "PRI",
+      "pct": 39.2,
+      "votes": 608781
+     },
+     {
+      "short": "PAN",
+      "pct": 6.08,
+      "votes": 94446
+     },
+     {
+      "short": "PVEM",
+      "pct": 4.73,
+      "votes": 73409
+     },
+     {
+      "short": "PT",
+      "pct": 4.32,
+      "votes": 67065
+     },
+     {
+      "short": "MC",
+      "pct": 4.15,
+      "votes": 64401
+     },
+     {
+      "short": "PRD",
+      "pct": 1.86,
+      "votes": 28869
+     },
+     {
+      "short": "Others",
+      "pct": 0.03,
+      "votes": 534
+     }
+    ]
+   },
+   "MX-COL": {
+    "total": 335847,
+    "results": [
+     {
+      "short": "MORENA",
+      "pct": 35.74,
+      "votes": 120043
+     },
+     {
+      "short": "MC",
+      "pct": 19.03,
+      "votes": 63904
+     },
+     {
+      "short": "PRI",
+      "pct": 15.98,
+      "votes": 53662
+     },
+     {
+      "short": "PAN",
+      "pct": 15.31,
+      "votes": 51412
+     },
+     {
+      "short": "PVEM",
+      "pct": 7.48,
+      "votes": 25119
+     },
+     {
+      "short": "PT",
+      "pct": 3.95,
+      "votes": 13275
+     },
+     {
+      "short": "PRD",
+      "pct": 2.44,
+      "votes": 8182
+     },
+     {
+      "short": "Others",
+      "pct": 0.07,
+      "votes": 250
+     }
+    ]
+   },
+   "MX-CHP": {
+    "total": 2267003,
+    "results": [
+     {
+      "short": "MORENA",
+      "pct": 41.59,
+      "votes": 942872
+     },
+     {
+      "short": "PVEM",
+      "pct": 23.13,
+      "votes": 524408
+     },
+     {
+      "short": "PT",
+      "pct": 11.44,
+      "votes": 259450
+     },
+     {
+      "short": "PRI",
+      "pct": 10.37,
+      "votes": 234985
+     },
+     {
+      "short": "MC",
+      "pct": 6.16,
+      "votes": 139562
+     },
+     {
+      "short": "PAN",
+      "pct": 5.43,
+      "votes": 123143
+     },
+     {
+      "short": "PRD",
+      "pct": 1.81,
+      "votes": 41027
+     },
+     {
+      "short": "Others",
+      "pct": 0.07,
+      "votes": 1556
+     }
+    ]
+   },
+   "MX-CHH": {
+    "total": 1597533,
+    "results": [
+     {
+      "short": "MORENA",
+      "pct": 44.15,
+      "votes": 705375
+     },
+     {
+      "short": "PAN",
+      "pct": 25.58,
+      "votes": 408586
+     },
+     {
+      "short": "PRI",
+      "pct": 10.27,
+      "votes": 164019
+     },
+     {
+      "short": "MC",
+      "pct": 8.05,
+      "votes": 128583
+     },
+     {
+      "short": "PVEM",
+      "pct": 5.44,
+      "votes": 86879
+     },
+     {
+      "short": "PT",
+      "pct": 4.71,
+      "votes": 75301
+     },
+     {
+      "short": "PRD",
+      "pct": 1.74,
+      "votes": 27795
+     },
+     {
+      "short": "Others",
+      "pct": 0.06,
+      "votes": 995
+     }
+    ]
+   },
+   "MX-DIF": {
+    "total": 5468407,
+    "results": [
+     {
+      "short": "MORENA",
+      "pct": 41.65,
+      "votes": 2277724
+     },
+     {
+      "short": "PAN",
+      "pct": 24.95,
+      "votes": 1364416
+     },
+     {
+      "short": "PRI",
+      "pct": 8.99,
+      "votes": 491422
+     },
+     {
+      "short": "PVEM",
+      "pct": 8.64,
+      "votes": 472630
+     },
+     {
+      "short": "MC",
+      "pct": 7.37,
+      "votes": 402941
+     },
+     {
+      "short": "PT",
+      "pct": 5.13,
+      "votes": 280627
+     },
+     {
+      "short": "PRD",
+      "pct": 3.17,
+      "votes": 173086
+     },
+     {
+      "short": "Others",
+      "pct": 0.1,
+      "votes": 5561
+     }
+    ]
+   },
+   "MX-DUR": {
+    "total": 757133,
+    "results": [
+     {
+      "short": "MORENA",
+      "pct": 40.21,
+      "votes": 304440
+     },
+     {
+      "short": "PRI",
+      "pct": 24.89,
+      "votes": 188423
+     },
+     {
+      "short": "PAN",
+      "pct": 14.13,
+      "votes": 107001
+     },
+     {
+      "short": "MC",
+      "pct": 6.53,
+      "votes": 49477
+     },
+     {
+      "short": "PT",
+      "pct": 6.26,
+      "votes": 47373
+     },
+     {
+      "short": "PVEM",
+      "pct": 5.55,
+      "votes": 42046
+     },
+     {
+      "short": "PRD",
+      "pct": 2.38,
+      "votes": 18008
+     },
+     {
+      "short": "Others",
+      "pct": 0.05,
+      "votes": 365
+     }
+    ]
+   },
+   "MX-GUA": {
+    "total": 2662430,
+    "results": [
+     {
+      "short": "PAN",
+      "pct": 40.69,
+      "votes": 1083431
+     },
+     {
+      "short": "MORENA",
+      "pct": 36.15,
+      "votes": 962425
+     },
+     {
+      "short": "MC",
+      "pct": 7.38,
+      "votes": 196448
+     },
+     {
+      "short": "PRI",
+      "pct": 6.15,
+      "votes": 163808
+     },
+     {
+      "short": "PVEM",
+      "pct": 5.76,
+      "votes": 153236
+     },
+     {
+      "short": "PT",
+      "pct": 2.79,
+      "votes": 74383
+     },
+     {
+      "short": "PRD",
+      "pct": 1.01,
+      "votes": 27018
+     },
+     {
+      "short": "Others",
+      "pct": 0.06,
+      "votes": 1681
+     }
+    ]
+   },
+   "MX-GRO": {
+    "total": 1432720,
+    "results": [
+     {
+      "short": "MORENA",
+      "pct": 47.14,
+      "votes": 675365
+     },
+     {
+      "short": "MC",
+      "pct": 13.78,
+      "votes": 197363
+     },
+     {
+      "short": "PRI",
+      "pct": 12.34,
+      "votes": 176764
+     },
+     {
+      "short": "PVEM",
+      "pct": 9.91,
+      "votes": 141956
+     },
+     {
+      "short": "PT",
+      "pct": 6.7,
+      "votes": 96045
+     },
+     {
+      "short": "PRD",
+      "pct": 6.04,
+      "votes": 86510
+     },
+     {
+      "short": "PAN",
+      "pct": 3.85,
+      "votes": 55151
+     },
+     {
+      "short": "Others",
+      "pct": 0.25,
+      "votes": 3566
+     }
+    ]
+   },
+   "MX-HID": {
+    "total": 1467229,
+    "results": [
+     {
+      "short": "MORENA",
+      "pct": 49.28,
+      "votes": 723005
+     },
+     {
+      "short": "PRI",
+      "pct": 12.3,
+      "votes": 180416
+     },
+     {
+      "short": "PT",
+      "pct": 11.14,
+      "votes": 163512
+     },
+     {
+      "short": "MC",
+      "pct": 9.41,
+      "votes": 138000
+     },
+     {
+      "short": "PVEM",
+      "pct": 8.45,
+      "votes": 123920
+     },
+     {
+      "short": "PAN",
+      "pct": 7.73,
+      "votes": 113464
+     },
+     {
+      "short": "PRD",
+      "pct": 1.63,
+      "votes": 23948
+     },
+     {
+      "short": "Others",
+      "pct": 0.07,
+      "votes": 964
+     }
+    ]
+   },
+   "MX-JAL": {
+    "total": 3756420,
+    "results": [
+     {
+      "short": "MORENA",
+      "pct": 31.95,
+      "votes": 1200173
+     },
+     {
+      "short": "MC",
+      "pct": 28.02,
+      "votes": 1052491
+     },
+     {
+      "short": "PAN",
+      "pct": 19.79,
+      "votes": 743273
+     },
+     {
+      "short": "PRI",
+      "pct": 9.39,
+      "votes": 352834
+     },
+     {
+      "short": "PVEM",
+      "pct": 6.35,
+      "votes": 238636
+     },
+     {
+      "short": "PT",
+      "pct": 3.18,
+      "votes": 119348
+     },
+     {
+      "short": "PRD",
+      "pct": 1.23,
+      "votes": 46257
+     },
+     {
+      "short": "Others",
+      "pct": 0.09,
+      "votes": 3408
+     }
+    ]
+   },
+   "MX-MEX": {
+    "total": 8197532,
+    "results": [
+     {
+      "short": "MORENA",
+      "pct": 46.0,
+      "votes": 3771044
+     },
+     {
+      "short": "PRI",
+      "pct": 16.58,
+      "votes": 1359362
+     },
+     {
+      "short": "PAN",
+      "pct": 13.18,
+      "votes": 1080300
+     },
+     {
+      "short": "MC",
+      "pct": 10.25,
+      "votes": 840278
+     },
+     {
+      "short": "PVEM",
+      "pct": 7.29,
+      "votes": 597462
+     },
+     {
+      "short": "PT",
+      "pct": 4.62,
+      "votes": 378317
+     },
+     {
+      "short": "PRD",
+      "pct": 2.0,
+      "votes": 164069
+     },
+     {
+      "short": "Others",
+      "pct": 0.08,
+      "votes": 6700
+     }
+    ]
+   },
+   "MX-MIC": {
+    "total": 1960443,
+    "results": [
+     {
+      "short": "MORENA",
+      "pct": 35.76,
+      "votes": 700971
+     },
+     {
+      "short": "PAN",
+      "pct": 15.98,
+      "votes": 313205
+     },
+     {
+      "short": "MC",
+      "pct": 13.14,
+      "votes": 257578
+     },
+     {
+      "short": "PRI",
+      "pct": 10.83,
+      "votes": 212305
+     },
+     {
+      "short": "PVEM",
+      "pct": 8.82,
+      "votes": 172927
+     },
+     {
+      "short": "PT",
+      "pct": 8.3,
+      "votes": 162668
+     },
+     {
+      "short": "PRD",
+      "pct": 7.05,
+      "votes": 138135
+     },
+     {
+      "short": "Others",
+      "pct": 0.14,
+      "votes": 2654
+     }
+    ]
+   },
+   "MX-MOR": {
+    "total": 943105,
+    "results": [
+     {
+      "short": "MORENA",
+      "pct": 41.95,
+      "votes": 395614
+     },
+     {
+      "short": "PAN",
+      "pct": 16.26,
+      "votes": 153390
+     },
+     {
+      "short": "MC",
+      "pct": 13.68,
+      "votes": 128974
+     },
+     {
+      "short": "PVEM",
+      "pct": 9.74,
+      "votes": 91845
+     },
+     {
+      "short": "PRI",
+      "pct": 8.23,
+      "votes": 77660
+     },
+     {
+      "short": "PT",
+      "pct": 6.95,
+      "votes": 65552
+     },
+     {
+      "short": "PRD",
+      "pct": 3.09,
+      "votes": 29146
+     },
+     {
+      "short": "Others",
+      "pct": 0.1,
+      "votes": 924
+     }
+    ]
+   },
+   "MX-NAY": {
+    "total": 522175,
+    "results": [
+     {
+      "short": "MORENA",
+      "pct": 40.78,
+      "votes": 212930
+     },
+     {
+      "short": "MC",
+      "pct": 18.67,
+      "votes": 97514
+     },
+     {
+      "short": "PAN",
+      "pct": 13.07,
+      "votes": 68237
+     },
+     {
+      "short": "PVEM",
+      "pct": 10.94,
+      "votes": 57142
+     },
+     {
+      "short": "PRI",
+      "pct": 8.35,
+      "votes": 43595
+     },
+     {
+      "short": "PT",
+      "pct": 5.98,
+      "votes": 31230
+     },
+     {
+      "short": "PRD",
+      "pct": 2.11,
+      "votes": 11035
+     },
+     {
+      "short": "Others",
+      "pct": 0.09,
+      "votes": 492
+     }
+    ]
+   },
+   "MX-NLE": {
+    "total": 2500895,
+    "results": [
+     {
+      "short": "MC",
+      "pct": 32.74,
+      "votes": 818838
+     },
+     {
+      "short": "MORENA",
+      "pct": 25.67,
+      "votes": 641974
+     },
+     {
+      "short": "PAN",
+      "pct": 19.16,
+      "votes": 479274
+     },
+     {
+      "short": "PRI",
+      "pct": 12.29,
+      "votes": 307245
+     },
+     {
+      "short": "PVEM",
+      "pct": 5.12,
+      "votes": 128009
+     },
+     {
+      "short": "PT",
+      "pct": 4.0,
+      "votes": 100067
+     },
+     {
+      "short": "PRD",
+      "pct": 0.96,
+      "votes": 24104
+     },
+     {
+      "short": "Others",
+      "pct": 0.06,
+      "votes": 1384
+     }
+    ]
+   },
+   "MX-OAX": {
+    "total": 1762498,
+    "results": [
+     {
+      "short": "MORENA",
+      "pct": 51.31,
+      "votes": 904385
+     },
+     {
+      "short": "PVEM",
+      "pct": 13.73,
+      "votes": 241986
+     },
+     {
+      "short": "PT",
+      "pct": 12.39,
+      "votes": 218345
+     },
+     {
+      "short": "PRI",
+      "pct": 8.87,
+      "votes": 156254
+     },
+     {
+      "short": "MC",
+      "pct": 6.36,
+      "votes": 112010
+     },
+     {
+      "short": "PAN",
+      "pct": 4.45,
+      "votes": 78376
+     },
+     {
+      "short": "PRD",
+      "pct": 2.82,
+      "votes": 49701
+     },
+     {
+      "short": "Others",
+      "pct": 0.08,
+      "votes": 1441
+     }
+    ]
+   },
+   "MX-PUE": {
+    "total": 3132488,
+    "results": [
+     {
+      "short": "MORENA",
+      "pct": 45.65,
+      "votes": 1430013
+     },
+     {
+      "short": "PAN",
+      "pct": 17.41,
+      "votes": 545369
+     },
+     {
+      "short": "PVEM",
+      "pct": 10.42,
+      "votes": 326441
+     },
+     {
+      "short": "MC",
+      "pct": 8.76,
+      "votes": 274448
+     },
+     {
+      "short": "PRI",
+      "pct": 8.63,
+      "votes": 270263
+     },
+     {
+      "short": "PT",
+      "pct": 7.3,
+      "votes": 228818
+     },
+     {
+      "short": "PRD",
+      "pct": 1.75,
+      "votes": 54896
+     },
+     {
+      "short": "Others",
+      "pct": 0.07,
+      "votes": 2240
+     }
+    ]
+   },
+   "MX-QUE": {
+    "total": 1154498,
+    "results": [
+     {
+      "short": "PAN",
+      "pct": 38.98,
+      "votes": 449997
+     },
+     {
+      "short": "MORENA",
+      "pct": 37.86,
+      "votes": 437134
+     },
+     {
+      "short": "MC",
+      "pct": 6.72,
+      "votes": 77603
+     },
+     {
+      "short": "PRI",
+      "pct": 6.7,
+      "votes": 77350
+     },
+     {
+      "short": "PVEM",
+      "pct": 5.89,
+      "votes": 68025
+     },
+     {
+      "short": "PT",
+      "pct": 2.33,
+      "votes": 26866
+     },
+     {
+      "short": "PRD",
+      "pct": 1.43,
+      "votes": 16452
+     },
+     {
+      "short": "Others",
+      "pct": 0.09,
+      "votes": 1071
+     }
+    ]
+   },
+   "MX-ROO": {
+    "total": 798341,
+    "results": [
+     {
+      "short": "MORENA",
+      "pct": 48.22,
+      "votes": 384932
+     },
+     {
+      "short": "PVEM",
+      "pct": 17.55,
+      "votes": 140140
+     },
+     {
+      "short": "PAN",
+      "pct": 12.11,
+      "votes": 96676
+     },
+     {
+      "short": "MC",
+      "pct": 10.42,
+      "votes": 83183
+     },
+     {
+      "short": "PRI",
+      "pct": 4.79,
+      "votes": 38276
+     },
+     {
+      "short": "PT",
+      "pct": 4.6,
+      "votes": 36690
+     },
+     {
+      "short": "PRD",
+      "pct": 2.2,
+      "votes": 17601
+     },
+     {
+      "short": "Others",
+      "pct": 0.11,
+      "votes": 843
+     }
+    ]
+   },
+   "MX-SLP": {
+    "total": 1275422,
+    "results": [
+     {
+      "short": "PVEM",
+      "pct": 41.3,
+      "votes": 526706
+     },
+     {
+      "short": "MORENA",
+      "pct": 21.68,
+      "votes": 276459
+     },
+     {
+      "short": "PAN",
+      "pct": 16.21,
+      "votes": 206772
+     },
+     {
+      "short": "PRI",
+      "pct": 8.27,
+      "votes": 105445
+     },
+     {
+      "short": "MC",
+      "pct": 7.94,
+      "votes": 101286
+     },
+     {
+      "short": "PT",
+      "pct": 2.3,
+      "votes": 29357
+     },
+     {
+      "short": "PRD",
+      "pct": 2.22,
+      "votes": 28305
+     },
+     {
+      "short": "Others",
+      "pct": 0.09,
+      "votes": 1092
+     }
+    ]
+   },
+   "MX-SIN": {
+    "total": 1258764,
+    "results": [
+     {
+      "short": "MORENA",
+      "pct": 51.86,
+      "votes": 652774
+     },
+     {
+      "short": "PRI",
+      "pct": 12.91,
+      "votes": 162467
+     },
+     {
+      "short": "PAN",
+      "pct": 12.28,
+      "votes": 154539
+     },
+     {
+      "short": "PVEM",
+      "pct": 9.49,
+      "votes": 119514
+     },
+     {
+      "short": "MC",
+      "pct": 6.82,
+      "votes": 85853
+     },
+     {
+      "short": "PT",
+      "pct": 5.1,
+      "votes": 64226
+     },
+     {
+      "short": "PRD",
+      "pct": 1.49,
+      "votes": 18739
+     },
+     {
+      "short": "Others",
+      "pct": 0.05,
+      "votes": 652
+     }
+    ]
+   },
+   "MX-SON": {
+    "total": 1106293,
+    "results": [
+     {
+      "short": "MORENA",
+      "pct": 46.43,
+      "votes": 513623
+     },
+     {
+      "short": "PRI",
+      "pct": 14.02,
+      "votes": 155069
+     },
+     {
+      "short": "PAN",
+      "pct": 12.0,
+      "votes": 132702
+     },
+     {
+      "short": "MC",
+      "pct": 11.48,
+      "votes": 127029
+     },
+     {
+      "short": "PT",
+      "pct": 9.69,
+      "votes": 107220
+     },
+     {
+      "short": "PVEM",
+      "pct": 4.68,
+      "votes": 51787
+     },
+     {
+      "short": "PRD",
+      "pct": 1.64,
+      "votes": 18192
+     },
+     {
+      "short": "Others",
+      "pct": 0.06,
+      "votes": 671
+     }
+    ]
+   },
+   "MX-TAB": {
+    "total": 1043458,
+    "results": [
+     {
+      "short": "MORENA",
+      "pct": 63.68,
+      "votes": 664508
+     },
+     {
+      "short": "PRD",
+      "pct": 8.41,
+      "votes": 87768
+     },
+     {
+      "short": "MC",
+      "pct": 8.1,
+      "votes": 84537
+     },
+     {
+      "short": "PVEM",
+      "pct": 7.51,
+      "votes": 78370
+     },
+     {
+      "short": "PT",
+      "pct": 6.07,
+      "votes": 63286
+     },
+     {
+      "short": "PRI",
+      "pct": 3.64,
+      "votes": 37993
+     },
+     {
+      "short": "PAN",
+      "pct": 2.52,
+      "votes": 26313
+     },
+     {
+      "short": "Others",
+      "pct": 0.07,
+      "votes": 683
+     }
+    ]
+   },
+   "MX-TAM": {
+    "total": 1547733,
+    "results": [
+     {
+      "short": "MORENA",
+      "pct": 47.98,
+      "votes": 742661
+     },
+     {
+      "short": "PAN",
+      "pct": 24.11,
+      "votes": 373113
+     },
+     {
+      "short": "PVEM",
+      "pct": 11.96,
+      "votes": 185163
+     },
+     {
+      "short": "MC",
+      "pct": 7.3,
+      "votes": 113027
+     },
+     {
+      "short": "PRI",
+      "pct": 4.32,
+      "votes": 66861
+     },
+     {
+      "short": "PT",
+      "pct": 3.19,
+      "votes": 49394
+     },
+     {
+      "short": "PRD",
+      "pct": 1.07,
+      "votes": 16604
+     },
+     {
+      "short": "Others",
+      "pct": 0.06,
+      "votes": 910
+     }
+    ]
+   },
+   "MX-TLA": {
+    "total": 691158,
+    "results": [
+     {
+      "short": "MORENA",
+      "pct": 43.25,
+      "votes": 298928
+     },
+     {
+      "short": "PVEM",
+      "pct": 12.74,
+      "votes": 88038
+     },
+     {
+      "short": "MC",
+      "pct": 11.27,
+      "votes": 77904
+     },
+     {
+      "short": "PRI",
+      "pct": 9.98,
+      "votes": 68979
+     },
+     {
+      "short": "PT",
+      "pct": 9.77,
+      "votes": 67532
+     },
+     {
+      "short": "PAN",
+      "pct": 9.57,
+      "votes": 66164
+     },
+     {
+      "short": "PRD",
+      "pct": 3.35,
+      "votes": 23177
+     },
+     {
+      "short": "Others",
+      "pct": 0.06,
+      "votes": 436
+     }
+    ]
+   },
+   "MX-VER": {
+    "total": 3568547,
+    "results": [
+     {
+      "short": "MORENA",
+      "pct": 51.43,
+      "votes": 1835151
+     },
+     {
+      "short": "PAN",
+      "pct": 17.56,
+      "votes": 626507
+     },
+     {
+      "short": "PRI",
+      "pct": 9.5,
+      "votes": 339098
+     },
+     {
+      "short": "MC",
+      "pct": 7.93,
+      "votes": 282822
+     },
+     {
+      "short": "PVEM",
+      "pct": 6.83,
+      "votes": 243864
+     },
+     {
+      "short": "PT",
+      "pct": 4.22,
+      "votes": 150539
+     },
+     {
+      "short": "PRD",
+      "pct": 2.48,
+      "votes": 88637
+     },
+     {
+      "short": "Others",
+      "pct": 0.05,
+      "votes": 1929
+     }
+    ]
+   },
+   "MX-YUC": {
+    "total": 1245628,
+    "results": [
+     {
+      "short": "MORENA",
+      "pct": 42.87,
+      "votes": 533972
+     },
+     {
+      "short": "PAN",
+      "pct": 30.99,
+      "votes": 385970
+     },
+     {
+      "short": "PRI",
+      "pct": 9.06,
+      "votes": 112870
+     },
+     {
+      "short": "PVEM",
+      "pct": 6.3,
+      "votes": 78507
+     },
+     {
+      "short": "MC",
+      "pct": 5.78,
+      "votes": 72043
+     },
+     {
+      "short": "PT",
+      "pct": 3.95,
+      "votes": 49235
+     },
+     {
+      "short": "PRD",
+      "pct": 1.0,
+      "votes": 12426
+     },
+     {
+      "short": "Others",
+      "pct": 0.05,
+      "votes": 605
+     }
+    ]
+   },
+   "MX-ZAC": {
+    "total": 739046,
+    "results": [
+     {
+      "short": "MORENA",
+      "pct": 34.1,
+      "votes": 252021
+     },
+     {
+      "short": "PRI",
+      "pct": 19.65,
+      "votes": 145241
+     },
+     {
+      "short": "MC",
+      "pct": 14.23,
+      "votes": 105158
+     },
+     {
+      "short": "PAN",
+      "pct": 12.37,
+      "votes": 91439
+     },
+     {
+      "short": "PVEM",
+      "pct": 7.68,
+      "votes": 56795
+     },
+     {
+      "short": "PT",
+      "pct": 6.64,
+      "votes": 49059
+     },
+     {
+      "short": "PRD",
+      "pct": 5.22,
+      "votes": 38556
+     },
+     {
+      "short": "Others",
+      "pct": 0.11,
+      "votes": 777
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://dof.gob.mx/2024/INE/CGext202408_23_ap_5.pdf",
+   "https://computos2024.ine.mx/assets/JSON/SENADORES_MR/NACIONAL/Senadores_MR_NACIONAL.json",
+   "https://computos2024.ine.mx/assets/JSON/SENADORES_MR/ESTATAL/Senadores_MR_ESTATAL_1.json"
+  ],
+  "notes": "Each voter has one Senate ballot; its party votes fill both the state seats and the national list. National figures: INE agreement INE/CG2130/2024, paragraph 38 (total cómputo of the RP Senate election after TEPJF rulings): total 59,989,508, null 2,369,339 excluded, valid 57,620,169; Others = 47,071 unregistered write-ins. Regions: INE Cómputos 2024 state files SENADORES_MR_ESTATAL_1..32 (votacionPartidosConDistribucion: coalition votes distributed to each party; these already include the special-polling-station list votes, and the 32 states sum exactly to the national cómputo file). They are the district counts before the Electoral Tribunal's recompositions, so the states sum to slightly more than the official national figure (57,633,794 vs 57,620,169; about 0.02%). Mexico City = MX-DIF, State of Mexico = MX-MEX. The job region MX-X01~ has no name and matches no state (validator warning). The INE repository copy of the agreement returned HTTP 403; the DOF copy was used."
+ },
+ "senate_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

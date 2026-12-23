@@ -1,0 +1,66 @@
+{
+ "iso3": "MAF",
+ "country": "St-Martin",
+ "legislative": {
+  "name": "2022 Saint-Martin territorial election",
+  "date": "2022-03-20",
+  "body": "Territorial Council of Saint-Martin",
+  "vote": "list proportional with majority bonus; first-round list votes used",
+  "certified": "date not stated in source; Prefecture of Saint-Barthelemy and Saint-Martin results (cited on fr.wikipedia)",
+  "national": [
+   {
+    "party": "Rassemblement saint-martinois",
+    "short": "RSM",
+    "pct": 25.38,
+    "votes": 2126,
+    "color": "#FF9F1C"
+   },
+   {
+    "party": "Union pour la démocratie",
+    "short": "UPD",
+    "pct": 24.72,
+    "votes": 2071,
+    "color": "#E71D36"
+   },
+   {
+    "party": "Generation Hope",
+    "short": "GH",
+    "pct": 17.49,
+    "votes": 1465,
+    "color": "#2882BC"
+   },
+   {
+    "party": "Saint-Martin avec vous",
+    "short": "SMAV",
+    "pct": 13.79,
+    "votes": 1155,
+    "color": "#7BDFF2"
+   },
+   {
+    "party": "Alternative",
+    "short": "Alternative",
+    "pct": 11.15,
+    "votes": 934,
+    "color": "#C9ADA7"
+   },
+   {
+    "party": "Avenir Saint-Martin",
+    "short": "Avenir",
+    "pct": 7.47,
+    "votes": 626,
+    "color": "#E07A5F"
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://fr.wikipedia.org/wiki/%C3%89lections_territoriales_de_2022_%C3%A0_Saint-Martin"
+  ],
+  "notes": "Official sources tried: Prefecture of Saint-Barthelemy and Saint-Martin site (www.saint-barth-saint-martin.gouv.fr): homepage, news and publications opened, no election results page found; the first-round PDF cited on fr.wikipedia returned 404; the outre-mer.gouv.fr press release PDF (2022-03-28) opened but its text is not extractable with the tools here. Fallback: fr.wikipedia 'Élections territoriales de 2022 à Saint-Martin' (read 2026-12-21). First-round figures match current exactly (valid votes 8,377): RSM 2,126 (25.38%), UPD 2,071 (24.72%), Generation Hope 1,465 (17.49%), Saint-Martin avec vous 1,155 (13.79%), Alternative 934 (11.15%), Avenir Saint-Martin 626 (7.47%); six lists sum to 100.00%. Second round (27 March 2022) is on that page per list: RSM 4,742 (49.11%), UPD 3,216 (33.31%), Generation Hope 1,698 (17.58%), valid 9,656. The current file's notes said the second round merged three lists; that is no longer the case on the page. Round-1 figures are kept here, as in the current file. Seats: RSM 16, UPD 5, Generation Hope 2 (23 seats). Newer election: none; the term runs to April 2027. Certification date not stated in the source; kept from the current file, unverified. Territorial Council is a territorial (not national) assembly; regions {} as in the job.",
+  "sourceType": "wikipedia"
+ },
+ "presidential": null,
+ "legislative_reason": "",
+ "presidential_reason": "No direct election of the territorial executive head: the Conseil exécutif is chaired by the president of the Conseil territorial, elected by the council (fr.wikipedia 'Conseil territorial de Saint-Martin', read 2026-12-21).",
+ "changes": [],
+ "checked": "2026-12-21"
+}

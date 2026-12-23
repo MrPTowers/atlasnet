@@ -1,0 +1,50 @@
+{
+ "iso3": "MNP",
+ "country": "Northern Mariana Islands",
+ "senate": {
+  "name": "2026 Northern Mariana Islands Senate election",
+  "date": "2026-11-03",
+  "body": "Senate",
+  "vote": "candidate votes, 3 districts, 2 votes each",
+  "scope": "6 of 9 seats: 2 in each of the three senatorial districts (Saipan & Northern Islands, Tinian, Rota)",
+  "notUp": [],
+  "flags": [
+   "multi-vote"
+  ],
+  "newerUncertified": "",
+  "certified": "2026-11-06, Commonwealth Election Commission",
+  "sourceType": "official",
+  "national": [
+   {
+    "party": "Republican Party (Northern Mariana Islands)",
+    "short": "Republican",
+    "pct": 48.23,
+    "votes": 11175,
+    "color": "#E81B23"
+   },
+   {
+    "party": "Independent",
+    "short": "Independent",
+    "pct": 31.68,
+    "votes": 7340,
+    "color": "#9AA3AB"
+   },
+   {
+    "party": "Democratic Party (Northern Mariana Islands)",
+    "short": "Democratic",
+    "pct": 20.09,
+    "votes": 4656,
+    "color": "#0044C9"
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://www.votecnmi.gov.mp/general-election-2026.php",
+   "https://en.wikipedia.org/wiki/2026_Northern_Mariana_Islands_general_election"
+  ],
+  "notes": "Official CEC page (Official General Election Results, 3 November 2026, certified 6 November 2026), parsed with a script: candidate votes in the three Senate contests summed by the party label on the page (Saipan 19,432, Tinian 1,698, Rota 2,041 candidate votes; total 23,171; each matches the page's 'votes counted'). Block voting with two seats per district, so shares are of candidate votes, not voters. National only by owner decision, so map regions MNP-1 to MNP-4 are left empty (the validator's missing-regions warning). The November 20 run-off page covers no Senate seat. Wikipedia used only for the count of seats up (6 of 9)."
+ },
+ "senate_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

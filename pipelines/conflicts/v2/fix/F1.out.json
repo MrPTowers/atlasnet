@@ -1,0 +1,142 @@
+{
+ "job": "F1",
+ "items": [
+  {
+   "id": "israel-palestine",
+   "finding": {
+    "found": true,
+    "side": "a",
+    "text": "General Assembly resolution ES-10/24 (18 September 2024) records the ICJ advisory opinion of 19 July 2024 that Israel's continued presence in the Occupied Palestinian Territory is unlawful and must end, and demands that Israel end that presence within 12 months.",
+    "quote": "Israel's continued presence in the Occupied Palestinian Territory is unlawful",
+    "src": "https://documents.un.org/api/symbol/access?s=A/RES/ES-10/24&l=en&t=pdf",
+    "latest": "A/RES/81/16 (1 December 2026) demands that Israel, the occupying Power, end its unlawful presence in the Occupied Palestinian Territory as rapidly as possible.",
+    "latestSrc": "https://documents.un.org/api/symbol/access?s=A/RES/81/16&l=en&t=pdf"
+   },
+   "start": {
+    "date": "1967-06",
+    "label": "Israel occupies the West Bank, East Jerusalem and Gaza in the 1967 war; the occupation and the conflict over it have continued since",
+    "src": "https://documents.un.org/api/symbol/access?s=A/78/968&l=en&t=pdf"
+   },
+   "phase": {
+    "date": "2023-10-07",
+    "label": "Hamas-led attack on Israel from Gaza; Israel declares a state of war and strikes Gaza",
+    "src": "https://news.un.org/en/story/2023/10/1142012"
+   },
+   "roots": {
+    "date": "1948-05",
+    "label": "Israel proclaims independence on 14 May 1948 and war breaks out with Arab States; the UN partition plan is not implemented",
+    "src": "https://documents.un.org/api/symbol/access?s=A/78/968&l=en&t=pdf"
+   },
+   "westbank": {
+    "summary": "In the West Bank, including East Jerusalem, Israeli forces' operations, settler violence, demolitions and movement restrictions continue to kill, injure and displace Palestinians. Three northern refugee camps (Jenin, Tulkarm and Nur Shams) have remained largely emptied of residents since Israeli military operations began in early 2025.",
+    "summarySrc": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+    "casualties": [
+     {
+      "type": "killed_total",
+      "value": 105,
+      "period": "1 January - 17 December 2026 (Palestinians killed by Israeli forces or settlers)",
+      "asOf": "2026-12-17",
+      "srcName": "OCHA oPt",
+      "src": "https://www.ochaopt.org/"
+     },
+     {
+      "type": "displaced_internal",
+      "value": 2391,
+      "period": "1 January 2026 to date (displaced by demolitions only)",
+      "asOf": "2026-12-22",
+      "srcName": "OCHA oPt",
+      "src": "https://www.ochaopt.org/"
+     },
+     {
+      "type": "displaced_internal",
+      "value": 33000,
+      "period": "since January 2025 (more than; from the Jenin, Tulkarm and Nur Shams camps and surroundings)",
+      "asOf": "2026-04-10",
+      "srcName": "OCHA oPt (citing UNRWA)",
+      "src": "https://www.ochaopt.org/content/humanitarian-situation-report-10-april-2026"
+     }
+    ]
+   },
+   "gaza": {
+    "casualties": [
+     {
+      "type": "killed_total",
+      "value": 74906,
+      "period": "since 7 October 2023 (Gaza Strip, Palestinians)",
+      "asOf": "2026-12-16",
+      "srcName": "Gaza Ministry of Health, as reported by OCHA",
+      "src": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_16_December_2026.pdf"
+     },
+     {
+      "type": "displaced_internal",
+      "value": 1600000,
+      "period": "people living in displacement sites (about)",
+      "asOf": "2026-10",
+      "srcName": "Site Management Cluster, as reported by OCHA",
+      "src": "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026"
+     }
+    ]
+   },
+   "notes": "Start is a judgement call for the owner: 1967 (occupation, fighting recurring since) versus 7 October 2023 (current war). The UCDP 1948 date is used as roots. ICJ quote is taken from ES-10/24's account of the opinion (the ICJ summary PDF refused the download; full opinion is in A/78/968). No civilians_killed row: OCHA's totals do not separate civilians. No OCHA page opened gave a West Bank total since 7 October 2023. The 105 and 2,391 figures are live counters on the OCHA oPt home page read 22 December 2026 and will change. Gaza displaced figure counts people in displacement sites, not all displaced people."
+  },
+  {
+   "id": "israel-syria",
+   "finding": {
+    "found": true,
+    "side": "a",
+    "text": "Security Council resolution 497 (17 December 1981) calls Israel the occupying Power in the Golan and demands that it rescind its annexing measures; this covers the Golan only.",
+    "quote": "Demands that Israel, the occupying Power, should rescind forthwith its decision",
+    "src": "https://documents.un.org/api/symbol/access?s=S/RES/497(1981)&l=en&t=pdf",
+    "latest": "A/RES/81/17 (1 December 2026) demands once more that Israel withdraw from all the occupied Syrian Golan to the line of 4 June 1967.",
+    "latestSrc": "https://documents.un.org/api/symbol/access?s=A/RES/81/17&l=en&t=pdf"
+   },
+   "start": {
+    "date": "1967-06",
+    "label": "Israel occupies the Syrian Golan in the 1967 war",
+    "src": "https://documents.un.org/api/symbol/access?s=A/RES/81/17&l=en&t=pdf"
+   },
+   "phase": {
+    "date": "2024-12-08",
+    "label": "After the fall of the Assad government, Israeli forces move into parts of the UN area of separation and strike targets across Syria",
+    "src": "https://news.un.org/en/story/2024/12/1158131"
+   },
+   "roots": null,
+   "summary": "Israel has occupied the Syrian Golan since 1967, and since December 2024 its forces have also held territory beyond it in southern Syria, including parts of the UN-monitored area of separation. The UN human rights office reported about 280 Israeli incursion incidents in southern Syria in September 2026, the most of any month that year.",
+   "summarySrc": "https://news.un.org/en/story/2026/10/1168567",
+   "undof": {
+    "mandateUntil": "2027-06-30",
+    "resolution": "S/RES/2842 (2026), 17 December 2026",
+    "src": "https://documents.un.org/api/symbol/access?s=S/RES/2842(2026)&l=en&t=pdf"
+   },
+   "notes": "Start source gives the year 1967; the month rests on A/78/968 (territory occupied on 5 June 1967), and the Golan was taken in that war. A strict 'continuous fighting' reading would start in December 2024: owner to confirm. No GA or SC text found that demands Israeli withdrawal from the land taken since December 2024; S/RES/2842 only says there should be no military activity in the area of separation, addressed to both parties. Summary sources also: A/RES/81/17 (1967) and the December 2024 UN News article. On 16 December 2026 Israeli fire killed four UNDOF peacekeepers, which Israel called unintentional (https://news.un.org/en/story/2026/12/1169017). Current summary and the 'Golan Heights' entry give the mandate as 31 December 2026: outdated."
+  },
+  {
+   "id": "israel-hezbollah-war",
+   "finding": {
+    "found": true,
+    "side": "a",
+    "text": "Security Council resolution 2790 (August 2025) calls on Israel to withdraw its forces north of the Blue Line, including five positions held in Lebanese territory, and to lift buffer zones there.",
+    "quote": "Calls on the Government of Israel to withdraw its forces north of the Blue Line, including from the five positions held in Lebanese territory",
+    "src": "https://documents.un.org/api/symbol/access?s=S/RES/2790(2025)&l=en&t=pdf",
+    "latest": "S/RES/2844 (18 December 2026) recalls resolution 2790 and demands full implementation of resolution 1701, but does not itself repeat a call naming Israel to withdraw.",
+    "latestSrc": "https://documents.un.org/api/symbol/access?s=S/RES/2844(2026)&l=en&t=pdf"
+   },
+   "start": {
+    "date": "2023-10-08",
+    "label": "Exchanges of fire between Hezbollah and Israel begin across the Blue Line; fighting and strikes have recurred since, despite the November 2024 cessation of hostilities",
+    "src": "https://news.un.org/en/story/2024/10/1155221"
+   },
+   "phase": {
+    "date": "2026-03-02",
+    "label": "Major escalation of hostilities in Lebanon",
+    "src": "https://documents.un.org/api/symbol/access?s=S/RES/2844(2026)&l=en&t=pdf"
+   },
+   "roots": {
+    "date": "1978-03",
+    "label": "Israeli military action in southern Lebanon; Security Council resolution 425 calls for Israel's withdrawal and creates UNIFIL",
+    "src": "https://documents.un.org/api/symbol/access?s=S/RES/425(1978)&l=en&t=pdf"
+   },
+   "notes": "Start assumes no long break between 27 November 2024 and 2 March 2026 (S/RES/2790 of August 2025 records continuing violations, including air and drone strikes): owner to confirm; otherwise start = 2026-03-02. Resolution 2790 does not use the word occupation; it is a demand that a named state withdraw from the other's territory. It predates the March 2026 advance. Resolution 425 (1978) also calls on Israel to withdraw from all Lebanese territory."
+  }
+ ]
+}

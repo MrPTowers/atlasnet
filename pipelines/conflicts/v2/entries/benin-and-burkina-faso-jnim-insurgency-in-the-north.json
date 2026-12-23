@@ -1,0 +1,83 @@
+{
+ "id": "benin-and-burkina-faso-jnim-insurgency-in-the-north",
+ "aliases": [],
+ "ucdp": [
+  15256
+ ],
+ "name": "Benin: jihadist insurgency in the north",
+ "type": "intrastate",
+ "countries": [
+  "Benin",
+  "Burkina Faso"
+ ],
+ "centre": [
+  2.5,
+  11.5
+ ],
+ "start": {
+  "date": "2020-02-09",
+  "label": "start recorded by the Uppsala conflict database",
+  "src": "https://ucdp.uu.se/conflict/15256"
+ },
+ "roots": null,
+ "phase": null,
+ "summary": "The JNIM jihadist group, al-Qaeda's Sahel branch, attacks Benin's army and posts in the northern departments near the Niger and Burkina Faso borders. In March 2026 a JNIM raid on a base at Kofouno killed 15 soldiers according to Africanews. The UN Security Council condemned attacks in Benin in January 2025 and discussed Sahel terrorism in December 2025.",
+ "summarySrc": [
+  "https://www.africanews.com/2026/03/06/15-soldiers-killed-in-jihadist-attack-in-northern-benin/",
+  "https://digitallibrary.un.org/record/4073136"
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "role": "blue",
+   "basis": "Benin's government holds the UN seat; its Permanent Representative briefed the Security Council on West Africa and the Sahel in December 2025",
+   "basisSrc": "https://press.un.org/en/2025/sc16257.doc.htm",
+   "parties": [
+    {
+     "name": "Government of Benin",
+     "n": "Benin",
+     "kind": "state",
+     "src": "https://press.un.org/en/2025/sc16257.doc.htm"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "role": "red",
+   "basis": "Armed group fighting the government that holds the UN seat",
+   "basisSrc": "https://press.un.org/en/2025/sc16257.doc.htm",
+   "parties": [
+    {
+     "name": "JNIM (Group for the Support of Islam and Muslims)",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://www.africanews.com/2026/03/06/15-soldiers-killed-in-jihadist-attack-in-northern-benin/"
+    }
+   ]
+  }
+ ],
+ "backers": [],
+ "support": [],
+ "casualties": [],
+ "control": {
+  "method": "none",
+  "asOf": null,
+  "rest": null,
+  "restSrc": null,
+  "srcName": null,
+  "src": null,
+  "licence": null,
+  "areas": []
+ },
+ "sources": [
+  "https://www.africanews.com/2026/03/06/15-soldiers-killed-in-jihadist-attack-in-northern-benin/",
+  "https://press.un.org/en/2025/sc16257.doc.htm",
+  "https://digitallibrary.un.org/record/4073136",
+  "https://coi.euaa.europa.eu/administration/france/PLib/2606_BEN_Situation_securitaire_168636_web.pdf",
+  "https://www.idea.int/democracytracker/report/benin/april-2025",
+  "https://ucdp.uu.se/conflict/15256"
+ ],
+ "frozenBasis": null,
+ "checked": "2026-12-05",
+ "notes": null
+}

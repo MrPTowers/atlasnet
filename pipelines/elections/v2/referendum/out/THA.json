@@ -1,0 +1,1590 @@
+{
+ "iso3": "THA",
+ "country": "Thailand",
+ "referendum": {
+  "name": "2026 constitutional referendum",
+  "date": "2026-02-08",
+  "question": "Do you approve that there should be a new constitution?",
+  "turnout": 69.65,
+  "rule": "",
+  "outcome": "approved",
+  "others": [],
+  "context": "",
+  "contextSource": "",
+  "newerUncertified": "",
+  "certified": "2026-03-04, Election Commission of Thailand",
+  "sourceType": "wikipedia",
+  "national": [
+   {
+    "party": "Yes",
+    "short": "Yes",
+    "pct": 60.16,
+    "votes": 21621638
+   },
+   {
+    "party": "No",
+    "short": "No",
+    "pct": 31.28,
+    "votes": 11241653
+   },
+   {
+    "party": "No opinion",
+    "short": "No opinion",
+    "pct": 8.55,
+    "votes": 3074330
+   }
+  ],
+  "regions": {
+   "TH-15": {
+    "total": 161922,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 57.44,
+      "votes": 93007
+     },
+     {
+      "short": "No",
+      "pct": 31.87,
+      "votes": 51600
+     },
+     {
+      "short": "No opinion",
+      "pct": 10.69,
+      "votes": 17315
+     }
+    ]
+   },
+   "TH-14": {
+    "total": 520493,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 62.73,
+      "votes": 326496
+     },
+     {
+      "short": "No",
+      "pct": 27.71,
+      "votes": 144251
+     },
+     {
+      "short": "No opinion",
+      "pct": 9.56,
+      "votes": 49746
+     }
+    ]
+   },
+   "TH-10": {
+    "total": 3440859,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 68.44,
+      "votes": 2354809
+     },
+     {
+      "short": "No",
+      "pct": 26.8,
+      "votes": 922056
+     },
+     {
+      "short": "No opinion",
+      "pct": 4.77,
+      "votes": 163994
+     }
+    ]
+   },
+   "TH-18": {
+    "total": 174996,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 54.96,
+      "votes": 96186
+     },
+     {
+      "short": "No",
+      "pct": 32.67,
+      "votes": 57176
+     },
+     {
+      "short": "No opinion",
+      "pct": 12.36,
+      "votes": 21634
+     }
+    ]
+   },
+   "TH-24": {
+    "total": 441346,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 60.07,
+      "votes": 265099
+     },
+     {
+      "short": "No",
+      "pct": 30.42,
+      "votes": 134266
+     },
+     {
+      "short": "No opinion",
+      "pct": 9.51,
+      "votes": 41981
+     }
+    ]
+   },
+   "TH-22": {
+    "total": 298724,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 53.23,
+      "votes": 159021
+     },
+     {
+      "short": "No",
+      "pct": 35.22,
+      "votes": 105224
+     },
+     {
+      "short": "No opinion",
+      "pct": 11.54,
+      "votes": 34479
+     }
+    ]
+   },
+   "TH-20": {
+    "total": 942685,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 64.51,
+      "votes": 608169
+     },
+     {
+      "short": "No",
+      "pct": 27.92,
+      "votes": 263224
+     },
+     {
+      "short": "No opinion",
+      "pct": 7.56,
+      "votes": 71292
+     }
+    ]
+   },
+   "TH-71": {
+    "total": 464291,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 58.27,
+      "votes": 270535
+     },
+     {
+      "short": "No",
+      "pct": 30.48,
+      "votes": 141535
+     },
+     {
+      "short": "No opinion",
+      "pct": 11.25,
+      "votes": 52221
+     }
+    ]
+   },
+   "TH-16": {
+    "total": 390207,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 58.52,
+      "votes": 228357
+     },
+     {
+      "short": "No",
+      "pct": 31.47,
+      "votes": 122809
+     },
+     {
+      "short": "No opinion",
+      "pct": 10.01,
+      "votes": 39041
+     }
+    ]
+   },
+   "TH-21": {
+    "total": 437731,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 64.38,
+      "votes": 281828
+     },
+     {
+      "short": "No",
+      "pct": 26.86,
+      "votes": 117594
+     },
+     {
+      "short": "No opinion",
+      "pct": 8.75,
+      "votes": 38309
+     }
+    ]
+   },
+   "TH-70": {
+    "total": 519702,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 55.96,
+      "votes": 290817
+     },
+     {
+      "short": "No",
+      "pct": 32.58,
+      "votes": 169303
+     },
+     {
+      "short": "No opinion",
+      "pct": 11.46,
+      "votes": 59582
+     }
+    ]
+   },
+   "TH-26": {
+    "total": 163534,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 55.99,
+      "votes": 91560
+     },
+     {
+      "short": "No",
+      "pct": 33.6,
+      "votes": 54946
+     },
+     {
+      "short": "No opinion",
+      "pct": 10.41,
+      "votes": 17028
+     }
+    ]
+   },
+   "TH-73": {
+    "total": 586012,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 62.53,
+      "votes": 366440
+     },
+     {
+      "short": "No",
+      "pct": 27.78,
+      "votes": 162787
+     },
+     {
+      "short": "No opinion",
+      "pct": 9.69,
+      "votes": 56785
+     }
+    ]
+   },
+   "TH-12": {
+    "total": 806567,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 65.66,
+      "votes": 529615
+     },
+     {
+      "short": "No",
+      "pct": 28.23,
+      "votes": 227706
+     },
+     {
+      "short": "No opinion",
+      "pct": 6.11,
+      "votes": 49246
+     }
+    ]
+   },
+   "TH-13": {
+    "total": 781110,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 68.69,
+      "votes": 536527
+     },
+     {
+      "short": "No",
+      "pct": 24.42,
+      "votes": 190760
+     },
+     {
+      "short": "No opinion",
+      "pct": 6.89,
+      "votes": 53823
+     }
+    ]
+   },
+   "TH-77": {
+    "total": 304934,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 50.57,
+      "votes": 154216
+     },
+     {
+      "short": "No",
+      "pct": 38.9,
+      "votes": 118612
+     },
+     {
+      "short": "No opinion",
+      "pct": 10.53,
+      "votes": 32106
+     }
+    ]
+   },
+   "TH-25": {
+    "total": 286995,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 59.72,
+      "votes": 171390
+     },
+     {
+      "short": "No",
+      "pct": 30.3,
+      "votes": 86948
+     },
+     {
+      "short": "No opinion",
+      "pct": 9.99,
+      "votes": 28657
+     }
+    ]
+   },
+   "TH-27": {
+    "total": 277122,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 53.26,
+      "votes": 147607
+     },
+     {
+      "short": "No",
+      "pct": 36.39,
+      "votes": 100845
+     },
+     {
+      "short": "No opinion",
+      "pct": 10.35,
+      "votes": 28670
+     }
+    ]
+   },
+   "TH-19": {
+    "total": 387688,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 61.5,
+      "votes": 238417
+     },
+     {
+      "short": "No",
+      "pct": 28.68,
+      "votes": 111184
+     },
+     {
+      "short": "No opinion",
+      "pct": 9.82,
+      "votes": 38087
+     }
+    ]
+   },
+   "TH-11": {
+    "total": 807725,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 68.65,
+      "votes": 554484
+     },
+     {
+      "short": "No",
+      "pct": 24.31,
+      "votes": 196319
+     },
+     {
+      "short": "No opinion",
+      "pct": 7.05,
+      "votes": 56922
+     }
+    ]
+   },
+   "TH-74": {
+    "total": 335211,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 64.34,
+      "votes": 215684
+     },
+     {
+      "short": "No",
+      "pct": 26.74,
+      "votes": 89646
+     },
+     {
+      "short": "No opinion",
+      "pct": 8.91,
+      "votes": 29881
+     }
+    ]
+   },
+   "TH-75": {
+    "total": 108355,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 54.46,
+      "votes": 59008
+     },
+     {
+      "short": "No",
+      "pct": 33.86,
+      "votes": 36687
+     },
+     {
+      "short": "No opinion",
+      "pct": 11.68,
+      "votes": 12660
+     }
+    ]
+   },
+   "TH-17": {
+    "total": 119283,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 54.53,
+      "votes": 65043
+     },
+     {
+      "short": "No",
+      "pct": 34.23,
+      "votes": 40827
+     },
+     {
+      "short": "No opinion",
+      "pct": 11.24,
+      "votes": 13413
+     }
+    ]
+   },
+   "TH-72": {
+    "total": 475287,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 59.7,
+      "votes": 283743
+     },
+     {
+      "short": "No",
+      "pct": 29.08,
+      "votes": 138201
+     },
+     {
+      "short": "No opinion",
+      "pct": 11.22,
+      "votes": 53343
+     }
+    ]
+   },
+   "TH-23": {
+    "total": 116338,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 49.32,
+      "votes": 57383
+     },
+     {
+      "short": "No",
+      "pct": 40.17,
+      "votes": 46730
+     },
+     {
+      "short": "No opinion",
+      "pct": 10.51,
+      "votes": 12225
+     }
+    ]
+   },
+   "TH-76": {
+    "total": 293199,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 50.59,
+      "votes": 148338
+     },
+     {
+      "short": "No",
+      "pct": 37.9,
+      "votes": 111135
+     },
+     {
+      "short": "No opinion",
+      "pct": 11.5,
+      "votes": 33726
+     }
+    ]
+   },
+   "TH-86": {
+    "total": 292517,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 34.94,
+      "votes": 102199
+     },
+     {
+      "short": "No",
+      "pct": 56.06,
+      "votes": 163992
+     },
+     {
+      "short": "No opinion",
+      "pct": 9.0,
+      "votes": 26326
+     }
+    ]
+   },
+   "TH-81": {
+    "total": 260704,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 42.0,
+      "votes": 109495
+     },
+     {
+      "short": "No",
+      "pct": 47.97,
+      "votes": 125048
+     },
+     {
+      "short": "No opinion",
+      "pct": 10.03,
+      "votes": 26161
+     }
+    ]
+   },
+   "TH-80": {
+    "total": 843942,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 37.94,
+      "votes": 320161
+     },
+     {
+      "short": "No",
+      "pct": 53.32,
+      "votes": 450001
+     },
+     {
+      "short": "No opinion",
+      "pct": 8.74,
+      "votes": 73780
+     }
+    ]
+   },
+   "TH-96": {
+    "total": 404504,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 68.84,
+      "votes": 278461
+     },
+     {
+      "short": "No",
+      "pct": 24.24,
+      "votes": 98044
+     },
+     {
+      "short": "No opinion",
+      "pct": 6.92,
+      "votes": 27999
+     }
+    ]
+   },
+   "TH-94": {
+    "total": 358350,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 70.18,
+      "votes": 251490
+     },
+     {
+      "short": "No",
+      "pct": 23.08,
+      "votes": 82708
+     },
+     {
+      "short": "No opinion",
+      "pct": 6.74,
+      "votes": 24152
+     }
+    ]
+   },
+   "TH-82": {
+    "total": 147295,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 40.08,
+      "votes": 59039
+     },
+     {
+      "short": "No",
+      "pct": 49.38,
+      "votes": 72739
+     },
+     {
+      "short": "No opinion",
+      "pct": 10.53,
+      "votes": 15517
+     }
+    ]
+   },
+   "TH-93": {
+    "total": 323642,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 39.83,
+      "votes": 128895
+     },
+     {
+      "short": "No",
+      "pct": 51.32,
+      "votes": 166089
+     },
+     {
+      "short": "No opinion",
+      "pct": 8.85,
+      "votes": 28658
+     }
+    ]
+   },
+   "TH-83": {
+    "total": 225456,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 52.78,
+      "votes": 118997
+     },
+     {
+      "short": "No",
+      "pct": 39.19,
+      "votes": 88364
+     },
+     {
+      "short": "No opinion",
+      "pct": 8.03,
+      "votes": 18095
+     }
+    ]
+   },
+   "TH-85": {
+    "total": 88824,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 38.29,
+      "votes": 34008
+     },
+     {
+      "short": "No",
+      "pct": 51.46,
+      "votes": 45711
+     },
+     {
+      "short": "No opinion",
+      "pct": 10.25,
+      "votes": 9105
+     }
+    ]
+   },
+   "TH-91": {
+    "total": 171611,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 48.48,
+      "votes": 83199
+     },
+     {
+      "short": "No",
+      "pct": 40.39,
+      "votes": 69306
+     },
+     {
+      "short": "No opinion",
+      "pct": 11.13,
+      "votes": 19106
+     }
+    ]
+   },
+   "TH-90": {
+    "total": 840469,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 44.66,
+      "votes": 375395
+     },
+     {
+      "short": "No",
+      "pct": 46.59,
+      "votes": 391590
+     },
+     {
+      "short": "No opinion",
+      "pct": 8.74,
+      "votes": 73484
+     }
+    ]
+   },
+   "TH-84": {
+    "total": 617933,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 39.56,
+      "votes": 244457
+     },
+     {
+      "short": "No",
+      "pct": 51.56,
+      "votes": 318580
+     },
+     {
+      "short": "No opinion",
+      "pct": 8.88,
+      "votes": 54896
+     }
+    ]
+   },
+   "TH-92": {
+    "total": 362769,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 38.99,
+      "votes": 141443
+     },
+     {
+      "short": "No",
+      "pct": 50.03,
+      "votes": 181505
+     },
+     {
+      "short": "No opinion",
+      "pct": 10.98,
+      "votes": 39821
+     }
+    ]
+   },
+   "TH-95": {
+    "total": 269134,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 67.42,
+      "votes": 181451
+     },
+     {
+      "short": "No",
+      "pct": 24.73,
+      "votes": 66549
+     },
+     {
+      "short": "No opinion",
+      "pct": 7.85,
+      "votes": 21134
+     }
+    ]
+   },
+   "TH-50": {
+    "total": 1020382,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 72.17,
+      "votes": 736450
+     },
+     {
+      "short": "No",
+      "pct": 20.21,
+      "votes": 206269
+     },
+     {
+      "short": "No opinion",
+      "pct": 7.61,
+      "votes": 77663
+     }
+    ]
+   },
+   "TH-57": {
+    "total": 650130,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 70.02,
+      "votes": 455193
+     },
+     {
+      "short": "No",
+      "pct": 21.86,
+      "votes": 142089
+     },
+     {
+      "short": "No opinion",
+      "pct": 8.13,
+      "votes": 52848
+     }
+    ]
+   },
+   "TH-52": {
+    "total": 406866,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 66.78,
+      "votes": 271714
+     },
+     {
+      "short": "No",
+      "pct": 24.75,
+      "votes": 100696
+     },
+     {
+      "short": "No opinion",
+      "pct": 8.47,
+      "votes": 34456
+     }
+    ]
+   },
+   "TH-51": {
+    "total": 257819,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 68.72,
+      "votes": 177175
+     },
+     {
+      "short": "No",
+      "pct": 22.05,
+      "votes": 56853
+     },
+     {
+      "short": "No opinion",
+      "pct": 9.23,
+      "votes": 23791
+     }
+    ]
+   },
+   "TH-54": {
+    "total": 240401,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 66.28,
+      "votes": 159343
+     },
+     {
+      "short": "No",
+      "pct": 26.54,
+      "votes": 63799
+     },
+     {
+      "short": "No opinion",
+      "pct": 7.18,
+      "votes": 17259
+     }
+    ]
+   },
+   "TH-55": {
+    "total": 262401,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 66.45,
+      "votes": 174366
+     },
+     {
+      "short": "No",
+      "pct": 25.53,
+      "votes": 66984
+     },
+     {
+      "short": "No opinion",
+      "pct": 8.02,
+      "votes": 21051
+     }
+    ]
+   },
+   "TH-58": {
+    "total": 129175,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 65.72,
+      "votes": 84900
+     },
+     {
+      "short": "No",
+      "pct": 26.26,
+      "votes": 33927
+     },
+     {
+      "short": "No opinion",
+      "pct": 8.01,
+      "votes": 10348
+     }
+    ]
+   },
+   "TH-63": {
+    "total": 263654,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 57.81,
+      "votes": 152417
+     },
+     {
+      "short": "No",
+      "pct": 31.95,
+      "votes": 84243
+     },
+     {
+      "short": "No opinion",
+      "pct": 10.24,
+      "votes": 26994
+     }
+    ]
+   },
+   "TH-53": {
+    "total": 231154,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 59.48,
+      "votes": 137493
+     },
+     {
+      "short": "No",
+      "pct": 30.65,
+      "votes": 70855
+     },
+     {
+      "short": "No opinion",
+      "pct": 9.87,
+      "votes": 22806
+     }
+    ]
+   },
+   "TH-65": {
+    "total": 455405,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 57.28,
+      "votes": 260851
+     },
+     {
+      "short": "No",
+      "pct": 32.76,
+      "votes": 149189
+     },
+     {
+      "short": "No opinion",
+      "pct": 9.96,
+      "votes": 45365
+     }
+    ]
+   },
+   "TH-62": {
+    "total": 357232,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 55.62,
+      "votes": 198677
+     },
+     {
+      "short": "No",
+      "pct": 34.21,
+      "votes": 122203
+     },
+     {
+      "short": "No opinion",
+      "pct": 10.18,
+      "votes": 36352
+     }
+    ]
+   },
+   "TH-60": {
+    "total": 534417,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 56.38,
+      "votes": 301282
+     },
+     {
+      "short": "No",
+      "pct": 33.57,
+      "votes": 179410
+     },
+     {
+      "short": "No opinion",
+      "pct": 10.05,
+      "votes": 53725
+     }
+    ]
+   },
+   "TH-64": {
+    "total": 304378,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 56.84,
+      "votes": 173006
+     },
+     {
+      "short": "No",
+      "pct": 32.43,
+      "votes": 98713
+     },
+     {
+      "short": "No opinion",
+      "pct": 10.73,
+      "votes": 32659
+     }
+    ]
+   },
+   "TH-67": {
+    "total": 477820,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 55.46,
+      "votes": 265006
+     },
+     {
+      "short": "No",
+      "pct": 34.02,
+      "votes": 162537
+     },
+     {
+      "short": "No opinion",
+      "pct": 10.52,
+      "votes": 50277
+     }
+    ]
+   },
+   "TH-66": {
+    "total": 266386,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 55.24,
+      "votes": 147150
+     },
+     {
+      "short": "No",
+      "pct": 34.8,
+      "votes": 92715
+     },
+     {
+      "short": "No opinion",
+      "pct": 9.96,
+      "votes": 26521
+     }
+    ]
+   },
+   "TH-61": {
+    "total": 154929,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 49.46,
+      "votes": 76626
+     },
+     {
+      "short": "No",
+      "pct": 39.79,
+      "votes": 61643
+     },
+     {
+      "short": "No opinion",
+      "pct": 10.75,
+      "votes": 16660
+     }
+    ]
+   },
+   "TH-56": {
+    "total": 268760,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 66.99,
+      "votes": 180043
+     },
+     {
+      "short": "No",
+      "pct": 25.38,
+      "votes": 68216
+     },
+     {
+      "short": "No opinion",
+      "pct": 7.63,
+      "votes": 20501
+     }
+    ]
+   },
+   "TH-37": {
+    "total": 182087,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 53.64,
+      "votes": 97669
+     },
+     {
+      "short": "No",
+      "pct": 36.4,
+      "votes": 66281
+     },
+     {
+      "short": "No opinion",
+      "pct": 9.96,
+      "votes": 18137
+     }
+    ]
+   },
+   "TH-31": {
+    "total": 722864,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 48.57,
+      "votes": 351070
+     },
+     {
+      "short": "No",
+      "pct": 41.91,
+      "votes": 302949
+     },
+     {
+      "short": "No opinion",
+      "pct": 9.52,
+      "votes": 68845
+     }
+    ]
+   },
+   "TH-36": {
+    "total": 543350,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 62.36,
+      "votes": 338843
+     },
+     {
+      "short": "No",
+      "pct": 28.61,
+      "votes": 155466
+     },
+     {
+      "short": "No opinion",
+      "pct": 9.03,
+      "votes": 49041
+     }
+    ]
+   },
+   "TH-42": {
+    "total": 327672,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 60.91,
+      "votes": 199574
+     },
+     {
+      "short": "No",
+      "pct": 29.53,
+      "votes": 96768
+     },
+     {
+      "short": "No opinion",
+      "pct": 9.56,
+      "votes": 31330
+     }
+    ]
+   },
+   "TH-46": {
+    "total": 486739,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 63.91,
+      "votes": 311062
+     },
+     {
+      "short": "No",
+      "pct": 28.09,
+      "votes": 136738
+     },
+     {
+      "short": "No opinion",
+      "pct": 8.0,
+      "votes": 38939
+     }
+    ]
+   },
+   "TH-40": {
+    "total": 935905,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 66.36,
+      "votes": 621106
+     },
+     {
+      "short": "No",
+      "pct": 26.15,
+      "votes": 244714
+     },
+     {
+      "short": "No opinion",
+      "pct": 7.49,
+      "votes": 70085
+     }
+    ]
+   },
+   "TH-44": {
+    "total": 486339,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 65.7,
+      "votes": 319507
+     },
+     {
+      "short": "No",
+      "pct": 26.78,
+      "votes": 130227
+     },
+     {
+      "short": "No opinion",
+      "pct": 7.53,
+      "votes": 36605
+     }
+    ]
+   },
+   "TH-49": {
+    "total": 189745,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 66.02,
+      "votes": 125279
+     },
+     {
+      "short": "No",
+      "pct": 25.74,
+      "votes": 48833
+     },
+     {
+      "short": "No opinion",
+      "pct": 8.24,
+      "votes": 15633
+     }
+    ]
+   },
+   "TH-30": {
+    "total": 1386868,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 59.32,
+      "votes": 822668
+     },
+     {
+      "short": "No",
+      "pct": 30.8,
+      "votes": 427091
+     },
+     {
+      "short": "No opinion",
+      "pct": 9.89,
+      "votes": 137109
+     }
+    ]
+   },
+   "TH-48": {
+    "total": 350900,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 65.29,
+      "votes": 229103
+     },
+     {
+      "short": "No",
+      "pct": 26.14,
+      "votes": 91721
+     },
+     {
+      "short": "No opinion",
+      "pct": 8.57,
+      "votes": 30076
+     }
+    ]
+   },
+   "TH-39": {
+    "total": 236642,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 65.78,
+      "votes": 155659
+     },
+     {
+      "short": "No",
+      "pct": 25.91,
+      "votes": 61304
+     },
+     {
+      "short": "No opinion",
+      "pct": 8.32,
+      "votes": 19679
+     }
+    ]
+   },
+   "TH-43": {
+    "total": 244824,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 66.57,
+      "votes": 162984
+     },
+     {
+      "short": "No",
+      "pct": 25.63,
+      "votes": 62737
+     },
+     {
+      "short": "No opinion",
+      "pct": 7.8,
+      "votes": 19103
+     }
+    ]
+   },
+   "TH-45": {
+    "total": 618417,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 66.8,
+      "votes": 413096
+     },
+     {
+      "short": "No",
+      "pct": 25.44,
+      "votes": 157321
+     },
+     {
+      "short": "No opinion",
+      "pct": 7.76,
+      "votes": 48000
+     }
+    ]
+   },
+   "TH-47": {
+    "total": 554287,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 63.47,
+      "votes": 351808
+     },
+     {
+      "short": "No",
+      "pct": 27.61,
+      "votes": 153064
+     },
+     {
+      "short": "No opinion",
+      "pct": 8.92,
+      "votes": 49415
+     }
+    ]
+   },
+   "TH-33": {
+    "total": 695052,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 58.81,
+      "votes": 408749
+     },
+     {
+      "short": "No",
+      "pct": 32.28,
+      "votes": 224351
+     },
+     {
+      "short": "No opinion",
+      "pct": 8.91,
+      "votes": 61952
+     }
+    ]
+   },
+   "TH-32": {
+    "total": 621295,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 55.3,
+      "votes": 343549
+     },
+     {
+      "short": "No",
+      "pct": 35.77,
+      "votes": 222233
+     },
+     {
+      "short": "No opinion",
+      "pct": 8.94,
+      "votes": 55513
+     }
+    ]
+   },
+   "TH-34": {
+    "total": 930228,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 56.42,
+      "votes": 524808
+     },
+     {
+      "short": "No",
+      "pct": 34.0,
+      "votes": 316254
+     },
+     {
+      "short": "No opinion",
+      "pct": 9.59,
+      "votes": 89166
+     }
+    ]
+   },
+   "TH-41": {
+    "total": 732231,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 66.62,
+      "votes": 487848
+     },
+     {
+      "short": "No",
+      "pct": 25.23,
+      "votes": 184714
+     },
+     {
+      "short": "No opinion",
+      "pct": 8.15,
+      "votes": 59669
+     }
+    ]
+   },
+   "TH-35": {
+    "total": 268229,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 64.36,
+      "votes": 172643
+     },
+     {
+      "short": "No",
+      "pct": 27.3,
+      "votes": 73218
+     },
+     {
+      "short": "No opinion",
+      "pct": 8.34,
+      "votes": 22368
+     }
+    ]
+   },
+   "TH-38": {
+    "total": 208527,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 67.24,
+      "votes": 140221
+     },
+     {
+      "short": "No",
+      "pct": 24.5,
+      "votes": 51089
+     },
+     {
+      "short": "No opinion",
+      "pct": 8.26,
+      "votes": 17217
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Thai_constitutional_referendum",
+   "https://english.vtv.vn/news/thailand-announces-results-of-constitutional-amendment-referendum-20260409152639451.htm",
+   "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/03/06/election-results-certified",
+   "https://en.thairath.co.th/news/politic/2918625"
+  ],
+  "notes": "The ballot had a third box, No opinion; per the owner's decision it is listed and counts in the shares. Official results site (ectreport69.ect.go.th), ect.go.th and the Royal Gazette site returned 403 (Cloudflare), so figures are Wikipedia's table citing the Election Commission. Invalid/blank 932,583 (2.5% of 36,870,266 cast) left out. Provinces exclude overseas votes (84,645 valid), which are in the national figures. No later referendum found (checked 2026-12-22)."
+ },
+ "referendum_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

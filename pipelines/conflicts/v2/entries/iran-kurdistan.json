@@ -1,0 +1,95 @@
+{
+ "id": "iran-kurdistan",
+ "aliases": [],
+ "ucdp": [
+  205
+ ],
+ "name": "Iran: Kurdish insurgency",
+ "type": "intrastate",
+ "countries": [
+  "Iraq",
+  "Iran"
+ ],
+ "centre": [
+  46.0,
+  36.5
+ ],
+ "start": {
+  "date": "2026-05",
+  "label": "Clashes, shelling and drone attacks between the IRGC and PJAK begin in western Iran; KDPI fighters are drawn in by July",
+  "src": "https://english.shabtabnews.com/2026/11/11/heavy-irgc-drone-and-artillery-attacks-strike-marivan-border-regions/"
+ },
+ "roots": {
+  "date": "1979-03",
+  "label": "Kurdish armed uprising against the new Islamic Republic",
+  "src": "https://ctc.westpoint.edu/?p=38545"
+ },
+ "phase": null,
+ "summary": "Iranian Kurdish opposition groups have clashed with Iran's Islamic Revolutionary Guard Corps in western Iran since mid-2026, including an ambush near Piranshahr in which KDPI fighters were reported killed. Drone strikes on KDPI positions in Iraq's Kurdistan Region (Erbil province) have been reported. Casualty figures are disputed and unverified.",
+ "summarySrc": [
+  "https://www.foxnews.com/world/six-kurdish-fighters-killed-irgc-ambush-clashes-spread-across-western-iran",
+  "https://www.aljazeera.com/news/2026/9/7/the-domestic-armed-threat-facing-iran",
+  "https://rudaw.net/english/categories/iran/1080434"
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "role": "grey1",
+   "basis": null,
+   "basisSrc": null,
+   "parties": [
+    {
+     "name": "Government of Iran (IRGC)",
+     "n": "Iran",
+     "kind": "state",
+     "src": "https://www.foxnews.com/world/six-kurdish-fighters-killed-irgc-ambush-clashes-spread-across-western-iran"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "role": "grey2",
+   "basis": null,
+   "basisSrc": null,
+   "parties": [
+    {
+     "name": "Kurdistan Democratic Party of Iran (KDPI)",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://rudaw.net/english/categories/iran/1080434"
+    },
+    {
+     "name": "Party for a Free Life in Kurdistan (PJAK), armed wing YRK",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://www.aljazeera.com/news/2026/9/7/the-domestic-armed-threat-facing-iran"
+    }
+   ]
+  }
+ ],
+ "backers": [],
+ "support": [],
+ "casualties": [],
+ "control": {
+  "method": "none",
+  "asOf": null,
+  "rest": null,
+  "restSrc": null,
+  "srcName": null,
+  "src": null,
+  "licence": null,
+  "areas": []
+ },
+ "sources": [
+  "https://www.foxnews.com/world/six-kurdish-fighters-killed-irgc-ambush-clashes-spread-across-western-iran",
+  "https://www.foxnews.com/world/wave-attacks-irans-irgc-raises-questions-about-renewed-kurdish-insurgency",
+  "https://www.aljazeera.com/news/2026/9/7/the-domestic-armed-threat-facing-iran",
+  "https://rudaw.net/english/categories/iran/1080434",
+  "https://euronews.com/2026/09/23/pezeshkian-tells-un-iran-will-not-be-bullied-but-will-negotiate",
+  "https://english.shabtabnews.com/2026/11/11/heavy-irgc-drone-and-artillery-attacks-strike-marivan-border-regions/",
+  "https://ctc.westpoint.edu/?p=38545"
+ ],
+ "frozenBasis": null,
+ "checked": "2026-12-05",
+ "notes": null
+}

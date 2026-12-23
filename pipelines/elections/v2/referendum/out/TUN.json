@@ -1,0 +1,387 @@
+{
+ "iso3": "TUN",
+ "country": "Tunisia",
+ "referendum": {
+  "name": "2022 Tunisian constitutional referendum",
+  "date": "2022-07-25",
+  "question": "Do you approve the new draft constitution of the Tunisian Republic?",
+  "turnout": 30.5,
+  "rule": "",
+  "outcome": "approved",
+  "others": [],
+  "context": "Many of the largest opposition parties boycotted the vote",
+  "contextSource": "https://en.wikipedia.org/wiki/2022_Tunisian_constitutional_referendum",
+  "newerUncertified": "",
+  "certified": "2022-08-16, ISIE (decision 22 of 2022)",
+  "sourceType": "official",
+  "national": [
+   {
+    "party": "Yes",
+    "short": "Yes",
+    "pct": 94.6,
+    "votes": 2607884
+   },
+   {
+    "party": "No",
+    "short": "No",
+    "pct": 5.4,
+    "votes": 148723
+   }
+  ],
+  "regions": {
+   "TN-11": {
+    "total": 278932,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 93.66,
+      "votes": 261242
+     },
+     {
+      "short": "No",
+      "pct": 6.34,
+      "votes": 17690
+     }
+    ]
+   },
+   "TN-13": {
+    "total": 176348,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 94.68,
+      "votes": 166962
+     },
+     {
+      "short": "No",
+      "pct": 5.32,
+      "votes": 9386
+     }
+    ]
+   },
+   "TN-14": {
+    "total": 101432,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 95.11,
+      "votes": 96474
+     },
+     {
+      "short": "No",
+      "pct": 4.89,
+      "votes": 4958
+     }
+    ]
+   },
+   "TN-32": {
+    "total": 89811,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 94.33,
+      "votes": 84716
+     },
+     {
+      "short": "No",
+      "pct": 5.67,
+      "votes": 5095
+     }
+    ]
+   },
+   "TN-33": {
+    "total": 60138,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 94.76,
+      "votes": 56988
+     },
+     {
+      "short": "No",
+      "pct": 5.24,
+      "votes": 3150
+     }
+    ]
+   },
+   "TN-34": {
+    "total": 55834,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 95.11,
+      "votes": 53106
+     },
+     {
+      "short": "No",
+      "pct": 4.89,
+      "votes": 2728
+     }
+    ]
+   },
+   "TN-23": {
+    "total": 133116,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 94.54,
+      "votes": 125851
+     },
+     {
+      "short": "No",
+      "pct": 5.46,
+      "votes": 7265
+     }
+    ]
+   },
+   "TN-31": {
+    "total": 68862,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 95.85,
+      "votes": 66002
+     },
+     {
+      "short": "No",
+      "pct": 4.15,
+      "votes": 2860
+     }
+    ]
+   },
+   "TN-21": {
+    "total": 240427,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 95.08,
+      "votes": 228605
+     },
+     {
+      "short": "No",
+      "pct": 4.92,
+      "votes": 11822
+     }
+    ]
+   },
+   "TN-22": {
+    "total": 51143,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 94.98,
+      "votes": 48575
+     },
+     {
+      "short": "No",
+      "pct": 5.02,
+      "votes": 2568
+     }
+    ]
+   },
+   "TN-41": {
+    "total": 113422,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 94.68,
+      "votes": 107386
+     },
+     {
+      "short": "No",
+      "pct": 5.32,
+      "votes": 6036
+     }
+    ]
+   },
+   "TN-42": {
+    "total": 105177,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 94.98,
+      "votes": 99894
+     },
+     {
+      "short": "No",
+      "pct": 5.02,
+      "votes": 5283
+     }
+    ]
+   },
+   "TN-43": {
+    "total": 103032,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 95.08,
+      "votes": 97961
+     },
+     {
+      "short": "No",
+      "pct": 4.92,
+      "votes": 5071
+     }
+    ]
+   },
+   "TN-71": {
+    "total": 84677,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 94.84,
+      "votes": 80311
+     },
+     {
+      "short": "No",
+      "pct": 5.16,
+      "votes": 4366
+     }
+    ]
+   },
+   "TN-72": {
+    "total": 28878,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 93.42,
+      "votes": 26979
+     },
+     {
+      "short": "No",
+      "pct": 6.58,
+      "votes": 1899
+     }
+    ]
+   },
+   "TN-73": {
+    "total": 36486,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 94.23,
+      "votes": 34381
+     },
+     {
+      "short": "No",
+      "pct": 5.77,
+      "votes": 2105
+     }
+    ]
+   },
+   "TN-51": {
+    "total": 185866,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 94.93,
+      "votes": 176450
+     },
+     {
+      "short": "No",
+      "pct": 5.07,
+      "votes": 9416
+     }
+    ]
+   },
+   "TN-53": {
+    "total": 102908,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 94.92,
+      "votes": 97679
+     },
+     {
+      "short": "No",
+      "pct": 5.08,
+      "votes": 5229
+     }
+    ]
+   },
+   "TN-52": {
+    "total": 163405,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 95.73,
+      "votes": 156420
+     },
+     {
+      "short": "No",
+      "pct": 4.27,
+      "votes": 6985
+     }
+    ]
+   },
+   "TN-61": {
+    "total": 259370,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 94.83,
+      "votes": 245955
+     },
+     {
+      "short": "No",
+      "pct": 5.17,
+      "votes": 13415
+     }
+    ]
+   },
+   "TN-81": {
+    "total": 69587,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 94.27,
+      "votes": 65601
+     },
+     {
+      "short": "No",
+      "pct": 5.73,
+      "votes": 3986
+     }
+    ]
+   },
+   "TN-82": {
+    "total": 72049,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 92.87,
+      "votes": 66915
+     },
+     {
+      "short": "No",
+      "pct": 7.13,
+      "votes": 5134
+     }
+    ]
+   },
+   "TN-83": {
+    "total": 14031,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 90.65,
+      "votes": 12719
+     },
+     {
+      "short": "No",
+      "pct": 9.35,
+      "votes": 1312
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://www.isie.tn/wp-content/uploads/2025/05/%D8%AA%D9%82%D8%B1%D9%8A%D8%B1%20%D8%A7%D8%B3%D9%80%D8%AA%D9%81%D8%AA%D8%A7%D8%A1%2025%20%D8%AC%D9%88%D9%8A%D9%84%D9%8A%D9%80%D8%A9%202022.pdf",
+   "https://en.wikipedia.org/wiki/2022_Tunisian_constitutional_referendum"
+  ],
+  "notes": "Final results from annex 9 of the ISIE report on the referendum (scanned page read as an image): registered 9,278,541, voted 2,830,094 (30.50%), 56,479 spoiled and 17,008 blank (2.6% together, left out), Yes 2,607,884, No 148,723. The 33 sub-commission rows add up to both totals. Tunis, Nabeul and Sfax each sum two sub-commissions. Ariana (132,154 Yes, 8,421 No) is in the source but not in the job's regions; voters abroad are not mapped. No minimum turnout applied (Wikipedia). No later referendum found."
+ },
+ "referendum_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

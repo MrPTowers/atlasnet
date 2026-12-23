@@ -1,0 +1,335 @@
+{
+ "iso3": "ARG",
+ "country": "Argentina",
+ "senate": {
+  "name": "2025 Argentine Senate election",
+  "date": "2025-10-26",
+  "body": "Senate",
+  "vote": "Provincial party lists, 3 seats per district",
+  "scope": "24 of 72 seats: CABA, Chaco, Entre Ríos, Neuquén, Río Negro, Salta, Santiago del Estero, Tierra del Fuego",
+  "notUp": [
+   "AR-Y",
+   "AR-P",
+   "AR-N",
+   "AR-W",
+   "AR-K",
+   "AR-F",
+   "AR-J",
+   "AR-M",
+   "AR-U",
+   "AR-Z",
+   "AR-B",
+   "AR-S",
+   "AR-T",
+   "AR-D",
+   "AR-L",
+   "AR-X"
+  ],
+  "flags": [],
+  "newerUncertified": "",
+  "certified": "2025-11-11, Juntas Electorales Nacionales of the 8 districts (latest of the actas)",
+  "sourceType": "official",
+  "national": [
+   {
+    "party": "La Libertad Avanza",
+    "short": "LLA",
+    "pct": 42.01,
+    "votes": 2221163,
+    "color": "#6C4C99"
+   },
+   {
+    "party": "Fuerza Patria",
+    "short": "FP",
+    "pct": 36.28,
+    "votes": 1918234,
+    "color": "#36B3ED"
+   },
+   {
+    "party": "Innovación Federal",
+    "short": "IF",
+    "pct": 5.75,
+    "votes": 303958,
+    "color": "#B388EB"
+   },
+   {
+    "party": "Frente de Izquierda y de Trabajadores - Unidad",
+    "short": "FIT",
+    "pct": 3.31,
+    "votes": 174941,
+    "color": "#E71D36"
+   },
+   {
+    "party": "Provincias Unidas",
+    "short": "PU",
+    "pct": 2.86,
+    "votes": 151306,
+    "color": "#e6d27c"
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 9.79,
+    "votes": 517330,
+    "color": "#5B636B"
+   }
+  ],
+  "regions": {
+   "AR-C": {
+    "total": 1693942,
+    "results": [
+     {
+      "short": "LLA",
+      "pct": 50.42,
+      "votes": 854122
+     },
+     {
+      "short": "FP",
+      "pct": 30.65,
+      "votes": 519119
+     },
+     {
+      "short": "FIT",
+      "pct": 5.47,
+      "votes": 92657
+     },
+     {
+      "short": "PU",
+      "pct": 5.08,
+      "votes": 86100
+     },
+     {
+      "short": "Others",
+      "pct": 8.38,
+      "votes": 141944
+     }
+    ]
+   },
+   "AR-H": {
+    "total": 636663,
+    "results": [
+     {
+      "short": "LLA",
+      "pct": 45.89,
+      "votes": 292177
+     },
+     {
+      "short": "FP",
+      "pct": 45.36,
+      "votes": 288771
+     },
+     {
+      "short": "PU",
+      "pct": 2.48,
+      "votes": 15776
+     },
+     {
+      "short": "FIT",
+      "pct": 1.61,
+      "votes": 10241
+     },
+     {
+      "short": "Others",
+      "pct": 4.66,
+      "votes": 29698
+     }
+    ]
+   },
+   "AR-E": {
+    "total": 766783,
+    "results": [
+     {
+      "short": "LLA",
+      "pct": 52.43,
+      "votes": 402046
+     },
+     {
+      "short": "FP",
+      "pct": 39.35,
+      "votes": 301741
+     },
+     {
+      "short": "PU",
+      "pct": 3.19,
+      "votes": 24459
+     },
+     {
+      "short": "FIT",
+      "pct": 1.9,
+      "votes": 14603
+     },
+     {
+      "short": "Others",
+      "pct": 3.12,
+      "votes": 23934
+     }
+    ]
+   },
+   "AR-Q": {
+    "total": 408339,
+    "results": [
+     {
+      "short": "LLA",
+      "pct": 35.65,
+      "votes": 145593
+     },
+     {
+      "short": "FP",
+      "pct": 13.94,
+      "votes": 56913
+     },
+     {
+      "short": "FIT",
+      "pct": 4.74,
+      "votes": 19358
+     },
+     {
+      "short": "Others",
+      "pct": 45.67,
+      "votes": 186475
+     }
+    ]
+   },
+   "AR-R": {
+    "total": 404581,
+    "results": [
+     {
+      "short": "FP",
+      "pct": 30.71,
+      "votes": 124233
+     },
+     {
+      "short": "LLA",
+      "pct": 30.15,
+      "votes": 121974
+     },
+     {
+      "short": "IF",
+      "pct": 27.03,
+      "votes": 109339
+     },
+     {
+      "short": "FIT",
+      "pct": 3.29,
+      "votes": 13322
+     },
+     {
+      "short": "Others",
+      "pct": 8.83,
+      "votes": 35713
+     }
+    ]
+   },
+   "AR-A": {
+    "total": 689899,
+    "results": [
+     {
+      "short": "LLA",
+      "pct": 41.28,
+      "votes": 284809
+     },
+     {
+      "short": "IF",
+      "pct": 28.21,
+      "votes": 194619
+     },
+     {
+      "short": "FP",
+      "pct": 22.19,
+      "votes": 153064
+     },
+     {
+      "short": "FIT",
+      "pct": 2.46,
+      "votes": 16940
+     },
+     {
+      "short": "PU",
+      "pct": 2.34,
+      "votes": 16143
+     },
+     {
+      "short": "Others",
+      "pct": 3.53,
+      "votes": 24324
+     }
+    ]
+   },
+   "AR-G": {
+    "total": 585393,
+    "results": [
+     {
+      "short": "FP",
+      "pct": 75.72,
+      "votes": 443264
+     },
+     {
+      "short": "LLA",
+      "pct": 13.72,
+      "votes": 80324
+     },
+     {
+      "short": "PU",
+      "pct": 0.89,
+      "votes": 5191
+     },
+     {
+      "short": "FIT",
+      "pct": 0.81,
+      "votes": 4743
+     },
+     {
+      "short": "Others",
+      "pct": 8.86,
+      "votes": 51871
+     }
+    ]
+   },
+   "AR-V": {
+    "total": 101332,
+    "results": [
+     {
+      "short": "LLA",
+      "pct": 39.59,
+      "votes": 40118
+     },
+     {
+      "short": "FP",
+      "pct": 30.72,
+      "votes": 31129
+     },
+     {
+      "short": "PU",
+      "pct": 3.59,
+      "votes": 3637
+     },
+     {
+      "short": "FIT",
+      "pct": 3.04,
+      "votes": 3077
+     },
+     {
+      "short": "Others",
+      "pct": 23.06,
+      "votes": 23371
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://www.electoral.gob.ar/nuevo/paginas/btn/actas2025.php",
+   "https://www.electoral.gob.ar/nuevo/paginas/pdf/actas_escrutinio/2025/CAPITAL%20FEDERAL.pdf",
+   "https://www.electoral.gob.ar/nuevo/paginas/pdf/actas_escrutinio/2025/CHACO.pdf",
+   "https://www.electoral.gob.ar/nuevo/paginas/pdf/actas_escrutinio/2025/ENTRE%20RIOS.pdf",
+   "https://www.electoral.gob.ar/nuevo/paginas/pdf/actas_escrutinio/2025/NEUQUEN.pdf",
+   "https://www.electoral.gob.ar/nuevo/paginas/pdf/actas_escrutinio/2025/RIO%20NEGRO.pdf",
+   "https://www.electoral.gob.ar/nuevo/paginas/pdf/actas_escrutinio/2025/SALTA.pdf",
+   "https://www.electoral.gob.ar/nuevo/paginas/pdf/actas_escrutinio/2025/SANTIAGO%20DEL%20ESTERO.pdf",
+   "https://www.electoral.gob.ar/nuevo/paginas/pdf/actas_escrutinio/2025/TIERRA%20DEL%20FUEGO.pdf",
+   "https://es.wikipedia.org/wiki/Elecciones_legislativas_de_Argentina_de_2025"
+  ],
+  "notes": "Official figures: the final-count actas (escrutinio definitivo) of the Junta Electoral Nacional of each of the 8 districts, published by the CNE, read from the PDF pages; in every district the lists add up exactly to the acta's votos afirmativos, which are the denominator. National = sum of the 8 districts; the national figures of the Spanish Wikipedia Senate table and its alliance subtotals (LLA 2,221,163; Fuerza Patria-linked 1,918,234; Provincias Unidas-linked 151,306; Innovación Federal-linked 303,958; FIT-linked 174,941) agree. Provincial lists are grouped as in the lower-house file: FP = Fuerza Patria, Fuerza Entre Ríos, Ahora 503, Frente Cívico por Santiago, Frente Fuerza Patria Peronista, Partido de la Victoria (Salta); PU = Ciudadanos Unidos (CABA), Vamos Chaco, Partido Socialista (Entre Ríos), UCR (Salta), Hacemos por Santiago, Provincias Unidas (Tierra del Fuego); FIT = FIT-U lists, Partido del Obrero (Chaco), Nueva Izquierda (Entre Ríos, Santiago); IF = Primero los Salteños, Juntos Defendemos Río Negro. La Neuquinidad and all other lists are in Others. AR-C is the Ciudad de Buenos Aires; AR-B (Buenos Aires province) had no Senate election."
+ },
+ "senate_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

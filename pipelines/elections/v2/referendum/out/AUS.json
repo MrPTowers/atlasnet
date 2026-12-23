@@ -1,0 +1,179 @@
+{
+ "iso3": "AUS",
+ "country": "Australia",
+ "referendum": {
+  "name": "2023 Indigenous Voice to Parliament referendum",
+  "date": "2023-10-14",
+  "question": "Change the Constitution to recognise First Peoples by establishing an Aboriginal and Torres Strait Islander Voice?",
+  "turnout": 89.95,
+  "rule": "Needs a national majority and a majority in at least 4 of the 6 states",
+  "outcome": "rejected",
+  "others": [],
+  "context": "",
+  "contextSource": "",
+  "newerUncertified": "",
+  "certified": "2023-11-06, Australian Electoral Commission (return of the writ)",
+  "sourceType": "official",
+  "national": [
+   {
+    "party": "Yes",
+    "short": "Yes",
+    "pct": 39.94,
+    "votes": 6286894
+   },
+   {
+    "party": "No",
+    "short": "No",
+    "pct": 60.06,
+    "votes": 9452792
+   }
+  ],
+  "regions": {
+   "AU-NSW": {
+    "total": 5016644,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 41.04,
+      "votes": 2058764
+     },
+     {
+      "short": "No",
+      "pct": 58.96,
+      "votes": 2957880
+     }
+    ]
+   },
+   "AU-VIC": {
+    "total": 4027474,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 45.85,
+      "votes": 1846623
+     },
+     {
+      "short": "No",
+      "pct": 54.15,
+      "votes": 2180851
+     }
+    ]
+   },
+   "AU-QLD": {
+    "total": 3178373,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 31.79,
+      "votes": 1010416
+     },
+     {
+      "short": "No",
+      "pct": 68.21,
+      "votes": 2167957
+     }
+    ]
+   },
+   "AU-SA": {
+    "total": 1166063,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 35.83,
+      "votes": 417745
+     },
+     {
+      "short": "No",
+      "pct": 64.17,
+      "votes": 748318
+     }
+    ]
+   },
+   "AU-WA": {
+    "total": 1584817,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 36.73,
+      "votes": 582077
+     },
+     {
+      "short": "No",
+      "pct": 63.27,
+      "votes": 1002740
+     }
+    ]
+   },
+   "AU-TAS": {
+    "total": 370596,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 41.06,
+      "votes": 152171
+     },
+     {
+      "short": "No",
+      "pct": 58.94,
+      "votes": 218425
+     }
+    ]
+   },
+   "AU-NT": {
+    "total": 108505,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 39.7,
+      "votes": 43076
+     },
+     {
+      "short": "No",
+      "pct": 60.3,
+      "votes": 65429
+     }
+    ]
+   },
+   "AU-ACT": {
+    "total": 287214,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 61.29,
+      "votes": 176022
+     },
+     {
+      "short": "No",
+      "pct": 38.71,
+      "votes": 111192
+     }
+    ]
+   },
+   "AU-NSW-2": {
+    "total": 5016644,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 41.04,
+      "votes": 2058764
+     },
+     {
+      "short": "No",
+      "pct": 58.96,
+      "votes": 2957880
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://results.aec.gov.au/29581/Website/ReferendumNationalResults-29581.htm",
+   "https://results.aec.gov.au/29581/Website/Downloads/ReferendumTurnoutByStateDownload-29581.csv",
+   "https://www.aec.gov.au/referendums/",
+   "https://www.aec.gov.au/Elections/referendums/Referendum_Dates_and_Results.htm"
+  ],
+  "notes": "AEC Tally Room final results (national page says 'These results are final'; per state/territory Yes/No formal votes). Informal ballots 155,545 (under 1%). Turnout 89.95% from the national page. No later federal referendum in the AEC list of referendum dates and results. No state or territory voted Yes except the ACT, which does not count towards the state majority. Lord Howe Island (AU-NSW-2) is a copy of the NSW figures, as in the election files, so regions add up to more than the national total; Jervis Bay (AU-X02~) and Macquarie Island (AU-X03~) have no separate figures."
+ },
+ "referendum_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

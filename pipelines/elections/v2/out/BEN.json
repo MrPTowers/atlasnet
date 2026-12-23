@@ -1,0 +1,102 @@
+{
+ "iso3": "BEN",
+ "country": "Benin",
+ "legislative": {
+  "name": "2026 Beninese parliamentary election",
+  "date": "2026-01-11",
+  "body": "National Assembly",
+  "vote": "Party-list proportional vote in 24 multi-member constituencies, summed nationally",
+  "certified": "2026-01-19, Constitutional Court of Benin (decision EL26-001)",
+  "national": [
+   {
+    "party": "Progressive Union Renewal",
+    "short": "UPR",
+    "pct": 41.21,
+    "votes": 1149251,
+    "color": "#FAC82D"
+   },
+   {
+    "party": "Republican Bloc",
+    "short": "BR",
+    "pct": 36.62,
+    "votes": 1021459,
+    "color": "#93C842"
+   },
+   {
+    "party": "The Democrats",
+    "short": "LD",
+    "pct": 16.2,
+    "votes": 451820,
+    "color": "#B388EB",
+    "colorGuess": true
+   },
+   {
+    "party": "Cowry Forces for an Emerging Benin",
+    "short": "FCBE",
+    "pct": 4.78,
+    "votes": 133263,
+    "color": "#56963F"
+   },
+   {
+    "party": "Movement of Committed Elites for the Emancipation of Benin",
+    "short": "MOELE-Bénin",
+    "pct": 1.19,
+    "votes": 33199,
+    "color": "#E71D36",
+    "colorGuess": true
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Beninese_parliamentary_election",
+   "https://courconstitutionnelle.bj/files/decisions/EL26-001_19_janvier_2026.pdf (downloaded but image-only scan; text not readable here)",
+   "https://fr.allafrica.com/stories/202601200244.html"
+  ],
+  "notes": "Newer election: none (2026-01-11 is the latest; Senate not directly elected). Official source: the Constitutional Court decision PDF EL26-001 was downloaded but is a scanned image with no text layer, and no OCR tool is available here, so it could not be read; CENA site (cena.bj) did not respond. Figures re-read from the English Wikipedia results box, which cites that decision (as on the court's 19 Jan 2026 proclamation); all five parties' votes equal 'current' and their shares match votes/valid (2,788,992). Wikipedia notes CENA provisional shares (UPR 41.15%, BR 36.64%) differ slightly; the Court's figures are used. Party name of LD tidied (was '[[The Democrats (Benin)'). Regions: searched English and French Wikipedia (no department table) and news (no per-constituency figures); official per-constituency data would sit in the court PDF or CENA, not accessible. regions stays {}. Seats UPR 60, BR 49. Only UPR and BR passed the 20% threshold.",
+  "sourceType": "wikipedia"
+ },
+ "presidential": {
+  "name": "2026 Beninese presidential election",
+  "date": "2026-04-12",
+  "round": "single round",
+  "certified": "2026-04-16, Constitutional Court of Benin (decision EP26-001)",
+  "national": [
+   {
+    "party": "Independent",
+    "short": "Wadagni",
+    "candidate": "Romuald Wadagni",
+    "votes": 4575449,
+    "pct": 94.27,
+    "color": "#9AA3AB"
+   },
+   {
+    "party": "Cowry Forces for an Emerging Benin",
+    "short": "Hounkpè",
+    "candidate": "Paul Hounkpè",
+    "votes": 278297,
+    "pct": 5.73,
+    "color": "#56963F"
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Beninese_presidential_election",
+   "https://courconstitutionnelle.bj/files/decisions/EP26-001_16_avril_2026.pdf (downloaded but image-only scan; text not readable here)",
+   "https://tchadinfos.com/2026/04/17/benin-la-cour-constitutionnelle-confirme-la-victoire-de-romuald-wadagni-a-lelection-presidentielle/"
+  ],
+  "notes": "Newer election: none (2026-04-12 is the latest). Official source: Constitutional Court decision EP26-001 PDF downloaded but image-only scan, unreadable here; CENA site did not respond. Figures from the English Wikipedia results box citing that decision (Wadagni 4,575,449, Hounkpè 278,297; invalid 166,655) and corroborated by a news report of the Court's proclamation (94.27% / 5.73%, over 4.5 million / over 278,000 votes). Provisional CENA shares were 94.05%/5.95% on valid 4,522,756; superseded. Regions: no department breakdown on Wikipedia (en/fr) or in news read; regions stays {}.",
+  "sourceType": "wikipedia"
+ },
+ "legislative_reason": "",
+ "presidential_reason": "",
+ "changes": [
+  {
+   "election": "legislative",
+   "what": "party name for LD tidied; sourceType set to wikipedia (official PDF unreadable); no figure changed",
+   "old": null,
+   "new": null,
+   "source": "https://en.wikipedia.org/wiki/2026_Beninese_parliamentary_election"
+  }
+ ],
+ "checked": "2026-12-22"
+}

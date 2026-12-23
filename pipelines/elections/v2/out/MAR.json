@@ -1,0 +1,103 @@
+{
+ "iso3": "MAR",
+ "country": "Morocco",
+ "legislative": {
+  "name": "2021 Moroccan general election",
+  "date": "2021-09-08",
+  "body": "House of Representatives",
+  "vote": "regional party-list vote, first round (regional lists, 12 regions); local-list second round not used",
+  "certified": "2021-12-21, Constitutional Court: last of its electoral-dispute decisions on the 8 Sept 2021 vote (146/21 to 151/21); Ministry of Interior results were announced earlier; no seat-changing annulment found",
+  "national": [
+   {
+    "party": "National Rally of Independents",
+    "short": "RNI",
+    "pct": 27.58,
+    "votes": 2088548,
+    "color": "#86b6e8"
+   },
+   {
+    "party": "Authenticity and Modernity Party",
+    "short": "PAM",
+    "pct": 18.3,
+    "votes": 1385230,
+    "color": "#0047AB"
+   },
+   {
+    "party": "Istiqlal Party",
+    "short": "Istiqlal",
+    "pct": 16.74,
+    "votes": 1267866,
+    "color": "#F1A4BE"
+   },
+   {
+    "party": "Socialist Union of Popular Forces",
+    "short": "USFP",
+    "pct": 7.8,
+    "votes": 590215,
+    "color": "#E15691"
+   },
+   {
+    "party": "Popular Movement",
+    "short": "MP",
+    "pct": 6.98,
+    "votes": 528261,
+    "color": "#FCCA50"
+   },
+   {
+    "party": "Constitutional Union",
+    "short": "UC",
+    "pct": 5.59,
+    "votes": 423067,
+    "color": "#F29400"
+   },
+   {
+    "party": "Party of Progress and Socialism",
+    "short": "PPS",
+    "pct": 5.15,
+    "votes": 389802,
+    "color": "#009BDF"
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 4.64,
+    "votes": 351095,
+    "color": "#5B636B"
+   },
+   {
+    "party": "Justice and Development Party",
+    "short": "PJD",
+    "pct": 4.3,
+    "votes": 325337,
+    "color": "#022E5F"
+   },
+   {
+    "party": "Democratic and Social Movement",
+    "short": "MP-DSM",
+    "pct": 1.83,
+    "votes": 138648,
+    "color": "#9AAD35"
+   },
+   {
+    "party": "Federation of the Democratic Left",
+    "short": "FGD",
+    "pct": 1.1,
+    "votes": 83554,
+    "color": "#FAD841"
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2021_Moroccan_general_election",
+   "https://www.cour-constitutionnelle.ma/Decisions?Inst=4&CC=2&spec=200&Page=Decision",
+   "https://en.wikipedia.org/wiki/2026_Moroccan_general_election"
+  ],
+  "notes": "NEWER ELECTION NOT CERTIFIED: the House of Representatives election of 23 Sept 2026 was held (Wikipedia: PAM 97, RNI 66, Istiqlal 65, PJD 54 seats; AP of 24 Sept called the figures provisional; turnout ~38%) and the King appointed Fatima Ezzahra El Mansouri prime minister on 29 Sept 2026, but no final proclamation was found: the Constitutional Court's electoral-disputes list for 2026 (POST https://www.cour-constitutionnelle.ma/Decision/GetDecisions, spec=200, year 2026) holds 0 decisions as of 2026-12-22 (its 2026 decisions up to 297/26 of 2026-12-05 only declare seat vacancies, e.g. 294/26 for ministers' seats, and refer to the 'scrutin du 23 septembre 2026'); the 2026 Wikipedia page cites only the Interior Ministry/Hespress, and its breakdown page states registered/invalid votes were not provided. Per the rules the 2021 election is kept. Re-check once the Court publishes its electoral decisions (in 2021 they came Oct-Dec). Official sources tried: elections.ma (Interior Ministry; HTTP 403 Cloudflare block), elections.hespress.com and apnews.com (403), interieur.gov.ma (unreachable); maroc.ma key-figures page held no results. So the 2021 national figures come from Wikipedia 2021 article (votes of the regional-list vote, first column; its source is elections.ma): every figure re-read and identical to the previous file (total 7,571,623 votes; shares are of that total; parties under 1% grouped as Others = 351,095 votes). Regions left empty: in 2021 the vote was by the 12 current regions (regional lists) and no regional table was found on Wikipedia; ATLAS's map regions are the 16 old regions (MA-01 to MA-16), which the 12 new regions do not nest into, so regional figures cannot be added into them. Short 'MP-DSM' is the Democratic and Social Movement (MDS); 'MP' is the Popular Movement. Seats 2021: RNI 102, PAM 87, Istiqlal 81, USFP 34, MP 28, PPS 22, UC 18, PJD 13, MDS 5, FFD 3, FGD 1.",
+  "sourceType": "wikipedia"
+ },
+ "presidential": null,
+ "legislative_reason": "",
+ "presidential_reason": "Morocco is a monarchy; the head of state (King) is not elected.",
+ "changes": [],
+ "checked": "2026-12-22"
+}

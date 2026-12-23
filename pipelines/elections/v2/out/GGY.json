@@ -1,0 +1,46 @@
+{
+ "iso3": "GGY",
+ "country": "Guernsey",
+ "legislative": {
+  "name": "2025 Guernsey general election",
+  "date": "2025-06-18",
+  "body": "States of Guernsey (38 People's Deputies, island-wide)",
+  "vote": "Candidate votes summed by party (island-wide; each voter casts several votes; blank and spoilt papers excluded)",
+  "certified": "Declaration of Result by the Central Returning Officer (Keith Charles Bell), 2025 election; votes counted 19 June 2025",
+  "sourceType": "official",
+  "national": [
+   {
+    "party": "Independents",
+    "short": "Ind.",
+    "pct": 92.66,
+    "votes": 400481
+   },
+   {
+    "party": "Forward Guernsey",
+    "short": "FG",
+    "pct": 7.34,
+    "votes": 31731
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://election2025.gg/media/zlkal3zl/2025-declaration-of-result.pdf (official declaration, read 2026-12-22: all 82 candidate votes, 19,686 voters)",
+   "https://election2025.gg/ (official results page, read 2026-12-22)",
+   "https://en.wikipedia.org/wiki/2025_Guernsey_general_election (party label per candidate, read 2026-12-22)"
+  ],
+  "notes": "The official declaration (PDF text read with a script) lists all 82 candidates with votes; the sum equals Wikipedia's 432,212 valid votes and every candidate figure matched. The declaration has no party column; the Forward Guernsey labels come from Wikipedia and match the six 'FORWARD GUERNSEY' tags in the PDF text (St Pier, Rylatt, Humphreys, Jehan, Noakes, Parmar). Blank 43 and spoilt 73 papers excluded. Independents as one entry per owner decision 2026-12-22. Wikipedia's infobox also mentions 2 Alderney seats; the Alderney seats are not separated in these figures."
+ },
+ "presidential": null,
+ "legislative_reason": "",
+ "presidential_reason": "No presidential election: the Bailiff and the Lieutenant Governor are not elected; the President of the Policy and Resources Committee is chosen by the States, not by direct vote.",
+ "changes": [
+  {
+   "election": "legislative",
+   "what": "filled legislative from null (owner decision 2026-12-22)",
+   "old": null,
+   "new": null,
+   "source": "https://election2025.gg/media/zlkal3zl/2025-declaration-of-result.pdf"
+  }
+ ],
+ "checked": "2026-12-22"
+}

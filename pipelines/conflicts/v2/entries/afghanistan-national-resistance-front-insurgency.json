@@ -1,0 +1,83 @@
+{
+ "id": "afghanistan-national-resistance-front-insurgency",
+ "aliases": [],
+ "ucdp": [
+  333
+ ],
+ "name": "Afghanistan: National Resistance Front",
+ "type": "intrastate",
+ "countries": [
+  "Afghanistan"
+ ],
+ "centre": [
+  69.2,
+  35.0
+ ],
+ "start": {
+  "date": "1978-04-27",
+  "label": "start recorded by the Uppsala conflict database",
+  "src": "https://ucdp.uu.se/conflict/333"
+ },
+ "roots": {
+  "date": "1975-07-02",
+  "label": "first fighting recorded by the Uppsala conflict database",
+  "src": "https://ucdp.uu.se/conflict/333"
+ },
+ "phase": null,
+ "summary": "The National Resistance Front (NRF), led by Ahmad Massoud, continues to fight Taliban forces in northern and central Afghanistan, alongside the Afghanistan Freedom Front and the Afghan United Front. In August 2026 Taliban forces killed a senior NRF commander, Hasib Panjshiri, in the Salang area of Parwan province, according to FDD's Long War Journal.",
+ "summarySrc": [
+  "https://www.fdd.org/analysis/2026/08/24/taliban-force-surrender-of-dissident-commander-kill-senior-anti-taliban-resistance-leader/",
+  "https://www.fdd.org/analysis/2026/08/20/resistance-to-taliban-rule-persists-in-afghanistan/"
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "role": "grey1",
+   "basis": null,
+   "basisSrc": null,
+   "parties": [
+    {
+     "name": "Taliban (de facto authorities of Afghanistan)",
+     "n": "Afghanistan",
+     "kind": "state",
+     "src": "https://www.fdd.org/analysis/2026/08/24/taliban-force-surrender-of-dissident-commander-kill-senior-anti-taliban-resistance-leader/"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "role": "grey2",
+   "basis": null,
+   "basisSrc": null,
+   "parties": [
+    {
+     "name": "National Resistance Front (NRF)",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://www.fdd.org/analysis/2026/08/20/resistance-to-taliban-rule-persists-in-afghanistan/"
+    }
+   ]
+  }
+ ],
+ "backers": [],
+ "support": [],
+ "casualties": [],
+ "control": {
+  "method": "none",
+  "asOf": null,
+  "rest": null,
+  "restSrc": null,
+  "srcName": null,
+  "src": null,
+  "licence": null,
+  "areas": []
+ },
+ "sources": [
+  "https://www.fdd.org/analysis/2026/08/24/taliban-force-surrender-of-dissident-commander-kill-senior-anti-taliban-resistance-leader/",
+  "https://www.fdd.org/analysis/2026/08/20/resistance-to-taliban-rule-persists-in-afghanistan/",
+  "https://www.longwarjournal.org/archives/2026/08/taliban-force-surrender-of-dissident-commander-kill-senior-anti-taliban-resistance-leader.php"
+ ],
+ "frozenBasis": null,
+ "checked": "2026-12-05",
+ "notes": null
+}

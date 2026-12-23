@@ -1,0 +1,372 @@
+{
+ "id": "sco",
+ "founded": "2001-06-15",
+ "ended": null,
+ "hq": "Beijing",
+ "purpose": "A regional intergovernmental organisation whose members commit to building mutual trust and cooperating on peace and security in the region, including against terrorism, as well as on economic, social and cultural matters. It states that it is not a defence alliance.",
+ "purposeSrc": "https://eng.sectsco.org/20170109/192193.html",
+ "predecessor": "Shanghai Five (1996-2001)",
+ "predecessorSrc": "https://eng.sectsco.org/20170109/192193.html",
+ "statusDefs": {
+  "observer": {
+   "text": "A non-member status under Article 14 of the SCO Charter, granted to interested states, which can attend summits and other SCO meetings; it is due to be replaced by 'SCO Partner' once the Charter amendments take effect.",
+   "src": "https://eng.sectsco.org/20260306/2185663.html"
+  },
+  "partner": {
+   "text": "Dialogue partner: a non-member status under Article 14 of the SCO Charter, formalised by a signed memorandum, whose holders may be invited to listed SCO events; it is due to be replaced by 'SCO Partner' once the Charter amendments take effect.",
+   "src": "https://eng.sectsco.org/20260306/2185663.html"
+  }
+ },
+ "members": [
+  {
+   "n": "China",
+   "status": "member",
+   "from": "2001-06-15",
+   "to": null,
+   "as": null,
+   "note": null,
+   "src": "https://eng.sectsco.org/20170109/192193.html",
+   "wiki": false
+  },
+  {
+   "n": "Kazakhstan",
+   "status": "member",
+   "from": "2001-06-15",
+   "to": null,
+   "as": null,
+   "note": null,
+   "src": "https://eng.sectsco.org/20170109/192193.html",
+   "wiki": false
+  },
+  {
+   "n": "Kyrgyzstan",
+   "status": "member",
+   "from": "2001-06-15",
+   "to": null,
+   "as": null,
+   "note": null,
+   "src": "https://eng.sectsco.org/20170109/192193.html",
+   "wiki": false
+  },
+  {
+   "n": "Russia",
+   "status": "member",
+   "from": "2001-06-15",
+   "to": null,
+   "as": null,
+   "note": null,
+   "src": "https://eng.sectsco.org/20170109/192193.html",
+   "wiki": false
+  },
+  {
+   "n": "Tajikistan",
+   "status": "member",
+   "from": "2001-06-15",
+   "to": null,
+   "as": null,
+   "note": null,
+   "src": "https://eng.sectsco.org/20170109/192193.html",
+   "wiki": false
+  },
+  {
+   "n": "Uzbekistan",
+   "status": "member",
+   "from": "2001-06-15",
+   "to": null,
+   "as": null,
+   "note": null,
+   "src": "https://eng.sectsco.org/20170109/192193.html",
+   "wiki": false
+  },
+  {
+   "n": "India",
+   "status": "observer",
+   "from": "2005-07-05",
+   "to": "2017-06-09",
+   "as": null,
+   "note": "Became a full member.",
+   "src": "https://www.mea.gov.in/Portal/ForeignRelation/SCO-21-Aug-25.pdf",
+   "wiki": false
+  },
+  {
+   "n": "India",
+   "status": "member",
+   "from": "2017-06-09",
+   "to": null,
+   "as": null,
+   "note": null,
+   "src": "https://www.rferl.org/amp/shanghai-cooperation-organization-meeting-astana/28537493.html",
+   "wiki": false
+  },
+  {
+   "n": "Pakistan",
+   "status": "observer",
+   "from": "2005-07-05",
+   "to": "2017-06-09",
+   "as": null,
+   "note": "Became a full member.",
+   "src": "https://www.mea.gov.in/Portal/ForeignRelation/SCO-21-Aug-25.pdf",
+   "wiki": false
+  },
+  {
+   "n": "Pakistan",
+   "status": "member",
+   "from": "2017-06-09",
+   "to": null,
+   "as": null,
+   "note": null,
+   "src": "https://www.rferl.org/amp/shanghai-cooperation-organization-meeting-astana/28537493.html",
+   "wiki": false
+  },
+  {
+   "n": "Iran",
+   "status": "observer",
+   "from": "2005-07-05",
+   "to": "2023-07-04",
+   "as": null,
+   "note": "Became a full member.",
+   "src": "https://www.mea.gov.in/Portal/ForeignRelation/SCO-21-Aug-25.pdf",
+   "wiki": false
+  },
+  {
+   "n": "Iran",
+   "status": "member",
+   "from": "2023-07-04",
+   "to": null,
+   "as": null,
+   "note": null,
+   "src": "https://www.mea.gov.in/Portal/ForeignRelation/SCO-21-Aug-25.pdf",
+   "wiki": false
+  },
+  {
+   "n": "Belarus",
+   "status": "partner",
+   "from": "2010-04-28",
+   "to": "2015-07-10",
+   "as": null,
+   "note": "Memorandum signed 28 April 2010; raised to observer at the Ufa summit.",
+   "src": "https://www.uzdaily.uz/en/belarus-becomes-partner-on-dialogue-with-sco/",
+   "wiki": false
+  },
+  {
+   "n": "Belarus",
+   "status": "observer",
+   "from": "2015-07-10",
+   "to": "2024-07-04",
+   "as": null,
+   "note": "Became a full member.",
+   "src": "https://eng.sectsco.org/images/07e8/0c/17/1628549.pdf",
+   "wiki": false
+  },
+  {
+   "n": "Belarus",
+   "status": "member",
+   "from": "2024-07-04",
+   "to": null,
+   "as": null,
+   "note": null,
+   "src": "https://www.mea.gov.in/Portal/ForeignRelation/SCO-21-Aug-25.pdf",
+   "wiki": false
+  },
+  {
+   "n": "Mongolia",
+   "status": "observer",
+   "from": "2004-06-17",
+   "to": null,
+   "as": null,
+   "note": null,
+   "src": "https://eng.sectsco.org/20260306/2185663.html",
+   "wiki": false
+  },
+  {
+   "n": "Afghanistan",
+   "status": "observer",
+   "from": "2012-06-07",
+   "to": null,
+   "as": null,
+   "note": "Still listed by the SCO as an observer. Wikipedia describes the status as inactive since 2021, after the Taliban took power; the SCO's account of the 2026 Bishkek summit names only Mongolia as an attending observer.",
+   "src": "https://eng.sectsco.org/20260306/2185663.html",
+   "wiki": false
+  },
+  {
+   "n": "Sri Lanka",
+   "status": "partner",
+   "from": "2010-05-06",
+   "to": null,
+   "as": null,
+   "note": null,
+   "src": "https://eng.sectsco.org/20260306/2185663.html",
+   "wiki": false
+  },
+  {
+   "n": "Turkey",
+   "status": "partner",
+   "from": "2013-04-26",
+   "to": null,
+   "as": null,
+   "note": null,
+   "src": "https://eng.sectsco.org/20260306/2185663.html",
+   "wiki": false
+  },
+  {
+   "n": "Azerbaijan",
+   "status": "partner",
+   "from": "2016-03-14",
+   "to": null,
+   "as": null,
+   "note": null,
+   "src": "https://eng.sectsco.org/20260306/2185663.html",
+   "wiki": false
+  },
+  {
+   "n": "Armenia",
+   "status": "partner",
+   "from": "2016-03-14",
+   "to": null,
+   "as": null,
+   "note": null,
+   "src": "https://eng.sectsco.org/20260306/2185663.html",
+   "wiki": false
+  },
+  {
+   "n": "Cambodia",
+   "status": "partner",
+   "from": "2015-09-24",
+   "to": null,
+   "as": null,
+   "note": null,
+   "src": "https://eng.sectsco.org/20260306/2185663.html",
+   "wiki": false
+  },
+  {
+   "n": "Nepal",
+   "status": "partner",
+   "from": "2016-03-22",
+   "to": null,
+   "as": null,
+   "note": null,
+   "src": "https://eng.sectsco.org/20260306/2185663.html",
+   "wiki": false
+  },
+  {
+   "n": "Egypt",
+   "status": "partner",
+   "from": "2022-09-14",
+   "to": null,
+   "as": null,
+   "note": null,
+   "src": "https://eng.sectsco.org/20260306/2185663.html",
+   "wiki": false
+  },
+  {
+   "n": "Qatar",
+   "status": "partner",
+   "from": "2022-09-14",
+   "to": null,
+   "as": null,
+   "note": null,
+   "src": "https://eng.sectsco.org/20260306/2185663.html",
+   "wiki": false
+  },
+  {
+   "n": "Saudi Arabia",
+   "status": "partner",
+   "from": "2022-09-16",
+   "to": null,
+   "as": null,
+   "note": null,
+   "src": "https://eng.sectsco.org/20260306/2185663.html",
+   "wiki": false
+  },
+  {
+   "n": "Kuwait",
+   "status": "partner",
+   "from": "2023-05-05",
+   "to": null,
+   "as": null,
+   "note": null,
+   "src": "https://eng.sectsco.org/20260306/2185663.html",
+   "wiki": false
+  },
+  {
+   "n": "Maldives",
+   "status": "partner",
+   "from": "2023-05-05",
+   "to": null,
+   "as": null,
+   "note": null,
+   "src": "https://eng.sectsco.org/20260306/2185663.html",
+   "wiki": false
+  },
+  {
+   "n": "Myanmar",
+   "status": "partner",
+   "from": "2023-05-05",
+   "to": null,
+   "as": null,
+   "note": null,
+   "src": "https://eng.sectsco.org/20260306/2185663.html",
+   "wiki": false
+  },
+  {
+   "n": "United Arab Emirates",
+   "status": "partner",
+   "from": "2023-05-05",
+   "to": null,
+   "as": null,
+   "note": null,
+   "src": "https://eng.sectsco.org/20260306/2185663.html",
+   "wiki": false
+  },
+  {
+   "n": "Bahrain",
+   "status": "partner",
+   "from": "2023-07-14",
+   "to": null,
+   "as": null,
+   "note": null,
+   "src": "https://eng.sectsco.org/20260306/2185663.html",
+   "wiki": false
+  },
+  {
+   "n": "Laos",
+   "status": "partner",
+   "from": "2026-07-10",
+   "to": null,
+   "as": null,
+   "note": null,
+   "src": "https://eng.sectsco.org/20260306/2185663.html",
+   "wiki": false
+  }
+ ],
+ "unmapped": [],
+ "treaties": [],
+ "psc": [],
+ "officialCount": 10,
+ "officialCountSrc": "https://eng.sectsco.org/20170109/192193.html",
+ "sources": [
+  "https://eng.sectsco.org/20170109/192193.html",
+  "https://eng.sectsco.org/20260306/2185663.html",
+  "https://www.mea.gov.in/Portal/ForeignRelation/SCO-21-Aug-25.pdf",
+  "https://eng.sectsco.org/images/07e8/0c/17/1628549.pdf",
+  "https://www.rferl.org/amp/shanghai-cooperation-organization-meeting-astana/28537493.html",
+  "https://www.uzdaily.uz/en/belarus-becomes-partner-on-dialogue-with-sco/",
+  "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation",
+  "https://eng.sectsco.org/20260901/2493609.html",
+  "https://eng.sectsco.org/20260710/2431087.html",
+  "https://en.fergana.agency/news/149061/"
+ ],
+ "changes": [
+  "Added Bahrain (partner from 2023-07-14), Maldives, Myanmar and United Arab Emirates (partner from 2023-05-05): the SCO page gives memorandum dates.",
+  "Added observer rows for Pakistan and Iran (2005-07-05 until full membership): they were missing.",
+  "Armenia partner date moved from 2016-04-16 to 2016-03-14, the signing date the SCO states.",
+  "Qatar partner date moved from 2023-05-05 to 2022-09-14, and Saudi Arabia from 2023-05-05 to 2022-09-16: the SCO gives these signing dates.",
+  "Mongolia observer start now 2004-06-17 (was 2004).",
+  "Belarus: partner now ends and observer starts on 2015-07-10 (was the year 2015).",
+  "Afghanistan note rewritten.",
+  "No tier was converted to 'SCO Partner': the merger was decided in 2025 and a Charter protocol approved on 2026-09-01, but the SCO says current statuses stay until the amendments enter into force, and no entry into force was found.",
+  "Sources moved from Wikipedia to the SCO, the Indian foreign ministry and news agencies."
+ ],
+ "gaps": "The observer and dialogue partner tiers are due to merge into one 'SCO Partner' status. The SCO's page dated 6 March 2026 says existing statuses are kept until the Charter amendments enter into force; the Bishkek protocol was approved on 1 September 2026, and no ratification or entry into force was found as of late December 2026. The protocol text was not read. The Indian foreign ministry brief gives the 2005 observer grant only as July; the day, 5 July, comes from the SCO's Astana declaration of that date, which expresses the grant (https://eng.sectsco.org/images/07e8/0c/17/1626850.pdf). Saudi Arabia's 16 September 2022 date is the one the SCO page gives for the memorandum; other accounts give 2023. A 2019 SCO news item says Belarus was an observer since 2012, which conflicts with the 2015 Ufa decision used here. dawn.com, law.by, derasat.org.bh, jamestown.org and mfa.gov.tr refused access (403 or 406) and were not used; belarus.by, president.gov.by and eparlib.nic.in did not respond.",
+ "checked": "2026-12-22"
+}

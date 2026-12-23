@@ -1,0 +1,676 @@
+{
+ "job": "R06",
+ "countries": [
+  {
+   "iso3": "MDA",
+   "country": "Moldova",
+   "regions": [
+    {
+     "id": "MD-BR",
+     "name": "Briceni",
+     "also": [
+      "Raionul Briceni"
+     ]
+    },
+    {
+     "id": "MD-ED",
+     "name": "Edineţ",
+     "also": [
+      "Edineț",
+      "Raionul Edinet"
+     ]
+    },
+    {
+     "id": "MD-RI",
+     "name": "Rîşcani",
+     "also": [
+      "Raionul Riscani",
+      "Rîșcani"
+     ]
+    },
+    {
+     "id": "MD-GL",
+     "name": "Glodeni",
+     "also": [
+      "Raionul Glodeni"
+     ]
+    },
+    {
+     "id": "MD-FA",
+     "name": "Făleşti",
+     "also": [
+      "Fălești",
+      "Raionul Falesti"
+     ]
+    },
+    {
+     "id": "MD-UN",
+     "name": "Ungheni",
+     "also": [
+      "Raionul Ungheni"
+     ]
+    },
+    {
+     "id": "MD-NI",
+     "name": "Nisporeni",
+     "also": [
+      "Raionul Nisporeni"
+     ]
+    },
+    {
+     "id": "MD-HI",
+     "name": "Hîncesti",
+     "also": [
+      "Hîncești",
+      "Raionul Hincesti"
+     ]
+    },
+    {
+     "id": "MD-LE",
+     "name": "Leova",
+     "also": [
+      "Raionul Leova"
+     ]
+    },
+    {
+     "id": "MD-CT",
+     "name": "Cantemir",
+     "also": [
+      "Raionul Cantemir"
+     ]
+    },
+    {
+     "id": "MD-CA",
+     "name": "Cahul",
+     "also": [
+      "Raionul Cahul"
+     ]
+    },
+    {
+     "id": "MD-OC",
+     "name": "Ocniţa",
+     "also": [
+      "Ocnița",
+      "Raionul Ocnita"
+     ]
+    },
+    {
+     "id": "MD-DO",
+     "name": "Donduseni",
+     "also": [
+      "Dondușeni",
+      "Raionul Donduseni"
+     ]
+    },
+    {
+     "id": "MD-SO",
+     "name": "Soroca",
+     "also": [
+      "Raionul Soroca"
+     ]
+    },
+    {
+     "id": "MD-CAM",
+     "name": "Camenca",
+     "also": []
+    },
+    {
+     "id": "MDA-16",
+     "name": "Rezina",
+     "also": []
+    },
+    {
+     "id": "MD-SN",
+     "name": "Stîngă Nistrului",
+     "also": [
+      "Dubăsari",
+      "Transnistria"
+     ]
+    },
+    {
+     "id": "MD-GRI",
+     "name": "Grigoriopol",
+     "also": []
+    },
+    {
+     "id": "MD-BD",
+     "name": "Bender",
+     "also": [
+      "Municipiul Bender"
+     ]
+    },
+    {
+     "id": "MD-SV",
+     "name": "Ștefan Vodă",
+     "also": [
+      "Raionul Stefan Voda"
+     ]
+    },
+    {
+     "id": "MD-CS",
+     "name": "Causeni",
+     "also": [
+      "Căușeni",
+      "Raionul Causeni"
+     ]
+    },
+    {
+     "id": "MD-CM",
+     "name": "Cimişlia",
+     "also": [
+      "Cimișlia",
+      "Raionul Cimislia"
+     ]
+    },
+    {
+     "id": "MD-BS",
+     "name": "Basarabeasca",
+     "also": [
+      "Raionul Basarabeasca"
+     ]
+    },
+    {
+     "id": "MD-TA",
+     "name": "Taraclia",
+     "also": [
+      "Raionul Taraclia"
+     ]
+    },
+    {
+     "id": "MD-GA",
+     "name": "Comrat",
+     "also": [
+      "Găgăuzia",
+      "UTAG",
+      "Unitate Teritoriala Autonoma Gagauzia",
+      "Unitate Teritorială Autonoma Găgăuzia"
+     ]
+    },
+    {
+     "id": "MD-CR",
+     "name": "Criuleni",
+     "also": [
+      "Raionul Criuleni"
+     ]
+    },
+    {
+     "id": "MD-ST",
+     "name": "Străşeni",
+     "also": [
+      "Raionul Straseni",
+      "Strășeni"
+     ]
+    },
+    {
+     "id": "MD-AN",
+     "name": "Anenii Noi",
+     "also": [
+      "Raionul Anenii Noi"
+     ]
+    },
+    {
+     "id": "MD-OR",
+     "name": "Orhei",
+     "also": [
+      "Raionul Orhei"
+     ]
+    },
+    {
+     "id": "MDA-30",
+     "name": "Transnistria",
+     "also": []
+    },
+    {
+     "id": "MD-CU",
+     "name": "Chişinău",
+     "also": [
+      "Chișinău",
+      "Municipiul Chisinau"
+     ]
+    },
+    {
+     "id": "MD-TE",
+     "name": "Teleneşti",
+     "also": [
+      "Raionul Telenesti",
+      "Telenești"
+     ]
+    },
+    {
+     "id": "MD-SD",
+     "name": "Şoldăneşti",
+     "also": [
+      "Raionul Soldanesti",
+      "Șoldănești"
+     ]
+    },
+    {
+     "id": "MD-FL",
+     "name": "Floreşti",
+     "also": [
+      "Florești",
+      "Raionul Floresti"
+     ]
+    },
+    {
+     "id": "MD-IA",
+     "name": "Ialoveni",
+     "also": [
+      "Raionul Ialoveni"
+     ]
+    },
+    {
+     "id": "MD-CL",
+     "name": "Călărași",
+     "also": [
+      "Raionul Calarasi"
+     ]
+    },
+    {
+     "id": "MD-DR",
+     "name": "Drochia",
+     "also": [
+      "Raionul Drochia"
+     ]
+    },
+    {
+     "id": "MD-SI",
+     "name": "Sîngerei",
+     "also": [
+      "Raionul Singerei"
+     ]
+    },
+    {
+     "id": "MD-BA",
+     "name": "Bălţi",
+     "also": [
+      "Bălți",
+      "Municipiul Balti"
+     ]
+    }
+   ],
+   "lead": "2024 EU"
+  },
+  {
+   "iso3": "ITA",
+   "country": "Italy",
+   "regions": [
+    {
+     "id": "ITA-1",
+     "name": "Valle d'Aosta",
+     "also": [
+      "Aosta",
+      "Aosta Valley",
+      "Aoste",
+      "Provincia di Aosta",
+      "Val d'Aoste",
+      "Vallée d'Aoste"
+     ]
+    },
+    {
+     "id": "ITA-2",
+     "name": "Piemonte",
+     "also": [
+      "Alessandria",
+      "Asti",
+      "Biella",
+      "Cuneo",
+      "Novara",
+      "Piedmont"
+     ]
+    },
+    {
+     "id": "ITA-3",
+     "name": "Lombardia",
+     "also": [
+      "Bergamo",
+      "Brescia",
+      "Como",
+      "Cremona",
+      "Lecco",
+      "Lodi"
+     ]
+    },
+    {
+     "id": "ITA-4",
+     "name": "Trentino-Alto Adige",
+     "also": [
+      "Bolzano",
+      "Bozen",
+      "Provincia di Bolzano",
+      "Provincia di Trento",
+      "Trentino",
+      "Trentino - Alto Adige"
+     ]
+    },
+    {
+     "id": "ITA-5",
+     "name": "Liguria",
+     "also": [
+      "Genova",
+      "Imperia",
+      "La Spezia",
+      "Lacio",
+      "Latium",
+      "Provincia di Genova"
+     ]
+    },
+    {
+     "id": "ITA-6",
+     "name": "Emilia-Romagna",
+     "also": [
+      "Bologna",
+      "Emilia",
+      "Emilia Romagna",
+      "Emilia-Romaña",
+      "Ferrara",
+      "Forlì-Cesena"
+     ]
+    },
+    {
+     "id": "ITA-7",
+     "name": "Marche",
+     "also": [
+      "Ancona",
+      "Ascoli Piceno",
+      "Fermo",
+      "Macerata",
+      "Marca",
+      "Marches"
+     ]
+    },
+    {
+     "id": "ITA-8",
+     "name": "Veneto",
+     "also": [
+      "Belluno",
+      "Padova",
+      "Padua",
+      "Provincia di Belluno",
+      "Provincia di Padova",
+      "Provincia di Rovigo"
+     ]
+    },
+    {
+     "id": "ITA-9",
+     "name": "Friuli-Venezia Giulia",
+     "also": [
+      "Friuli Venezia Giulia",
+      "Friuli-Venecia Julia",
+      "Gorizia",
+      "Pordenone",
+      "Provincia di Gorizia",
+      "Provincia di Pordenone"
+     ]
+    },
+    {
+     "id": "ITA-10",
+     "name": "Abruzzo",
+     "also": [
+      "Abruzos",
+      "Abruzzen",
+      "Abruzzes",
+      "Abruzzi",
+      "Chieti",
+      "L'Aquila"
+     ]
+    },
+    {
+     "id": "ITA-11",
+     "name": "Molise",
+     "also": [
+      "Campobasso",
+      "Isernia",
+      "Molisa",
+      "Provincia di Campobasso",
+      "Provincia di Isernia"
+     ]
+    },
+    {
+     "id": "ITA-12",
+     "name": "Apulia",
+     "also": [
+      "Apulien",
+      "Bari",
+      "Barletta-Andria Trani",
+      "Barletta-Andria-Trani",
+      "Brindisi",
+      "Foggia"
+     ]
+    },
+    {
+     "id": "ITA-13",
+     "name": "Basilicata",
+     "also": [
+      "Basilicate",
+      "Lucania",
+      "Matera",
+      "Potenza",
+      "Provincia di Matera",
+      "Provincia di Potenza"
+     ]
+    },
+    {
+     "id": "ITA-14",
+     "name": "Calabria",
+     "also": [
+      "Calabre",
+      "Calabrie",
+      "Catanzaro",
+      "Cosenza",
+      "Crotene",
+      "Crotone"
+     ]
+    },
+    {
+     "id": "ITA-15",
+     "name": "Campania",
+     "also": [
+      "Avellino",
+      "Benevento",
+      "Campanha",
+      "Campanie",
+      "Caserta",
+      "Kampanien"
+     ]
+    },
+    {
+     "id": "ITA-16",
+     "name": "Lazio",
+     "also": [
+      "Frosinone",
+      "Lacio",
+      "Latina",
+      "Latium",
+      "Provincia di Frosinone",
+      "Provincia di Latina"
+     ]
+    },
+    {
+     "id": "ITA-17",
+     "name": "Toscana",
+     "also": [
+      "Arezzo",
+      "Firenze",
+      "Florence",
+      "Grosseto",
+      "Livorno",
+      "Lucca"
+     ]
+    },
+    {
+     "id": "ITA-18",
+     "name": "Sicily",
+     "also": [
+      "Agrigento",
+      "Caltanissetta",
+      "Catania",
+      "Enna",
+      "Messina",
+      "Palermo"
+     ]
+    },
+    {
+     "id": "ITA-19",
+     "name": "Sardegna",
+     "also": [
+      "Cagliari",
+      "Carbonia-Iglesias",
+      "Cerdeña",
+      "Medio Campidano",
+      "Nuoro",
+      "Ogliastra"
+     ]
+    },
+    {
+     "id": "ITA-20",
+     "name": "Umbria",
+     "also": [
+      "Ombrie",
+      "Perugia",
+      "Provincia di Perugia",
+      "Provincia di Terni",
+      "Terni",
+      "Umbrien"
+     ]
+    }
+   ],
+   "lead": "2026 constitutional"
+  },
+  {
+   "iso3": "BMU",
+   "country": "Bermuda",
+   "regions": [
+    {
+     "id": "BM-HAM",
+     "name": "Hamilton",
+     "also": [
+      "Hamilton Parish"
+     ]
+    },
+    {
+     "id": "BM-SMI",
+     "name": "Smith's",
+     "also": [
+      "Smith's Parish"
+     ]
+    },
+    {
+     "id": "BM-DEV",
+     "name": "Devonshire",
+     "also": [
+      "Devonshire Parish"
+     ]
+    },
+    {
+     "id": "BM-PEM",
+     "name": "Pembroke",
+     "also": [
+      "Pembroke Parish"
+     ]
+    },
+    {
+     "id": "BM-HA",
+     "name": "City of Hamilton",
+     "also": [
+      "Hamilton"
+     ]
+    },
+    {
+     "id": "BM-PAG",
+     "name": "Paget",
+     "also": [
+      "Paget Parish"
+     ]
+    },
+    {
+     "id": "BM-WAR",
+     "name": "Warwick",
+     "also": [
+      "Warwick Parish"
+     ]
+    },
+    {
+     "id": "BM-SOU",
+     "name": "Southampton",
+     "also": [
+      "Southampton Parish"
+     ]
+    },
+    {
+     "id": "BM-SAN",
+     "name": "Sandys",
+     "also": [
+      "Sandys Parish"
+     ]
+    },
+    {
+     "id": "BM-SGE",
+     "name": "Saint George's",
+     "also": [
+      "Saint George",
+      "Saint George's Parish"
+     ]
+    },
+    {
+     "id": "BM-SG",
+     "name": "City of Saint George",
+     "also": [
+      "Saint George",
+      "St. George"
+     ]
+    }
+   ],
+   "lead": "2016 same-sex union"
+  },
+  {
+   "iso3": "BLZ",
+   "country": "Belize",
+   "regions": [
+    {
+     "id": "BZ-CY",
+     "name": "Cayo",
+     "also": [
+      "Cayo District"
+     ]
+    },
+    {
+     "id": "BZ-OW",
+     "name": "Orange Walk",
+     "also": [
+      "Orange Walk District"
+     ]
+    },
+    {
+     "id": "BZ-CZL",
+     "name": "Corozal",
+     "also": [
+      "Corozal District"
+     ]
+    },
+    {
+     "id": "BZ-TOL",
+     "name": "Toledo",
+     "also": [
+      "Toledo District"
+     ]
+    },
+    {
+     "id": "BZ-SC",
+     "name": "Stann Creek",
+     "also": [
+      "Stann Creek District"
+     ]
+    },
+    {
+     "id": "BZ-BZ",
+     "name": "Belize",
+     "also": [
+      "Belize District"
+     ]
+    }
+   ],
+   "lead": "2019 territorial dispute"
+  }
+ ]
+}

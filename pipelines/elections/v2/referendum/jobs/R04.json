@@ -1,0 +1,854 @@
+{
+ "job": "R04",
+ "countries": [
+  {
+   "iso3": "DZA",
+   "country": "Algeria",
+   "regions": [
+    {
+     "id": "DZ-01",
+     "name": "Adrar",
+     "also": [
+      "Duperré",
+      "ولاية أدرا"
+     ]
+    },
+    {
+     "id": "DZ-11",
+     "name": "Tamanghasset",
+     "also": [
+      "Fort Laperrine",
+      "Tamanrasset",
+      "Tamenghasset",
+      "Tamenghest",
+      "Wilaya de Tamanghasset",
+      "ولاية تمنراست"
+     ]
+    },
+    {
+     "id": "DZ-37",
+     "name": "Tindouf",
+     "also": [
+      "Tiaret",
+      "Wilaya de Tindouf",
+      "ولاية تندوف"
+     ]
+    },
+    {
+     "id": "DZ-08",
+     "name": "Béchar",
+     "also": [
+      "Bechar",
+      "Colomb-Béchar",
+      "Wilaya de Bechar",
+      "ولاية بشار"
+     ]
+    },
+    {
+     "id": "DZ-36",
+     "name": "El Tarf",
+     "also": [
+      "El Taref",
+      "Et Tarf",
+      "ولاية الطارف"
+     ]
+    },
+    {
+     "id": "DZ-39",
+     "name": "El Oued",
+     "also": []
+    },
+    {
+     "id": "DZ-12",
+     "name": "Tébessa",
+     "also": [
+      "Tbessa",
+      "Wilaya de Tebessa",
+      "ولاية تبسة"
+     ]
+    },
+    {
+     "id": "DZ-41",
+     "name": "Souk Ahras",
+     "also": [
+      "Souk-Ahras",
+      "Souq Ahras",
+      "Wilaya de Souk Ahras",
+      "ولاية سوق أهراس"
+     ]
+    },
+    {
+     "id": "DZ-30",
+     "name": "Ouargla",
+     "also": [
+      "Wargla",
+      "Wilaya de Ouargla",
+      "ورقلة"
+     ]
+    },
+    {
+     "id": "DZ-33",
+     "name": "Illizi",
+     "also": [
+      "Fort Polignac",
+      "Ilizi",
+      "Polignac",
+      "ولاية اليزي"
+     ]
+    },
+    {
+     "id": "DZ-45",
+     "name": "Naâma",
+     "also": [
+      "Naama",
+      "Wilaya de Naama",
+      "ولاية النعامة"
+     ]
+    },
+    {
+     "id": "DZ-13",
+     "name": "Tlemcen",
+     "also": [
+      "Tilimsen",
+      "Tilimsene",
+      "Tlemsane",
+      "Tremecém",
+      "Wilaya de Tlemcen",
+      "تلمسان"
+     ]
+    },
+    {
+     "id": "DZ-23",
+     "name": "Annaba",
+     "also": [
+      "Anaba",
+      "Bona",
+      "Bône",
+      "ولاية عنابة"
+     ]
+    },
+    {
+     "id": "DZ-21",
+     "name": "Skikda",
+     "also": [
+      "Philippeville",
+      "Skidda",
+      "Wilaya de Skikda",
+      "سكيكدة"
+     ]
+    },
+    {
+     "id": "DZ-18",
+     "name": "Jijel",
+     "also": [
+      "Djidjel",
+      "Djidjelli",
+      "Wilaya de Jijel",
+      "ولاية جيجل"
+     ]
+    },
+    {
+     "id": "DZ-06",
+     "name": "Béjaïa",
+     "also": [
+      "Bedjaya",
+      "Bidjaia",
+      "Bougie",
+      "Bugia",
+      "Bujia",
+      "Wilaya de Bejaia"
+     ]
+    },
+    {
+     "id": "DZ-15",
+     "name": "Tizi Ouzou",
+     "also": [
+      "Tizi Wezzu",
+      "Tizi-ouzou",
+      "Wilaya de Tizi Ouzou",
+      "ولاية غليزان"
+     ]
+    },
+    {
+     "id": "DZ-35",
+     "name": "Boumerdès",
+     "also": [
+      "Boumerdas",
+      "Wilaya de Boumerdes",
+      "ولاية بومرداس"
+     ]
+    },
+    {
+     "id": "DZ-16",
+     "name": "Alger",
+     "also": [
+      "Algeri",
+      "Algier",
+      "Algiers",
+      "Argel",
+      "Djezaïr",
+      "Dzayer"
+     ]
+    },
+    {
+     "id": "DZ-42",
+     "name": "Tipaza",
+     "also": [
+      "Tefessedt",
+      "Tibaza",
+      "Tipasa",
+      "Wilaya de Tipaza",
+      "ولاية تيبازة"
+     ]
+    },
+    {
+     "id": "DZ-02",
+     "name": "Chlef",
+     "also": [
+      "Ech Cheliff",
+      "El Asnam",
+      "Orléansville",
+      "Wilaya de Chlef",
+      "ولاية الشلف"
+     ]
+    },
+    {
+     "id": "DZ-27",
+     "name": "Mostaganem",
+     "also": [
+      "Mestghanem",
+      "Mostaghanem",
+      "Wilaya de Mostaganem",
+      "ولاية مستغانم"
+     ]
+    },
+    {
+     "id": "DZ-31",
+     "name": "Oran",
+     "also": [
+      "Orano",
+      "Orán",
+      "Orão",
+      "Ouahran",
+      "Ouahrane",
+      "Wahran"
+     ]
+    },
+    {
+     "id": "DZ-46",
+     "name": "Aïn Témouchent",
+     "also": [
+      "Ain Tamouchent",
+      "Wilaya de Ain Temouchent",
+      "ولاية عين تموشنت"
+     ]
+    },
+    {
+     "id": "DZ-19",
+     "name": "Sétif",
+     "also": [
+      "Stif",
+      "Wilaya de Setif",
+      "ولاية سطيف"
+     ]
+    },
+    {
+     "id": "DZ-34",
+     "name": "Bordj Bou Arréridj",
+     "also": [
+      "Bordi Bou Arreridj",
+      "Borjbouarirej",
+      "Wilaya de Bordj Bou Arreridj",
+      "ولاية برج بوعريريج"
+     ]
+    },
+    {
+     "id": "DZ-10",
+     "name": "Bouira",
+     "also": [
+      "Bouïra",
+      "Wilaya de Bouira",
+      "ولاية البويرة"
+     ]
+    },
+    {
+     "id": "DZ-09",
+     "name": "Blida",
+     "also": [
+      "Al-Boulaida",
+      "El Boulaïda",
+      "Wilaya de Blida",
+      "البليدة"
+     ]
+    },
+    {
+     "id": "DZ-38",
+     "name": "Tissemsilt",
+     "also": [
+      "Vialar",
+      "Wilaya de Tissemsilt",
+      "ولاية تسمسيلت"
+     ]
+    },
+    {
+     "id": "DZ-44",
+     "name": "Aïn Defla",
+     "also": [
+      "Ain Dafla",
+      "Wilaya de Ain Defla",
+      "ولاية عين الدفلى"
+     ]
+    },
+    {
+     "id": "DZ-48",
+     "name": "Relizane",
+     "also": [
+      "Ghelizane",
+      "Ghilizane",
+      "Wilaya de Relizane",
+      "ولاية غليزان"
+     ]
+    },
+    {
+     "id": "DZ-32",
+     "name": "El Bayadh",
+     "also": [
+      "El Bayad",
+      "El Beyyadh",
+      "Géryville",
+      "ولاية البيض"
+     ]
+    },
+    {
+     "id": "DZ-20",
+     "name": "Saïda",
+     "also": [
+      "Wilaya de Saida",
+      "ولاية سعيدة"
+     ]
+    },
+    {
+     "id": "DZ-22",
+     "name": "Sidi Bel Abbès",
+     "also": [
+      "Sidi-Bel-Abbes",
+      "Wilaya de Sidi Bel Abbes",
+      "ولاية سيدي بلعباس"
+     ]
+    },
+    {
+     "id": "DZ-29",
+     "name": "Mascara",
+     "also": [
+      "Mouaskar",
+      "Wilaya de Mascara",
+      "ولاية معسكر"
+     ]
+    },
+    {
+     "id": "DZ-47",
+     "name": "Ghardaïa",
+     "also": [
+      "GhardaSa",
+      "Gharday",
+      "Wilaya de Ghardaia",
+      "ولاية غرداية"
+     ]
+    },
+    {
+     "id": "DZ-03",
+     "name": "Laghouat",
+     "also": [
+      "Wilaya de Laghouat",
+      "ولاية الأغواط"
+     ]
+    },
+    {
+     "id": "DZ-26",
+     "name": "Médéa",
+     "also": [
+      "El Mediyya",
+      "Lemdiyya",
+      "Wilaya de Medea",
+      "ولاية المدية"
+     ]
+    },
+    {
+     "id": "DZ-14",
+     "name": "Tiaret",
+     "also": [
+      "Tendouf",
+      "Tihert",
+      "Wilaya de Tiaret",
+      "ولاية تيارت"
+     ]
+    },
+    {
+     "id": "DZ-28",
+     "name": "M'Sila",
+     "also": [
+      "Msila",
+      "Wilaya de M'Sila",
+      "ولاية المسيلة"
+     ]
+    },
+    {
+     "id": "DZ-05",
+     "name": "Batna",
+     "also": [
+      "Wilaya de Batna",
+      "ولاية باتنة"
+     ]
+    },
+    {
+     "id": "DZ-40",
+     "name": "Khenchela",
+     "also": [
+      "Wilaya de Khenchela",
+      "ولاية خنشلة"
+     ]
+    },
+    {
+     "id": "DZ-24",
+     "name": "Guelma",
+     "also": [
+      "Wilaya de Guelma",
+      "ولاية قالمة"
+     ]
+    },
+    {
+     "id": "DZ-25",
+     "name": "Constantine",
+     "also": [
+      "Constantina",
+      "Costatina",
+      "Qacentina",
+      "Qoussantina",
+      "Wilaya de Constantine",
+      "قسنطينة"
+     ]
+    },
+    {
+     "id": "DZ-43",
+     "name": "Mila",
+     "also": [
+      "Wilaya de Mila",
+      "ولاية ميلة"
+     ]
+    },
+    {
+     "id": "DZ-04",
+     "name": "Oum el Bouaghi",
+     "also": [
+      "Canrobert",
+      "Oum El Bouaghi",
+      "Oum el Bouagui",
+      "ولاية أم البواقي"
+     ]
+    },
+    {
+     "id": "DZ-07",
+     "name": "Biskra",
+     "also": [
+      "Beskra",
+      "Wilaya de Biskra",
+      "ولاية بسكرة"
+     ]
+    },
+    {
+     "id": "DZ-17",
+     "name": "Djelfa",
+     "also": [
+      "El Djelfa",
+      "Wilaya de Djelfa",
+      "ولاية الجلفة"
+     ]
+    }
+   ],
+   "lead": "2020 constitutional"
+  },
+  {
+   "iso3": "MDV",
+   "country": "Maldives",
+   "regions": [
+    {
+     "id": "MV-01",
+     "name": "Addu",
+     "also": [
+      "Addu Atoll",
+      "Addu City",
+      "Seenu",
+      "Seenu Atholhu"
+     ]
+    },
+    {
+     "id": "MV-29",
+     "name": "Gnaviyani",
+     "also": [
+      "Fuvahmulah",
+      "Gnaviyani Atholhu",
+      "Gnaviyani Atoll",
+      "Naviyani"
+     ]
+    },
+    {
+     "id": "MV-28",
+     "name": "Gaafu Dhaalu",
+     "also": [
+      "Gaafu Dhaalu Atholhu",
+      "Gaafu Dhaalu Atoll",
+      "Huvadhu Atholhu Dhekunuburi"
+     ]
+    },
+    {
+     "id": "MV-27",
+     "name": "Gaafu Alifu",
+     "also": [
+      "Gaafu Alif Atoll",
+      "Gaafu Alifu Atholhu",
+      "Huvadhu Atholhu Uthuruburi"
+     ]
+    },
+    {
+     "id": "MV-00",
+     "name": "Alifu Dhaalu",
+     "also": [
+      "Alif Dhaal Atoll",
+      "Ari Atholhu Dhekunuburi"
+     ]
+    },
+    {
+     "id": "MV-26",
+     "name": "Kaafu",
+     "also": [
+      "Kaafu Atoll",
+      "Malé Atholhu"
+     ]
+    },
+    {
+     "id": "MV-02",
+     "name": "Alifu Alifu",
+     "also": [
+      "Alif Alif Atoll",
+      "Alifu Atholhu",
+      "Ari Atholhu Uthuruburi"
+     ]
+    },
+    {
+     "id": "MV-20",
+     "name": "Baa",
+     "also": [
+      "Baa Atholhu",
+      "Baa Atoll",
+      "Maalhosmadulu Dhekunuburi"
+     ]
+    },
+    {
+     "id": "MV-03",
+     "name": "Lhaviyani",
+     "also": [
+      "Faadhippolhu",
+      "Lhaviyani Atholhu",
+      "Lhaviyani Atoll"
+     ]
+    },
+    {
+     "id": "MV-13",
+     "name": "Raa",
+     "also": [
+      "Maalhosmadulu Uthuruburi",
+      "Raa Atholhu",
+      "Raa Atoll"
+     ]
+    },
+    {
+     "id": "MV-24",
+     "name": "Shaviyani",
+     "also": [
+      "Miladhunmadulu Uthuruburi",
+      "Shaviyani Atholhu",
+      "Shaviyani Atoll"
+     ]
+    },
+    {
+     "id": "MV-05",
+     "name": "Laamu",
+     "also": [
+      "Haddhunmathi",
+      "Laamu Atholhu",
+      "Laamu Atoll"
+     ]
+    },
+    {
+     "id": "MV-08",
+     "name": "Thaa",
+     "also": [
+      "Kolhumadulu",
+      "Thaa Atholhu",
+      "Thaa Atoll"
+     ]
+    },
+    {
+     "id": "MV-17",
+     "name": "Dhaalu",
+     "also": [
+      "Dhaalu Atholhu",
+      "Dhaalu Atoll",
+      "Nilandhe Atholhu Dhekunuburi"
+     ]
+    },
+    {
+     "id": "MV-12",
+     "name": "Meemu",
+     "also": [
+      "Meemu Atholhu",
+      "Meemu Atoll",
+      "Mulak Atholhu"
+     ]
+    },
+    {
+     "id": "MV-14",
+     "name": "Faafu",
+     "also": [
+      "Faafu Atholhu",
+      "Faafu Atoll",
+      "Nilandhe Atholhu Uthuruburi"
+     ]
+    },
+    {
+     "id": "MV-04",
+     "name": "Vaavu",
+     "also": [
+      "Felidhu Atholhu",
+      "Vaavu Atholhu",
+      "Vaavu Atoll"
+     ]
+    },
+    {
+     "id": "MDV-18",
+     "name": "Malé",
+     "also": [
+      "Maale",
+      "Male City"
+     ]
+    },
+    {
+     "id": "MV-25",
+     "name": "Noonu",
+     "also": [
+      "Miladhunmadulu Dhekunuburi",
+      "Noonu Atoll"
+     ]
+    },
+    {
+     "id": "MV-23",
+     "name": "Haa Dhaalu",
+     "also": [
+      "Haa Dhaalu Atholhu",
+      "Haa Dhaalu Atoll",
+      "Thiladhunmathi Dhekunuburi"
+     ]
+    },
+    {
+     "id": "MV-07",
+     "name": "Haa Alifu",
+     "also": [
+      "Haa Alif Atoll",
+      "Haa Alifu Atholhu",
+      "Thiladhunmathi Uthuruburi"
+     ]
+    }
+   ],
+   "lead": "2026 constitutional"
+  },
+  {
+   "iso3": "SVN",
+   "country": "Slovenia",
+   "regions": [
+    {
+     "id": "SVN-1",
+     "name": "Obalno-kraška",
+     "also": [
+      "Comune di Pirano",
+      "Piran",
+      "Pirano"
+     ]
+    },
+    {
+     "id": "SVN-2",
+     "name": "Pomurska",
+     "also": [
+      "Moravske Toplice",
+      "Obcina Moravske Toplice"
+     ]
+    },
+    {
+     "id": "SVN-3",
+     "name": "Gorenjska",
+     "also": [
+      "Kranjska Gora",
+      "Obcina Kranjska Gora"
+     ]
+    },
+    {
+     "id": "SVN-4",
+     "name": "Goriška",
+     "also": [
+      "Bovec",
+      "Obcina Bovec"
+     ]
+    },
+    {
+     "id": "SVN-5",
+     "name": "Podravska",
+     "also": [
+      "Obcina Sentilj",
+      "Šentilj"
+     ]
+    },
+    {
+     "id": "SVN-6",
+     "name": "Koroška",
+     "also": [
+      "Obcina Radlje ob Dravi",
+      "Radlje ob Dravi"
+     ]
+    },
+    {
+     "id": "SVN-7",
+     "name": "Savinjska",
+     "also": [
+      "Obcina Solcava",
+      "Solcava",
+      "Solčava"
+     ]
+    },
+    {
+     "id": "SVN-8",
+     "name": "Spodnjeposavska",
+     "also": [
+      "Brežice",
+      "Obcina Brezice"
+     ]
+    },
+    {
+     "id": "SVN-9",
+     "name": "Jugovzhodna Slovenija",
+     "also": [
+      "Obcina Sentjernej",
+      "Šentjernej"
+     ]
+    },
+    {
+     "id": "SVN-10",
+     "name": "Notranjsko-kraška",
+     "also": [
+      "Loška Dolina",
+      "Loška dolina",
+      "Obcina Loska Dolina"
+     ]
+    },
+    {
+     "id": "SVN-11",
+     "name": "Osrednjeslovenska",
+     "also": [
+      "Kamnik",
+      "Obcina Kamnik"
+     ]
+    },
+    {
+     "id": "SVN-12",
+     "name": "Zasavska",
+     "also": [
+      "Obcina Zagorje ob Savi",
+      "Zagorje ob Savi"
+     ]
+    }
+   ],
+   "lead": "October 2026"
+  },
+  {
+   "iso3": "BLR",
+   "country": "Belarus",
+   "regions": [
+    {
+     "id": "BY-HO",
+     "name": "Gomel",
+     "also": [
+      "Gomel'",
+      "Homel'skaja voblasc'",
+      "Homje",
+      "Homyel'skaya Voblasts'",
+      "Гомель"
+     ]
+    },
+    {
+     "id": "BY-BR",
+     "name": "Brest",
+     "also": [
+      "Brestskaya Voblasts'",
+      "Brèsckaja voblasc'",
+      "Brèst",
+      "Брест"
+     ]
+    },
+    {
+     "id": "BY-VI",
+     "name": "Vitebsk",
+     "also": [
+      "Vicebsk",
+      "Vicebskaja voblasc'",
+      "Vitsyebskaya Voblasts'",
+      "Witebsk",
+      "Витебск"
+     ]
+    },
+    {
+     "id": "BY-HR",
+     "name": "Grodno",
+     "also": [
+      "Hrodzenskaja voblasc'",
+      "Hrodzenskaya Voblasts'",
+      "Hrodzyenskaya Voblasts'",
+      "Гродно"
+     ]
+    },
+    {
+     "id": "BY-MA",
+     "name": "Mogilev",
+     "also": [
+      "Mahilioŭ",
+      "Mahiljow",
+      "Mahilyowskaya Voblasts'",
+      "Mahilëuskaja voblasc'",
+      "Могилёв"
+     ]
+    },
+    {
+     "id": "BY-MI",
+     "name": "Minsk",
+     "also": [
+      "Minsk Oblast",
+      "Minskaja voblasc'",
+      "Minskaya Voblasts'",
+      "Минск",
+      "Минская Область"
+     ]
+    },
+    {
+     "id": "BY-HM",
+     "name": "City of Minsk",
+     "also": [
+      "Horad Minsk",
+      "Minsk",
+      "Minsk Oblast",
+      "Minskaya Voblasts'",
+      "Минск",
+      "Минская Область"
+     ]
+    }
+   ],
+   "lead": "2022 constitutional"
+  }
+ ]
+}

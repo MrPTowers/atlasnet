@@ -1,0 +1,428 @@
+{
+ "iso3": "ECU",
+ "country": "Ecuador",
+ "legislative": {
+  "name": "2025 Ecuadorian general election (National Assembly)",
+  "date": "2025-02-09",
+  "body": "National Assembly",
+  "vote": "provincial-list (proportional) vote for the 130 provincial seats; national list (15) and overseas list (6) not used",
+  "certified": "CNE numerical results proclaimed (date 2025-02-24 carried from the earlier file; not re-confirmed from a page read)",
+  "national": [
+   {
+    "party": "Revolución Ciudadana–RETO (alliance)",
+    "short": "RC-RETO",
+    "pct": 38.18,
+    "votes": 3522966,
+    "color": "#F2CC8F",
+    "colorGuess": true
+   },
+   {
+    "party": "National Democratic Action",
+    "short": "ADN",
+    "pct": 37.36,
+    "votes": 3447784,
+    "color": "#67308B"
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 7.87,
+    "votes": 726048,
+    "color": "#5B636B"
+   },
+   {
+    "party": "Pachakutik",
+    "short": "Pachakutik",
+    "pct": 4.31,
+    "votes": 397618,
+    "color": "#FE2EC8"
+   },
+   {
+    "party": "Social Christian Party",
+    "short": "PSC",
+    "pct": 4.09,
+    "votes": 377126,
+    "color": "#FFD700"
+   },
+   {
+    "party": "SUMA Party",
+    "short": "SUMA",
+    "pct": 2.12,
+    "votes": 195789,
+    "color": "#87CEFA"
+   },
+   {
+    "party": "Sociedad Patriótica Party",
+    "short": "PSP",
+    "pct": 1.77,
+    "votes": 163737,
+    "color": "#006400"
+   },
+   {
+    "party": "Popular Unity",
+    "short": "UP",
+    "pct": 1.7,
+    "votes": 156785,
+    "color": "#FF0000"
+   },
+   {
+    "party": "Movimiento Construye",
+    "short": "Construye",
+    "pct": 1.42,
+    "votes": 130804,
+    "color": "#000080"
+   },
+   {
+    "party": "Movimiento CREO",
+    "short": "CREO",
+    "pct": 1.18,
+    "votes": 108741,
+    "color": "#2EC4B6",
+    "colorGuess": true
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://es.wikipedia.org/wiki/Elecciones_legislativas_de_Ecuador_de_2025",
+   "https://es.wikipedia.org/wiki/Anexo:Resultados_de_las_elecciones_legislativas_de_Ecuador_de_2025_por_provincias",
+   "https://en.wikipedia.org/wiki/2025_Ecuadorian_general_election"
+  ],
+  "notes": "Official CNE pages could not be read: www.cne.gob.ec/resultados-elecciones-2025/ returns a captcha page, app01.cne.gob.ec (Incapsula bot wall) returns an empty challenge, resultados2025.cne.gob.ec and the elecciones2025 / 2025-2v hosts did not connect, and elecciones.cne.gob.ec is a JavaScript app that now shows the 2027 sectional elections and the 2025 referendum only. So Spanish Wikipedia is the source (sourceType wikipedia). National: es.wikipedia results table, provincial-list column (130 provincial seats): all figures re-read and unchanged (ADN 3,447,784; RC-RETO 3,522,966; PSC 377,126; ...; provincial list total 11,109,298 less blank 902,530 and null 979,370 = 9,227,398 valid). Percentages recomputed on valid votes; parties under 1% (AMIGO, PSE, ID, CD, PID, Avanza, Democracia Si, provincial movements, ...) are in Others. Regions: es.wikipedia's by-province annex (CNE data) gives party percentages only (no votes, no province totals). Guayas, Pichincha and Manabi are split into 4, 4 and 2 districts in the annex with no district votes, so a province figure cannot be built; the 6 provinces in the earlier file included Guayas and Pichincha, whose values were the first district only (C1), so they were wrong. Provinces with a coalition list joining two or more parties that have their own entry in the national table cannot be assigned to one party: Galapagos, Zamora Chinchipe, Napo, Orellana, Sucumbios and Morona Santiago. Pastaza and Santo Domingo de los Tsachilas rows add up to 99.3 and 98.97 percent, so they were not trusted. The 13 provinces that parse cleanly (Azuay, Bolivar, Canar, Carchi, Chimborazo, Cotopaxi, El Oro, Esmeraldas, Imbabura, Loja, Los Rios, Santa Elena, Tungurahua) hold only 56 of the 130 provincial seats (seat share used as a proxy, because province vote totals are not in the sources read); with the three split provinces missing they cannot reach half of the national valid votes. Owner's rule: regions {} (national only). The overseas list (6 seats) is not in the map regions.",
+  "sourceType": "wikipedia"
+ },
+ "presidential": {
+  "name": "2025 Ecuadorian presidential election",
+  "date": "2025-04-13",
+  "round": "second round",
+  "certified": "CNE provincial scrutiny finished 18 April 2025 (El Universo); final numerical results proclaimed by the CNE afterwards (proclamation date not found in pages read)",
+  "national": [
+   {
+    "party": "National Democratic Action",
+    "short": "ADN",
+    "candidate": "Daniel Noboa",
+    "pct": 55.63,
+    "votes": 5870618,
+    "color": "#67308B"
+   },
+   {
+    "party": "Citizen Revolution Movement–RETO",
+    "short": "RC-RETO",
+    "candidate": "Luisa González",
+    "pct": 44.37,
+    "votes": 4683260,
+    "color": "#FF9F1C",
+    "colorGuess": true
+   }
+  ],
+  "regions": {
+   "EC-A": {
+    "results": [
+     {
+      "short": "ADN",
+      "pct": 62.71
+     },
+     {
+      "short": "RC-RETO",
+      "pct": 37.29
+     }
+    ]
+   },
+   "EC-B": {
+    "results": [
+     {
+      "short": "ADN",
+      "pct": 67.71
+     },
+     {
+      "short": "RC-RETO",
+      "pct": 32.29
+     }
+    ]
+   },
+   "EC-F": {
+    "results": [
+     {
+      "short": "ADN",
+      "pct": 63.58
+     },
+     {
+      "short": "RC-RETO",
+      "pct": 36.42
+     }
+    ]
+   },
+   "EC-C": {
+    "results": [
+     {
+      "short": "ADN",
+      "pct": 61.07
+     },
+     {
+      "short": "RC-RETO",
+      "pct": 38.93
+     }
+    ]
+   },
+   "EC-H": {
+    "results": [
+     {
+      "short": "ADN",
+      "pct": 70.43
+     },
+     {
+      "short": "RC-RETO",
+      "pct": 29.57
+     }
+    ]
+   },
+   "EC-X": {
+    "results": [
+     {
+      "short": "ADN",
+      "pct": 62.49
+     },
+     {
+      "short": "RC-RETO",
+      "pct": 37.51
+     }
+    ]
+   },
+   "EC-O": {
+    "results": [
+     {
+      "short": "ADN",
+      "pct": 52.38
+     },
+     {
+      "short": "RC-RETO",
+      "pct": 47.62
+     }
+    ]
+   },
+   "EC-E": {
+    "results": [
+     {
+      "short": "ADN",
+      "pct": 48.34
+     },
+     {
+      "short": "RC-RETO",
+      "pct": 51.66
+     }
+    ]
+   },
+   "EC-W": {
+    "results": [
+     {
+      "short": "ADN",
+      "pct": 65.02
+     },
+     {
+      "short": "RC-RETO",
+      "pct": 34.98
+     }
+    ]
+   },
+   "EC-G": {
+    "results": [
+     {
+      "short": "ADN",
+      "pct": 52.29
+     },
+     {
+      "short": "RC-RETO",
+      "pct": 47.71
+     }
+    ]
+   },
+   "EC-I": {
+    "results": [
+     {
+      "short": "ADN",
+      "pct": 52.81
+     },
+     {
+      "short": "RC-RETO",
+      "pct": 47.19
+     }
+    ]
+   },
+   "EC-L": {
+    "results": [
+     {
+      "short": "ADN",
+      "pct": 67.93
+     },
+     {
+      "short": "RC-RETO",
+      "pct": 32.07
+     }
+    ]
+   },
+   "EC-R": {
+    "results": [
+     {
+      "short": "ADN",
+      "pct": 43.51
+     },
+     {
+      "short": "RC-RETO",
+      "pct": 56.49
+     }
+    ]
+   },
+   "EC-M": {
+    "results": [
+     {
+      "short": "ADN",
+      "pct": 36.55
+     },
+     {
+      "short": "RC-RETO",
+      "pct": 63.45
+     }
+    ]
+   },
+   "EC-S": {
+    "results": [
+     {
+      "short": "ADN",
+      "pct": 71.35
+     },
+     {
+      "short": "RC-RETO",
+      "pct": 28.65
+     }
+    ]
+   },
+   "EC-N": {
+    "results": [
+     {
+      "short": "ADN",
+      "pct": 73.07
+     },
+     {
+      "short": "RC-RETO",
+      "pct": 26.93
+     }
+    ]
+   },
+   "EC-D": {
+    "results": [
+     {
+      "short": "ADN",
+      "pct": 51.75
+     },
+     {
+      "short": "RC-RETO",
+      "pct": 48.25
+     }
+    ]
+   },
+   "EC-Y": {
+    "results": [
+     {
+      "short": "ADN",
+      "pct": 75.4
+     },
+     {
+      "short": "RC-RETO",
+      "pct": 24.6
+     }
+    ]
+   },
+   "EC-P": {
+    "results": [
+     {
+      "short": "ADN",
+      "pct": 62.11
+     },
+     {
+      "short": "RC-RETO",
+      "pct": 37.89
+     }
+    ]
+   },
+   "EC-SE": {
+    "results": [
+     {
+      "short": "ADN",
+      "pct": 46.54
+     },
+     {
+      "short": "RC-RETO",
+      "pct": 53.46
+     }
+    ]
+   },
+   "EC-SD": {
+    "results": [
+     {
+      "short": "ADN",
+      "pct": 55.07
+     },
+     {
+      "short": "RC-RETO",
+      "pct": 44.93
+     }
+    ]
+   },
+   "EC-U": {
+    "results": [
+     {
+      "short": "ADN",
+      "pct": 41.47
+     },
+     {
+      "short": "RC-RETO",
+      "pct": 58.53
+     }
+    ]
+   },
+   "EC-T": {
+    "results": [
+     {
+      "short": "ADN",
+      "pct": 78.55
+     },
+     {
+      "short": "RC-RETO",
+      "pct": 21.45
+     }
+    ]
+   },
+   "EC-Z": {
+    "results": [
+     {
+      "short": "ADN",
+      "pct": 71.22
+     },
+     {
+      "short": "RC-RETO",
+      "pct": 28.78
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://es.wikipedia.org/wiki/Elecciones_presidenciales_de_Ecuador_de_2025",
+   "https://es.wikipedia.org/wiki/Anexo:Resultados_de_las_elecciones_presidenciales_de_Ecuador_de_2025_por_nivel_seccional",
+   "https://en.wikipedia.org/wiki/2025_Ecuadorian_general_election",
+   "https://www.eluniverso.com/noticias/politica/elecciones-en-ecuador-2025-consejo-nacional-electoral-resultados-electorales-daniel-noboa-luisa-gonzalez-segunda-vuelta-nota/"
+  ],
+  "notes": "Official CNE pages could not be read (captcha, Incapsula wall, hosts not connecting; see legislative notes), so Wikipedia is the source. National second round: es.wikipedia and en.wikipedia both give Noboa 5,870,618 and Gonzalez 4,683,260 (10,553,878 valid, 55.63% / 44.37%); unchanged. The El Universo article of 18 April 2025 (read) shows a partial national count of 5,868,916 / 4,682,026 (55.62% / 44.38%) before the overseas board reported, so the final figures are not independently confirmed from an official page. Regions: es.wikipedia second-round by-province table (CNE, provinces with 100% of actas): all 24 provinces re-read, the two-candidate percentages are identical to the earlier file; the sources give percentages only (no votes or totals by province). Overseas vote excluded from regions.",
+  "sourceType": "wikipedia"
+ },
+ "legislative_reason": "",
+ "presidential_reason": "",
+ "changes": [
+  {
+   "election": "legislative",
+   "what": "regions removed: 6 of 24 provinces (Azuay, El Oro, Guayas, Los Rios, Pichincha, Tungurahua) -> regions {}; Guayas and Pichincha values were first-district figures, and filled provinces could not reach half of the votes",
+   "old": "6 regions",
+   "new": "regions {}",
+   "source": "https://es.wikipedia.org/wiki/Anexo:Resultados_de_las_elecciones_legislativas_de_Ecuador_de_2025_por_provincias"
+  }
+ ],
+ "checked": "2026-12-22"
+}

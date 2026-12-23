@@ -1,0 +1,336 @@
+{
+ "job": "U07",
+ "countries": [
+  {
+   "iso3": "CHE",
+   "country": "Switzerland",
+   "regions": [
+    {
+     "id": "CH-VS",
+     "name": "Valais",
+     "also": [
+      "Canton du Valais",
+      "Vallais",
+      "Vallese",
+      "Wallis"
+     ]
+    },
+    {
+     "id": "CH-TI",
+     "name": "Ticino",
+     "also": [
+      "Cantone Ticino",
+      "Tesino",
+      "Tessin"
+     ]
+    },
+    {
+     "id": "CH-GR",
+     "name": "Graubünden",
+     "also": [
+      "Grigioni",
+      "Grischun",
+      "Grisons",
+      "Kanton Graubunden"
+     ]
+    },
+    {
+     "id": "CH-SH",
+     "name": "Schaffhausen",
+     "also": [
+      "Kanton Schaffhausen",
+      "Schaffhouse",
+      "Schaffusa",
+      "Sciaffusa"
+     ]
+    },
+    {
+     "id": "CH-TG",
+     "name": "Thurgau",
+     "also": [
+      "Kanton Thurgau",
+      "Thurgovie",
+      "Turgovia",
+      "Turg¢via"
+     ]
+    },
+    {
+     "id": "CH-ZH",
+     "name": "Zürich",
+     "also": [
+      "Kanton Zurich",
+      "Turitg",
+      "Zurigo",
+      "Zurique",
+      "Zürih"
+     ]
+    },
+    {
+     "id": "CH-AG",
+     "name": "Aargau",
+     "also": [
+      "Argovia",
+      "Argovie",
+      "Arg¢via",
+      "Kanton Aargau"
+     ]
+    },
+    {
+     "id": "CH-BS",
+     "name": "Basel-Stadt",
+     "also": [
+      "Basel-City",
+      "Basel-Town",
+      "Basilea Ciudad",
+      "Basilea città",
+      "Basilea-Citad",
+      "Basiléia cidade"
+     ]
+    },
+    {
+     "id": "CH-BL",
+     "name": "Basel-Landschaft",
+     "also": [
+      "Kanton Basel-Landschaft"
+     ]
+    },
+    {
+     "id": "CH-SG",
+     "name": "Sankt Gallen",
+     "also": [
+      "Kanton St. Gallen",
+      "Saint-Gall",
+      "San Gallo",
+      "Son Gagl",
+      "St. Gallen"
+     ]
+    },
+    {
+     "id": "CH-SO",
+     "name": "Solothurn",
+     "also": [
+      "Kanton Solothurn"
+     ]
+    },
+    {
+     "id": "CH-JU",
+     "name": "Jura",
+     "also": [
+      "Canton du Jura",
+      "Giura"
+     ]
+    },
+    {
+     "id": "CH-GE",
+     "name": "Genève",
+     "also": [
+      "Canton de Geneve",
+      "Cenevre",
+      "Genebra",
+      "Geneva",
+      "Geneve",
+      "Genevra"
+     ]
+    },
+    {
+     "id": "CH-VD",
+     "name": "Vaud",
+     "also": [
+      "Canton de Vaud",
+      "Vad",
+      "Waadt",
+      "Waadtland"
+     ]
+    },
+    {
+     "id": "CH-NE",
+     "name": "Neuchâtel",
+     "also": [
+      "Canton de Neuchatel",
+      "Neuenburg"
+     ]
+    },
+    {
+     "id": "CH-BE",
+     "name": "Bern",
+     "also": [
+      "Berna",
+      "Berne",
+      "Kanton Bern"
+     ]
+    },
+    {
+     "id": "CH-LU",
+     "name": "Lucerne",
+     "also": [
+      "Kanton Luzern",
+      "Lucerna",
+      "Luzern"
+     ]
+    },
+    {
+     "id": "CH-ZG",
+     "name": "Zug",
+     "also": [
+      "Kanton Zug",
+      "Zoug",
+      "Zugo"
+     ]
+    },
+    {
+     "id": "CH-UR",
+     "name": "Uri",
+     "also": [
+      "Kanton Uri"
+     ]
+    },
+    {
+     "id": "CH-SZ",
+     "name": "Schwyz",
+     "also": [
+      "Kanton Schwyz"
+     ]
+    },
+    {
+     "id": "CH-GL",
+     "name": "Glarus",
+     "also": [
+      "Glaris",
+      "Glarona",
+      "Glaruna",
+      "Kanton Glarus"
+     ]
+    },
+    {
+     "id": "CH-NW",
+     "name": "Nidwalden",
+     "also": [
+      "Kanton Nidwalden",
+      "Nidvaldo",
+      "Nidwald",
+      "Nidwaldo",
+      "Unterwalden-le-Bas"
+     ]
+    },
+    {
+     "id": "CH-FR",
+     "name": "Fribourg",
+     "also": [
+      "Canton de Fribourg",
+      "Freiburg",
+      "Friburg",
+      "Friburgo"
+     ]
+    },
+    {
+     "id": "CH-OW",
+     "name": "Obwalden",
+     "also": [
+      "Kanton Obwalden",
+      "Obvaldo",
+      "Obwald",
+      "Obwaldo",
+      "Sursilvania",
+      "Unterwalden-le-Haut"
+     ]
+    },
+    {
+     "id": "CH-AR",
+     "name": "Appenzell Ausserrhoden",
+     "also": [
+      "Appenzell Ausser-Rhoden",
+      "Appenzell Outer Rhodes",
+      "Appenzell Rhodes Extérieures",
+      "Appenzell dadens",
+      "Appenzello Esterno",
+      "Kanton Appenzell Ausserrhoden"
+     ]
+    },
+    {
+     "id": "CH-AI",
+     "name": "Appenzell Innerrhoden",
+     "also": [
+      "Appenzell Inner Rhodes",
+      "Appenzell Inner-Rhoden",
+      "Appenzell Rhodes Intérieures",
+      "Appenzell dador",
+      "Appenzello Interno",
+      "Kanton Appenzell Innerrhoden"
+     ]
+    }
+   ],
+   "calendar": [
+    {
+     "type": "upper house",
+     "body": "Council of States",
+     "direct": true,
+     "term_years": 4,
+     "fixed_term": true,
+     "system_note": "Cantonal elections (two seats per canton, most cantons by majority vote; timing varies by canton).",
+     "last": {
+      "date": "2023-10-22",
+      "name": "2023 Swiss federal election (Council of States)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": "2027-10-24",
+      "earliest": null,
+      "latest": null,
+      "status": "scheduled",
+      "name": "2027 Swiss federal election (Council of States)"
+     },
+     "cert_lag_days": 14,
+     "results_url": "https://www.bk.admin.ch"
+    }
+   ],
+   "lowerHouseParties": [
+    {
+     "party": "Swiss People's Party",
+     "short": "SVP",
+     "color": "#009F4F"
+    },
+    {
+     "party": "Social Democratic Party of Switzerland",
+     "short": "SP",
+     "color": "#FF3300"
+    },
+    {
+     "party": "The Liberals (FDP)",
+     "short": "FDP",
+     "color": "#0E52A0"
+    },
+    {
+     "party": "The Centre (Die Mitte)",
+     "short": "Centre",
+     "color": "#e6d27c"
+    },
+    {
+     "party": "Green Party of Switzerland",
+     "short": "Greens",
+     "color": "#d7263d"
+    },
+    {
+     "party": "Green Liberal Party",
+     "short": "GLP",
+     "color": "#e6d27c"
+    },
+    {
+     "party": "Others",
+     "short": "Others",
+     "color": "#5B636B"
+    },
+    {
+     "party": "Evangelical People's Party",
+     "short": "EVP",
+     "color": "#e6d27c"
+    },
+    {
+     "party": "Federal Democratic Union",
+     "short": "EDU",
+     "color": "#C71585"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "id": "balochistan-insurgency-bras",
+ "aliases": [],
+ "ucdp": [
+  325
+ ],
+ "name": "Pakistan: Balochistan insurgency",
+ "type": "intrastate",
+ "countries": [
+  "Pakistan"
+ ],
+ "centre": [
+  66.9,
+  28.5
+ ],
+ "start": {
+  "date": "2004",
+  "label": "The fifth and ongoing Baloch uprising starts under General Musharraf's rule",
+  "src": "https://www.afghanistan-analysts.org/en/reports/regional-relations/the-crowded-out-conflict-pakistans-balochistan-in-its-fifth-round-of-insurgency/"
+ },
+ "roots": {
+  "date": "1948-03",
+  "label": "First armed revolt after Kalat's accession to Pakistan",
+  "src": "https://www.afghanistan-analysts.org/en/reports/regional-relations/the-crowded-out-conflict-pakistans-balochistan-in-its-fifth-round-of-insurgency/"
+ },
+ "phase": {
+  "date": "2026-01-31",
+  "label": "BLA coordinated attacks across Balochistan",
+  "src": "https://www.aljazeera.com/news/2026/1/31/suspected-separatists-kill-8-pakistani-policemen-in-coordinated-attacks"
+ },
+ "summary": "Baloch separatist groups, mainly the Balochistan Liberation Army, are fighting Pakistan's security forces in Balochistan. Violence rose through 2026, and July 2026 was the deadliest month of the year nationally according to PICSS.",
+ "summarySrc": [
+  "https://www.dawn.com/news/2019937",
+  "https://www.aljazeera.com/news/2026/1/31/suspected-separatists-kill-8-pakistani-policemen-in-coordinated-attacks"
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "role": "blue",
+   "basis": "The General Assembly accepted the credentials of Pakistan's government for its 80th session (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "Pakistan Armed Forces",
+     "n": "Pakistan",
+     "kind": "state",
+     "src": "https://www.dawn.com/news/2019937"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "role": "red",
+   "basis": "Armed group fighting the government that holds Pakistan's UN seat (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "Balochistan Liberation Army",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://www.aljazeera.com/news/2026/1/31/suspected-separatists-kill-8-pakistani-policemen-in-coordinated-attacks"
+    }
+   ]
+  }
+ ],
+ "backers": [],
+ "support": [],
+ "casualties": [
+  {
+   "type": "civilians_killed",
+   "value": 54,
+   "low": null,
+   "high": null,
+   "period": "July 2026 (Balochistan)",
+   "asOf": "2026-07-31",
+   "srcName": "PICSS, reported by Dawn",
+   "src": "https://www.dawn.com/news/2019937"
+  },
+  {
+   "type": "killed_total",
+   "value": 372,
+   "low": null,
+   "high": null,
+   "period": "July 2026 (Balochistan; 62 security personnel, 238 militants, 54 civilians, 18 peace committee members)",
+   "asOf": "2026-07-31",
+   "srcName": "PICSS, reported by Dawn",
+   "src": "https://www.dawn.com/news/2019937"
+  }
+ ],
+ "control": {
+  "method": "none",
+  "asOf": "2026-06",
+  "rest": null,
+  "restSrc": null,
+  "srcName": "EUAA Pakistan Country Focus, 4.2.1 Balochistan (June 2026)",
+  "src": "https://www.euaa.europa.eu/pakistan-country-focus/421-balochistan",
+  "licence": null,
+  "areas": []
+ },
+ "sources": [
+  "https://www.dawn.com/news/2019937",
+  "https://www.aljazeera.com/news/2026/1/31/suspected-separatists-kill-8-pakistani-policemen-in-coordinated-attacks",
+  "https://www.aljazeera.com/news/2026/7/8/pakistan-military-says-42-killed-in-fighter-attacks-in-balochistan",
+  "https://www.afghanistan-analysts.org/en/reports/regional-relations/the-crowded-out-conflict-pakistans-balochistan-in-its-fifth-round-of-insurgency/"
+ ],
+ "frozenBasis": null,
+ "checked": "2026-12-05",
+ "notes": null
+}

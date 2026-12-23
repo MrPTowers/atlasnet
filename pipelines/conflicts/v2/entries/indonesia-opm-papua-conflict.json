@@ -1,0 +1,84 @@
+{
+ "id": "indonesia-opm-papua-conflict",
+ "aliases": [],
+ "ucdp": [
+  291
+ ],
+ "name": "Indonesia: West Papua conflict",
+ "type": "intrastate",
+ "countries": [
+  "Indonesia"
+ ],
+ "centre": [
+  137.0,
+  -4.0
+ ],
+ "start": {
+  "date": "1965-07-28",
+  "label": "start recorded by the Uppsala conflict database",
+  "src": "https://ucdp.uu.se/conflict/291"
+ },
+ "roots": null,
+ "phase": null,
+ "summary": "Indonesian security forces are fighting the West Papua National Liberation Army (TPNPB, the armed wing of the OPM) in Papua provinces. Through 2026, reported incidents include killings of gold miners and road workers in the Highlands, an attack on an American pilot, and operations in Yahukimo and Kembru. Casualty figures differ between the military and the TPNPB.",
+ "summarySrc": [
+  "https://www.thejakartapost.com/indonesia/2026/05/21/rebels-in-papua-region-kill-8-military-says",
+  "https://nit.com.au/09-09-2026/26368/west-papua-national-liberation-army-soldiers-killed-in-gunfire-with-indonesian-forces",
+  "https://www.thejakartapost.com/indonesia/2026/07/03/tni-recovers-body-of-american-pilot-killed-by-rebels-in-papua"
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "role": "blue",
+   "basis": "The General Assembly accepted the credentials of Indonesia's government for its 80th session (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "Government of Indonesia (TNI and police)",
+     "n": "Indonesia",
+     "kind": "state",
+     "src": "https://ucdp.uu.se/conflict/291"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "role": "red",
+   "basis": "Armed group fighting the government that holds Indonesia's UN seat (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "West Papua National Liberation Army (TPNPB, OPM)",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://nit.com.au/09-09-2026/26368/west-papua-national-liberation-army-soldiers-killed-in-gunfire-with-indonesian-forces"
+    }
+   ]
+  }
+ ],
+ "backers": [],
+ "support": [],
+ "casualties": [],
+ "control": {
+  "method": "none",
+  "asOf": null,
+  "rest": null,
+  "restSrc": null,
+  "srcName": null,
+  "src": null,
+  "licence": null,
+  "areas": []
+ },
+ "sources": [
+  "https://ucdp.uu.se/conflict/291",
+  "https://www.thejakartapost.com/indonesia/2026/05/21/rebels-in-papua-region-kill-8-military-says",
+  "https://nit.com.au/09-09-2026/26368/west-papua-national-liberation-army-soldiers-killed-in-gunfire-with-indonesian-forces",
+  "https://www.thejakartapost.com/indonesia/2026/07/03/tni-recovers-body-of-american-pilot-killed-by-rebels-in-papua",
+  "https://www.thejakartapost.com/indonesia/2026/07/24/opm-rebels-kill-three-indigenous-papuans",
+  "https://nit.com.au/22-04-2026/23841/more-deaths-following-latest-military-action-in-west-papua",
+  "https://www.thejakartapost.com/indonesia/2026/04/21/rights-body-suspects-soldiers-behind-killing-of-civilians-in-papua"
+ ],
+ "frozenBasis": null,
+ "checked": "2026-12-05",
+ "notes": null
+}

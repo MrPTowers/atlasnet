@@ -1,0 +1,31 @@
+{
+ "job": "L02",
+ "election": "legislative",
+ "countries": [
+  {
+   "iso3": "IND",
+   "file": "pipelines/elections/v2/out/IND.json",
+   "regions": {
+    "IN-BR": 28.75,
+    "IN-MH": 27.23,
+    "IN-ML": 65.95,
+    "IN-MZ": 72.15,
+    "IN-SK": 86.38,
+    "IN-JK": 56.26
+   }
+  },
+  {
+   "iso3": "IRQ",
+   "file": "pipelines/elections/v2/out/IRQ.json",
+   "regions": {
+    "IQ-BB": 17.0,
+    "IQ-DQ": 20.62,
+    "IQ-DI": 19.29,
+    "IQ-TS": 31.75,
+    "IQ-NI": 36.61,
+    "IQ-SD": 44.48,
+    "IQ-WA": 39.96
+   }
+  }
+ ]
+}

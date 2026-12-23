@@ -1,0 +1,568 @@
+{
+ "iso3": "MDA",
+ "country": "Moldova",
+ "referendum": {
+  "name": "2024 European Union membership constitutional referendum",
+  "date": "2024-10-20",
+  "question": "Do you support amending the Constitution so that Moldova can join the European Union?",
+  "turnout": 50.72,
+  "rule": "Turnout of at least one third of registered voters needed",
+  "outcome": "approved",
+  "others": [],
+  "context": "The largest opposition party, the Socialists (PSRM), boycotted the vote",
+  "contextSource": "https://moldova.europalibera.org/a/ce-partide-vor-face-agitatie-in-campania-pentru-referendumul-despre-aderarea-r-moldova-la-ue/33132065.html",
+  "certified": "2024-10-31, Constitutional Court of Moldova",
+  "sourceType": "official",
+  "national": [
+   {
+    "party": "Yes",
+    "short": "Yes",
+    "pct": 50.35,
+    "votes": 749719
+   },
+   {
+    "party": "No",
+    "short": "No",
+    "pct": 49.65,
+    "votes": 739155
+   }
+  ],
+  "regions": {
+   "MD-CU": {
+    "total": 348707,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 56.0,
+      "votes": 195277
+     },
+     {
+      "short": "No",
+      "pct": 44.0,
+      "votes": 153430
+     }
+    ]
+   },
+   "MD-BA": {
+    "total": 49046,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 29.42,
+      "votes": 14430
+     },
+     {
+      "short": "No",
+      "pct": 70.58,
+      "votes": 34616
+     }
+    ]
+   },
+   "MD-AN": {
+    "total": 29347,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 48.85,
+      "votes": 14336
+     },
+     {
+      "short": "No",
+      "pct": 51.15,
+      "votes": 15011
+     }
+    ]
+   },
+   "MD-BS": {
+    "total": 8386,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 36.67,
+      "votes": 3075
+     },
+     {
+      "short": "No",
+      "pct": 63.33,
+      "votes": 5311
+     }
+    ]
+   },
+   "MD-BR": {
+    "total": 22768,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 28.63,
+      "votes": 6518
+     },
+     {
+      "short": "No",
+      "pct": 71.37,
+      "votes": 16250
+     }
+    ]
+   },
+   "MD-CA": {
+    "total": 38419,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 43.81,
+      "votes": 16830
+     },
+     {
+      "short": "No",
+      "pct": 56.19,
+      "votes": 21589
+     }
+    ]
+   },
+   "MD-CT": {
+    "total": 17101,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 53.38,
+      "votes": 9129
+     },
+     {
+      "short": "No",
+      "pct": 46.62,
+      "votes": 7972
+     }
+    ]
+   },
+   "MD-CL": {
+    "total": 22925,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 60.46,
+      "votes": 13860
+     },
+     {
+      "short": "No",
+      "pct": 39.54,
+      "votes": 9065
+     }
+    ]
+   },
+   "MD-CS": {
+    "total": 27868,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 49.98,
+      "votes": 13928
+     },
+     {
+      "short": "No",
+      "pct": 50.02,
+      "votes": 13940
+     }
+    ]
+   },
+   "MD-CM": {
+    "total": 18100,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 49.91,
+      "votes": 9033
+     },
+     {
+      "short": "No",
+      "pct": 50.09,
+      "votes": 9067
+     }
+    ]
+   },
+   "MD-CR": {
+    "total": 27332,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 60.2,
+      "votes": 16453
+     },
+     {
+      "short": "No",
+      "pct": 39.8,
+      "votes": 10879
+     }
+    ]
+   },
+   "MD-DO": {
+    "total": 13852,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 27.16,
+      "votes": 3762
+     },
+     {
+      "short": "No",
+      "pct": 72.84,
+      "votes": 10090
+     }
+    ]
+   },
+   "MD-DR": {
+    "total": 28348,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 32.72,
+      "votes": 9275
+     },
+     {
+      "short": "No",
+      "pct": 67.28,
+      "votes": 19073
+     }
+    ]
+   },
+   "MD-ED": {
+    "total": 26083,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 29.74,
+      "votes": 7758
+     },
+     {
+      "short": "No",
+      "pct": 70.26,
+      "votes": 18325
+     }
+    ]
+   },
+   "MD-FA": {
+    "total": 30570,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 33.49,
+      "votes": 10239
+     },
+     {
+      "short": "No",
+      "pct": 66.51,
+      "votes": 20331
+     }
+    ]
+   },
+   "MD-FL": {
+    "total": 29035,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 37.6,
+      "votes": 10917
+     },
+     {
+      "short": "No",
+      "pct": 62.4,
+      "votes": 18118
+     }
+    ]
+   },
+   "MD-GL": {
+    "total": 18659,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 33.73,
+      "votes": 6293
+     },
+     {
+      "short": "No",
+      "pct": 66.27,
+      "votes": 12366
+     }
+    ]
+   },
+   "MD-HI": {
+    "total": 35665,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 58.86,
+      "votes": 20992
+     },
+     {
+      "short": "No",
+      "pct": 41.14,
+      "votes": 14673
+     }
+    ]
+   },
+   "MD-IA": {
+    "total": 38480,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 67.7,
+      "votes": 26050
+     },
+     {
+      "short": "No",
+      "pct": 32.3,
+      "votes": 12430
+     }
+    ]
+   },
+   "MD-LE": {
+    "total": 15782,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 49.23,
+      "votes": 7769
+     },
+     {
+      "short": "No",
+      "pct": 50.77,
+      "votes": 8013
+     }
+    ]
+   },
+   "MD-NI": {
+    "total": 19787,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 60.08,
+      "votes": 11889
+     },
+     {
+      "short": "No",
+      "pct": 39.92,
+      "votes": 7898
+     }
+    ]
+   },
+   "MD-OC": {
+    "total": 17224,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 21.06,
+      "votes": 3627
+     },
+     {
+      "short": "No",
+      "pct": 78.94,
+      "votes": 13597
+     }
+    ]
+   },
+   "MD-OR": {
+    "total": 42508,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 46.49,
+      "votes": 19760
+     },
+     {
+      "short": "No",
+      "pct": 53.51,
+      "votes": 22748
+     }
+    ]
+   },
+   "MDA-16": {
+    "total": 16151,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 48.84,
+      "votes": 7888
+     },
+     {
+      "short": "No",
+      "pct": 51.16,
+      "votes": 8263
+     }
+    ]
+   },
+   "MD-RI": {
+    "total": 22180,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 31.38,
+      "votes": 6960
+     },
+     {
+      "short": "No",
+      "pct": 68.62,
+      "votes": 15220
+     }
+    ]
+   },
+   "MD-SI": {
+    "total": 28003,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 40.15,
+      "votes": 11244
+     },
+     {
+      "short": "No",
+      "pct": 59.85,
+      "votes": 16759
+     }
+    ]
+   },
+   "MD-SO": {
+    "total": 32621,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 38.06,
+      "votes": 12415
+     },
+     {
+      "short": "No",
+      "pct": 61.94,
+      "votes": 20206
+     }
+    ]
+   },
+   "MD-ST": {
+    "total": 32105,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 62.37,
+      "votes": 20023
+     },
+     {
+      "short": "No",
+      "pct": 37.63,
+      "votes": 12082
+     }
+    ]
+   },
+   "MD-SD": {
+    "total": 13322,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 42.49,
+      "votes": 5661
+     },
+     {
+      "short": "No",
+      "pct": 57.51,
+      "votes": 7661
+     }
+    ]
+   },
+   "MD-SV": {
+    "total": 22104,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 47.81,
+      "votes": 10567
+     },
+     {
+      "short": "No",
+      "pct": 52.19,
+      "votes": 11537
+     }
+    ]
+   },
+   "MD-TA": {
+    "total": 15799,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 7.96,
+      "votes": 1258
+     },
+     {
+      "short": "No",
+      "pct": 92.04,
+      "votes": 14541
+     }
+    ]
+   },
+   "MD-TE": {
+    "total": 22167,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 57.26,
+      "votes": 12693
+     },
+     {
+      "short": "No",
+      "pct": 42.74,
+      "votes": 9474
+     }
+    ]
+   },
+   "MD-UN": {
+    "total": 37819,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 43.25,
+      "votes": 16355
+     },
+     {
+      "short": "No",
+      "pct": 56.75,
+      "votes": 21464
+     }
+    ]
+   },
+   "MD-GA": {
+    "total": 57847,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 5.16,
+      "votes": 2985
+     },
+     {
+      "short": "No",
+      "pct": 94.84,
+      "votes": 54862
+     }
+    ]
+   },
+   "MD-SN": {
+    "total": 15526,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 31.02,
+      "votes": 4816
+     },
+     {
+      "short": "No",
+      "pct": 68.98,
+      "votes": 10710
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://a.cec.md/ro/rezultatele-referendumului-republican-constitutional-17041.html",
+   "https://a.cec.md/ro/upload/67aee6476d633/111800/attached_files",
+   "https://romania.europalibera.org/a/r-moldova-referendumul-validat-aderarea-la-ue-a-devenit-oficial-obiectiv-strategic-/33182248.html",
+   "https://en.wikipedia.org/wiki/2024_Moldovan_European_Union_membership_constitutional_referendum"
+  ],
+  "notes": "Figures from the CEC results spreadsheet (polling-station table with circumscription totals): 749,719 Yes, 739,155 No, 1,488,874 valid, 42,518 invalid (2.8% of 1,531,392 ballots cast, left out). Turnout 50.72 = 1,532,264 voters who received ballots over 3,020,814 registered, the figure the CEC used (ballots cast give 50.69). Threshold taken from the Wikipedia article. Validation date from Radio Europa Libera (31 Oct 2024). Regions are CEC circumscription totals, mapped as in the election files: 35 of 39, 1,241,636 valid votes (83.4% of national). Dubasari District (11,735 valid) has no job region and abroad (235,503) is not a region; MD-SN is the 'left bank of the Dniester' circumscription; Camenca, Grigoriopol, Bender and MDA-30 Transnistria are not reported separately. CEC site lists only local referendums since 2024."
+ },
+ "referendum_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

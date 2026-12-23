@@ -1,0 +1,538 @@
+{
+ "iso3": "AUS",
+ "country": "Australia",
+ "senate": {
+  "name": "2025 Australian half-Senate election",
+  "date": "2025-05-03",
+  "body": "Senate",
+  "vote": "First-preference votes (STV), by state",
+  "scope": "40 of 76 seats: 6 in each state, 2 in each territory",
+  "notUp": [],
+  "flags": [],
+  "newerUncertified": "",
+  "certified": "2025-06-12, return of writs date in the AEC 2025 timetable (return of each Senate writ not separately confirmed)",
+  "sourceType": "official",
+  "national": [
+   {
+    "party": "Australian Labor Party",
+    "short": "ALP",
+    "pct": 35.11,
+    "votes": 5573028,
+    "color": "#E03A40"
+   },
+   {
+    "party": "Coalition",
+    "short": "L/NP",
+    "pct": 29.89,
+    "votes": 4744580,
+    "color": "#1C4F9C"
+   },
+   {
+    "party": "Australian Greens",
+    "short": "GRN",
+    "pct": 11.72,
+    "votes": 1859974,
+    "color": "#10C25B"
+   },
+   {
+    "party": "Pauline Hanson's One Nation",
+    "short": "ON",
+    "pct": 5.67,
+    "votes": 899296,
+    "color": "#FF6900"
+   },
+   {
+    "party": "Legalise Cannabis Australia",
+    "short": "LC",
+    "pct": 3.49,
+    "votes": 553163,
+    "color": "#6FC442"
+   },
+   {
+    "party": "Trumpet of Patriots",
+    "short": "TOP",
+    "pct": 2.6,
+    "votes": 413238,
+    "color": "#F2CC8F"
+   },
+   {
+    "party": "Family First Party (2021)",
+    "short": "FF",
+    "pct": 1.49,
+    "votes": 236728,
+    "color": "#5A58A6"
+   },
+   {
+    "party": "Animal Justice Party",
+    "short": "AJP",
+    "pct": 1.25,
+    "votes": 198611
+   },
+   {
+    "party": "Jacqui Lambie Network",
+    "short": "JLN",
+    "pct": 1.05,
+    "votes": 166085
+   },
+   {
+    "party": "David Pocock",
+    "short": "POCOCK",
+    "pct": 0.72,
+    "votes": 114915
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 7.0,
+    "votes": 1111571,
+    "color": "#5B636B"
+   }
+  ],
+  "regions": {
+   "AU-ACT": {
+    "total": 293474,
+    "results": [
+     {
+      "short": "POCOCK",
+      "pct": 39.16,
+      "votes": 114915
+     },
+     {
+      "short": "ALP",
+      "pct": 31.74,
+      "votes": 93135
+     },
+     {
+      "short": "L/NP",
+      "pct": 17.76,
+      "votes": 52135
+     },
+     {
+      "short": "GRN",
+      "pct": 7.78,
+      "votes": 22838
+     },
+     {
+      "short": "AJP",
+      "pct": 1.15,
+      "votes": 3363
+     },
+     {
+      "short": "Others",
+      "pct": 2.42,
+      "votes": 7088
+     }
+    ]
+   },
+   "AU-NSW": {
+    "total": 4986832,
+    "results": [
+     {
+      "short": "ALP",
+      "pct": 37.63,
+      "votes": 1876713
+     },
+     {
+      "short": "L/NP",
+      "pct": 29.44,
+      "votes": 1467940
+     },
+     {
+      "short": "GRN",
+      "pct": 11.18,
+      "votes": 557610
+     },
+     {
+      "short": "ON",
+      "pct": 6.06,
+      "votes": 302438
+     },
+     {
+      "short": "LC",
+      "pct": 3.49,
+      "votes": 174280
+     },
+     {
+      "short": "TOP",
+      "pct": 2.4,
+      "votes": 119670
+     },
+     {
+      "short": "FF",
+      "pct": 1.62,
+      "votes": 80560
+     },
+     {
+      "short": "AJP",
+      "pct": 1.2,
+      "votes": 60029
+     },
+     {
+      "short": "JLN",
+      "pct": 1.06,
+      "votes": 52897
+     },
+     {
+      "short": "Others",
+      "pct": 5.91,
+      "votes": 294695
+     }
+    ]
+   },
+   "AU-NT": {
+    "total": 106807,
+    "results": [
+     {
+      "short": "ALP",
+      "pct": 34.97,
+      "votes": 37351
+     },
+     {
+      "short": "L/NP",
+      "pct": 32.73,
+      "votes": 34954
+     },
+     {
+      "short": "GRN",
+      "pct": 11.07,
+      "votes": 11820
+     },
+     {
+      "short": "ON",
+      "pct": 7.78,
+      "votes": 8305
+     },
+     {
+      "short": "LC",
+      "pct": 5.34,
+      "votes": 5701
+     },
+     {
+      "short": "Others",
+      "pct": 8.12,
+      "votes": 8676
+     }
+    ]
+   },
+   "AU-QLD": {
+    "total": 3224436,
+    "results": [
+     {
+      "short": "L/NP",
+      "pct": 30.93,
+      "votes": 997404
+     },
+     {
+      "short": "ALP",
+      "pct": 30.48,
+      "votes": 982811
+     },
+     {
+      "short": "GRN",
+      "pct": 10.47,
+      "votes": 337746
+     },
+     {
+      "short": "ON",
+      "pct": 7.13,
+      "votes": 229746
+     },
+     {
+      "short": "TOP",
+      "pct": 3.65,
+      "votes": 117700
+     },
+     {
+      "short": "LC",
+      "pct": 3.51,
+      "votes": 113187
+     },
+     {
+      "short": "FF",
+      "pct": 1.8,
+      "votes": 58005
+     },
+     {
+      "short": "JLN",
+      "pct": 1.69,
+      "votes": 54617
+     },
+     {
+      "short": "AJP",
+      "pct": 0.99,
+      "votes": 31974
+     },
+     {
+      "short": "Others",
+      "pct": 9.34,
+      "votes": 301246
+     }
+    ]
+   },
+   "AU-SA": {
+    "total": 1164072,
+    "results": [
+     {
+      "short": "ALP",
+      "pct": 38.06,
+      "votes": 442995
+     },
+     {
+      "short": "L/NP",
+      "pct": 28.06,
+      "votes": 326627
+     },
+     {
+      "short": "GRN",
+      "pct": 12.9,
+      "votes": 150148
+     },
+     {
+      "short": "ON",
+      "pct": 5.34,
+      "votes": 62131
+     },
+     {
+      "short": "LC",
+      "pct": 2.86,
+      "votes": 33292
+     },
+     {
+      "short": "TOP",
+      "pct": 2.84,
+      "votes": 33094
+     },
+     {
+      "short": "JLN",
+      "pct": 2.71,
+      "votes": 31516
+     },
+     {
+      "short": "FF",
+      "pct": 2.02,
+      "votes": 23554
+     },
+     {
+      "short": "AJP",
+      "pct": 1.36,
+      "votes": 15818
+     },
+     {
+      "short": "Others",
+      "pct": 3.86,
+      "votes": 44897
+     }
+    ]
+   },
+   "AU-TAS": {
+    "total": 371790,
+    "results": [
+     {
+      "short": "ALP",
+      "pct": 35.23,
+      "votes": 130967
+     },
+     {
+      "short": "L/NP",
+      "pct": 23.54,
+      "votes": 87514
+     },
+     {
+      "short": "GRN",
+      "pct": 16.31,
+      "votes": 60650
+     },
+     {
+      "short": "JLN",
+      "pct": 7.28,
+      "votes": 27055
+     },
+     {
+      "short": "ON",
+      "pct": 5.17,
+      "votes": 19218
+     },
+     {
+      "short": "LC",
+      "pct": 3.4,
+      "votes": 12624
+     },
+     {
+      "short": "TOP",
+      "pct": 3.24,
+      "votes": 12039
+     },
+     {
+      "short": "AJP",
+      "pct": 1.31,
+      "votes": 4853
+     },
+     {
+      "short": "Others",
+      "pct": 4.54,
+      "votes": 16870
+     }
+    ]
+   },
+   "AU-VIC": {
+    "total": 4101762,
+    "results": [
+     {
+      "short": "ALP",
+      "pct": 34.68,
+      "votes": 1422364
+     },
+     {
+      "short": "L/NP",
+      "pct": 31.41,
+      "votes": 1288356
+     },
+     {
+      "short": "GRN",
+      "pct": 12.45,
+      "votes": 510835
+     },
+     {
+      "short": "ON",
+      "pct": 4.44,
+      "votes": 182228
+     },
+     {
+      "short": "LC",
+      "pct": 3.63,
+      "votes": 148739
+     },
+     {
+      "short": "TOP",
+      "pct": 2.52,
+      "votes": 103552
+     },
+     {
+      "short": "FF",
+      "pct": 1.82,
+      "votes": 74609
+     },
+     {
+      "short": "AJP",
+      "pct": 1.57,
+      "votes": 64555
+     },
+     {
+      "short": "Others",
+      "pct": 7.47,
+      "votes": 306524
+     }
+    ]
+   },
+   "AU-WA": {
+    "total": 1622016,
+    "results": [
+     {
+      "short": "ALP",
+      "pct": 36.17,
+      "votes": 586692
+     },
+     {
+      "short": "L/NP",
+      "pct": 30.19,
+      "votes": 489650
+     },
+     {
+      "short": "GRN",
+      "pct": 12.84,
+      "votes": 208327
+     },
+     {
+      "short": "ON",
+      "pct": 5.87,
+      "votes": 95230
+     },
+     {
+      "short": "LC",
+      "pct": 4.03,
+      "votes": 65340
+     },
+     {
+      "short": "TOP",
+      "pct": 1.68,
+      "votes": 27183
+     },
+     {
+      "short": "AJP",
+      "pct": 1.11,
+      "votes": 18019
+     },
+     {
+      "short": "Others",
+      "pct": 8.11,
+      "votes": 131575
+     }
+    ]
+   },
+   "AU-NSW-2": {
+    "total": 4986832,
+    "results": [
+     {
+      "short": "ALP",
+      "pct": 37.63,
+      "votes": 1876713
+     },
+     {
+      "short": "L/NP",
+      "pct": 29.44,
+      "votes": 1467940
+     },
+     {
+      "short": "GRN",
+      "pct": 11.18,
+      "votes": 557610
+     },
+     {
+      "short": "ON",
+      "pct": 6.06,
+      "votes": 302438
+     },
+     {
+      "short": "LC",
+      "pct": 3.49,
+      "votes": 174280
+     },
+     {
+      "short": "TOP",
+      "pct": 2.4,
+      "votes": 119670
+     },
+     {
+      "short": "FF",
+      "pct": 1.62,
+      "votes": 80560
+     },
+     {
+      "short": "AJP",
+      "pct": 1.2,
+      "votes": 60029
+     },
+     {
+      "short": "JLN",
+      "pct": 1.06,
+      "votes": 52897
+     },
+     {
+      "short": "Others",
+      "pct": 5.91,
+      "votes": 294695
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://results.aec.gov.au/31496/Website/Downloads/SenateFirstPrefsByStateByVoteTypeDownload-31496.csv",
+   "https://results.aec.gov.au/31496/Website/SenateDownloadsMenu-31496-Csv.htm",
+   "https://www.aec.gov.au/Elections/federal_elections/2025/timetable.htm"
+  ],
+  "notes": "Official AEC Tally Room candidate and ticket first-preference votes (final results file generated 16 June 2025), summed by state; percentages are of formal first preferences (15,871,189 nationally). Coalition (L/NP) is one entry by owner decision: the NSW and Victorian joint tickets (whole group, including below-the-line votes) plus Liberal, LNP (Qld), Nationals and NT CLP elsewhere. ALP includes the NT branch; Greens include The Greens (WA). David Pocock (under 1% nationally) is listed by name because he leads the ACT (owner rule: a regional leader is always named). All other parties under 1% and independents are in Others. Lord Howe Island (AU-NSW-2) is a copy of the NSW figures, as in the lower-house file, so the regions add up to more than the national total; Jervis Bay Territory (AU-X02~) and Macquarie Island (AU-X03~) have no separate figures and are left out."
+ },
+ "senate_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

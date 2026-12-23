@@ -1,0 +1,71 @@
+{
+ "iso3": "TGO",
+ "country": "Togo",
+ "presidential": {
+  "name": "2020 Togolese presidential election",
+  "date": "2020-02-22",
+  "round": "first round (outright win)",
+  "certified": "Constitutional Court results table (rectified), published March 2020 (exact proclamation date not confirmed in sources)",
+  "national": [
+   {
+    "party": "Union for the Republic",
+    "short": "UNIR",
+    "candidate": "Faure Gnassingbé",
+    "pct": 70.78,
+    "votes": 1760309,
+    "color": "#38A8E6"
+   },
+   {
+    "party": "Patriotic Movement for Democracy and Development",
+    "short": "MPDD",
+    "candidate": "Agbéyomé Kodjo",
+    "pct": 19.46,
+    "votes": 483926,
+    "color": "#687BA5"
+   },
+   {
+    "party": "National Alliance for Change",
+    "short": "ANC",
+    "candidate": "Jean-Pierre Fabre",
+    "pct": 4.68,
+    "votes": 116336,
+    "color": "#FF8201"
+   },
+   {
+    "party": "Alliance of Democrats for Integral Development",
+    "short": "ADDI",
+    "candidate": "Aimé Gogué",
+    "pct": 2.4,
+    "votes": 59777,
+    "color": "#11C925"
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 1.48,
+    "votes": 36737,
+    "color": "#5B636B"
+   },
+   {
+    "party": "Socialist Pact for Renewal",
+    "short": "PSR",
+    "candidate": "Wolou Komi",
+    "pct": 1.2,
+    "votes": 29791,
+    "color": "#FF0000"
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2020_Togolese_presidential_election",
+   "https://courconstitutionnelle.tg/wp-content/uploads/2020/03/TABLEAU-PRESIDENTIELLE-2020-Rectifi%C3%A9.pdf"
+  ],
+  "notes": "Direct election of the president (before the 2024 constitution). Gnassingbe won in the first round with the vote shares computed from the candidate totals listed (total = sum of the seven candidates; invalid ballots excluded). Under the 2024 constitution the head of state is elected indirectly by parliament and an electoral college (2025, unopposed), so no later direct presidential election exists. Regions empty: no regional breakdown in the sources retrieved. Opposition candidate Kodjo petitioned the Constitutional Court and protests followed. Re-checked 2026-12-22: no newer direct presidential election exists; the 2024 constitution (in force 3 May 2025) replaced direct election with parliamentary election of a ceremonial president (Jean-Lucien Savi de Tové, 3 May 2025) and Faure Gnassingbe became President of the Council of Ministers. The 2020 election stays the latest direct one. Figures not re-opened from the Court PDF this run (Wikipedia/court table as in current), so sourceType official reflects the original source.",
+  "sourceType": "wikipedia"
+ },
+ "legislative": null,
+ "legislative_reason": "Togo's 29 Apr 2024 National Assembly election (closed-list PR, UNIR 108 of 113 seats) was validated by the Constitutional Court on 13 May 2024, but no page giving party vote totals was found: Wikipedia (en/fr) leaves party votes blank (only valid 2,484,208 / invalid 112,004), CENI site did not respond, and the AU observer report has no party votes. Seats only, so no results map.",
+ "presidential_reason": "",
+ "changes": [],
+ "checked": "2026-12-22"
+}

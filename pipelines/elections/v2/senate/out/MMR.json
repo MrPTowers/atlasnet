@@ -1,0 +1,866 @@
+{
+ "iso3": "MMR",
+ "country": "Myanmar",
+ "senate": {
+  "name": "2025–26 Myanmar general election (House of Nationalities)",
+  "date": "2025-12-28",
+  "body": "House of Nationalities (Amyotha Hluttaw)",
+  "vote": "constituency votes, all seats, summed",
+  "scope": "all 168 elected seats (84 FPTP, 84 proportional); 56 more are military appointees",
+  "notUp": [],
+  "flags": [],
+  "newerUncertified": "",
+  "certified": "2026-03-18, chamber convened on the UEC results",
+  "sourceType": "wikipedia",
+  "national": [
+   {
+    "party": "Union Solidarity and Development Party",
+    "short": "USDP",
+    "pct": 44.29,
+    "votes": 5804025,
+    "color": "#00623D"
+   },
+   {
+    "party": "National Unity Party",
+    "short": "NUP",
+    "pct": 16.13,
+    "votes": 2114237,
+    "color": "#2188CA"
+   },
+   {
+    "party": "People's Party",
+    "short": "PP",
+    "pct": 8.4,
+    "votes": 1100531,
+    "color": "#FAFA0C"
+   },
+   {
+    "party": "People's Pioneer Party",
+    "short": "PPP",
+    "pct": 8.02,
+    "votes": 1050448,
+    "color": "#2E3492"
+   },
+   {
+    "party": "Shan Nationalities Democratic Party",
+    "short": "S&NDP",
+    "pct": 6.62,
+    "votes": 867536,
+    "color": "#298000"
+   },
+   {
+    "party": "Myanmar Farmers Development Party",
+    "short": "MFDP",
+    "pct": 5.22,
+    "votes": 684521,
+    "color": "#F01A26"
+   },
+   {
+    "party": "Pa-O National Organisation",
+    "short": "Pa-O NO",
+    "pct": 2.76,
+    "votes": 362237,
+    "color": "#28166F"
+   },
+   {
+    "party": "Mon Unity Party",
+    "short": "Mon UP",
+    "pct": 1.17,
+    "votes": 153344,
+    "color": "#C13830"
+   },
+   {
+    "party": "Danu National Democracy Party",
+    "short": "Danu NDP",
+    "pct": 1.02,
+    "votes": 133491
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 6.36,
+    "votes": 833482,
+    "color": "#5B636B"
+   }
+  ],
+  "regions": {
+   "MM-11": {
+    "total": 218975,
+    "results": [
+     {
+      "short": "USDP",
+      "pct": 44.62,
+      "votes": 97709
+     },
+     {
+      "short": "NUP",
+      "pct": 14.89,
+      "votes": 32608
+     },
+     {
+      "short": "PPP",
+      "pct": 7.02,
+      "votes": 15362
+     },
+     {
+      "short": "MFDP",
+      "pct": 2.78,
+      "votes": 6097
+     },
+     {
+      "short": "PP",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "S&NDP",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "Pa-O NO",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "Mon UP",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "Danu NDP",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "Others",
+      "pct": 30.69,
+      "votes": 67199
+     }
+    ]
+   },
+   "MM-12": {
+    "total": 36892,
+    "results": [
+     {
+      "short": "USDP",
+      "pct": 50.05,
+      "votes": 18463
+     },
+     {
+      "short": "PPP",
+      "pct": 14.63,
+      "votes": 5399
+     },
+     {
+      "short": "NUP",
+      "pct": 13.43,
+      "votes": 4954
+     },
+     {
+      "short": "PP",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "S&NDP",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "MFDP",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "Pa-O NO",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "Mon UP",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "Danu NDP",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "Others",
+      "pct": 21.89,
+      "votes": 8076
+     }
+    ]
+   },
+   "MM-13": {
+    "total": 188171,
+    "results": [
+     {
+      "short": "USDP",
+      "pct": 38.71,
+      "votes": 72846
+     },
+     {
+      "short": "PPP",
+      "pct": 4.85,
+      "votes": 9121
+     },
+     {
+      "short": "S&NDP",
+      "pct": 0.46,
+      "votes": 857
+     },
+     {
+      "short": "NUP",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "PP",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "MFDP",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "Pa-O NO",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "Mon UP",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "Danu NDP",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "Others",
+      "pct": 55.98,
+      "votes": 105347
+     }
+    ]
+   },
+   "MM-14": {
+    "total": 7328,
+    "results": [
+     {
+      "short": "USDP",
+      "pct": 61.19,
+      "votes": 4484
+     },
+     {
+      "short": "PPP",
+      "pct": 5.9,
+      "votes": 432
+     },
+     {
+      "short": "NUP",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "PP",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "S&NDP",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "MFDP",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "Pa-O NO",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "Mon UP",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "Danu NDP",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "Others",
+      "pct": 32.91,
+      "votes": 2412
+     }
+    ]
+   },
+   "MM-01": {
+    "total": 375882,
+    "results": [
+     {
+      "short": "USDP",
+      "pct": 50.11,
+      "votes": 188357
+     },
+     {
+      "short": "NUP",
+      "pct": 15.7,
+      "votes": 59022
+     },
+     {
+      "short": "PPP",
+      "pct": 8.49,
+      "votes": 31919
+     },
+     {
+      "short": "PP",
+      "pct": 6.68,
+      "votes": 25105
+     },
+     {
+      "short": "S&NDP",
+      "pct": 4.21,
+      "votes": 15830
+     },
+     {
+      "short": "MFDP",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "Pa-O NO",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "Mon UP",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "Danu NDP",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "Others",
+      "pct": 14.8,
+      "votes": 55649
+     }
+    ]
+   },
+   "MM-05": {
+    "total": 297977,
+    "results": [
+     {
+      "short": "USDP",
+      "pct": 44.38,
+      "votes": 132228
+     },
+     {
+      "short": "NUP",
+      "pct": 30.17,
+      "votes": 89888
+     },
+     {
+      "short": "PP",
+      "pct": 14.78,
+      "votes": 44053
+     },
+     {
+      "short": "PPP",
+      "pct": 8.77,
+      "votes": 26132
+     },
+     {
+      "short": "S&NDP",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "MFDP",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "Pa-O NO",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "Mon UP",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "Danu NDP",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "Others",
+      "pct": 1.9,
+      "votes": 5676
+     }
+    ]
+   },
+   "MM-02": {
+    "total": 1570525,
+    "results": [
+     {
+      "short": "USDP",
+      "pct": 45.08,
+      "votes": 708032
+     },
+     {
+      "short": "NUP",
+      "pct": 16.51,
+      "votes": 259259
+     },
+     {
+      "short": "PP",
+      "pct": 9.38,
+      "votes": 147350
+     },
+     {
+      "short": "PPP",
+      "pct": 7.34,
+      "votes": 115225
+     },
+     {
+      "short": "S&NDP",
+      "pct": 6.3,
+      "votes": 99009
+     },
+     {
+      "short": "MFDP",
+      "pct": 5.66,
+      "votes": 88822
+     },
+     {
+      "short": "Pa-O NO",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "Mon UP",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "Danu NDP",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "Others",
+      "pct": 9.73,
+      "votes": 152828
+     }
+    ]
+   },
+   "MM-03": {
+    "total": 818928,
+    "results": [
+     {
+      "short": "USDP",
+      "pct": 44.73,
+      "votes": 366269
+     },
+     {
+      "short": "NUP",
+      "pct": 30.12,
+      "votes": 246691
+     },
+     {
+      "short": "PPP",
+      "pct": 9.43,
+      "votes": 77186
+     },
+     {
+      "short": "PP",
+      "pct": 6.34,
+      "votes": 51934
+     },
+     {
+      "short": "MFDP",
+      "pct": 4.19,
+      "votes": 34278
+     },
+     {
+      "short": "S&NDP",
+      "pct": 3.08,
+      "votes": 25198
+     },
+     {
+      "short": "Pa-O NO",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "Mon UP",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "Danu NDP",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "Others",
+      "pct": 2.12,
+      "votes": 17372
+     }
+    ]
+   },
+   "MM-04": {
+    "total": 2517273,
+    "results": [
+     {
+      "short": "USDP",
+      "pct": 46.9,
+      "votes": 1180547
+     },
+     {
+      "short": "NUP",
+      "pct": 17.63,
+      "votes": 443855
+     },
+     {
+      "short": "PP",
+      "pct": 10.03,
+      "votes": 252408
+     },
+     {
+      "short": "PPP",
+      "pct": 9.84,
+      "votes": 247823
+     },
+     {
+      "short": "MFDP",
+      "pct": 7.47,
+      "votes": 188063
+     },
+     {
+      "short": "S&NDP",
+      "pct": 6.88,
+      "votes": 173267
+     },
+     {
+      "short": "Pa-O NO",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "Mon UP",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "Danu NDP",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "Others",
+      "pct": 1.24,
+      "votes": 31310
+     }
+    ]
+   },
+   "MM-15": {
+    "total": 463665,
+    "results": [
+     {
+      "short": "Mon UP",
+      "pct": 33.07,
+      "votes": 153344
+     },
+     {
+      "short": "USDP",
+      "pct": 31.97,
+      "votes": 148211
+     },
+     {
+      "short": "NUP",
+      "pct": 10.9,
+      "votes": 50539
+     },
+     {
+      "short": "PP",
+      "pct": 5.5,
+      "votes": 25507
+     },
+     {
+      "short": "PPP",
+      "pct": 5.1,
+      "votes": 23641
+     },
+     {
+      "short": "S&NDP",
+      "pct": 2.33,
+      "votes": 10784
+     },
+     {
+      "short": "MFDP",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "Pa-O NO",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "Danu NDP",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "Others",
+      "pct": 11.14,
+      "votes": 51639
+     }
+    ]
+   },
+   "MM-16": {
+    "total": 85639,
+    "results": [
+     {
+      "short": "USDP",
+      "pct": 45.85,
+      "votes": 39262
+     },
+     {
+      "short": "PPP",
+      "pct": 3.89,
+      "votes": 3332
+     },
+     {
+      "short": "NUP",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "PP",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "S&NDP",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "MFDP",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "Pa-O NO",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "Mon UP",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "Danu NDP",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "Others",
+      "pct": 50.26,
+      "votes": 43045
+     }
+    ]
+   },
+   "MM-06": {
+    "total": 2358198,
+    "results": [
+     {
+      "short": "USDP",
+      "pct": 43.14,
+      "votes": 1017380
+     },
+     {
+      "short": "PP",
+      "pct": 14.26,
+      "votes": 336202
+     },
+     {
+      "short": "NUP",
+      "pct": 10.39,
+      "votes": 244933
+     },
+     {
+      "short": "PPP",
+      "pct": 8.58,
+      "votes": 202319
+     },
+     {
+      "short": "S&NDP",
+      "pct": 7.18,
+      "votes": 169247
+     },
+     {
+      "short": "MFDP",
+      "pct": 4.79,
+      "votes": 112967
+     },
+     {
+      "short": "Pa-O NO",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "Mon UP",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "Danu NDP",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "Others",
+      "pct": 11.67,
+      "votes": 275150
+     }
+    ]
+   },
+   "MM-17": {
+    "total": 1472748,
+    "results": [
+     {
+      "short": "USDP",
+      "pct": 41.95,
+      "votes": 617843
+     },
+     {
+      "short": "Pa-O NO",
+      "pct": 24.6,
+      "votes": 362237
+     },
+     {
+      "short": "S&NDP",
+      "pct": 13.05,
+      "votes": 192228
+     },
+     {
+      "short": "Danu NDP",
+      "pct": 9.06,
+      "votes": 133491
+     },
+     {
+      "short": "NUP",
+      "pct": 4.9,
+      "votes": 72193
+     },
+     {
+      "short": "PP",
+      "pct": 3.11,
+      "votes": 45817
+     },
+     {
+      "short": "PPP",
+      "pct": 2.12,
+      "votes": 31160
+     },
+     {
+      "short": "MFDP",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "Mon UP",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "Others",
+      "pct": 1.21,
+      "votes": 17779
+     }
+    ]
+   },
+   "MM-07": {
+    "total": 2691651,
+    "results": [
+     {
+      "short": "USDP",
+      "pct": 45.04,
+      "votes": 1212394
+     },
+     {
+      "short": "NUP",
+      "pct": 22.67,
+      "votes": 610295
+     },
+     {
+      "short": "PPP",
+      "pct": 9.71,
+      "votes": 261397
+     },
+     {
+      "short": "MFDP",
+      "pct": 9.45,
+      "votes": 254294
+     },
+     {
+      "short": "S&NDP",
+      "pct": 6.73,
+      "votes": 181116
+     },
+     {
+      "short": "PP",
+      "pct": 6.4,
+      "votes": 172155
+     },
+     {
+      "short": "Pa-O NO",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "Mon UP",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "Danu NDP",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "Others",
+      "pct": 0.0,
+      "votes": 0
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_Myanmar_general_election"
+  ],
+  "notes": "Wikipedia table 'Amyotha Hluttaw results by constituency' (citing the Union Election Commission), parsed with a script and summed by state/region; column sums match the table's Total row (13,103,852). Official site tried: uec.gov.mm and www.uec.gov.mm answer HTTP 403 (Cloudflare challenge) to plain curl; not bypassed. Voted in three phases (28 December 2025, 11 and 25 January 2026); the date is the first phase. The UEC released results in phases and no single certification date was found; 'certified' is the day the new Amyotha Hluttaw convened (18 March 2026, https://en.wikipedia.org/wiki/Amyotha_Hluttaw). Mixed system (84 first-past-the-post and 84 proportional seats). The constituency vote is used because it covers every area where a vote was held: in the table's proportional ('List') figures, 12 of the 14 states/regions equal the sum of the constituency votes exactly, and only Sagaing and Shan differ (the list count leaves out self-administered area constituencies and independents), so it appears to be one ballot counted for both tiers. National list figures for comparison: USDP 5,701,772, NUP 2,081,571. Upper-house ballot is separate from the Pyithu Hluttaw one (different figures). 72 constituencies with recorded votes, 11 not held, 1 unopposed (Wa National Party, no votes). Self-administered area constituencies are counted in their state or region. The table has no separate Naypyidaw unit, so all votes fall in the 14 regions. Independents (40,827) are under 1% and in Others. Shares are of the table's candidate-vote totals. The election was run by the military government, excluded the dissolved NLD and others, and was widely described as neither free nor fair."
+ },
+ "senate_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

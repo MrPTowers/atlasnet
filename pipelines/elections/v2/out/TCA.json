@@ -1,0 +1,104 @@
+{
+ "iso3": "TCA",
+ "country": "Turks and Caicos Islands",
+ "legislative": {
+  "name": "2025 Turks and Caicos Islands general election",
+  "date": "2025-02-07",
+  "body": "Parliament of the Turks and Caicos Islands (House of Assembly until Dec 2024)",
+  "vote": "First-past-the-post in 10 electoral districts (candidate votes summed by party) plus block vote for 9 All-Island (at-large) seats; candidate votes from both summed nationally. Block votes are per candidate, up to nine per voter, so national shares are shares of all candidate votes.",
+  "certified": "2025-02-11, Elections Office (Supervisor of Elections), official results release",
+  "national": [
+   {
+    "party": "Progressive National Party",
+    "short": "PNP",
+    "pct": 59.71,
+    "votes": 39319,
+    "color": "#FFDD02"
+   },
+   {
+    "party": "People's Democratic Movement",
+    "short": "PDM",
+    "pct": 38.83,
+    "votes": 25571,
+    "color": "#0FE1F1"
+   },
+   {
+    "party": "Independents",
+    "short": "IND",
+    "pct": 1.19,
+    "votes": 781,
+    "color": "#9AA3AB"
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 0.28,
+    "votes": 183,
+    "color": "#5B636B"
+   }
+  ],
+  "regions": {
+   "TCA-1": {
+    "total": 4636,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 55.91,
+      "votes": 2592
+     },
+     {
+      "short": "PDM",
+      "pct": 44.09,
+      "votes": 2044
+     }
+    ]
+   },
+   "TCA-2": {
+    "total": 297,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 35.02,
+      "votes": 104
+     },
+     {
+      "short": "PDM",
+      "pct": 9.43,
+      "votes": 28
+     },
+     {
+      "short": "IND",
+      "pct": 55.56,
+      "votes": 165
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://gov.tc/elections/images/docs/Reports/OFFICIAL%20RESULTS%20OF%20THE%202025%20TCI%20GENERAL%20ELECTION.pdf",
+   "https://en.wikipedia.org/wiki/2025_Turks_and_Caicos_Islands_general_election"
+  ],
+  "notes": "Official Elections Office release of 11 Feb 2025 (tables are images in the PDF, read visually) gives the all-island candidate votes and 10 district tables; summed per party they reproduce the old national figures (PNP 39,319; PDM 25,571; IND 781; PDA 183; total 65,854). Percent now shown to 2 decimals (59.71/38.83/1.19/0.28, same as before within rounding). Newer election: none (next 2029). Regions: TCA-1 = ED05-ED10 (all Providenciales; West Caicos has no district) 4,636 district ballots; TCA-2 = ED03 South Caicos 297 ballots (no East Caicos district). Regional figures are district candidate votes only; the 9 all-island seats have no regional breakdown. These two regions hold 4,933 of 6,759 district ballots (73%), so under the owner's half rule they are filled; but they are only a part of the territory, a shared-islands choice for the owner to confirm. Not filled: TCA-3 Middle Caicos and TCA-4 North Caicos (only combined ED04 North & Middle Caicos, 515 ballots), TCA-5 Grand Turk and TCA-6 Salt Cay (ED01 Grand Turk North 575 and ED02 Grand Turk South & Salt Cay 736 can't be split). Wikipedia's Cheshire Hall/Richmond Hill rows are swapped vs the official PDF (PDM 553, PNP 354 per PDF), the PDF is used. 'Others' = Progressive Democratic Alliance (183).",
+  "sourceType": "official"
+ },
+ "presidential": null,
+ "legislative_reason": "",
+ "presidential_reason": "No directly elected head of government or governor: the Governor is appointed by the UK and the Premier is chosen by Parliament.",
+ "changes": [
+  {
+   "election": "legislative",
+   "what": "regions added: TCA-1 (ED05-10) and TCA-2 (ED03), 2 of 6",
+   "old": null,
+   "new": null,
+   "source": "https://gov.tc/elections/images/docs/Reports/OFFICIAL%20RESULTS%20OF%20THE%202025%20TCI%20GENERAL%20ELECTION.pdf"
+  },
+  {
+   "election": "legislative",
+   "what": "national pct rounding to 2 decimals (PNP 59.7->59.71, PDM 38.8->38.83, IND 1.2->1.19, Others 0.3->0.28)",
+   "old": null,
+   "new": null,
+   "source": "https://gov.tc/elections/images/docs/Reports/OFFICIAL%20RESULTS%20OF%20THE%202025%20TCI%20GENERAL%20ELECTION.pdf"
+  }
+ ],
+ "checked": "2026-12-22"
+}

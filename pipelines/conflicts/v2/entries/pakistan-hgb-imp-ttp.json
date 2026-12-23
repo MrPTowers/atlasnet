@@ -1,0 +1,103 @@
+{
+ "id": "pakistan-hgb-imp-ttp",
+ "aliases": [],
+ "ucdp": [
+  404
+ ],
+ "name": "Pakistan: Taliban insurgency (TTP)",
+ "type": "intrastate",
+ "countries": [
+  "Pakistan",
+  "Afghanistan"
+ ],
+ "centre": [
+  66.5,
+  29.0
+ ],
+ "start": {
+  "date": "2004-03",
+  "label": "The army's first offensive against militants in South Waziristan",
+  "src": "https://www.newsweekpakistan.com/pakistan-vs-taliban/"
+ },
+ "roots": {
+  "date": "2002",
+  "label": "The army moves into the northwest, where foreign militants had taken refuge after the US-led invasion of Afghanistan",
+  "src": "https://www.newsweekpakistan.com/pakistan-vs-taliban/"
+ },
+ "phase": {
+  "date": "2022-11",
+  "label": "The TTP ends its ceasefire with the government and attacks rise",
+  "src": "https://www.aljazeera.com/news/2023/12/21/what-explains-the-dramatic-rise-in-armed-attacks-in-pakistan"
+ },
+ "summary": "Pakistan's army is fighting the Tehreek-e-Taliban Pakistan (TTP) and allied militant groups, mainly in the northwest along the Afghan border. Attacks rose sharply after the TTP ended a ceasefire with the government in November 2022.",
+ "summarySrc": [
+  "https://www.aljazeera.com/news/2023/12/21/what-explains-the-dramatic-rise-in-armed-attacks-in-pakistan"
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "role": "blue",
+   "basis": "Pakistan holds the UN seat; its representative speaks for the country at the Security Council on terrorism (civil war rule)",
+   "basisSrc": "https://press.un.org/en/2026/sc16288.doc.htm",
+   "parties": [
+    {
+     "name": "Government of Pakistan",
+     "n": "Pakistan",
+     "kind": "state",
+     "src": "https://press.un.org/en/2026/sc16288.doc.htm"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "role": "red",
+   "basis": "Armed groups fighting the government that holds the UN seat",
+   "basisSrc": "https://press.un.org/en/2026/sc16288.doc.htm",
+   "parties": [
+    {
+     "name": "Tehreek-e-Taliban Pakistan",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://www.aljazeera.com/news/2026/9/9/pakistan-faces-new-frontier-against-attacks-balochistans-pashtun-areas"
+    },
+    {
+     "name": "Hafiz Gul Bahadur Group",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://ucdp.uu.se/conflict/404"
+    },
+    {
+     "name": "Ittehad-ul-Mujahideen Pakistan",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://ucdp.uu.se/conflict/404"
+    }
+   ]
+  }
+ ],
+ "backers": [],
+ "support": [],
+ "casualties": [],
+ "control": {
+  "method": "none",
+  "asOf": "2026-06-30",
+  "rest": null,
+  "restSrc": null,
+  "srcName": "EUAA Pakistan: Country Focus, June 2026, section 3.3",
+  "src": "https://www.euaa.europa.eu/pakistan-country-focus/33-main-geographical-control-and-operational-presence-armed-groups",
+  "licence": null,
+  "areas": []
+ },
+ "sources": [
+  "https://www.dawn.com/news/1970607",
+  "https://www.aljazeera.com/news/2026/9/9/pakistan-faces-new-frontier-against-attacks-balochistans-pashtun-areas",
+  "https://www.aljazeera.com/news/2026/7/8/pakistan-military-says-42-killed-in-fighter-attacks-in-balochistan",
+  "https://press.un.org/en/2026/sc16287.doc.htm",
+  "https://press.un.org/en/2026/sc16288.doc.htm",
+  "https://www.newsweekpakistan.com/pakistan-vs-taliban/",
+  "https://www.aljazeera.com/news/2023/12/21/what-explains-the-dramatic-rise-in-armed-attacks-in-pakistan"
+ ],
+ "frozenBasis": null,
+ "checked": "2026-12-05",
+ "notes": null
+}

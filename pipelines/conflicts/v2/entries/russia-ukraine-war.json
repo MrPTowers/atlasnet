@@ -1,0 +1,135 @@
+{
+ "id": "russia-ukraine-war",
+ "aliases": [],
+ "ucdp": [
+  13243
+ ],
+ "name": "Russia–Ukraine war",
+ "type": "interstate",
+ "countries": [
+  "Ukraine",
+  "Russia"
+ ],
+ "centre": [
+  37.8,
+  48.0
+ ],
+ "start": {
+  "date": "2022-02-24",
+  "label": "Russia announces a \"special military operation\" and invades Ukraine",
+  "src": "https://undocs.org/A/RES/ES-11/1"
+ },
+ "roots": {
+  "date": "2014",
+  "label": "UCDP records armed conflict between the two governments from 2014 (Crimea and Donbas)",
+  "src": "https://ucdp.uu.se/conflict/13243"
+ },
+ "phase": null,
+ "summary": "Russia and Ukraine remain at war along a long front in eastern and southern Ukraine. In late 2026 Russia runs a long-range strike campaign against Ukrainian cities while ground gains have slowed; ISW assessed that Russian forces consolidated or seized about 196.5 sq km in November 2026.",
+ "summarySrc": [
+  "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-1-2026",
+  "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-3-2026"
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "role": "red",
+   "basis": "UN General Assembly resolution ES-11/1 deplores the aggression by the Russian Federation against Ukraine",
+   "basisSrc": "https://undocs.org/A/RES/ES-11/1",
+   "parties": [
+    {
+     "name": "Russian Armed Forces",
+     "n": "Russia",
+     "kind": "state",
+     "src": "https://ucdp.uu.se/conflict/13243"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "role": "blue",
+   "basis": "The state named as the target of aggression in UN General Assembly resolution ES-11/1",
+   "basisSrc": "https://undocs.org/A/RES/ES-11/1",
+   "parties": [
+    {
+     "name": "Ukrainian Armed Forces",
+     "n": "Ukraine",
+     "kind": "state",
+     "src": "https://ucdp.uu.se/conflict/13243"
+    }
+   ]
+  }
+ ],
+ "backers": [
+  {
+   "n": "North Korea",
+   "side": "a",
+   "kind": "troops",
+   "from": null,
+   "to": null,
+   "src": "https://www.npr.org/2025/04/28/nx-s1-5379436/north-korea-russia-ukraine-troops-putin-kim"
+  }
+ ],
+ "support": [],
+ "casualties": [
+  {
+   "type": "civilians_killed",
+   "value": 2957,
+   "low": null,
+   "high": null,
+   "period": "2026-01-01 to 2026-10-31",
+   "asOf": "2026-11-17",
+   "srcName": "OHCHR HRMMU (UN human rights monitoring mission), as reported by Ukrainska Pravda",
+   "src": "https://www.pravda.com.ua/eng/news/2026/11/17/8063349/"
+  }
+ ],
+ "control": {
+  "method": "admin1",
+  "asOf": "2026-11-15",
+  "rest": null,
+  "restSrc": null,
+  "srcName": "Al Jazeera, 15 Nov 2026 (Donbas) and 6 Nov 2026 (Oleshky, Kherson region)",
+  "src": "https://www.aljazeera.com/news/2026/11/15/give-donbas-take-nato-seat-could-new-us-pitch-work-for-ukraine-russia",
+  "licence": null,
+  "areas": [
+   {
+    "side": "a",
+    "kind": "held",
+    "regions": [
+     "UA-09"
+    ]
+   },
+   {
+    "side": null,
+    "kind": "contested",
+    "sides": [
+     "a",
+     "b"
+    ],
+    "regions": [
+     "UA-14",
+     "UA-23",
+     "UA-65"
+    ]
+   },
+   {
+    "side": "a",
+    "kind": "held",
+    "regions": [
+     "UA-43",
+     "UA-40"
+    ]
+   }
+  ]
+ },
+ "sources": [
+  "https://ucdp.uu.se/conflict/13243",
+  "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-1-2026",
+  "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-3-2026",
+  "https://www.pravda.com.ua/eng/news/2026/11/17/8063349/",
+  "https://www.npr.org/2025/04/28/nx-s1-5379436/north-korea-russia-ukraine-troops-putin-kim"
+ ],
+ "frozenBasis": null,
+ "checked": "2026-12-05",
+ "notes": null
+}

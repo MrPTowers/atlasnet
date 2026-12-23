@@ -1,0 +1,86 @@
+{
+ "id": "syria-military-council-for-the-liberation-of-syria-conflict",
+ "aliases": [],
+ "ucdp": [
+  299
+ ],
+ "name": "Syria: Military Council insurgency",
+ "type": "intrastate",
+ "countries": [
+  "Syria"
+ ],
+ "centre": [
+  38.5,
+  35.3
+ ],
+ "start": {
+  "date": "2011-08-02",
+  "label": "start recorded by the Uppsala conflict database",
+  "src": "https://ucdp.uu.se/conflict/299"
+ },
+ "roots": {
+  "date": "1966-02-23",
+  "label": "first fighting recorded by the Uppsala conflict database",
+  "src": "https://ucdp.uu.se/conflict/299"
+ },
+ "phase": null,
+ "summary": "The Syrian transitional government fights armed groups, including the group recorded by UCDP as the Military Council for the Liberation of Syria. Government forces took Raqqa governorate in January 2026 in an offensive against the Syrian Democratic Forces (SDF), and the SDF relinquished Raqqa in late January 2026 under an agreement; an SDF-held corner persisted as of February 2026. The Syrian representative reported government progress on transitional justice at the UN Security Council on 15 May 2026.",
+ "summarySrc": [
+  "https://press.un.org/en/2026/sc16358.doc.htm",
+  "https://www.euaa.europa.eu/syria-security-situation/282-territorial-control-and-main-armed-actors",
+  "https://www.aljazeera.com/news/2026/1/20/syria-sdf-ceasefire-hangs-in-balance-after-renewed-clashes-faltering-talks"
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "role": "blue",
+   "basis": "Syria's UN seat is held by the transitional government; its representative speaks for Syria at the Security Council",
+   "basisSrc": "https://press.un.org/en/2026/sc16358.doc.htm",
+   "parties": [
+    {
+     "name": "Government of Syria (Syrian Transitional Government)",
+     "n": "Syria",
+     "kind": "state",
+     "src": "https://press.un.org/en/2026/sc16358.doc.htm"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "role": "red",
+   "basis": "Armed group fighting the government that holds the UN seat",
+   "basisSrc": "https://ucdp.uu.se/conflict/299",
+   "parties": [
+    {
+     "name": "Military Council for the Liberation of Syria",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://ucdp.uu.se/conflict/299"
+    }
+   ]
+  }
+ ],
+ "backers": [],
+ "support": [],
+ "casualties": [],
+ "control": {
+  "method": "none",
+  "asOf": null,
+  "rest": null,
+  "restSrc": null,
+  "srcName": null,
+  "src": null,
+  "licence": null,
+  "areas": []
+ },
+ "sources": [
+  "https://press.un.org/en/2026/sc16358.doc.htm",
+  "https://www.euaa.europa.eu/syria-security-situation/282-territorial-control-and-main-armed-actors",
+  "https://www.aljazeera.com/news/2026/1/20/syria-sdf-ceasefire-hangs-in-balance-after-renewed-clashes-faltering-talks",
+  "https://mei.edu/publication/how-damascus-and-the-sdf-came-to-blows-in-aleppo-and-what-might-come-next/",
+  "https://ucdp.uu.se/conflict/299"
+ ],
+ "frozenBasis": null,
+ "checked": "2026-12-05",
+ "notes": null
+}

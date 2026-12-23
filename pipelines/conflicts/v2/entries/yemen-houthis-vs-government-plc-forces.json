@@ -1,0 +1,138 @@
+{
+ "id": "yemen-houthis-vs-government-plc-forces",
+ "aliases": [],
+ "ucdp": [
+  230
+ ],
+ "name": "Yemen: Houthi war",
+ "type": "internationalized",
+ "countries": [
+  "Yemen"
+ ],
+ "centre": [
+  45.0,
+  15.5
+ ],
+ "start": {
+  "date": "2014-09",
+  "label": "Houthi forces take the capital Sanaa and much of northwestern Yemen",
+  "src": "https://www.aljazeera.com/news/2026/9/21/a-brief-history-of-the-yemen-conflict"
+ },
+ "roots": {
+  "date": "2004",
+  "label": "Houthi movement formed in Saada governorate, where it at times warred with the central government until 2014",
+  "src": "https://www.congress.gov/crs_external_products/R/PDF/R48942/R48942.3.pdf"
+ },
+ "phase": {
+  "date": "2026-07",
+  "label": "Fighting reignites after the 2022 truce unravels; major Houthi offensive follows in late August",
+  "src": "https://www.aljazeera.com/news/2026/9/21/a-brief-history-of-the-yemen-conflict"
+ },
+ "summary": "The internationally recognised government and its Presidential Leadership Council (PLC) fight the Houthis (Ansar Allah), who hold the northwest including Sanaa, and the Southern Transitional Council (STC), whose seizure of Hadramawt and al-Mahra in December 2025 led to a Saudi-backed government counter-offensive in January 2026. Reporting in August and October 2026 describes renewed Houthi strikes and a Saudi-led air campaign against Houthi positions.",
+ "summarySrc": [
+  "https://www.aljazeera.com/news/2026/1/12/yemens-saudi-backed-government-retakes-southern-areas-from-stc-what-next",
+  "https://www.aljazeera.com/news/2026/6/9/mapping-who-controls-what-in-yemen-in-2026",
+  "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-it-carried-out-strikes-in-yemen/3791857"
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "role": "grey1",
+   "basis": null,
+   "basisSrc": null,
+   "parties": [
+    {
+     "name": "Houthi authorities (Ansar Allah), coded by UCDP as Government of Yemen (North Yemen)",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://ucdp.uu.se/conflict/230"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "role": "grey2",
+   "basis": null,
+   "basisSrc": null,
+   "parties": [
+    {
+     "name": "Forces of the Presidential Leadership Council",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://ucdp.uu.se/conflict/230"
+    }
+   ]
+  }
+ ],
+ "backers": [
+  {
+   "n": "Saudi Arabia",
+   "side": "a",
+   "kind": "strikes",
+   "from": null,
+   "to": null,
+   "src": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-it-carried-out-strikes-in-yemen/3791857"
+  },
+  {
+   "n": "United Arab Emirates",
+   "side": "b",
+   "kind": "troops",
+   "from": null,
+   "to": null,
+   "src": "https://www.dawn.com/news/1964103"
+  }
+ ],
+ "support": [],
+ "casualties": [],
+ "control": {
+  "method": "admin1",
+  "asOf": "2026-10-20",
+  "rest": null,
+  "restSrc": null,
+  "srcName": "Al Jazeera, Yemen: Maps show 10 years of changing control, 20 Oct 2026 (map dated 13 Oct); Al Jazeera 5 Oct 2026; Al Jazeera 14 Jan 2026",
+  "src": "https://www.aljazeera.com/news/2026/10/20/yemen-maps-show-10-years-of-changing-control",
+  "licence": null,
+  "areas": [
+   {
+    "side": "a",
+    "kind": "held",
+    "regions": [
+     "YE-SA"
+    ]
+   },
+   {
+    "side": "b",
+    "kind": "held",
+    "regions": [
+     "YE-HD",
+     "YE-MR",
+     "YE-AD"
+    ]
+   },
+   {
+    "side": null,
+    "kind": "contested",
+    "sides": [
+     "a",
+     "b"
+    ],
+    "regions": [
+     "YE-TA",
+     "YE-MA"
+    ]
+   }
+  ]
+ },
+ "sources": [
+  "https://ucdp.uu.se/conflict/230",
+  "https://www.aljazeera.com/news/2026/1/12/yemens-saudi-backed-government-retakes-southern-areas-from-stc-what-next",
+  "https://www.aljazeera.com/news/2026/6/9/mapping-who-controls-what-in-yemen-in-2026",
+  "https://www.dawn.com/news/1964103",
+  "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-it-carried-out-strikes-in-yemen/3791857",
+  "https://www.aljazeera.com/news/2026/9/21/a-brief-history-of-the-yemen-conflict",
+  "https://www.congress.gov/crs_external_products/R/PDF/R48942/R48942.3.pdf"
+ ],
+ "frozenBasis": null,
+ "checked": "2026-12-05",
+ "notes": null
+}

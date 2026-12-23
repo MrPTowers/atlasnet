@@ -58,6 +58,7 @@ for a3 in PILOT:
     feats_out, reglist = [], []
     tol = 0.01 if a3 in ('PRI', 'TWN', 'NLD', 'KOR') else 0.03 if a3 in ('USA', 'RUS', 'CAN', 'AUS', 'BRA', 'IND', 'IDN', 'ARG') else 0.02
     for name, e in groups.items():
+        if e['id'] in ('UA-43', 'UA-40'): continue  # Crimea and Sevastopol are in UKR.json (see build_regions_world.py)
         geom = unary_union(e['geoms']).buffer(0).simplify(tol, preserve_topology=True)
         geom = fix_dateline(geom)
         if geom.is_empty: continue

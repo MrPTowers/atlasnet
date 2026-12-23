@@ -1,0 +1,900 @@
+{
+ "job": "U09",
+ "countries": [
+  {
+   "iso3": "USA",
+   "country": "United States",
+   "regions": [
+    {
+     "id": "US-WA",
+     "name": "Washington",
+     "also": [
+      "WA",
+      "Wash."
+     ]
+    },
+    {
+     "id": "US-ID",
+     "name": "Idaho",
+     "also": [
+      "ID"
+     ]
+    },
+    {
+     "id": "US-MT",
+     "name": "Montana",
+     "also": [
+      "MT",
+      "Mont."
+     ]
+    },
+    {
+     "id": "US-ND",
+     "name": "North Dakota",
+     "also": [
+      "N.D.",
+      "ND"
+     ]
+    },
+    {
+     "id": "US-MN",
+     "name": "Minnesota",
+     "also": [
+      "MN",
+      "Minn."
+     ]
+    },
+    {
+     "id": "US-MI",
+     "name": "Michigan",
+     "also": [
+      "MI",
+      "Mich."
+     ]
+    },
+    {
+     "id": "US-OH",
+     "name": "Ohio",
+     "also": [
+      "OH"
+     ]
+    },
+    {
+     "id": "US-PA",
+     "name": "Pennsylvania",
+     "also": [
+      "Commonwealth of Pennsylvania",
+      "PA"
+     ]
+    },
+    {
+     "id": "US-NY",
+     "name": "New York",
+     "also": [
+      "N.Y.",
+      "NY"
+     ]
+    },
+    {
+     "id": "US-VT",
+     "name": "Vermont",
+     "also": [
+      "VT"
+     ]
+    },
+    {
+     "id": "US-NH",
+     "name": "New Hampshire",
+     "also": [
+      "N.H.",
+      "NH"
+     ]
+    },
+    {
+     "id": "US-ME",
+     "name": "Maine",
+     "also": [
+      "ME"
+     ]
+    },
+    {
+     "id": "US-AZ",
+     "name": "Arizona",
+     "also": [
+      "AZ",
+      "Ariz."
+     ]
+    },
+    {
+     "id": "US-CA",
+     "name": "California",
+     "also": [
+      "CA",
+      "Calif."
+     ]
+    },
+    {
+     "id": "US-NM",
+     "name": "New Mexico",
+     "also": [
+      "N.M.",
+      "NM"
+     ]
+    },
+    {
+     "id": "US-TX",
+     "name": "Texas",
+     "also": [
+      "TX",
+      "Tex."
+     ]
+    },
+    {
+     "id": "US-AK",
+     "name": "Alaska",
+     "also": [
+      "AK"
+     ]
+    },
+    {
+     "id": "US-LA",
+     "name": "Louisiana",
+     "also": [
+      "LA"
+     ]
+    },
+    {
+     "id": "US-MS",
+     "name": "Mississippi",
+     "also": [
+      "MS",
+      "Miss."
+     ]
+    },
+    {
+     "id": "US-AL",
+     "name": "Alabama",
+     "also": [
+      "AL",
+      "Ala."
+     ]
+    },
+    {
+     "id": "US-FL",
+     "name": "Florida",
+     "also": [
+      "FL",
+      "Fla."
+     ]
+    },
+    {
+     "id": "US-GA",
+     "name": "Georgia",
+     "also": [
+      "GA",
+      "Ga."
+     ]
+    },
+    {
+     "id": "US-SC",
+     "name": "South Carolina",
+     "also": [
+      "S.C.",
+      "SC"
+     ]
+    },
+    {
+     "id": "US-NC",
+     "name": "North Carolina",
+     "also": [
+      "N.C.",
+      "NC"
+     ]
+    },
+    {
+     "id": "US-VA",
+     "name": "Virginia",
+     "also": [
+      "VA"
+     ]
+    },
+    {
+     "id": "US-DC",
+     "name": "District of Columbia",
+     "also": [
+      "D.C.",
+      "DC",
+      "Washington"
+     ]
+    },
+    {
+     "id": "US-MD",
+     "name": "Maryland",
+     "also": [
+      "MD"
+     ]
+    },
+    {
+     "id": "US-DE",
+     "name": "Delaware",
+     "also": [
+      "DE",
+      "Del."
+     ]
+    },
+    {
+     "id": "US-NJ",
+     "name": "New Jersey",
+     "also": [
+      "N.J.",
+      "NJ"
+     ]
+    },
+    {
+     "id": "US-CT",
+     "name": "Connecticut",
+     "also": [
+      "CT",
+      "Conn."
+     ]
+    },
+    {
+     "id": "US-RI",
+     "name": "Rhode Island",
+     "also": [
+      "R.I.",
+      "RI",
+      "State of Rhode Island and Providence Plantations"
+     ]
+    },
+    {
+     "id": "US-MA",
+     "name": "Massachusetts",
+     "also": [
+      "Commonwealth of Massachusetts",
+      "MA",
+      "Mass."
+     ]
+    },
+    {
+     "id": "US-OR",
+     "name": "Oregon",
+     "also": [
+      "OR",
+      "Ore."
+     ]
+    },
+    {
+     "id": "US-HI",
+     "name": "Hawaii",
+     "also": [
+      "HI"
+     ]
+    },
+    {
+     "id": "US-UT",
+     "name": "Utah",
+     "also": [
+      "UT"
+     ]
+    },
+    {
+     "id": "US-WY",
+     "name": "Wyoming",
+     "also": [
+      "WY",
+      "Wyo."
+     ]
+    },
+    {
+     "id": "US-NV",
+     "name": "Nevada",
+     "also": [
+      "NV",
+      "Nev."
+     ]
+    },
+    {
+     "id": "US-CO",
+     "name": "Colorado",
+     "also": [
+      "CO",
+      "Colo."
+     ]
+    },
+    {
+     "id": "US-SD",
+     "name": "South Dakota",
+     "also": [
+      "S.D.",
+      "SD"
+     ]
+    },
+    {
+     "id": "US-NE",
+     "name": "Nebraska",
+     "also": [
+      "NE",
+      "Nebr."
+     ]
+    },
+    {
+     "id": "US-KS",
+     "name": "Kansas",
+     "also": [
+      "KS",
+      "Kans."
+     ]
+    },
+    {
+     "id": "US-OK",
+     "name": "Oklahoma",
+     "also": [
+      "OK",
+      "Okla."
+     ]
+    },
+    {
+     "id": "US-IA",
+     "name": "Iowa",
+     "also": [
+      "IA"
+     ]
+    },
+    {
+     "id": "US-MO",
+     "name": "Missouri",
+     "also": [
+      "MO"
+     ]
+    },
+    {
+     "id": "US-WI",
+     "name": "Wisconsin",
+     "also": [
+      "WI",
+      "Wis."
+     ]
+    },
+    {
+     "id": "US-IL",
+     "name": "Illinois",
+     "also": [
+      "IL",
+      "Ill."
+     ]
+    },
+    {
+     "id": "US-KY",
+     "name": "Kentucky",
+     "also": [
+      "Commonwealth of Kentucky",
+      "KY"
+     ]
+    },
+    {
+     "id": "US-AR",
+     "name": "Arkansas",
+     "also": [
+      "AR",
+      "Ark."
+     ]
+    },
+    {
+     "id": "US-TN",
+     "name": "Tennessee",
+     "also": [
+      "TN",
+      "Tenn."
+     ]
+    },
+    {
+     "id": "US-WV",
+     "name": "West Virginia",
+     "also": [
+      "W.Va.",
+      "WV"
+     ]
+    },
+    {
+     "id": "US-IN",
+     "name": "Indiana",
+     "also": [
+      "IN",
+      "Ind."
+     ]
+    }
+   ],
+   "calendar": [
+    {
+     "type": "upper house",
+     "body": "Senate",
+     "direct": true,
+     "term_years": 6,
+     "fixed_term": true,
+     "system_note": "Two seats per state, staggered terms, plurality; about one third of seats up each cycle",
+     "last": {
+      "date": "2026-11-03",
+      "name": "2026 United States Senate elections (35 seats)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": "2028-11-07",
+      "earliest": null,
+      "latest": null,
+      "status": "scheduled",
+      "name": "2028 United States Senate elections"
+     },
+     "cert_lag_days": 35,
+     "results_url": "https://www.eac.gov"
+    }
+   ],
+   "lowerHouseParties": [
+    {
+     "party": "Republican Party",
+     "short": "REP",
+     "color": "#E81B23"
+    },
+    {
+     "party": "Democratic Party",
+     "short": "DEM",
+     "color": "#0044C9"
+    },
+    {
+     "party": "Others",
+     "short": "Others",
+     "color": "#5B636B"
+    }
+   ]
+  },
+  {
+   "iso3": "PRI",
+   "country": "Puerto Rico",
+   "regions": [
+    {
+     "id": "PR-013",
+     "name": "Arecibo",
+     "also": []
+    },
+    {
+     "id": "PR-019",
+     "name": "Barranquitas",
+     "also": []
+    },
+    {
+     "id": "PR-025",
+     "name": "Caguas",
+     "also": []
+    },
+    {
+     "id": "PR-031",
+     "name": "Carolina",
+     "also": []
+    },
+    {
+     "id": "PR-045",
+     "name": "Comerío",
+     "also": []
+    },
+    {
+     "id": "PR-054",
+     "name": "Florida",
+     "also": []
+    },
+    {
+     "id": "PR-061",
+     "name": "Guaynabo",
+     "also": []
+    },
+    {
+     "id": "PR-069",
+     "name": "Humacao",
+     "also": []
+    },
+    {
+     "id": "PR-083",
+     "name": "Las Marías",
+     "also": []
+    },
+    {
+     "id": "PR-093",
+     "name": "Maricao",
+     "also": []
+    },
+    {
+     "id": "PR-105",
+     "name": "Naranjito",
+     "also": []
+    },
+    {
+     "id": "PR-115",
+     "name": "Quebradillas",
+     "also": []
+    },
+    {
+     "id": "PR-129",
+     "name": "San Lorenzo",
+     "also": []
+    },
+    {
+     "id": "PR-135",
+     "name": "Toa Alta",
+     "also": []
+    },
+    {
+     "id": "PR-145",
+     "name": "Vega Baja",
+     "also": []
+    },
+    {
+     "id": "PR-027",
+     "name": "Camuy",
+     "also": []
+    },
+    {
+     "id": "PR-035",
+     "name": "Cayey",
+     "also": []
+    },
+    {
+     "id": "PR-041",
+     "name": "Cidra",
+     "also": []
+    },
+    {
+     "id": "PR-043",
+     "name": "Coamo",
+     "also": []
+    },
+    {
+     "id": "PR-053",
+     "name": "Fajardo",
+     "also": []
+    },
+    {
+     "id": "PR-055",
+     "name": "Guánica",
+     "also": []
+    },
+    {
+     "id": "PR-059",
+     "name": "Guayanilla",
+     "also": []
+    },
+    {
+     "id": "PR-067",
+     "name": "Hormigueros",
+     "also": []
+    },
+    {
+     "id": "PR-073",
+     "name": "Jayuya",
+     "also": []
+    },
+    {
+     "id": "PR-005",
+     "name": "Aguadilla",
+     "also": []
+    },
+    {
+     "id": "PR-079",
+     "name": "Lajas",
+     "also": []
+    },
+    {
+     "id": "PR-081",
+     "name": "Lares",
+     "also": []
+    },
+    {
+     "id": "PR-089",
+     "name": "Luquillo",
+     "also": []
+    },
+    {
+     "id": "PR-095",
+     "name": "Maunabo",
+     "also": []
+    },
+    {
+     "id": "PR-101",
+     "name": "Morovis",
+     "also": []
+    },
+    {
+     "id": "PR-103",
+     "name": "Naguabo",
+     "also": []
+    },
+    {
+     "id": "PR-109",
+     "name": "Patillas",
+     "also": []
+    },
+    {
+     "id": "PR-117",
+     "name": "Rincón",
+     "also": []
+    },
+    {
+     "id": "PR-119",
+     "name": "Río Grande",
+     "also": []
+    },
+    {
+     "id": "PR-125",
+     "name": "San Germán",
+     "also": []
+    },
+    {
+     "id": "PR-131",
+     "name": "San Sebastián",
+     "also": []
+    },
+    {
+     "id": "PR-137",
+     "name": "Toa Baja",
+     "also": []
+    },
+    {
+     "id": "PR-143",
+     "name": "Vega Alta",
+     "also": []
+    },
+    {
+     "id": "PR-075",
+     "name": "Juana Díaz",
+     "also": []
+    },
+    {
+     "id": "PR-147",
+     "name": "Vieques",
+     "also": []
+    },
+    {
+     "id": "PR-151",
+     "name": "Yabucoa",
+     "also": []
+    },
+    {
+     "id": "PR-153",
+     "name": "Yauco",
+     "also": []
+    },
+    {
+     "id": "PR-149",
+     "name": "Villalba",
+     "also": []
+    },
+    {
+     "id": "PR-017",
+     "name": "Barceloneta",
+     "also": []
+    },
+    {
+     "id": "PR-021",
+     "name": "Bayamón",
+     "also": []
+    },
+    {
+     "id": "PR-029",
+     "name": "Canóvanas",
+     "also": []
+    },
+    {
+     "id": "PR-039",
+     "name": "Ciales",
+     "also": []
+    },
+    {
+     "id": "PR-051",
+     "name": "Dorado",
+     "also": []
+    },
+    {
+     "id": "PR-063",
+     "name": "Gurabo",
+     "also": []
+    },
+    {
+     "id": "PR-077",
+     "name": "Juncos",
+     "also": []
+    },
+    {
+     "id": "PR-085",
+     "name": "Las Piedras",
+     "also": []
+    },
+    {
+     "id": "PR-099",
+     "name": "Moca",
+     "also": []
+    },
+    {
+     "id": "PR-111",
+     "name": "Peñuelas",
+     "also": []
+    },
+    {
+     "id": "PR-123",
+     "name": "Salinas",
+     "also": []
+    },
+    {
+     "id": "PR-139",
+     "name": "Trujillo Alto",
+     "also": []
+    },
+    {
+     "id": "PR-001",
+     "name": "Adjuntas",
+     "also": []
+    },
+    {
+     "id": "PR-007",
+     "name": "Aguas Buenas",
+     "also": []
+    },
+    {
+     "id": "PR-011",
+     "name": "Añasco",
+     "also": []
+    },
+    {
+     "id": "PR-023",
+     "name": "Cabo Rojo",
+     "also": []
+    },
+    {
+     "id": "PR-033",
+     "name": "Cataño",
+     "also": []
+    },
+    {
+     "id": "PR-037",
+     "name": "Ceiba",
+     "also": []
+    },
+    {
+     "id": "PR-047",
+     "name": "Corozal",
+     "also": []
+    },
+    {
+     "id": "PR-049",
+     "name": "Culebra",
+     "also": []
+    },
+    {
+     "id": "PR-057",
+     "name": "Guayama",
+     "also": []
+    },
+    {
+     "id": "PR-065",
+     "name": "Hatillo",
+     "also": []
+    },
+    {
+     "id": "PR-087",
+     "name": "Loíza",
+     "also": []
+    },
+    {
+     "id": "PR-091",
+     "name": "Manatí",
+     "also": []
+    },
+    {
+     "id": "PR-097",
+     "name": "Mayagüez",
+     "also": []
+    },
+    {
+     "id": "PR-107",
+     "name": "Orocovis",
+     "also": []
+    },
+    {
+     "id": "PR-113",
+     "name": "Ponce",
+     "also": []
+    },
+    {
+     "id": "PR-121",
+     "name": "Sabana Grande",
+     "also": []
+    },
+    {
+     "id": "PR-127",
+     "name": "San Juan",
+     "also": []
+    },
+    {
+     "id": "PR-133",
+     "name": "Santa Isabel",
+     "also": []
+    },
+    {
+     "id": "PR-141",
+     "name": "Utuado",
+     "also": []
+    },
+    {
+     "id": "PR-071",
+     "name": "Isabela",
+     "also": []
+    },
+    {
+     "id": "PR-003",
+     "name": "Aguada",
+     "also": []
+    },
+    {
+     "id": "PR-009",
+     "name": "Aibonito",
+     "also": []
+    },
+    {
+     "id": "PR-015",
+     "name": "Arroyo",
+     "also": []
+    }
+   ],
+   "calendar": [
+    {
+     "type": "legislative",
+     "body": "Legislative Assembly (Senate and House of Representatives)",
+     "direct": true,
+     "term_years": 4,
+     "fixed_term": true,
+     "system_note": "Mixed at-large and district seats (details not checked).",
+     "last": {
+      "date": "2024-11-05",
+      "name": "2024 Puerto Rican general election (Legislative Assembly)",
+      "certified": null,
+      "certified_by": "State Elections Commission (CEE, not verified)"
+     },
+     "next": {
+      "date": "2028-11-07",
+      "earliest": null,
+      "latest": null,
+      "status": "scheduled",
+      "name": "2028 Puerto Rican general election"
+     },
+     "cert_lag_days": 7,
+     "results_url": "https://www.ceepur.org"
+    }
+   ],
+   "lowerHouseParties": [
+    {
+     "party": "New Progressive Party",
+     "short": "PNP",
+     "color": "#161687"
+    },
+    {
+     "party": "Popular Democratic Party",
+     "short": "PPD",
+     "color": "#FF3333"
+    },
+    {
+     "party": "Puerto Rican Independence Party",
+     "short": "PIP",
+     "color": "#009C4D"
+    },
+    {
+     "party": "Project Dignity",
+     "short": "PD",
+     "color": "#00ADC6"
+    },
+    {
+     "party": "Independent (no party)",
+     "short": "IND",
+     "color": "#9AA3AB"
+    }
+   ]
+  }
+ ]
+}

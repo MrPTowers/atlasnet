@@ -1,0 +1,668 @@
+{
+ "iso3": "CZE",
+ "country": "Czechia",
+ "senate": {
+  "name": "2026 Czech Senate election",
+  "date": "2026-10-09",
+  "body": "Senate",
+  "vote": "First round, by nominating party",
+  "scope": "26 of 81 seats: one-third renewal (district 51 annulled)",
+  "notUp": [],
+  "flags": [
+   "first-round"
+  ],
+  "newerUncertified": "",
+  "certified": "2026-11-18, Supreme Administrative Court (last election complaint decided)",
+  "sourceType": "official",
+  "national": [
+   {
+    "party": "ANO 2011",
+    "short": "ANO",
+    "pct": 23.35,
+    "votes": 259202,
+    "color": "#261060"
+   },
+   {
+    "party": "Mayors and Independents (STAN)",
+    "short": "STAN",
+    "pct": 19.8,
+    "votes": 219787,
+    "color": "#e6d27c"
+   },
+   {
+    "party": "Civic Democratic Party (ODS)",
+    "short": "ODS",
+    "pct": 13.68,
+    "votes": 151854
+   },
+   {
+    "party": "KDU-ČSL",
+    "short": "KDU-ČSL",
+    "pct": 7.14,
+    "votes": 79213
+   },
+   {
+    "party": "TOP 09",
+    "short": "TOP 09",
+    "pct": 4.66,
+    "votes": 51686
+   },
+   {
+    "party": "Freedom and Direct Democracy (SPD)",
+    "short": "SPD",
+    "pct": 4.5,
+    "votes": 49981,
+    "color": "#004C82"
+   },
+   {
+    "party": "Our Czechia",
+    "short": "Naše Česko",
+    "pct": 2.9,
+    "votes": 32146
+   },
+   {
+    "party": "Czech Pirate Party",
+    "short": "Pirates",
+    "pct": 2.21,
+    "votes": 24563,
+    "color": "#000000"
+   },
+   {
+    "party": "SEN 21",
+    "short": "SEN 21",
+    "pct": 1.93,
+    "votes": 21379
+   },
+   {
+    "party": "Independent",
+    "short": "IND",
+    "pct": 1.88,
+    "votes": 20817
+   },
+   {
+    "party": "PRO (Law, Respect, Expertise)",
+    "short": "PRO",
+    "pct": 1.35,
+    "votes": 15026
+   },
+   {
+    "party": "Naše město F-M",
+    "short": "NMFM",
+    "pct": 1.27,
+    "votes": 14095
+   },
+   {
+    "party": "Mayors for the Liberec Region",
+    "short": "SLK",
+    "pct": 1.27,
+    "votes": 14052
+   },
+   {
+    "party": "Svobodní",
+    "short": "Svobodní",
+    "pct": 1.26,
+    "votes": 13975
+   },
+   {
+    "party": "24/7",
+    "short": "24/7",
+    "pct": 1.22,
+    "votes": 13544
+   },
+   {
+    "party": "Srdcem a rozumem",
+    "short": "SaR",
+    "pct": 1.06,
+    "votes": 11799
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 10.53,
+    "votes": 116902,
+    "color": "#5B636B"
+   }
+  ],
+  "regions": {
+   "CZ-JC": {
+    "total": 64857,
+    "results": [
+     {
+      "short": "Naše Česko",
+      "pct": 38.0,
+      "votes": 24643
+     },
+     {
+      "short": "Svobodní",
+      "pct": 16.39,
+      "votes": 10629
+     },
+     {
+      "short": "KDU-ČSL",
+      "pct": 14.18,
+      "votes": 9195
+     },
+     {
+      "short": "SaR",
+      "pct": 11.11,
+      "votes": 7208
+     },
+     {
+      "short": "ANO",
+      "pct": 10.15,
+      "votes": 6586
+     },
+     {
+      "short": "ODS",
+      "pct": 5.85,
+      "votes": 3796
+     },
+     {
+      "short": "SPD",
+      "pct": 1.33,
+      "votes": 863
+     },
+     {
+      "short": "Others",
+      "pct": 2.99,
+      "votes": 1937
+     }
+    ]
+   },
+   "CZ-JM": {
+    "total": 153901,
+    "results": [
+     {
+      "short": "KDU-ČSL",
+      "pct": 26.64,
+      "votes": 41002
+     },
+     {
+      "short": "ANO",
+      "pct": 24.69,
+      "votes": 37992
+     },
+     {
+      "short": "ODS",
+      "pct": 12.6,
+      "votes": 19395
+     },
+     {
+      "short": "TOP 09",
+      "pct": 9.31,
+      "votes": 14328
+     },
+     {
+      "short": "STAN",
+      "pct": 7.32,
+      "votes": 11269
+     },
+     {
+      "short": "IND",
+      "pct": 4.89,
+      "votes": 7528
+     },
+     {
+      "short": "SPD",
+      "pct": 2.09,
+      "votes": 3222
+     },
+     {
+      "short": "Others",
+      "pct": 12.45,
+      "votes": 19165
+     }
+    ]
+   },
+   "CZ-KA": {
+    "total": 18118,
+    "results": [
+     {
+      "short": "STAN",
+      "pct": 40.75,
+      "votes": 7383
+     },
+     {
+      "short": "ANO",
+      "pct": 19.36,
+      "votes": 3508
+     },
+     {
+      "short": "Naše Česko",
+      "pct": 12.74,
+      "votes": 2308
+     },
+     {
+      "short": "SPD",
+      "pct": 6.8,
+      "votes": 1232
+     },
+     {
+      "short": "Others",
+      "pct": 20.35,
+      "votes": 3687
+     }
+    ]
+   },
+   "CZ-KR": {
+    "total": 114151,
+    "results": [
+     {
+      "short": "STAN",
+      "pct": 30.37,
+      "votes": 34672
+     },
+     {
+      "short": "ANO",
+      "pct": 26.67,
+      "votes": 30439
+     },
+     {
+      "short": "TOP 09",
+      "pct": 15.83,
+      "votes": 18069
+     },
+     {
+      "short": "ODS",
+      "pct": 8.79,
+      "votes": 10039
+     },
+     {
+      "short": "IND",
+      "pct": 6.01,
+      "votes": 6860
+     },
+     {
+      "short": "SPD",
+      "pct": 4.68,
+      "votes": 5342
+     },
+     {
+      "short": "PRO",
+      "pct": 1.96,
+      "votes": 2235
+     },
+     {
+      "short": "Others",
+      "pct": 5.69,
+      "votes": 6495
+     }
+    ]
+   },
+   "CZ-LI": {
+    "total": 38013,
+    "results": [
+     {
+      "short": "ANO",
+      "pct": 35.27,
+      "votes": 13407
+     },
+     {
+      "short": "SLK",
+      "pct": 33.27,
+      "votes": 12647
+     },
+     {
+      "short": "IND",
+      "pct": 14.15,
+      "votes": 5380
+     },
+     {
+      "short": "ODS",
+      "pct": 13.3,
+      "votes": 5055
+     },
+     {
+      "short": "Others",
+      "pct": 4.01,
+      "votes": 1524
+     }
+    ]
+   },
+   "CZ-MO": {
+    "total": 105678,
+    "results": [
+     {
+      "short": "ODS",
+      "pct": 20.04,
+      "votes": 21178
+     },
+     {
+      "short": "ANO",
+      "pct": 18.9,
+      "votes": 19978
+     },
+     {
+      "short": "STAN",
+      "pct": 14.27,
+      "votes": 15085
+     },
+     {
+      "short": "NMFM",
+      "pct": 13.34,
+      "votes": 14095
+     },
+     {
+      "short": "SPD",
+      "pct": 8.48,
+      "votes": 8963
+     },
+     {
+      "short": "PRO",
+      "pct": 4.01,
+      "votes": 4239
+     },
+     {
+      "short": "Pirates",
+      "pct": 3.18,
+      "votes": 3361
+     },
+     {
+      "short": "Others",
+      "pct": 17.77,
+      "votes": 18779
+     }
+    ]
+   },
+   "CZ-OL": {
+    "total": 77263,
+    "results": [
+     {
+      "short": "ANO",
+      "pct": 33.03,
+      "votes": 25518
+     },
+     {
+      "short": "24/7",
+      "pct": 17.53,
+      "votes": 13544
+     },
+     {
+      "short": "ODS",
+      "pct": 17.14,
+      "votes": 13241
+     },
+     {
+      "short": "KDU-ČSL",
+      "pct": 15.5,
+      "votes": 11972
+     },
+     {
+      "short": "SPD",
+      "pct": 9.24,
+      "votes": 7141
+     },
+     {
+      "short": "Others",
+      "pct": 7.57,
+      "votes": 5847
+     }
+    ]
+   },
+   "CZ-PA": {
+    "total": 17076,
+    "results": [
+     {
+      "short": "TOP 09",
+      "pct": 61.04,
+      "votes": 10423
+     },
+     {
+      "short": "ANO",
+      "pct": 38.96,
+      "votes": 6653
+     }
+    ]
+   },
+   "CZ-PL": {
+    "total": 54330,
+    "results": [
+     {
+      "short": "STAN",
+      "pct": 34.76,
+      "votes": 18887
+     },
+     {
+      "short": "ANO",
+      "pct": 29.78,
+      "votes": 16182
+     },
+     {
+      "short": "ODS",
+      "pct": 14.2,
+      "votes": 7714
+     },
+     {
+      "short": "SPD",
+      "pct": 5.15,
+      "votes": 2799
+     },
+     {
+      "short": "Naše Česko",
+      "pct": 2.41,
+      "votes": 1309
+     },
+     {
+      "short": "SEN 21",
+      "pct": 2.04,
+      "votes": 1106
+     },
+     {
+      "short": "Others",
+      "pct": 11.66,
+      "votes": 6333
+     }
+    ]
+   },
+   "CZ-PR": {
+    "total": 121636,
+    "results": [
+     {
+      "short": "STAN",
+      "pct": 31.08,
+      "votes": 37808
+     },
+     {
+      "short": "ODS",
+      "pct": 17.84,
+      "votes": 21701
+     },
+     {
+      "short": "ANO",
+      "pct": 13.51,
+      "votes": 16439
+     },
+     {
+      "short": "SEN 21",
+      "pct": 12.01,
+      "votes": 14606
+     },
+     {
+      "short": "TOP 09",
+      "pct": 7.29,
+      "votes": 8866
+     },
+     {
+      "short": "Svobodní",
+      "pct": 2.75,
+      "votes": 3346
+     },
+     {
+      "short": "SPD",
+      "pct": 1.71,
+      "votes": 2084
+     },
+     {
+      "short": "Others",
+      "pct": 13.8,
+      "votes": 16786
+     }
+    ]
+   },
+   "CZ-ST": {
+    "total": 177891,
+    "results": [
+     {
+      "short": "STAN",
+      "pct": 32.93,
+      "votes": 58583
+     },
+     {
+      "short": "ANO",
+      "pct": 24.6,
+      "votes": 43759
+     },
+     {
+      "short": "ODS",
+      "pct": 13.26,
+      "votes": 23583
+     },
+     {
+      "short": "Pirates",
+      "pct": 11.92,
+      "votes": 21202
+     },
+     {
+      "short": "SPD",
+      "pct": 3.49,
+      "votes": 6216
+     },
+     {
+      "short": "PRO",
+      "pct": 2.82,
+      "votes": 5013
+     },
+     {
+      "short": "Naše Česko",
+      "pct": 2.18,
+      "votes": 3886
+     },
+     {
+      "short": "SLK",
+      "pct": 0.79,
+      "votes": 1405
+     },
+     {
+      "short": "IND",
+      "pct": 0.59,
+      "votes": 1049
+     },
+     {
+      "short": "Others",
+      "pct": 7.42,
+      "votes": 13195
+     }
+    ]
+   },
+   "CZ-US": {
+    "total": 59070,
+    "results": [
+     {
+      "short": "STAN",
+      "pct": 43.1,
+      "votes": 25462
+     },
+     {
+      "short": "ANO",
+      "pct": 22.9,
+      "votes": 13525
+     },
+     {
+      "short": "SPD",
+      "pct": 6.53,
+      "votes": 3856
+     },
+     {
+      "short": "PRO",
+      "pct": 5.99,
+      "votes": 3539
+     },
+     {
+      "short": "Others",
+      "pct": 21.48,
+      "votes": 12688
+     }
+    ]
+   },
+   "CZ-VY": {
+    "total": 26586,
+    "results": [
+     {
+      "short": "ODS",
+      "pct": 39.59,
+      "votes": 10525
+     },
+     {
+      "short": "ANO",
+      "pct": 23.22,
+      "votes": 6172
+     },
+     {
+      "short": "SaR",
+      "pct": 17.27,
+      "votes": 4591
+     },
+     {
+      "short": "SPD",
+      "pct": 6.82,
+      "votes": 1813
+     },
+     {
+      "short": "Others",
+      "pct": 13.11,
+      "votes": 3485
+     }
+    ]
+   },
+   "CZ-ZL": {
+    "total": 81451,
+    "results": [
+     {
+      "short": "ANO",
+      "pct": 23.38,
+      "votes": 19044
+     },
+     {
+      "short": "KDU-ČSL",
+      "pct": 20.93,
+      "votes": 17044
+     },
+     {
+      "short": "ODS",
+      "pct": 19.19,
+      "votes": 15627
+     },
+     {
+      "short": "STAN",
+      "pct": 13.06,
+      "votes": 10638
+     },
+     {
+      "short": "SPD",
+      "pct": 7.92,
+      "votes": 6450
+     },
+     {
+      "short": "SEN 21",
+      "pct": 6.96,
+      "votes": 5667
+     },
+     {
+      "short": "Others",
+      "pct": 8.57,
+      "votes": 6981
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://volby.gov.cz/opendata/se2026/se2026_opendata.htm",
+   "https://volby.gov.cz/appdata/senat/20261009/odata/vysledky.xml",
+   "https://www.nssoud.cz/aktualne/tiskove-zpravy/detail/volebni-senat-nss-vyslovil-neplatnost-hlasovani-v-obou-kolech-voleb-do-senatu-parlamentu-cr-v-celem-volebnim-obvodu-zdar-nad-sazavou"
+  ],
+  "notes": "Official CSU open data (registry SE2026reg, polling-station data SE2026data, state of 2026-10-17), first round 9-10 October, 1110021 valid votes, grouped by nominating party (NSTRANA), so candidates of district coalitions count for the party that nominated them. Regions: municipality results summed into the 14 regions (Senate districts can cross region borders); regions in notUp had no Senate district voting. District 51 (Zdar nad Sazavou, 44386 votes) is excluded: the Supreme Administrative Court declared both rounds invalid on 2026-11-18 and the repeat vote has not been held."
+ },
+ "senate_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

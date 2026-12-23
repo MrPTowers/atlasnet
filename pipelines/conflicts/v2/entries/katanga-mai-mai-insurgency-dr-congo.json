@@ -1,0 +1,90 @@
+{
+ "id": "katanga-mai-mai-insurgency-dr-congo",
+ "aliases": [],
+ "ucdp": [
+  265
+ ],
+ "name": "DR Congo: Katanga Mai-Mai",
+ "type": "intrastate",
+ "countries": [
+  "DR Congo"
+ ],
+ "centre": [
+  26.5,
+  -9.5
+ ],
+ "start": {
+  "date": "2011-09",
+  "label": "Warlord Gédéon Kyungu escapes prison in Lubumbashi and a second phase of militia conflict begins in Katanga",
+  "src": "https://www.ecoi.net/en/file/local/1095206/1930_1401096604_kantaga-report-2014-final-english-22052014-001.pdf"
+ },
+ "roots": {
+  "date": "1960-07",
+  "label": "Katanga declares secession from the newly independent Congo",
+  "src": "https://www.ebsco.com/research-starters/history/katanga-province-secedes-congo-and-riots-ensue"
+ },
+ "phase": {
+  "date": "2026-09",
+  "label": "Government reports a resurgence of Mai-Mai Bakata Katanga attacks in Haut-Katanga and Haut-Lomami",
+  "src": "https://7sur7.cd/2026/09/13/le-gouvernement-alerte-sur-la-resurgence-des-attaques-des-mai-mai-bakata-katanga-dans-le"
+ },
+ "summary": "Government forces of the DR Congo fight Mai-Mai militias in Katanga, a loose network of militias that UCDP describes as advocating an independent Katanga. In 2026 militia attacks were reported in Haut-Katanga and Haut-Lomami, including an attack on the Upemba National Park headquarters at Lusinga (Mitwaba) in March, and the government reported a resurgence of Mai-Mai attacks in September 2026.",
+ "summarySrc": [
+  "https://actualite.cd/2026/09/12/grand-katanga-le-spectre-mai-mai-ressurgit-mitwaba-et-malemba-nkulu-alerte-le"
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "role": "blue",
+   "basis": "The General Assembly accepted the credentials of DR Congo's government for its 80th session (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "Government of DR Congo (FARDC)",
+     "n": "DR Congo",
+     "kind": "state",
+     "src": "https://actualite.cd/2026/10/27/haut-katanga-les-fardc-saisissent-un-arsenal-dans-des-campements-mai-mai"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "role": "red",
+   "basis": "Armed group fighting the government that holds DR Congo's UN seat (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "Mai Mai Kata Katanga",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://ucdp.uu.se/conflict/265"
+    }
+   ]
+  }
+ ],
+ "backers": [],
+ "support": [],
+ "casualties": [],
+ "control": {
+  "method": "none",
+  "asOf": null,
+  "rest": null,
+  "restSrc": null,
+  "srcName": null,
+  "src": null,
+  "licence": null,
+  "areas": []
+ },
+ "sources": [
+  "https://ucdp.uu.se/conflict/265",
+  "https://actualite.cd/2026/09/12/grand-katanga-le-spectre-mai-mai-ressurgit-mitwaba-et-malemba-nkulu-alerte-le",
+  "https://actualite.cd/2026/10/27/haut-katanga-les-fardc-saisissent-un-arsenal-dans-des-campements-mai-mai",
+  "https://mining.com/at-least-35-killed-in-attack-to-mining-hub-in-congo-75540/",
+  "https://www.ecoi.net/en/file/local/1095206/1930_1401096604_kantaga-report-2014-final-english-22052014-001.pdf",
+  "https://7sur7.cd/2026/09/13/le-gouvernement-alerte-sur-la-resurgence-des-attaques-des-mai-mai-bakata-katanga-dans-le",
+  "https://www.ebsco.com/research-starters/history/katanga-province-secedes-congo-and-riots-ensue"
+ ],
+ "frozenBasis": null,
+ "checked": "2026-12-05",
+ "notes": null
+}

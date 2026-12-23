@@ -1,0 +1,183 @@
+{
+ "job": "F1",
+ "items": [
+  {
+   "id": "israel-palestine",
+   "ask": "finding (start from the ICJ advisory opinion of 19 July 2024 and General Assembly resolution ES-10/24). Also `start`, `phase`, `roots` for the Israel–Palestine conflict as one entry (consider the 1967 occupation and 7 October 2023). Also `westbank`: {summary (2-3 neutral sentences on the current situation), summarySrc, casualties: rows {type: civilians_killed|killed_total|displaced_internal, value, period, asOf, srcName, src} from OCHA oPt or OHCHR with the newest figures for the West Bank including East Jerusalem}. Also `gaza`: the newest total of people reported killed since 7 October 2023 (killed_total row, naming who reports it, via OCHA) and displaced people. Side ids: a = Israel, b = Palestinian side.",
+   "current": [
+    {
+     "name": "Israel–Hamas war (Gaza)",
+     "countries": [
+      "Palestine",
+      "Israel"
+     ],
+     "start": {
+      "date": "2023-10-07",
+      "label": "Hamas-led attack on Israel from Gaza; Israel declares a state of war and strikes Gaza",
+      "src": "https://news.un.org/en/story/2023/10/1142012"
+     },
+     "roots": {
+      "date": "1948-05-15",
+      "label": "UCDP-recorded start of the wider Israeli-Palestinian conflict",
+      "src": "https://ucdp.uu.se/conflict/234"
+     },
+     "phase": {
+      "date": "2025-10",
+      "label": "US-mediated ceasefire in Gaza takes effect (month only; exact date not checked); strikes continued after it",
+      "src": "https://www.khaleejtimes.com/mena/foreign-peacekeepers-gaza-january-sources-say"
+     },
+     "summary": "Israel and Hamas and allied Palestinian armed groups remain in a fragile US-mediated ceasefire in Gaza that is nominally in place. Israeli strikes continue, Israel has not accepted the US-backed agreement and Israel wants Hamas disarmed first; a foreign stabilisation force is expected to be considered from January 2027.",
+     "sides": [
+      {
+       "id": "a",
+       "role": "grey1",
+       "parties": [
+        "Israel Defense Forces"
+       ]
+      },
+      {
+       "id": "b",
+       "role": "grey2",
+       "parties": [
+        "Hamas, Palestinian Mujahideen Movement, PIJ, PRC"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "israel-syria",
+   "ask": "finding on the Golan Heights (resolutions 242, 497 and the latest General Assembly resolution \"The Syrian Golan\") and on Israeli forces in Syria beyond it since December 2024; start, phase, roots; `summary` (2-3 neutral sentences covering the Golan and the fighting since December 2024) with summarySrc; UNDOF mandate as of today. Side ids: a = Israel, b = Syria.",
+   "current": [
+    {
+     "name": "Israel, Syria: Government of Syria",
+     "countries": [
+      "Syria"
+     ],
+     "start": {
+      "date": "1967-06-05",
+      "label": "start of the Israel-Syria conflict (UCDP date, 1967 war)",
+      "src": "https://ucdp.uu.se/conflict/302"
+     },
+     "roots": null,
+     "phase": {
+      "date": "2024-12-08",
+      "label": "after the fall of the Assad government, Israeli forces move into the UNDOF buffer zone and beyond",
+      "src": "https://english.aawsat.com/arab-world/5279543-israel-imposes-undeclared-buffer-zone-southern-syria"
+     },
+     "summary": "Israeli forces have remained in and beyond the UN buffer zone on the Golan Heights and in southern Syria since the fall of the Assad government in December 2024, and have carried out ground incursions, mainly in Quneitra and Daraa in 2026. Israel has said it will keep forces in the buffer zone for security reasons; Syria demands full withdrawal and says it remains committed to the 1974 Disengagement Agreement. UNDOF's mandate was renewed through 31 December 2026.",
+     "sides": [
+      {
+       "id": "a",
+       "role": "grey1",
+       "parties": [
+        "Israel Defense Forces"
+       ]
+      },
+      {
+       "id": "b",
+       "role": "grey2",
+       "parties": [
+        "Syrian Armed Forces (Government of Syria)"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Golan Heights",
+     "countries": [
+      "Syria"
+     ],
+     "start": null,
+     "roots": null,
+     "phase": null,
+     "summary": "Israel has held the Syrian Golan Heights since the 1967 war, and the 1981 Golan Heights Law applied Israeli law there, which the Security Council condemned in resolution 497. UNDOF continues to monitor the ceasefire and the area of separation, and its mandate was renewed on 25 June 2026 until 31 December 2026.",
+     "sides": [
+      {
+       "id": "a",
+       "role": "grey1",
+       "parties": [
+        "Israel"
+       ]
+      },
+      {
+       "id": "b",
+       "role": "grey2",
+       "parties": [
+        "Syria"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "israel-hezbollah-war",
+   "ask": "start, phase, roots, finding (only on Israeli forces in Lebanon since 2024 or 2026; resolutions 425, 1701 and later). Side ids as in current.",
+   "current": [
+    {
+     "name": "Israel–Hezbollah war",
+     "countries": [
+      "Lebanon",
+      "Israel"
+     ],
+     "start": {
+      "date": "2026-03",
+      "label": "Israel and Hezbollah hostilities escalate across Lebanon (OCHA flash update no. 1, 5 March 2026)",
+      "src": "https://reliefweb.int/report/lebanon/lebanon-flash-update-1-escalation-hostilities-lebanon-5-march-2026"
+     },
+     "roots": null,
+     "phase": null,
+     "summary": "Israel and Hezbollah have fought across Lebanon since the March 2026 escalation. In early June 2026 the UN Security Council met after Israel's deepest advance into Lebanon in over 20 years; UN officials said Israeli forces north of the Blue Line violate Lebanon's sovereignty and Resolution 1701 and called for Hezbollah and other non-state groups to disarm. UNICEF reports a ceasefire framework from 26 June 2026 and a partial decrease in hostilities by mid-year, but the humanitarian situation remains volatile.",
+     "sides": [
+      {
+       "id": "a",
+       "role": "grey1",
+       "parties": [
+        "Israel"
+       ]
+      },
+      {
+       "id": "b",
+       "role": "grey2",
+       "parties": [
+        "Hezbollah"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Iran–Israel conflict: Lebanon front",
+     "countries": [
+      "Lebanon"
+     ],
+     "start": {
+      "date": "2026-03-02",
+      "label": "Hezbollah joins the wider conflict; escalation in Lebanon begins (Lebanon's health ministry dates the escalation from March 2)",
+      "src": "https://www.vaticannews.va/en/world/news/2026-05/lebanon-israel-war-attacks-displacement-humanitarian-iran-us.print.html"
+     },
+     "roots": null,
+     "phase": null,
+     "summary": "Israel and Hezbollah are fighting in southern Lebanon and across Lebanon, within a wider conflict involving Iran and the United States. Israeli strikes and ground operations continued into June 2026 despite a reported US-Iran deal, and Lebanon and Israel have held direct talks in Washington since April.",
+     "sides": [
+      {
+       "id": "a",
+       "role": "grey1",
+       "parties": [
+        "Iran"
+       ]
+      },
+      {
+       "id": "b",
+       "role": "grey2",
+       "parties": [
+        "Israel Defense Forces"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

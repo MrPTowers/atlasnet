@@ -1,0 +1,91 @@
+{
+ "id": "mozambique-islamic-state-insurgency-in-cabo-delgado",
+ "aliases": [],
+ "ucdp": [
+  14845
+ ],
+ "name": "Mozambique: Cabo Delgado insurgency",
+ "type": "internationalized",
+ "countries": [
+  "Mozambique"
+ ],
+ "centre": [
+  40.0,
+  -12.3
+ ],
+ "start": {
+  "date": "2019-06-04",
+  "label": "start recorded by the Uppsala conflict database",
+  "src": "https://ucdp.uu.se/conflict/14845"
+ },
+ "roots": null,
+ "phase": null,
+ "summary": "The Islamic State affiliate in Mozambique (ISM) continues attacks in Cabo Delgado, which in 2026 spread to all 17 districts of the province and into western Niassa. Mozambican government forces, with Rwandan forces deployed in the province, respond to the attacks, and civilians are targeted and displaced.",
+ "summarySrc": [
+  "https://acleddata.com/update/mozambique-conflict-monitor-update-october-2026",
+  "https://aljazeera.com/news/2026/8/26/why-northern-mozambiques-surging-violence-is-worsening-displacement-crisis"
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "role": "blue",
+   "basis": "The General Assembly accepted the credentials of Mozambique's government for its 80th session (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "Government of Mozambique",
+     "n": "Mozambique",
+     "kind": "state",
+     "src": "https://ucdp.uu.se/conflict/14845"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "role": "red",
+   "basis": "Armed group fighting the government that holds Mozambique's UN seat (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "Islamic State Mozambique",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://acleddata.com/report/preaching-coercion-and-sectarianism-how-islamic-state-building-stronghold-mozambique"
+    }
+   ]
+  }
+ ],
+ "backers": [
+  {
+   "n": "Rwanda",
+   "side": "a",
+   "kind": "troops",
+   "from": null,
+   "to": null,
+   "src": "https://acleddata.com/update/mozambique-conflict-monitor-update-6-may-2026"
+  }
+ ],
+ "support": [],
+ "casualties": [],
+ "control": {
+  "method": "none",
+  "asOf": null,
+  "rest": null,
+  "restSrc": null,
+  "srcName": null,
+  "src": null,
+  "licence": null,
+  "areas": []
+ },
+ "sources": [
+  "https://ucdp.uu.se/conflict/14845",
+  "https://acleddata.com/update/mozambique-conflict-monitor-update-october-2026",
+  "https://acleddata.com/update/mozambique-conflict-monitor-update-6-may-2026",
+  "https://acleddata.com/update/mozambique-conflict-monitor-update-17-june-2026",
+  "https://aljazeera.com/news/2026/8/26/why-northern-mozambiques-surging-violence-is-worsening-displacement-crisis",
+  "https://acleddata.com/expert-comment/why-islamic-state-mozambique-expanding-its-reach-niassa"
+ ],
+ "frozenBasis": null,
+ "checked": "2026-12-05",
+ "notes": null
+}

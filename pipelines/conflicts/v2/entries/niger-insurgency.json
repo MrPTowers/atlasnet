@@ -1,0 +1,114 @@
+{
+ "id": "niger-insurgency",
+ "aliases": [
+  "niger-islamic-state-sahel-insurgency",
+  "niger-jnim-insurgency-and-islamic-state-sahel-attacks"
+ ],
+ "ucdp": [
+  13639,
+  430
+ ],
+ "name": "Niger: jihadist insurgency",
+ "type": "internationalized",
+ "countries": [
+  "Niger"
+ ],
+ "centre": [
+  1.5,
+  14.2
+ ],
+ "start": {
+  "date": "2015-02-06",
+  "label": "Boko Haram launches its first major attack in Niger, on the southeastern border",
+  "src": "https://data.unhcr.org/en/news/11190"
+ },
+ "roots": null,
+ "phase": {
+  "date": "2023-07",
+  "label": "Armed attacks rise after the army seizes power and French and US troops later leave",
+  "src": "https://www.aljazeera.com/news/2026/2/11/are-drones-ai-making-it-harder-to-fight-armed-groups-in-the-sahel"
+ },
+ "summary": "Niger's government is fighting the Islamic State Sahel Province and JNIM, mainly in the western Tillabéri and Tahoua regions. In 2026 both carried out major attacks on army bases, and Niamey's airport and air base were attacked. Human Rights Watch documented killings of villagers by the Islamic State Sahel Province.",
+ "summarySrc": [
+  "https://www.hrw.org/news/2026/02/12/niger-islamist-armed-group-massacres-villagers-in-west",
+  "https://www.fdd.org/analysis/2026/02/01/islamic-state-claims-assault-on-airport-in-nigers-capital/",
+  "https://dni.gov/nctc/terrorist_groups/isis_sahel.html",
+  "https://www.criticalthreats.org/analysis/jnim-alqaeda-issp-isis-niger",
+  "https://www.africanews.com/2026/03/13/nearly-1300-killed-in-nigers-tillaberi-as-jihadist-attacks-surge/"
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "role": "blue",
+   "basis": "The General Assembly accepted the credentials of Niger's government for its 80th session (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "Government of Niger",
+     "n": "Niger",
+     "kind": "state",
+     "src": "https://www.hrw.org/news/2026/02/12/niger-islamist-armed-group-massacres-villagers-in-west"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "role": "red",
+   "basis": "Armed group fighting the government that holds Niger's UN seat (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "Islamic State Sahel Province (ISSP)",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://dni.gov/nctc/terrorist_groups/isis_sahel.html"
+    },
+    {
+     "name": "JNIM",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://www.criticalthreats.org/analysis/jnim-alqaeda-issp-isis-niger"
+    }
+   ]
+  }
+ ],
+ "backers": [],
+ "support": [],
+ "casualties": [
+  {
+   "type": "civilians_killed",
+   "value": 30,
+   "low": null,
+   "high": null,
+   "period": "2026-01-18 to 2026-01-26 (two attacks in western Niger)",
+   "asOf": "2026-02-12",
+   "srcName": "Human Rights Watch",
+   "src": "https://www.hrw.org/news/2026/02/12/niger-islamist-armed-group-massacres-villagers-in-west"
+  }
+ ],
+ "control": {
+  "method": "none",
+  "asOf": null,
+  "rest": null,
+  "restSrc": null,
+  "srcName": null,
+  "src": null,
+  "licence": null,
+  "areas": []
+ },
+ "sources": [
+  "https://www.hrw.org/news/2026/02/12/niger-islamist-armed-group-massacres-villagers-in-west",
+  "https://www.fdd.org/analysis/2026/02/01/islamic-state-claims-assault-on-airport-in-nigers-capital/",
+  "https://dni.gov/nctc/terrorist_groups/isis_sahel.html",
+  "https://thesoufancenter.org/wp-content/uploads/2026/06/TSC-IssueBrief-The-Islamic-States-Growing-Footprint-in-the-Sahel.pdf",
+  "https://www.criticalthreats.org/analysis/jnim-alqaeda-issp-isis-niger",
+  "https://ucdp.uu.se/conflict/430",
+  "https://www.africanews.com/2026/03/13/nearly-1300-killed-in-nigers-tillaberi-as-jihadist-attacks-surge/",
+  "https://www.acaps.org/fileadmin/Data_Product/Main_media/20260312_ACAPS_Niger_-_Violence_against_civilians_in_western_regions_.pdf",
+  "https://data.unhcr.org/en/news/11190",
+  "https://www.aljazeera.com/news/2026/2/11/are-drones-ai-making-it-harder-to-fight-armed-groups-in-the-sahel"
+ ],
+ "frozenBasis": null,
+ "checked": "2026-12-05",
+ "notes": null
+}

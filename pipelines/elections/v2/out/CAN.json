@@ -1,0 +1,528 @@
+{
+ "iso3": "CAN",
+ "country": "Canada",
+ "legislative": {
+  "name": "2025 Canadian federal election",
+  "date": "2025-04-28",
+  "body": "House of Commons",
+  "vote": "single-member constituencies (first-past-the-post); figures are popular-vote totals of valid votes by political affiliation, by province/territory",
+  "certified": "Official Voting Results published by Elections Canada (Terrebonne result annulled by the Supreme Court of Canada in Feb 2026; by-election held 13 Apr 2026)",
+  "sourceType": "official",
+  "national": [
+   {
+    "party": "Liberal Party of Canada",
+    "short": "LPC",
+    "pct": 43.76,
+    "votes": 8595488,
+    "color": "#EA6D6A"
+   },
+   {
+    "party": "Conservative Party of Canada",
+    "short": "CPC",
+    "pct": 41.31,
+    "votes": 8113484,
+    "color": "#6495ED"
+   },
+   {
+    "party": "Bloc Québécois",
+    "short": "BQ",
+    "pct": 6.29,
+    "votes": 1236349,
+    "color": "#87CEFA"
+   },
+   {
+    "party": "New Democratic Party",
+    "short": "NDP",
+    "pct": 6.29,
+    "votes": 1234673,
+    "color": "#f08a6c"
+   },
+   {
+    "party": "Green Party of Canada",
+    "short": "GPC",
+    "pct": 1.22,
+    "votes": 238892,
+    "color": "#99C955"
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 1.13,
+    "votes": 222777,
+    "color": "#5B636B"
+   }
+  ],
+  "regions": {
+   "CA-NL": {
+    "total": 278007,
+    "results": [
+     {
+      "short": "LPC",
+      "pct": 54.12,
+      "votes": 150458
+     },
+     {
+      "short": "CPC",
+      "pct": 39.66,
+      "votes": 110259
+     },
+     {
+      "short": "NDP",
+      "pct": 5.51,
+      "votes": 15319
+     },
+     {
+      "short": "GPC",
+      "pct": 0.11,
+      "votes": 299
+     },
+     {
+      "short": "Others",
+      "pct": 0.6,
+      "votes": 1672
+     }
+    ]
+   },
+   "CA-PE": {
+    "total": 97241,
+    "results": [
+     {
+      "short": "LPC",
+      "pct": 57.6,
+      "votes": 56011
+     },
+     {
+      "short": "CPC",
+      "pct": 36.86,
+      "votes": 35846
+     },
+     {
+      "short": "NDP",
+      "pct": 2.43,
+      "votes": 2367
+     },
+     {
+      "short": "GPC",
+      "pct": 2.23,
+      "votes": 2170
+     },
+     {
+      "short": "Others",
+      "pct": 0.87,
+      "votes": 847
+     }
+    ]
+   },
+   "CA-NS": {
+    "total": 578543,
+    "results": [
+     {
+      "short": "LPC",
+      "pct": 57.45,
+      "votes": 332354
+     },
+     {
+      "short": "CPC",
+      "pct": 35.27,
+      "votes": 204051
+     },
+     {
+      "short": "NDP",
+      "pct": 5.08,
+      "votes": 29413
+     },
+     {
+      "short": "GPC",
+      "pct": 0.94,
+      "votes": 5448
+     },
+     {
+      "short": "Others",
+      "pct": 1.26,
+      "votes": 7277
+     }
+    ]
+   },
+   "CA-NB": {
+    "total": 467778,
+    "results": [
+     {
+      "short": "LPC",
+      "pct": 53.59,
+      "votes": 250659
+     },
+     {
+      "short": "CPC",
+      "pct": 40.71,
+      "votes": 190429
+     },
+     {
+      "short": "NDP",
+      "pct": 2.91,
+      "votes": 13626
+     },
+     {
+      "short": "GPC",
+      "pct": 1.71,
+      "votes": 7982
+     },
+     {
+      "short": "Others",
+      "pct": 1.09,
+      "votes": 5082
+     }
+    ]
+   },
+   "CA-QC": {
+    "total": 4470702,
+    "results": [
+     {
+      "short": "LPC",
+      "pct": 42.59,
+      "votes": 1904206
+     },
+     {
+      "short": "CPC",
+      "pct": 23.28,
+      "votes": 1040992
+     },
+     {
+      "short": "BQ",
+      "pct": 27.65,
+      "votes": 1236349
+     },
+     {
+      "short": "NDP",
+      "pct": 4.49,
+      "votes": 200900
+     },
+     {
+      "short": "GPC",
+      "pct": 0.91,
+      "votes": 40795
+     },
+     {
+      "short": "Others",
+      "pct": 1.06,
+      "votes": 47460
+     }
+    ]
+   },
+   "CA-ON": {
+    "total": 7588695,
+    "results": [
+     {
+      "short": "LPC",
+      "pct": 49.16,
+      "votes": 3730652
+     },
+     {
+      "short": "CPC",
+      "pct": 43.81,
+      "votes": 3324929
+     },
+     {
+      "short": "NDP",
+      "pct": 4.85,
+      "votes": 367819
+     },
+     {
+      "short": "GPC",
+      "pct": 1.13,
+      "votes": 85907
+     },
+     {
+      "short": "Others",
+      "pct": 1.05,
+      "votes": 79388
+     }
+    ]
+   },
+   "CA-MB": {
+    "total": 641037,
+    "results": [
+     {
+      "short": "LPC",
+      "pct": 40.73,
+      "votes": 261113
+     },
+     {
+      "short": "CPC",
+      "pct": 46.41,
+      "votes": 297510
+     },
+     {
+      "short": "NDP",
+      "pct": 11.03,
+      "votes": 70685
+     },
+     {
+      "short": "GPC",
+      "pct": 0.71,
+      "votes": 4579
+     },
+     {
+      "short": "Others",
+      "pct": 1.12,
+      "votes": 7150
+     }
+    ]
+   },
+   "CA-SK": {
+    "total": 561519,
+    "results": [
+     {
+      "short": "LPC",
+      "pct": 26.61,
+      "votes": 149397
+     },
+     {
+      "short": "CPC",
+      "pct": 64.56,
+      "votes": 362495
+     },
+     {
+      "short": "NDP",
+      "pct": 7.55,
+      "votes": 42378
+     },
+     {
+      "short": "GPC",
+      "pct": 0.51,
+      "votes": 2869
+     },
+     {
+      "short": "Others",
+      "pct": 0.78,
+      "votes": 4380
+     }
+    ]
+   },
+   "CA-AB": {
+    "total": 2267230,
+    "results": [
+     {
+      "short": "LPC",
+      "pct": 27.87,
+      "votes": 631929
+     },
+     {
+      "short": "CPC",
+      "pct": 63.61,
+      "votes": 1442094
+     },
+     {
+      "short": "NDP",
+      "pct": 6.27,
+      "votes": 142198
+     },
+     {
+      "short": "GPC",
+      "pct": 0.39,
+      "votes": 8944
+     },
+     {
+      "short": "Others",
+      "pct": 1.86,
+      "votes": 42065
+     }
+    ]
+   },
+   "CA-BC": {
+    "total": 2644069,
+    "results": [
+     {
+      "short": "LPC",
+      "pct": 41.79,
+      "votes": 1105033
+     },
+     {
+      "short": "CPC",
+      "pct": 41.17,
+      "votes": 1088655
+     },
+     {
+      "short": "NDP",
+      "pct": 13.0,
+      "votes": 343670
+     },
+     {
+      "short": "GPC",
+      "pct": 3.0,
+      "votes": 79255
+     },
+     {
+      "short": "Others",
+      "pct": 1.04,
+      "votes": 27456
+     }
+    ]
+   },
+   "CA-YT": {
+    "total": 22636,
+    "results": [
+     {
+      "short": "LPC",
+      "pct": 53.05,
+      "votes": 12009
+     },
+     {
+      "short": "CPC",
+      "pct": 38.52,
+      "votes": 8719
+     },
+     {
+      "short": "NDP",
+      "pct": 6.34,
+      "votes": 1434
+     },
+     {
+      "short": "GPC",
+      "pct": 2.09,
+      "votes": 474
+     }
+    ]
+   },
+   "CA-NT": {
+    "total": 16549,
+    "results": [
+     {
+      "short": "LPC",
+      "pct": 53.51,
+      "votes": 8855
+     },
+     {
+      "short": "CPC",
+      "pct": 33.31,
+      "votes": 5513
+     },
+     {
+      "short": "NDP",
+      "pct": 12.15,
+      "votes": 2011
+     },
+     {
+      "short": "GPC",
+      "pct": 1.03,
+      "votes": 170
+     }
+    ]
+   },
+   "CA-NU": {
+    "total": 7657,
+    "results": [
+     {
+      "short": "LPC",
+      "pct": 36.72,
+      "votes": 2812
+     },
+     {
+      "short": "CPC",
+      "pct": 26.02,
+      "votes": 1992
+     },
+     {
+      "short": "NDP",
+      "pct": 37.26,
+      "votes": 2853
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://www.elections.ca/res/rep/off/ovrGE45/62/table8E.html",
+   "https://www.elections.ca/res/rep/off/ovrGE45/62/table3E.html"
+  ],
+  "notes": "Newer election check: no federal general election since 28 Apr 2025 (enr.elections.ca now shows only the 7 Dec 2026 by-elections). National and regional figures re-read from Elections Canada's official table 'Number of valid votes by political affiliation' (table8E); every national figure matched the previous file. Provincial pcts and votes computed in python from that table; Others = all other parties, independents and no-affiliation (PPC 0.70% is below 1%). Regions: all 13 filled. The official table keeps the original Terrebonne votes (seat annulled, by-election later). Wikipedia page was not needed for the figures."
+ },
+ "presidential_reason": "Canada's head of state is the monarch; the head of government is not directly elected.",
+ "legislative_reason": "",
+ "presidential": null,
+ "changes": [
+  {
+   "election": "legislative",
+   "what": "CA-NL regional shares (source to 2 decimals; old values were rounded to 1): LPC 54.0->54.12",
+   "old": null,
+   "new": null,
+   "source": "https://www.elections.ca/res/rep/off/ovrGE45/62/table8E.html"
+  },
+  {
+   "election": "legislative",
+   "what": "CA-PE regional shares (source to 2 decimals; old values were rounded to 1): LPC 57.5->57.6; NDP 2.5->2.43",
+   "old": null,
+   "new": null,
+   "source": "https://www.elections.ca/res/rep/off/ovrGE45/62/table8E.html"
+  },
+  {
+   "election": "legislative",
+   "what": "CA-NS regional shares (source to 2 decimals; old values were rounded to 1): LPC 57.2->57.45; CPC 35.2->35.27; NDP 5.2->5.08; Others 1.4->1.26",
+   "old": null,
+   "new": null,
+   "source": "https://www.elections.ca/res/rep/off/ovrGE45/62/table8E.html"
+  },
+  {
+   "election": "legislative",
+   "what": "CA-NB regional shares (source to 2 decimals; old values were rounded to 1): LPC 53.4->53.59; CPC 40.8->40.71",
+   "old": null,
+   "new": null,
+   "source": "https://www.elections.ca/res/rep/off/ovrGE45/62/table8E.html"
+  },
+  {
+   "election": "legislative",
+   "what": "CA-QC regional shares (source to 2 decimals; old values were rounded to 1): BQ 27.7->27.65",
+   "old": null,
+   "new": null,
+   "source": "https://www.elections.ca/res/rep/off/ovrGE45/62/table8E.html"
+  },
+  {
+   "election": "legislative",
+   "what": "CA-ON regional shares (source to 2 decimals; old values were rounded to 1): LPC 49.0->49.16; NDP 4.9->4.85; GPC 1.2->1.13; Others 1.1->1.05",
+   "old": null,
+   "new": null,
+   "source": "https://www.elections.ca/res/rep/off/ovrGE45/62/table8E.html"
+  },
+  {
+   "election": "legislative",
+   "what": "CA-MB regional shares (source to 2 decimals; old values were rounded to 1): LPC 40.8->40.73; CPC 46.3->46.41",
+   "old": null,
+   "new": null,
+   "source": "https://www.elections.ca/res/rep/off/ovrGE45/62/table8E.html"
+  },
+  {
+   "election": "legislative",
+   "what": "CA-SK regional shares (source to 2 decimals; old values were rounded to 1): GPC 0.6->0.51",
+   "old": null,
+   "new": null,
+   "source": "https://www.elections.ca/res/rep/off/ovrGE45/62/table8E.html"
+  },
+  {
+   "election": "legislative",
+   "what": "CA-AB regional shares (source to 2 decimals; old values were rounded to 1): CPC 63.5->63.61",
+   "old": null,
+   "new": null,
+   "source": "https://www.elections.ca/res/rep/off/ovrGE45/62/table8E.html"
+  },
+  {
+   "election": "legislative",
+   "what": "CA-BC regional shares (source to 2 decimals; old values were rounded to 1): CPC 41.0->41.17; Others 1.1->1.04",
+   "old": null,
+   "new": null,
+   "source": "https://www.elections.ca/res/rep/off/ovrGE45/62/table8E.html"
+  },
+  {
+   "election": "legislative",
+   "what": "CA-YT regional shares (source to 2 decimals; old values were rounded to 1): LPC 53.1->53.05",
+   "old": null,
+   "new": null,
+   "source": "https://www.elections.ca/res/rep/off/ovrGE45/62/table8E.html"
+  },
+  {
+   "election": "legislative",
+   "what": "added regional vote counts and totals for all 13 provinces/territories (previously percentages only)",
+   "old": null,
+   "new": null,
+   "source": "https://www.elections.ca/res/rep/off/ovrGE45/62/table8E.html"
+  }
+ ],
+ "checked": "2026-12-22"
+}

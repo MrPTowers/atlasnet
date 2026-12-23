@@ -1,0 +1,433 @@
+{
+ "job": "R12",
+ "countries": [
+  {
+   "iso3": "VEN",
+   "country": "Venezuela",
+   "regions": [
+    {
+     "id": "VE-Y",
+     "name": "Delta Amacuro",
+     "also": [
+      "Territorio Federal Delta Amacuro"
+     ]
+    },
+    {
+     "id": "VE-F",
+     "name": "Bolívar",
+     "also": [
+      "Estado Bolivar"
+     ]
+    },
+    {
+     "id": "VE-Z",
+     "name": "Amazonas",
+     "also": [
+      "Estado Amazonas"
+     ]
+    },
+    {
+     "id": "VE-V",
+     "name": "Zulia",
+     "also": [
+      "Estado Zulia"
+     ]
+    },
+    {
+     "id": "VE-S",
+     "name": "Táchira",
+     "also": [
+      "Estado Tachira",
+      "Tachira"
+     ]
+    },
+    {
+     "id": "VE-C",
+     "name": "Apure",
+     "also": [
+      "Estado Apure"
+     ]
+    },
+    {
+     "id": "VE-L",
+     "name": "Mérida",
+     "also": [
+      "Estado Merida",
+      "Merida"
+     ]
+    },
+    {
+     "id": "VE-T",
+     "name": "Trujillo",
+     "also": [
+      "Estado Trujillo"
+     ]
+    },
+    {
+     "id": "VE-I",
+     "name": "Falcón",
+     "also": [
+      "Estado Falcon"
+     ]
+    },
+    {
+     "id": "VE-U",
+     "name": "Yaracuy",
+     "also": [
+      "Estado Yaracuy"
+     ]
+    },
+    {
+     "id": "VE-G",
+     "name": "Carabobo",
+     "also": [
+      "Estado Carabobo"
+     ]
+    },
+    {
+     "id": "VE-D",
+     "name": "Aragua",
+     "also": [
+      "Estado Aragua"
+     ]
+    },
+    {
+     "id": "VE-X",
+     "name": "Vargas",
+     "also": [
+      "Estado Vargas",
+      "Vargas state"
+     ]
+    },
+    {
+     "id": "VE-M",
+     "name": "Miranda",
+     "also": [
+      "Estado Miranda"
+     ]
+    },
+    {
+     "id": "VE-B",
+     "name": "Anzoátegui",
+     "also": [
+      "Estado Anzoategui"
+     ]
+    },
+    {
+     "id": "VE-R",
+     "name": "Sucre",
+     "also": [
+      "Estado Sucre"
+     ]
+    },
+    {
+     "id": "VE-N",
+     "name": "Monagas",
+     "also": [
+      "Estado Monagas"
+     ]
+    },
+    {
+     "id": "VE-O",
+     "name": "Nueva Esparta",
+     "also": [
+      "Estado Nueva Esparta"
+     ]
+    },
+    {
+     "id": "VE-W",
+     "name": "Dependencias Federales",
+     "also": [
+      "Federal Dependencies"
+     ]
+    },
+    {
+     "id": "VEN-20",
+     "name": null,
+     "also": []
+    },
+    {
+     "id": "VE-J",
+     "name": "Guárico",
+     "also": [
+      "Estado Guarico",
+      "Guárico State"
+     ]
+    },
+    {
+     "id": "VE-H",
+     "name": "Cojedes",
+     "also": [
+      "Estado Cojedes"
+     ]
+    },
+    {
+     "id": "VE-A",
+     "name": "Distrito Capital",
+     "also": [
+      "Capital"
+     ]
+    },
+    {
+     "id": "VE-E",
+     "name": "Barinas",
+     "also": [
+      "Estado Barinas"
+     ]
+    },
+    {
+     "id": "VE-K",
+     "name": "Lara",
+     "also": [
+      "Estado Lara"
+     ]
+    },
+    {
+     "id": "VE-P",
+     "name": "Portuguesa",
+     "also": [
+      "Estado Portuguesa"
+     ]
+    }
+   ],
+   "lead": "2023 Essequibo"
+  },
+  {
+   "iso3": "PLW",
+   "country": "Palau",
+   "regions": [
+    {
+     "id": "PW-350",
+     "name": "Peleliu",
+     "also": [
+      "State of Peleliu"
+     ]
+    },
+    {
+     "id": "PW-150",
+     "name": "Koror",
+     "also": [
+      "State of Koror"
+     ]
+    },
+    {
+     "id": "PW-227",
+     "name": "Ngeremlengui",
+     "also": [
+      "State of Ngeremlengui"
+     ]
+    },
+    {
+     "id": "PW-224",
+     "name": "Ngatpang",
+     "also": [
+      "State of Ngatpang"
+     ]
+    },
+    {
+     "id": "PW-002",
+     "name": "Aimeliik",
+     "also": [
+      "State of Aimeliik"
+     ]
+    },
+    {
+     "id": "PW-004",
+     "name": "Airai",
+     "also": [
+      "State of Airai"
+     ]
+    },
+    {
+     "id": "PW-226",
+     "name": "Ngchesar",
+     "also": [
+      "State of Ngchesar"
+     ]
+    },
+    {
+     "id": "PW-212",
+     "name": "Melekeok",
+     "also": [
+      "State of Melekeok"
+     ]
+    },
+    {
+     "id": "PW-228",
+     "name": "Ngiwal",
+     "also": [
+      "State of Ngiwal"
+     ]
+    },
+    {
+     "id": "PW-214",
+     "name": "Ngaraard",
+     "also": [
+      "State of Ngaraard"
+     ]
+    },
+    {
+     "id": "PW-218",
+     "name": "Ngarchelong",
+     "also": [
+      "State of Ngarchelong"
+     ]
+    },
+    {
+     "id": "PW-222",
+     "name": "Ngardmau",
+     "also": [
+      "State of Ngardmau"
+     ]
+    },
+    {
+     "id": "PW-050",
+     "name": "Hatobohei",
+     "also": [
+      "Hatohobei",
+      "State of Hatohobei"
+     ]
+    },
+    {
+     "id": "PW-370",
+     "name": "Sonsorol",
+     "also": [
+      "State of Sonsorol"
+     ]
+    },
+    {
+     "id": "PW-010",
+     "name": "Angaur",
+     "also": [
+      "State of Angaur"
+     ]
+    },
+    {
+     "id": "PW-100",
+     "name": "Kayangel",
+     "also": [
+      "State of Kayangel"
+     ]
+    }
+   ],
+   "lead": "2020 or 2024 constitutional"
+  },
+  {
+   "iso3": "BOL",
+   "country": "Bolivia",
+   "regions": [
+    {
+     "id": "BO-L",
+     "name": "La Paz",
+     "also": [
+      "Departamento de La Paz"
+     ]
+    },
+    {
+     "id": "BO-O",
+     "name": "Oruro",
+     "also": [
+      "Departamento de Oruro"
+     ]
+    },
+    {
+     "id": "BO-P",
+     "name": "Potosí",
+     "also": [
+      "Departamento de Potosi"
+     ]
+    },
+    {
+     "id": "BO-T",
+     "name": "Tarija",
+     "also": [
+      "Departamento de Tarija"
+     ]
+    },
+    {
+     "id": "BO-S",
+     "name": "Santa Cruz",
+     "also": [
+      "Departamento de Santa Cruz"
+     ]
+    },
+    {
+     "id": "BO-H",
+     "name": "Chuquisaca",
+     "also": [
+      "Departamento de Chuquisaca"
+     ]
+    },
+    {
+     "id": "BO-N",
+     "name": "Pando",
+     "also": [
+      "Departamento de Pando",
+      "colonial territories",
+      "madre de dios",
+      "territorio nacional de colonias"
+     ]
+    },
+    {
+     "id": "BO-B",
+     "name": "El Beni",
+     "also": [
+      "Beni",
+      "Departamento del Beni"
+     ]
+    },
+    {
+     "id": "BO-C",
+     "name": "Cochabamba",
+     "also": [
+      "Departamento de Cochabamba"
+     ]
+    }
+   ],
+   "lead": "2016 constitutional"
+  },
+  {
+   "iso3": "IRL",
+   "country": "Ireland",
+   "regions": [
+    {
+     "id": "IRL-1",
+     "name": "Ulster",
+     "also": [
+      "County Donegal",
+      "Donegal",
+      "Dún na nGall",
+      "Tyrconnel"
+     ]
+    },
+    {
+     "id": "IRL-2",
+     "name": "Connacht",
+     "also": [
+      "County Leitrim",
+      "Leitrim",
+      "Liatroim"
+     ]
+    },
+    {
+     "id": "IRL-3",
+     "name": "Leinster",
+     "also": [
+      "Louth",
+      "Lu",
+      "Lú"
+     ]
+    },
+    {
+     "id": "IRL-4",
+     "name": "Munster",
+     "also": [
+      "Port Láirge",
+      "Waterford"
+     ]
+    }
+   ],
+   "lead": "2024 (39th/40th amendments) or later"
+  }
+ ]
+}

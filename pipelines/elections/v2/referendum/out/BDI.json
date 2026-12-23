@@ -1,0 +1,41 @@
+{
+ "iso3": "BDI",
+ "country": "Burundi",
+ "referendum": {
+  "name": "2018 Burundian constitutional referendum",
+  "date": "2018-05-17",
+  "question": "Adopt a new constitution, with seven-year presidential terms and the post of prime minister restored?",
+  "turnout": 96.19,
+  "rule": "",
+  "outcome": "approved",
+  "others": [],
+  "context": "Held amid widespread abuse and intimidation, Human Rights Watch said",
+  "contextSource": "https://www.hrw.org/news/2018/05/18/burundi-killings-abuse-ahead-referendum",
+  "newerUncertified": "",
+  "certified": "2018-05-31, Constitutional Court (ruling RCCB 356)",
+  "sourceType": "official",
+  "national": [
+   {
+    "party": "Yes",
+    "short": "Yes",
+    "pct": 79.08,
+    "votes": 3359493
+   },
+   {
+    "party": "No",
+    "short": "No",
+    "pct": 20.92,
+    "votes": 888564
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://web.archive.org/web/20180612142415/https://www.ceniburundi.bi/IMG/pdf/rcc356-2.pdf",
+   "https://en.wikipedia.org/wiki/2018_Burundian_constitutional_referendum"
+  ],
+  "notes": "Constitutional Court final results (scanned ruling, read from its text layer; figures agree with Wikipedia): registered 4,768,154, voted 4,586,730 (96.19%), Yes 3,359,493 (73.24% of voters), No 888,564 (19.37%), null 188,283 (4.10%), 'abstentions' 150,404 (3.27%, counted among those who voted). Null plus abstentions (7.4%) are left out; shares are of Yes+No. An opposition coalition (CNARED) called for a boycott (Wikipedia). No later national referendum found (Elections in Burundi). regions: {}: the ruling is national only; no provincial breakdown found (the CENI archive listing for 2018 shows none; fr.wikipedia has none)."
+ },
+ "referendum_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

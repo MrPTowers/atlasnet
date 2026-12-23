@@ -1,0 +1,50 @@
+{
+ "iso3": "MRT",
+ "country": "Mauritania",
+ "referendum": {
+  "name": "2017 Mauritanian constitutional referendum",
+  "date": "2017-08-05",
+  "question": "Approve the revision of Article 8 of the Constitution, adding red bands to the national flag?",
+  "turnout": 53.75,
+  "rule": "",
+  "outcome": "approved",
+  "others": [
+   "Institutions, including abolishing the Senate: Yes 85.67%, Neutral 4.31%, No 10.02% (provisional)"
+  ],
+  "context": "Main opposition parties boycotted the vote",
+  "contextSource": "https://afrique.le360.ma/mauritanie/politique/2017/08/16/14298-mauritanie-le-president-promulgue-la-suppression-du-senat-14298/",
+  "newerUncertified": "",
+  "certified": "2017-08-15, Constitutional Council (final counts not found)",
+  "sourceType": "other",
+  "national": [
+   {
+    "party": "Yes",
+    "short": "Yes",
+    "pct": 85.61,
+    "votes": 584084
+   },
+   {
+    "party": "Neutral",
+    "short": "Neutral",
+    "pct": 4.4,
+    "votes": 30039
+   },
+   {
+    "party": "No",
+    "short": "No",
+    "pct": 9.99,
+    "votes": 68124
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://web.archive.org/web/20231114083804/https://fr.alakhbar.info/12742-0-Mauritanie---Referendum-la-CENI-proclame-les-resultats.html",
+   "https://afrique.le360.ma/mauritanie/politique/2017/08/16/14298-mauritanie-le-president-promulgue-la-suppression-du-senat-14298/",
+   "https://msgg.gov.mr/JO/2017/mauritanie-jo-2017-1393-bis.pdf"
+  ],
+  "notes": "The vote counts are PROVISIONAL: the electoral commission's (CENI) announcement as reported by Alakhbar. The Constitutional Council validated the referendum on 15 August 2017 (le360 with AFP: 85% approval, turnout 53.73%), which matches closely; no Council text with final counts was found (Council site, Journal Officiel 1392-1398 including 1393 bis). Project owner approved using the provisional counts. Question used: the Article 8 amendment, which had the highest turnout (746,655 ballots against 746,289); the Journal Officiel confirms Article 8 covers the flag. 64,408 spoiled ballots (8.6% of ballots) are left out of the shares. French Wikipedia gives No as 69,124; 68,124 is what adds up to the 682,247 valid votes. No results by wilaya found. No later nationwide referendum found (Wikipedia, 'Elections in Mauritania')."
+ },
+ "referendum_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

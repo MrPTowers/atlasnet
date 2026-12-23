@@ -1,0 +1,54 @@
+{
+ "iso3": "JAM",
+ "country": "Jamaica",
+ "legislative": {
+  "name": "2025 Jamaican general election",
+  "date": "2025-09-03",
+  "body": "House of Representatives",
+  "vote": "first-past-the-post constituency votes, summed (63 constituencies)",
+  "certified": "2025-09-07/08, final count completed and results published by the Electoral Commission of Jamaica (date from Reuters report via The Star, 2025-09-09; formal gazette date not found)",
+  "national": [
+   {
+    "party": "Jamaica Labour Party",
+    "short": "JLP",
+    "pct": 50.54,
+    "votes": 412705,
+    "color": "#00A94C"
+   },
+   {
+    "party": "People's National Party",
+    "short": "PNP",
+    "pct": 49.16,
+    "votes": 401398,
+    "color": "#FB740A"
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 0.3,
+    "votes": 2490,
+    "color": "#5B636B"
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_Jamaican_general_election",
+   "https://www.thestar.com.my/news/world/2025/09/09/jamaica039s-opposition-doubles-seats-in-final-election-tally"
+  ],
+  "notes": "No newer election (next due by 2030). Official ECJ page https://www.ecj.com.jm/election-results/general-election-2025/ and ecj.com.jm are behind a Cloudflare challenge page for plain curl (blocked, not worked around); https://eojelectionresults.com/ (the commission's results site cited by Wikipedia) answers only with an old template and its results pages return 404. So national figures are the ECJ figures as given in Wikipedia's results box (JLP 412,705; PNP 401,398; Jamaica Progressive Party 2,040, United Independents' Congress 181, Independents 269 grouped as Others = 2,490; invalid 13,705); they re-read identically, no figure changed. Percentages are of valid votes (816,593). The Star/Reuters report (opened) confirms the ECJ final results (35 JLP / 28 PNP seats) were published late Sunday 2025-09-07. Regions left empty: the only constituency table (Wikipedia, cited to the unofficial jamaica-elections.com) was parsed with python; its summed totals do not match the official national totals (JLP 413,814 vs 412,705; PNP 403,349 vs 401,398; valid 819,749 vs 816,593), and constituency-to-parish mapping would rest on that unofficial source, so regions stays {} (all 14 parishes unfilled).",
+  "sourceType": "wikipedia"
+ },
+ "presidential": null,
+ "legislative_reason": "",
+ "presidential_reason": "Head of state is the monarch; the Prime Minister is the leader of the House majority, not directly elected.",
+ "changes": [
+  {
+   "election": "legislative",
+   "what": "certified field filled (final results published 2025-09-07/08); sourceType set to wikipedia",
+   "old": "not confirmed in the sources used",
+   "new": "2025-09-07/08, final count completed and results published by the Electoral Commission of Jamaica (date from Reuters report via The Star, 2025-09-09; formal gazette date not found)",
+   "source": "https://www.thestar.com.my/news/world/2025/09/09/jamaica039s-opposition-doubles-seats-in-final-election-tally"
+  }
+ ],
+ "checked": "2026-12-22"
+}

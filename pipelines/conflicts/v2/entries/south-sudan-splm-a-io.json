@@ -1,0 +1,84 @@
+{
+ "id": "south-sudan-splm-a-io",
+ "aliases": [],
+ "ucdp": [
+  11345
+ ],
+ "name": "South Sudan civil war",
+ "type": "intrastate",
+ "countries": [
+  "South Sudan"
+ ],
+ "centre": [
+  31.6,
+  9.5
+ ],
+ "start": {
+  "date": "2011-08-20",
+  "label": "start recorded by the Uppsala conflict database",
+  "src": "https://ucdp.uu.se/conflict/11345"
+ },
+ "roots": null,
+ "phase": {
+  "date": "2026-02",
+  "label": "SPLM-IO and White Army offensives in northern Jonglei (e.g. Baliet, garrisons overrun), and escalating fighting in Greater Upper Nile",
+  "src": "https://news.un.org/en/story/2026/02/1166935"
+ },
+ "summary": "Government forces (SSPDF) are fighting the SPLM/A-IO opposition, with the sharpest fighting in Jonglei and Upper Nile. UN reporting in February 2026 warned of a risk of full-scale war, and the Secretary-General's report of 31 July 2026 recorded clashes in Upper Nile with shifting territorial control. Elections are planned for December 2026.",
+ "summarySrc": [
+  "https://news.un.org/en/story/2026/02/1166935",
+  "https://aljazeera.com/news/2026/2/27/south-sudan-at-risk-of-return-to-full-scale-war-un-report-warns"
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "role": "blue",
+   "basis": "The General Assembly accepted the credentials of South Sudan's government for its 80th session (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "Government of South Sudan (SSPDF)",
+     "n": "South Sudan",
+     "kind": "state",
+     "src": "https://ucdp.uu.se/conflict/11345"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "role": "red",
+   "basis": "Armed group fighting the government that holds South Sudan's UN seat (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "SPLM/A-IO (with allied White Army fighters in Jonglei, per UN reporting)",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://news.un.org/en/story/2026/02/1166935"
+    }
+   ]
+  }
+ ],
+ "backers": [],
+ "support": [],
+ "casualties": [],
+ "control": {
+  "method": "none",
+  "asOf": null,
+  "rest": null,
+  "restSrc": null,
+  "srcName": null,
+  "src": null,
+  "licence": null,
+  "areas": []
+ },
+ "sources": [
+  "https://ucdp.uu.se/conflict/11345",
+  "https://news.un.org/en/story/2026/02/1166935",
+  "https://aljazeera.com/news/2026/2/27/south-sudan-at-risk-of-return-to-full-scale-war-un-report-warns",
+  "https://reliefweb.int/report/south-sudan/south-sudan-conflict-jonglei-state-flash-update-no-12-13-march-2026"
+ ],
+ "frozenBasis": null,
+ "checked": "2026-12-05",
+ "notes": null
+}

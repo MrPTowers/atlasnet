@@ -1,0 +1,975 @@
+{
+ "iso3": "CHE",
+ "country": "Switzerland",
+ "legislative": {
+  "name": "2023 Swiss federal election (National Council)",
+  "date": "2023-10-22",
+  "body": "National Council",
+  "vote": "party list votes (Parteistimmen) by party, proportional by canton; national and canton shares as published by the FSO (corrected 25 Oct 2023)",
+  "certified": "2023-11-15, Federal Council (report on the National Council election, checked results; validity confirmed at the constituent session 2023-12-04)",
+  "sourceType": "official",
+  "national": [
+   {
+    "party": "Swiss People's Party",
+    "short": "SVP",
+    "pct": 27.93,
+    "votes": 713471,
+    "color": "#009F4F"
+   },
+   {
+    "party": "Social Democratic Party of Switzerland",
+    "short": "SP",
+    "pct": 18.27,
+    "votes": 466714,
+    "color": "#FF3300"
+   },
+   {
+    "party": "The Liberals (FDP)",
+    "short": "FDP",
+    "pct": 14.25,
+    "votes": 364053,
+    "color": "#0E52A0"
+   },
+   {
+    "party": "The Centre (Die Mitte)",
+    "short": "Centre",
+    "pct": 14.06,
+    "votes": 359075,
+    "color": "#e6d27c"
+   },
+   {
+    "party": "Green Party of Switzerland",
+    "short": "Greens",
+    "pct": 9.78,
+    "votes": 249891,
+    "color": "#d7263d"
+   },
+   {
+    "party": "Green Liberal Party",
+    "short": "GLP",
+    "pct": 7.55,
+    "votes": 192944,
+    "color": "#e6d27c"
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 4.97,
+    "votes": 126993,
+    "color": "#5B636B"
+   },
+   {
+    "party": "Evangelical People's Party",
+    "short": "EVP",
+    "pct": 1.95,
+    "votes": 49828,
+    "color": "#e6d27c"
+   },
+   {
+    "party": "Federal Democratic Union",
+    "short": "EDU",
+    "pct": 1.23,
+    "votes": 31513,
+    "color": "#C71585"
+   }
+  ],
+  "regions": {
+   "CH-ZH": {
+    "results": [
+     {
+      "short": "SVP",
+      "pct": 27.35
+     },
+     {
+      "short": "SP",
+      "pct": 21.14
+     },
+     {
+      "short": "FDP",
+      "pct": 12.45
+     },
+     {
+      "short": "GLP",
+      "pct": 12.37
+     },
+     {
+      "short": "Greens",
+      "pct": 9.93
+     },
+     {
+      "short": "Centre",
+      "pct": 8.15
+     },
+     {
+      "short": "Others",
+      "pct": 4.28
+     },
+     {
+      "short": "EVP",
+      "pct": 2.84
+     },
+     {
+      "short": "EDU",
+      "pct": 1.49
+     }
+    ]
+   },
+   "CH-BE": {
+    "results": [
+     {
+      "short": "SVP",
+      "pct": 30.86
+     },
+     {
+      "short": "SP",
+      "pct": 20.68
+     },
+     {
+      "short": "Greens",
+      "pct": 10.75
+     },
+     {
+      "short": "GLP",
+      "pct": 10.49
+     },
+     {
+      "short": "Centre",
+      "pct": 8.14
+     },
+     {
+      "short": "FDP",
+      "pct": 7.5
+     },
+     {
+      "short": "EVP",
+      "pct": 4.25
+     },
+     {
+      "short": "EDU",
+      "pct": 3.93
+     },
+     {
+      "short": "Others",
+      "pct": 3.39
+     }
+    ]
+   },
+   "CH-LU": {
+    "results": [
+     {
+      "short": "Centre",
+      "pct": 27.9
+     },
+     {
+      "short": "SVP",
+      "pct": 25.78
+     },
+     {
+      "short": "FDP",
+      "pct": 15.42
+     },
+     {
+      "short": "SP",
+      "pct": 13.65
+     },
+     {
+      "short": "Greens",
+      "pct": 8.11
+     },
+     {
+      "short": "GLP",
+      "pct": 6.54
+     },
+     {
+      "short": "Others",
+      "pct": 2.13
+     },
+     {
+      "short": "EVP",
+      "pct": 0.47
+     }
+    ]
+   },
+   "CH-UR": {
+    "results": [
+     {
+      "short": "Centre",
+      "pct": 62.36
+     },
+     {
+      "short": "SVP",
+      "pct": 35.34
+     },
+     {
+      "short": "Others",
+      "pct": 2.3
+     }
+    ]
+   },
+   "CH-SZ": {
+    "results": [
+     {
+      "short": "SVP",
+      "pct": 35.86
+     },
+     {
+      "short": "FDP",
+      "pct": 19.64
+     },
+     {
+      "short": "Centre",
+      "pct": 17.57
+     },
+     {
+      "short": "SP",
+      "pct": 10.91
+     },
+     {
+      "short": "Others",
+      "pct": 9.52
+     },
+     {
+      "short": "GLP",
+      "pct": 3.31
+     },
+     {
+      "short": "Greens",
+      "pct": 2.74
+     },
+     {
+      "short": "EVP",
+      "pct": 0.45
+     }
+    ]
+   },
+   "CH-OW": {
+    "results": [
+     {
+      "short": "SVP",
+      "pct": 52.35
+     },
+     {
+      "short": "FDP",
+      "pct": 47.65
+     },
+     {
+      "short": "Others",
+      "pct": 0.0
+     }
+    ]
+   },
+   "CH-NW": {
+    "results": [
+     {
+      "short": "Centre",
+      "pct": 45.34
+     },
+     {
+      "short": "SVP",
+      "pct": 39.87
+     },
+     {
+      "short": "FDP",
+      "pct": 14.79
+     },
+     {
+      "short": "Others",
+      "pct": 0.0
+     }
+    ]
+   },
+   "CH-GL": {
+    "results": [
+     {
+      "short": "SVP",
+      "pct": 42.59
+     },
+     {
+      "short": "Centre",
+      "pct": 31.23
+     },
+     {
+      "short": "SP",
+      "pct": 23.4
+     },
+     {
+      "short": "Others",
+      "pct": 2.77
+     }
+    ]
+   },
+   "CH-ZG": {
+    "results": [
+     {
+      "short": "SVP",
+      "pct": 30.24
+     },
+     {
+      "short": "Centre",
+      "pct": 24.94
+     },
+     {
+      "short": "Greens",
+      "pct": 16.24
+     },
+     {
+      "short": "FDP",
+      "pct": 12.96
+     },
+     {
+      "short": "GLP",
+      "pct": 6.2
+     },
+     {
+      "short": "SP",
+      "pct": 5.16
+     },
+     {
+      "short": "Others",
+      "pct": 3.75
+     },
+     {
+      "short": "EVP",
+      "pct": 0.52
+     }
+    ]
+   },
+   "CH-FR": {
+    "results": [
+     {
+      "short": "SVP",
+      "pct": 25.8
+     },
+     {
+      "short": "SP",
+      "pct": 20.58
+     },
+     {
+      "short": "Centre",
+      "pct": 19.89
+     },
+     {
+      "short": "FDP",
+      "pct": 13.3
+     },
+     {
+      "short": "Greens",
+      "pct": 11.83
+     },
+     {
+      "short": "GLP",
+      "pct": 3.7
+     },
+     {
+      "short": "Others",
+      "pct": 3.06
+     },
+     {
+      "short": "EDU",
+      "pct": 1.11
+     },
+     {
+      "short": "EVP",
+      "pct": 0.72
+     }
+    ]
+   },
+   "CH-SO": {
+    "results": [
+     {
+      "short": "SVP",
+      "pct": 28.72
+     },
+     {
+      "short": "Centre",
+      "pct": 17.86
+     },
+     {
+      "short": "FDP",
+      "pct": 17.39
+     },
+     {
+      "short": "SP",
+      "pct": 17.24
+     },
+     {
+      "short": "Greens",
+      "pct": 9.25
+     },
+     {
+      "short": "GLP",
+      "pct": 6.03
+     },
+     {
+      "short": "Others",
+      "pct": 2.03
+     },
+     {
+      "short": "EVP",
+      "pct": 1.48
+     }
+    ]
+   },
+   "CH-BS": {
+    "results": [
+     {
+      "short": "SP",
+      "pct": 31.8
+     },
+     {
+      "short": "FDP",
+      "pct": 17.24
+     },
+     {
+      "short": "Greens",
+      "pct": 17.13
+     },
+     {
+      "short": "SVP",
+      "pct": 13.64
+     },
+     {
+      "short": "GLP",
+      "pct": 9.14
+     },
+     {
+      "short": "Centre",
+      "pct": 5.84
+     },
+     {
+      "short": "Others",
+      "pct": 2.58
+     },
+     {
+      "short": "EVP",
+      "pct": 2.2
+     },
+     {
+      "short": "EDU",
+      "pct": 0.42
+     }
+    ]
+   },
+   "CH-BL": {
+    "results": [
+     {
+      "short": "SVP",
+      "pct": 28.9
+     },
+     {
+      "short": "SP",
+      "pct": 24.69
+     },
+     {
+      "short": "FDP",
+      "pct": 14.23
+     },
+     {
+      "short": "Centre",
+      "pct": 10.59
+     },
+     {
+      "short": "Greens",
+      "pct": 10.0
+     },
+     {
+      "short": "GLP",
+      "pct": 6.97
+     },
+     {
+      "short": "EVP",
+      "pct": 2.55
+     },
+     {
+      "short": "Others",
+      "pct": 1.55
+     },
+     {
+      "short": "EDU",
+      "pct": 0.52
+     }
+    ]
+   },
+   "CH-SH": {
+    "results": [
+     {
+      "short": "SVP",
+      "pct": 39.07
+     },
+     {
+      "short": "SP",
+      "pct": 27.42
+     },
+     {
+      "short": "FDP",
+      "pct": 12.2
+     },
+     {
+      "short": "GLP",
+      "pct": 6.78
+     },
+     {
+      "short": "Greens",
+      "pct": 4.78
+     },
+     {
+      "short": "Others",
+      "pct": 2.97
+     },
+     {
+      "short": "Centre",
+      "pct": 2.59
+     },
+     {
+      "short": "EVP",
+      "pct": 2.47
+     },
+     {
+      "short": "EDU",
+      "pct": 1.72
+     }
+    ]
+   },
+   "CH-AR": {
+    "results": [
+     {
+      "short": "SVP",
+      "pct": 47.65
+     },
+     {
+      "short": "FDP",
+      "pct": 35.72
+     },
+     {
+      "short": "Centre",
+      "pct": 15.9
+     },
+     {
+      "short": "Others",
+      "pct": 0.73
+     }
+    ]
+   },
+   "CH-AI": {
+    "results": [
+     {
+      "short": "Centre",
+      "pct": 86.66
+     },
+     {
+      "short": "Others",
+      "pct": 10.91
+     },
+     {
+      "short": "SVP",
+      "pct": 2.43
+     }
+    ]
+   },
+   "CH-SG": {
+    "results": [
+     {
+      "short": "SVP",
+      "pct": 34.48
+     },
+     {
+      "short": "Centre",
+      "pct": 18.83
+     },
+     {
+      "short": "FDP",
+      "pct": 14.45
+     },
+     {
+      "short": "SP",
+      "pct": 12.73
+     },
+     {
+      "short": "Greens",
+      "pct": 8.66
+     },
+     {
+      "short": "GLP",
+      "pct": 5.85
+     },
+     {
+      "short": "Others",
+      "pct": 2.41
+     },
+     {
+      "short": "EVP",
+      "pct": 1.44
+     },
+     {
+      "short": "EDU",
+      "pct": 1.15
+     }
+    ]
+   },
+   "CH-GR": {
+    "results": [
+     {
+      "short": "SVP",
+      "pct": 30.59
+     },
+     {
+      "short": "Centre",
+      "pct": 23.86
+     },
+     {
+      "short": "SP",
+      "pct": 17.77
+     },
+     {
+      "short": "FDP",
+      "pct": 13.74
+     },
+     {
+      "short": "GLP",
+      "pct": 6.25
+     },
+     {
+      "short": "Greens",
+      "pct": 5.24
+     },
+     {
+      "short": "EDU",
+      "pct": 1.18
+     },
+     {
+      "short": "EVP",
+      "pct": 1.02
+     },
+     {
+      "short": "Others",
+      "pct": 0.34
+     }
+    ]
+   },
+   "CH-AG": {
+    "results": [
+     {
+      "short": "SVP",
+      "pct": 35.49
+     },
+     {
+      "short": "SP",
+      "pct": 16.42
+     },
+     {
+      "short": "FDP",
+      "pct": 13.05
+     },
+     {
+      "short": "Centre",
+      "pct": 12.0
+     },
+     {
+      "short": "GLP",
+      "pct": 8.49
+     },
+     {
+      "short": "Greens",
+      "pct": 7.12
+     },
+     {
+      "short": "EVP",
+      "pct": 3.46
+     },
+     {
+      "short": "Others",
+      "pct": 2.97
+     },
+     {
+      "short": "EDU",
+      "pct": 0.99
+     }
+    ]
+   },
+   "CH-TG": {
+    "results": [
+     {
+      "short": "SVP",
+      "pct": 40.29
+     },
+     {
+      "short": "Centre",
+      "pct": 15.34
+     },
+     {
+      "short": "FDP",
+      "pct": 10.75
+     },
+     {
+      "short": "SP",
+      "pct": 10.25
+     },
+     {
+      "short": "Greens",
+      "pct": 8.52
+     },
+     {
+      "short": "GLP",
+      "pct": 6.64
+     },
+     {
+      "short": "Others",
+      "pct": 2.96
+     },
+     {
+      "short": "EDU",
+      "pct": 2.8
+     },
+     {
+      "short": "EVP",
+      "pct": 2.45
+     }
+    ]
+   },
+   "CH-TI": {
+    "results": [
+     {
+      "short": "Others",
+      "pct": 23.02
+     },
+     {
+      "short": "FDP",
+      "pct": 21.15
+     },
+     {
+      "short": "Centre",
+      "pct": 17.68
+     },
+     {
+      "short": "SVP",
+      "pct": 15.06
+     },
+     {
+      "short": "SP",
+      "pct": 12.5
+     },
+     {
+      "short": "Greens",
+      "pct": 9.08
+     },
+     {
+      "short": "GLP",
+      "pct": 1.51
+     }
+    ]
+   },
+   "CH-VD": {
+    "results": [
+     {
+      "short": "SP",
+      "pct": 25.28
+     },
+     {
+      "short": "FDP",
+      "pct": 22.37
+     },
+     {
+      "short": "SVP",
+      "pct": 19.16
+     },
+     {
+      "short": "Greens",
+      "pct": 13.51
+     },
+     {
+      "short": "GLP",
+      "pct": 7.54
+     },
+     {
+      "short": "Others",
+      "pct": 6.34
+     },
+     {
+      "short": "Centre",
+      "pct": 4.46
+     },
+     {
+      "short": "EVP",
+      "pct": 0.74
+     },
+     {
+      "short": "EDU",
+      "pct": 0.61
+     }
+    ]
+   },
+   "CH-VS": {
+    "results": [
+     {
+      "short": "Centre",
+      "pct": 35.39
+     },
+     {
+      "short": "SVP",
+      "pct": 24.47
+     },
+     {
+      "short": "FDP",
+      "pct": 14.66
+     },
+     {
+      "short": "SP",
+      "pct": 14.3
+     },
+     {
+      "short": "Greens",
+      "pct": 8.41
+     },
+     {
+      "short": "GLP",
+      "pct": 2.03
+     },
+     {
+      "short": "Others",
+      "pct": 0.74
+     }
+    ]
+   },
+   "CH-NE": {
+    "results": [
+     {
+      "short": "SP",
+      "pct": 22.51
+     },
+     {
+      "short": "FDP",
+      "pct": 20.96
+     },
+     {
+      "short": "SVP",
+      "pct": 17.3
+     },
+     {
+      "short": "Greens",
+      "pct": 16.49
+     },
+     {
+      "short": "Others",
+      "pct": 11.67
+     },
+     {
+      "short": "GLP",
+      "pct": 6.76
+     },
+     {
+      "short": "Centre",
+      "pct": 2.59
+     },
+     {
+      "short": "EVP",
+      "pct": 1.06
+     },
+     {
+      "short": "EDU",
+      "pct": 0.66
+     }
+    ]
+   },
+   "CH-GE": {
+    "results": [
+     {
+      "short": "Others",
+      "pct": 20.05
+     },
+     {
+      "short": "SP",
+      "pct": 18.35
+     },
+     {
+      "short": "FDP",
+      "pct": 15.67
+     },
+     {
+      "short": "Greens",
+      "pct": 15.37
+     },
+     {
+      "short": "SVP",
+      "pct": 15.26
+     },
+     {
+      "short": "Centre",
+      "pct": 8.16
+     },
+     {
+      "short": "GLP",
+      "pct": 6.74
+     },
+     {
+      "short": "EVP",
+      "pct": 0.4
+     }
+    ]
+   },
+   "CH-JU": {
+    "results": [
+     {
+      "short": "SP",
+      "pct": 29.63
+     },
+     {
+      "short": "Centre",
+      "pct": 26.45
+     },
+     {
+      "short": "SVP",
+      "pct": 19.1
+     },
+     {
+      "short": "Greens",
+      "pct": 11.08
+     },
+     {
+      "short": "FDP",
+      "pct": 8.67
+     },
+     {
+      "short": "GLP",
+      "pct": 2.4
+     },
+     {
+      "short": "Others",
+      "pct": 1.77
+     },
+     {
+      "short": "EVP",
+      "pct": 0.89
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://www.elections.admin.ch/en/ch/",
+   "https://www.elections.admin.ch/data/sd-b-17.02-20231022-CH-parteistaerke.json",
+   "https://www.admin.ch/gov/de/start/dokumentation/medienmitteilungen/bundesrat.msg-id-98589.html",
+   "https://www.admin.ch/gov/de/start/dokumentation/medienmitteilungen.msg-id-98354.html",
+   "https://en.wikipedia.org/wiki/2023_Swiss_federal_election"
+  ],
+  "notes": "No newer National Council election (next due 24 Oct 2027). Official FSO site elections.admin.ch opened; its data files (party strength nationally and per canton, 2 decimals, already including the 25 Oct 2023 correction of the national party strengths) replace the earlier Wikipedia-derived one-decimal shares: all differences are rounding (<=0.05) except those logged. National and canton shares are the official Parteistaerke. Vote counts per party are not published in the FSO data files; they are kept from the Wikipedia results table (FSO source, 'votes' there are list votes weighted per seat) and shares were NOT recomputed from them. Canton vote totals are not published, so 'total' is omitted. EVP and EDU are now separate entries in cantons where the FSO lists them; FDP in cantons is the FSO group FDP/LPS (includes the Liberal Party, e.g. Basel-Stadt 17.24) as in the national figure; Others is 100 minus the listed parties (includes all other small parties). bfs.admin.ch pages tried returned 404; opendata.swiss returned 403; the Federal Council report page confirms adoption on 15 Nov 2023 (no separate Erwahrung date found; validity of National Council elections is declared by the council's constituent session). Regional leaders check: Others is the biggest entry in CH-TI and CH-GE, but it is a pool there. CH-TI: the largest single party inside it is the Lega (13.48%), below the FDP (21.15%). CH-GE: the largest single party inside it is the Geneva Citizens Movement (MCR/MCG, 12.30%), below the SP (18.35%). Neither leads, so no party was added."
+ },
+ "presidential": null,
+ "presidential_reason": "Switzerland's head of state is the collective Federal Council; its members are elected by the Federal Assembly and the rotating Federal President by the Assembly, not by direct popular vote.",
+ "legislative_reason": "",
+ "changes": [
+  {
+   "election": "legislative",
+   "what": "regions: official FSO per-canton shares (2 decimals) replace Wikipedia one-decimal figures (no figure differs by more than 0.05); EVP/EDU split out where listed",
+   "old": null,
+   "new": null,
+   "source": "https://www.elections.admin.ch/en/zh"
+  },
+  {
+   "election": "legislative",
+   "what": "regional leaders check for CH-TI and CH-GE: no hidden leader (Lega 13.48 < FDP 21.15; MCG 12.30 < SP 18.35); notes only, no figure changed",
+   "old": null,
+   "new": null,
+   "source": "https://www.elections.admin.ch/data/sd-b-17.02-20231022-TI-parteistaerke.json https://www.elections.admin.ch/data/sd-b-17.02-20231022-GE-parteistaerke.json"
+  }
+ ],
+ "checked": "2026-12-22"
+}

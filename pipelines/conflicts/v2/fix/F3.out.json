@@ -1,0 +1,178 @@
+{
+ "job": "F3",
+ "items": [
+  {
+   "id": "us-intervention-in-venezuela",
+   "finding": {
+    "found": false,
+    "side": null,
+    "text": "No UN General Assembly or Security Council resolution or ICJ ruling naming the United States as aggressor or occupying power over the January 2026 operation was found.",
+    "quote": null,
+    "src": "https://www.securitycouncilreport.org/monthly-forecast/2026-02/in-hindsight-the-security-councils-muted-response-to-the-venezuela-crisis.php",
+    "latest": null,
+    "latestSrc": null
+   },
+   "notes": "The source (February 2026) says there were no proposals for a Council product and no initiatives at the General Assembly. Later searches up to 22 December found no adopted text. States calling it aggression in the 5 January debate do not count."
+  },
+  {
+   "id": "iran-israel-united-states-war",
+   "finding": {
+    "found": false,
+    "side": null,
+    "text": "No resolution or ICJ ruling names Israel, the United States or Iran as aggressor or occupying power. Security Council resolution 2817 (11 March 2026) condemns Iran's attacks on Bahrain, Kuwait, Oman, Qatar, Saudi Arabia, the UAE and Jordan as a breach of international law, without using the word aggression.",
+    "quote": null,
+    "src": "https://passblue.com/wp-content/uploads/2026/03/RES-2817-2026-E.pdf",
+    "latest": null,
+    "latestSrc": null
+   },
+   "summary": "The United States and Israel began striking Iran on 28 February 2026; a ceasefire in April and a US-Iran memorandum in June did not last, and fire resumed in July. As of late December 2026 no ceasefire is reported: the US naval blockade of Iran continues, Iran's Revolutionary Guard reports mine strikes on tankers in the Strait of Hormuz, and mediation by Qatar and Pakistan has not produced a deal. US Secretary of State Marco Rubio said on 21 December that the United States was no closer to resolving the conflict.",
+   "summarySrc": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
+   "notes": "Owner decision: 2817 refers to 'armed attacks by the Islamic Republic of Iran' and 'egregious attacks' on third states, not on Israel or the US; judged not enough under the rule. Other summary sources read: https://jinsa.org/wp-content/uploads/2026/12/Iran-War-Update-12.7.2026.pdf (MoU of 17 June declared over 8 July; a think tank) and https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/ (blockade, mediation, 3 December). The April ceasefire is from the existing entry."
+  },
+  {
+   "id": "united-kingdom-and-united-states-vs-houthi-run-government-of-yemen-north-yemen",
+   "finding": {
+    "found": false,
+    "side": null,
+    "text": "Security Council resolutions on the Houthis condemn their attacks; none found names the United Kingdom, the United States or the Houthis as aggressor or occupying power in this conflict. Resolution 2837 (November 2026) renews the Yemen sanctions regime.",
+    "quote": null,
+    "src": "https://www.securitycouncilreport.org/un-documents/document/s-res-2837.php",
+    "latest": null,
+    "latestSrc": null
+   },
+   "start": {
+    "date": "2024-01-11",
+    "label": "US and British forces begin air strikes on Houthi military targets in Yemen",
+    "src": "https://www.gov.uk/government/news/air-strikes-against-houthi-military-targets-in-yemen"
+   },
+   "phase": {
+    "date": "2025-03-15",
+    "label": "US begins an expanded bombing campaign against the Houthis, ended by an Oman-brokered truce in May 2025",
+    "src": "https://www.congress.gov/crs_external_products/IF/HTML/IF12581.html"
+   },
+   "notes": "Owner decision: this fighting is not continuing. CRS (updated July 2026) says the US-Houthi truce has held since May 2025; the US declined Saudi requests for strikes in September 2026 (https://tribune.com.pk/story/2628870/trump-declines-saudi-call-for-us-strikes-on-houthis); British jets sent in October 2026 are defensive only (https://www.aljazeera.com/news/2026/10/20/uk-to-deploy-raf-fighter-jets-to-defend-saudi-arabia-from-houthi-attacks). Consider moving it to ended. UCDP's 2023-12-31 start was not used. The 2837 page was read as a summary; the resolution text itself was not."
+  },
+  {
+   "id": "israel-and-yemen-houthi-controlled-yemen-strikes-and-missile-attacks",
+   "finding": {
+    "found": false,
+    "side": null,
+    "text": "No resolution or ICJ ruling found naming Israel or the Houthi authorities as aggressor or occupying power against the other.",
+    "quote": null,
+    "src": "https://www.securitycouncilreport.org/un-documents/document/s-res-2837.php",
+    "latest": null,
+    "latestSrc": null
+   },
+   "start": {
+    "date": "2023-10",
+    "label": "Houthis begin launching missiles and drones towards Israel after the Gaza war starts",
+    "src": "https://www.aljazeera.com/news/2023/10/31/israel-says-it-shot-down-aerial-target-near-red-sea-city-of-eilat"
+   },
+   "notes": "Attacks stopped after the October 2025 Gaza ceasefire and resumed on 28 March 2026 (CRS, https://www.congress.gov/crs_external_products/IF/HTML/IF12581.html), so the fighting has had a break; if the rule is applied strictly the start would be 2026-03. No Houthi attack on Israel or Israeli strike on Yemen in late 2026 was found: owner may want to check whether this is still active. The current summary's Taiz items concern the Yemeni war, not Israel."
+  },
+  {
+   "id": "cambodia-thailand-border-conflict",
+   "finding": {
+    "found": false,
+    "side": null,
+    "text": "No finding on the 2025 fighting. The ICJ judgment of 15 June 1962, interpreted on 11 November 2013, requires Thailand to withdraw forces from Cambodian territory at and around the Temple of Preah Vihear only.",
+    "quote": "Thailand is under an obligation to withdraw any military . . . forces . . . stationed . . . at the Temple, or in its vicinity on Cambodian territory",
+    "src": "https://www.icj-cij.org/case/151",
+    "latest": "ICJ interpretation judgment of 11 November 2013",
+    "latestSrc": "https://news.un.org/en/story/2013/11/455062"
+   },
+   "start": {
+    "date": "2025-07-24",
+    "label": "Heavy fighting breaks out along the disputed border",
+    "src": "https://asianews.network/one-year-after-renewed-cambodia-thailand-fighting-questions-remain-over-ceasefire/"
+   },
+   "phase": {
+    "date": "2025-12-07",
+    "label": "Second round of fighting begins; it lasts until the ceasefire of 27 December 2025",
+    "src": "https://asianews.network/one-year-after-renewed-cambodia-thailand-fighting-questions-remain-over-ceasefire/"
+   },
+   "notes": "Owner decision: whether the ICJ ruling on one temple area makes Thailand red for this conflict (judged no). A first deadly skirmish was on 28 May 2025 (https://rfa.org/english/cambodia/2025/05/28/cambodia-thailand-border-clash/). Fighting is not continuing: the December 2025 ceasefire is described as fragile as of 8 December 2026. The article gives 24-28 July without naming the year in the passage read; 24 July 2025 matches the existing entry."
+  },
+  {
+   "id": "india-pakistan-conflict-operation-sindoor-may-2025",
+   "finding": {
+    "found": false,
+    "side": null,
+    "text": "Security Council resolution 47 (21 April 1948) names neither state aggressor or occupier: it recommends that Pakistan secure the withdrawal of tribesmen and non-resident nationals, and that India then reduce its own forces.",
+    "quote": null,
+    "src": "https://www.securitycouncilreport.org/atf/cf/%7B65BFCF9B-6D27-4E9C-8CD3-CF6E4FF96FF9%7D/s_res_47.pdf",
+    "latest": null,
+    "latestSrc": null
+   },
+   "start": {
+    "date": "2025-05-07",
+    "label": "India launches Operation Sindoor strikes on Pakistan; a ceasefire follows on 10 May",
+    "src": "https://aljazeera.com/news/2025/5/10/india-and-pakistan-agree-ceasefire-what-does-it-mean"
+   },
+   "phase": null,
+   "roots": {
+    "date": "1947-10",
+    "label": "Fighters from Pakistan's tribal areas enter Jammu and Kashmir and the first India-Pakistan war follows",
+    "src": "https://theconversation.com/why-kashmir-is-still-ensnared-in-conflict-after-70-years-85202"
+   },
+   "notes": "Fighting is not continuing since 10 May 2025, so no start satisfies the rule literally; the May 2025 episode named by the entry is used. Owner may want to move it to frozen or ended."
+  },
+  {
+   "id": "afghanistan-pakistan-border-conflict",
+   "finding": {
+    "found": false,
+    "side": null,
+    "text": "No Security Council or General Assembly resolution or ICJ ruling found naming either side as aggressor or occupying power.",
+    "quote": null,
+    "src": "https://www.securitycouncilreport.org/monthly-forecast/2026-12/afghanistan-36.php",
+    "latest": null,
+    "latestSrc": null
+   },
+   "start": {
+    "date": "2025-10-11",
+    "label": "Heavy cross-border clashes between Afghan and Pakistani forces",
+    "src": "https://www.aljazeera.com/news/2025/10/15/dozens-killed-injured-in-new-pakistan-afghanistan-border-clashes"
+   },
+   "phase": {
+    "date": "2026-02-26",
+    "label": "Afghan cross-border attack and Pakistani air strikes on Kabul; Pakistan's defence minister declares 'open war'",
+    "src": "https://www.pbs.org/newshour/world/pakistan-defense-minister-says-country-is-in-open-war-with-afghanistan-after-latest-strikes"
+   },
+   "notes": "The source dates the first round only as 'Saturday'; 11 October is inferred. Ceasefires interrupted the fighting (October 2025 onwards). Still active: both sides carried out air strikes on 7-8 December 2026 (https://www.france24.com/en/middle-east/20261209-afghanistan-launches-retaliatory-strikes-on-pakistan-as-conflict-intensifies), with UN figures of over 500 civilians killed from October 2025 to September 2026; the current summary could use this."
+  },
+  {
+   "id": "iran-kurdistan",
+   "start": {
+    "date": "2026-05",
+    "label": "Clashes, shelling and drone attacks between the IRGC and PJAK begin in western Iran; KDPI fighters are drawn in by July",
+    "src": "https://english.shabtabnews.com/2026/11/11/heavy-irgc-drone-and-artillery-attacks-strike-marivan-border-regions/"
+   },
+   "phase": null,
+   "roots": {
+    "date": "1979-03",
+    "label": "Kurdish armed uprising against the new Islamic Republic",
+    "src": "https://ctc.westpoint.edu/?p=38545"
+   },
+   "notes": "Sources differ on the 2026 start (late May to late June). Lower-level clashes also resumed in 2014-2016 (CTC), but not continuously as far as found. KDPI involvement: https://kurdistanhumanrights.org/en/news/2026/07/02/at-least-10-members-of-pdki-pjak-lose-their-lives-in-irgc-clashes. IranWire refused the page fetch (403) and was not used."
+  },
+  {
+   "id": "katanga-mai-mai-insurgency-dr-congo",
+   "start": {
+    "date": "2011-09",
+    "label": "Warlord Gédéon Kyungu escapes prison in Lubumbashi and a second phase of militia conflict begins in Katanga",
+    "src": "https://www.ecoi.net/en/file/local/1095206/1930_1401096604_kantaga-report-2014-final-english-22052014-001.pdf"
+   },
+   "phase": {
+    "date": "2026-09",
+    "label": "Government reports a resurgence of Mai-Mai Bakata Katanga attacks in Haut-Katanga and Haut-Lomami",
+    "src": "https://7sur7.cd/2026/09/13/le-gouvernement-alerte-sur-la-resurgence-des-attaques-des-mai-mai-bakata-katanga-dans-le"
+   },
+   "roots": {
+    "date": "1960-07",
+    "label": "Katanga declares secession from the newly independent Congo",
+    "src": "https://www.ebsco.com/research-starters/history/katanga-province-secedes-congo-and-riots-ensue"
+   },
+   "notes": "Whether the fighting ran without a long break after Kyungu's 2016 surrender could not be established. The 2026 resurgence is a modest escalation; drop the phase if 'major' is meant strictly. The militia was also active in 2002-2006."
+  }
+ ]
+}

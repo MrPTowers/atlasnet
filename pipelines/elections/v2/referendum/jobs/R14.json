@@ -1,0 +1,426 @@
+{
+ "job": "R14",
+ "countries": [
+  {
+   "iso3": "NZL",
+   "country": "New Zealand",
+   "regions": [
+    {
+     "id": "NZL-1",
+     "name": "Auckland Islands",
+     "also": []
+    },
+    {
+     "id": "NZL-2",
+     "name": "Campbell Islands",
+     "also": []
+    },
+    {
+     "id": "NZL-3",
+     "name": "Antipodes Islands",
+     "also": []
+    },
+    {
+     "id": "NZ-CIT",
+     "name": "Chatham Islands Territory",
+     "also": [
+      "Chatham Islands",
+      "Wharekauri"
+     ]
+    },
+    {
+     "id": "NZL-5",
+     "name": "Kermadec Islands",
+     "also": []
+    },
+    {
+     "id": "NZL-6",
+     "name": "Tokelau",
+     "also": []
+    },
+    {
+     "id": "NZL-7",
+     "name": "The Snares",
+     "also": [
+      "Snares Islands"
+     ]
+    },
+    {
+     "id": "NZ-STL",
+     "name": "Southland",
+     "also": [
+      "Murihiku"
+     ]
+    },
+    {
+     "id": "NZ-MBH",
+     "name": "Marlborough District",
+     "also": [
+      "Marlborough"
+     ]
+    },
+    {
+     "id": "NZ-NSN",
+     "name": "Nelson City",
+     "also": [
+      "Nelson",
+      "Whakatū"
+     ]
+    },
+    {
+     "id": "NZ-TAS",
+     "name": "Tasman District",
+     "also": [
+      "Tasman"
+     ]
+    },
+    {
+     "id": "NZ-WTC",
+     "name": "West Coast",
+     "also": [
+      "Te Taihau ā uru"
+     ]
+    },
+    {
+     "id": "NZ-OTA",
+     "name": "Otago",
+     "also": [
+      "Ō Tākou"
+     ]
+    },
+    {
+     "id": "NZ-CAN",
+     "name": "Canterbury",
+     "also": [
+      "Waitaha"
+     ]
+    },
+    {
+     "id": "NZ-AUK",
+     "name": "Auckland",
+     "also": [
+      "Tāmaki-makau-rau"
+     ]
+    },
+    {
+     "id": "NZ-WKO",
+     "name": "Waikato",
+     "also": []
+    },
+    {
+     "id": "NZL-17",
+     "name": "Three Kings Islands",
+     "also": []
+    },
+    {
+     "id": "NZ-WGN",
+     "name": "Wellington",
+     "also": [
+      "Te Whanga-nui-a-Tara"
+     ]
+    },
+    {
+     "id": "NZ-MWT",
+     "name": "Manawatu-Wanganui",
+     "also": [
+      "Manawatu Whanganui",
+      "Manawatū-Whanganui",
+      "Wanganui-Mawanatu"
+     ]
+    },
+    {
+     "id": "NZ-TKI",
+     "name": "Taranaki",
+     "also": [
+      "New Plymouth"
+     ]
+    },
+    {
+     "id": "NZ-NTL",
+     "name": "Northland",
+     "also": [
+      "Te Tai tokerau"
+     ]
+    },
+    {
+     "id": "NZ-BOP",
+     "name": "Bay of Plenty",
+     "also": [
+      "Te Moana a Toi Te Huatahi"
+     ]
+    },
+    {
+     "id": "NZ-GIS",
+     "name": "Gisborne District",
+     "also": [
+      "East Coast",
+      "Gisborne",
+      "Tūranga nui a Kiwa"
+     ]
+    },
+    {
+     "id": "NZ-HKB",
+     "name": "Hawke's Bay",
+     "also": [
+      "Hawkes Bay",
+      "Te Matau a Māui"
+     ]
+    }
+   ],
+   "lead": "2020 cannabis and euthanasia"
+  },
+  {
+   "iso3": "POL",
+   "country": "Poland",
+   "regions": [
+    {
+     "id": "PL-SL",
+     "name": "Silesian",
+     "also": [
+      "Silesian Voivodeship",
+      "Slaskie",
+      "Wojewodztwo Slaskie"
+     ]
+    },
+    {
+     "id": "PL-MA",
+     "name": "Lesser Poland",
+     "also": [
+      "Lesser Poland Voivodeship",
+      "Malopolskie",
+      "Wojewodztwo Malopolskie"
+     ]
+    },
+    {
+     "id": "PL-PK",
+     "name": "Subcarpathian",
+     "also": [
+      "Podkarpackie",
+      "Podkarpackie Voivodeship",
+      "Wojewodztwo Podkarpackie"
+     ]
+    },
+    {
+     "id": "PL-DS",
+     "name": "Lower Silesian",
+     "also": [
+      "Dolnoslaskie",
+      "Lower Silesian Voivodeship",
+      "Wojewodztwo Dolnoslaskie"
+     ]
+    },
+    {
+     "id": "PL-OP",
+     "name": "Opole",
+     "also": [
+      "Opole Voivodeship",
+      "Opolskie",
+      "Wojewodztwo Opolskie"
+     ]
+    },
+    {
+     "id": "PL-PD",
+     "name": "Podlachian",
+     "also": [
+      "Podlaskie",
+      "Podlaskie Voivodeship",
+      "Wojewodztwo Podlaskie"
+     ]
+    },
+    {
+     "id": "PL-WN",
+     "name": "Warmian-Masurian",
+     "also": [
+      "Warmian-Masurian Voivodeship",
+      "Warminsko-Mazurskie",
+      "Wojewodztwo Warminsko-Mazurskie"
+     ]
+    },
+    {
+     "id": "PL-LB",
+     "name": "Lubusz",
+     "also": [
+      "Lubuskie",
+      "Lubusz Voivodeship",
+      "Wojewodztwo Lubuskie"
+     ]
+    },
+    {
+     "id": "PL-ZP",
+     "name": "West Pomeranian",
+     "also": [
+      "West Pomeranian Voivodeship",
+      "Wojewodztwo Zachodniopomorskie",
+      "Zachodniopomorskie"
+     ]
+    },
+    {
+     "id": "PL-LU",
+     "name": "Lublin",
+     "also": [
+      "Lubelskie",
+      "Lublin Voivodeship",
+      "Wojewodztwo Lubelskie"
+     ]
+    },
+    {
+     "id": "PL-PM",
+     "name": "Pomeranian",
+     "also": [
+      "Pomeranian Voivodeship",
+      "Pomorskie",
+      "Wojewodztwo Pomorskie"
+     ]
+    },
+    {
+     "id": "PL-MZ",
+     "name": "Masovian",
+     "also": [
+      "Masovian Voivodeship",
+      "Mazowieckie",
+      "Wojewodztwo Mazowieckie"
+     ]
+    },
+    {
+     "id": "PL-LD",
+     "name": "Łódź",
+     "also": [
+      "Lódzkie",
+      "Wojewodztwo Lodzkie",
+      "Łódź Voivodeship"
+     ]
+    },
+    {
+     "id": "PL-KP",
+     "name": "Kuyavian-Pomeranian",
+     "also": [
+      "Kujawsko-Pomorskie",
+      "Kuyavian-Pomeranian Voivodeship",
+      "Wojewodztwo Kujawsko-Pomorskie"
+     ]
+    },
+    {
+     "id": "PL-WP",
+     "name": "Greater Poland",
+     "also": [
+      "Greater Poland Voivodeship",
+      "Wielkopolskie",
+      "Wojewodztwo Wielkopolskie"
+     ]
+    },
+    {
+     "id": "PL-SK",
+     "name": "Świętokrzyskie",
+     "also": [
+      "Swietokrzyskie",
+      "Wojewodztwo Swietokrzyskie",
+      "Świętokrzyskie Voivodeship"
+     ]
+    }
+   ],
+   "lead": "2023"
+  },
+  {
+   "iso3": "GAB",
+   "country": "Gabon",
+   "regions": [
+    {
+     "id": "GA-9",
+     "name": "Wouleu-Ntem",
+     "also": [
+      "Province du Woleu-Ntem",
+      "Woleu-Ntem"
+     ]
+    },
+    {
+     "id": "GA-6",
+     "name": "Ogooué-Ivindo",
+     "also": [
+      "Province de l' Ogooue-Ivindo"
+     ]
+    },
+    {
+     "id": "GA-2",
+     "name": "Haut-Ogooué",
+     "also": [
+      "Province du Haut-Ogooue"
+     ]
+    },
+    {
+     "id": "GA-7",
+     "name": "Ogooué-Lolo",
+     "also": [
+      "Province de l' Ogooue-Lolo"
+     ]
+    },
+    {
+     "id": "GA-4",
+     "name": "Ngounié",
+     "also": [
+      "N'Gounié",
+      "Province de la Ngounie"
+     ]
+    },
+    {
+     "id": "GA-5",
+     "name": "Nyanga",
+     "also": [
+      "Province de la Nyanga"
+     ]
+    },
+    {
+     "id": "GA-1",
+     "name": "Estuaire",
+     "also": []
+    },
+    {
+     "id": "GA-8",
+     "name": "Ogooué-Maritime",
+     "also": [
+      "Province de l' Ogooue-Maritime"
+     ]
+    },
+    {
+     "id": "GA-3",
+     "name": "Moyen-Ogooué",
+     "also": [
+      "Province du Moyen-Ogooue"
+     ]
+    }
+   ],
+   "lead": "2024 constitutional"
+  },
+  {
+   "iso3": "NCL",
+   "country": "New Caledonia",
+   "regions": [
+    {
+     "id": "NCL-1",
+     "name": "Nord",
+     "also": [
+      "North",
+      "Province Nord"
+     ]
+    },
+    {
+     "id": "NCL-2",
+     "name": "Sud",
+     "also": [
+      "Province Sud",
+      "South"
+     ]
+    },
+    {
+     "id": "NCL-3",
+     "name": "Îles Loyauté",
+     "also": [
+      "Islas de la Lealtad",
+      "Loyalty Islands",
+      "Province des iles Loyaute"
+     ]
+    }
+   ],
+   "lead": "2021 independence"
+  }
+ ]
+}

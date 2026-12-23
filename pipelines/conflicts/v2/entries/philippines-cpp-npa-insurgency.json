@@ -1,0 +1,95 @@
+{
+ "id": "philippines-cpp-npa-insurgency",
+ "aliases": [],
+ "ucdp": [
+  209
+ ],
+ "name": "Philippines: communist insurgency (NPA)",
+ "type": "intrastate",
+ "countries": [
+  "Philippines"
+ ],
+ "centre": [
+  121.0,
+  12.9
+ ],
+ "start": {
+  "date": "1999-06-06",
+  "label": "start recorded by the Uppsala conflict database",
+  "src": "https://ucdp.uu.se/conflict/209"
+ },
+ "roots": {
+  "date": "1946-07-31",
+  "label": "first fighting recorded by the Uppsala conflict database",
+  "src": "https://ucdp.uu.se/conflict/209"
+ },
+ "phase": null,
+ "summary": "Government forces and units of the New People's Army (NPA), the armed wing of the Communist Party of the Philippines (CPP), continued small armed clashes through 2026 in Mindoro, Samar, Abra, Negros and Camarines Norte. Clashes reported in 2026 were mostly local engagements with few casualties per incident, and the Armed Forces of the Philippines describes the NPA as weakened.",
+ "summarySrc": [
+  "https://mb.com.ph/2026/01/02/troops-communist-rebels-clash-in-occidental-mindoro",
+  "https://tribune.net.ph/2026/10/31/2-rebels-killed-in-eastern-samar-clash",
+  "https://mb.com.ph/2026/02/18/evacuees-return-home-after-weekend-clashes-between-npa-army"
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "role": "blue",
+   "basis": "The General Assembly accepted the credentials of Philippines's government for its 80th session (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "Philippines",
+     "n": "Philippines",
+     "kind": "state",
+     "src": "https://mb.com.ph/2026/01/02/troops-communist-rebels-clash-in-occidental-mindoro"
+    },
+    {
+     "name": "Armed Forces of the Philippines",
+     "n": null,
+     "kind": "state",
+     "src": "https://mb.com.ph/2026/07/29/2-npa-rebels-killed-another-captured-in-oriental-mindoro-clash-military"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "role": "red",
+   "basis": "Armed group fighting the government that holds Philippines's UN seat (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "New People's Army (Communist Party of the Philippines)",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://newsinfo.inquirer.net/2277305/3-suspected-rebels-killed-in-abra-clash"
+    }
+   ]
+  }
+ ],
+ "backers": [],
+ "support": [],
+ "casualties": [],
+ "control": {
+  "method": "none",
+  "asOf": null,
+  "rest": null,
+  "restSrc": null,
+  "srcName": null,
+  "src": null,
+  "licence": null,
+  "areas": []
+ },
+ "sources": [
+  "https://mb.com.ph/2026/01/02/troops-communist-rebels-clash-in-occidental-mindoro",
+  "https://mb.com.ph/2026/01/03/afp-defends-anti-communist-insurgency-operation-in-occidental-mindoro-on-new-years-day",
+  "https://newsinfo.inquirer.net/2277305/3-suspected-rebels-killed-in-abra-clash",
+  "https://tribune.net.ph/2026/07/30/2-npas-killed-1-captured-in-oriental-mindoro-clash",
+  "https://mb.com.ph/2026/07/29/2-npa-rebels-killed-another-captured-in-oriental-mindoro-clash-military",
+  "https://tribune.net.ph/2026/10/31/2-rebels-killed-in-eastern-samar-clash",
+  "https://mb.com.ph/2026/02/18/evacuees-return-home-after-weekend-clashes-between-npa-army",
+  "https://mb.com.ph/2026/02/11/npa-leader-killed-in-camarines-norte-clash"
+ ],
+ "frozenBasis": null,
+ "checked": "2026-12-05",
+ "notes": null
+}

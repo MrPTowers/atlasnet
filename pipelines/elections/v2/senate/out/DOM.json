@@ -1,0 +1,84 @@
+{
+ "iso3": "DOM",
+ "country": "Dominican Republic",
+ "senate": {
+  "name": "2024 Dominican Republic Senate election",
+  "date": "2024-05-19",
+  "body": "Senate",
+  "vote": "Separate Senate ballot, one seat per province",
+  "scope": "all 32 seats",
+  "notUp": [],
+  "flags": [],
+  "newerUncertified": "",
+  "certified": "2024-05-23, Junta Central Electoral (Resolution 42-2024)",
+  "sourceType": "wikipedia",
+  "national": [
+   {
+    "party": "Modern Revolutionary Party",
+    "short": "PRM",
+    "pct": 45.54,
+    "votes": 1876246,
+    "color": "#005BAA"
+   },
+   {
+    "party": "People's Force",
+    "short": "FP",
+    "pct": 19.35,
+    "votes": 797059,
+    "color": "#00AC5B"
+   },
+   {
+    "party": "Dominican Liberation Party",
+    "short": "PLD",
+    "pct": 17.64,
+    "votes": 726833,
+    "color": "#870B9C"
+   },
+   {
+    "party": "Dominican Revolutionary Party",
+    "short": "PRD",
+    "pct": 2.55,
+    "votes": 105227,
+    "color": "#009EFF"
+   },
+   {
+    "party": "Social Christian Reformist Party",
+    "short": "PRSC",
+    "pct": 1.42,
+    "votes": 58691,
+    "color": "#DC143C"
+   },
+   {
+    "party": "Dominicans for Change",
+    "short": "Dominicans for Change",
+    "pct": 1.21,
+    "votes": 49940,
+    "color": "#12E3FF"
+   },
+   {
+    "party": "Social Democratic Institutional Bloc",
+    "short": "BIS",
+    "pct": 1.09,
+    "votes": 44858
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 11.19,
+    "votes": 461174,
+    "color": "#5B636B"
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election",
+   "https://jce.gob.do/DesktopModules/Bring2mind/DMX/Download.aspx?EntryId=30623&Command=Core_Download&Method=attachment&language=es-ES&PortalId=1&TabId=240",
+   "https://es.wikipedia.org/wiki/Elecciones_generales_de_la_Rep%C3%BAblica_Dominicana_de_2024",
+   "https://acento.com.do/opinion/elecciones-sin-arrastre-9258456.html"
+  ],
+  "notes": "Senators had their own ballot in 2024: JCE Resolution 42-2024 (official, scanned PDF read page by page) cites Law 20-23 art. 96 (separate senatorial level) and says votes of one level cannot affect the other; an Acento column says the same (separate ballot box). National figures are the per-party votes in the English Wikipedia Senate table, which cites the JCE; shares are of the sum of party votes (4,120,028). Parties under 1% are Others, including several whose candidate won a province as head of an alliance (PLR, APD, PRI, PPG). The official resolution gives only alliance totals (PRM and allies 2,223,170; FP and allies 870,241; PLD and allies 842,008) and, per province, only the winning alliance and its votes. Regions are {}: no per-party provincial results were obtained. The JCE senatorial results file is behind an \"Eres humano?\" bot check (not bypassed), and Spanish Wikipedia gives only the winner and percentage per province. No newer election (next 2028)."
+ },
+ "senate_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

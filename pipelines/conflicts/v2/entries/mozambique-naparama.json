@@ -1,0 +1,85 @@
+{
+ "id": "mozambique-naparama",
+ "aliases": [],
+ "ucdp": [
+  332
+ ],
+ "name": "Mozambique: Naparama uprising",
+ "type": "intrastate",
+ "countries": [
+  "Mozambique"
+ ],
+ "centre": [
+  40.0,
+  -12.9
+ ],
+ "start": {
+  "date": "2024-10",
+  "label": "protest movement against electoral fraud begins; Naparama identity mobilises, government relations deteriorate (per UCDP summary)",
+  "src": "https://ucdp.uu.se/conflict/332"
+ },
+ "roots": {
+  "date": "1977-12-31",
+  "label": "first fighting recorded by the Uppsala conflict database",
+  "src": "https://ucdp.uu.se/conflict/332"
+ },
+ "phase": null,
+ "summary": "Naparama is a local self-defence militia identity in northern Mozambique, whose members were in conflict with the government after the 2024 protest movement against electoral fraud. In 2026 Naparama militia have fought Islamic State Mozambique (ISM) in Cabo Delgado and the south, in clashes that are reported with differing casualty figures. The ISM advance into Ancuabe and Chiure in May 2026 displaced large numbers of people.",
+ "summarySrc": [
+  "https://adf-magazine.com/2026/06/mozambican-militia-confronts-islamic-state-group/",
+  "https://acleddata.com/update/mozambique-conflict-monitor-update-17-june-2026"
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "role": "blue",
+   "basis": "The General Assembly accepted the credentials of Mozambique's government for its 80th session (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "Government of Mozambique",
+     "n": "Mozambique",
+     "kind": "state",
+     "src": "https://ucdp.uu.se/conflict/332"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "role": "red",
+   "basis": "Armed group fighting the government that holds Mozambique's UN seat (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "Naparama",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://ucdp.uu.se/nonstate/17327"
+    }
+   ]
+  }
+ ],
+ "backers": [],
+ "support": [],
+ "casualties": [],
+ "control": {
+  "method": "none",
+  "asOf": null,
+  "rest": null,
+  "restSrc": null,
+  "srcName": null,
+  "src": null,
+  "licence": null,
+  "areas": []
+ },
+ "sources": [
+  "https://ucdp.uu.se/conflict/332",
+  "https://ucdp.uu.se/nonstate/17327",
+  "https://adf-magazine.com/2026/06/mozambican-militia-confronts-islamic-state-group/",
+  "https://acleddata.com/update/mozambique-conflict-monitor-update-17-june-2026",
+  "https://acleddata.com/report/preaching-coercion-and-sectarianism-how-islamic-state-building-stronghold-mozambique"
+ ],
+ "frozenBasis": null,
+ "checked": "2026-12-05",
+ "notes": null
+}

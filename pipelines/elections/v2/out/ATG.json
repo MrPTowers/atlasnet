@@ -1,0 +1,53 @@
+{
+ "iso3": "ATG",
+ "country": "Antigua and Barbuda",
+ "legislative": {
+  "name": "2026 Antiguan general election",
+  "date": "2026-04-30",
+  "body": "House of Representatives",
+  "vote": "first-past-the-post constituency votes, summed",
+  "certified": "2026-05-01, Antigua and Barbuda Electoral Commission (official declaration)",
+  "national": [
+   {
+    "party": "Antigua and Barbuda Labour Party",
+    "short": "ABLP",
+    "pct": 60.79,
+    "votes": 23818,
+    "color": "#EE3422"
+   },
+   {
+    "party": "United Progressive Party",
+    "short": "UPP",
+    "pct": 37.3,
+    "votes": 14614,
+    "color": "#010F71"
+   },
+   {
+    "party": "Barbuda People's Movement",
+    "short": "BPM",
+    "pct": 1.57,
+    "votes": 616,
+    "color": "#FCD116"
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 0.34,
+    "votes": 135,
+    "color": "#5B636B"
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://abec.gov.ag/elections_2026/ (constituency pop-ups e.g. https://abec.gov.ag/elections_2026/SPAUL_POP.html, all 17 read)",
+   "https://en.wikipedia.org/wiki/2026_Antiguan_general_election"
+  ],
+  "notes": "Re-read 2026-12-22 from the official ABEC results site: the 17 constituency pages (all 100% counted) sum exactly to ABLP 23,818, UPP 14,614, BPM 616, Independents 135 (39,183 valid, 332 rejected), matching current and Wikipedia; certified date as in current (ABEC declaration 1 May 2026; the ABEC page last updated 2026-05-01). No newer election. Regions: only AG-10 Barbuda (one constituency = the whole island). The other 16 constituencies do not nest in the parishes (e.g. All Saints East & St Luke, All Saints West, St John's Rural, St Peter, St Philip's South straddle parishes) and no official constituency-to-parish table or parish totals were found (ABEC gives constituency and polling-station pages only), so Saint George/John/Mary/Paul/Peter/Philip stay unfilled; Redonda has no electorate. Map shows national results plus Barbuda. Orchestrator (2026-12-22): only Barbuda (about 2% of votes) could be filled, below the owner's half-of-votes rule for partial maps, so the result is shown national only.",
+  "sourceType": "official"
+ },
+ "presidential": null,
+ "legislative_reason": "",
+ "presidential_reason": "Antigua and Barbuda is a parliamentary monarchy; the head of state is the King, no direct election.",
+ "changes": [],
+ "checked": "2026-12-22"
+}

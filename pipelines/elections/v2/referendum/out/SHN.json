@@ -1,0 +1,59 @@
+{
+ "iso3": "SHN",
+ "country": "Saint Helena",
+ "referendum": {
+  "name": "2021 St Helena governance reform consultative poll",
+  "date": "2021-03-17",
+  "question": "Do you want the current system of governance to be changed?",
+  "turnout": 17.3,
+  "rule": "",
+  "outcome": "advisory",
+  "others": [
+   "Preferred new system: Ministerial 55.1%, Revised Committee 44.9%"
+  ],
+  "context": "",
+  "contextSource": "",
+  "newerUncertified": "",
+  "certified": "2021-03-18, results announced by the St Helena Government (no separate certification found)",
+  "sourceType": "official",
+  "national": [
+   {
+    "party": "Yes",
+    "short": "Yes",
+    "pct": 79.22,
+    "votes": 286
+   },
+   {
+    "party": "No",
+    "short": "No",
+    "pct": 20.78,
+    "votes": 75
+   }
+  ],
+  "regions": {
+   "SH-HL": {
+    "total": 361,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 79.22,
+      "votes": 286
+     },
+     {
+      "short": "No",
+      "pct": 20.78,
+      "votes": 75
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://www.sainthelena.gov.sh/2021/news/consultative-poll-on-governance-reform-the-results/",
+   "https://en.wikipedia.org/wiki/2021_Saint_Helena_governance_system_referendum"
+  ],
+  "notes": "Consultative (advisory); Yes won. Held on St Helena island only; Ascension and Tristan da Cunha did not vote. 372 ballots (17.3% of eligible voters), 371 valid, 361 answered Q1, the question with most answers. SH-HL is the island itself."
+ },
+ "referendum_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

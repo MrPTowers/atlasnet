@@ -1,0 +1,45 @@
+{
+ "iso3": "PER",
+ "country": "Peru",
+ "referendum": {
+  "name": "2018 Peruvian constitutional referendum",
+  "date": "2018-12-09",
+  "question": "Approve the constitutional reform on the makeup and functions of the National Board of Justice?",
+  "turnout": 72.32,
+  "rule": "",
+  "outcome": "approved",
+  "others": [
+   "Rules on party financing: Yes 85.78%, No 14.22% (approved)",
+   "Ban on immediate re-election of members of Congress: Yes 85.81%, No 14.19% (approved)",
+   "Two-chamber Congress: Yes 9.49%, No 90.51% (rejected)"
+  ],
+  "context": "",
+  "contextSource": "",
+  "newerUncertified": "",
+  "certified": "2019-01-07, Jurado Nacional de Elecciones (Resolución N° 0002-2019-JNE)",
+  "sourceType": "official",
+  "national": [
+   {
+    "party": "Yes",
+    "short": "Yes",
+    "pct": 86.56,
+    "votes": 13727144
+   },
+   {
+    "party": "No",
+    "short": "No",
+    "pct": 13.44,
+    "votes": 2130891
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://busquedas.elperuano.pe/dispositivo/NL/1729218-9",
+   "https://en.wikipedia.org/wiki/2018_Peruvian_constitutional_referendum"
+  ],
+  "notes": "Official proclamation in El Peruano: 24,373,821 registered, 17,626,323 voted (72.32%). All four questions had the same number of votes cast, so the first one listed is used (National Board of Justice): Yes 13,727,144, No 2,130,891, blank 684,640, spoiled 1,083,648 (10.0% of votes cast blank or spoiled). Wikipedia's figures (from an earlier ONPE count, turnout 72.57%) differ; the proclamation wins. Law 26300 art. 42 as amended asks for a majority of valid votes and voids the vote if blank and spoiled exceed two thirds; no turnout minimum recorded in rule. Regions empty (all 26 missing): no department breakdown could be opened; the proclamation is national only, en and es Wikipedia have no regional table, and the only archived ONPE result pages found are not by department. No later national referendum found."
+ },
+ "referendum_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

@@ -1,0 +1,974 @@
+{
+ "id": "au",
+ "founded": "2002-07-09",
+ "ended": null,
+ "hq": "Addis Ababa",
+ "purpose": "Members commit to promoting peace and security and democratic principles on the continent. The Union may intervene in a member state by Assembly decision in cases of war crimes, genocide or crimes against humanity, and bars from its activities governments that take power unconstitutionally.",
+ "purposeSrc": "https://au.int/en/psc",
+ "predecessor": "Organisation of African Unity (1963-2002)",
+ "predecessorSrc": "https://au.int/en/overview",
+ "statusDefs": {
+  "suspended": {
+   "text": "Still a member state, but barred from taking part in the Union's activities and organs until constitutional order is restored.",
+   "src": "https://www.peaceau.org/en/article/communique-of-the-1306th-meeting-of-the-psc-emergency-session-held-on-15-october-2025-on-updated-briefing-on-the-situation-in-the-republic-of-madagascar"
+  }
+ },
+ "members": [
+  {
+   "n": "Algeria",
+   "status": "member",
+   "from": "2002-07-09",
+   "to": null,
+   "note": null,
+   "src": "https://au.int/sites/default/files/treaties/7758-sl-constitutive_act_of_the_african_union_2.pdf",
+   "wiki": false
+  },
+  {
+   "n": "Angola",
+   "status": "member",
+   "from": "2002-07-09",
+   "to": null,
+   "note": null,
+   "src": "https://au.int/sites/default/files/treaties/7758-sl-constitutive_act_of_the_african_union_2.pdf",
+   "wiki": false
+  },
+  {
+   "n": "Benin",
+   "status": "member",
+   "from": "2002-07-09",
+   "to": null,
+   "note": null,
+   "src": "https://au.int/sites/default/files/treaties/7758-sl-constitutive_act_of_the_african_union_2.pdf",
+   "wiki": false
+  },
+  {
+   "n": "Botswana",
+   "status": "member",
+   "from": "2002-07-09",
+   "to": null,
+   "note": null,
+   "src": "https://au.int/sites/default/files/treaties/7758-sl-constitutive_act_of_the_african_union_2.pdf",
+   "wiki": false
+  },
+  {
+   "n": "Burkina Faso",
+   "status": "member",
+   "from": "2002-07-09",
+   "to": "2015-09-18",
+   "note": "Ended by the suspension of 2015-09-18.",
+   "src": "https://au.int/sites/default/files/treaties/7758-sl-constitutive_act_of_the_african_union_2.pdf",
+   "wiki": false
+  },
+  {
+   "n": "Burkina Faso",
+   "status": "suspended",
+   "from": "2015-09-18",
+   "to": "2015-09-26",
+   "note": "Suspended during the September 2015 coup attempt against the transition. Suspension lifted after the transitional authorities were restored.",
+   "src": "https://www.peaceau.org/en/article/communique-of-the-544th-psc-meeting-on-the-situation-in-burkina-faso",
+   "wiki": false
+  },
+  {
+   "n": "Burkina Faso",
+   "status": "member",
+   "from": "2015-09-26",
+   "to": "2022-01-31",
+   "note": "Suspension lifted after the transitional authorities were restored. Ended by the suspension of 2022-01-31.",
+   "src": "https://www.peaceau.org/en/article/communique-of-the-547th-meeting-of-the-psc-at-the-level-of-heads-of-state-and-government-on-the-situation-in-burkina-faso",
+   "wiki": false
+  },
+  {
+   "n": "Burkina Faso",
+   "status": "suspended",
+   "from": "2022-01-31",
+   "to": null,
+   "note": "Suspended after the January 2022 coup; a further coup followed in September 2022.",
+   "src": "https://www.peaceau.org/en/article/communique-of-the-1062nd-meeting-of-the-psc-held-on-31-january-2022-on-the-situation-in-burkina-faso",
+   "wiki": false
+  },
+  {
+   "n": "Burundi",
+   "status": "member",
+   "from": "2002-07-09",
+   "to": null,
+   "note": null,
+   "src": "https://au.int/sites/default/files/treaties/7758-sl-constitutive_act_of_the_african_union_2.pdf",
+   "wiki": false
+  },
+  {
+   "n": "Cameroon",
+   "status": "member",
+   "from": "2002-07-09",
+   "to": null,
+   "note": null,
+   "src": "https://au.int/sites/default/files/treaties/7758-sl-constitutive_act_of_the_african_union_2.pdf",
+   "wiki": false
+  },
+  {
+   "n": "Central African Republic",
+   "status": "member",
+   "from": "2002-07-09",
+   "to": "2003-03-17",
+   "note": "Ended by the suspension of 2003-03-17.",
+   "src": "https://au.int/sites/default/files/treaties/7758-sl-constitutive_act_of_the_african_union_2.pdf",
+   "wiki": false
+  },
+  {
+   "n": "Central African Republic",
+   "status": "suspended",
+   "from": "2003-03-17",
+   "to": "2005-06",
+   "note": "Suspended after the 15 March 2003 coup, on a recommendation of the AU Central Organ later endorsed by the AU policy organs. Suspension lifted by the Peace and Security Council in June 2005, after elections.",
+   "src": "https://archives.au.int/bitstream/handle/123456789/2510/2005_33_PR_B1E.pdf?sequence=1&isAllowed=y",
+   "wiki": false
+  },
+  {
+   "n": "Central African Republic",
+   "status": "member",
+   "from": "2005-06",
+   "to": "2013-03-25",
+   "note": "Suspension lifted by the Peace and Security Council in June 2005, after elections. Ended by the suspension of 2013-03-25.",
+   "src": "https://reliefweb.int/report/central-african-republic/central-african-republic-au-lifts-coup-sanctions",
+   "wiki": false
+  },
+  {
+   "n": "Central African Republic",
+   "status": "suspended",
+   "from": "2013-03-25",
+   "to": "2016-03-31",
+   "note": "Suspended after the March 2013 seizure of power. Suspension lifted after the transition ended.",
+   "src": "https://www.peaceau.org/en/article/the-586th-meeting-of-the-au-peace-and-security-council-on-the-situation-in-the-central-african-republic-car",
+   "wiki": false
+  },
+  {
+   "n": "Central African Republic",
+   "status": "member",
+   "from": "2016-03-31",
+   "to": null,
+   "note": "Suspension lifted after the transition ended.",
+   "src": "https://www.peaceau.org/en/article/the-586th-meeting-of-the-au-peace-and-security-council-on-the-situation-in-the-central-african-republic-car",
+   "wiki": false
+  },
+  {
+   "n": "Cabo Verde",
+   "status": "member",
+   "from": "2002-07-09",
+   "to": null,
+   "note": null,
+   "src": "https://au.int/sites/default/files/treaties/7758-sl-constitutive_act_of_the_african_union_2.pdf",
+   "wiki": false
+  },
+  {
+   "n": "Chad",
+   "status": "member",
+   "from": "2002-07-09",
+   "to": null,
+   "note": null,
+   "src": "https://au.int/sites/default/files/treaties/7758-sl-constitutive_act_of_the_african_union_2.pdf",
+   "wiki": false
+  },
+  {
+   "n": "Côte d'Ivoire",
+   "status": "member",
+   "from": "2002-07-09",
+   "to": "2010-12-09",
+   "note": "Ended by the suspension of 2010-12-09.",
+   "src": "https://au.int/sites/default/files/treaties/7758-sl-constitutive_act_of_the_african_union_2.pdf",
+   "wiki": false
+  },
+  {
+   "n": "Côte d'Ivoire",
+   "status": "suspended",
+   "from": "2010-12-09",
+   "to": "2011-04-21",
+   "note": "Suspended in the dispute over the 2010 presidential election. Suspension lifted after Alassane Ouattara took office.",
+   "src": "https://www.voanews.com/a/african-union-suspends-ivory-coast-reinstates-guinea--111622784/157016.html",
+   "wiki": false
+  },
+  {
+   "n": "Côte d'Ivoire",
+   "status": "member",
+   "from": "2011-04-21",
+   "to": null,
+   "note": "Suspension lifted after Alassane Ouattara took office.",
+   "src": "https://www.peaceau.org/uploads/assembly-au-4-xvii-e.pdf",
+   "wiki": false
+  },
+  {
+   "n": "Comoros",
+   "status": "member",
+   "from": "2002-07-09",
+   "to": null,
+   "note": null,
+   "src": "https://au.int/sites/default/files/treaties/7758-sl-constitutive_act_of_the_african_union_2.pdf",
+   "wiki": false
+  },
+  {
+   "n": "Congo",
+   "status": "member",
+   "from": "2002-07-09",
+   "to": null,
+   "note": null,
+   "src": "https://au.int/sites/default/files/treaties/7758-sl-constitutive_act_of_the_african_union_2.pdf",
+   "wiki": false
+  },
+  {
+   "n": "Djibouti",
+   "status": "member",
+   "from": "2002-07-09",
+   "to": null,
+   "note": null,
+   "src": "https://au.int/sites/default/files/treaties/7758-sl-constitutive_act_of_the_african_union_2.pdf",
+   "wiki": false
+  },
+  {
+   "n": "DR Congo",
+   "status": "member",
+   "from": "2002-07-09",
+   "to": null,
+   "note": null,
+   "src": "https://au.int/sites/default/files/treaties/7758-sl-constitutive_act_of_the_african_union_2.pdf",
+   "wiki": false
+  },
+  {
+   "n": "Egypt",
+   "status": "member",
+   "from": "2002-07-09",
+   "to": "2013-07-05",
+   "note": "Ended by the suspension of 2013-07-05.",
+   "src": "https://au.int/sites/default/files/treaties/7758-sl-constitutive_act_of_the_african_union_2.pdf",
+   "wiki": false
+  },
+  {
+   "n": "Egypt",
+   "status": "suspended",
+   "from": "2013-07-05",
+   "to": "2014-06-17",
+   "note": "Suspended after the removal of President Morsi. Suspension lifted after elections.",
+   "src": "https://www.aljazeera.com/news/2013/7/5/african-union-suspends-egypt",
+   "wiki": false
+  },
+  {
+   "n": "Egypt",
+   "status": "member",
+   "from": "2014-06-17",
+   "to": null,
+   "note": "Suspension lifted after elections.",
+   "src": "https://www.dailynewsegypt.com/2014/06/18/african-union-lifts-egypt-suspension/",
+   "wiki": false
+  },
+  {
+   "n": "Equatorial Guinea",
+   "status": "member",
+   "from": "2002-07-09",
+   "to": null,
+   "note": null,
+   "src": "https://au.int/sites/default/files/treaties/7758-sl-constitutive_act_of_the_african_union_2.pdf",
+   "wiki": false
+  },
+  {
+   "n": "Eritrea",
+   "status": "member",
+   "from": "2002-07-09",
+   "to": null,
+   "note": null,
+   "src": "https://au.int/sites/default/files/treaties/7758-sl-constitutive_act_of_the_african_union_2.pdf",
+   "wiki": false
+  },
+  {
+   "n": "Ethiopia",
+   "status": "member",
+   "from": "2002-07-09",
+   "to": null,
+   "note": null,
+   "src": "https://au.int/sites/default/files/treaties/7758-sl-constitutive_act_of_the_african_union_2.pdf",
+   "wiki": false
+  },
+  {
+   "n": "Gabon",
+   "status": "member",
+   "from": "2002-07-09",
+   "to": "2023-08-31",
+   "note": "Ended by the suspension of 2023-08-31.",
+   "src": "https://au.int/sites/default/files/treaties/7758-sl-constitutive_act_of_the_african_union_2.pdf",
+   "wiki": false
+  },
+  {
+   "n": "Gabon",
+   "status": "suspended",
+   "from": "2023-08-31",
+   "to": "2025-04-30",
+   "note": "Suspended after the August 2023 coup. Suspension lifted after the transition.",
+   "src": "https://www.peaceau.org/en/article/communique-of-the-1172nd-of-the-psc-held-on-31-august-2023-on-the-situation-in-the-republic-of-gabon",
+   "wiki": false
+  },
+  {
+   "n": "Gabon",
+   "status": "member",
+   "from": "2025-04-30",
+   "to": null,
+   "note": "Suspension lifted after the transition.",
+   "src": "https://peaceau.org/en/article/communique-from-the-1277th-meeting-of-the-peace-and-security-council-held-on-30-april-2025-on-the-review-of-the-political-transition-program-of-the-gabonese-republic",
+   "wiki": false
+  },
+  {
+   "n": "Gambia",
+   "status": "member",
+   "from": "2002-07-09",
+   "to": null,
+   "note": null,
+   "src": "https://au.int/sites/default/files/treaties/7758-sl-constitutive_act_of_the_african_union_2.pdf",
+   "wiki": false
+  },
+  {
+   "n": "Ghana",
+   "status": "member",
+   "from": "2002-07-09",
+   "to": null,
+   "note": null,
+   "src": "https://au.int/sites/default/files/treaties/7758-sl-constitutive_act_of_the_african_union_2.pdf",
+   "wiki": false
+  },
+  {
+   "n": "Guinea",
+   "status": "member",
+   "from": "2002-07-09",
+   "to": "2008-12-29",
+   "note": "Ended by the suspension of 2008-12-29.",
+   "src": "https://au.int/sites/default/files/treaties/7758-sl-constitutive_act_of_the_african_union_2.pdf",
+   "wiki": false
+  },
+  {
+   "n": "Guinea",
+   "status": "suspended",
+   "from": "2008-12-29",
+   "to": "2010-12-09",
+   "note": "Suspended after the December 2008 coup. Reinstated after the 2010 presidential election.",
+   "src": "https://allafrica.com/stories/200812291168.html",
+   "wiki": false
+  },
+  {
+   "n": "Guinea",
+   "status": "member",
+   "from": "2010-12-09",
+   "to": "2021-09-10",
+   "note": "Reinstated after the 2010 presidential election. Ended by the suspension of 2021-09-10.",
+   "src": "https://www.voanews.com/a/african-union-suspends-ivory-coast-reinstates-guinea--111622784/157016.html",
+   "wiki": false
+  },
+  {
+   "n": "Guinea",
+   "status": "suspended",
+   "from": "2021-09-10",
+   "to": "2026-01-22",
+   "note": "Suspended after the 5 September 2021 coup. Suspension lifted after the December 2025 presidential election.",
+   "src": "https://www.peaceau.org/en/article/communique-of-the-1030th-meeting-held-on-10-september-2021-on-the-situation-in-the-republic-of-guinea",
+   "wiki": false
+  },
+  {
+   "n": "Guinea",
+   "status": "member",
+   "from": "2026-01-22",
+   "to": null,
+   "note": "Suspension lifted after the December 2025 presidential election.",
+   "src": "https://www.peaceau.org/en/article/communique-of-the-1325th-meeting-of-the-psc-held-on-22-january-2026-on-consideration-of-the-political-transition-in-the-republic-of-guinea",
+   "wiki": false
+  },
+  {
+   "n": "Kenya",
+   "status": "member",
+   "from": "2002-07-09",
+   "to": null,
+   "note": null,
+   "src": "https://au.int/sites/default/files/treaties/7758-sl-constitutive_act_of_the_african_union_2.pdf",
+   "wiki": false
+  },
+  {
+   "n": "Libya",
+   "status": "member",
+   "from": "2002-07-09",
+   "to": null,
+   "note": null,
+   "src": "https://au.int/sites/default/files/treaties/7758-sl-constitutive_act_of_the_african_union_2.pdf",
+   "wiki": false
+  },
+  {
+   "n": "Lesotho",
+   "status": "member",
+   "from": "2002-07-09",
+   "to": null,
+   "note": null,
+   "src": "https://au.int/sites/default/files/treaties/7758-sl-constitutive_act_of_the_african_union_2.pdf",
+   "wiki": false
+  },
+  {
+   "n": "Liberia",
+   "status": "member",
+   "from": "2002-07-09",
+   "to": null,
+   "note": null,
+   "src": "https://au.int/sites/default/files/treaties/7758-sl-constitutive_act_of_the_african_union_2.pdf",
+   "wiki": false
+  },
+  {
+   "n": "Mali",
+   "status": "member",
+   "from": "2002-07-09",
+   "to": "2012-03-23",
+   "note": "Ended by the suspension of 2012-03-23.",
+   "src": "https://au.int/sites/default/files/treaties/7758-sl-constitutive_act_of_the_african_union_2.pdf",
+   "wiki": false
+  },
+  {
+   "n": "Mali",
+   "status": "suspended",
+   "from": "2012-03-23",
+   "to": "2012-10-24",
+   "note": "Suspended after the March 2012 coup. Suspension lifted.",
+   "src": "https://www.aljazeera.com/news/2012/3/23/african-union-suspends-mali-over-coup",
+   "wiki": false
+  },
+  {
+   "n": "Mali",
+   "status": "member",
+   "from": "2012-10-24",
+   "to": "2020-08-19",
+   "note": "Suspension lifted. Ended by the suspension of 2020-08-19.",
+   "src": "https://www.peaceau.org/uploads/psc.339.com.mali.24.10.pdf",
+   "wiki": false
+  },
+  {
+   "n": "Mali",
+   "status": "suspended",
+   "from": "2020-08-19",
+   "to": "2020-10-09",
+   "note": "Suspended after the August 2020 coup. Suspension lifted after a civilian-led transition was named.",
+   "src": "https://gulfnews.com/world/africa/african-union-suspends-mali-over-military-coup-1.1597855235994",
+   "wiki": false
+  },
+  {
+   "n": "Mali",
+   "status": "member",
+   "from": "2020-10-09",
+   "to": "2021-06-01",
+   "note": "Suspension lifted after a civilian-led transition was named. Ended by the suspension of 2021-06-01.",
+   "src": "https://www.aljazeera.com/news/2020/10/9/african-union-lifts-malis-suspension-imposed-in-the-wake-of-coup",
+   "wiki": false
+  },
+  {
+   "n": "Mali",
+   "status": "suspended",
+   "from": "2021-06-01",
+   "to": null,
+   "note": "Suspended after the May 2021 coup.",
+   "src": "https://www.peaceau.org/en/article/communique-of-1001st-meeting-of-the-african-union-peace-and-security-council-on-the-situation-in-mali-1st-of-june-2021",
+   "wiki": false
+  },
+  {
+   "n": "Malawi",
+   "status": "member",
+   "from": "2002-07-09",
+   "to": null,
+   "note": null,
+   "src": "https://au.int/sites/default/files/treaties/7758-sl-constitutive_act_of_the_african_union_2.pdf",
+   "wiki": false
+  },
+  {
+   "n": "Mozambique",
+   "status": "member",
+   "from": "2002-07-09",
+   "to": null,
+   "note": null,
+   "src": "https://au.int/sites/default/files/treaties/7758-sl-constitutive_act_of_the_african_union_2.pdf",
+   "wiki": false
+  },
+  {
+   "n": "Mauritania",
+   "status": "member",
+   "from": "2002-07-09",
+   "to": "2005-08-04",
+   "note": "Ended by the suspension of 2005-08-04.",
+   "src": "https://au.int/sites/default/files/treaties/7758-sl-constitutive_act_of_the_african_union_2.pdf",
+   "wiki": false
+  },
+  {
+   "n": "Mauritania",
+   "status": "suspended",
+   "from": "2005-08-04",
+   "to": "2007-04-10",
+   "note": "Suspended after the 3 August 2005 coup. Suspension lifted after the 2007 elections.",
+   "src": "https://amaniafrica-et.org/peace-and-security-council-36th-meeting/",
+   "wiki": false
+  },
+  {
+   "n": "Mauritania",
+   "status": "member",
+   "from": "2007-04-10",
+   "to": "2008-08-09",
+   "note": "Suspension lifted after the 2007 elections. Ended by the suspension of 2008-08-09.",
+   "src": "https://archives.au.int/bitstream/handle/123456789/2167/2007_76_COMM_C1E.pdf?sequence=1&isAllowed=y",
+   "wiki": false
+  },
+  {
+   "n": "Mauritania",
+   "status": "suspended",
+   "from": "2008-08-09",
+   "to": "2009-06-29",
+   "note": "Suspended after the 6 August 2008 coup; date is when the AU announced it. Suspension lifted at the Peace and Security Council meeting of 29 June 2009, after a transitional government was formed.",
+   "src": "https://www.irishtimes.com/news/africa-union-freezes-mauritania-membership-1.827146",
+   "wiki": false
+  },
+  {
+   "n": "Mauritania",
+   "status": "member",
+   "from": "2009-06-29",
+   "to": null,
+   "note": "Suspension lifted at the Peace and Security Council meeting of 29 June 2009, after a transitional government was formed.",
+   "src": "https://islamweb.net/en/article/152762/african-union-lifts-sanctions-on-mauritania",
+   "wiki": false
+  },
+  {
+   "n": "Mauritius",
+   "status": "member",
+   "from": "2002-07-09",
+   "to": null,
+   "note": null,
+   "src": "https://au.int/sites/default/files/treaties/7758-sl-constitutive_act_of_the_african_union_2.pdf",
+   "wiki": false
+  },
+  {
+   "n": "Namibia",
+   "status": "member",
+   "from": "2002-07-09",
+   "to": null,
+   "note": null,
+   "src": "https://au.int/sites/default/files/treaties/7758-sl-constitutive_act_of_the_african_union_2.pdf",
+   "wiki": false
+  },
+  {
+   "n": "Nigeria",
+   "status": "member",
+   "from": "2002-07-09",
+   "to": null,
+   "note": null,
+   "src": "https://au.int/sites/default/files/treaties/7758-sl-constitutive_act_of_the_african_union_2.pdf",
+   "wiki": false
+  },
+  {
+   "n": "Niger",
+   "status": "member",
+   "from": "2002-07-09",
+   "to": "2010-02-19",
+   "note": "Ended by the suspension of 2010-02-19.",
+   "src": "https://au.int/sites/default/files/treaties/7758-sl-constitutive_act_of_the_african_union_2.pdf",
+   "wiki": false
+  },
+  {
+   "n": "Niger",
+   "status": "suspended",
+   "from": "2010-02-19",
+   "to": "2011-03-16",
+   "note": "Suspended after the February 2010 coup. Suspension lifted after presidential elections.",
+   "src": "https://www.peaceau.org/uploads/assembly-au-4-xvii-e.pdf",
+   "wiki": false
+  },
+  {
+   "n": "Niger",
+   "status": "member",
+   "from": "2011-03-16",
+   "to": "2023-08-14",
+   "note": "Suspension lifted after presidential elections. Ended by the suspension of 2023-08-14.",
+   "src": "https://www.peaceau.org/uploads/assembly-au-4-xvii-e.pdf",
+   "wiki": false
+  },
+  {
+   "n": "Niger",
+   "status": "suspended",
+   "from": "2023-08-14",
+   "to": null,
+   "note": "Suspended after the July 2023 coup; decided 14 August, announced 22 August 2023.",
+   "src": "https://www.peaceau.org/uploads/1168.comm-en.pdf",
+   "wiki": false
+  },
+  {
+   "n": "Rwanda",
+   "status": "member",
+   "from": "2002-07-09",
+   "to": null,
+   "note": null,
+   "src": "https://au.int/sites/default/files/treaties/7758-sl-constitutive_act_of_the_african_union_2.pdf",
+   "wiki": false
+  },
+  {
+   "n": "South Africa",
+   "status": "member",
+   "from": "2002-07-09",
+   "to": null,
+   "note": null,
+   "src": "https://au.int/sites/default/files/treaties/7758-sl-constitutive_act_of_the_african_union_2.pdf",
+   "wiki": false
+  },
+  {
+   "n": "Western Sahara",
+   "status": "member",
+   "from": "2002-07-09",
+   "to": null,
+   "note": "Member as the Sahrawi Arab Democratic Republic, which claims the whole territory; Morocco also claims it and controls most of it.",
+   "src": "https://au.int/sites/default/files/treaties/7758-sl-constitutive_act_of_the_african_union_2.pdf",
+   "wiki": false
+  },
+  {
+   "n": "Senegal",
+   "status": "member",
+   "from": "2002-07-09",
+   "to": null,
+   "note": null,
+   "src": "https://au.int/sites/default/files/treaties/7758-sl-constitutive_act_of_the_african_union_2.pdf",
+   "wiki": false
+  },
+  {
+   "n": "Seychelles",
+   "status": "member",
+   "from": "2002-07-09",
+   "to": null,
+   "note": null,
+   "src": "https://au.int/sites/default/files/treaties/7758-sl-constitutive_act_of_the_african_union_2.pdf",
+   "wiki": false
+  },
+  {
+   "n": "Sierra Leone",
+   "status": "member",
+   "from": "2002-07-09",
+   "to": null,
+   "note": null,
+   "src": "https://au.int/sites/default/files/treaties/7758-sl-constitutive_act_of_the_african_union_2.pdf",
+   "wiki": false
+  },
+  {
+   "n": "Somalia",
+   "status": "member",
+   "from": "2002-07-09",
+   "to": null,
+   "note": null,
+   "src": "https://au.int/sites/default/files/treaties/7758-sl-constitutive_act_of_the_african_union_2.pdf",
+   "wiki": false
+  },
+  {
+   "n": "São Tomé and Príncipe",
+   "status": "member",
+   "from": "2002-07-09",
+   "to": null,
+   "note": null,
+   "src": "https://au.int/sites/default/files/treaties/7758-sl-constitutive_act_of_the_african_union_2.pdf",
+   "wiki": false
+  },
+  {
+   "n": "Sudan",
+   "status": "member",
+   "from": "2002-07-09",
+   "to": "2019-06-06",
+   "note": "Ended by the suspension of 2019-06-06.",
+   "src": "https://au.int/sites/default/files/treaties/7758-sl-constitutive_act_of_the_african_union_2.pdf",
+   "wiki": false
+  },
+  {
+   "n": "Sudan",
+   "status": "suspended",
+   "from": "2019-06-06",
+   "to": "2019-09-06",
+   "note": "Suspended until a civilian-led transitional authority was in place. Suspension lifted after a civilian-led government was formed.",
+   "src": "https://dabangasudan.org/en?p=174514",
+   "wiki": false
+  },
+  {
+   "n": "Sudan",
+   "status": "member",
+   "from": "2019-09-06",
+   "to": "2021-10-26",
+   "note": "Suspension lifted after a civilian-led government was formed. Ended by the suspension of 2021-10-26.",
+   "src": "https://www.aljazeera.com/amp/news/2019/9/7/african-union-lifts-suspension-of-sudan",
+   "wiki": false
+  },
+  {
+   "n": "Sudan",
+   "status": "suspended",
+   "from": "2021-10-26",
+   "to": null,
+   "note": "Suspended after the 25 October 2021 military takeover; still in force (the Council declined to lift it in February 2026).",
+   "src": "https://m.reliefweb.int/report/3786265/sudan/communiqu-1041st-meeting-peace-and-security-council-african-union-held-26-october-2021?lang=fr",
+   "wiki": false
+  },
+  {
+   "n": "Eswatini",
+   "status": "member",
+   "from": "2002-07-09",
+   "to": null,
+   "note": null,
+   "src": "https://au.int/sites/default/files/treaties/7758-sl-constitutive_act_of_the_african_union_2.pdf",
+   "wiki": false
+  },
+  {
+   "n": "Tanzania",
+   "status": "member",
+   "from": "2002-07-09",
+   "to": null,
+   "note": null,
+   "src": "https://au.int/sites/default/files/treaties/7758-sl-constitutive_act_of_the_african_union_2.pdf",
+   "wiki": false
+  },
+  {
+   "n": "Togo",
+   "status": "member",
+   "from": "2002-07-09",
+   "to": "2005-02-25",
+   "note": "Ended by the suspension of 2005-02-25.",
+   "src": "https://au.int/sites/default/files/treaties/7758-sl-constitutive_act_of_the_african_union_2.pdf",
+   "wiki": false
+  },
+  {
+   "n": "Togo",
+   "status": "suspended",
+   "from": "2005-02-25",
+   "to": "2005-05-27",
+   "note": "Suspended over the February 2005 succession, which the AU treated as unconstitutional. Suspension and sanctions lifted.",
+   "src": "https://www.peaceau.org/uploads/reporteng-30th.pdf",
+   "wiki": false
+  },
+  {
+   "n": "Togo",
+   "status": "member",
+   "from": "2005-05-27",
+   "to": null,
+   "note": "Suspension and sanctions lifted.",
+   "src": "https://www.amnesty.org/ar/wp-content/uploads/2021/08/afr570122005en.pdf",
+   "wiki": false
+  },
+  {
+   "n": "Tunisia",
+   "status": "member",
+   "from": "2002-07-09",
+   "to": null,
+   "note": null,
+   "src": "https://au.int/sites/default/files/treaties/7758-sl-constitutive_act_of_the_african_union_2.pdf",
+   "wiki": false
+  },
+  {
+   "n": "Uganda",
+   "status": "member",
+   "from": "2002-07-09",
+   "to": null,
+   "note": null,
+   "src": "https://au.int/sites/default/files/treaties/7758-sl-constitutive_act_of_the_african_union_2.pdf",
+   "wiki": false
+  },
+  {
+   "n": "Zambia",
+   "status": "member",
+   "from": "2002-07-09",
+   "to": null,
+   "note": null,
+   "src": "https://au.int/sites/default/files/treaties/7758-sl-constitutive_act_of_the_african_union_2.pdf",
+   "wiki": false
+  },
+  {
+   "n": "Zimbabwe",
+   "status": "member",
+   "from": "2002-07-09",
+   "to": null,
+   "note": null,
+   "src": "https://au.int/sites/default/files/treaties/7758-sl-constitutive_act_of_the_african_union_2.pdf",
+   "wiki": false
+  },
+  {
+   "n": "Guinea-Bissau",
+   "status": "member",
+   "from": "2003-07-07",
+   "to": "2012-04-17",
+   "note": "Ratified in January 2001 but deposited the instrument on 7 July 2003, after the July 2002 launch; dated from the deposit. Ended by the suspension of 2012-04-17.",
+   "src": "https://au.int/sites/default/files/treaties/7758-sl-constitutive_act_of_the_african_union_2.pdf",
+   "wiki": false
+  },
+  {
+   "n": "Guinea-Bissau",
+   "status": "suspended",
+   "from": "2012-04-17",
+   "to": "2014-06-17",
+   "note": "Suspended after the April 2012 coup. Suspension lifted after the transition ended.",
+   "src": "https://www.globalsecurity.org/military/library/news/2012/04/mil-120417-voa04.htm",
+   "wiki": false
+  },
+  {
+   "n": "Guinea-Bissau",
+   "status": "member",
+   "from": "2014-06-17",
+   "to": "2025-11-28",
+   "note": "Suspension lifted after the transition ended. Ended by the suspension of 2025-11-28.",
+   "src": "https://www.peaceau.org/en/article/the-peace-and-security-council-of-the-african-union-au-at-its-442nd-meeting-held-on-the-situation-in-guinea-bissau",
+   "wiki": false
+  },
+  {
+   "n": "Guinea-Bissau",
+   "status": "suspended",
+   "from": "2025-11-28",
+   "to": null,
+   "note": "Suspended after the November 2025 military takeover.",
+   "src": "https://www.peaceau.org/en/article/communique-of-the-1315th-meeting-emergency-of-the-peace-and-security-council-held-on-28-november-2025-on-the-consideration-of-the-emergency-situation-in-guinea-bissau",
+   "wiki": false
+  },
+  {
+   "n": "Madagascar",
+   "status": "member",
+   "from": "2003-07-10",
+   "to": "2009-03-20",
+   "note": "Excluded from the July 2002 launch after the 2002 change of government; the AU lifted this and seated Madagascar on 10 July 2003 (instrument deposited 10 June 2003). Ended by the suspension of 2009-03-20.",
+   "src": "https://www.globalsecurity.org/military/library/news/2003/07/mil-030710-irin10.htm",
+   "wiki": false
+  },
+  {
+   "n": "Madagascar",
+   "status": "suspended",
+   "from": "2009-03-20",
+   "to": "2014-01-27",
+   "note": "Suspended after the March 2009 change of government. Suspension lifted after the transition ended.",
+   "src": "https://www.rte.ie/news/2009/0320/115367-madagascar",
+   "wiki": false
+  },
+  {
+   "n": "Madagascar",
+   "status": "member",
+   "from": "2014-01-27",
+   "to": "2025-10-15",
+   "note": "Suspension lifted after the transition ended. Ended by the suspension of 2025-10-15.",
+   "src": "https://appablog.wordpress.com/2014/01/27/the-peace-and-security-councils-decision-on-the-situation-in-madagascar/",
+   "wiki": false
+  },
+  {
+   "n": "Madagascar",
+   "status": "suspended",
+   "from": "2025-10-15",
+   "to": null,
+   "note": "Suspended after the October 2025 military takeover.",
+   "src": "https://www.peaceau.org/en/article/communique-of-the-1306th-meeting-of-the-psc-emergency-session-held-on-15-october-2025-on-updated-briefing-on-the-situation-in-the-republic-of-madagascar",
+   "wiki": false
+  },
+  {
+   "n": "South Sudan",
+   "status": "member",
+   "from": "2011-08-15",
+   "to": null,
+   "note": "Date of deposit of the instrument of accession.",
+   "src": "https://au.int/sites/default/files/treaties/7758-sl-constitutive_act_of_the_african_union_2.pdf",
+   "wiki": false
+  },
+  {
+   "n": "Morocco",
+   "status": "member",
+   "from": "2017-01-31",
+   "to": null,
+   "note": "Date of deposit of the instrument. Morocco had left the predecessor OAU over the admission of the Sahrawi Arab Democratic Republic.",
+   "src": "https://au.int/sites/default/files/treaties/7758-sl-constitutive_act_of_the_african_union_2.pdf",
+   "wiki": false
+  }
+ ],
+ "unmapped": [],
+ "treaties": [],
+ "psc": [
+  {
+   "n": "Benin",
+   "term": "Apr 2026 – Mar 2028",
+   "src": "https://au.int/en/node/46234"
+  },
+  {
+   "n": "Côte d'Ivoire",
+   "term": "Apr 2026 – Mar 2028",
+   "src": "https://au.int/en/node/46234"
+  },
+  {
+   "n": "DR Congo",
+   "term": "Apr 2026 – Mar 2028",
+   "src": "https://au.int/en/node/46234"
+  },
+  {
+   "n": "Gabon",
+   "term": "Apr 2026 – Mar 2028",
+   "src": "https://au.int/en/node/46234"
+  },
+  {
+   "n": "Lesotho",
+   "term": "Apr 2026 – Mar 2028",
+   "src": "https://au.int/en/node/46234"
+  },
+  {
+   "n": "Morocco",
+   "term": "Apr 2026 – Mar 2028",
+   "src": "https://au.int/en/node/46234"
+  },
+  {
+   "n": "Sierra Leone",
+   "term": "Apr 2026 – Mar 2028",
+   "src": "https://au.int/en/node/46234"
+  },
+  {
+   "n": "Somalia",
+   "term": "Apr 2026 – Mar 2028",
+   "src": "https://au.int/en/node/46234"
+  },
+  {
+   "n": "South Africa",
+   "term": "Apr 2026 – Mar 2028",
+   "src": "https://au.int/en/node/46234"
+  },
+  {
+   "n": "Uganda",
+   "term": "Apr 2026 – Mar 2028",
+   "src": "https://au.int/en/node/46234"
+  },
+  {
+   "n": "Cameroon",
+   "term": "Apr 2025 – Mar 2028",
+   "src": "https://amaniafrica-et.org/wp-content/uploads/The-2025-Election-of-the-Five-Members-of-the-PSC-Conduct-and-Outcome-of-the-Elections.pdf"
+  },
+  {
+   "n": "Eswatini",
+   "term": "Apr 2025 – Mar 2028",
+   "src": "https://amaniafrica-et.org/wp-content/uploads/The-2025-Election-of-the-Five-Members-of-the-PSC-Conduct-and-Outcome-of-the-Elections.pdf"
+  },
+  {
+   "n": "Ethiopia",
+   "term": "Apr 2025 – Mar 2028",
+   "src": "https://amaniafrica-et.org/wp-content/uploads/The-2025-Election-of-the-Five-Members-of-the-PSC-Conduct-and-Outcome-of-the-Elections.pdf"
+  },
+  {
+   "n": "Nigeria",
+   "term": "Apr 2025 – Mar 2028",
+   "src": "https://amaniafrica-et.org/wp-content/uploads/The-2025-Election-of-the-Five-Members-of-the-PSC-Conduct-and-Outcome-of-the-Elections.pdf"
+  },
+  {
+   "n": "Algeria",
+   "term": "Apr 2025 – Mar 2028",
+   "src": "https://eastleighvoice.co.ke/algeria/138661/algeria-clinches-au-peace-and-security-council-seat-after-february-showdown"
+  }
+ ],
+ "officialCount": 55,
+ "officialCountSrc": "https://au.int/en/member_states/countryprofiles2",
+ "sources": [
+  "https://au.int/en/member_states/countryprofiles2",
+  "https://au.int/sites/default/files/treaties/7758-sl-constitutive_act_of_the_african_union_2.pdf",
+  "https://au.int/en/psc",
+  "https://au.int/en/overview",
+  "https://aprm.au.int/sites/default/files/files/2023-08/engmainagr23-green220230810104846strongcompressioncompressed.pdf",
+  "https://issafrica.org/pscreport/psc-insights/au-summit-2026-security-realities-amid-reform-and-justice-pursuits",
+  "https://www.peaceau.org/en/article/communique-of-the-1370th-meeting-of-the-psc-held-on-1-october-2026-on-the-update-on-the-situation-in-the-republic-of-guinea-bissau"
+ ],
+ "changes": [
+  "Member start dates now rest on the AU status list of the Constitutive Act instead of Wikipedia; all Wikipedia rows replaced.",
+  "Guinea-Bissau now starts 2003-07-07 (deposit) and Madagascar 2003-07-10 (seated), not 2002-07-09.",
+  "South Sudan 2011-07-09 changed to 2011-08-15 (deposit of instrument).",
+  "Added suspensions: Central African Republic 2003-2005, Togo 2005, Guinea 2008-2010, Madagascar 2009-2014, Niger 2010-2011, Cote d'Ivoire 2010-2011, Mali 2012, Guinea-Bissau 2012-2014, Egypt 2013-2014, Burkina Faso 2015, Sudan 2019.",
+  "Niger suspension 2023-08-22 changed to 2023-08-14 (decision date); Guinea-Bissau 2025-11-29 to 2025-11-28; Sudan 2021-10-27 to 2021-10-26; Gabon, Guinea, Mauritania, Central African Republic and Madagascar given day-level dates.",
+  "Mauritania 2008 suspension 2008-08-06 changed to 2008-08-09 (when the AU announced it).",
+  "Filled the 15 Peace and Security Council seats in office in December 2026."
+ ],
+ "gaps": "officialCount 55 counts all member states the AU lists, including the six suspended ones (Burkina Faso, Guinea-Bissau, Madagascar, Mali, Niger, Sudan); this file has 49 rows with current status member plus 6 suspended, hence the validator warning. Madagascar starts in July 2003 and Guinea-Bissau on its deposit in July 2003 (owner decisions). No decision after early 2026 restating the six current suspensions was found for each country; a February 2026 ISS report says six were suspended, and no later lifting was found. Central African Republic 2005 lifting: month only. Some suspension dates rest on news reports (Mauritania 2008 and 2009, Guinea 2008 and 2010, Madagascar 2003, 2009, Mali 2012 and 2020, Guinea-Bissau 2012, Egypt 2013-2014, Sudan 2019, Togo lifting) because the Council's own text did not open or was not found; the 2014 Madagascar decision was read in a republished copy. The Mauritania 2009 source is a republished agency report on islamweb.net. africanlii.org and au.int/en/node/37024 refused (403) and were not used. Algeria's seat: elected 15 April 2025, exact start day not sourced. Libya's 2011 seat dispute is not listed as a suspension because no suspension decision was found.",
+ "checked": "2026-12-22"
+}

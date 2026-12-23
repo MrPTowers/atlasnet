@@ -1,0 +1,286 @@
+{
+ "iso3": "POL",
+ "country": "Poland",
+ "referendum": {
+  "name": "2023 Polish referendum (question 1: sale of state assets)",
+  "date": "2023-10-15",
+  "question": "Do you support selling state assets to foreign entities, so Poles lose control over strategic sectors?",
+  "turnout": 40.91,
+  "rule": "50% turnout needed to be binding",
+  "outcome": "not valid",
+  "others": [
+   "Q2, raising the retirement age: Yes 5.39%, No 94.61%",
+   "Q3, removing the barrier on the Belarus border: Yes 3.96%, No 96.04%",
+   "Q4, admitting immigrants under EU forced relocation: Yes 3.21%, No 96.79%"
+  ],
+  "context": "Main opposition parties boycotted the referendum",
+  "contextSource": "https://en.wikipedia.org/wiki/2023_Polish_referendum",
+  "newerUncertified": "",
+  "certified": "2023-10-17, National Electoral Commission (PKW), Obwieszczenie (Dz.U. 2023 poz. 2236)",
+  "sourceType": "official",
+  "national": [
+   {
+    "party": "Yes",
+    "short": "Yes",
+    "pct": 3.51,
+    "votes": 394704
+   },
+   {
+    "party": "No",
+    "short": "No",
+    "pct": 96.49,
+    "votes": 10857496
+   }
+  ],
+  "regions": {
+   "PL-DS": {
+    "total": 740008,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 3.82,
+      "votes": 28269
+     },
+     {
+      "short": "No",
+      "pct": 96.18,
+      "votes": 711739
+     }
+    ]
+   },
+   "PL-KP": {
+    "total": 523502,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 3.95,
+      "votes": 20657
+     },
+     {
+      "short": "No",
+      "pct": 96.05,
+      "votes": 502845
+     }
+    ]
+   },
+   "PL-LU": {
+    "total": 734370,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 3.08,
+      "votes": 22596
+     },
+     {
+      "short": "No",
+      "pct": 96.92,
+      "votes": 711774
+     }
+    ]
+   },
+   "PL-LB": {
+    "total": 225877,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 3.87,
+      "votes": 8733
+     },
+     {
+      "short": "No",
+      "pct": 96.13,
+      "votes": 217144
+     }
+    ]
+   },
+   "PL-LD": {
+    "total": 755673,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 3.31,
+      "votes": 25011
+     },
+     {
+      "short": "No",
+      "pct": 96.69,
+      "votes": 730662
+     }
+    ]
+   },
+   "PL-MA": {
+    "total": 1158129,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 3.14,
+      "votes": 36376
+     },
+     {
+      "short": "No",
+      "pct": 96.86,
+      "votes": 1121753
+     }
+    ]
+   },
+   "PL-MZ": {
+    "total": 1826254,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 3.81,
+      "votes": 69516
+     },
+     {
+      "short": "No",
+      "pct": 96.19,
+      "votes": 1756738
+     }
+    ]
+   },
+   "PL-OP": {
+    "total": 237455,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 4.31,
+      "votes": 10223
+     },
+     {
+      "short": "No",
+      "pct": 95.69,
+      "votes": 227232
+     }
+    ]
+   },
+   "PL-PK": {
+    "total": 796581,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 2.68,
+      "votes": 21363
+     },
+     {
+      "short": "No",
+      "pct": 97.32,
+      "votes": 775218
+     }
+    ]
+   },
+   "PL-PD": {
+    "total": 381465,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 3.21,
+      "votes": 12238
+     },
+     {
+      "short": "No",
+      "pct": 96.79,
+      "votes": 369227
+     }
+    ]
+   },
+   "PL-PM": {
+    "total": 550610,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 3.97,
+      "votes": 21848
+     },
+     {
+      "short": "No",
+      "pct": 96.03,
+      "votes": 528762
+     }
+    ]
+   },
+   "PL-SL": {
+    "total": 1237806,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 3.64,
+      "votes": 45022
+     },
+     {
+      "short": "No",
+      "pct": 96.36,
+      "votes": 1192784
+     }
+    ]
+   },
+   "PL-SK": {
+    "total": 425278,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 2.9,
+      "votes": 12319
+     },
+     {
+      "short": "No",
+      "pct": 97.1,
+      "votes": 412959
+     }
+    ]
+   },
+   "PL-WN": {
+    "total": 347482,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 3.53,
+      "votes": 12264
+     },
+     {
+      "short": "No",
+      "pct": 96.47,
+      "votes": 335218
+     }
+    ]
+   },
+   "PL-WP": {
+    "total": 917879,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 3.56,
+      "votes": 32645
+     },
+     {
+      "short": "No",
+      "pct": 96.44,
+      "votes": 885234
+     }
+    ]
+   },
+   "PL-ZP": {
+    "total": 393831,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 3.97,
+      "votes": 15624
+     },
+     {
+      "short": "No",
+      "pct": 96.03,
+      "votes": 378207
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://api.sejm.gov.pl/eli/acts/DU/2023/2236/text.pdf",
+   "https://en.wikipedia.org/wiki/Referendums_in_Poland"
+  ],
+  "notes": "Official figures from Dz.U. 2023 poz. 2236. All four questions were on one ballot paper (12,082,588 valid cards, each question valid + invalid adds to that), so votes cast tie and question 1, listed first, is used. Invalid answers on question 1: 830,388 (6.87% of cards), left out of the shares. Regions are the annex by voivodeship (annex 1); the 16 voivodeship columns add up exactly to the national Yes and No, so voters abroad and on ships are inside them (Mazovia). The annex has a further total column with lower figures, not used. Turnout is below 50%, so the vote is not binding; No won. Referendums in Poland (Wikipedia) lists none later."
+ },
+ "referendum_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

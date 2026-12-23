@@ -1,0 +1,635 @@
+{
+ "job": "R05",
+ "countries": [
+  {
+   "iso3": "ROU",
+   "country": "Romania",
+   "regions": [
+    {
+     "id": "RO-SM",
+     "name": "Satu Mare",
+     "also": [
+      "Judetul Satu Mare"
+     ]
+    },
+    {
+     "id": "RO-AR",
+     "name": "Arad",
+     "also": [
+      "Judetul Arad"
+     ]
+    },
+    {
+     "id": "RO-BH",
+     "name": "Bihor",
+     "also": [
+      "Judetul Bihor"
+     ]
+    },
+    {
+     "id": "RO-TM",
+     "name": "Timis",
+     "also": [
+      "Judetul Timis",
+      "Timiș"
+     ]
+    },
+    {
+     "id": "RO-MH",
+     "name": "Mehedinti",
+     "also": [
+      "Judetul Mehedinti",
+      "Mehedinți"
+     ]
+    },
+    {
+     "id": "RO-DJ",
+     "name": "Dolj",
+     "also": [
+      "Judetul Dolj"
+     ]
+    },
+    {
+     "id": "RO-CL",
+     "name": "Calarasi",
+     "also": [
+      "Călărași",
+      "Judetul Calarasi",
+      "Kalarasch"
+     ]
+    },
+    {
+     "id": "RO-TR",
+     "name": "Teleorman",
+     "also": [
+      "Judetul Teleorman"
+     ]
+    },
+    {
+     "id": "RO-GR",
+     "name": "Giurgiu",
+     "also": [
+      "Judetul Giurgiu"
+     ]
+    },
+    {
+     "id": "RO-CT",
+     "name": "Constanta",
+     "also": [
+      "Constanța",
+      "Judetul Constanta",
+      "Konstanza"
+     ]
+    },
+    {
+     "id": "RO-OT",
+     "name": "Olt",
+     "also": [
+      "Judetul Olt"
+     ]
+    },
+    {
+     "id": "RO-CS",
+     "name": "Caras-Severin",
+     "also": [
+      "Caraș-Severin",
+      "Judetul Caras-Severin"
+     ]
+    },
+    {
+     "id": "RO-BT",
+     "name": "Botosani",
+     "also": [
+      "Botoschani",
+      "Botoşani",
+      "Botoșani",
+      "Judetul Botosani"
+     ]
+    },
+    {
+     "id": "RO-IS",
+     "name": "Iasi",
+     "also": [
+      "Iași",
+      "Jassy",
+      "Judetul Iasi"
+     ]
+    },
+    {
+     "id": "RO-VS",
+     "name": "Vaslui",
+     "also": [
+      "Judetul Vaslui"
+     ]
+    },
+    {
+     "id": "RO-GL",
+     "name": "Galati",
+     "also": [
+      "Galatz",
+      "Galați",
+      "Judetul Galati"
+     ]
+    },
+    {
+     "id": "RO-SV",
+     "name": "Suceava",
+     "also": [
+      "Judetul Suceava"
+     ]
+    },
+    {
+     "id": "RO-MM",
+     "name": "Maramures",
+     "also": [
+      "Judetul Maramures",
+      "Maramureș"
+     ]
+    },
+    {
+     "id": "RO-TL",
+     "name": "Tulcea",
+     "also": [
+      "Judetul Tulcea"
+     ]
+    },
+    {
+     "id": "RO-CJ",
+     "name": "Cluj",
+     "also": [
+      "Judetul Cluj",
+      "Klausenburg"
+     ]
+    },
+    {
+     "id": "RO-BN",
+     "name": "Bistrita-Nasaud",
+     "also": [
+      "Bistritz",
+      "Bistrişa-Năsăud",
+      "Bistrița-Năsăud",
+      "Judetul Bistrita-Nasaud"
+     ]
+    },
+    {
+     "id": "RO-SJ",
+     "name": "Salaj",
+     "also": [
+      "Judetul Salaj",
+      "Sălaj"
+     ]
+    },
+    {
+     "id": "RO-DB",
+     "name": "Dâmbovita",
+     "also": [
+      "Dâmbovița",
+      "Judetul Dambovita"
+     ]
+    },
+    {
+     "id": "RO-IF",
+     "name": "Ilfov",
+     "also": [
+      "Judetul Ilfov"
+     ]
+    },
+    {
+     "id": "RO-AG",
+     "name": "Arges",
+     "also": [
+      "Argeș",
+      "Judetul Arges"
+     ]
+    },
+    {
+     "id": "RO-GJ",
+     "name": "Gorj",
+     "also": [
+      "Judetul Gorj"
+     ]
+    },
+    {
+     "id": "RO-HD",
+     "name": "Hunedoara",
+     "also": [
+      "Judetul Hunedoara"
+     ]
+    },
+    {
+     "id": "RO-VL",
+     "name": "Vâlcea",
+     "also": [
+      "Judetul Valcea"
+     ]
+    },
+    {
+     "id": "RO-PH",
+     "name": "Prahova",
+     "also": [
+      "Judetul Prahova"
+     ]
+    },
+    {
+     "id": "RO-CV",
+     "name": "Covasna",
+     "also": [
+      "Judetul Covasna"
+     ]
+    },
+    {
+     "id": "RO-VN",
+     "name": "Vrancea",
+     "also": [
+      "Judetul Vrancea"
+     ]
+    },
+    {
+     "id": "RO-BZ",
+     "name": "Buzau",
+     "also": [
+      "Buzău",
+      "Judetul Buzau"
+     ]
+    },
+    {
+     "id": "RO-BV",
+     "name": "Brasov",
+     "also": [
+      "Braşov",
+      "Brașov",
+      "Judetul Brasov",
+      "Kronstadt",
+      "Stalin"
+     ]
+    },
+    {
+     "id": "RO-SB",
+     "name": "Sibiu",
+     "also": [
+      "Hermannstadt",
+      "Judetul Sibiu"
+     ]
+    },
+    {
+     "id": "RO-MS",
+     "name": "Mures",
+     "also": [
+      "Judetul Mures",
+      "Mureș"
+     ]
+    },
+    {
+     "id": "RO-HR",
+     "name": "Harghita",
+     "also": [
+      "Judetul Harghita"
+     ]
+    },
+    {
+     "id": "RO-NT",
+     "name": "Neamt",
+     "also": [
+      "Judetul Neamt",
+      "Neamț"
+     ]
+    },
+    {
+     "id": "RO-BC",
+     "name": "Bacau",
+     "also": [
+      "Bacău",
+      "Judetul Bacau"
+     ]
+    },
+    {
+     "id": "RO-AB",
+     "name": "Alba",
+     "also": [
+      "Judetul Alba"
+     ]
+    },
+    {
+     "id": "RO-BR",
+     "name": "Braila",
+     "also": [
+      "Brăila",
+      "Judetul Braila"
+     ]
+    },
+    {
+     "id": "RO-IL",
+     "name": "Ialomita",
+     "also": [
+      "Ialomița",
+      "Judetul Ialomita"
+     ]
+    },
+    {
+     "id": "RO-B",
+     "name": "Bucharest",
+     "also": [
+      "Bucarest",
+      "Bucareste",
+      "Bucuresti",
+      "Bucureşti",
+      "Bukarest"
+     ]
+    }
+   ],
+   "lead": "2019"
+  },
+  {
+   "iso3": "HUN",
+   "country": "Hungary",
+   "regions": [
+    {
+     "id": "HUN-1",
+     "name": "Szabolcs-Szatmár-Bereg",
+     "also": [
+      "Szabolcs-Szatmar-Bereg megye",
+      "Szabolcs-Szatmár"
+     ]
+    },
+    {
+     "id": "HUN-2",
+     "name": "Békés",
+     "also": [
+      "Bekes megye"
+     ]
+    },
+    {
+     "id": "HUN-3",
+     "name": "Hajdú-Bihar",
+     "also": [
+      "Hajdu-Bihar megye"
+     ]
+    },
+    {
+     "id": "HUN-4",
+     "name": "Csongrád",
+     "also": [
+      "Csongrad megye",
+      "Csongrád-Csanád"
+     ]
+    },
+    {
+     "id": "HUN-5",
+     "name": "Gyor-Moson-Sopron",
+     "also": [
+      "Gyor-Moson-Sopron megye",
+      "Gyor-Sopron",
+      "Győr-Moson-Sopron"
+     ]
+    },
+    {
+     "id": "HUN-6",
+     "name": "Vas",
+     "also": [
+      "Vas megye"
+     ]
+    },
+    {
+     "id": "HUN-7",
+     "name": "Bács-Kiskun",
+     "also": [
+      "Bacs-Bodrog-Kiskun",
+      "Bacs-Kiskun megye"
+     ]
+    },
+    {
+     "id": "HUN-8",
+     "name": "Zala",
+     "also": [
+      "Zala megye"
+     ]
+    },
+    {
+     "id": "HUN-9",
+     "name": "Somogy",
+     "also": [
+      "Somogy megye"
+     ]
+    },
+    {
+     "id": "HUN-10",
+     "name": "Baranya",
+     "also": [
+      "Baranya megye"
+     ]
+    },
+    {
+     "id": "HUN-11",
+     "name": "Borsod-Abaúj-Zemplén",
+     "also": [
+      "Borsod-Abauj-Zemplen megye"
+     ]
+    },
+    {
+     "id": "HUN-12",
+     "name": "Nógrád",
+     "also": [
+      "Nograd megye"
+     ]
+    },
+    {
+     "id": "HU-KE",
+     "name": "Komárom-Esztergom",
+     "also": [
+      "Komarom",
+      "Komarom-Esztergom megye"
+     ]
+    },
+    {
+     "id": "HUN-14",
+     "name": "Pest",
+     "also": [
+      "Pest megye"
+     ]
+    },
+    {
+     "id": "HUN-15",
+     "name": "Jász-Nagykun-Szolnok",
+     "also": [
+      "Jasz-Nagykun-Szolnok megye"
+     ]
+    },
+    {
+     "id": "HUN-16",
+     "name": "Fejér",
+     "also": [
+      "Fejer megye"
+     ]
+    },
+    {
+     "id": "HUN-17",
+     "name": "Veszprém",
+     "also": [
+      "Veszprem megye"
+     ]
+    },
+    {
+     "id": "HUN-18",
+     "name": "Tolna",
+     "also": [
+      "Tolna megye"
+     ]
+    },
+    {
+     "id": "HU-BU",
+     "name": "Budapest",
+     "also": [
+      "Budapest fovaros",
+      "Budapeste"
+     ]
+    },
+    {
+     "id": "HU-HE",
+     "name": "Heves",
+     "also": [
+      "Heves megye"
+     ]
+    }
+   ],
+   "lead": "2022"
+  },
+  {
+   "iso3": "AUS",
+   "country": "Australia",
+   "regions": [
+    {
+     "id": "AU-WA",
+     "name": "Western Australia",
+     "also": [
+      "State of Western Australia"
+     ]
+    },
+    {
+     "id": "AU-NT",
+     "name": "Northern Territory",
+     "also": []
+    },
+    {
+     "id": "AU-SA",
+     "name": "South Australia",
+     "also": [
+      "State of South Australia"
+     ]
+    },
+    {
+     "id": "AU-QLD",
+     "name": "Queensland",
+     "also": [
+      "State of Queensland"
+     ]
+    },
+    {
+     "id": "AU-NSW",
+     "name": "New South Wales",
+     "also": [
+      "State of New South Wales"
+     ]
+    },
+    {
+     "id": "AU-X02~",
+     "name": "Jervis Bay Territory",
+     "also": [
+      "Australian Capital Territory"
+     ]
+    },
+    {
+     "id": "AU-VIC",
+     "name": "Victoria",
+     "also": [
+      "State of Victoria"
+     ]
+    },
+    {
+     "id": "AU-TAS",
+     "name": "Tasmania",
+     "also": [
+      "State of Tasmania"
+     ]
+    },
+    {
+     "id": "AU-X03~",
+     "name": "Macquarie Island",
+     "also": []
+    },
+    {
+     "id": "AU-NSW-2",
+     "name": "Lord Howe Island",
+     "also": []
+    },
+    {
+     "id": "AU-ACT",
+     "name": "Australian Capital Territory",
+     "also": []
+    }
+   ],
+   "lead": "2023 Indigenous Voice"
+  },
+  {
+   "iso3": "BGD",
+   "country": "Bangladesh",
+   "regions": [
+    {
+     "id": "BD-B",
+     "name": "Chittagong",
+     "also": [
+      "Chattagram",
+      "Chattogram",
+      "Parbattya Chattagram",
+      "Rangamati"
+     ]
+    },
+    {
+     "id": "BD-G",
+     "name": "Sylhet",
+     "also": [
+      "Sylhet Division"
+     ]
+    },
+    {
+     "id": "BD-C",
+     "name": "Dhaka",
+     "also": [
+      "Daca",
+      "Dacca",
+      "Dhaka Division"
+     ]
+    },
+    {
+     "id": "BD-F",
+     "name": "Rangpur",
+     "also": [
+      "Rangpur Division"
+     ]
+    },
+    {
+     "id": "BD-E",
+     "name": "Rajshahi",
+     "also": [
+      "Rajshahi Division"
+     ]
+    },
+    {
+     "id": "BD-D",
+     "name": "Khulna",
+     "also": [
+      "Khulna Division"
+     ]
+    },
+    {
+     "id": "BD-A",
+     "name": "Barisal",
+     "also": [
+      "Bakerganj",
+      "Borishal"
+     ]
+    }
+   ],
+   "lead": "2026 constitutional"
+  }
+ ]
+}

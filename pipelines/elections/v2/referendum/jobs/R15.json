@@ -1,0 +1,408 @@
+{
+ "job": "R15",
+ "countries": [
+  {
+   "iso3": "ECU",
+   "country": "Ecuador",
+   "regions": [
+    {
+     "id": "EC-E",
+     "name": "Esmeraldas",
+     "also": [
+      "Provincia de Esmeraldas"
+     ]
+    },
+    {
+     "id": "EC-C",
+     "name": "Carchi",
+     "also": [
+      "Provincia del Carchi"
+     ]
+    },
+    {
+     "id": "EC-U",
+     "name": "Sucumbios",
+     "also": [
+      "Provincia de Sucumbios",
+      "Sucumbíos"
+     ]
+    },
+    {
+     "id": "EC-D",
+     "name": "Orellana",
+     "also": [
+      "Provincia de Francisco de Orellana"
+     ]
+    },
+    {
+     "id": "EC-Y",
+     "name": "Pastaza",
+     "also": [
+      "Provincia del Pastaza"
+     ]
+    },
+    {
+     "id": "EC-S",
+     "name": "Morona Santiago",
+     "also": [
+      "Morona-Santiago",
+      "Provincia de Morona Santiago"
+     ]
+    },
+    {
+     "id": "EC-Z",
+     "name": "Zamora Chinchipe",
+     "also": [
+      "Provincia de Zamora Chinchipe"
+     ]
+    },
+    {
+     "id": "EC-L",
+     "name": "Loja",
+     "also": [
+      "Provincia de Loja"
+     ]
+    },
+    {
+     "id": "EC-O",
+     "name": "El Oro",
+     "also": [
+      "Provincia de El Oro"
+     ]
+    },
+    {
+     "id": "EC-G",
+     "name": "Guayas",
+     "also": [
+      "Provincia del Guayas"
+     ]
+    },
+    {
+     "id": "EC-W",
+     "name": "Galápagos",
+     "also": [
+      "Provincia de Galapagos"
+     ]
+    },
+    {
+     "id": "EC-SE",
+     "name": "Santa Elena",
+     "also": [
+      "Provincia de Santa Elena"
+     ]
+    },
+    {
+     "id": "EC-M",
+     "name": "Manabi",
+     "also": [
+      "Manabí",
+      "Provincia de Manabi"
+     ]
+    },
+    {
+     "id": "EC-A",
+     "name": "Azuay",
+     "also": [
+      "Provincia del Azuay"
+     ]
+    },
+    {
+     "id": "EC-F",
+     "name": "Cañar",
+     "also": [
+      "Provincia del Canar"
+     ]
+    },
+    {
+     "id": "EC-N",
+     "name": "Napo",
+     "also": [
+      "Provincia del Tungurahua"
+     ]
+    },
+    {
+     "id": "EC-T",
+     "name": "Tungurahua",
+     "also": [
+      "Provincia de Napo"
+     ]
+    },
+    {
+     "id": "EC-H",
+     "name": "Chimborazo",
+     "also": [
+      "Provincia del Chimborazo"
+     ]
+    },
+    {
+     "id": "EC-B",
+     "name": "Bolivar",
+     "also": [
+      "Bolívar",
+      "Provincia de Bolivar"
+     ]
+    },
+    {
+     "id": "EC-I",
+     "name": "Imbabura",
+     "also": [
+      "Provincia de Imbabura"
+     ]
+    },
+    {
+     "id": "EC-X",
+     "name": "Cotopaxi",
+     "also": [
+      "Le¢n",
+      "Provincia de Cotopaxi"
+     ]
+    },
+    {
+     "id": "EC-R",
+     "name": "Los Rios",
+     "also": [
+      "Los Ríos",
+      "Provincia de Los Rios"
+     ]
+    },
+    {
+     "id": "EC-P",
+     "name": "Pichincha",
+     "also": [
+      "Provincia de Pichincha"
+     ]
+    },
+    {
+     "id": "EC-SD",
+     "name": "Santo Domingo de los Tsáchilas",
+     "also": [
+      "Provincia de Santo Domingo de los Tsachilas"
+     ]
+    }
+   ],
+   "lead": "November 2025 or later"
+  },
+  {
+   "iso3": "NLD",
+   "country": "Netherlands",
+   "regions": [
+    {
+     "id": "NL-GR",
+     "name": "Groningen",
+     "also": [
+      "Groninga",
+      "Groningue",
+      "Provincie Groningen"
+     ]
+    },
+    {
+     "id": "NL-DR",
+     "name": "Drenthe",
+     "also": [
+      "Provincie Drenthe"
+     ]
+    },
+    {
+     "id": "NL-OV",
+     "name": "Overijssel",
+     "also": [
+      "Provincie Overijssel"
+     ]
+    },
+    {
+     "id": "NL-GE",
+     "name": "Gelderland",
+     "also": [
+      "Geldern",
+      "Gheldria",
+      "Guelders",
+      "Gueldre",
+      "Provincie Gelderland"
+     ]
+    },
+    {
+     "id": "NL-LI",
+     "name": "Limburg",
+     "also": [
+      "Limbourg",
+      "Limburgo",
+      "Provincie Limburg"
+     ]
+    },
+    {
+     "id": "NL-ZE",
+     "name": "Zeeland",
+     "also": [
+      "Provincie Zeeland",
+      "Zelanda",
+      "Zelândia",
+      "Zélande"
+     ]
+    },
+    {
+     "id": "NL-NB",
+     "name": "Noord-Brabant",
+     "also": [
+      "Brabant-septentrional",
+      "Brabante del Norte",
+      "Brabante do Norte",
+      "Brabante settentrionale",
+      "Nord-Brabant",
+      "Nort"
+     ]
+    },
+    {
+     "id": "NL-ZH",
+     "name": "Zuid-Holland",
+     "also": [
+      "Hollande-méridionale",
+      "Provincie Zuid-Holland",
+      "South Holland"
+     ]
+    },
+    {
+     "id": "NL-NH",
+     "name": "Noord-Holland",
+     "also": [
+      "Holanda do Norte",
+      "Hollande-septentrionale",
+      "North Holland",
+      "Provincie Noord-Holland"
+     ]
+    },
+    {
+     "id": "NL-FR",
+     "name": "Friesland",
+     "also": [
+      "Frise",
+      "Frisia",
+      "Frísia",
+      "Provincie Friesland"
+     ]
+    },
+    {
+     "id": "NL-BQ1",
+     "name": "Bonaire",
+     "also": []
+    },
+    {
+     "id": "NL-BQ3",
+     "name": "St. Eustatius",
+     "also": [
+      "Sint Eustatius"
+     ]
+    },
+    {
+     "id": "NL-BQ2",
+     "name": "Saba",
+     "also": []
+    },
+    {
+     "id": "NL-FL",
+     "name": "Flevoland",
+     "also": [
+      "Provincie Flevoland"
+     ]
+    },
+    {
+     "id": "NL-UT",
+     "name": "Utrecht",
+     "also": [
+      "Provincie Utrecht"
+     ]
+    }
+   ],
+   "lead": "2018 Intelligence Act"
+  },
+  {
+   "iso3": "GNB",
+   "country": "Guinea-Bissau",
+   "regions": [
+    {
+     "id": "GW-GA",
+     "name": "Gabú",
+     "also": [
+      "Gabu"
+     ]
+    },
+    {
+     "id": "GW-TO",
+     "name": "Tombali",
+     "also": []
+    },
+    {
+     "id": "GW-BA",
+     "name": "Bafatá",
+     "also": [
+      "Bafata"
+     ]
+    },
+    {
+     "id": "GW-OI",
+     "name": "Oio",
+     "also": [
+      "Oio Region"
+     ]
+    },
+    {
+     "id": "GW-CA",
+     "name": "Cacheu",
+     "also": [
+      "Cacheu Region"
+     ]
+    },
+    {
+     "id": "GW-BM",
+     "name": "Biombo",
+     "also": []
+    },
+    {
+     "id": "GW-BS",
+     "name": "Bissau",
+     "also": [
+      "Bissau Region"
+     ]
+    },
+    {
+     "id": "GW-QU",
+     "name": "Quinara",
+     "also": []
+    },
+    {
+     "id": "GW-BL",
+     "name": "Bolama",
+     "also": []
+    }
+   ],
+   "lead": "2026 constitutional"
+  },
+  {
+   "iso3": "VIR",
+   "country": "U.S. Virgin Islands",
+   "regions": [
+    {
+     "id": "VIR-1",
+     "name": "Saint Croix",
+     "also": [
+      "Saint Croix Island"
+     ]
+    },
+    {
+     "id": "VIR-2",
+     "name": "Saint John",
+     "also": [
+      "Saint John Island"
+     ]
+    },
+    {
+     "id": "VIR-3",
+     "name": "Saint Thomas",
+     "also": [
+      "Saint Thomas Island"
+     ]
+    }
+   ],
+   "lead": "2020 constitutional convention"
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "id": "syria-is",
+ "aliases": [],
+ "ucdp": [
+  13604
+ ],
+ "name": "Syria: Islamic State insurgency",
+ "type": "internationalized",
+ "countries": [
+  "Syria"
+ ],
+ "centre": [
+  40.5,
+  35.0
+ ],
+ "start": {
+  "date": "2013-03-26",
+  "label": "start recorded by the Uppsala conflict database",
+  "src": "https://ucdp.uu.se/conflict/13604"
+ },
+ "roots": null,
+ "phase": null,
+ "summary": "The Syrian government, supported by a US-led coalition, is fighting Islamic State in Syria. After the 13 December 2025 Palmyra ambush that killed two US soldiers and a US civilian, US forces carried out strike waves in Syria through February 2026, with the Syrian government cooperating. IS remains active mainly in the eastern desert around Deir ez-Zor and in other governorates, and government forces took control of the former SDF areas in January to February 2026.",
+ "summarySrc": [
+  "https://www.pbs.org/newshour/world/u-s-targets-islamic-state-in-syria-with-series-of-airstrikes",
+  "https://www.npr.org/2026/01/10/nx-s1-5673346/us-syria-isis-retaliatory-strikes",
+  "https://www.euaa.europa.eu/syria-security-situation/292-territorial-control-and-main-armed-actors"
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "role": "blue",
+   "basis": "The General Assembly accepted the credentials of Syria's government for its 80th session (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "Government of Syria",
+     "n": "Syria",
+     "kind": "state",
+     "src": "https://ucdp.uu.se/conflict/13604"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "role": "red",
+   "basis": "Armed group fighting the government that holds Syria's UN seat (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "Islamic State",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://www.pbs.org/newshour/world/u-s-targets-islamic-state-in-syria-with-series-of-airstrikes"
+    }
+   ]
+  }
+ ],
+ "backers": [
+  {
+   "n": "United States",
+   "side": "a",
+   "kind": "strikes",
+   "from": "2025-12-19",
+   "to": "2026-02-14",
+   "src": "https://www.pbs.org/newshour/world/u-s-targets-islamic-state-in-syria-with-series-of-airstrikes"
+  },
+  {
+   "n": "Jordan",
+   "side": "a",
+   "kind": "strikes",
+   "from": "2026-01-10",
+   "to": "2026-01-10",
+   "src": "https://www.aljazeera.com/news/2026/1/10/us-launches-large-scale-attacks-against-isil-in-syria-after-deadly-ambush"
+  }
+ ],
+ "support": [],
+ "casualties": [],
+ "control": {
+  "method": "none",
+  "asOf": null,
+  "rest": null,
+  "restSrc": null,
+  "srcName": null,
+  "src": null,
+  "licence": null,
+  "areas": []
+ },
+ "sources": [
+  "https://ucdp.uu.se/conflict/13604",
+  "https://www.pbs.org/newshour/world/u-s-targets-islamic-state-in-syria-with-series-of-airstrikes",
+  "https://www.npr.org/2026/01/10/nx-s1-5673346/us-syria-isis-retaliatory-strikes",
+  "https://www.aljazeera.com/news/2026/1/10/us-launches-large-scale-attacks-against-isil-in-syria-after-deadly-ambush",
+  "https://www.euaa.europa.eu/syria-security-situation/292-territorial-control-and-main-armed-actors",
+  "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4397247/us-forces-strike-isis-targets-in-syria-as-partners-sustain-pressure/"
+ ],
+ "frozenBasis": null,
+ "checked": "2026-12-05",
+ "notes": null
+}

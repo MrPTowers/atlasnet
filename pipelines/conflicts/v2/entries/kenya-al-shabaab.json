@@ -1,0 +1,88 @@
+{
+ "id": "kenya-al-shabaab",
+ "aliases": [],
+ "ucdp": [
+  13646
+ ],
+ "name": "Kenya: al-Shabaab insurgency",
+ "type": "intrastate",
+ "countries": [
+  "Kenya",
+  "Somalia"
+ ],
+ "centre": [
+  40.5,
+  2.0
+ ],
+ "start": {
+  "date": "2015-03-13",
+  "label": "start recorded by the Uppsala conflict database",
+  "src": "https://ucdp.uu.se/conflict/13646"
+ },
+ "roots": null,
+ "phase": {
+  "date": "2026-07-17",
+  "label": "coordinated Al-Shabaab attacks on Fino and Arabia in Mandera County, Kenya",
+  "src": "https://www.kenyans.co.ke/news/125576-heavily-armed-suspected-al-shabaab-militants-launch-coordinated-attacks-mandera"
+ },
+ "summary": "Al-Shabaab has launched cross-border attacks in northeastern Kenya, including coordinated raids in Mandera County in July 2026 and an ambush that killed five Kenyan security personnel in late July. Somali government and allied forces are fighting Al-Shabaab for control of towns in southern and central Somalia, and Al-Shabaab attacks in Mogadishu rose in early August 2026.",
+ "summarySrc": [
+  "https://www.aljazeera.com/news/2026/7/29/al-shabab-kills-five-kenyan-security-personnel-in-ambush",
+  "https://www.kenyans.co.ke/news/125576-heavily-armed-suspected-al-shabaab-militants-launch-coordinated-attacks-mandera",
+  "https://www.cfr.org/global-conflict-tracker/conflict/al-shabab-somalia"
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "role": "blue",
+   "basis": "The General Assembly accepted the credentials of Kenya's government for its 80th session (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "Kenya Defence Forces",
+     "n": "Kenya",
+     "kind": "state",
+     "src": "https://www.garoweonline.com/en/news/somalia/separate-al-shabaab-attacks-leave-kdf-soldiers-dead-in-kenya"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "role": "red",
+   "basis": "Armed group fighting the government that holds Kenya's UN seat (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "Al-Shabaab",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://www.cfr.org/global-conflict-tracker/conflict/al-shabab-somalia"
+    }
+   ]
+  }
+ ],
+ "backers": [],
+ "support": [],
+ "casualties": [],
+ "control": {
+  "method": "none",
+  "asOf": null,
+  "rest": null,
+  "restSrc": null,
+  "srcName": null,
+  "src": null,
+  "licence": null,
+  "areas": []
+ },
+ "sources": [
+  "https://www.aljazeera.com/news/2026/7/29/al-shabab-kills-five-kenyan-security-personnel-in-ambush",
+  "https://www.kenyans.co.ke/news/125576-heavily-armed-suspected-al-shabaab-militants-launch-coordinated-attacks-mandera",
+  "https://www.cfr.org/global-conflict-tracker/conflict/al-shabab-somalia",
+  "https://www.euaa.europa.eu/somalia-security-situation/122-al-shabaab-control-areas-presence-and-influence",
+  "https://www.garoweonline.com/en/news/somalia/separate-al-shabaab-attacks-leave-kdf-soldiers-dead-in-kenya",
+  "https://ucdp.uu.se/conflict/13646"
+ ],
+ "frozenBasis": null,
+ "checked": "2026-12-05",
+ "notes": null
+}

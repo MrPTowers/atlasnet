@@ -1,0 +1,426 @@
+{
+ "job": "U05",
+ "countries": [
+  {
+   "iso3": "CZE",
+   "country": "Czechia",
+   "regions": [
+    {
+     "id": "CZ-US",
+     "name": "Ústecký",
+     "also": [
+      "Ustecky kraj",
+      "Ústí nad Labem",
+      "Ústí nad Labem Region, Ústecký kraj"
+     ]
+    },
+    {
+     "id": "CZ-LI",
+     "name": "Liberecký",
+     "also": [
+      "Liberec",
+      "Liberecky kraj",
+      "Reichenberg"
+     ]
+    },
+    {
+     "id": "CZ-KA",
+     "name": "Karlovarský",
+     "also": [
+      "Carlsbad",
+      "Karlovarsky kraj",
+      "Karlovy Vary"
+     ]
+    },
+    {
+     "id": "CZ-PL",
+     "name": "Plzeňský",
+     "also": [
+      "Plzensky kraj",
+      "Plzeň Region, Plzeňský kraj",
+      "Plzeň-"
+     ]
+    },
+    {
+     "id": "CZ-JC",
+     "name": "Jihočeský",
+     "also": [
+      "Budejovický",
+      "Budweis",
+      "Ceskobudejovický",
+      "Jihocesky kraj",
+      "South Bohemian"
+     ]
+    },
+    {
+     "id": "CZ-KR",
+     "name": "Královéhradecký",
+     "also": [
+      "Hradec Králové",
+      "Kralovehradecky kraj",
+      "Königsgrätz"
+     ]
+    },
+    {
+     "id": "CZ-OL",
+     "name": "Olomoucký",
+     "also": [
+      "Olomouc",
+      "Olomouc Region, Olomoucký kraj",
+      "Olomoucky kraj"
+     ]
+    },
+    {
+     "id": "CZ-PA",
+     "name": "Pardubický",
+     "also": [
+      "Pardubice",
+      "Pardubice Region, Pardubický kraj",
+      "Pardubicky kraj"
+     ]
+    },
+    {
+     "id": "CZ-MO",
+     "name": "Moravskoslezský",
+     "also": [
+      "Morava",
+      "Moravian-Silesian",
+      "Moravie",
+      "Moravskoslezsky kraj",
+      "Mor via",
+      "Mähren"
+     ]
+    },
+    {
+     "id": "CZ-JM",
+     "name": "Jihomoravský",
+     "also": [
+      "Jihomoravsky kraj",
+      "South Moravian",
+      "South Moravian Region, Jihomoravský kraj"
+     ]
+    },
+    {
+     "id": "CZ-ZL",
+     "name": "Zlínský",
+     "also": [
+      "Zlinsky kraj",
+      "Zlín",
+      "Zlín Region, Zlínský kraj"
+     ]
+    },
+    {
+     "id": "CZ-VY",
+     "name": "Vysočina",
+     "also": [
+      "Iglau",
+      "Jihlavský",
+      "Kraj Vysocina",
+      "Vysocina"
+     ]
+    },
+    {
+     "id": "CZ-ST",
+     "name": "Středočeský",
+     "also": [
+      "Central Bohemian",
+      "Stredocesky kraj"
+     ]
+    },
+    {
+     "id": "CZ-PR",
+     "name": "Prague",
+     "also": [
+      "Hlavni mesto Praha",
+      "Hlavní město Praha",
+      "Prag"
+     ]
+    }
+   ],
+   "calendar": [
+    {
+     "type": "upper house",
+     "body": "Senate",
+     "direct": true,
+     "term_years": 6,
+     "fixed_term": true,
+     "system_note": "One-third renewed every two years; two-round majoritarian in single-member districts.",
+     "last": {
+      "date": "2026-10-09",
+      "name": "2026 Czech Senate election (first round; runoffs 16-17 Oct 2026 per calendar)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2028 Czech Senate election (one-third)"
+     },
+     "cert_lag_days": 14,
+     "results_url": "https://volby.cz"
+    }
+   ],
+   "lowerHouseParties": [
+    {
+     "party": "ANO 2011",
+     "short": "ANO",
+     "color": "#261060"
+    },
+    {
+     "party": "Spolu (ODS, KDU-ČSL, TOP 09)",
+     "short": "Spolu",
+     "color": "#B388EB"
+    },
+    {
+     "party": "Mayors and Independents (STAN)",
+     "short": "STAN",
+     "color": "#e6d27c"
+    },
+    {
+     "party": "Czech Pirate Party",
+     "short": "Pirates",
+     "color": "#000000"
+    },
+    {
+     "party": "Freedom and Direct Democracy (SPD)",
+     "short": "SPD",
+     "color": "#004C82"
+    },
+    {
+     "party": "Motorists for Themselves",
+     "short": "Motorists",
+     "color": "#009EE3"
+    },
+    {
+     "party": "Stačilo!",
+     "short": "Stačilo!",
+     "color": "#C4161C"
+    },
+    {
+     "party": "Others",
+     "short": "Others",
+     "color": "#5B636B"
+    }
+   ]
+  },
+  {
+   "iso3": "POL",
+   "country": "Poland",
+   "regions": [
+    {
+     "id": "PL-SL",
+     "name": "Silesian",
+     "also": [
+      "Silesian Voivodeship",
+      "Slaskie",
+      "Wojewodztwo Slaskie"
+     ]
+    },
+    {
+     "id": "PL-MA",
+     "name": "Lesser Poland",
+     "also": [
+      "Lesser Poland Voivodeship",
+      "Malopolskie",
+      "Wojewodztwo Malopolskie"
+     ]
+    },
+    {
+     "id": "PL-PK",
+     "name": "Subcarpathian",
+     "also": [
+      "Podkarpackie",
+      "Podkarpackie Voivodeship",
+      "Wojewodztwo Podkarpackie"
+     ]
+    },
+    {
+     "id": "PL-DS",
+     "name": "Lower Silesian",
+     "also": [
+      "Dolnoslaskie",
+      "Lower Silesian Voivodeship",
+      "Wojewodztwo Dolnoslaskie"
+     ]
+    },
+    {
+     "id": "PL-OP",
+     "name": "Opole",
+     "also": [
+      "Opole Voivodeship",
+      "Opolskie",
+      "Wojewodztwo Opolskie"
+     ]
+    },
+    {
+     "id": "PL-PD",
+     "name": "Podlachian",
+     "also": [
+      "Podlaskie",
+      "Podlaskie Voivodeship",
+      "Wojewodztwo Podlaskie"
+     ]
+    },
+    {
+     "id": "PL-WN",
+     "name": "Warmian-Masurian",
+     "also": [
+      "Warmian-Masurian Voivodeship",
+      "Warminsko-Mazurskie",
+      "Wojewodztwo Warminsko-Mazurskie"
+     ]
+    },
+    {
+     "id": "PL-LB",
+     "name": "Lubusz",
+     "also": [
+      "Lubuskie",
+      "Lubusz Voivodeship",
+      "Wojewodztwo Lubuskie"
+     ]
+    },
+    {
+     "id": "PL-ZP",
+     "name": "West Pomeranian",
+     "also": [
+      "West Pomeranian Voivodeship",
+      "Wojewodztwo Zachodniopomorskie",
+      "Zachodniopomorskie"
+     ]
+    },
+    {
+     "id": "PL-LU",
+     "name": "Lublin",
+     "also": [
+      "Lubelskie",
+      "Lublin Voivodeship",
+      "Wojewodztwo Lubelskie"
+     ]
+    },
+    {
+     "id": "PL-PM",
+     "name": "Pomeranian",
+     "also": [
+      "Pomeranian Voivodeship",
+      "Pomorskie",
+      "Wojewodztwo Pomorskie"
+     ]
+    },
+    {
+     "id": "PL-MZ",
+     "name": "Masovian",
+     "also": [
+      "Masovian Voivodeship",
+      "Mazowieckie",
+      "Wojewodztwo Mazowieckie"
+     ]
+    },
+    {
+     "id": "PL-LD",
+     "name": "Łódź",
+     "also": [
+      "Lódzkie",
+      "Wojewodztwo Lodzkie",
+      "Łódź Voivodeship"
+     ]
+    },
+    {
+     "id": "PL-KP",
+     "name": "Kuyavian-Pomeranian",
+     "also": [
+      "Kujawsko-Pomorskie",
+      "Kuyavian-Pomeranian Voivodeship",
+      "Wojewodztwo Kujawsko-Pomorskie"
+     ]
+    },
+    {
+     "id": "PL-WP",
+     "name": "Greater Poland",
+     "also": [
+      "Greater Poland Voivodeship",
+      "Wielkopolskie",
+      "Wojewodztwo Wielkopolskie"
+     ]
+    },
+    {
+     "id": "PL-SK",
+     "name": "Świętokrzyskie",
+     "also": [
+      "Swietokrzyskie",
+      "Wojewodztwo Swietokrzyskie",
+      "Świętokrzyskie Voivodeship"
+     ]
+    }
+   ],
+   "calendar": [
+    {
+     "type": "upper house",
+     "body": "Senate",
+     "direct": true,
+     "term_years": 4,
+     "fixed_term": false,
+     "system_note": "Single-member or small constituencies (not checked).",
+     "last": {
+      "date": "2023-10-15",
+      "name": "2023 Polish parliamentary election (Senate)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": "2027-11-11",
+      "status": "due by",
+      "name": "2027 Polish parliamentary election (Senate), due by 2027-11-11 per ATLAS record"
+     },
+     "cert_lag_days": 14,
+     "results_url": "https://wybory.gov.pl"
+    }
+   ],
+   "lowerHouseParties": [
+    {
+     "party": "United Right (Law and Justice-led electoral committee)",
+     "short": "PiS",
+     "color": "#263778"
+    },
+    {
+     "party": "Civic Coalition",
+     "short": "KO",
+     "color": "#F68F2D"
+    },
+    {
+     "party": "Third Way",
+     "short": "TD",
+     "color": "#3DB53A"
+    },
+    {
+     "party": "The Left",
+     "short": "Lewica",
+     "color": "#BE3075"
+    },
+    {
+     "party": "Confederation Liberty and Independence",
+     "short": "KWiN",
+     "color": "#122746"
+    },
+    {
+     "party": "Nonpartisan Local Government Activists (Bezpartyjni Samorządowcy)",
+     "short": "BS",
+     "color": "#7BDFF2"
+    },
+    {
+     "party": "There is One Poland",
+     "short": "PJJ",
+     "color": "#0054A5"
+    },
+    {
+     "party": "Others",
+     "short": "Others",
+     "color": "#5B636B"
+    }
+   ]
+  }
+ ]
+}

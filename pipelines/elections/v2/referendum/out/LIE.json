@@ -1,0 +1,209 @@
+{
+ "iso3": "LIE",
+ "country": "Liechtenstein",
+ "referendum": {
+  "name": "December 2024 state pension fund referendum (SBPVG)",
+  "date": "2024-12-01",
+  "question": "Approve amending the law on the state's occupational pension scheme (SBPVG)?",
+  "turnout": 60.3,
+  "rule": "",
+  "outcome": "approved",
+  "others": [],
+  "context": "",
+  "contextSource": "",
+  "newerUncertified": "",
+  "certified": "2024-12-13, amending law promulgated in LGBl. 2024 No. 442 (separate result notice not found)",
+  "sourceType": "official",
+  "national": [
+   {
+    "party": "Yes",
+    "short": "Yes",
+    "pct": 52.65,
+    "votes": 6581
+   },
+   {
+    "party": "No",
+    "short": "No",
+    "pct": 47.35,
+    "votes": 5919
+   }
+  ],
+  "regions": {
+   "LI-11": {
+    "total": 1626,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 54.0,
+      "votes": 878
+     },
+     {
+      "short": "No",
+      "pct": 46.0,
+      "votes": 748
+     }
+    ]
+   },
+   "LI-01": {
+    "total": 1559,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 48.17,
+      "votes": 751
+     },
+     {
+      "short": "No",
+      "pct": 51.83,
+      "votes": 808
+     }
+    ]
+   },
+   "LI-05": {
+    "total": 196,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 44.9,
+      "votes": 88
+     },
+     {
+      "short": "No",
+      "pct": 55.1,
+      "votes": 108
+     }
+    ]
+   },
+   "LI-07": {
+    "total": 1860,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 54.89,
+      "votes": 1021
+     },
+     {
+      "short": "No",
+      "pct": 45.11,
+      "votes": 839
+     }
+    ]
+   },
+   "LI-09": {
+    "total": 1565,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 48.75,
+      "votes": 763
+     },
+     {
+      "short": "No",
+      "pct": 51.25,
+      "votes": 802
+     }
+    ]
+   },
+   "LI-10": {
+    "total": 1084,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 50.37,
+      "votes": 546
+     },
+     {
+      "short": "No",
+      "pct": 49.63,
+      "votes": 538
+     }
+    ]
+   },
+   "LI-02": {
+    "total": 1460,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 51.58,
+      "votes": 753
+     },
+     {
+      "short": "No",
+      "pct": 48.42,
+      "votes": 707
+     }
+    ]
+   },
+   "LI-03": {
+    "total": 538,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 53.35,
+      "votes": 287
+     },
+     {
+      "short": "No",
+      "pct": 46.65,
+      "votes": 251
+     }
+    ]
+   },
+   "LI-04": {
+    "total": 1270,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 56.54,
+      "votes": 718
+     },
+     {
+      "short": "No",
+      "pct": 43.46,
+      "votes": 552
+     }
+    ]
+   },
+   "LI-06": {
+    "total": 892,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 56.28,
+      "votes": 502
+     },
+     {
+      "short": "No",
+      "pct": 43.72,
+      "votes": 390
+     }
+    ]
+   },
+   "LI-08": {
+    "total": 450,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 60.89,
+      "votes": 274
+     },
+     {
+      "short": "No",
+      "pct": 39.11,
+      "votes": 176
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://www.abstimmungen.li/resultat/35",
+   "https://llv.li/serviceportal2/amtsstellen/stabstelle-regierungskanzlei/statistik_volksabstimmung_dezember-2024.pdf",
+   "https://www.gesetze.li/chrono/pdf/2024442000?version=0",
+   "https://www.abstimmungen.li/files/attachments/35/Informationsbroschuere-zur-Volksabstimmung-Betriebliche-Pers.pdf"
+  ],
+  "notes": "Figures from the government results site abstimmungen.li (municipal table; 11 communes add to the national totals). The page footer carries a template banner reading 'test environment, values from old archive votes'; the figures agree with Wikipedia (52.6/47.4) and the turnout with the chancellery statistics (60.2%). Invalid and blank ballots 84 of 12,584 (under 1%). This was the only question that day. No later national vote found: abstimmungen.li, the llv.li results list and Wikipedia's category stop at 2024. statistikportal.li's 2025 publication returned HTTP 403 and was not read."
+ },
+ "referendum_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

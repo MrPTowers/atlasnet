@@ -1,0 +1,307 @@
+{
+ "id": "israel-palestine",
+ "aliases": [
+  "israel-hamas-war-gaza"
+ ],
+ "ucdp": [
+  234
+ ],
+ "name": "Israel–Palestine (Gaza and the West Bank)",
+ "type": "occupation",
+ "countries": [
+  "Palestine",
+  "Israel"
+ ],
+ "centre": [
+  34.4,
+  31.4
+ ],
+ "start": {
+  "date": "1948-05",
+  "label": "Israel proclaims independence on 14 May 1948 and war breaks out with Arab States; the UN partition plan is not implemented",
+  "src": "https://documents.un.org/api/symbol/access?s=A/78/968&l=en&t=pdf"
+ },
+ "roots": null,
+ "phase": {
+  "date": "2023-10-07",
+  "label": "Hamas-led attack on Israel from Gaza; Israel declares a state of war and strikes Gaza",
+  "src": "https://news.un.org/en/story/2023/10/1142012"
+ },
+ "summary": "Israel has occupied the West Bank, East Jerusalem and Gaza since 1967. In Gaza, a US-mediated ceasefire with Hamas and allied groups has been nominally in place since October 2025, but Israeli strikes continue. In the West Bank, Israeli military operations, settler violence and demolitions keep killing and displacing Palestinians, and three northern refugee camps have been largely emptied since early 2025.",
+ "summarySrc": [
+  "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+  "https://documents.un.org/api/symbol/access?s=A/78/968&l=en&t=pdf",
+  "https://www.khaleejtimes.com/mena/foreign-peacekeepers-gaza-january-sources-say",
+  "https://www.ajc.com/news/2026/11/hamas-urges-real-ceasefire-in-gaza-and-repeats-commitment-to-disarm-and-other-mideast-news/"
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "role": "red",
+   "basis": "The World Court found on 19 July 2024 that Israel's continued presence in the Occupied Palestinian Territory is unlawful; the General Assembly demanded that it end (ES-10/24, repeated on 1 December 2026 in 81/16)",
+   "basisSrc": "https://documents.un.org/api/symbol/access?s=A/RES/ES-10/24&l=en&t=pdf",
+   "parties": [
+    {
+     "name": "Israel",
+     "n": "Israel",
+     "kind": "state",
+     "src": "https://ucdp.uu.se/conflict/234"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "role": "blue",
+   "basis": "The territory the ruling says is occupied is Palestinian",
+   "basisSrc": "https://documents.un.org/api/symbol/access?s=A/RES/ES-10/24&l=en&t=pdf",
+   "parties": [
+    {
+     "name": "Hamas",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://ucdp.uu.se/conflict/234"
+    },
+    {
+     "name": "Palestinian Islamic Jihad",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://ucdp.uu.se/conflict/234"
+    },
+    {
+     "name": "Popular Resistance Committees",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://ucdp.uu.se/conflict/234"
+    },
+    {
+     "name": "Palestinian Mujahideen Movement",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://ucdp.uu.se/conflict/234"
+    }
+   ]
+  }
+ ],
+ "backers": [],
+ "support": [],
+ "casualties": [
+  {
+   "type": "killed_total",
+   "value": 74906,
+   "low": null,
+   "high": null,
+   "period": "Gaza, Palestinians killed since 7 October 2023",
+   "asOf": "2026-12-16",
+   "srcName": "Gaza Ministry of Health, as reported by OCHA",
+   "src": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_16_December_2026.pdf"
+  },
+  {
+   "type": "killed_total",
+   "value": 74906,
+   "low": null,
+   "high": null,
+   "period": "Gaza, Palestinians killed since 7 October 2023",
+   "asOf": "2026-12-16",
+   "srcName": "Gaza Ministry of Health, as reported by OCHA",
+   "src": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_16_December_2026.pdf"
+  },
+  {
+   "type": "killed_total",
+   "value": 74906,
+   "low": null,
+   "high": null,
+   "period": "Gaza, Palestinians killed since 7 October 2023",
+   "asOf": "2026-12-16",
+   "srcName": "Gaza Ministry of Health, as reported by OCHA",
+   "src": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_16_December_2026.pdf"
+  },
+  {
+   "type": "killed_total",
+   "value": 1471,
+   "low": null,
+   "high": null,
+   "period": "Gaza, since the October 2025 ceasefire",
+   "asOf": "2026-10-08",
+   "srcName": "Gaza Ministry of Health, as reported by Al Jazeera",
+   "src": "https://aljazeera.com/news/2026/10/8/israel-kills-or-wounds-palestinian-every-90-minutes-in-gaza-since-ceasefire"
+  },
+  {
+   "type": "civilians_killed",
+   "value": 1076,
+   "low": null,
+   "high": null,
+   "period": "Gaza, October 2025 ceasefire to end of July 2026",
+   "asOf": "2026-07-31",
+   "srcName": "UN Human Rights Office (verified deaths), as reported by QNA",
+   "src": "https://qna.org.qa/en/News-Area/News/2026-10/12/un-documents-deaths-of-1076-palestinians-in-gaza-since-ceasefire-last-october"
+  },
+  {
+   "type": "killed_total",
+   "value": 105,
+   "low": null,
+   "high": null,
+   "period": "Gaza, West Bank, 1 January to 17 December 2026 (Palestinians killed by Israeli forces or settlers)",
+   "asOf": "2026-12-17",
+   "srcName": "OCHA oPt",
+   "src": "https://www.ochaopt.org/"
+  },
+  {
+   "type": "displaced_internal",
+   "value": 1600000,
+   "low": null,
+   "high": null,
+   "period": "Gaza, people living in displacement sites (about)",
+   "asOf": "2026-10",
+   "srcName": "Site Management Cluster, as reported by OCHA",
+   "src": "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026"
+  },
+  {
+   "type": "displaced_internal",
+   "value": 33000,
+   "low": null,
+   "high": null,
+   "period": "Gaza, West Bank, since January 2025 (more than; from three northern camps and surroundings)",
+   "asOf": "2026-04-10",
+   "srcName": "OCHA oPt (citing UNRWA)",
+   "src": "https://www.ochaopt.org/content/humanitarian-situation-report-10-april-2026"
+  },
+  {
+   "type": "displaced_internal",
+   "value": 2391,
+   "low": null,
+   "high": null,
+   "period": "Gaza, West Bank, 2026 so far (by demolitions only)",
+   "asOf": "2026-12-22",
+   "srcName": "OCHA oPt",
+   "src": "https://www.ochaopt.org/"
+  },
+  {
+   "type": "killed_total",
+   "value": 105,
+   "low": null,
+   "high": null,
+   "period": "Gaza, West Bank, 1 January to 17 December 2026 (Palestinians killed by Israeli forces or settlers)",
+   "asOf": "2026-12-17",
+   "srcName": "OCHA oPt",
+   "src": "https://www.ochaopt.org/"
+  },
+  {
+   "type": "displaced_internal",
+   "value": 1600000,
+   "low": null,
+   "high": null,
+   "period": "Gaza, people living in displacement sites (about)",
+   "asOf": "2026-10",
+   "srcName": "Site Management Cluster, as reported by OCHA",
+   "src": "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026"
+  },
+  {
+   "type": "displaced_internal",
+   "value": 33000,
+   "low": null,
+   "high": null,
+   "period": "Gaza, West Bank, since January 2025 (more than; from three northern camps and surroundings)",
+   "asOf": "2026-04-10",
+   "srcName": "OCHA oPt (citing UNRWA)",
+   "src": "https://www.ochaopt.org/content/humanitarian-situation-report-10-april-2026"
+  },
+  {
+   "type": "displaced_internal",
+   "value": 2391,
+   "low": null,
+   "high": null,
+   "period": "Gaza, West Bank, 2026 so far (by demolitions only)",
+   "asOf": "2026-12-22",
+   "srcName": "OCHA oPt",
+   "src": "https://www.ochaopt.org/"
+  },
+  {
+   "type": "killed_total",
+   "value": 105,
+   "low": null,
+   "high": null,
+   "period": "West Bank, 1 January to 17 December 2026 (Palestinians killed by Israeli forces or settlers)",
+   "asOf": "2026-12-17",
+   "srcName": "OCHA oPt",
+   "src": "https://www.ochaopt.org/"
+  },
+  {
+   "type": "displaced_internal",
+   "value": 1600000,
+   "low": null,
+   "high": null,
+   "period": "Gaza, people living in displacement sites (about)",
+   "asOf": "2026-10",
+   "srcName": "Site Management Cluster, as reported by OCHA",
+   "src": "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026"
+  },
+  {
+   "type": "displaced_internal",
+   "value": 33000,
+   "low": null,
+   "high": null,
+   "period": "West Bank, since January 2025 (more than; from three northern camps and surroundings)",
+   "asOf": "2026-04-10",
+   "srcName": "OCHA oPt (citing UNRWA)",
+   "src": "https://www.ochaopt.org/content/humanitarian-situation-report-10-april-2026"
+  },
+  {
+   "type": "displaced_internal",
+   "value": 2391,
+   "low": null,
+   "high": null,
+   "period": "West Bank, 2026 so far (by demolitions only)",
+   "asOf": "2026-12-22",
+   "srcName": "OCHA oPt",
+   "src": "https://www.ochaopt.org/"
+  }
+ ],
+ "control": {
+  "method": "admin1",
+  "asOf": "2026-10-12",
+  "rest": null,
+  "restSrc": null,
+  "srcName": "Al Jazeera, 'Maps show how Israel's Yellow Line keeps squeezing Palestinians in Gaza', 12 Oct 2026 (citing OCHA)",
+  "src": "https://aljazeera.com/news/2026/10/12/maps-show-how-israels-yellow-line-keeps-squeezing-palestinians-in-gaza",
+  "licence": null,
+  "areas": [
+   {
+    "side": null,
+    "kind": "contested",
+    "sides": [
+     "a",
+     "b"
+    ],
+    "regions": [
+     "PS-GZZ"
+    ]
+   },
+   {
+    "side": "a",
+    "kind": "held",
+    "regions": [
+     "PS-WBK"
+    ],
+    "src": "https://documents.un.org/api/symbol/access?s=A/RES/81/16&l=en&t=pdf"
+   }
+  ]
+ },
+ "sources": [
+  "https://ucdp.uu.se/conflict/234",
+  "https://www.khaleejtimes.com/mena/foreign-peacekeepers-gaza-january-sources-say",
+  "https://www.ajc.com/news/2026/11/hamas-urges-real-ceasefire-in-gaza-and-repeats-commitment-to-disarm-and-other-mideast-news/",
+  "https://aljazeera.com/news/2026/10/8/israel-kills-or-wounds-palestinian-every-90-minutes-in-gaza-since-ceasefire",
+  "https://qna.org.qa/en/News-Area/News/2026-10/12/un-documents-deaths-of-1076-palestinians-in-gaza-since-ceasefire-last-october",
+  "https://documents.un.org/api/symbol/access?s=A/78/968&l=en&t=pdf",
+  "https://news.un.org/en/story/2023/10/1142012",
+  "https://documents.un.org/api/symbol/access?s=A/RES/ES-10/24&l=en&t=pdf",
+  "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_16_December_2026.pdf",
+  "https://www.ochaopt.org/",
+  "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026",
+  "https://www.ochaopt.org/content/humanitarian-situation-report-10-april-2026",
+  "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026"
+ ],
+ "frozenBasis": null,
+ "checked": "2026-12-05",
+ "notes": "Start is a judgement call for the owner: 1967 (occupation, fighting recurring since) versus 7 October 2023 (current war). The UCDP 1948 date is used as roots. ICJ quote is taken from ES-10/24's account of the opinion (the ICJ summary PDF refused the download; full opinion is in A/78/968). No civilians_killed row: OCHA's totals do not separate civilians. No OCHA page opened gave a West Bank total since 7 October 2023. The 105 and 2,391 figures are live counters on the OCHA oPt home page read 22 December 2026 and will change. Gaza displaced figure counts people in displacement sites, not all displaced people."
+}

@@ -1,0 +1,122 @@
+{
+ "id": "cameroon-far-north-insurgency",
+ "aliases": [
+  "cameroon-boko-haram-jas-insurgency-in-the-far-north",
+  "cameroon-vs-islamic-state-boko-haram-iswap-in-the-far-north"
+ ],
+ "ucdp": [
+  353,
+  13638
+ ],
+ "name": "Cameroon: Boko Haram insurgency in the Far North",
+ "type": "internationalized",
+ "countries": [
+  "Cameroon",
+  "Nigeria"
+ ],
+ "centre": [
+  14.5,
+  11.0
+ ],
+ "start": {
+  "date": "2014",
+  "label": "Boko Haram begins a violent campaign in Cameroon's Far North",
+  "src": "https://www.hrw.org/news/2020/07/10/cameroon-civilians-forced-do-guard-duty"
+ },
+ "roots": {
+  "date": "2009-07",
+  "label": "Boko Haram uprising in neighbouring Nigeria",
+  "src": "https://www.hrw.org/report/2012/10/11/spiraling-violence/boko-haram-attacks-and-security-force-abuses-nigeria"
+ },
+ "phase": null,
+ "summary": "Cameroon's forces are fighting JAS (Boko Haram) and the Islamic State West Africa Province in the Far North region, with Nigeria taking part through a joint regional force. The Institute for Security Studies counts 714 attacks in 2025 and 227 in the first half of 2026 under Cameroonian commanders. A raid near Makary in September 2026 killed at least 15 people.",
+ "summarySrc": [
+  "https://issafrica.org/iss-today/boko-haram-s-cameroonian-commanders-are-extending-the-group-s-reach",
+  "https://www.aljazeera.com/amp/news/2026/9/22/hundreds-flee-homes-in-far-north-cameroon-after-armed-group-raid-kills-15"
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "role": "grey1",
+   "basis": null,
+   "basisSrc": null,
+   "parties": [
+    {
+     "name": "Government of Cameroon (Cameroonian armed forces, incl. the Lake Chad task force)",
+     "n": "Cameroon",
+     "kind": "state",
+     "src": "https://panafricanvisions.com/2026/10/cameroon-to-reinforce-lake-chad-security-response-amid-renewed-boko-haram-threat/"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "role": "grey2",
+   "basis": null,
+   "basisSrc": null,
+   "parties": [
+    {
+     "name": "JAS (Jama'tu Ahlis Sunna Lidda'awati Wal-Jihad, Boko Haram)",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://issafrica.org/iss-today/boko-haram-s-cameroonian-commanders-are-extending-the-group-s-reach"
+    },
+    {
+     "name": "Boko Haram / ISWAP (Islamic State West Africa Province)",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://www.aljazeera.com/amp/news/2026/9/22/hundreds-flee-homes-in-far-north-cameroon-after-armed-group-raid-kills-15"
+    }
+   ]
+  }
+ ],
+ "backers": [
+  {
+   "n": "Nigeria",
+   "side": "a",
+   "kind": "troops",
+   "from": "2015-03-19",
+   "to": null,
+   "src": "https://issafrica.org/iss-today/decades-of-security-cooperation-under-threat-in-lake-chad-basin"
+  }
+ ],
+ "support": [],
+ "casualties": [
+  {
+   "type": "killed_total",
+   "value": 399,
+   "low": null,
+   "high": null,
+   "period": "2025",
+   "asOf": "2025-12",
+   "srcName": "OCHA Cameroon, December 2025 report (as reported)",
+   "src": "https://www.thestar.com.my/news/world/2026/02/27/un-says-over-390-killed-in-violence-in-cameroon039s-far-north-region-in-2025"
+  }
+ ],
+ "control": {
+  "method": "none",
+  "asOf": null,
+  "rest": null,
+  "restSrc": null,
+  "srcName": null,
+  "src": null,
+  "licence": null,
+  "areas": []
+ },
+ "sources": [
+  "https://issafrica.org/iss-today/boko-haram-s-cameroonian-commanders-are-extending-the-group-s-reach",
+  "https://allafrica.com/stories/202608030669.html",
+  "https://www.thestar.com.my/news/world/2026/02/27/un-says-over-390-killed-in-violence-in-cameroon039s-far-north-region-in-2025",
+  "https://www.aljazeera.com/amp/news/2026/9/22/hundreds-flee-homes-in-far-north-cameroon-after-armed-group-raid-kills-15",
+  "https://fr.allafrica.com/stories/202607060698.html",
+  "https://www.aljazeera.com/news/2026/5/5/boko-haram-attack-kills-23-soldiers-in-chads-lake-chad-region",
+  "https://panafricanvisions.com/2026/10/cameroon-to-reinforce-lake-chad-security-response-amid-renewed-boko-haram-threat/",
+  "https://ucdp.uu.se/conflict/13638",
+  "https://issafrica.org/iss-today/decades-of-security-cooperation-under-threat-in-lake-chad-basin",
+  "https://www.hrw.org/news/2020/07/10/cameroon-civilians-forced-do-guard-duty",
+  "https://www.hrw.org/report/2012/10/11/spiraling-violence/boko-haram-attacks-and-security-force-abuses-nigeria"
+ ],
+ "frozenBasis": null,
+ "checked": "2026-12-05",
+ "notes": null
+}

@@ -1,0 +1,58 @@
+{
+ "iso3": "GGY",
+ "country": "Guernsey",
+ "referendum": {
+  "name": "2018 Guernsey electoral system referendum",
+  "date": "2018-10-10",
+  "question": "Which electoral system should Guernsey use to elect deputies?",
+  "turnout": 45.1,
+  "rule": "40% turnout needed",
+  "outcome": "approved",
+  "others": [],
+  "context": "",
+  "contextSource": "",
+  "newerUncertified": "",
+  "certified": "no certification date found",
+  "sourceType": "wikipedia",
+  "national": [
+   {
+    "party": "Option A: one island-wide district of 38 members, four-year terms",
+    "short": "A: one island-wide district",
+    "pct": 37.45,
+    "votes": 5304
+   },
+   {
+    "party": "Option B: seven districts with five or six seats",
+    "short": "B: seven districts",
+    "pct": 24.62,
+    "votes": 3486
+   },
+   {
+    "party": "Option C: seven districts plus a 10-member island-wide district",
+    "short": "C: districts + island-wide",
+    "pct": 26.55,
+    "votes": 3760
+   },
+   {
+    "party": "Option D: four districts with 9 to 11 seats",
+    "short": "D: four districts",
+    "pct": 4.75,
+    "votes": 672
+   },
+   {
+    "party": "Option E: one island-wide district, a third elected every two years",
+    "short": "E: island-wide, in thirds",
+    "pct": 6.64,
+    "votes": 940
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2018_Guernsey_electoral_system_referendum"
+  ],
+  "notes": "Ranked (instant-runoff) vote; shares are first preferences (owner decision). Final count after transfers: Option A 6,017 (52.5%), Option C 5,448 (47.5%), so Option A was adopted. 14,379 ballots of 31,865 registered; 217 invalid or blank (1.5%). The two gov.gg result links cited by Wikipedia returned an HTML page instead of the PDF, so no official figures were read. No map regions."
+ },
+ "referendum_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

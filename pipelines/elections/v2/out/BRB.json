@@ -1,0 +1,343 @@
+{
+ "iso3": "BRB",
+ "country": "Barbados",
+ "legislative": {
+  "name": "2022 Barbadian general election",
+  "date": "2022-01-19",
+  "body": "House of Assembly of Barbados",
+  "vote": "First-past-the-post, one winner per constituency; constituency votes summed by party (regions = parishes, built from their constituencies)",
+  "certified": "Report on the Barbados General Election 2022, Electoral and Boundaries Commission (copy also on Barbados Parliament site, published 2025-06-29)",
+  "sourceType": "official",
+  "national": [
+   {
+    "party": "Barbados Labour Party",
+    "short": "BLP",
+    "pct": 69.26,
+    "votes": 78960,
+    "color": "#EC2227"
+   },
+   {
+    "party": "Democratic Labour Party (Barbados)",
+    "short": "DLP",
+    "pct": 26.41,
+    "votes": 30112,
+    "color": "#FFFF34"
+   },
+   {
+    "party": "Alliance Party for Progress",
+    "short": "APP",
+    "pct": 2.71,
+    "votes": 3090,
+    "color": "#0E9345"
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 1.62,
+    "votes": 1851,
+    "color": "#5B636B"
+   }
+  ],
+  "regions": {
+   "BB-01": {
+    "total": 18896,
+    "results": [
+     {
+      "short": "BLP",
+      "pct": 72.22,
+      "votes": 13646
+     },
+     {
+      "short": "DLP",
+      "pct": 22.77,
+      "votes": 4302
+     },
+     {
+      "short": "APP",
+      "pct": 2.35,
+      "votes": 445
+     },
+     {
+      "short": "Others",
+      "pct": 2.66,
+      "votes": 503
+     }
+    ]
+   },
+   "BB-08": {
+    "total": 35244,
+    "results": [
+     {
+      "short": "BLP",
+      "pct": 72.78,
+      "votes": 25652
+     },
+     {
+      "short": "DLP",
+      "pct": 22.47,
+      "votes": 7920
+     },
+     {
+      "short": "APP",
+      "pct": 3.74,
+      "votes": 1318
+     },
+     {
+      "short": "Others",
+      "pct": 1.0,
+      "votes": 354
+     }
+    ]
+   },
+   "BB-02": {
+    "total": 4282,
+    "results": [
+     {
+      "short": "BLP",
+      "pct": 74.75,
+      "votes": 3201
+     },
+     {
+      "short": "DLP",
+      "pct": 22.54,
+      "votes": 965
+     },
+     {
+      "short": "Others",
+      "pct": 2.71,
+      "votes": 116
+     }
+    ]
+   },
+   "BB-03": {
+    "total": 9737,
+    "results": [
+     {
+      "short": "BLP",
+      "pct": 73.22,
+      "votes": 7129
+     },
+     {
+      "short": "DLP",
+      "pct": 21.99,
+      "votes": 2141
+     },
+     {
+      "short": "APP",
+      "pct": 3.56,
+      "votes": 347
+     },
+     {
+      "short": "Others",
+      "pct": 1.23,
+      "votes": 120
+     }
+    ]
+   },
+   "BB-04": {
+    "total": 11100,
+    "results": [
+     {
+      "short": "BLP",
+      "pct": 70.59,
+      "votes": 7836
+     },
+     {
+      "short": "DLP",
+      "pct": 28.4,
+      "votes": 3152
+     },
+     {
+      "short": "Others",
+      "pct": 1.01,
+      "votes": 112
+     }
+    ]
+   },
+   "BB-05": {
+    "total": 4044,
+    "results": [
+     {
+      "short": "BLP",
+      "pct": 58.09,
+      "votes": 2349
+     },
+     {
+      "short": "DLP",
+      "pct": 38.25,
+      "votes": 1547
+     },
+     {
+      "short": "APP",
+      "pct": 3.66,
+      "votes": 148
+     }
+    ]
+   },
+   "BB-06": {
+    "total": 3492,
+    "results": [
+     {
+      "short": "BLP",
+      "pct": 67.12,
+      "votes": 2344
+     },
+     {
+      "short": "DLP",
+      "pct": 29.61,
+      "votes": 1034
+     },
+     {
+      "short": "APP",
+      "pct": 1.92,
+      "votes": 67
+     },
+     {
+      "short": "Others",
+      "pct": 1.35,
+      "votes": 47
+     }
+    ]
+   },
+   "BB-07": {
+    "total": 4505,
+    "results": [
+     {
+      "short": "BLP",
+      "pct": 59.78,
+      "votes": 2693
+     },
+     {
+      "short": "DLP",
+      "pct": 37.47,
+      "votes": 1688
+     },
+     {
+      "short": "APP",
+      "pct": 2.75,
+      "votes": 124
+     }
+    ]
+   },
+   "BB-09": {
+    "total": 3946,
+    "results": [
+     {
+      "short": "BLP",
+      "pct": 75.87,
+      "votes": 2994
+     },
+     {
+      "short": "DLP",
+      "pct": 21.67,
+      "votes": 855
+     },
+     {
+      "short": "Others",
+      "pct": 2.46,
+      "votes": 97
+     }
+    ]
+   },
+   "BB-10": {
+    "total": 14988,
+    "results": [
+     {
+      "short": "BLP",
+      "pct": 54.36,
+      "votes": 8148
+     },
+     {
+      "short": "DLP",
+      "pct": 39.25,
+      "votes": 5883
+     },
+     {
+      "short": "APP",
+      "pct": 4.28,
+      "votes": 641
+     },
+     {
+      "short": "Others",
+      "pct": 2.11,
+      "votes": 316
+     }
+    ]
+   },
+   "BB-11": {
+    "total": 3779,
+    "results": [
+     {
+      "short": "BLP",
+      "pct": 78.54,
+      "votes": 2968
+     },
+     {
+      "short": "DLP",
+      "pct": 16.54,
+      "votes": 625
+     },
+     {
+      "short": "Others",
+      "pct": 4.92,
+      "votes": 186
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://www.ebc.gov.bb/wp-content/uploads/2026/01/Election-Report-2022.pdf",
+   "https://www.ebc.gov.bb/general-election-summary-draft/",
+   "https://www.barbadosparliament.com/uploads/sittings/attachments/0e1fd7232f0c1e5ab13df94b06e5cfd5.pdf"
+  ],
+  "notes": "Newer election: general election of 11 Feb 2026 (BLP 30-0) was held, but the Electoral and Boundaries Commission's election-reports page (ebc.gov.bb/general-election-summary-draft/) lists reports only up to 2022 (latest file Election-Report-2022.pdf), no 2026 report; Wikipedia's 2026 page takes its vote counts from Barbados Today and an unofficial tracker (Kevz Politics). Not certified, so 2022 is kept. Barbados Parliament site pages for results returned not found. Figures re-read from the EBC 2022 report Table I (per constituency per party; read with pypdf using column x-positions). National totals match exactly (valid 114,013; BLP 78,960; DLP 30,112; APP 3,090; BFP 191 + BSP 120 + NBKA 122 + Solutions 784 + Independents 634 = Others 1,851). Parishes are sums of the official constituency rows (Christ Church 5, Bridgetown + 10 St Michael constituencies = St Michael BB-08, St George 2, St James 3, St Philip 3, one each for the rest), so regions now add exactly to the national total (previous regions used Wikipedia constituency figures that summed to 114,035). Previous BB-02 St Andrew listed 116 votes as APP; the official table places those 116 in a column after DLP (not APP; APP column sums to 3,090 only without it), so they are now in Others. Polling day 19 Jan 2022 per the report (previous file had the same date). Map region BB-06 'also Saint Andrew' kept as in the old file: St Andrew is a separate BB-02 region with its own figures. Others = BFP, BSP, NBKA, Solutions Barbados, Independents (not available as separate columns by region except via this grouping)."
+ },
+ "presidential": null,
+ "presidential_reason": "The President of Barbados is elected by Parliament (a joint sitting of the House of Assembly and Senate), not by direct popular vote.",
+ "legislative_reason": "",
+ "changes": [
+  {
+   "election": "legislative",
+   "what": "BB-01: 3 figures changed (official Table I constituency sums replace Wikipedia constituency figures)",
+   "old": 18995,
+   "new": 18896,
+   "source": "https://www.ebc.gov.bb/wp-content/uploads/2026/01/Election-Report-2022.pdf"
+  },
+  {
+   "election": "legislative",
+   "what": "BB-08: 2 figures changed (official Table I constituency sums replace Wikipedia constituency figures)",
+   "old": 35162,
+   "new": 35244,
+   "source": "https://www.ebc.gov.bb/wp-content/uploads/2026/01/Election-Report-2022.pdf"
+  },
+  {
+   "election": "legislative",
+   "what": "BB-02: 2 figures changed (official Table I constituency sums replace Wikipedia constituency figures)",
+   "old": 4282,
+   "new": 4282,
+   "source": "https://www.ebc.gov.bb/wp-content/uploads/2026/01/Election-Report-2022.pdf"
+  },
+  {
+   "election": "legislative",
+   "what": "BB-03: 2 figures changed (official Table I constituency sums replace Wikipedia constituency figures)",
+   "old": 9737,
+   "new": 9737,
+   "source": "https://www.ebc.gov.bb/wp-content/uploads/2026/01/Election-Report-2022.pdf"
+  },
+  {
+   "election": "legislative",
+   "what": "BB-04: 2 figures changed (official Table I constituency sums replace Wikipedia constituency figures)",
+   "old": 11102,
+   "new": 11100,
+   "source": "https://www.ebc.gov.bb/wp-content/uploads/2026/01/Election-Report-2022.pdf"
+  },
+  {
+   "election": "legislative",
+   "what": "BB-11: 2 figures changed (official Table I constituency sums replace Wikipedia constituency figures)",
+   "old": 3782,
+   "new": 3779,
+   "source": "https://www.ebc.gov.bb/wp-content/uploads/2026/01/Election-Report-2022.pdf"
+  }
+ ],
+ "checked": "2026-12-22"
+}

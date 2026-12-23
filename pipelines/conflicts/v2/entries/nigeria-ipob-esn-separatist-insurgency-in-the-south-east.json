@@ -1,0 +1,95 @@
+{
+ "id": "nigeria-ipob-esn-separatist-insurgency-in-the-south-east",
+ "aliases": [],
+ "ucdp": [
+  303
+ ],
+ "name": "Nigeria: Biafra separatists (IPOB)",
+ "type": "intrastate",
+ "countries": [
+  "Nigeria"
+ ],
+ "centre": [
+  7.2,
+  5.6
+ ],
+ "start": {
+  "date": "2021-04-24",
+  "label": "start recorded by the Uppsala conflict database",
+  "src": "https://ucdp.uu.se/conflict/303"
+ },
+ "roots": {
+  "date": "1967-07-06",
+  "label": "first fighting recorded by the Uppsala conflict database",
+  "src": "https://ucdp.uu.se/conflict/303"
+ },
+ "phase": null,
+ "summary": "Nigerian security forces run operations against IPOB and its armed wing, the Eastern Security Network (ESN), mainly in Imo, Anambra and Abia states. In late November 2026 the army reported camp raids and killed fighters, while IPOB accused the army of collective punishment and aerial bombardment. The two accounts conflict and no independent casualty total was found.",
+ "summarySrc": [
+  "https://saharareporters.com/2026/12/01/ipob-accuses-nigerian-army-terrorising-abia-communities-demands-identities-allegedly",
+  "https://saharareporters.com/2026/11/20/ipob-lambasts-nigerian-military-over-aerial-bombardment-targeting-imo-communities-while",
+  "https://saharareporters.com/2026/12/02/nigerian-army-claims-troops-destroyed-esn-camp-imo-killed-several-fighters-recovered-ak"
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "role": "blue",
+   "basis": "The General Assembly accepted the credentials of Nigeria's government for its 80th session (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "Government of Nigeria (Nigerian Army)",
+     "n": "Nigeria",
+     "kind": "state",
+     "src": "https://saharareporters.com/2026/12/01/ipob-accuses-nigerian-army-terrorising-abia-communities-demands-identities-allegedly"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "role": "red",
+   "basis": "Armed group fighting the government that holds Nigeria's UN seat (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "Indigenous People of Biafra (IPOB)",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://www.gov.uk/government/publications/nigeria-country-policy-and-information-notes/country-policy-and-information-note-separatist-groups-in-the-south-east-nigeria-april-2026-accessible"
+    },
+    {
+     "name": "Eastern Security Network (ESN)",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://saharareporters.com/2026/11/30/nigerian-army-launches-manhunt-esn-members-abia-after-gunmen-killed-two-soldiers"
+    }
+   ]
+  }
+ ],
+ "backers": [],
+ "support": [],
+ "casualties": [],
+ "control": {
+  "method": "none",
+  "asOf": null,
+  "rest": null,
+  "restSrc": null,
+  "srcName": null,
+  "src": null,
+  "licence": null,
+  "areas": []
+ },
+ "sources": [
+  "https://saharareporters.com/2026/12/01/ipob-accuses-nigerian-army-terrorising-abia-communities-demands-identities-allegedly",
+  "https://saharareporters.com/2026/11/16/ipob-raises-alarm-tinubu-uzodinmas-deployment-3000-soldiers-tanks-helicopters-imo",
+  "https://saharareporters.com/2026/11/20/ipob-lambasts-nigerian-military-over-aerial-bombardment-targeting-imo-communities-while",
+  "https://saharareporters.com/2026/12/02/nigerian-army-claims-troops-destroyed-esn-camp-imo-killed-several-fighters-recovered-ak",
+  "https://saharareporters.com/2026/11/30/nigerian-army-launches-manhunt-esn-members-abia-after-gunmen-killed-two-soldiers",
+  "https://saharareporters.com/2026/08/15/nigerian-troops-raid-alleged-esn-camps-anambra-kill-three-persons-arrest-three-others",
+  "https://www.gov.uk/government/publications/nigeria-country-policy-and-information-notes/country-policy-and-information-note-separatist-groups-in-the-south-east-nigeria-april-2026-accessible",
+  "https://ucdp.uu.se/conflict/303"
+ ],
+ "frozenBasis": null,
+ "checked": "2026-12-05",
+ "notes": null
+}

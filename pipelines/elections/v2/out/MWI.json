@@ -1,0 +1,638 @@
+{
+ "iso3": "MWI",
+ "country": "Malawi",
+ "legislative": {
+  "name": "2025 Malawian general election",
+  "date": "2025-09-16",
+  "body": "National Assembly",
+  "vote": "first-past-the-post constituency votes, summed",
+  "certified": "2025-09-30, Malawi Electoral Commission (224 constituency results announced; by-elections pending in 4 constituencies)",
+  "sourceType": "official",
+  "national": [
+   {
+    "party": "Independents",
+    "short": "Ind.",
+    "pct": 41.21,
+    "votes": 2193211,
+    "color": "#9AA3AB"
+   },
+   {
+    "party": "Democratic Progressive Party (Malawi)",
+    "short": "DPP",
+    "pct": 25.78,
+    "votes": 1372163,
+    "color": "#1B9431"
+   },
+   {
+    "party": "Malawi Congress Party",
+    "short": "MCP",
+    "pct": 21.13,
+    "votes": 1124847,
+    "color": "#D92326"
+   },
+   {
+    "party": "United Transformation Movement",
+    "short": "UTM",
+    "pct": 5.09,
+    "votes": 270864,
+    "color": "#A11D23"
+   },
+   {
+    "party": "United Democratic Front (Malawi)",
+    "short": "UDF",
+    "pct": 3.18,
+    "votes": 169307,
+    "color": "#ADD8E6"
+   },
+   {
+    "party": "People's Party (Malawi)",
+    "short": "PP",
+    "pct": 1.3,
+    "votes": 69079,
+    "color": "#FF6400"
+   },
+   {
+    "party": "Alliance for Democracy (Malawi)",
+    "short": "AFORD",
+    "pct": 1.04,
+    "votes": 55587,
+    "color": "#25D9FA"
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 1.26,
+    "votes": 67151,
+    "color": "#5B636B"
+   }
+  ],
+  "regions": {
+   "MWI-1": {
+    "total": 168850,
+    "results": [
+     {
+      "short": "Ind.",
+      "pct": 27.34,
+      "votes": 46157
+     },
+     {
+      "short": "MCP",
+      "pct": 27.23,
+      "votes": 45975
+     },
+     {
+      "short": "UTM",
+      "pct": 13.46,
+      "votes": 22724
+     },
+     {
+      "short": "DPP",
+      "pct": 12.67,
+      "votes": 21392
+     },
+     {
+      "short": "PP",
+      "pct": 10.99,
+      "votes": 18560
+     },
+     {
+      "short": "Others",
+      "pct": 4.74,
+      "votes": 8007
+     },
+     {
+      "short": "AFORD",
+      "pct": 3.38,
+      "votes": 5702
+     },
+     {
+      "short": "UDF",
+      "pct": 0.2,
+      "votes": 333
+     }
+    ]
+   },
+   "MWI-2": {
+    "total": 467799,
+    "results": [
+     {
+      "short": "Ind.",
+      "pct": 35.72,
+      "votes": 167104
+     },
+     {
+      "short": "MCP",
+      "pct": 23.23,
+      "votes": 108689
+     },
+     {
+      "short": "DPP",
+      "pct": 18.83,
+      "votes": 88094
+     },
+     {
+      "short": "UTM",
+      "pct": 10.69,
+      "votes": 49991
+     },
+     {
+      "short": "AFORD",
+      "pct": 6.47,
+      "votes": 30269
+     },
+     {
+      "short": "Others",
+      "pct": 2.64,
+      "votes": 12332
+     },
+     {
+      "short": "PP",
+      "pct": 2.23,
+      "votes": 10454
+     },
+     {
+      "short": "UDF",
+      "pct": 0.19,
+      "votes": 866
+     }
+    ]
+   },
+   "MWI-3": {
+    "total": 2245999,
+    "results": [
+     {
+      "short": "Ind.",
+      "pct": 45.44,
+      "votes": 1020559
+     },
+     {
+      "short": "MCP",
+      "pct": 38.1,
+      "votes": 855777
+     },
+     {
+      "short": "DPP",
+      "pct": 10.86,
+      "votes": 243828
+     },
+     {
+      "short": "UTM",
+      "pct": 3.53,
+      "votes": 79329
+     },
+     {
+      "short": "PP",
+      "pct": 0.75,
+      "votes": 16803
+     },
+     {
+      "short": "Others",
+      "pct": 0.64,
+      "votes": 14451
+     },
+     {
+      "short": "UDF",
+      "pct": 0.46,
+      "votes": 10410
+     },
+     {
+      "short": "AFORD",
+      "pct": 0.22,
+      "votes": 4842
+     }
+    ]
+   },
+   "MWI-4": {
+    "total": 2237074,
+    "results": [
+     {
+      "short": "DPP",
+      "pct": 42.48,
+      "votes": 950392
+     },
+     {
+      "short": "Ind.",
+      "pct": 39.82,
+      "votes": 890716
+     },
+     {
+      "short": "UDF",
+      "pct": 5.33,
+      "votes": 119251
+     },
+     {
+      "short": "MCP",
+      "pct": 4.9,
+      "votes": 109647
+     },
+     {
+      "short": "UTM",
+      "pct": 4.84,
+      "votes": 108285
+     },
+     {
+      "short": "Others",
+      "pct": 1.27,
+      "votes": 28394
+     },
+     {
+      "short": "PP",
+      "pct": 0.85,
+      "votes": 18925
+     },
+     {
+      "short": "AFORD",
+      "pct": 0.51,
+      "votes": 11464
+     }
+    ]
+   },
+   "MW-MH": {
+    "total": 202487,
+    "results": [
+     {
+      "short": "Ind.",
+      "pct": 33.92,
+      "votes": 68675
+     },
+     {
+      "short": "DPP",
+      "pct": 33.81,
+      "votes": 68457
+     },
+     {
+      "short": "UDF",
+      "pct": 18.99,
+      "votes": 38447
+     },
+     {
+      "short": "UTM",
+      "pct": 5.2,
+      "votes": 10535
+     },
+     {
+      "short": "MCP",
+      "pct": 2.35,
+      "votes": 4759
+     },
+     {
+      "short": "PP",
+      "pct": 2.14,
+      "votes": 4337
+     },
+     {
+      "short": "Others",
+      "pct": 1.96,
+      "votes": 3967
+     },
+     {
+      "short": "AFORD",
+      "pct": 1.63,
+      "votes": 3310
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://mec.org.mw/GEResults2025/results?tab=parliamentary",
+   "https://mec.org.mw/GEResults2025/results/dashboard",
+   "https://en.wikipedia.org/wiki/2025_Malawian_general_election"
+  ],
+  "notes": "Re-read from the Malawi Electoral Commission results site (mec.org.mw/GEResults2025): each of the 229 constituency pages (candidate, party, votes; second page fetched for the 12 constituencies with more than 10 candidates) was parsed with python and summed. Official figures replace the earlier Wikipedia-table sums, which had gaps (MCP blank in Blantyre City Mapanga and Ndirande constituencies, 1,805 MCP votes sitting under Others) and treated Lilongwe City Mtandire-Mtsiriza, Lilongwe City Bwaila and Dedza Mtakataka as 'election not held' while the commission's site now shows votes for them. Not counted: Nkhotakota Liwaladzi and Blantyre West (no votes recorded, election not completed; by-elections pending) and Lilongwe Chilobwe (single candidate, MCP, unopposed, no count): 226 of 229 constituencies carry votes. No date for the by-elections or re-runs of the Mtandire-Mtsiriza, Bwaila and Mtakataka seats was found on the official site, so the certified line is kept from the earlier file, but the 2025-09-30 declaration covered fewer constituencies than now have figures; the certification date for the later-declared seats was not verified. Regions: the 36 councils were assigned to the job's 5 regions as in the presidential file (see its notes); regions hold 100% of the counted votes. Zomba Changalume's page returned an error on the first pass and was re-fetched. Percentages are of valid votes (sum of candidate votes); Ind. = independent candidates; Others = PDP, Odya Zake, FP, NDP, NPP, LEFP, PPM, PCP, SA, NC, Mafunde, PETRA, ADD."
+ },
+ "presidential": {
+  "name": "2025 Malawian presidential election",
+  "date": "2025-09-16",
+  "certified": "2025-09-24, Malawi Electoral Commission (results gazetted)",
+  "national": [
+   {
+    "party": "Democratic Progressive Party (Malawi)",
+    "short": "DPP",
+    "candidate": "Peter Mutharika",
+    "pct": 56.76,
+    "votes": 3035249,
+    "color": "#1B9431"
+   },
+   {
+    "party": "Malawi Congress Party",
+    "short": "MCP",
+    "candidate": "Lazarus Chakwera",
+    "pct": 33.01,
+    "votes": 1765170,
+    "color": "#D92326"
+   },
+   {
+    "party": "United Transformation Movement",
+    "short": "UTM",
+    "candidate": "Dalitso Kabambe",
+    "pct": 3.95,
+    "votes": 211413,
+    "color": "#A11D23"
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 2.75,
+    "votes": 147075,
+    "color": "#5B636B"
+   },
+   {
+    "party": "United Democratic Front (Malawi)",
+    "short": "UDF",
+    "candidate": "Atupele Muluzi",
+    "pct": 1.92,
+    "votes": 102744,
+    "color": "#ADD8E6"
+   },
+   {
+    "party": "People's Party (Malawi)",
+    "short": "PP",
+    "candidate": "Joyce Banda",
+    "pct": 1.61,
+    "votes": 86106,
+    "color": "#FF6400"
+   }
+  ],
+  "regions": {
+   "MWI-1": {
+    "total": 166282,
+    "results": [
+     {
+      "short": "DPP",
+      "pct": 54.32,
+      "votes": 90323
+     },
+     {
+      "short": "MCP",
+      "pct": 22.49,
+      "votes": 37396
+     },
+     {
+      "short": "UTM",
+      "pct": 11.62,
+      "votes": 19315
+     },
+     {
+      "short": "PP",
+      "pct": 6.17,
+      "votes": 10261
+     },
+     {
+      "short": "Others",
+      "pct": 4.39,
+      "votes": 7294
+     },
+     {
+      "short": "UDF",
+      "pct": 1.02,
+      "votes": 1693
+     }
+    ]
+   },
+   "MWI-2": {
+    "total": 461774,
+    "results": [
+     {
+      "short": "DPP",
+      "pct": 47.02,
+      "votes": 217141
+     },
+     {
+      "short": "MCP",
+      "pct": 32.21,
+      "votes": 148728
+     },
+     {
+      "short": "UTM",
+      "pct": 10.12,
+      "votes": 46716
+     },
+     {
+      "short": "PP",
+      "pct": 6.38,
+      "votes": 29454
+     },
+     {
+      "short": "Others",
+      "pct": 3.29,
+      "votes": 15211
+     },
+     {
+      "short": "UDF",
+      "pct": 0.98,
+      "votes": 4524
+     }
+    ]
+   },
+   "MWI-3": {
+    "total": 2278246,
+    "results": [
+     {
+      "short": "MCP",
+      "pct": 65.68,
+      "votes": 1496377
+     },
+     {
+      "short": "DPP",
+      "pct": 25.1,
+      "votes": 571926
+     },
+     {
+      "short": "UTM",
+      "pct": 3.49,
+      "votes": 79427
+     },
+     {
+      "short": "Others",
+      "pct": 3.42,
+      "votes": 78004
+     },
+     {
+      "short": "PP",
+      "pct": 1.2,
+      "votes": 27305
+     },
+     {
+      "short": "UDF",
+      "pct": 1.11,
+      "votes": 25207
+     }
+    ]
+   },
+   "MWI-4": {
+    "total": 2240175,
+    "results": [
+     {
+      "short": "DPP",
+      "pct": 88.32,
+      "votes": 1978472
+     },
+     {
+      "short": "MCP",
+      "pct": 3.49,
+      "votes": 78128
+     },
+     {
+      "short": "UTM",
+      "pct": 2.83,
+      "votes": 63463
+     },
+     {
+      "short": "UDF",
+      "pct": 2.71,
+      "votes": 60722
+     },
+     {
+      "short": "Others",
+      "pct": 1.91,
+      "votes": 42784
+     },
+     {
+      "short": "PP",
+      "pct": 0.74,
+      "votes": 16606
+     }
+    ]
+   },
+   "MW-MH": {
+    "total": 201280,
+    "results": [
+     {
+      "short": "DPP",
+      "pct": 88.13,
+      "votes": 177387
+     },
+     {
+      "short": "UDF",
+      "pct": 5.27,
+      "votes": 10598
+     },
+     {
+      "short": "MCP",
+      "pct": 2.26,
+      "votes": 4541
+     },
+     {
+      "short": "Others",
+      "pct": 1.88,
+      "votes": 3782
+     },
+     {
+      "short": "UTM",
+      "pct": 1.24,
+      "votes": 2492
+     },
+     {
+      "short": "PP",
+      "pct": 1.23,
+      "votes": 2480
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://mec.org.mw/GEResults2025/results?tab=presidential",
+   "https://mec.org.mw/GEResults2025/results?tab=presidential&region_id=0101000000000&council_id=0101010000000"
+  ],
+  "notes": "Official Malawi Electoral Commission results site (mec.org.mw/GEResults2025): national totals (5,347,757 valid votes, 17 candidates) match the current figures exactly. Regions: the commission's per-council presidential totals (36 councils, summing to the national 5,347,757) were added into the job's 5 regions by council: MWI-1 = Chitipa + Karonga + Karonga Town; MWI-2 = Rumphi, Mbelwa (Mzimba), Nkhata Bay, Mzuzu, Likoma; MWI-3 = Nkhotakota, Kasungu (+ municipality), Ntchisi, Dowa, Mchinji, Salima, Lilongwe (+ city), Dedza, Ntcheu; MWI-4 = Mangochi (+ municipality), Balaka, Zomba (+ city), Neno, Blantyre (+ city), Mwanza, Phalombe, Chiradzulu, Mulanje, Chikwawa, Thyolo, Luchenza, Nsanje; MW-MH = Machinga. Same district-to-region assignment as the legislative file. All 36 councils are covered (100% of valid votes). Certified date unchanged (2025-09-24, MEC gazette, per Maravi Express). Percentages are of valid votes; 'Others' = the 12 candidates under 1%.",
+  "sourceType": "official",
+  "round": "first round (no runoff)"
+ },
+ "legislative_reason": "",
+ "presidential_reason": "",
+ "changes": [
+  {
+   "election": "legislative",
+   "what": "national Ind. votes/pct",
+   "old": [
+    2181144,
+    41.52
+   ],
+   "new": [
+    2193211,
+    41.21
+   ],
+   "source": "https://mec.org.mw/GEResults2025/results?tab=parliamentary"
+  },
+  {
+   "election": "legislative",
+   "what": "national DPP votes/pct",
+   "old": [
+    1351820,
+    25.74
+   ],
+   "new": [
+    1372163,
+    25.78
+   ],
+   "source": "https://mec.org.mw/GEResults2025/results?tab=parliamentary"
+  },
+  {
+   "election": "legislative",
+   "what": "national MCP votes/pct",
+   "old": [
+    1093646,
+    20.82
+   ],
+   "new": [
+    1124847,
+    21.13
+   ],
+   "source": "https://mec.org.mw/GEResults2025/results?tab=parliamentary"
+  },
+  {
+   "election": "legislative",
+   "what": "national UTM votes/pct",
+   "old": [
+    263164,
+    5.01
+   ],
+   "new": [
+    270864,
+    5.09
+   ],
+   "source": "https://mec.org.mw/GEResults2025/results?tab=parliamentary"
+  },
+  {
+   "election": "legislative",
+   "what": "national AFORD votes/pct",
+   "old": [
+    55490,
+    1.06
+   ],
+   "new": [
+    55587,
+    1.04
+   ],
+   "source": "https://mec.org.mw/GEResults2025/results?tab=parliamentary"
+  },
+  {
+   "election": "legislative",
+   "what": "national Others votes/pct",
+   "old": [
+    68956,
+    1.31
+   ],
+   "new": [
+    67151,
+    1.26
+   ],
+   "source": "https://mec.org.mw/GEResults2025/results?tab=parliamentary"
+  },
+  {
+   "election": "legislative",
+   "what": "regions re-summed from official constituency pages (5 of 5); region figures changed from Wikipedia-based sums",
+   "old": null,
+   "new": null,
+   "source": "https://mec.org.mw/GEResults2025/results?tab=parliamentary"
+  },
+  {
+   "election": "presidential",
+   "what": "regions added (5 of 5) from official council totals",
+   "old": null,
+   "new": null,
+   "source": "https://mec.org.mw/GEResults2025/results?tab=presidential"
+  }
+ ],
+ "checked": "2026-12-22"
+}

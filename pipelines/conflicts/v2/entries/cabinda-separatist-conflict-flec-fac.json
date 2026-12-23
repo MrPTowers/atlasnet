@@ -1,0 +1,78 @@
+{
+ "id": "cabinda-separatist-conflict-flec-fac",
+ "aliases": [],
+ "ucdp": [
+  387
+ ],
+ "name": "Angola: Cabinda separatists (FLEC)",
+ "type": "intrastate",
+ "countries": [
+  "Angola"
+ ],
+ "centre": [
+  12.0,
+  -5.3
+ ],
+ "start": {
+  "date": "1989-08-04",
+  "label": "start recorded by the Uppsala conflict database",
+  "src": "https://ucdp.uu.se/conflict/387"
+ },
+ "roots": null,
+ "phase": null,
+ "summary": "The Angolan armed forces fight the separatist Front for the Liberation of the Enclave of Cabinda (FLEC-FAC) in the Cabinda exclave. Clashes were reported in 2025, including in May, when FLEC claimed the deaths of soldiers and civilians that the Angolan authorities have not publicly confirmed. No 2026 clashes were confirmed in the sources found.",
+ "summarySrc": [
+  "https://www.ecoi.net/en/document/2136185.html",
+  "https://ucdp.uu.se/conflict/387"
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "role": "blue",
+   "basis": "The General Assembly accepted the credentials of Angola's government for its 80th session (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "Government of Angola (Angolan Armed Forces)",
+     "n": "Angola",
+     "kind": "state",
+     "src": "https://ucdp.uu.se/conflict/387"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "role": "red",
+   "basis": "Armed group fighting the government that holds Angola's UN seat (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "FLEC-FAC",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://ucdp.uu.se/conflict/387"
+    }
+   ]
+  }
+ ],
+ "backers": [],
+ "support": [],
+ "casualties": [],
+ "control": {
+  "method": "none",
+  "asOf": null,
+  "rest": null,
+  "restSrc": null,
+  "srcName": null,
+  "src": null,
+  "licence": null,
+  "areas": []
+ },
+ "sources": [
+  "https://ucdp.uu.se/conflict/387",
+  "https://www.ecoi.net/en/document/2136185.html"
+ ],
+ "frozenBasis": null,
+ "checked": "2026-12-05",
+ "notes": null
+}

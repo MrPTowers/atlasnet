@@ -1,0 +1,57 @@
+{
+ "iso3": "CYM",
+ "country": "Cayman Islands",
+ "legislative": {
+  "name": "2025 Caymanian general election",
+  "date": "2025-04-30",
+  "body": "Parliament of the Cayman Islands",
+  "vote": "Single-member constituencies, first-past-the-post (19 seats); each party's constituency votes summed (candidate totals, party as stated on the official sheets)",
+  "certified": null,
+  "sourceType": "official",
+  "national": [
+   {
+    "party": "People's Progressive Movement",
+    "short": "PPM",
+    "pct": 27.37,
+    "votes": 5044
+   },
+   {
+    "party": "Caymanian Community Party",
+    "short": "TCCP",
+    "pct": 26.88,
+    "votes": 4953
+   },
+   {
+    "party": "Independent",
+    "short": "IND",
+    "pct": 26.23,
+    "votes": 4834
+   },
+   {
+    "party": "Cayman Islands National Party",
+    "short": "CINP",
+    "pct": 19.51,
+    "votes": 3596
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://stats.elections.ky/count/ (Cayman Islands Elections Office, General Elections 2025 count: district reports under Elections Act s.61(1)(b) and the Supervisor's breakdown s.61(4), sheets sheet002 to sheet020 and sheet001)",
+   "https://en.wikipedia.org/wiki/2025_Caymanian_general_election"
+  ],
+  "notes": "Official count read: stats.elections.ky/count/ (the Elections Office count workbook, 19 district sheets with candidate totals and party labels; each district's candidate votes summed by party, valid votes 18,427). Party totals (PPM 5,044; TCCP 4,953; CINP 3,596; Independent 4,834) equal the Wikipedia results table exactly, and the district totals plus spoiled ballots equal the ballots counted per district. Percentages over valid votes. Wikipedia's text calls the results 'preliminary' and it gives no certification date; the Elections Office sheets are the returning officer's district reports for all 19 constituencies, so the figures are treated as final but certified is null. elections.ky and portal.elections.ky returned 403 (blocked). Regions: the job has no regions, so regions is {} (the 19 constituencies are not added). Independent is kept as one row (party label on the sheets). Party colours omitted (new parties, no ATLAS colour)."
+ },
+ "presidential": null,
+ "legislative_reason": "",
+ "presidential_reason": "No direct election of a head of state or government: the Cayman Islands is a British Overseas Territory with the King as head of state represented by an appointed Governor, and the Premier is not elected by popular vote (Wikipedia 2025 Caymanian general election article, read 2026-12-21, https://en.wikipedia.org/wiki/2025_Caymanian_general_election). Official pages consulted: stats.elections.ky/count/ (legislative count only).",
+ "changes": [
+  {
+   "election": "legislative",
+   "what": "added 2025 Caymanian general election (ATLAS had no legislative result; national figures from the official count sheets)",
+   "old": null,
+   "new": null,
+   "source": "https://stats.elections.ky/count/"
+  }
+ ],
+ "checked": "2026-12-21"
+}

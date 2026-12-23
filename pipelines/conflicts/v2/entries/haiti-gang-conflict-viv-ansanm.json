@@ -1,0 +1,109 @@
+{
+ "id": "haiti-gang-conflict-viv-ansanm",
+ "aliases": [],
+ "ucdp": [
+  381
+ ],
+ "name": "Haiti gang war",
+ "type": "internationalized",
+ "countries": [
+  "Haiti"
+ ],
+ "centre": [
+  -72.3,
+  18.9
+ ],
+ "start": {
+  "date": "2021-07",
+  "label": "Gangs expand sharply after President Jovenel Moise is assassinated",
+  "src": "https://www.cfr.org/global-conflict-tracker/conflict/instability-haiti"
+ },
+ "roots": null,
+ "phase": {
+  "date": "2024-03",
+  "label": "The Viv Ansanm alliance's offensive: police stations and two Port-au-Prince prisons stormed",
+  "src": "https://www.aljazeera.com/news/2024/3/13/who-are-haitis-gangs-and-what-do-they-want-all-you-need-to-know"
+ },
+ "summary": "Haiti's government and national police fight the Viv Ansanm gang coalition, which dominates much of Port-au-Prince and has spread into the Centre and Artibonite departments. A UN Panel of Experts letter from September 2026 reported violent fractures within the coalition.",
+ "summarySrc": [
+  "https://www.acaps.org/fileadmin/Data_Product/Main_media/20260507_ACAPS_Haiti_-_____Key_developments_and_humanitarian_impact_of_the_insecurity_in_the_Artibonite__Centre__and_Ouest_departments____.pdf",
+  "https://documents.un.org/doc/undoc/gen/n25/368/65/pdf/n2536865.pdf"
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "role": "blue",
+   "basis": "The General Assembly accepted the credentials of Haiti's government for its 80th session (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "Haitian National Police",
+     "n": "Haiti",
+     "kind": "state",
+     "src": "https://www.acaps.org/fileadmin/Data_Product/Main_media/20260507_ACAPS_Haiti_-_____Key_developments_and_humanitarian_impact_of_the_insecurity_in_the_Artibonite__Centre__and_Ouest_departments____.pdf"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "role": "red",
+   "basis": "Armed group fighting the government that holds Haiti's UN seat (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "Viv Ansanm",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://www.dni.gov/nctc/terrorist_groups/viv_ansanm.html"
+    }
+   ]
+  }
+ ],
+ "backers": [],
+ "support": [],
+ "casualties": [],
+ "control": {
+  "method": "admin1",
+  "asOf": "2026-05-07",
+  "rest": null,
+  "restSrc": null,
+  "srcName": "ACAPS thematic report, Haiti, 7 May 2026 (citing BINUH 30 Jan 2026, EUAA 13 Apr 2026)",
+  "src": "https://www.acaps.org/fileadmin/Data_Product/Main_media/20260507_ACAPS_Haiti_-_____Key_developments_and_humanitarian_impact_of_the_insecurity_in_the_Artibonite__Centre__and_Ouest_departments____.pdf",
+  "licence": null,
+  "areas": [
+   {
+    "side": null,
+    "kind": "contested",
+    "regions": [
+     "HT-OU"
+    ],
+    "sides": [
+     "a",
+     "b"
+    ]
+   },
+   {
+    "side": null,
+    "kind": "contested",
+    "sides": [
+     "a",
+     "b"
+    ],
+    "regions": [
+     "HT-AR",
+     "HT-CE"
+    ]
+   }
+  ]
+ },
+ "sources": [
+  "https://www.acaps.org/fileadmin/Data_Product/Main_media/20260507_ACAPS_Haiti_-_____Key_developments_and_humanitarian_impact_of_the_insecurity_in_the_Artibonite__Centre__and_Ouest_departments____.pdf",
+  "https://documents.un.org/doc/undoc/gen/n25/368/65/pdf/n2536865.pdf",
+  "https://www.dni.gov/nctc/terrorist_groups/viv_ansanm.html",
+  "https://www.cfr.org/global-conflict-tracker/conflict/instability-haiti",
+  "https://www.aljazeera.com/news/2024/3/13/who-are-haitis-gangs-and-what-do-they-want-all-you-need-to-know"
+ ],
+ "frozenBasis": null,
+ "checked": "2026-12-05",
+ "notes": null
+}

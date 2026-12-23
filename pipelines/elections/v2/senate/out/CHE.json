@@ -1,0 +1,990 @@
+{
+ "iso3": "CHE",
+ "country": "Switzerland",
+ "senate": {
+  "name": "2023 Swiss Council of States election",
+  "date": "2023-10-22",
+  "body": "Council of States",
+  "vote": "first-round candidate votes, summed by party",
+  "scope": "all 46 seats (cantonal elections; Appenzell Innerrhoden voted 30 April 2023)",
+  "notUp": [],
+  "flags": [
+   "first-round",
+   "multi-vote"
+  ],
+  "newerUncertified": "",
+  "certified": "2023-12-04, members seated when the 52nd legislature opened (results are validated canton by canton; no single certification date)",
+  "sourceType": "official",
+  "national": [
+   {
+    "party": "Swiss People's Party",
+    "short": "SVP",
+    "pct": 18.82,
+    "votes": 853995,
+    "color": "#009F4F"
+   },
+   {
+    "party": "The Liberals (FDP)",
+    "short": "FDP",
+    "pct": 18.59,
+    "votes": 843633,
+    "color": "#0E52A0"
+   },
+   {
+    "party": "Social Democratic Party of Switzerland",
+    "short": "SP",
+    "pct": 18.58,
+    "votes": 843227,
+    "color": "#FF3300"
+   },
+   {
+    "party": "The Centre (Die Mitte)",
+    "short": "Centre",
+    "pct": 15.57,
+    "votes": 706432,
+    "color": "#e6d27c"
+   },
+   {
+    "party": "Green Party of Switzerland",
+    "short": "Greens",
+    "pct": 12.28,
+    "votes": 557053,
+    "color": "#d7263d"
+   },
+   {
+    "party": "Green Liberal Party",
+    "short": "GLP",
+    "pct": 7.18,
+    "votes": 325725,
+    "color": "#e6d27c"
+   },
+   {
+    "party": "Evangelical People's Party",
+    "short": "EVP",
+    "pct": 1.71,
+    "votes": 77817,
+    "color": "#e6d27c"
+   },
+   {
+    "party": "Independent",
+    "short": "IND",
+    "pct": 1.42,
+    "votes": 64406
+   },
+   {
+    "party": "Party of Labour / SolidaritéS (FSO group)",
+    "short": "PdA/Sol.",
+    "pct": 1.23,
+    "votes": 55982
+   },
+   {
+    "party": "Geneva Citizens Movement (MCG)",
+    "short": "MCG",
+    "pct": 0.85,
+    "votes": 38761
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 3.76,
+    "votes": 170731,
+    "color": "#5B636B"
+   }
+  ],
+  "regions": {
+   "CH-ZH": {
+    "total": 872509,
+    "results": [
+     {
+      "short": "SP",
+      "pct": 27.14,
+      "votes": 236775
+     },
+     {
+      "short": "SVP",
+      "pct": 17.75,
+      "votes": 154910
+     },
+     {
+      "short": "FDP",
+      "pct": 13.82,
+      "votes": 120571
+     },
+     {
+      "short": "GLP",
+      "pct": 12.1,
+      "votes": 105604
+     },
+     {
+      "short": "Greens",
+      "pct": 11.18,
+      "votes": 97520
+     },
+     {
+      "short": "Centre",
+      "pct": 7.65,
+      "votes": 66770
+     },
+     {
+      "short": "EVP",
+      "pct": 3.78,
+      "votes": 32941
+     },
+     {
+      "short": "IND",
+      "pct": 2.37,
+      "votes": 20675
+     },
+     {
+      "short": "PdA/Sol.",
+      "pct": 1.94,
+      "votes": 16934
+     },
+     {
+      "short": "Others",
+      "pct": 2.27,
+      "votes": 19809
+     }
+    ]
+   },
+   "CH-BE": {
+    "total": 692836,
+    "results": [
+     {
+      "short": "SP",
+      "pct": 22.93,
+      "votes": 158843
+     },
+     {
+      "short": "SVP",
+      "pct": 22.8,
+      "votes": 157944
+     },
+     {
+      "short": "Greens",
+      "pct": 14.04,
+      "votes": 97275
+     },
+     {
+      "short": "FDP",
+      "pct": 13.44,
+      "votes": 93123
+     },
+     {
+      "short": "GLP",
+      "pct": 10.52,
+      "votes": 72860
+     },
+     {
+      "short": "Centre",
+      "pct": 5.95,
+      "votes": 41237
+     },
+     {
+      "short": "EVP",
+      "pct": 4.1,
+      "votes": 28377
+     },
+     {
+      "short": "IND",
+      "pct": 0.93,
+      "votes": 6468
+     },
+     {
+      "short": "Others",
+      "pct": 5.3,
+      "votes": 36709
+     }
+    ]
+   },
+   "CH-LU": {
+    "total": 250034,
+    "results": [
+     {
+      "short": "FDP",
+      "pct": 29.19,
+      "votes": 72978
+     },
+     {
+      "short": "Centre",
+      "pct": 27.83,
+      "votes": 69578
+     },
+     {
+      "short": "SVP",
+      "pct": 12.92,
+      "votes": 32292
+     },
+     {
+      "short": "SP",
+      "pct": 12.14,
+      "votes": 30359
+     },
+     {
+      "short": "Greens",
+      "pct": 11.62,
+      "votes": 29049
+     },
+     {
+      "short": "GLP",
+      "pct": 3.95,
+      "votes": 9875
+     },
+     {
+      "short": "IND",
+      "pct": 1.45,
+      "votes": 3621
+     },
+     {
+      "short": "Others",
+      "pct": 0.91,
+      "votes": 2282
+     }
+    ]
+   },
+   "CH-UR": {
+    "total": 19719,
+    "results": [
+     {
+      "short": "Centre",
+      "pct": 43.52,
+      "votes": 8581
+     },
+     {
+      "short": "FDP",
+      "pct": 42.59,
+      "votes": 8399
+     },
+     {
+      "short": "Others",
+      "pct": 13.89,
+      "votes": 2739
+     }
+    ]
+   },
+   "CH-SZ": {
+    "total": 106779,
+    "results": [
+     {
+      "short": "FDP",
+      "pct": 31.23,
+      "votes": 33342
+     },
+     {
+      "short": "SVP",
+      "pct": 28.2,
+      "votes": 30112
+     },
+     {
+      "short": "Centre",
+      "pct": 25.94,
+      "votes": 27699
+     },
+     {
+      "short": "SP",
+      "pct": 7.89,
+      "votes": 8425
+     },
+     {
+      "short": "Greens",
+      "pct": 6.74,
+      "votes": 7201
+     }
+    ]
+   },
+   "CH-NW": {
+    "total": 15300,
+    "results": [
+     {
+      "short": "FDP",
+      "pct": 70.7,
+      "votes": 10817
+     },
+     {
+      "short": "IND",
+      "pct": 13.95,
+      "votes": 2134
+     },
+     {
+      "short": "Others",
+      "pct": 15.35,
+      "votes": 2349
+     }
+    ]
+   },
+   "CH-GL": {
+    "total": 22882,
+    "results": [
+     {
+      "short": "FDP",
+      "pct": 38.04,
+      "votes": 8704
+     },
+     {
+      "short": "Greens",
+      "pct": 31.84,
+      "votes": 7286
+     },
+     {
+      "short": "SVP",
+      "pct": 25.07,
+      "votes": 5737
+     },
+     {
+      "short": "SP",
+      "pct": 1.21,
+      "votes": 277
+     },
+     {
+      "short": "Centre",
+      "pct": 0.98,
+      "votes": 225
+     },
+     {
+      "short": "Others",
+      "pct": 2.85,
+      "votes": 653
+     }
+    ]
+   },
+   "CH-ZG": {
+    "total": 77504,
+    "results": [
+     {
+      "short": "Centre",
+      "pct": 29.78,
+      "votes": 23077
+     },
+     {
+      "short": "FDP",
+      "pct": 29.25,
+      "votes": 22673
+     },
+     {
+      "short": "SVP",
+      "pct": 12.82,
+      "votes": 9939
+     },
+     {
+      "short": "Greens",
+      "pct": 11.77,
+      "votes": 9123
+     },
+     {
+      "short": "GLP",
+      "pct": 6.72,
+      "votes": 5205
+     },
+     {
+      "short": "IND",
+      "pct": 5.08,
+      "votes": 3941
+     },
+     {
+      "short": "Others",
+      "pct": 4.58,
+      "votes": 3546
+     }
+    ]
+   },
+   "CH-FR": {
+    "total": 139085,
+    "results": [
+     {
+      "short": "Centre",
+      "pct": 25.05,
+      "votes": 34838
+     },
+     {
+      "short": "FDP",
+      "pct": 20.12,
+      "votes": 27989
+     },
+     {
+      "short": "SVP",
+      "pct": 19.61,
+      "votes": 27280
+     },
+     {
+      "short": "SP",
+      "pct": 16.27,
+      "votes": 22634
+     },
+     {
+      "short": "Greens",
+      "pct": 15.21,
+      "votes": 21150
+     },
+     {
+      "short": "GLP",
+      "pct": 2.44,
+      "votes": 3400
+     },
+     {
+      "short": "Others",
+      "pct": 1.29,
+      "votes": 1794
+     }
+    ]
+   },
+   "CH-SO": {
+    "total": 154544,
+    "results": [
+     {
+      "short": "Centre",
+      "pct": 29.82,
+      "votes": 46086
+     },
+     {
+      "short": "SP",
+      "pct": 19.8,
+      "votes": 30602
+     },
+     {
+      "short": "SVP",
+      "pct": 18.88,
+      "votes": 29176
+     },
+     {
+      "short": "FDP",
+      "pct": 16.56,
+      "votes": 25585
+     },
+     {
+      "short": "Greens",
+      "pct": 9.31,
+      "votes": 14394
+     },
+     {
+      "short": "GLP",
+      "pct": 5.63,
+      "votes": 8701
+     }
+    ]
+   },
+   "CH-BS": {
+    "total": 57964,
+    "results": [
+     {
+      "short": "SP",
+      "pct": 73.63,
+      "votes": 42677
+     },
+     {
+      "short": "Centre",
+      "pct": 12.01,
+      "votes": 6959
+     },
+     {
+      "short": "SVP",
+      "pct": 11.61,
+      "votes": 6731
+     },
+     {
+      "short": "Others",
+      "pct": 2.76,
+      "votes": 1597
+     }
+    ]
+   },
+   "CH-BL": {
+    "total": 83810,
+    "results": [
+     {
+      "short": "Greens",
+      "pct": 54.35,
+      "votes": 45554
+     },
+     {
+      "short": "FDP",
+      "pct": 42.93,
+      "votes": 35976
+     },
+     {
+      "short": "Others",
+      "pct": 2.72,
+      "votes": 2280
+     }
+    ]
+   },
+   "CH-SH": {
+    "total": 55753,
+    "results": [
+     {
+      "short": "SVP",
+      "pct": 27.78,
+      "votes": 15490
+     },
+     {
+      "short": "SP",
+      "pct": 24.14,
+      "votes": 13456
+     },
+     {
+      "short": "IND",
+      "pct": 21.6,
+      "votes": 12045
+     },
+     {
+      "short": "FDP",
+      "pct": 11.03,
+      "votes": 6152
+     },
+     {
+      "short": "Greens",
+      "pct": 9.13,
+      "votes": 5093
+     },
+     {
+      "short": "Others",
+      "pct": 6.31,
+      "votes": 3517
+     }
+    ]
+   },
+   "CH-AR": {
+    "total": 16266,
+    "results": [
+     {
+      "short": "FDP",
+      "pct": 90.4,
+      "votes": 14705
+     },
+     {
+      "short": "Others",
+      "pct": 9.6,
+      "votes": 1561
+     }
+    ]
+   },
+   "CH-SG": {
+    "total": 278877,
+    "results": [
+     {
+      "short": "Centre",
+      "pct": 31.87,
+      "votes": 88888
+     },
+     {
+      "short": "SVP",
+      "pct": 31.6,
+      "votes": 88134
+     },
+     {
+      "short": "SP",
+      "pct": 8.74,
+      "votes": 24373
+     },
+     {
+      "short": "Greens",
+      "pct": 8.61,
+      "votes": 24004
+     },
+     {
+      "short": "FDP",
+      "pct": 7.73,
+      "votes": 21560
+     },
+     {
+      "short": "GLP",
+      "pct": 6.9,
+      "votes": 19244
+     },
+     {
+      "short": "Others",
+      "pct": 4.54,
+      "votes": 12674
+     }
+    ]
+   },
+   "CH-GR": {
+    "total": 87996,
+    "results": [
+     {
+      "short": "Centre",
+      "pct": 43.54,
+      "votes": 38316
+     },
+     {
+      "short": "FDP",
+      "pct": 38.2,
+      "votes": 33611
+     },
+     {
+      "short": "IND",
+      "pct": 6.5,
+      "votes": 5723
+     },
+     {
+      "short": "Others",
+      "pct": 11.76,
+      "votes": 10346
+     }
+    ]
+   },
+   "CH-AG": {
+    "total": 384445,
+    "results": [
+     {
+      "short": "FDP",
+      "pct": 27.55,
+      "votes": 105897
+     },
+     {
+      "short": "SVP",
+      "pct": 22.48,
+      "votes": 86430
+     },
+     {
+      "short": "SP",
+      "pct": 13.51,
+      "votes": 51930
+     },
+     {
+      "short": "Centre",
+      "pct": 12.59,
+      "votes": 48414
+     },
+     {
+      "short": "Greens",
+      "pct": 10.02,
+      "votes": 38511
+     },
+     {
+      "short": "GLP",
+      "pct": 5.38,
+      "votes": 20692
+     },
+     {
+      "short": "EVP",
+      "pct": 4.29,
+      "votes": 16499
+     },
+     {
+      "short": "IND",
+      "pct": 1.61,
+      "votes": 6176
+     },
+     {
+      "short": "Others",
+      "pct": 2.57,
+      "votes": 9896
+     }
+    ]
+   },
+   "CH-TG": {
+    "total": 150537,
+    "results": [
+     {
+      "short": "Centre",
+      "pct": 34.02,
+      "votes": 51209
+     },
+     {
+      "short": "SVP",
+      "pct": 30.64,
+      "votes": 46126
+     },
+     {
+      "short": "GLP",
+      "pct": 12.81,
+      "votes": 19290
+     },
+     {
+      "short": "FDP",
+      "pct": 11.73,
+      "votes": 17665
+     },
+     {
+      "short": "IND",
+      "pct": 2.41,
+      "votes": 3623
+     },
+     {
+      "short": "Others",
+      "pct": 8.39,
+      "votes": 12624
+     }
+    ]
+   },
+   "CH-TI": {
+    "total": 165857,
+    "results": [
+     {
+      "short": "SVP",
+      "pct": 23.55,
+      "votes": 39057
+     },
+     {
+      "short": "Centre",
+      "pct": 17.33,
+      "votes": 28751
+     },
+     {
+      "short": "FDP",
+      "pct": 16.42,
+      "votes": 27234
+     },
+     {
+      "short": "Greens",
+      "pct": 13.65,
+      "votes": 22633
+     },
+     {
+      "short": "SP",
+      "pct": 11.68,
+      "votes": 19365
+     },
+     {
+      "short": "GLP",
+      "pct": 1.75,
+      "votes": 2901
+     },
+     {
+      "short": "Others",
+      "pct": 15.63,
+      "votes": 25916
+     }
+    ]
+   },
+   "CH-VD": {
+    "total": 368430,
+    "results": [
+     {
+      "short": "SP",
+      "pct": 28.98,
+      "votes": 106774
+     },
+     {
+      "short": "FDP",
+      "pct": 23.12,
+      "votes": 85171
+     },
+     {
+      "short": "Greens",
+      "pct": 16.87,
+      "votes": 62157
+     },
+     {
+      "short": "SVP",
+      "pct": 14.25,
+      "votes": 52518
+     },
+     {
+      "short": "GLP",
+      "pct": 7.12,
+      "votes": 26243
+     },
+     {
+      "short": "PdA/Sol.",
+      "pct": 6.37,
+      "votes": 23473
+     },
+     {
+      "short": "Others",
+      "pct": 3.28,
+      "votes": 12094
+     }
+    ]
+   },
+   "CH-VS": {
+    "total": 194023,
+    "results": [
+     {
+      "short": "Centre",
+      "pct": 49.45,
+      "votes": 95952
+     },
+     {
+      "short": "FDP",
+      "pct": 12.96,
+      "votes": 25145
+     },
+     {
+      "short": "SP",
+      "pct": 12.23,
+      "votes": 23732
+     },
+     {
+      "short": "SVP",
+      "pct": 12.05,
+      "votes": 23371
+     },
+     {
+      "short": "Greens",
+      "pct": 7.06,
+      "votes": 13704
+     },
+     {
+      "short": "GLP",
+      "pct": 6.25,
+      "votes": 12119
+     }
+    ]
+   },
+   "CH-NE": {
+    "total": 94725,
+    "results": [
+     {
+      "short": "SP",
+      "pct": 23.49,
+      "votes": 22253
+     },
+     {
+      "short": "Greens",
+      "pct": 22.67,
+      "votes": 21473
+     },
+     {
+      "short": "FDP",
+      "pct": 21.2,
+      "votes": 20086
+     },
+     {
+      "short": "SVP",
+      "pct": 15.78,
+      "votes": 14949
+     },
+     {
+      "short": "PdA/Sol.",
+      "pct": 10.69,
+      "votes": 10130
+     },
+     {
+      "short": "GLP",
+      "pct": 5.95,
+      "votes": 5632
+     },
+     {
+      "short": "Others",
+      "pct": 0.21,
+      "votes": 202
+     }
+    ]
+   },
+   "CH-GE": {
+    "total": 203987,
+    "results": [
+     {
+      "short": "MCG",
+      "pct": 19.0,
+      "votes": 38761
+     },
+     {
+      "short": "Greens",
+      "pct": 18.64,
+      "votes": 38019
+     },
+     {
+      "short": "SP",
+      "pct": 18.55,
+      "votes": 37838
+     },
+     {
+      "short": "SVP",
+      "pct": 13.91,
+      "votes": 28365
+     },
+     {
+      "short": "FDP",
+      "pct": 9.8,
+      "votes": 19993
+     },
+     {
+      "short": "Centre",
+      "pct": 7.78,
+      "votes": 15877
+     },
+     {
+      "short": "GLP",
+      "pct": 6.24,
+      "votes": 12729
+     },
+     {
+      "short": "PdA/Sol.",
+      "pct": 2.67,
+      "votes": 5445
+     },
+     {
+      "short": "Others",
+      "pct": 3.41,
+      "votes": 6960
+     }
+    ]
+   },
+   "CH-JU": {
+    "total": 43900,
+    "results": [
+     {
+      "short": "Centre",
+      "pct": 31.83,
+      "votes": 13975
+     },
+     {
+      "short": "SP",
+      "pct": 29.42,
+      "votes": 12914
+     },
+     {
+      "short": "FDP",
+      "pct": 14.25,
+      "votes": 6257
+     },
+     {
+      "short": "SVP",
+      "pct": 12.38,
+      "votes": 5434
+     },
+     {
+      "short": "Greens",
+      "pct": 6.62,
+      "votes": 2907
+     },
+     {
+      "short": "GLP",
+      "pct": 2.8,
+      "votes": 1230
+     },
+     {
+      "short": "Others",
+      "pct": 2.69,
+      "votes": 1183
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://www.elections.admin.ch/en/ch/standerat/",
+   "https://www.elections.admin.ch/data/sd-b-17.02-20231022-ZH-kandidaten-sr.json",
+   "https://www.elections.admin.ch/data/sd-b-17.02-20231022-BE-kandidaten-sr.json",
+   "https://www.elections.admin.ch/data/sd-b-17.02-20231022-LU-kandidaten-sr.json",
+   "https://www.elections.admin.ch/data/sd-b-17.02-20231022-UR-kandidaten-sr.json",
+   "https://www.elections.admin.ch/data/sd-b-17.02-20231022-SZ-kandidaten-sr.json",
+   "https://www.elections.admin.ch/data/sd-b-17.02-20231022-NW-kandidaten-sr.json",
+   "https://www.elections.admin.ch/data/sd-b-17.02-20231022-GL-kandidaten-sr.json",
+   "https://www.elections.admin.ch/data/sd-b-17.02-20231022-ZG-kandidaten-sr.json",
+   "https://www.elections.admin.ch/data/sd-b-17.02-20231022-FR-kandidaten-sr.json",
+   "https://www.elections.admin.ch/data/sd-b-17.02-20231022-SO-kandidaten-sr.json",
+   "https://www.elections.admin.ch/data/sd-b-17.02-20231022-BS-kandidaten-sr.json",
+   "https://www.elections.admin.ch/data/sd-b-17.02-20231022-BL-kandidaten-sr.json",
+   "https://www.elections.admin.ch/data/sd-b-17.02-20231022-SH-kandidaten-sr.json",
+   "https://www.elections.admin.ch/data/sd-b-17.02-20231022-AR-kandidaten-sr.json",
+   "https://www.elections.admin.ch/data/sd-b-17.02-20231022-SG-kandidaten-sr.json",
+   "https://www.elections.admin.ch/data/sd-b-17.02-20231022-GR-kandidaten-sr.json",
+   "https://www.elections.admin.ch/data/sd-b-17.02-20231022-AG-kandidaten-sr.json",
+   "https://www.elections.admin.ch/data/sd-b-17.02-20231022-TG-kandidaten-sr.json",
+   "https://www.elections.admin.ch/data/sd-b-17.02-20231022-TI-kandidaten-sr.json",
+   "https://www.elections.admin.ch/data/sd-b-17.02-20231022-VD-kandidaten-sr.json",
+   "https://www.elections.admin.ch/data/sd-b-17.02-20231022-VS-kandidaten-sr.json",
+   "https://www.elections.admin.ch/data/sd-b-17.02-20231022-NE-kandidaten-sr.json",
+   "https://www.elections.admin.ch/data/sd-b-17.02-20231022-GE-kandidaten-sr.json",
+   "https://www.elections.admin.ch/data/sd-b-17.02-20231022-JU-kandidaten-sr.json",
+   "https://de.wikipedia.org/wiki/Resultate_der_St%C3%A4nderatswahlen_(2023%E2%80%932027)",
+   "https://de.wikipedia.org/wiki/52._Legislaturperiode_der_Schweizer_Bundesversammlung"
+  ],
+  "notes": "Votes are the official FSO first-round candidate votes (elections.admin.ch canton files), summed by party; shares are of all candidate votes, not of voters. National figures are the sum of the cantons. 24 of 26 cantons filled. Missing: CH-OW (Ettlin, Centre, elected unopposed, no vote held) and CH-AI (Faessler, Centre, elected by show of hands at the Landsgemeinde on 30 April 2023, no vote counts). Jura and Neuchatel elect by proportional representation; candidate votes are used there as elsewhere, not the slightly higher list votes. The FSO files put independents and small parties together; the Independent entry is the candidates that the German Wikipedia canton tables mark \"parteilos\". Scattered write-in votes (Vereinzelte), where the canton reports them, are in Others. PdA/Sol. is the FSO group. The Geneva Citizens Movement (MCG, 38,761 votes, 0.85%) is under 1% nationally but is listed by name because its candidate Poggia led Geneva in the first round (owner rule: a regional leader is never hidden in Others). No other canton has a leader inside Others. The FSO files give no first-round votes for Varnholt (ZH) and Frammery (GE), only second-round votes, so none are counted. Wikipedia differs slightly from the FSO files in places (mostly Ticino, and Minder in Schaffhausen: 12,054 against 12,045); the FSO figures are used. Not used: later by-elections, including the Schaffhausen vote of 29 June 2025 ordered after a Federal Supreme Court ruling (BGE 1C_467/2024). The next regular election is due in October 2027."
+ },
+ "senate_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

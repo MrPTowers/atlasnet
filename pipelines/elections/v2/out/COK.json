@@ -1,0 +1,231 @@
+{
+ "iso3": "COK",
+ "country": "Cook Islands",
+ "legislative": {
+  "name": "2026 Cook Islands general election",
+  "date": "2026-08-12",
+  "body": "Parliament of the Cook Islands",
+  "vote": "first-past-the-post constituency votes, summed",
+  "certified": "2026-08-26, Cook Islands Gazette No. 17/2026 (declaration of result of poll)",
+  "national": [
+   {
+    "party": "Cook Islands Party",
+    "short": "CIP",
+    "pct": 45.32,
+    "votes": 4175,
+    "color": "#005A00"
+   },
+   {
+    "party": "Cook Islands United Party",
+    "short": "CIUP",
+    "pct": 31.11,
+    "votes": 2866,
+    "color": "#0000FE"
+   },
+   {
+    "party": "Democratic Party (Cook Islands)",
+    "short": "DP",
+    "pct": 12.11,
+    "votes": 1116,
+    "color": "#1E90FF"
+   },
+   {
+    "party": "Independents",
+    "short": "Ind.",
+    "pct": 10.89,
+    "votes": 1003,
+    "color": "#9AA3AB"
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 0.58,
+    "votes": 53,
+    "color": "#5B636B"
+   }
+  ],
+  "regions": {
+   "COK-1": {
+    "total": 264,
+    "results": [
+     {
+      "short": "CIP",
+      "pct": 33.7,
+      "votes": 89
+     },
+     {
+      "short": "DP",
+      "pct": 24.2,
+      "votes": 64
+     },
+     {
+      "short": "Ind.",
+      "pct": 42.0,
+      "votes": 111
+     }
+    ]
+   },
+   "COK-10": {
+    "total": 59,
+    "results": [
+     {
+      "short": "CIP",
+      "pct": 54.2,
+      "votes": 32
+     },
+     {
+      "short": "DP",
+      "pct": 45.8,
+      "votes": 27
+     }
+    ]
+   },
+   "COK-2": {
+    "total": 97,
+    "results": [
+     {
+      "short": "CIP",
+      "pct": 61.9,
+      "votes": 60
+     },
+     {
+      "short": "CIUP",
+      "pct": 36.1,
+      "votes": 35
+     },
+     {
+      "short": "DP",
+      "pct": 2.1,
+      "votes": 2
+     }
+    ]
+   },
+   "COK-3": {
+    "total": 121,
+    "results": [
+     {
+      "short": "CIP",
+      "pct": 58.7,
+      "votes": 71
+     },
+     {
+      "short": "Ind.",
+      "pct": 41.3,
+      "votes": 50
+     }
+    ]
+   },
+   "COK-4": {
+    "total": 6584,
+    "results": [
+     {
+      "short": "CIP",
+      "pct": 47.7,
+      "votes": 3141
+     },
+     {
+      "short": "CIUP",
+      "pct": 39.7,
+      "votes": 2612
+     },
+     {
+      "short": "DP",
+      "pct": 11.8,
+      "votes": 778
+     },
+     {
+      "short": "Others",
+      "pct": 0.8,
+      "votes": 53
+     }
+    ]
+   },
+   "COK-5": {
+    "total": 196,
+    "results": [
+     {
+      "short": "Ind.",
+      "pct": 100.0,
+      "votes": 196
+     }
+    ]
+   },
+   "COK-6": {
+    "total": 246,
+    "results": [
+     {
+      "short": "Ind.",
+      "pct": 100.0,
+      "votes": 246
+     }
+    ]
+   },
+   "COK-7": {
+    "total": 1238,
+    "results": [
+     {
+      "short": "CIP",
+      "pct": 47.3,
+      "votes": 585
+     },
+     {
+      "short": "CIUP",
+      "pct": 17.7,
+      "votes": 219
+     },
+     {
+      "short": "DP",
+      "pct": 19.8,
+      "votes": 245
+     },
+     {
+      "short": "Ind.",
+      "pct": 15.3,
+      "votes": 189
+     }
+    ]
+   },
+   "COK-8": {
+    "total": 286,
+    "results": [
+     {
+      "short": "CIP",
+      "pct": 51.0,
+      "votes": 146
+     },
+     {
+      "short": "Ind.",
+      "pct": 49.0,
+      "votes": 140
+     }
+    ]
+   },
+   "COK-9": {
+    "total": 122,
+    "results": [
+     {
+      "short": "CIP",
+      "pct": 41.8,
+      "votes": 51
+     },
+     {
+      "short": "Ind.",
+      "pct": 58.2,
+      "votes": 71
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://parliamentci.wpenginepowered.com/wp-content/uploads/2026/08/Gaz-Public-Notice-Declaration-of-Result-of-Poll-1.pdf",
+   "https://en.wikipedia.org/wiki/2026_Cook_Islands_general_election"
+  ],
+  "notes": "Official Cook Islands Gazette No. 17/2026 (26 Aug 2026, Warrant declaring the successful candidates and votes) was opened and its candidate table parsed with python: party totals CIP 4,175, CIUP 2,866, DP 1,116, Independent+Independent-Enuamanu+Independence Party 1,003, Progressive Party 53 (total 9,213) match the current figures exactly; national pct recomputed to 2 decimals from votes (only rounding differences, not logged). Regional figures were re-derived from the Wikipedia by-electorate table (cross-checked with the Gazette candidate votes) and all match current: Rarotonga = the 10 Rarotonga electorates (Avatiu-Ruatonga-Palmerston also covers Palmerston Island, so COK-11 Palmerston is not filled); Aitutaki 3 electorates; Mangaia = Oneroa and Tamarua only (Ivirua uncontested, no votes published, so the Mangaia total is incomplete); Atiu 2; Mauke, Mitiaro, Penrhyn, Manihiki, Rakahanga one each; Pukapuka = Pukapuka-Nassau. Filled regions hold 100% of the published votes. Independents include Independent-Enuamanu (Atiu) and Independence Party (Mauke) as Wikipedia groups them; Progressive Party grouped as Others. No newer general election than 12 Aug 2026. Three electoral petitions (Avatiu-Ruatonga-Palmerston, Matavera, Pukapuka-Nassau) were filed; per Wikipedia (as of Oct 2026) hearings not yet set, so the declared result stands.",
+  "sourceType": "official"
+ },
+ "presidential": null,
+ "legislative_reason": "",
+ "presidential_reason": "The Cook Islands is a parliamentary monarchy in free association with New Zealand; the head of state is the King, represented by the King's Representative; no direct election.",
+ "changes": [],
+ "checked": "2026-12-22"
+}

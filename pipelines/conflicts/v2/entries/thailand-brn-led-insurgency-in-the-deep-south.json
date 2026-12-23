@@ -1,0 +1,97 @@
+{
+ "id": "thailand-brn-led-insurgency-in-the-deep-south",
+ "aliases": [],
+ "ucdp": [
+  423
+ ],
+ "name": "Thailand: southern insurgency (BRN)",
+ "type": "intrastate",
+ "countries": [
+  "Thailand"
+ ],
+ "centre": [
+  101.4,
+  6.5
+ ],
+ "start": {
+  "date": "2004",
+  "label": "insurgency in the three southernmost provinces, marked as 22 years old in January 2026",
+  "src": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/01/05/thailand039s-deep-south-insurgency-marks-22-years-10116-attacks-5999-deaths"
+ },
+ "roots": null,
+ "phase": {
+  "date": "2026-08-23",
+  "label": "51 coordinated attacks (mostly arson and small bombs) across Narathiwat, Pattani and Yala",
+  "src": "https://www.euronews.com/2026/08/24/thai-pm-meets-security-chiefs-after-coordinated-attacks-in-three-southern-provinces"
+ },
+ "summary": "Separatists in Thailand's Deep South, widely believed to be the BRN (Barisan Revolusi Nasional), fight Thai state forces in Narathiwat, Pattani and Yala. On the night of 23 August 2026, 51 attacks, mostly arson and small bombs, hit government offices and vehicles; no group claimed them. The government has held intermittent peace talks with the BRN.",
+ "summarySrc": [
+  "https://www.euronews.com/2026/08/24/thai-pm-meets-security-chiefs-after-coordinated-attacks-in-three-southern-provinces",
+  "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/08/26/coordinated-attacks-thailand039s-southern-insurgency-flares"
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "role": "blue",
+   "basis": "The General Assembly accepted the credentials of Thailand's government for its 80th session (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "Government of Thailand (Royal Thai Government and security forces)",
+     "n": "Thailand",
+     "kind": "state",
+     "src": "https://www.euronews.com/2026/08/24/thai-pm-meets-security-chiefs-after-coordinated-attacks-in-three-southern-provinces"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "role": "red",
+   "basis": "Armed group fighting the government that holds Thailand's UN seat (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "BRN (Barisan Revolusi Nasional Melayu Patani)",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://www.euronews.com/2026/08/24/thai-pm-meets-security-chiefs-after-coordinated-attacks-in-three-southern-provinces"
+    }
+   ]
+  }
+ ],
+ "backers": [],
+ "support": [],
+ "casualties": [
+  {
+   "type": "killed_total",
+   "value": 88,
+   "low": null,
+   "high": null,
+   "period": "Jan–Sep 2025",
+   "asOf": "2025-09",
+   "srcName": "Deep South Watch, as cited by RSIS",
+   "src": "https://rsis.edu.sg/ctta-newsarticle/thailand-3/"
+  }
+ ],
+ "control": {
+  "method": "none",
+  "asOf": null,
+  "rest": null,
+  "restSrc": null,
+  "srcName": null,
+  "src": null,
+  "licence": null,
+  "areas": []
+ },
+ "sources": [
+  "https://www.euronews.com/2026/08/24/thai-pm-meets-security-chiefs-after-coordinated-attacks-in-three-southern-provinces",
+  "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/08/26/coordinated-attacks-thailand039s-southern-insurgency-flares",
+  "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/01/05/thailand039s-deep-south-insurgency-marks-22-years-10116-attacks-5999-deaths",
+  "https://rsis.edu.sg/ctta-newsarticle/thailand-3/",
+  "https://www.foreignpolicy.com/2026/10/28/thailand-violence-south-armed-groups-security/",
+  "https://www.malaymail.com/amp/news/world/2026/08/27/explainer-why-thailands-southern-insurgency-is-flaring-again/232696"
+ ],
+ "frozenBasis": null,
+ "checked": "2026-12-05",
+ "notes": null
+}

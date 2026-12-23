@@ -1,0 +1,974 @@
+{
+ "job": "U08",
+ "countries": [
+  {
+   "iso3": "ROU",
+   "country": "Romania",
+   "regions": [
+    {
+     "id": "RO-SM",
+     "name": "Satu Mare",
+     "also": [
+      "Judetul Satu Mare"
+     ]
+    },
+    {
+     "id": "RO-AR",
+     "name": "Arad",
+     "also": [
+      "Judetul Arad"
+     ]
+    },
+    {
+     "id": "RO-BH",
+     "name": "Bihor",
+     "also": [
+      "Judetul Bihor"
+     ]
+    },
+    {
+     "id": "RO-TM",
+     "name": "Timis",
+     "also": [
+      "Judetul Timis",
+      "Timiș"
+     ]
+    },
+    {
+     "id": "RO-MH",
+     "name": "Mehedinti",
+     "also": [
+      "Judetul Mehedinti",
+      "Mehedinți"
+     ]
+    },
+    {
+     "id": "RO-DJ",
+     "name": "Dolj",
+     "also": [
+      "Judetul Dolj"
+     ]
+    },
+    {
+     "id": "RO-CL",
+     "name": "Calarasi",
+     "also": [
+      "Călărași",
+      "Judetul Calarasi",
+      "Kalarasch"
+     ]
+    },
+    {
+     "id": "RO-TR",
+     "name": "Teleorman",
+     "also": [
+      "Judetul Teleorman"
+     ]
+    },
+    {
+     "id": "RO-GR",
+     "name": "Giurgiu",
+     "also": [
+      "Judetul Giurgiu"
+     ]
+    },
+    {
+     "id": "RO-CT",
+     "name": "Constanta",
+     "also": [
+      "Constanța",
+      "Judetul Constanta",
+      "Konstanza"
+     ]
+    },
+    {
+     "id": "RO-OT",
+     "name": "Olt",
+     "also": [
+      "Judetul Olt"
+     ]
+    },
+    {
+     "id": "RO-CS",
+     "name": "Caras-Severin",
+     "also": [
+      "Caraș-Severin",
+      "Judetul Caras-Severin"
+     ]
+    },
+    {
+     "id": "RO-BT",
+     "name": "Botosani",
+     "also": [
+      "Botoschani",
+      "Botoşani",
+      "Botoșani",
+      "Judetul Botosani"
+     ]
+    },
+    {
+     "id": "RO-IS",
+     "name": "Iasi",
+     "also": [
+      "Iași",
+      "Jassy",
+      "Judetul Iasi"
+     ]
+    },
+    {
+     "id": "RO-VS",
+     "name": "Vaslui",
+     "also": [
+      "Judetul Vaslui"
+     ]
+    },
+    {
+     "id": "RO-GL",
+     "name": "Galati",
+     "also": [
+      "Galatz",
+      "Galați",
+      "Judetul Galati"
+     ]
+    },
+    {
+     "id": "RO-SV",
+     "name": "Suceava",
+     "also": [
+      "Judetul Suceava"
+     ]
+    },
+    {
+     "id": "RO-MM",
+     "name": "Maramures",
+     "also": [
+      "Judetul Maramures",
+      "Maramureș"
+     ]
+    },
+    {
+     "id": "RO-TL",
+     "name": "Tulcea",
+     "also": [
+      "Judetul Tulcea"
+     ]
+    },
+    {
+     "id": "RO-CJ",
+     "name": "Cluj",
+     "also": [
+      "Judetul Cluj",
+      "Klausenburg"
+     ]
+    },
+    {
+     "id": "RO-BN",
+     "name": "Bistrita-Nasaud",
+     "also": [
+      "Bistritz",
+      "Bistrişa-Năsăud",
+      "Bistrița-Năsăud",
+      "Judetul Bistrita-Nasaud"
+     ]
+    },
+    {
+     "id": "RO-SJ",
+     "name": "Salaj",
+     "also": [
+      "Judetul Salaj",
+      "Sălaj"
+     ]
+    },
+    {
+     "id": "RO-DB",
+     "name": "Dâmbovita",
+     "also": [
+      "Dâmbovița",
+      "Judetul Dambovita"
+     ]
+    },
+    {
+     "id": "RO-IF",
+     "name": "Ilfov",
+     "also": [
+      "Judetul Ilfov"
+     ]
+    },
+    {
+     "id": "RO-AG",
+     "name": "Arges",
+     "also": [
+      "Argeș",
+      "Judetul Arges"
+     ]
+    },
+    {
+     "id": "RO-GJ",
+     "name": "Gorj",
+     "also": [
+      "Judetul Gorj"
+     ]
+    },
+    {
+     "id": "RO-HD",
+     "name": "Hunedoara",
+     "also": [
+      "Judetul Hunedoara"
+     ]
+    },
+    {
+     "id": "RO-VL",
+     "name": "Vâlcea",
+     "also": [
+      "Judetul Valcea"
+     ]
+    },
+    {
+     "id": "RO-PH",
+     "name": "Prahova",
+     "also": [
+      "Judetul Prahova"
+     ]
+    },
+    {
+     "id": "RO-CV",
+     "name": "Covasna",
+     "also": [
+      "Judetul Covasna"
+     ]
+    },
+    {
+     "id": "RO-VN",
+     "name": "Vrancea",
+     "also": [
+      "Judetul Vrancea"
+     ]
+    },
+    {
+     "id": "RO-BZ",
+     "name": "Buzau",
+     "also": [
+      "Buzău",
+      "Judetul Buzau"
+     ]
+    },
+    {
+     "id": "RO-BV",
+     "name": "Brasov",
+     "also": [
+      "Braşov",
+      "Brașov",
+      "Judetul Brasov",
+      "Kronstadt",
+      "Stalin"
+     ]
+    },
+    {
+     "id": "RO-SB",
+     "name": "Sibiu",
+     "also": [
+      "Hermannstadt",
+      "Judetul Sibiu"
+     ]
+    },
+    {
+     "id": "RO-MS",
+     "name": "Mures",
+     "also": [
+      "Judetul Mures",
+      "Mureș"
+     ]
+    },
+    {
+     "id": "RO-HR",
+     "name": "Harghita",
+     "also": [
+      "Judetul Harghita"
+     ]
+    },
+    {
+     "id": "RO-NT",
+     "name": "Neamt",
+     "also": [
+      "Judetul Neamt",
+      "Neamț"
+     ]
+    },
+    {
+     "id": "RO-BC",
+     "name": "Bacau",
+     "also": [
+      "Bacău",
+      "Judetul Bacau"
+     ]
+    },
+    {
+     "id": "RO-AB",
+     "name": "Alba",
+     "also": [
+      "Judetul Alba"
+     ]
+    },
+    {
+     "id": "RO-BR",
+     "name": "Braila",
+     "also": [
+      "Brăila",
+      "Judetul Braila"
+     ]
+    },
+    {
+     "id": "RO-IL",
+     "name": "Ialomita",
+     "also": [
+      "Ialomița",
+      "Judetul Ialomita"
+     ]
+    },
+    {
+     "id": "RO-B",
+     "name": "Bucharest",
+     "also": [
+      "Bucarest",
+      "Bucareste",
+      "Bucuresti",
+      "Bucureşti",
+      "Bukarest"
+     ]
+    }
+   ],
+   "calendar": [
+    {
+     "type": "upper house",
+     "body": "Senate",
+     "direct": true,
+     "term_years": 4,
+     "fixed_term": false,
+     "system_note": "Proportional representation; elected at the same time as the Chamber of Deputies",
+     "last": {
+      "date": "2024-12-01",
+      "name": "2024 Romanian legislative election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": "2028-11-30",
+      "status": "due by",
+      "name": "2028 Romanian parliamentary election"
+     },
+     "cert_lag_days": 14,
+     "results_url": null
+    }
+   ],
+   "lowerHouseParties": [
+    {
+     "party": "Social Democratic Party",
+     "short": "PSD",
+     "color": "#FF3300"
+    },
+    {
+     "party": "Alliance for the Union of Romanians",
+     "short": "AUR",
+     "color": "#FCB21F"
+    },
+    {
+     "party": "National Liberal Party",
+     "short": "PNL",
+     "color": "#FDE000"
+    },
+    {
+     "party": "Save Romania Union",
+     "short": "USR",
+     "color": "#00AAE7"
+    },
+    {
+     "party": "S.O.S. Romania",
+     "short": "SOS",
+     "color": "#4DA9DA"
+    },
+    {
+     "party": "Party of Young People",
+     "short": "POT",
+     "color": "#330099"
+    },
+    {
+     "party": "Democratic Union of Hungarians in Romania",
+     "short": "UDMR",
+     "color": "#00833E"
+    },
+    {
+     "party": "Health Education Nature Sustainability Party",
+     "short": "Health Education Nature Sustainability Party",
+     "color": "#A2DA5A"
+    },
+    {
+     "party": "Force of the Right",
+     "short": "Force of the Right",
+     "color": "#08510A"
+    },
+    {
+     "party": "United Social Democratic Party",
+     "short": "United Social Democratic Party",
+     "color": "#008000"
+    },
+    {
+     "party": "Renewing Romania's European Project",
+     "short": "Renewing Romania's European Project",
+     "color": "#C40075"
+    },
+    {
+     "party": "Justice and Respect in Europe for All Party",
+     "short": "Justice and Respect in Europe for All Party",
+     "color": "#1BBFFF"
+    },
+    {
+     "party": "Others",
+     "short": "Others",
+     "color": "#5B636B"
+    }
+   ]
+  },
+  {
+   "iso3": "JPN",
+   "country": "Japan",
+   "regions": [
+    {
+     "id": "JP-46",
+     "name": "Kagoshima",
+     "also": [
+      "Kagoshima Prefecture",
+      "Kagoshima-ken",
+      "鹿児島県"
+     ]
+    },
+    {
+     "id": "JP-44",
+     "name": "Ōita",
+     "also": [
+      "Oita-ken",
+      "Ōita Prefecture",
+      "大分県"
+     ]
+    },
+    {
+     "id": "JP-40",
+     "name": "Fukuoka",
+     "also": [
+      "Fukuoka Prefecture",
+      "Fukuoka-ken",
+      "Hukuoka",
+      "福岡県"
+     ]
+    },
+    {
+     "id": "JP-41",
+     "name": "Saga",
+     "also": [
+      "Saga Prefecture",
+      "Saga-ken",
+      "佐賀県"
+     ]
+    },
+    {
+     "id": "JP-42",
+     "name": "Nagasaki",
+     "also": [
+      "Nagasaki Prefecture",
+      "Nagasaki-ken",
+      "長崎県"
+     ]
+    },
+    {
+     "id": "JP-43",
+     "name": "Kumamoto",
+     "also": [
+      "Kumamoto Prefecture",
+      "Kumamoto-ken",
+      "熊本県"
+     ]
+    },
+    {
+     "id": "JP-45",
+     "name": "Miyazaki",
+     "also": [
+      "Miyazaki Prefecture",
+      "Miyazaki-ken",
+      "宮崎県"
+     ]
+    },
+    {
+     "id": "JP-36",
+     "name": "Tokushima",
+     "also": [
+      "Tokushima Prefecture",
+      "Tokushima-ken",
+      "Tokusima",
+      "徳島県"
+     ]
+    },
+    {
+     "id": "JP-37",
+     "name": "Kagawa",
+     "also": [
+      "Kagawa Prefecture",
+      "Kagawa-ken",
+      "香川県"
+     ]
+    },
+    {
+     "id": "JP-38",
+     "name": "Ehime",
+     "also": [
+      "Ehime Prefecture",
+      "Ehime-ken",
+      "愛媛県"
+     ]
+    },
+    {
+     "id": "JP-39",
+     "name": "Kōchi",
+     "also": [
+      "Kochi-ken",
+      "Koti",
+      "Kōchi Prefecture",
+      "高知県"
+     ]
+    },
+    {
+     "id": "JP-32",
+     "name": "Shimane",
+     "also": [
+      "Shimane Prefecture",
+      "Shimane-ken",
+      "Simane",
+      "島根県"
+     ]
+    },
+    {
+     "id": "JP-35",
+     "name": "Yamaguchi",
+     "also": [
+      "Yamaguchi Prefecture",
+      "Yamaguchi-ken",
+      "Yamaguti",
+      "山口県"
+     ]
+    },
+    {
+     "id": "JP-31",
+     "name": "Tottori",
+     "also": [
+      "Tottori Prefecture",
+      "Tottori-ken",
+      "鳥取県"
+     ]
+    },
+    {
+     "id": "JP-28",
+     "name": "Hyōgo",
+     "also": [
+      "Hiogo",
+      "Hyogo-ken",
+      "Hyōgo Prefecture",
+      "兵庫県"
+     ]
+    },
+    {
+     "id": "JP-26",
+     "name": "Kyōto",
+     "also": [
+      "Kioto",
+      "Kyoto-fu",
+      "Kyōto Prefecture",
+      "京都府"
+     ]
+    },
+    {
+     "id": "JP-18",
+     "name": "Fukui",
+     "also": [
+      "Fukui Prefecture",
+      "Fukui-ken",
+      "Hukui",
+      "福井県"
+     ]
+    },
+    {
+     "id": "JP-17",
+     "name": "Ishikawa",
+     "also": [
+      "Ishikawa Prefecture",
+      "Ishikawa-ken",
+      "Isikawa",
+      "石川県"
+     ]
+    },
+    {
+     "id": "JP-16",
+     "name": "Toyama",
+     "also": [
+      "Toyama Prefecture",
+      "Toyama-ken",
+      "富山県"
+     ]
+    },
+    {
+     "id": "JP-15",
+     "name": "Niigata",
+     "also": [
+      "Niigata Prefecture",
+      "Niigata-ken",
+      "新潟県"
+     ]
+    },
+    {
+     "id": "JP-06",
+     "name": "Yamagata",
+     "also": [
+      "Yamagata Prefecture",
+      "Yamagata-ken",
+      "山形県"
+     ]
+    },
+    {
+     "id": "JP-05",
+     "name": "Akita",
+     "also": [
+      "Akita Prefecture",
+      "Akita-ken",
+      "秋田県"
+     ]
+    },
+    {
+     "id": "JP-02",
+     "name": "Aomori",
+     "also": [
+      "Aomori Prefecture",
+      "Aomori-ken",
+      "青森県"
+     ]
+    },
+    {
+     "id": "JP-03",
+     "name": "Iwate",
+     "also": [
+      "Iwate Prefecture",
+      "Iwate-ken",
+      "岩手県"
+     ]
+    },
+    {
+     "id": "JP-04",
+     "name": "Miyagi",
+     "also": [
+      "Miyagi Ken",
+      "Miyagi Prefecture",
+      "宮城県"
+     ]
+    },
+    {
+     "id": "JP-07",
+     "name": "Fukushima",
+     "also": [
+      "Fukushima Prefecture",
+      "Fukushima-ken",
+      "Hukusima",
+      "福島県"
+     ]
+    },
+    {
+     "id": "JP-08",
+     "name": "Ibaraki",
+     "also": [
+      "Ibaraki Prefecture",
+      "Ibaraki-ken",
+      "茨城県"
+     ]
+    },
+    {
+     "id": "JP-12",
+     "name": "Chiba",
+     "also": [
+      "Chiba Prefecture",
+      "Chiba-ken",
+      "Tiba",
+      "Tsiba",
+      "千葉県"
+     ]
+    },
+    {
+     "id": "JP-13",
+     "name": "Tokyo",
+     "also": [
+      "Edo",
+      "Tokio",
+      "Tokyo-to",
+      "T¢quio",
+      "Yedo",
+      "東京都"
+     ]
+    },
+    {
+     "id": "JP-14",
+     "name": "Kanagawa",
+     "also": [
+      "Kanagawa Prefecture",
+      "Kanagawa-ken",
+      "神奈川県"
+     ]
+    },
+    {
+     "id": "JP-22",
+     "name": "Shizuoka",
+     "also": [
+      "Shizuoka Prefecture",
+      "Shizuoka-ken",
+      "Sizuoka"
+     ]
+    },
+    {
+     "id": "JP-23",
+     "name": "Aichi",
+     "also": [
+      "Aichi Prefecture",
+      "Aichi-ken",
+      "Aiti",
+      "愛知県"
+     ]
+    },
+    {
+     "id": "JP-24",
+     "name": "Mie",
+     "also": [
+      "Mie Prefecture",
+      "Mie-ken",
+      "Miye",
+      "三重県"
+     ]
+    },
+    {
+     "id": "JP-30",
+     "name": "Wakayama",
+     "also": [
+      "Wakayama Prefecture",
+      "Wakayama-ken",
+      "和歌山県"
+     ]
+    },
+    {
+     "id": "JP-27",
+     "name": "Ōsaka",
+     "also": [
+      "Osaka-fu",
+      "Ōsaka Prefecture",
+      "大阪府"
+     ]
+    },
+    {
+     "id": "JP-33",
+     "name": "Okayama",
+     "also": [
+      "Okayama Prefecture",
+      "Okayama-ken",
+      "岡山県"
+     ]
+    },
+    {
+     "id": "JP-34",
+     "name": "Hiroshima",
+     "also": [
+      "Hiroshima Prefecture",
+      "Hiroshima-ken",
+      "Hirosima",
+      "広島県"
+     ]
+    },
+    {
+     "id": "JP-01",
+     "name": "Hokkaidō",
+     "also": [
+      "Ezo",
+      "Hokkaido",
+      "Yeso",
+      "Yezo",
+      "北海道"
+     ]
+    },
+    {
+     "id": "JP-47",
+     "name": "Okinawa",
+     "also": [
+      "Okinawa Prefecture",
+      "Okinawa-ken",
+      "沖縄県"
+     ]
+    },
+    {
+     "id": "JP-10",
+     "name": "Gunma",
+     "also": [
+      "Gunma Prefecture",
+      "Gunma-ken",
+      "群馬県"
+     ]
+    },
+    {
+     "id": "JP-20",
+     "name": "Nagano",
+     "also": [
+      "Nagano Prefecture",
+      "Nagano-ken",
+      "長野県"
+     ]
+    },
+    {
+     "id": "JP-09",
+     "name": "Tochigi",
+     "also": [
+      "Tochigi Prefecture",
+      "Tochigi-ken",
+      "Totigi",
+      "栃木県"
+     ]
+    },
+    {
+     "id": "JP-21",
+     "name": "Gifu",
+     "also": [
+      "Gifu Prefecture",
+      "Gifu-ken",
+      "Gihu",
+      "岐阜県"
+     ]
+    },
+    {
+     "id": "JP-25",
+     "name": "Shiga",
+     "also": [
+      "Shiga Prefecture",
+      "Shiga-ken",
+      "Siga",
+      "滋賀県"
+     ]
+    },
+    {
+     "id": "JP-11",
+     "name": "Saitama",
+     "also": [
+      "Saitama Prefecture",
+      "Saitama-ken",
+      "埼玉県"
+     ]
+    },
+    {
+     "id": "JP-19",
+     "name": "Yamanashi",
+     "also": [
+      "Yamanashi Prefecture",
+      "Yamanashi-ken",
+      "Yamanasi",
+      "山梨県"
+     ]
+    },
+    {
+     "id": "JP-29",
+     "name": "Nara",
+     "also": [
+      "Nara Prefecture",
+      "Nara-ken",
+      "奈良県"
+     ]
+    }
+   ],
+   "calendar": [
+    {
+     "type": "upper house",
+     "body": "House of Councillors",
+     "direct": true,
+     "term_years": 6,
+     "fixed_term": true,
+     "system_note": "half of seats up every three years; mix of prefectural constituencies and national proportional list",
+     "last": {
+      "date": null,
+      "name": "2025 House of Councillors election (exact date not checked)",
+      "certified": null,
+      "certified_by": "Ministry of Internal Affairs and Communications"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2028 House of Councillors election"
+     },
+     "cert_lag_days": 7,
+     "results_url": "https://www.soumu.go.jp/senkyo/"
+    }
+   ],
+   "lowerHouseParties": [
+    {
+     "party": "Liberal Democratic Party (Japan)",
+     "short": "LDP",
+     "color": "#D7003A"
+    },
+    {
+     "party": "Centrist Reform Alliance",
+     "short": "CRA",
+     "color": "#0073BD"
+    },
+    {
+     "party": "Democratic Party For the People",
+     "short": "DPP",
+     "color": "#FFBA00"
+    },
+    {
+     "party": "Japan Innovation Party",
+     "short": "Ishin",
+     "color": "#86b6e8"
+    },
+    {
+     "party": "Sanseitō",
+     "short": "Sanseito",
+     "color": "#EE7300"
+    },
+    {
+     "party": "Team Mirai",
+     "short": "Mirai",
+     "color": "#84E6D5"
+    },
+    {
+     "party": "Japanese Communist Party",
+     "short": "JCP",
+     "color": "#CC0099"
+    },
+    {
+     "party": "Reiwa Shinsengumi",
+     "short": "Reiwa",
+     "color": "#ED008C"
+    },
+    {
+     "party": "Conservative Party of Japan",
+     "short": "Conservative",
+     "color": "#0A82DC"
+    },
+    {
+     "party": "Tax Cuts Japan and Yukoku Alliance",
+     "short": "Tax Cuts",
+     "color": "#18378A"
+    },
+    {
+     "party": "Social Democratic Party (Japan)",
+     "short": "SDP",
+     "color": "#FF3300"
+    },
+    {
+     "party": "Others",
+     "short": "Others",
+     "color": "#5B636B"
+    }
+   ]
+  }
+ ]
+}

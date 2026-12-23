@@ -1,0 +1,148 @@
+{
+ "job": "A2",
+ "groups": [
+  {
+   "id": "usbi",
+   "name": "US mutual-defence treaties in Asia and the Pacific",
+   "ask": "US mutual-defence treaties in Asia and the Pacific: Japan (1952 and 1960 treaties), South Korea, Philippines, ANZUS (Australia, New Zealand; US obligations to New Zealand suspended 1986), Thailand (Manila Pact after 1977 and the 1962 Thanat–Rusk communiqué: find a primary source for its standing today), and the ended treaty with Taiwan (Republic of China, 1955 to 1980). The United States is a member from its earliest treaty. Fill treaties.",
+   "current": {
+    "founded": "1951",
+    "hq": null,
+    "purpose": "A set of separate bilateral US defence treaties and one trilateral pact (ANZUS) that commit each party to act against an armed attack on the other parties' territory or forces in the Asia-Pacific region.",
+    "purposeSrc": "https://history.state.gov/milestones/1945-1952/anzus",
+    "statusDefs": {
+     "suspended": {
+      "text": "For ANZUS: the United States formally suspended its treaty obligations to New Zealand on 17 September 1986; the treaty has not been formally abrogated.",
+      "src": "https://history.state.gov/milestones/1945-1952/anzus"
+     }
+    },
+    "members": [
+     {
+      "n": "United States",
+      "status": "member",
+      "from": "1951-09-01",
+      "to": null,
+      "note": "Party to ANZUS (signed 1 Sep 1951) and the bilateral treaties with the Philippines, South Korea, Japan and (Manila Pact) Thailand.",
+      "src": "https://en.wikipedia.org/wiki/ANZUS"
+     },
+     {
+      "n": "Australia",
+      "status": "member",
+      "from": "1951-09-01",
+      "to": null,
+      "note": "ANZUS signed 1 September 1951; in force 29 April 1952.",
+      "src": "https://en.wikipedia.org/wiki/ANZUS"
+     },
+     {
+      "n": "New Zealand",
+      "status": "member",
+      "from": "1951-09-01",
+      "to": "1986",
+      "note": "ANZUS signed 1 September 1951; in force 29 April 1952.",
+      "src": "https://en.wikipedia.org/wiki/ANZUS"
+     },
+     {
+      "n": "New Zealand",
+      "status": "suspended",
+      "from": "1986",
+      "to": null,
+      "note": "The US suspended its ANZUS security obligations to New Zealand in 1986; the day is not on the source page.",
+      "src": "https://en.wikipedia.org/wiki/ANZUS"
+     },
+     {
+      "n": "Philippines",
+      "status": "member",
+      "from": "1951-08-30",
+      "to": null,
+      "note": "Mutual Defense Treaty dated Washington, 30 August 1951; in force 27 August 1952.",
+      "src": "https://avalon.law.yale.edu/20th_century/phil001.asp"
+     },
+     {
+      "n": "Japan",
+      "status": "member",
+      "from": "1960-01-19",
+      "to": null,
+      "note": "Treaty of Mutual Cooperation and Security signed 19 January 1960; instruments exchanged 23 June 1960. Replaced the 1951 Security Treaty.",
+      "src": "https://en.wikipedia.org/wiki/Treaty_of_Mutual_Cooperation_and_Security"
+     },
+     {
+      "n": "South Korea",
+      "status": "member",
+      "from": "1953-10-01",
+      "to": null,
+      "note": "Mutual Defense Treaty dated 1 October 1953; in force 17 November 1954.",
+      "src": "https://avalon.law.yale.edu/20th_century/kor001.asp"
+     },
+     {
+      "n": "Thailand",
+      "status": "member",
+      "from": "1954-09-08",
+      "to": null,
+      "note": "Manila Pact signed 8 September 1954. Its continued force for the US and Thailand after SEATO dissolved (30 June 1977) and the 1962 Thanom-Rusk communique are not sourced.",
+      "src": "https://en.wikipedia.org/wiki/Southeast_Asia_Collective_Defense_Treaty"
+     }
+    ],
+    "psc": [],
+    "treaties": [
+     {
+      "name": "ANZUS Treaty",
+      "signed": "1951-09-01",
+      "partners": [
+       "Australia",
+       "New Zealand"
+      ],
+      "src": "https://en.wikipedia.org/wiki/ANZUS"
+     },
+     {
+      "name": "US-Philippines Mutual Defense Treaty",
+      "signed": "1951-08-30",
+      "partners": [
+       "Philippines"
+      ],
+      "src": "https://avalon.law.yale.edu/20th_century/phil001.asp"
+     },
+     {
+      "name": "US-South Korea Mutual Defense Treaty",
+      "signed": "1953-10-01",
+      "partners": [
+       "South Korea"
+      ],
+      "src": "https://avalon.law.yale.edu/20th_century/kor001.asp"
+     },
+     {
+      "name": "Treaty of Mutual Cooperation and Security (US-Japan)",
+      "signed": "1960-01-19",
+      "partners": [
+       "Japan"
+      ],
+      "src": "https://en.wikipedia.org/wiki/Treaty_of_Mutual_Cooperation_and_Security"
+     },
+     {
+      "name": "Southeast Asia Collective Defense Treaty (Manila Pact)",
+      "signed": "1954-09-08",
+      "partners": [
+       "Thailand",
+       "Philippines",
+       "Australia",
+       "New Zealand"
+      ],
+      "src": "https://en.wikipedia.org/wiki/Southeast_Asia_Collective_Defense_Treaty"
+     }
+    ],
+    "gaps": "Sources re-checked 2026-12-05 (spot-check). Dates are signing dates. Not sourced: that the Manila Pact stayed in force for the US and Thailand after SEATO dissolved on 30 June 1977, and the 1962 Thanom-Rusk communique; the Thailand row rests on the 1954 signing. The day of the 1986 US suspension of obligations to New Zealand is not on the page, so the year is used. The 1951 US-Japan Security Treaty (8 Sep 1951) is the predecessor of the 1960 treaty and is not counted."
+   }
+  },
+  {
+   "id": "seato",
+   "name": "SEATO",
+   "ask": "Manila Pact signed 1954-09-08, organisation dissolved 1977-06-30. Pakistan's and France's exits. Pakistan until 1971 includes today's Bangladesh (`as`). Protocol states (Cambodia, Laos, South Vietnam) were not members: explain in gaps, do not list them.",
+   "current": null
+  },
+  {
+   "id": "cento",
+   "name": "CENTO (Baghdad Pact)",
+   "ask": "Baghdad Pact 1955, renamed CENTO in 1959, dissolved 1979. Iraq's exit in 1959; the exits of Iran, Pakistan and Turkey. The United States was only an observer/associate: use `observer` only if a source describes a formal status. Pakistan until 1971 includes Bangladesh (`as`).",
+   "current": null
+  }
+ ]
+}

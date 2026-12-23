@@ -1,0 +1,41 @@
+{
+ "iso3": "SEN",
+ "country": "Senegal",
+ "referendum": {
+  "name": "2016 Senegalese constitutional referendum",
+  "date": "2016-03-20",
+  "question": "Approve the constitutional revision, including a five-year presidential term?",
+  "turnout": 38.59,
+  "rule": "",
+  "outcome": "approved",
+  "others": [],
+  "context": "",
+  "contextSource": "",
+  "newerUncertified": "",
+  "certified": "2016-03-30, Constitutional Council (decision 1/E/2016)",
+  "sourceType": "official",
+  "national": [
+   {
+    "party": "Yes",
+    "short": "Yes",
+    "pct": 62.64,
+    "votes": 1367592
+   },
+   {
+    "party": "No",
+    "short": "No",
+    "pct": 37.36,
+    "votes": 815655
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://www.cena.sn/rapports/referendum.pdf",
+   "https://en.wikipedia.org/wiki/2016_Senegalese_constitutional_referendum"
+  ],
+  "notes": "National figures are the Constitutional Council's definitive results, reproduced in the CENA report (registered 5,709,582, voters 2,203,062, null 19,815, under 2%). The provisional count of the national census commission (62.7%) is not used. No regional table: the CENA report's text and annex give national totals only, and the English and French Wikipedia pages have none. No later referendum found (English Wikipedia '2026 in Senegal')."
+ },
+ "referendum_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

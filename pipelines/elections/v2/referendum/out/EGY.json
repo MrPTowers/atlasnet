@@ -1,0 +1,42 @@
+{
+ "iso3": "EGY",
+ "country": "Egypt",
+ "referendum": {
+  "name": "2019 Egyptian constitutional referendum",
+  "date": "2019-04-22",
+  "question": "Do you approve the amendments to the 2014 constitution, including longer presidential terms?",
+  "turnout": 44.33,
+  "rule": "",
+  "outcome": "approved",
+  "others": [],
+  "context": "Human Rights Watch called the vote unfair; dissidents were arrested before it",
+  "contextSource": "https://www.hrw.org/world-report/2020/country-chapters/egypt",
+  "newerUncertified": "",
+  "certified": "2019-04-23, National Election Authority",
+  "sourceType": "other",
+  "national": [
+   {
+    "party": "Yes",
+    "short": "Yes",
+    "pct": 88.83,
+    "votes": 23416741
+   },
+   {
+    "party": "No",
+    "short": "No",
+    "pct": 11.17,
+    "votes": 2945680
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://manshurat.org/node/51812",
+   "https://en.wikipedia.org/wiki/2019_Egyptian_constitutional_referendum",
+   "https://www.hrw.org/world-report/2020/country-chapters/egypt"
+  ],
+  "notes": "Vote held 20-22 April 2019 (date is the last day). National Election Authority figures as announced on 23 April, reported by manshurat.org: 61,344,503 registered, 27,193,593 voters, 831,172 invalid (3.06%, left out), 26,362,421 valid. elections.eg has no page for the 2019 referendum that we found; english.ahram.org.eg and gate.ahram.org.eg answered 403 and were not used. No 2019 results by governorate were found, so regions are empty. No later referendum in Wikipedia's category of Egyptian referendums or its Elections in Egypt page."
+ },
+ "referendum_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

@@ -1,0 +1,42 @@
+{
+ "iso3": "NRU",
+ "country": "Nauru",
+ "referendum": {
+  "name": "2025 Nauruan constitutional referendum",
+  "date": "2025-10-11",
+  "question": "Should the term of Parliament be increased from 3 to 4 years?",
+  "turnout": 95.99,
+  "rule": "Two-thirds of votes in favour needed",
+  "outcome": "rejected",
+  "others": [],
+  "context": "",
+  "contextSource": "",
+  "newerUncertified": "",
+  "certified": "date not printed on the declaration, Electoral Commission of Nauru",
+  "sourceType": "official",
+  "national": [
+   {
+    "party": "Yes",
+    "short": "Yes",
+    "pct": 44.67,
+    "votes": 3714
+   },
+   {
+    "party": "No",
+    "short": "No",
+    "pct": 55.33,
+    "votes": 4601
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://web.archive.org/web/20251014224518/https://election.com.nr/wp-content/uploads/2025/10/2025-Referendum-Final-Results_compressed.pdf",
+   "https://www.nauru.gov.nr/media/219280/nauru_bulletin__3_16feb2026__305_.pdf",
+   "https://en.wikipedia.org/wiki/2025_Nauruan_constitutional_referendum"
+  ],
+  "notes": "Yes, No, 66 invalid and 8,381 total votes from the Electoral Commission's signed Declaration of Results (scanned PDF, web.archive.org copy; election.com.nr did not respond). Registered voters 8,731 from the government Nauru Bulletin of 16 Feb 2026, which also says 370 did not vote (8,361 voted, 20 fewer than the declaration); turnout uses the declaration's 8,381. Two-thirds rule from Wikipedia citing the Commission. No district results published, so national only. Parliament later passed the 4-year term itself (March 2026, per Wikipedia). A planned referendum on renaming the country Naoero was dropped and not held (ABC News, 30 Jul 2026: https://www.abc.net.au/news/2026-07-30/nauru-officially-changes-name-to-naoero/106978670)."
+ },
+ "referendum_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

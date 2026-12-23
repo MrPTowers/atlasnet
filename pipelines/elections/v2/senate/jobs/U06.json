@@ -1,0 +1,783 @@
+{
+ "job": "U06",
+ "countries": [
+  {
+   "iso3": "ESP",
+   "country": "Spain",
+   "regions": [
+    {
+     "id": "ES-CE",
+     "name": "Ceuta",
+     "also": []
+    },
+    {
+     "id": "ES-ML",
+     "name": "Melilla",
+     "also": []
+    },
+    {
+     "id": "ES-NA",
+     "name": "Navarra",
+     "also": [
+      "Navarre",
+      "Provincia de Navarra"
+     ]
+    },
+    {
+     "id": "ES-SS",
+     "name": "Gipuzkoa",
+     "also": [
+      "Provincia de Guipuzcoa"
+     ]
+    },
+    {
+     "id": "ES-HU",
+     "name": "Huesca",
+     "also": [
+      "Provincia de Huesca"
+     ]
+    },
+    {
+     "id": "ES-L",
+     "name": "Lérida",
+     "also": [
+      "Lleida",
+      "Provincia de Lleida"
+     ]
+    },
+    {
+     "id": "ES-GI",
+     "name": "Gerona",
+     "also": [
+      "Girona",
+      "Provincia de Girona"
+     ]
+    },
+    {
+     "id": "ES-BA",
+     "name": "Badajoz",
+     "also": [
+      "Provincia de Badajoz"
+     ]
+    },
+    {
+     "id": "ES-CA",
+     "name": "Cádiz",
+     "also": [
+      "Provincia de Cadiz"
+     ]
+    },
+    {
+     "id": "ES-OR",
+     "name": "Orense",
+     "also": [
+      "Ourense",
+      "Provincia de Ourense"
+     ]
+    },
+    {
+     "id": "ES-CC",
+     "name": "Cáceres",
+     "also": [
+      "Provincia de Caceres"
+     ]
+    },
+    {
+     "id": "ES-SA",
+     "name": "Salamanca",
+     "also": [
+      "Provincia de Salamanca"
+     ]
+    },
+    {
+     "id": "ES-ZA",
+     "name": "Zamora",
+     "also": [
+      "Provincia de Zamora"
+     ]
+    },
+    {
+     "id": "ES-PO",
+     "name": "Pontevedra",
+     "also": [
+      "Provincia de Pontevedra"
+     ]
+    },
+    {
+     "id": "ES-H",
+     "name": "Huelva",
+     "also": [
+      "Provincia de Huelva"
+     ]
+    },
+    {
+     "id": "ES-B",
+     "name": "Barcelona",
+     "also": [
+      "Provincia de Barcelona"
+     ]
+    },
+    {
+     "id": "ES-T",
+     "name": "Tarragona",
+     "also": [
+      "Provincia de Tarragona"
+     ]
+    },
+    {
+     "id": "ES-CS",
+     "name": "Castellón",
+     "also": [
+      "Provincia de Castello"
+     ]
+    },
+    {
+     "id": "ES-V",
+     "name": "Valencia",
+     "also": [
+      "Provincia de Valencia"
+     ]
+    },
+    {
+     "id": "ES-A",
+     "name": "Alicante",
+     "also": [
+      "Provincia de Alicante"
+     ]
+    },
+    {
+     "id": "ES-MU",
+     "name": "Murcia",
+     "also": []
+    },
+    {
+     "id": "ES-AL",
+     "name": "Almería",
+     "also": [
+      "Provincia de Almeria"
+     ]
+    },
+    {
+     "id": "ES-GR",
+     "name": "Granada",
+     "also": [
+      "Provincia de Granada"
+     ]
+    },
+    {
+     "id": "ES-MA",
+     "name": "Málaga",
+     "also": [
+      "Provincia de Malaga"
+     ]
+    },
+    {
+     "id": "ES-SE",
+     "name": "Sevilla",
+     "also": [
+      "Provincia de Sevilla",
+      "Seville"
+     ]
+    },
+    {
+     "id": "ES-C",
+     "name": "La Coruña",
+     "also": [
+      "A Coruña",
+      "Provincia da Coruna"
+     ]
+    },
+    {
+     "id": "ES-LU",
+     "name": "Lugo",
+     "also": [
+      "Provincia de Lugo"
+     ]
+    },
+    {
+     "id": "ES-O",
+     "name": "Asturias",
+     "also": [
+      "Province of Asturias"
+     ]
+    },
+    {
+     "id": "ES-S",
+     "name": "Cantabria",
+     "also": [
+      "Provincia de Cantabria"
+     ]
+    },
+    {
+     "id": "ES-BI",
+     "name": "Bizkaia",
+     "also": [
+      "Biscay",
+      "Vizcaya"
+     ]
+    },
+    {
+     "id": "ES-TF",
+     "name": "Santa Cruz de Tenerife",
+     "also": [
+      "Provincia de Santa Cruz de Tenerife"
+     ]
+    },
+    {
+     "id": "ES-GC",
+     "name": "Las Palmas",
+     "also": [
+      "Provincia de Las Palmas"
+     ]
+    },
+    {
+     "id": "ES-PM",
+     "name": "Baleares",
+     "also": [
+      "Balearic Islands",
+      "Illes Balears"
+     ]
+    },
+    {
+     "id": "ES-Z",
+     "name": "Zaragoza",
+     "also": [
+      "Provincia de Zaragoza"
+     ]
+    },
+    {
+     "id": "ES-LO",
+     "name": "La Rioja",
+     "also": [
+      "Provincia de La Rioja"
+     ]
+    },
+    {
+     "id": "ES-VI",
+     "name": "Álava",
+     "also": [
+      "Araba / Álava",
+      "Provincia de Alava"
+     ]
+    },
+    {
+     "id": "ES-AB",
+     "name": "Albacete",
+     "also": [
+      "Provincia de Albacete"
+     ]
+    },
+    {
+     "id": "ES-TE",
+     "name": "Teruel",
+     "also": [
+      "Provincia de Teruel"
+     ]
+    },
+    {
+     "id": "ES-CU",
+     "name": "Cuenca",
+     "also": [
+      "Provincia de Cuenca"
+     ]
+    },
+    {
+     "id": "ES-TO",
+     "name": "Toledo",
+     "also": [
+      "Province of Toledo"
+     ]
+    },
+    {
+     "id": "ES-LE",
+     "name": "León",
+     "also": [
+      "Provincia de Leon"
+     ]
+    },
+    {
+     "id": "ES-SO",
+     "name": "Soria",
+     "also": [
+      "Provincia de Soria"
+     ]
+    },
+    {
+     "id": "ES-BU",
+     "name": "Burgos",
+     "also": [
+      "Provincia de Burgos"
+     ]
+    },
+    {
+     "id": "ES-AV",
+     "name": "Ávila",
+     "also": [
+      "Provincia de Avila"
+     ]
+    },
+    {
+     "id": "ES-P",
+     "name": "Palencia",
+     "also": [
+      "Provincia de Palencia"
+     ]
+    },
+    {
+     "id": "ES-CR",
+     "name": "Ciudad Real",
+     "also": [
+      "Provincia de Ciudad Real"
+     ]
+    },
+    {
+     "id": "ES-CO",
+     "name": "Córdoba",
+     "also": [
+      "Province of Cordoba"
+     ]
+    },
+    {
+     "id": "ES-GU",
+     "name": "Guadalajara",
+     "also": [
+      "Provincia de Guadalajara"
+     ]
+    },
+    {
+     "id": "ES-J",
+     "name": "Jaén",
+     "also": [
+      "Provincia de Jaen"
+     ]
+    },
+    {
+     "id": "ES-M",
+     "name": "Madrid",
+     "also": [
+      "Community of Madrid",
+      "Provincia de Madrid"
+     ]
+    },
+    {
+     "id": "ES-SG",
+     "name": "Segovia",
+     "also": [
+      "Provincia de Segovia"
+     ]
+    },
+    {
+     "id": "ES-VA",
+     "name": "Valladolid",
+     "also": [
+      "Provincia de Valladolid"
+     ]
+    }
+   ],
+   "calendar": [
+    {
+     "type": "upper house",
+     "body": "Senate",
+     "direct": true,
+     "term_years": 4,
+     "fixed_term": false,
+     "system_note": "mostly directly elected by province (majoritarian); some seats appointed by regional parliaments, excluded from direct count",
+     "last": {
+      "date": "2026-11-29",
+      "name": "2026 Spanish general election (Senate)",
+      "certified": null,
+      "certified_by": "Central Electoral Commission (Junta Electoral Central)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "due by",
+      "name": "2030 Spanish general election (Senate)"
+     },
+     "cert_lag_days": 14,
+     "results_url": "https://www.infoelectoral.interior.gob.es/"
+    }
+   ],
+   "lowerHouseParties": [
+    {
+     "party": "People's Party",
+     "short": "PP",
+     "color": "#1D84CE"
+    },
+    {
+     "party": "Spanish Socialist Workers' Party",
+     "short": "PSOE",
+     "color": "#EF1C27"
+    },
+    {
+     "party": "Vox",
+     "short": "Vox",
+     "color": "#20407e"
+    },
+    {
+     "party": "Sumar (Unite)",
+     "short": "Sumar",
+     "color": "#d7263d"
+    },
+    {
+     "party": "Others",
+     "short": "Others",
+     "color": "#5B636B"
+    },
+    {
+     "party": "Republican Left of Catalonia",
+     "short": "ERC",
+     "color": "#FFB232"
+    },
+    {
+     "party": "Together for Catalonia",
+     "short": "Junts",
+     "color": "#ED5975"
+    },
+    {
+     "party": "EH Bildu (Basque Country Gather)",
+     "short": "EH Bildu",
+     "color": "#B5CF18"
+    },
+    {
+     "party": "Basque Nationalist Party",
+     "short": "PNV",
+     "color": "#4AAE4A"
+    }
+   ]
+  },
+  {
+   "iso3": "ITA",
+   "country": "Italy",
+   "regions": [
+    {
+     "id": "ITA-1",
+     "name": "Valle d'Aosta",
+     "also": [
+      "Aosta",
+      "Aosta Valley",
+      "Aoste",
+      "Provincia di Aosta",
+      "Val d'Aoste",
+      "Vallée d'Aoste"
+     ]
+    },
+    {
+     "id": "ITA-2",
+     "name": "Piemonte",
+     "also": [
+      "Alessandria",
+      "Asti",
+      "Biella",
+      "Cuneo",
+      "Novara",
+      "Piedmont"
+     ]
+    },
+    {
+     "id": "ITA-3",
+     "name": "Lombardia",
+     "also": [
+      "Bergamo",
+      "Brescia",
+      "Como",
+      "Cremona",
+      "Lecco",
+      "Lodi"
+     ]
+    },
+    {
+     "id": "ITA-4",
+     "name": "Trentino-Alto Adige",
+     "also": [
+      "Bolzano",
+      "Bozen",
+      "Provincia di Bolzano",
+      "Provincia di Trento",
+      "Trentino",
+      "Trentino - Alto Adige"
+     ]
+    },
+    {
+     "id": "ITA-5",
+     "name": "Liguria",
+     "also": [
+      "Genova",
+      "Imperia",
+      "La Spezia",
+      "Lacio",
+      "Latium",
+      "Provincia di Genova"
+     ]
+    },
+    {
+     "id": "ITA-6",
+     "name": "Emilia-Romagna",
+     "also": [
+      "Bologna",
+      "Emilia",
+      "Emilia Romagna",
+      "Emilia-Romaña",
+      "Ferrara",
+      "Forlì-Cesena"
+     ]
+    },
+    {
+     "id": "ITA-7",
+     "name": "Marche",
+     "also": [
+      "Ancona",
+      "Ascoli Piceno",
+      "Fermo",
+      "Macerata",
+      "Marca",
+      "Marches"
+     ]
+    },
+    {
+     "id": "ITA-8",
+     "name": "Veneto",
+     "also": [
+      "Belluno",
+      "Padova",
+      "Padua",
+      "Provincia di Belluno",
+      "Provincia di Padova",
+      "Provincia di Rovigo"
+     ]
+    },
+    {
+     "id": "ITA-9",
+     "name": "Friuli-Venezia Giulia",
+     "also": [
+      "Friuli Venezia Giulia",
+      "Friuli-Venecia Julia",
+      "Gorizia",
+      "Pordenone",
+      "Provincia di Gorizia",
+      "Provincia di Pordenone"
+     ]
+    },
+    {
+     "id": "ITA-10",
+     "name": "Abruzzo",
+     "also": [
+      "Abruzos",
+      "Abruzzen",
+      "Abruzzes",
+      "Abruzzi",
+      "Chieti",
+      "L'Aquila"
+     ]
+    },
+    {
+     "id": "ITA-11",
+     "name": "Molise",
+     "also": [
+      "Campobasso",
+      "Isernia",
+      "Molisa",
+      "Provincia di Campobasso",
+      "Provincia di Isernia"
+     ]
+    },
+    {
+     "id": "ITA-12",
+     "name": "Apulia",
+     "also": [
+      "Apulien",
+      "Bari",
+      "Barletta-Andria Trani",
+      "Barletta-Andria-Trani",
+      "Brindisi",
+      "Foggia"
+     ]
+    },
+    {
+     "id": "ITA-13",
+     "name": "Basilicata",
+     "also": [
+      "Basilicate",
+      "Lucania",
+      "Matera",
+      "Potenza",
+      "Provincia di Matera",
+      "Provincia di Potenza"
+     ]
+    },
+    {
+     "id": "ITA-14",
+     "name": "Calabria",
+     "also": [
+      "Calabre",
+      "Calabrie",
+      "Catanzaro",
+      "Cosenza",
+      "Crotene",
+      "Crotone"
+     ]
+    },
+    {
+     "id": "ITA-15",
+     "name": "Campania",
+     "also": [
+      "Avellino",
+      "Benevento",
+      "Campanha",
+      "Campanie",
+      "Caserta",
+      "Kampanien"
+     ]
+    },
+    {
+     "id": "ITA-16",
+     "name": "Lazio",
+     "also": [
+      "Frosinone",
+      "Lacio",
+      "Latina",
+      "Latium",
+      "Provincia di Frosinone",
+      "Provincia di Latina"
+     ]
+    },
+    {
+     "id": "ITA-17",
+     "name": "Toscana",
+     "also": [
+      "Arezzo",
+      "Firenze",
+      "Florence",
+      "Grosseto",
+      "Livorno",
+      "Lucca"
+     ]
+    },
+    {
+     "id": "ITA-18",
+     "name": "Sicily",
+     "also": [
+      "Agrigento",
+      "Caltanissetta",
+      "Catania",
+      "Enna",
+      "Messina",
+      "Palermo"
+     ]
+    },
+    {
+     "id": "ITA-19",
+     "name": "Sardegna",
+     "also": [
+      "Cagliari",
+      "Carbonia-Iglesias",
+      "Cerdeña",
+      "Medio Campidano",
+      "Nuoro",
+      "Ogliastra"
+     ]
+    },
+    {
+     "id": "ITA-20",
+     "name": "Umbria",
+     "also": [
+      "Ombrie",
+      "Perugia",
+      "Provincia di Perugia",
+      "Provincia di Terni",
+      "Terni",
+      "Umbrien"
+     ]
+    }
+   ],
+   "calendar": [
+    {
+     "type": "upper house",
+     "body": "Senate of the Republic",
+     "direct": true,
+     "term_years": 5,
+     "fixed_term": false,
+     "system_note": "Mixed-member proportional system; elected together with the Chamber",
+     "last": {
+      "date": "2022-09-25",
+      "name": "2022 Italian general election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": "2027-12-22",
+      "status": "due by",
+      "name": "General election (must be held by 22 Dec 2027)"
+     },
+     "cert_lag_days": 14,
+     "results_url": "https://elezionistorico.interno.gov.it"
+    }
+   ],
+   "lowerHouseParties": [
+    {
+     "party": "Brothers of Italy",
+     "short": "FdI",
+     "color": "#20407e"
+    },
+    {
+     "party": "Democratic Party – Democratic and Progressive Italy",
+     "short": "PD",
+     "color": "#f08a6c"
+    },
+    {
+     "party": "Five Star Movement",
+     "short": "M5S",
+     "color": "#FFEB3B"
+    },
+    {
+     "party": "League",
+     "short": "Lega",
+     "color": "#20407e"
+    },
+    {
+     "party": "Forza Italia",
+     "short": "FI",
+     "color": "#86b6e8"
+    },
+    {
+     "party": "Action – Italia Viva",
+     "short": "A-IV",
+     "color": "#243683"
+    },
+    {
+     "party": "Others",
+     "short": "Others",
+     "color": "#5B636B"
+    },
+    {
+     "party": "Greens and Left Alliance",
+     "short": "AVS",
+     "color": "#BE3457"
+    },
+    {
+     "party": "More Europe",
+     "short": "+E",
+     "color": "#FFD700"
+    },
+    {
+     "party": "Italexit",
+     "short": "Italexit",
+     "color": "#366A9F"
+    },
+    {
+     "party": "People's Union",
+     "short": "UP",
+     "color": "#71256A"
+    },
+    {
+     "party": "Sovereign and Popular Italy",
+     "short": "ISP",
+     "color": "#B04E4E"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,528 @@
+{
+ "iso3": "TUN",
+ "country": "Tunisia",
+ "legislative": null,
+ "presidential": {
+  "name": "2024 Tunisian presidential election",
+  "date": "2024-10-06",
+  "round": "single round (outright win)",
+  "certified": "2024-10-11, Independent High Authority for Elections (ISIE), decision 552 declaring the final results (no appeals filed)",
+  "national": [
+   {
+    "party": "Independent",
+    "short": "Saied",
+    "candidate": "Kais Saied",
+    "pct": 90.69,
+    "votes": 2438954,
+    "color": "#9AA3AB"
+   },
+   {
+    "party": "Azimoun",
+    "short": "Zammel",
+    "candidate": "Ayachi Zammel",
+    "pct": 7.35,
+    "votes": 197551,
+    "color": "#2EC4B6",
+    "colorGuess": true
+   },
+   {
+    "party": "People's Movement",
+    "short": "Maghzaoui",
+    "candidate": "Zouhair Maghzaoui",
+    "pct": 1.97,
+    "votes": 52903,
+    "color": "#FF363A"
+   }
+  ],
+  "regions": {
+   "TN-83": {
+    "total": 20726,
+    "results": [
+     {
+      "short": "Saied",
+      "pct": 87.21,
+      "votes": 18075
+     },
+     {
+      "short": "Zammel",
+      "pct": 10.09,
+      "votes": 2092
+     },
+     {
+      "short": "Maghzaoui",
+      "pct": 2.7,
+      "votes": 559
+     }
+    ]
+   },
+   "TN-82": {
+    "total": 80208,
+    "results": [
+     {
+      "short": "Saied",
+      "pct": 88.49,
+      "votes": 70974
+     },
+     {
+      "short": "Zammel",
+      "pct": 8.68,
+      "votes": 6962
+     },
+     {
+      "short": "Maghzaoui",
+      "pct": 2.83,
+      "votes": 2272
+     }
+    ]
+   },
+   "TN-32": {
+    "total": 93490,
+    "results": [
+     {
+      "short": "Saied",
+      "pct": 95.97,
+      "votes": 89720
+     },
+     {
+      "short": "Zammel",
+      "pct": 2.82,
+      "votes": 2639
+     },
+     {
+      "short": "Maghzaoui",
+      "pct": 1.21,
+      "votes": 1131
+     }
+    ]
+   },
+   "TN-73": {
+    "total": 38335,
+    "results": [
+     {
+      "short": "Saied",
+      "pct": 86.89,
+      "votes": 33311
+     },
+     {
+      "short": "Zammel",
+      "pct": 6.59,
+      "votes": 2526
+     },
+     {
+      "short": "Maghzaoui",
+      "pct": 6.52,
+      "votes": 2498
+     }
+    ]
+   },
+   "TN-72": {
+    "total": 29017,
+    "results": [
+     {
+      "short": "Saied",
+      "pct": 93.2,
+      "votes": 27043
+     },
+     {
+      "short": "Zammel",
+      "pct": 4.87,
+      "votes": 1414
+     },
+     {
+      "short": "Maghzaoui",
+      "pct": 1.93,
+      "votes": 560
+     }
+    ]
+   },
+   "TN-71": {
+    "total": 75354,
+    "results": [
+     {
+      "short": "Saied",
+      "pct": 92.63,
+      "votes": 69804
+     },
+     {
+      "short": "Zammel",
+      "pct": 5.04,
+      "votes": 3797
+     },
+     {
+      "short": "Maghzaoui",
+      "pct": 2.33,
+      "votes": 1753
+     }
+    ]
+   },
+   "TN-42": {
+    "total": 109223,
+    "results": [
+     {
+      "short": "Saied",
+      "pct": 95.17,
+      "votes": 103943
+     },
+     {
+      "short": "Zammel",
+      "pct": 3.52,
+      "votes": 3846
+     },
+     {
+      "short": "Maghzaoui",
+      "pct": 1.31,
+      "votes": 1434
+     }
+    ]
+   },
+   "TN-33": {
+    "total": 60869,
+    "results": [
+     {
+      "short": "Saied",
+      "pct": 95.49,
+      "votes": 58126
+     },
+     {
+      "short": "Zammel",
+      "pct": 3.18,
+      "votes": 1937
+     },
+     {
+      "short": "Maghzaoui",
+      "pct": 1.32,
+      "votes": 806
+     }
+    ]
+   },
+   "TN-81": {
+    "total": 76592,
+    "results": [
+     {
+      "short": "Saied",
+      "pct": 88.82,
+      "votes": 68031
+     },
+     {
+      "short": "Zammel",
+      "pct": 8.48,
+      "votes": 6497
+     },
+     {
+      "short": "Maghzaoui",
+      "pct": 2.69,
+      "votes": 2064
+     }
+    ]
+   },
+   "TN-61": {
+    "total": 245610,
+    "results": [
+     {
+      "short": "Saied",
+      "pct": 87.89,
+      "votes": 215856
+     },
+     {
+      "short": "Zammel",
+      "pct": 9.9,
+      "votes": 24307
+     },
+     {
+      "short": "Maghzaoui",
+      "pct": 2.22,
+      "votes": 5447
+     }
+    ]
+   },
+   "TN-53": {
+    "total": 97186,
+    "results": [
+     {
+      "short": "Saied",
+      "pct": 93.99,
+      "votes": 91344
+     },
+     {
+      "short": "Zammel",
+      "pct": 4.55,
+      "votes": 4418
+     },
+     {
+      "short": "Maghzaoui",
+      "pct": 1.47,
+      "votes": 1424
+     }
+    ]
+   },
+   "TN-52": {
+    "total": 137960,
+    "results": [
+     {
+      "short": "Saied",
+      "pct": 93.04,
+      "votes": 128364
+     },
+     {
+      "short": "Zammel",
+      "pct": 5.56,
+      "votes": 7667
+     },
+     {
+      "short": "Maghzaoui",
+      "pct": 1.4,
+      "votes": 1929
+     }
+    ]
+   },
+   "TN-51": {
+    "total": 152057,
+    "results": [
+     {
+      "short": "Saied",
+      "pct": 91.17,
+      "votes": 138626
+     },
+     {
+      "short": "Zammel",
+      "pct": 7.1,
+      "votes": 10803
+     },
+     {
+      "short": "Maghzaoui",
+      "pct": 1.73,
+      "votes": 2628
+     }
+    ]
+   },
+   "TN-21": {
+    "total": 212652,
+    "results": [
+     {
+      "short": "Saied",
+      "pct": 93.35,
+      "votes": 198517
+     },
+     {
+      "short": "Zammel",
+      "pct": 5.14,
+      "votes": 10937
+     },
+     {
+      "short": "Maghzaoui",
+      "pct": 1.5,
+      "votes": 3198
+     }
+    ]
+   },
+   "TN-13": {
+    "total": 156294,
+    "results": [
+     {
+      "short": "Saied",
+      "pct": 88.02,
+      "votes": 137576
+     },
+     {
+      "short": "Zammel",
+      "pct": 9.83,
+      "votes": 15356
+     },
+     {
+      "short": "Maghzaoui",
+      "pct": 2.15,
+      "votes": 3362
+     }
+    ]
+   },
+   "TN-11": {
+    "total": 242220,
+    "results": [
+     {
+      "short": "Saied",
+      "pct": 85.65,
+      "votes": 207458
+     },
+     {
+      "short": "Zammel",
+      "pct": 11.92,
+      "votes": 28865
+     },
+     {
+      "short": "Maghzaoui",
+      "pct": 2.43,
+      "votes": 5897
+     }
+    ]
+   },
+   "TN-14": {
+    "total": 92960,
+    "results": [
+     {
+      "short": "Saied",
+      "pct": 92.46,
+      "votes": 85947
+     },
+     {
+      "short": "Zammel",
+      "pct": 6.02,
+      "votes": 5593
+     },
+     {
+      "short": "Maghzaoui",
+      "pct": 1.53,
+      "votes": 1420
+     }
+    ]
+   },
+   "TN-23": {
+    "total": 124774,
+    "results": [
+     {
+      "short": "Saied",
+      "pct": 92.71,
+      "votes": 115672
+     },
+     {
+      "short": "Zammel",
+      "pct": 5.79,
+      "votes": 7223
+     },
+     {
+      "short": "Maghzaoui",
+      "pct": 1.51,
+      "votes": 1879
+     }
+    ]
+   },
+   "TN-31": {
+    "total": 75406,
+    "results": [
+     {
+      "short": "Saied",
+      "pct": 94.92,
+      "votes": 71572
+     },
+     {
+      "short": "Zammel",
+      "pct": 3.66,
+      "votes": 2758
+     },
+     {
+      "short": "Maghzaoui",
+      "pct": 1.43,
+      "votes": 1076
+     }
+    ]
+   },
+   "TN-34": {
+    "total": 60360,
+    "results": [
+     {
+      "short": "Saied",
+      "pct": 92.81,
+      "votes": 56018
+     },
+     {
+      "short": "Zammel",
+      "pct": 6.16,
+      "votes": 3719
+     },
+     {
+      "short": "Maghzaoui",
+      "pct": 1.03,
+      "votes": 623
+     }
+    ]
+   },
+   "TN-43": {
+    "total": 104244,
+    "results": [
+     {
+      "short": "Saied",
+      "pct": 95.74,
+      "votes": 99801
+     },
+     {
+      "short": "Zammel",
+      "pct": 2.66,
+      "votes": 2777
+     },
+     {
+      "short": "Maghzaoui",
+      "pct": 1.6,
+      "votes": 1666
+     }
+    ]
+   },
+   "TN-41": {
+    "total": 123680,
+    "results": [
+     {
+      "short": "Saied",
+      "pct": 94.92,
+      "votes": 117399
+     },
+     {
+      "short": "Zammel",
+      "pct": 4.11,
+      "votes": 5079
+     },
+     {
+      "short": "Maghzaoui",
+      "pct": 0.97,
+      "votes": 1202
+     }
+    ]
+   },
+   "TN-22": {
+    "total": 50495,
+    "results": [
+     {
+      "short": "Saied",
+      "pct": 95.09,
+      "votes": 48014
+     },
+     {
+      "short": "Zammel",
+      "pct": 3.69,
+      "votes": 1863
+     },
+     {
+      "short": "Maghzaoui",
+      "pct": 1.22,
+      "votes": 618
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://www.isie.tn/wp-content/uploads/2024/10/%D9%82%D8%B1%D8%A7%D8%B1-%D8%B9%D8%AF%D8%AF-552-%D9%84%D8%B3%D9%86%D8%A9-2024.pdf",
+   "https://www.isie.tn/wp-content/uploads/2025/03/%D8%AA%D9%82%D8%B1%D9%8A%D8%B1_%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D9%91%D8%A9_%D9%84%D8%B3%D9%86%D8%A9_2024.pdf",
+   "https://en.wikipedia.org/wiki/2024_Tunisian_presidential_election"
+  ],
+  "notes": "National figures match ISIE decision 552 of 11 Oct 2024 (final results; scanned PDF, read as page images): Saied 2,438,954 (90.69%), Zammel 197,551 (7.35%), Maghzaoui 52,903 (1.97%); 84,953 invalid and 34,187 blank ballots. Regions checked against the collection-centre table (24 governorates, p. 236 of the file) in ISIE's report on the 2024 presidential election: all match except Bizerte, where Saied has 115,672 (ATLAS had 111,672). With that fix the 24 governorates add up exactly to the report's in-country totals (Saied 2,362,247, Zammel 180,166, Maghzaoui 48,639). Ariana (TN-12; Saied 111,056, Zammel 17,091, Maghzaoui 3,193) is in the source but not in the job's regions, so it is left out; diaspora votes excluded. Region percentages are computed from the votes. Only three candidates were approved; ISIE did not apply Administrative Court reinstatements of others. Zammel was in pre-trial detention during the campaign.",
+  "body": "President of the Republic",
+  "vote": "two-round system (won in the first round)",
+  "sourceType": "official"
+ },
+ "legislative_reason": "The 2022-23 Assembly elections were contested by individual candidates in single-member constituencies, without party lists or a party vote (and boycotted by the main opposition parties), so there are no party shares to show.",
+ "presidential_reason": "",
+ "changes": [
+  {
+   "election": "presidential",
+   "what": "TN-23 (Bizerte) Saied votes",
+   "old": 111672,
+   "new": 115672,
+   "source": "https://www.isie.tn/wp-content/uploads/2025/03/%D8%AA%D9%82%D8%B1%D9%8A%D8%B1_%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D9%91%D8%A9_%D9%84%D8%B3%D9%86%D8%A9_2024.pdf"
+  },
+  {
+   "election": "presidential",
+   "what": "TN-23 (Bizerte) total and Saied/Zammel/Maghzaoui pct recomputed",
+   "old": "120774; 92.46/5.98/1.56",
+   "new": "124774; 92.71/5.79/1.51",
+   "source": "https://www.isie.tn/wp-content/uploads/2025/03/%D8%AA%D9%82%D8%B1%D9%8A%D8%B1_%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D9%91%D8%A9_%D9%84%D8%B3%D9%86%D8%A9_2024.pdf"
+  }
+ ],
+ "checked": "2026-12-22"
+}

@@ -1,0 +1,258 @@
+{
+ "job": "U13",
+ "countries": [
+  {
+   "iso3": "MMR",
+   "country": "Myanmar",
+   "regions": [
+    {
+     "id": "MM-16",
+     "name": "Rakhine",
+     "also": [
+      "Arakan",
+      "Rakhine State"
+     ]
+    },
+    {
+     "id": "MM-14",
+     "name": "Chin",
+     "also": [
+      "Chin Hills",
+      "Chin State"
+     ]
+    },
+    {
+     "id": "MM-11",
+     "name": "Kachin",
+     "also": [
+      "Jingphaw Mungdaw",
+      "Kachin State"
+     ]
+    },
+    {
+     "id": "MM-01",
+     "name": "Sagaing",
+     "also": [
+      "Sagaing Division"
+     ]
+    },
+    {
+     "id": "MM-17",
+     "name": "Shan",
+     "also": [
+      "Shan State"
+     ]
+    },
+    {
+     "id": "MM-12",
+     "name": "Kayah",
+     "also": [
+      "Karenni",
+      "Kayah State"
+     ]
+    },
+    {
+     "id": "MM-13",
+     "name": "Kayin",
+     "also": [
+      "Karen",
+      "Karin",
+      "Kawthoolei",
+      "Kawthulay",
+      "Kawthulei",
+      "Kayin State"
+     ]
+    },
+    {
+     "id": "MM-15",
+     "name": "Mon",
+     "also": [
+      "Mon State",
+      "Mun"
+     ]
+    },
+    {
+     "id": "MM-05",
+     "name": "Tanintharyi",
+     "also": [
+      "Tanintharyi Division",
+      "Tenasserim",
+      "Thanintharyi"
+     ]
+    },
+    {
+     "id": "MM-07",
+     "name": "Ayeyarwady",
+     "also": [
+      "Ayeyarwaddy",
+      "Ayeyarwady Division",
+      "Ayeyawady",
+      "Irawadi",
+      "Irraouaddi",
+      "Irrauaddy"
+     ]
+    },
+    {
+     "id": "MM-06",
+     "name": "Yangon",
+     "also": [
+      "Rangoon",
+      "Rangum",
+      "Rangun",
+      "Rang£n",
+      "Yangon Division"
+     ]
+    },
+    {
+     "id": "MM-02",
+     "name": "Bago",
+     "also": [
+      "Bago Division",
+      "Pegu",
+      "Pégou"
+     ]
+    },
+    {
+     "id": "MM-03",
+     "name": "Magway",
+     "also": [
+      "Magway Division",
+      "Magwe",
+      "Minbu"
+     ]
+    },
+    {
+     "id": "MM-04",
+     "name": "Mandalay",
+     "also": [
+      "Mandalay Division"
+     ]
+    }
+   ],
+   "calendar": [
+    {
+     "type": "upper house",
+     "body": "House of Nationalities (Amyotha Hluttaw)",
+     "direct": true,
+     "term_years": 5,
+     "fixed_term": true,
+     "system_note": "elected seats plus military-appointed seats",
+     "last": {
+      "date": "2026-01-25",
+      "name": "2025-26 Myanmar general election (third phase)",
+      "certified": null,
+      "certified_by": "Union Election Commission (UEC)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2031 Myanmar general election"
+     },
+     "cert_lag_days": 30,
+     "results_url": "https://www.uec.gov.mm/"
+    }
+   ],
+   "lowerHouseParties": [
+    {
+     "party": "Union Solidarity and Development Party",
+     "short": "USDP",
+     "color": "#00623D"
+    },
+    {
+     "party": "National Unity Party",
+     "short": "NUP",
+     "color": "#2188CA"
+    },
+    {
+     "party": "People's Party",
+     "short": "PP",
+     "color": "#FAFA0C"
+    },
+    {
+     "party": "Others",
+     "short": "Others",
+     "color": "#5B636B"
+    },
+    {
+     "party": "People's Pioneer Party",
+     "short": "PPP",
+     "color": "#2E3492"
+    },
+    {
+     "party": "Shan Nationalities Democratic Party",
+     "short": "S&NDP",
+     "color": "#298000"
+    },
+    {
+     "party": "Myanmar Farmers Development Party",
+     "short": "MFDP",
+     "color": "#F01A26"
+    },
+    {
+     "party": "Pa-O National Organisation",
+     "short": "Pa-O NO",
+     "color": "#28166F"
+    },
+    {
+     "party": "Independent",
+     "short": "Ind",
+     "color": "#9AA3AB"
+    },
+    {
+     "party": "Mon Unity Party",
+     "short": "Mon UP",
+     "color": "#C13830"
+    }
+   ]
+  },
+  {
+   "iso3": "MNP",
+   "country": "Northern Mariana Islands",
+   "regions": [],
+   "calendar": [
+    {
+     "type": "upper house",
+     "body": "Senate",
+     "direct": true,
+     "term_years": 2,
+     "fixed_term": true,
+     "system_note": "Nine seats, multi-member districts; six seats up in 2026 per Wikipedia snippet",
+     "last": {
+      "date": "2026-11-03",
+      "name": "2026 Northern Mariana Islands general election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Senate election (November 2028, expected)"
+     },
+     "cert_lag_days": 14,
+     "results_url": null
+    }
+   ],
+   "lowerHouseParties": [
+    {
+     "party": "Independent",
+     "short": "Independent",
+     "color": "#9AA3AB"
+    },
+    {
+     "party": "Republican Party (Northern Mariana Islands)",
+     "short": "Republican",
+     "color": "#E81B23"
+    },
+    {
+     "party": "Democratic Party (Northern Mariana Islands)",
+     "short": "Democratic",
+     "color": "#0044C9"
+    }
+   ]
+  }
+ ]
+}

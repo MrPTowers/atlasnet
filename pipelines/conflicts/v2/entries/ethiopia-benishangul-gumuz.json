@@ -1,0 +1,97 @@
+{
+ "id": "ethiopia-benishangul-gumuz",
+ "aliases": [],
+ "ucdp": [
+  16951
+ ],
+ "name": "Ethiopia: Benishangul-Gumuz conflict",
+ "type": "intrastate",
+ "countries": [
+  "Ethiopia"
+ ],
+ "centre": [
+  35.0,
+  10.5
+ ],
+ "start": {
+  "date": "2018-09",
+  "label": "violence between Gumuz and non-Gumuz breaks out in Kemashi and Metekel zones",
+  "src": "https://acleddata.com/update/ethiopia-situation-update-11-june-2025"
+ },
+ "roots": {
+  "date": "1991",
+  "label": "Metekel, until then part of Gojjam province, is placed outside what became the Amhara region, leaving a disputed claim",
+  "src": "https://www.ecoi.net/en/file/local/2087734/PRF+Conflict+Trends+Analysis_Benishangul+Gumuz+.pdf"
+ },
+ "phase": {
+  "date": "2022",
+  "label": "conflict escalates to a level of near warfare, with most rural parts of Metekel under Gumuz militia or OLA control in April and May",
+  "src": "https://www.ecoi.net/en/file/local/2087734/PRF+Conflict+Trends+Analysis_Benishangul+Gumuz+.pdf"
+ },
+ "summary": "Armed groups in Ethiopia's Benishangul-Gumuz Region, mostly in Metekel and Assosa zones, have clashed with government security forces since 2019, with renewed violence in 2026. In November 2026 residents reported an armed attack in Assosa zone that killed more than 65 people; the figure is unverified and the perpetrators are not confirmed in the reports reviewed.",
+ "summarySrc": [
+  "https://allafrica.com/stories/202611090550.html",
+  "https://allafrica.com/stories/202608120409.html",
+  "https://www.ecoi.net/en/file/local/2087734/PRF+Conflict+Trends+Analysis_Benishangul+Gumuz+.pdf"
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "role": "blue",
+   "basis": "The General Assembly accepted the credentials of Ethiopia's government for its 80th session (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "Government of Ethiopia (regional and federal security forces)",
+     "n": "Ethiopia",
+     "kind": "state",
+     "src": "https://www.thereporterethiopia.com/5841/"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "role": "red",
+   "basis": "Armed group fighting the government that holds Ethiopia's UN seat (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "Oromo Liberation Army (OLA, government name OLF-Shane)",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://www.ecoi.net/en/file/local/2087734/PRF+Conflict+Trends+Analysis_Benishangul+Gumuz+.pdf"
+    },
+    {
+     "name": "Benishangul People's Liberation Army (BPLA)",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://www.ecoi.net/en/file/local/2087734/PRF+Conflict+Trends+Analysis_Benishangul+Gumuz+.pdf"
+    }
+   ]
+  }
+ ],
+ "backers": [],
+ "support": [],
+ "casualties": [],
+ "control": {
+  "method": "none",
+  "asOf": null,
+  "rest": null,
+  "restSrc": null,
+  "srcName": null,
+  "src": null,
+  "licence": null,
+  "areas": []
+ },
+ "sources": [
+  "https://allafrica.com/stories/202611090550.html",
+  "https://allafrica.com/stories/202608120409.html",
+  "https://www.ecoi.net/en/file/local/2087734/PRF+Conflict+Trends+Analysis_Benishangul+Gumuz+.pdf",
+  "https://epo.acleddata.com/metekel-conflict/",
+  "https://acleddata.com/update/ethiopia-situation-update-11-june-2025",
+  "https://undocs.org/A/80/547"
+ ],
+ "frozenBasis": null,
+ "checked": "2026-12-05",
+ "notes": null
+}

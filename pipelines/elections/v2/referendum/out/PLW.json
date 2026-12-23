@@ -1,0 +1,42 @@
+{
+ "iso3": "PLW",
+ "country": "Palau",
+ "referendum": {
+  "name": "2020 Palauan constitutional referendum",
+  "date": "2020-05-01",
+  "question": "Amend Article 1 to drop the clause on straight baselines from the definition of Palau's maritime borders?",
+  "turnout": 30.95,
+  "rule": "Majority of votes cast and approval in three-fourths of the states needed",
+  "outcome": "approved",
+  "others": [],
+  "context": "",
+  "contextSource": "",
+  "newerUncertified": "",
+  "certified": "No certification found; the figures are unofficial",
+  "sourceType": "other",
+  "national": [
+   {
+    "party": "Yes",
+    "short": "Yes",
+    "pct": 96.8,
+    "votes": 4327
+   },
+   {
+    "party": "No",
+    "short": "No",
+    "pct": 3.2,
+    "votes": 143
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://islandtimes.org/national-referendum-on-natl-boundary-passed-by-all-states/",
+   "https://en.wikipedia.org/wiki/2020_Palauan_constitutional_referendum",
+   "https://sudd.ch/event.php?lang=en&id=pw012020"
+  ],
+  "notes": "Figures are unofficial: Island Times (5 May 2020) calls them unofficial results, sudd.ch marks them provisional, and no certification was found. Project owner chose to use them with a warning. 4,478 ballots cast (Yes 4,327, No 143, invalid 8) of 14,470 registered; turnout 30.95%. Approved in all 16 states per Island Times and Wikipedia, but no state figures were found, so regions are empty. Official pages tried: palauelection.org (redirects to palauelection.wordpress.com; its Drive folder lists 2024 files only), palaugov.pw (no result found), paclii.org (HTTP 403). The official-site 2024 election summary (marked unofficial) has no ballot questions; no later national referendum found."
+ },
+ "referendum_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

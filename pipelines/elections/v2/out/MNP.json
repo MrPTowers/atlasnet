@@ -1,0 +1,91 @@
+{
+ "iso3": "MNP",
+ "country": "Northern Mariana Islands",
+ "legislative": {
+  "name": "2026 Northern Mariana Islands general election (House of Representatives)",
+  "date": "2026-11-03",
+  "body": "House of Representatives (Commonwealth Legislature)",
+  "vote": "candidate votes in the seven House districts, summed by party label (multi-member block voting)",
+  "certified": "2026-11-06, Commonwealth Election Commission",
+  "national": [
+   {
+    "party": "Independent",
+    "short": "Independent",
+    "pct": 47.63,
+    "votes": 19469,
+    "color": "#9AA3AB"
+   },
+   {
+    "party": "Republican Party (Northern Mariana Islands)",
+    "short": "Republican",
+    "pct": 39.94,
+    "votes": 16326,
+    "color": "#E81B23"
+   },
+   {
+    "party": "Democratic Party (Northern Mariana Islands)",
+    "short": "Democratic",
+    "pct": 12.44,
+    "votes": 5084,
+    "color": "#0044C9"
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://www.votecnmi.gov.mp/general-election-2026.php",
+   "https://en.wikipedia.org/wiki/2026_Northern_Mariana_Islands_general_election"
+  ],
+  "notes": "Re-read the official CEC page (Official General Election Results, certified 6 Nov 2026): the 37 House candidates' votes in the 7 districts were parsed and summed by party label: Independent 19,469, Republican 16,326, Democrat 5,084 (total 40,879) = current file, no changes. Shares are of total candidate votes (block voting, several votes per ballot). 'Non-Partisan' rows are municipal council and not used. Regions {}: only Rota (District 7, 962 votes) and Tinian (District 6, 909 votes) map cleanly to a region (1,871 of 40,879 votes, well under half). District 4 is 'Saipan & Northern Islands' and the CEC gives one combined result; its Northern Islands election-day column (ED4D) is blank, but early and absentee votes are not split, so Saipan (districts 1-5, 39,008 votes) could only be filled by inferring that no Northern Islands voter voted early or absentee. Not inferred, so national only. Owner decision open: fill Saipan from districts 1-5 and leave Northern Islands empty?",
+  "sourceType": "official"
+ },
+ "presidential": {
+  "name": "2026 Northern Mariana Islands gubernatorial election",
+  "date": "2026-11-20",
+  "round": "runoff (second round)",
+  "body": "Governor",
+  "vote": "direct vote for governor and lieutenant governor on one ticket; runoff between the top two of the 3 Nov 2026 first round",
+  "certified": "2026-12-04, Commonwealth Election Commission",
+  "sourceType": "official",
+  "national": [
+   {
+    "party": "Republican Party (Northern Mariana Islands)",
+    "short": "Torres",
+    "candidate": "Ralph Torres",
+    "pct": 53.08,
+    "votes": 6405,
+    "color": "#E81B23"
+   },
+   {
+    "party": "Independent",
+    "short": "Attao",
+    "candidate": "Blas Jonathan Tenorio Attao",
+    "pct": 46.92,
+    "votes": 5662,
+    "color": "#9AA3AB"
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://www.votecnmi.gov.mp/general-election-2026.php",
+   "https://en.wikipedia.org/wiki/2026_Northern_Mariana_Islands_gubernatorial_election"
+  ],
+  "notes": "Replaces the 2022 election: the CEC page now reads 'Official Run-Off Election Results, November 20, 2026, Certified on December 4, 2026': Torres/Jones (Republican) 6,405 votes 53.1%, Attao/Villagomez (Independent) 5,662 votes 46.9%, 12,067 counted (the Wikipedia page gives the same figures). Shares computed from votes. Regions {}: the early-voting (Torres 3,933 / Attao 2,990) and absentee (156 / 116) columns are territory-wide totals, about half of all votes, so election-day columns by district cannot be turned into island totals."
+ },
+ "changes": [
+  {
+   "election": "presidential",
+   "what": "replaced 2022 gubernatorial runoff with 2026 gubernatorial runoff (certified 2026-12-04)",
+   "old": null,
+   "new": null,
+   "source": "https://www.votecnmi.gov.mp/general-election-2026.php"
+  },
+  {
+   "election": "legislative",
+   "what": "sourceType set to official (CEC figures re-read, all match)",
+   "old": null,
+   "new": null,
+   "source": "https://www.votecnmi.gov.mp/general-election-2026.php"
+  }
+ ],
+ "checked": "2026-12-22"
+}

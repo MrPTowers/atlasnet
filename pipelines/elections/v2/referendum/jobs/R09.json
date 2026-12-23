@@ -1,0 +1,539 @@
+{
+ "job": "R09",
+ "countries": [
+  {
+   "iso3": "BGR",
+   "country": "Bulgaria",
+   "regions": [
+    {
+     "id": "BG-02",
+     "name": "Burgas",
+     "also": [
+      "Bourgas",
+      "Бургас"
+     ]
+    },
+    {
+     "id": "BG-28",
+     "name": "Yambol",
+     "also": [
+      "Jambol",
+      "Jamboli",
+      "Oblast Yambol",
+      "Ямбол"
+     ]
+    },
+    {
+     "id": "BG-26",
+     "name": "Haskovo",
+     "also": [
+      "Khaskovo",
+      "Oblast Khaskovo",
+      "Хасково"
+     ]
+    },
+    {
+     "id": "BG-05",
+     "name": "Vidin",
+     "also": [
+      "Oblast Vidin",
+      "Видин"
+     ]
+    },
+    {
+     "id": "BG-14",
+     "name": "Pernik",
+     "also": [
+      "Перник"
+     ]
+    },
+    {
+     "id": "BG-23",
+     "name": "Sofia",
+     "also": [
+      "Sofija",
+      "Sofiya"
+     ]
+    },
+    {
+     "id": "BG-12",
+     "name": "Montana",
+     "also": [
+      "Mihailovgrad",
+      "Mikhaylovgrad",
+      "Oblast Montana",
+      "Монтана"
+     ]
+    },
+    {
+     "id": "BG-10",
+     "name": "Kyustendil",
+     "also": [
+      "Keustendil",
+      "Kjustendil",
+      "Oblast Kyustendil",
+      "Кюстендил"
+     ]
+    },
+    {
+     "id": "BG-01",
+     "name": "Blagoevgrad",
+     "also": [
+      "Cuma-i Bala",
+      "Gorna Cumaya",
+      "Gorna Djumaya",
+      "Gorna Dzhumaya",
+      "Благоевград"
+     ]
+    },
+    {
+     "id": "BG-19",
+     "name": "Silistra",
+     "also": [
+      "Oblast Silistra",
+      "Силистра"
+     ]
+    },
+    {
+     "id": "BG-18",
+     "name": "Ruse",
+     "also": [
+      "Oblast Ruse",
+      "Russe",
+      "Rustchuk",
+      "Ruščuk",
+      "Русенска"
+     ]
+    },
+    {
+     "id": "BG-08",
+     "name": "Dobrich",
+     "also": [
+      "Oblast Dobrich",
+      "Tolbukhin",
+      "Добрич"
+     ]
+    },
+    {
+     "id": "BG-06",
+     "name": "Vratsa",
+     "also": [
+      "Oblast Vratsa",
+      "Vraca",
+      "Враца"
+     ]
+    },
+    {
+     "id": "BG-15",
+     "name": "Pleven",
+     "also": [
+      "Oblast Pleven",
+      "Plevila",
+      "Plevna",
+      "Plyeven",
+      "Плевенска"
+     ]
+    },
+    {
+     "id": "BG-04",
+     "name": "Veliko Tarnovo",
+     "also": [
+      "Gorna Orjahovica",
+      "Gorna Oryahovitsa",
+      "Oblast Veliko Turnovo",
+      "Tirnovo",
+      "Trnova",
+      "Turnovo"
+     ]
+    },
+    {
+     "id": "BG-09",
+     "name": "Kardzhali",
+     "also": [
+      "Kirjali",
+      "Kurdjali",
+      "Kârdžali",
+      "Oblast Kurdzhali",
+      "Кърджалийска"
+     ]
+    },
+    {
+     "id": "BG-21",
+     "name": "Smolyan",
+     "also": [
+      "Oblast Smolyan",
+      "Smoljan",
+      "Смолян"
+     ]
+    },
+    {
+     "id": "BG-03",
+     "name": "Varna",
+     "also": [
+      "Stalin",
+      "Варна"
+     ]
+    },
+    {
+     "id": "BG-16",
+     "name": "Plovdiv",
+     "also": [
+      "Philippopolis",
+      "Пловдив"
+     ]
+    },
+    {
+     "id": "BG-24",
+     "name": "Stara Zagora",
+     "also": [
+      "Oblast Stara Zagora",
+      "Стара Загора"
+     ]
+    },
+    {
+     "id": "BG-20",
+     "name": "Sliven",
+     "also": [
+      "Oblast Sliven",
+      "Slivno",
+      "Сливен"
+     ]
+    },
+    {
+     "id": "BG-27",
+     "name": "Shumen",
+     "also": [
+      "Kolarovgrad",
+      "Oblast Shumen",
+      "Šumen",
+      "Šumla",
+      "Шумен"
+     ]
+    },
+    {
+     "id": "BG-17",
+     "name": "Razgrad",
+     "also": [
+      "Oblast Razgrad",
+      "Разград"
+     ]
+    },
+    {
+     "id": "BG-25",
+     "name": "Targovishte",
+     "also": [
+      "Oblast Turgovishte",
+      "Torgovishte",
+      "Tâgovište",
+      "Търговищка"
+     ]
+    },
+    {
+     "id": "BG-07",
+     "name": "Gabrovo",
+     "also": [
+      "Габрово"
+     ]
+    },
+    {
+     "id": "BG-13",
+     "name": "Pazardzhik",
+     "also": [
+      "Bazardzhik",
+      "Bazargic",
+      "Dobrici",
+      "Dobritch",
+      "Hagi Oglu",
+      "Pazardjik"
+     ]
+    },
+    {
+     "id": "BG-11",
+     "name": "Lovech",
+     "also": [
+      "Loveč",
+      "Ловеч"
+     ]
+    },
+    {
+     "id": "BG-22",
+     "name": "Grad Sofiya",
+     "also": [
+      "Sofia",
+      "Sofiya-Grad",
+      "София-град"
+     ]
+    }
+   ],
+   "lead": "2016"
+  },
+  {
+   "iso3": "BDI",
+   "country": "Burundi",
+   "regions": [
+    {
+     "id": "BI-MY",
+     "name": "Muyinga",
+     "also": [
+      "Muhinga",
+      "Muyinga Province"
+     ]
+    },
+    {
+     "id": "BI-KI",
+     "name": "Kirundo",
+     "also": [
+      "Kirundo Province"
+     ]
+    },
+    {
+     "id": "BI-NG",
+     "name": "Ngozi",
+     "also": [
+      "Ngozi Province"
+     ]
+    },
+    {
+     "id": "BI-CI",
+     "name": "Cibitoke",
+     "also": [
+      "Cibitoke Province"
+     ]
+    },
+    {
+     "id": "BI-KY",
+     "name": "Kayanza",
+     "also": [
+      "Kayanza Province"
+     ]
+    },
+    {
+     "id": "BI-CA",
+     "name": "Cankuzo",
+     "also": [
+      "Cankuzo Province"
+     ]
+    },
+    {
+     "id": "BI-RY",
+     "name": "Ruyigi",
+     "also": [
+      "Ruyigi Province"
+     ]
+    },
+    {
+     "id": "BI-RT",
+     "name": "Rutana",
+     "also": [
+      "Rutana Province"
+     ]
+    },
+    {
+     "id": "BI-MA",
+     "name": "Makamba",
+     "also": [
+      "Makamba Province"
+     ]
+    },
+    {
+     "id": "BI-BB",
+     "name": "Bubanza",
+     "also": [
+      "Bubanza Province"
+     ]
+    },
+    {
+     "id": "BI-BL",
+     "name": "Bujumbura Rural",
+     "also": [
+      "Bujumbura Rural Province"
+     ]
+    },
+    {
+     "id": "BI-BM",
+     "name": "Bujumbura Mairie",
+     "also": [
+      "Bujumbura Mairie Province"
+     ]
+    },
+    {
+     "id": "BI-BR",
+     "name": "Bururi",
+     "also": [
+      "Bururi Province"
+     ]
+    },
+    {
+     "id": "BI-GI",
+     "name": "Gitega",
+     "also": [
+      "Gitega Province",
+      "Kitega"
+     ]
+    },
+    {
+     "id": "BI-MU",
+     "name": "Muramvya",
+     "also": [
+      "Muramviya",
+      "Muramvya Province"
+     ]
+    },
+    {
+     "id": "BI-MW",
+     "name": "Mwaro",
+     "also": [
+      "Province de Mwaro"
+     ]
+    },
+    {
+     "id": "BI-KR",
+     "name": "Karuzi",
+     "also": [
+      "Karusi",
+      "Karuzi Province"
+     ]
+    }
+   ],
+   "lead": "2018 constitutional"
+  },
+  {
+   "iso3": "AZE",
+   "country": "Azerbaijan",
+   "regions": [
+    {
+     "id": "AZE-1",
+     "name": "Ganja-Gazakh Economic Region",
+     "also": [
+      "Qazakh",
+      "Qazakh Rayon",
+      "Qazax"
+     ]
+    },
+    {
+     "id": "AZE-2",
+     "name": "Kalbajar-Lachin Economic Region",
+     "also": [
+      "Kalbacar Rayonu",
+      "Kalbajar",
+      "Kəlbəcər"
+     ]
+    },
+    {
+     "id": "AZE-3",
+     "name": "Naxçıvan Autonomous Republic",
+     "also": [
+      "Sharur",
+      "Sharur Rayon",
+      "Şərur"
+     ]
+    },
+    {
+     "id": "AZE-4",
+     "name": "Shaki-Zaqatala Economic Region",
+     "also": [
+      "Balakan",
+      "Balakan Rayon",
+      "Balakən"
+     ]
+    },
+    {
+     "id": "AZE-5",
+     "name": "Guba-Khachmaz Economic Region",
+     "also": [
+      "Khachmaz",
+      "Khachmaz Rayon",
+      "Xaçmaz"
+     ]
+    },
+    {
+     "id": "AZE-6",
+     "name": "Aran Economic Region",
+     "also": [
+      "Imishli",
+      "Imishli Rayon",
+      "İmişli"
+     ]
+    },
+    {
+     "id": "AZE-7",
+     "name": "Lankaran Economic Region",
+     "also": [
+      "Cəlilabad",
+      "Jalilabad",
+      "Jalilabad Rayon"
+     ]
+    },
+    {
+     "id": "AZE-8",
+     "name": "Yukhari Garabakh Economic Region",
+     "also": [
+      "Cabrayil Rayonu",
+      "Cəbrayıl",
+      "Jabrayil"
+     ]
+    },
+    {
+     "id": "AZE-9",
+     "name": "Absheron Economic Region",
+     "also": [
+      "Khizi",
+      "Khizi Rayon",
+      "Xizı"
+     ]
+    },
+    {
+     "id": "AZE-10",
+     "name": "Daghlig Shirvan Economic Region",
+     "also": [
+      "Aghsu Rayon",
+      "Agsu",
+      "Ağsu"
+     ]
+    }
+   ],
+   "lead": "2016 constitutional"
+  },
+  {
+   "iso3": "ASM",
+   "country": "American Samoa",
+   "regions": [
+    {
+     "id": "ASM-1",
+     "name": "Western",
+     "also": [
+      "Western District"
+     ]
+    },
+    {
+     "id": "ASM-2",
+     "name": "Eastern",
+     "also": [
+      "Eastern District"
+     ]
+    },
+    {
+     "id": "ASM-3",
+     "name": "Manu's",
+     "also": [
+      "Manu'a District",
+      "Manu'a Islands"
+     ]
+    },
+    {
+     "id": "ASM-4",
+     "name": "Rose Atoll",
+     "also": []
+    },
+    {
+     "id": "ASM-5",
+     "name": "Swain's Island",
+     "also": [
+      "Swains Island"
+     ]
+    }
+   ],
+   "lead": "2022 or 2024 constitutional"
+  }
+ ]
+}

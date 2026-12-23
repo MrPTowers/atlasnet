@@ -1,0 +1,199 @@
+{
+ "job": "F4",
+ "items": [
+  {
+   "id": "yemen-houthis-vs-government-plc-forces",
+   "start": {
+    "date": "2014-09",
+    "label": "Houthi forces take the capital Sanaa and much of northwestern Yemen",
+    "src": "https://www.aljazeera.com/news/2026/9/21/a-brief-history-of-the-yemen-conflict"
+   },
+   "phase": {
+    "date": "2026-07",
+    "label": "Fighting reignites after the 2022 truce unravels; major Houthi offensive follows in late August",
+    "src": "https://www.aljazeera.com/news/2026/9/21/a-brief-history-of-the-yemen-conflict"
+   },
+   "roots": {
+    "date": "2004",
+    "label": "Houthi movement formed in Saada governorate, where it at times warred with the central government until 2014",
+    "src": "https://www.congress.gov/crs_external_products/R/PDF/R48942/R48942.3.pdf"
+   },
+   "notes": "The April 2022 UN truce sharply reduced fighting until 2026; I read it as a lull, not an end of the war (owner may see it otherwise, which would make 2026-07 the start). Saudi-led intervention: March 2015. Latest read: government offensive ongoing on 1 December 2026. The current summary mentions the STC only for Dec 2025-Jan 2026."
+  },
+  {
+   "id": "mali-war",
+   "start": {
+    "date": "2012-01-17",
+    "label": "Tuareg rebels open fire on Malian soldiers in Menaka, starting the rebellion in the north",
+    "src": "https://www.aljazeera.com/news/2012/04/03/explainer-tuareg-led-rebellion-in-north-mali/"
+   },
+   "phase": {
+    "date": "2026-04-25",
+    "label": "JNIM and the FLA launch coordinated attacks across Mali",
+    "src": "https://jamestown.org/jnim-escalates-sahelian-offensives-amid-fratricidal-war-with-issp/"
+   },
+   "roots": {
+    "date": "1963",
+    "label": "First Tuareg rebellion against the Malian state (1963-1964)",
+    "src": "https://sahelresearch.africa.ufl.edu/wp-content/uploads/sites/170/ISITA-13-001-Thurston-Lebovich.pdf"
+   },
+   "relations": {
+    "text": "JNIM and the separatist FLA have fought alongside each other against the state since April 2026 in an alliance analysts call fragile, while JNIM and the Islamic State in the Sahel are rivals that have clashed repeatedly since late August 2026.",
+    "src": "https://allafrica.com/stories/202609020329.html",
+    "src2": "https://www.dakaractu.com/Mali-plusieurs-civils-tues-a-Menaka-le-groupe-Etat-islamique-au-Sahel-est-de-plus-en-plus-fort_a279259.html"
+   },
+   "notes": "The FLA-JNIM alliance is as last reported in September 2026; I found nothing from December confirming or ending it. The JNIM-IS clash report (16 December 2026, French, local sources; says IS beat JNIM on 29 November) is at relations.src2. The JNIM blockade of Bamako is still reported in December 2026 (search result only, page not opened)."
+  },
+  {
+   "id": "burkina-faso-insurgency",
+   "start": {
+    "date": "2016",
+    "label": "Armed groups linked to al-Qaeda and the Islamic State, entering from Mali, begin the conflict",
+    "src": "https://www.hrw.org/report/2026/04/02/none-can-run-away/war-crimes-and-crimes-against-humanity-in-burkina-faso-by-all"
+   },
+   "phase": {
+    "date": "2022",
+    "label": "Violence intensifies; more than half of civilian deaths since 2016 date from after the military took power",
+    "src": "https://www.hrw.org/report/2026/04/02/none-can-run-away/war-crimes-and-crimes-against-humanity-in-burkina-faso-by-all"
+   },
+   "roots": null,
+   "notes": "Sporadic jihadist attacks date from 2015 (CTC West Point). No separate earlier origin of a dispute sourced; the UCDP 1987 'roots' is unrelated to this war and should be dropped."
+  },
+  {
+   "id": "niger-insurgency",
+   "start": {
+    "date": "2015-02-06",
+    "label": "Boko Haram launches its first major attack in Niger, on the southeastern border",
+    "src": "https://data.unhcr.org/en/news/11190"
+   },
+   "phase": {
+    "date": "2023-07",
+    "label": "Armed attacks rise after the army seizes power and French and US troops later leave",
+    "src": "https://www.aljazeera.com/news/2026/2/11/are-drones-ai-making-it-harder-to-fight-armed-groups-in-the-sahel"
+   },
+   "roots": null,
+   "notes": "Start is the Diffa (southeast) front; the western front spilled over from Mali around the same years (no opened source dates it). UCDP 1991 start belongs to an earlier, different rebellion and should be dropped."
+  },
+  {
+   "id": "nigeria-insurgency",
+   "start": {
+    "date": "2009-07",
+    "label": "Boko Haram uprising: five days of deadly violence in the northeast; its leader is killed in police custody",
+    "src": "https://www.hrw.org/report/2012/10/11/spiraling-violence/boko-haram-attacks-and-security-force-abuses-nigeria"
+   },
+   "phase": {
+    "date": "2025",
+    "label": "ISWAP and Boko Haram step up assaults on the military in the northeast",
+    "src": "https://www.aljazeera.com/news/2025/8/23/nigeria-says-it-killed-35-fighters-in-air-strikes-near-border-with-cameroon"
+   },
+   "roots": {
+    "date": "2002",
+    "label": "Mohammed Yusuf had established the group that became known as Boko Haram by this year",
+    "src": "https://www.aljazeera.com/news/2019/7/30/death-anguish-and-flickers-of-hope-10-years-of-boko-haram"
+   },
+   "notes": "The UCDP 1966 start should be dropped."
+  },
+  {
+   "id": "cameroon-far-north-insurgency",
+   "start": {
+    "date": "2014",
+    "label": "Boko Haram begins a violent campaign in Cameroon's Far North",
+    "src": "https://www.hrw.org/news/2020/07/10/cameroon-civilians-forced-do-guard-duty"
+   },
+   "phase": null,
+   "roots": {
+    "date": "2009-07",
+    "label": "Boko Haram uprising in neighbouring Nigeria",
+    "src": "https://www.hrw.org/report/2012/10/11/spiraling-violence/boko-haram-attacks-and-security-force-abuses-nigeria"
+   },
+   "notes": "No later major escalation sourced. The UCDP 1960 'roots' belongs to an earlier, unrelated insurgency."
+  },
+  {
+   "id": "myanmar-civil-war",
+   "start": {
+    "date": "1948",
+    "label": "Independence, followed by near-continuous conflict between the state and ethnic minority armed groups",
+    "src": "https://www.aljazeera.com/features/2026/3/27/who-is-fighting-in-myanmars-multi-front-civil-war"
+   },
+   "phase": {
+    "date": "2021-02",
+    "label": "Military coup triggers a nationwide civil war",
+    "src": "https://www.cfr.org/global-conflict-tracker/conflict/rohingya-crisis-myanmar"
+   },
+   "roots": null,
+   "notes": "Owner choice: the rule (continuous fighting) gives 1948; many people mean the post-coup war (2021-02)."
+  },
+  {
+   "id": "somalia-al-shabaab",
+   "start": {
+    "date": "2006-12",
+    "label": "Ethiopia invades and ousts the Islamic Courts Union; al-Shabaab turns to insurgency",
+    "src": "https://www.cfr.org/backgrounder/al-shabaab"
+   },
+   "phase": {
+    "date": "2025-02",
+    "label": "Al-Shabaab launches a counteroffensive, mainly in Middle Shabelle",
+    "src": "https://ctc.westpoint.edu/somalia-at-a-crossroads-resurgent-insurgents-fragmented-politics-and-the-uncertain-future-of-aussom/"
+   },
+   "roots": {
+    "date": "1991",
+    "label": "State collapse and civil war after Siad Barre's fall, out of which al-Shabaab's forerunner al-Itihaad emerged",
+    "src": "https://www.cfr.org/backgrounder/al-shabaab"
+   },
+   "notes": "The current phase source (EUAA) does not mention a February 2025 offensive on the page as read; replace it with the CTC one."
+  },
+  {
+   "id": "pakistan-hgb-imp-ttp",
+   "start": {
+    "date": "2004-03",
+    "label": "The army's first offensive against militants in South Waziristan",
+    "src": "https://www.newsweekpakistan.com/pakistan-vs-taliban/"
+   },
+   "phase": {
+    "date": "2022-11",
+    "label": "The TTP ends its ceasefire with the government and attacks rise",
+    "src": "https://www.aljazeera.com/news/2023/12/21/what-explains-the-dramatic-rise-in-armed-attacks-in-pakistan"
+   },
+   "roots": {
+    "date": "2002",
+    "label": "The army moves into the northwest, where foreign militants had taken refuge after the US-led invasion of Afghanistan",
+    "src": "https://www.newsweekpakistan.com/pakistan-vs-taliban/"
+   },
+   "notes": "TTP itself was founded in 2007 (alternative start). DATA ERROR: this entry's summary and side b list the Balochistan Liberation Army, which belongs to the separate Balochistan entry, not to HGB/IMP/TTP. The February 2026 Pakistan-Afghanistan 'open war' was seen in search results only and is left out."
+  },
+  {
+   "id": "haiti-gang-conflict-viv-ansanm",
+   "start": {
+    "date": "2021-07",
+    "label": "Gangs expand sharply after President Jovenel Moise is assassinated",
+    "src": "https://www.cfr.org/global-conflict-tracker/conflict/instability-haiti"
+   },
+   "phase": {
+    "date": "2024-03",
+    "label": "The Viv Ansanm alliance's offensive: police stations and two Port-au-Prince prisons stormed",
+    "src": "https://www.aljazeera.com/news/2024/3/13/who-are-haitis-gangs-and-what-do-they-want-all-you-need-to-know"
+   },
+   "roots": null,
+   "notes": "Gang violence was already rising before 2021, so the start is a judgement. Experts trace it to the Duvalier-era Tontons Macoutes (same Al Jazeera page), but no year was confirmed there, so roots is null. The name Viv Ansanm for the March 2024 attacks and the September 2023 alliance are in the CFR page."
+  },
+  {
+   "id": "balochistan-insurgency-bras",
+   "start": {
+    "date": "2004",
+    "label": "The fifth and ongoing Baloch uprising starts under General Musharraf's rule",
+    "src": "https://www.afghanistan-analysts.org/en/reports/regional-relations/the-crowded-out-conflict-pakistans-balochistan-in-its-fifth-round-of-insurgency/"
+   },
+   "phase": {
+    "date": "2026-01-31",
+    "label": "BLA coordinated attacks across Balochistan",
+    "src": "https://www.aljazeera.com/news/2026/1/31/suspected-separatists-kill-8-pakistani-policemen-in-coordinated-attacks"
+   },
+   "roots": {
+    "date": "1948-03",
+    "label": "First armed revolt after Kalat's accession to Pakistan",
+    "src": "https://www.afghanistan-analysts.org/en/reports/regional-relations/the-crowded-out-conflict-pakistans-balochistan-in-its-fifth-round-of-insurgency/"
+   },
+   "notes": "The 31 January article reports at least 33 officials and civilians and about 92 BLA fighters killed (133 fighters over 48 hours); the current phase label's 'at least 145' was not on the page as read."
+  }
+ ]
+}

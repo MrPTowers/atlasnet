@@ -1,0 +1,106 @@
+{
+ "iso3": "LSO",
+ "country": "Lesotho",
+ "legislative": {
+  "name": "2022 Lesotho general election",
+  "date": "2022-10-07",
+  "body": "National Assembly",
+  "vote": "mixed-member proportional: national party-list (PR) vote; 80 FPTP constituency seats plus 40 leveling seats",
+  "certified": "2022, Independent Electoral Commission (IEC) final seat allocation (exact certification date not stated in the source)",
+  "national": [
+   {
+    "party": "Revolution for Prosperity",
+    "short": "RfP",
+    "pct": 38.89,
+    "votes": 201478,
+    "color": "#411143"
+   },
+   {
+    "party": "Democratic Congress",
+    "short": "DC",
+    "pct": 24.81,
+    "votes": 128517,
+    "color": "#B70002"
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 10.12,
+    "votes": 52410,
+    "color": "#5B636B"
+   },
+   {
+    "party": "All Basotho Convention",
+    "short": "ABC",
+    "pct": 7.3,
+    "votes": 37809,
+    "color": "#F5D42D"
+   },
+   {
+    "party": "Basotho Action Party",
+    "short": "BAP",
+    "pct": 5.65,
+    "votes": 29285,
+    "color": "#DBB14F"
+   },
+   {
+    "party": "Alliance of Democrats",
+    "short": "AD",
+    "pct": 4.02,
+    "votes": 20843,
+    "color": "#7F0305"
+   },
+   {
+    "party": "Movement for Economic Change",
+    "short": "MEC",
+    "pct": 3.34,
+    "votes": 17281,
+    "color": "#1F4398"
+   },
+   {
+    "party": "Lesotho Congress for Democracy",
+    "short": "LCD",
+    "pct": 2.38,
+    "votes": 12326,
+    "color": "#78A22C"
+   },
+   {
+    "party": "Socialist Revolutionaries",
+    "short": "SR",
+    "pct": 2.07,
+    "votes": 10738,
+    "color": "#FC3E04"
+   },
+   {
+    "party": "Basotho National Party",
+    "short": "BNP",
+    "pct": 1.42,
+    "votes": 7367,
+    "color": "#0201F5"
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2022_Lesotho_general_election",
+   "https://iec.org.ls/2022-results",
+   "https://iec.org.ls/wp-content/uploads/2025/06/Results-Per-Party-NAE-2022.pdf",
+   "https://iec.org.ls/wp-content/uploads/2025/06/Winning-Party-Report_2022.pdf",
+   "https://en.wikipedia.org/wiki/Elections_in_Lesotho"
+  ],
+  "notes": "National figures re-read from the en.wikipedia results table (49 rows, 518,054 votes in total; every party at or above 1% listed, the rest summed as Others 52,410); all pct and votes match the file, no change. The table's source link (iec.org.ls/download/nae_2022-pr-seats-allocation/) now returns 'page not found', so no official page with these exact national figures could be opened. The IEC site's 'Results Per Party' PDF (printed 2022-10-12, excluding independents, total 515,281) and its 80 constituency result PDFs (summed: 514,136 votes) give slightly different totals (RFP 199,867 / 198,654 against 201,478), apparently the earlier constituency-ballot counts and not the final list vote, so the Wikipedia (final) figures are kept and marked wikipedia. Regions {}: the IEC publishes the list vote only nationally. The 80 constituency PDFs (official, text) could be summed into the 10 districts, but they are the constituency ballot, a different count from the national list figures shown here; mixing them would not match the national shares, so they were not used. Owner decision needed if a district map from the constituency vote is wanted (it can be built: 80 PDFs, parsed and reconciled, district totals checked). No newer election: the next general election is due in 2027. Certification date is kept from the earlier file (the IEC final seat allocation; exact date not stated in the sources opened).",
+  "sourceType": "wikipedia"
+ },
+ "presidential": null,
+ "legislative_reason": "",
+ "presidential_reason": "Lesotho is a constitutional monarchy: the head of state is the hereditary King and the Prime Minister is chosen from the National Assembly; there is no direct election of a head of state or government (en.wikipedia Elections in Lesotho lists only National Assembly elections).",
+ "changes": [
+  {
+   "election": "legislative",
+   "what": "sourceType set to wikipedia (national figures re-read; none differed)",
+   "old": null,
+   "new": null,
+   "source": "https://en.wikipedia.org/wiki/2022_Lesotho_general_election"
+  }
+ ],
+ "checked": "2026-12-22"
+}

@@ -1,0 +1,41 @@
+{
+ "iso3": "UZB",
+ "country": "Uzbekistan",
+ "referendum": {
+  "name": "2023 Uzbek constitutional referendum",
+  "date": "2023-04-30",
+  "question": "Do you accept the Constitutional Law on the Constitution of the Republic of Uzbekistan?",
+  "turnout": 84.51,
+  "rule": "50% turnout needed",
+  "outcome": "approved",
+  "others": [],
+  "context": "OSCE observers: held without genuine political pluralism or competition",
+  "contextSource": "https://www.osce.org/files/f/documents/5/e/542553.pdf",
+  "newerUncertified": "",
+  "certified": "2023-05-01, Central Election Commission of Uzbekistan (resolution No. 1245)",
+  "sourceType": "official",
+  "national": [
+   {
+    "party": "Yes",
+    "short": "Yes",
+    "pct": 90.61,
+    "votes": 15034608
+   },
+   {
+    "party": "No",
+    "short": "No",
+    "pct": 9.39,
+    "votes": 1558817
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://lex.uz/ru/docs/6449097",
+   "https://www.osce.org/files/f/documents/5/e/542553.pdf"
+  ],
+  "notes": "Figures from CEC resolution No. 1245 on lex.uz: 19,722,809 registered, 16,667,097 took part, Yes 15,034,608, No 1,558,817, invalid 73,672 (0.44%). The CEC gives 90.21% / 9.35% of all who voted; shares here are of valid votes. The resolution has no regional table and none was found (Wikipedia en/ru, a web search), so regions are empty. The 50% turnout rule is from the OSCE/ODIHR preliminary statement. Wikipedia category Referendums in Uzbekistan lists no later vote."
+ },
+ "referendum_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

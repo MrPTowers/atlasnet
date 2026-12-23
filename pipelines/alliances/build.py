@@ -1,4 +1,4 @@
-"""Merges the helper outputs into site/data/alliances.json (validated)."""
+"""Merges the helper outputs (v2/out/<group id>.json) into site/data/alliances.json (validated)."""
 import datetime, json, pathlib, sys
 
 try:
@@ -10,7 +10,7 @@ except ImportError:  # run as a script
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 HERE = ROOT / 'pipelines/alliances'
 META_KEYS = ('id', 'set', 'name', 'full', 'colour', 'hub')
-PART_KEYS = ('founded', 'hq', 'purpose', 'purposeSrc', 'predecessor', 'predecessorSrc', 'statusDefs', 'members', 'psc', 'treaties', 'sources', 'gaps')
+PART_KEYS = ('founded', 'ended', 'endedNote', 'hq', 'purpose', 'purposeSrc', 'predecessor', 'predecessorSrc', 'statusDefs', 'members', 'unmapped', 'psc', 'treaties', 'sources', 'gaps')
 # plain-language defaults (spec §5); a group's own sourced wording overrides them in the UI
 STATUS_DEFS = {
     'member': 'Full party to the treaty or organization, with every right and obligation it carries (including mutual defence where the treaty has it).',
@@ -37,12 +37,13 @@ def merge(parts, meta, territories, status_defs):
 
 
 def current_members(g, y):
-    return sorted({r['n'] for r in g['members'] if r['status'] == 'member' and year(r['from']) <= y and (r['to'] is None or year(r['to']) > y)})
+    return sorted({r.get('as') or r.get('n') or r['name'] for r in g['members'] + (g.get('unmapped') or []) if r['status'] == 'member' and year(r['from']) <= y and (r['to'] is None or year(r['to']) > y)})
 
 
 if __name__ == '__main__':
     names = {f['properties']['n'] for f in json.loads((ROOT / 'site/data/countries.json').read_text(encoding='utf-8'))['features']}
-    parts = [json.loads(p.read_text(encoding='utf-8')) for p in sorted((HERE / 'helper_out').glob('*.json'))]
+    # v2/out/<group id>.json (2026-12 redo, checked by v2/validate.py) replaced the first-generation helper_out/ parts
+    parts = [{'groups': {p.stem: json.loads(p.read_text(encoding='utf-8'))}} for p in sorted((HERE / 'v2/out').glob('*.json'))]
     meta = json.loads((HERE / 'groups.json').read_text(encoding='utf-8'))
     ter = json.loads((HERE / 'territories.json').read_text(encoding='utf-8'))
     data = merge(parts, meta, ter, STATUS_DEFS)

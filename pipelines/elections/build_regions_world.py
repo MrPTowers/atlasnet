@@ -23,10 +23,17 @@ BY_REGION_FIELD = {'SVN', 'LVA', 'MKD', 'AZE', 'UGA', 'LKA', 'GIN', 'MWI', 'HKG'
 NATIONAL_ONLY = {'MLT', 'NPL', 'BHS', 'AIA', 'VNM', 'LAO'}
 RENAME = {'Næ̆gĕnahira paḷāta': 'Eastern', 'Uturu paḷāta': 'Northern', 'Vayamba paḷāta': 'North Western', 'Basnāhira paḷāta': 'Western',
           'Dakuṇu paḷāta': 'Southern', 'Sabaragamuva paḷāta': 'Sabaragamuwa', 'Ūva paḷāta': 'Uva', 'Madhyama paḷāta': 'Central',
-          'Uturumæ̆da paḷāta': 'North Central', 'Repuplika Srpska': 'Republika Srpska'}
+          'Uturumæ̆da paḷāta': 'North Central', 'Repuplika Srpska': 'Republika Srpska',
+          'Spodnjeposavska': 'Posavska', 'Notranjsko-kraška': 'Primorsko-notranjska'}
 # admin-1 units Natural Earth files under another country: Crimea (UA-43) and Sevastopol (UA-40) are under Russia there, while UN GA
 # resolution 68/262 affirms Ukraine's borders; Conflict mode's Russia-Ukraine control areas (data/conflicts/control.json) need them in UKR.json
 EXTRA = {'UKR': ('UA-43', 'UA-40')}
+MOVED = {i for v in EXTRA.values() for i in v}  # ... and not in the file of the country Natural Earth lists them under
+# Natural Earth files these Slovenian municipalities under the wrong (or pre-2015) statistical region; official regions per SURS / DVK sums.
+# Keyed by adm1_code because the source has two pieces of Krško (one spelled Krsko).
+REGION_FIX = {'SVN-1047': 'Podravska', 'SVN-213': 'Spodnjeposavska', 'SVN-980': 'Spodnjeposavska', 'SVN-939': 'Spodnjeposavska', 'SVN-961': 'Zasavska'}
+# Natural Earth gives Serbia's Rasina district the name of its neighbour Pomoravlje, which merged the two
+NAME_FIX = {'SRB-833': 'Rasinski'}
 IRL_PROV = {'Connacht': ['Galway', 'Leitrim', 'Mayo', 'Roscommon', 'Sligo'], 'Ulster': ['Cavan', 'Donegal', 'Monaghan']}
 
 def pop(name):
@@ -51,6 +58,7 @@ def fix_dateline(geom):
     return MultiPolygon(out) if len(out) > 1 else out[0]
 
 def group_key(a3, p, counties):
+    if p.get('adm1_code') in REGION_FIX: p['region'] = REGION_FIX[p['adm1_code']]
     if a3 in BY_REGION_FIELD and p.get('region'): return RENAME.get(p['region'].strip(), p['region'].strip())
     if a3 == 'HUN' and p.get('type_en') == 'Urban county':
         pt = shape(p['_g']).representative_point()
@@ -69,12 +77,13 @@ for name, c in cal.items():
         if a3 not in ONLY: continue
     elif a3 in done or not any(e.get('direct') and e.get('type') in ('legislative', 'presidential', 'governor') for e in c['elections']): continue
     code = NE_CODE.get(a3, a3)
-    fs = feats.get(code, []) + [f for k, v in feats.items() if k != code for f in v if f['properties'].get('iso_3166_2') in EXTRA.get(a3, ())]
+    fs = [f for f in feats.get(code, []) if a3 in EXTRA or f['properties'].get('iso_3166_2') not in MOVED] + [f for k, v in feats.items() if k != code for f in v if f['properties'].get('iso_3166_2') in EXTRA.get(a3, ())]
     if a3 == 'HRV':  # Natural Earth labels Pozega-Slavonia as a second Brod-Posavina; the northern one is Pozega
         dup = sorted([f for f in fs if f['properties']['iso_3166_2'] == 'HR-12'], key=lambda f: -shape(f['geometry']).centroid.y)
         if len(dup) == 2:
             dup[0]['properties'] = {**dup[0]['properties'], 'iso_3166_2': 'HR-11', 'name': 'Požeško-Slavonska', 'name_alt': 'Požega-Slavonia', 'name_en': 'Požega-Slavonia County', 'gn_name': '', 'name_local': ''}
-    for f in fs: f['properties']['_g'] = f['geometry']
+    for f in fs:
+        f['properties']['_g'] = f['geometry']; f['properties']['name'] = NAME_FIX.get(f['properties'].get('adm1_code'), f['properties'].get('name'))
     counties = [(f['properties']['name'], shape(f['geometry'])) for f in fs if a3 == 'HUN' and f['properties'].get('type_en') != 'Urban county']
     groups = collections.OrderedDict()
     for f in fs:

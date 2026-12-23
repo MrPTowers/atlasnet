@@ -1,0 +1,108 @@
+{
+ "id": "gccps",
+ "founded": "1982-11",
+ "ended": null,
+ "hq": "King Khalid Military City, Hafar al-Batin, Saudi Arabia",
+ "purpose": "A joint force of the six Gulf Cooperation Council states meant to reinforce their national armies. The 2000 Joint Defence Agreement treats an attack on one member as an attack on all; the force has since become the land command of the GCC Unified Military Command.",
+ "purposeSrc": "https://defencearabia.com/en/peninsula-shield-force-gcc-en/",
+ "predecessor": null,
+ "predecessorSrc": null,
+ "statusDefs": {},
+ "members": [
+  {
+   "n": "Bahrain",
+   "status": "member",
+   "from": "1982-11",
+   "to": null,
+   "note": "Founding member: the GCC Supreme Council approved the force at its Manama summit in November 1982; first joint exercise 1983.",
+   "src": "https://fanack.com/gulf-cooperation-council/",
+   "wiki": false
+  },
+  {
+   "n": "Kuwait",
+   "status": "member",
+   "from": "1982-11",
+   "to": null,
+   "note": "Founding member: the GCC Supreme Council approved the force at its Manama summit in November 1982; first joint exercise 1983.",
+   "src": "https://fanack.com/gulf-cooperation-council/",
+   "wiki": false
+  },
+  {
+   "n": "Oman",
+   "status": "member",
+   "from": "1982-11",
+   "to": null,
+   "note": "Founding member: the GCC Supreme Council approved the force at its Manama summit in November 1982; first joint exercise 1983.",
+   "src": "https://fanack.com/gulf-cooperation-council/",
+   "wiki": false
+  },
+  {
+   "n": "Qatar",
+   "status": "member",
+   "from": "1982-11",
+   "to": null,
+   "note": "Founding member: the GCC Supreme Council approved the force at its Manama summit in November 1982; first joint exercise 1983.",
+   "src": "https://fanack.com/gulf-cooperation-council/",
+   "wiki": false
+  },
+  {
+   "n": "Saudi Arabia",
+   "status": "member",
+   "from": "1982-11",
+   "to": null,
+   "note": "Founding member: the GCC Supreme Council approved the force at its Manama summit in November 1982; first joint exercise 1983.",
+   "src": "https://fanack.com/gulf-cooperation-council/",
+   "wiki": false
+  },
+  {
+   "n": "United Arab Emirates",
+   "status": "member",
+   "from": "1982-11",
+   "to": null,
+   "note": "Founding member: the GCC Supreme Council approved the force at its Manama summit in November 1982; first joint exercise 1983.",
+   "src": "https://fanack.com/gulf-cooperation-council/",
+   "wiki": false
+  }
+ ],
+ "unmapped": [],
+ "treaties": [
+  {
+   "name": "GCC Joint Defence Agreement",
+   "signed": "2000-12-31",
+   "inForce": null,
+   "ended": null,
+   "partners": [
+    "Bahrain",
+    "Kuwait",
+    "Oman",
+    "Qatar",
+    "Saudi Arabia",
+    "United Arab Emirates"
+   ],
+   "note": "Signed at the Manama summit. Ratified by Oman by Royal Decree 81/2001. Amended in January 2021 to rename the Joint Peninsula Shield Forces Command as the GCC Unified Military Command. Entry into force date not sourced.",
+   "src": "https://www.albawaba.net/news/gulf-arab-states-seal-joint-defense-pact-gcc-summit"
+  }
+ ],
+ "psc": [],
+ "officialCount": null,
+ "officialCountSrc": null,
+ "sources": [
+  "https://fanack.com/gulf-cooperation-council/",
+  "https://defencearabia.com/en/peninsula-shield-force-gcc-en/",
+  "https://www.thenationalnews.com/uae/defensive-shield-for-the-gulf-created-in-1982-1.418896",
+  "https://thepeninsulaqatar.com/article/29/06/2015/gulf-military-structures-a-step-forward",
+  "https://bahrainmirror.com/en/news/58993.html",
+  "https://www.albawaba.net/news/gulf-arab-states-seal-joint-defense-pact-gcc-summit",
+  "https://decree.om/2001/rd20010081",
+  "https://www.globalsecurity.org/military/world/gulf/gcc.htm"
+ ],
+ "changes": [
+  "founded 1984 -> 1982-11: the Supreme Council approved the force in November 1982 (Fanack, Defence Arabia, The National, The Peninsula); 1983 was the first exercise, and some accounts give 1984.",
+  "All six rows: from 1984 -> 1982-11; source moved from Wikipedia to Fanack.",
+  "purpose and hq rewritten from Defence Arabia; no longer sourced to Wikipedia.",
+  "Added the Joint Defence Agreement (signed 2000-12-31) to treaties.",
+  "Unified Military Command: decided December 2013, with the force as its land command (Defence Arabia); Joint Defence Agreement wording changed January 2021 (Bahrain Mirror, quoting the Al-Ula communique)."
+ ],
+ "gaps": "The GCC secretariat site (gcc-sg.org) returned 403, as did Britannica, MEI, FPRI and Al Jazeera Studies; none was worked around, and no member government page stating the dates was found. So no exact day is given for the November 1982 decision (the validator warns on all six rows), and officialCount is null because no page from the group itself could be opened; the secondary sources all give six states. The accounts differ on when the force became operational (1983 first exercise; 1984 or 1985 in others). The entry into force of the Joint Defence Agreement was not found. No source read reports any formal suspension of a member, including during the 2017-2021 Qatar dispute, but that point was not searched separately.",
+ "checked": "2026-12-22"
+}

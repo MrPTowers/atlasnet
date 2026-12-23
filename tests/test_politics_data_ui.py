@@ -26,6 +26,10 @@ def page(browser):  # noqa: F811
 
 
 def test_every_country_politics_tab(page):
+    # politics.json loads on demand: wait for it once, or the first country is checked before its data arrives
+    n0, d0 = next((n, d) for n, d in POL.items() if ((d.get('leaders') or {}).get('headOfState') or {}).get('name'))
+    page.evaluate('n=>{__atlas.S.ctab="politics";__atlas.openCountry(n,false)}', n0)
+    page.wait_for_function('t=>(document.querySelector("#card")?.innerText||"").includes(t)', arg=d0['leaders']['headOfState']['name'], timeout=20000)
     bad = []
     for n, d in POL.items():
         page.evaluate('n=>{__atlas.S.ctab="politics";__atlas.openCountry(n,false)}', n)

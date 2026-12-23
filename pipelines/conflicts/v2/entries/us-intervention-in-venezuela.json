@@ -1,0 +1,103 @@
+{
+ "id": "us-intervention-in-venezuela",
+ "aliases": [],
+ "ucdp": [
+  277
+ ],
+ "name": "US intervention in Venezuela",
+ "type": "interstate",
+ "countries": [
+  "Venezuela"
+ ],
+ "centre": [
+  -66.9,
+  10.5
+ ],
+ "start": {
+  "date": "2026-01-03",
+  "label": "US forces strike Caracas and capture Nicolas Maduro (Operation Absolute Resolve)",
+  "src": "https://www.wlrn.org/americas/2026-01-03/a-timeline-of-the-us-militarys-buildup-and-strikes-against-venezuela-leading-to-maduros-capture"
+ },
+ "roots": {
+  "date": "2025-09-02",
+  "label": "first US strike on an alleged drug boat, the start of the US military campaign against Venezuela-linked targets",
+  "src": "https://www.wlrn.org/americas/2026-01-03/a-timeline-of-the-us-militarys-buildup-and-strikes-against-venezuela-leading-to-maduros-capture"
+ },
+ "phase": {
+  "date": "2026-03-05",
+  "label": "US and Venezuela re-establish diplomatic relations; interim president Delcy Rodriguez recognised by the US on 2026-03-08",
+  "src": "https://www.euaa.europa.eu/venezuela-country-focus/18-aftermath-us-intervention"
+ },
+ "summary": "The United States carried out a military operation in Caracas on 3 January 2026 that captured President Nicolas Maduro and his wife, who were flown to New York. Delcy Rodriguez was sworn in as interim president, and the US and Venezuela restored diplomatic relations in March 2026. Elections have not been scheduled; an interim government figure said in April 2026 they would be held when the time is right.",
+ "summarySrc": [
+  "https://www.wlrn.org/americas/2026-01-03/a-timeline-of-the-us-militarys-buildup-and-strikes-against-venezuela-leading-to-maduros-capture",
+  "https://www.euaa.europa.eu/venezuela-country-focus/18-aftermath-us-intervention",
+  "https://www.cfr.org/article/operation-southern-spear-us-military-campaign-targeting-venezuela"
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "role": "grey1",
+   "basis": null,
+   "basisSrc": null,
+   "parties": [
+    {
+     "name": "United States armed forces",
+     "n": "United States",
+     "kind": "state",
+     "src": "https://www.wlrn.org/americas/2026-01-03/a-timeline-of-the-us-militarys-buildup-and-strikes-against-venezuela-leading-to-maduros-capture"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "role": "grey2",
+   "basis": null,
+   "basisSrc": null,
+   "parties": [
+    {
+     "name": "Venezuelan armed forces and government",
+     "n": "Venezuela",
+     "kind": "state",
+     "src": "https://www.euaa.europa.eu/venezuela-country-focus/18-aftermath-us-intervention"
+    }
+   ]
+  }
+ ],
+ "backers": [],
+ "support": [],
+ "casualties": [
+  {
+   "type": "military_killed",
+   "value": 47,
+   "low": null,
+   "high": null,
+   "period": "3 Jan 2026 operation in Caracas",
+   "asOf": "2026-01-16",
+   "srcName": "Venezuelan defence minister, reported 16 Jan 2026 (as relayed by EUAA country focus)",
+   "src": "https://www.euaa.europa.eu/venezuela-country-focus/18-aftermath-us-intervention"
+  }
+ ],
+ "control": {
+  "method": "none",
+  "asOf": null,
+  "rest": null,
+  "restSrc": null,
+  "srcName": null,
+  "src": null,
+  "licence": null,
+  "areas": []
+ },
+ "sources": [
+  "https://www.wlrn.org/americas/2026-01-03/a-timeline-of-the-us-militarys-buildup-and-strikes-against-venezuela-leading-to-maduros-capture",
+  "https://www.cfr.org/article/operation-southern-spear-us-military-campaign-targeting-venezuela",
+  "https://www.euaa.europa.eu/venezuela-country-focus/18-aftermath-us-intervention",
+  "https://www.npr.org/2026/01/06/nx-s1-5667052/u-s-faces-broad-condemnation-for-actions-in-venezuela-during-u-n-emergency-meeting",
+  "https://www.securitycouncilreport.org/whatsinblue/2026/01/venezuela-emergency-meeting.php",
+  "https://www.ungeneva.org/en/news-media/news/2026/01/114552/venezuelas-people-must-be-heard-insists-un-human-rights-chief",
+  "https://airwars.org/civilian-casualties/usven260103c-january-3-2026/"
+ ],
+ "frozenBasis": null,
+ "checked": "2026-12-05",
+ "notes": null
+}

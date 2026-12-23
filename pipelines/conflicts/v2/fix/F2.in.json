@@ -1,0 +1,174 @@
+{
+ "job": "F2",
+ "items": [
+  {
+   "id": "cyprus-turkish-military-presence-in-the-north",
+   "ask": "finding, start",
+   "current": [
+    {
+     "name": "Cyprus: Turkish military presence in the north",
+     "countries": [
+      "Cyprus"
+     ],
+     "start": {
+      "date": "1974-07-20",
+      "label": "Turkey launches a military operation on the north coast of Cyprus; about 36% of the island comes under Turkish control",
+      "src": "https://www.euronews.com/2025/07/20/cyprus-marks-51-years-since-turkish-invasion-that-led-to-island-nations-partition"
+     },
+     "roots": null,
+     "phase": null,
+     "summary": "Turkish forces have occupied the north of Cyprus since the 1974 military operation, and the island has remained divided along a UN-monitored buffer zone. UNFICYP's mandate was renewed to 31 January 2027 in January 2026, and the UN has renewed efforts to restart peace talks.",
+     "sides": [
+      {
+       "id": "a",
+       "role": "grey1",
+       "parties": [
+        "Republic of Cyprus (government)"
+       ]
+      },
+      {
+       "id": "b",
+       "role": "grey2",
+       "parties": [
+        "Turkish armed forces in northern Cyprus"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "western-sahara",
+   "ask": "finding (for example General Assembly resolutions 34/37 and 35/19), start, and `summary` with summarySrc on the state of the UN mission after 31 October 2026",
+   "current": [
+    {
+     "name": "Western Sahara",
+     "countries": [
+      "Western Sahara"
+     ],
+     "start": null,
+     "roots": null,
+     "phase": null,
+     "summary": "Morocco administers most of Western Sahara, and the Frente POLISARIO contests that control. On 30 October 2026 the Security Council failed to adopt a MINURSO renewal, and the mandate was set to expire on 31 October 2026; the future of the mission is uncertain.",
+     "sides": [
+      {
+       "id": "a",
+       "role": "grey1",
+       "parties": [
+        "Morocco"
+       ]
+      },
+      {
+       "id": "b",
+       "role": "grey2",
+       "parties": [
+        "Frente POLISARIO"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "abkhazia-and-south-ossetia-georgia",
+   "ask": "finding (also the ICJ and the yearly General Assembly resolution on displaced persons), start, phase, roots",
+   "current": [
+    {
+     "name": "Abkhazia and South Ossetia (Georgia)",
+     "countries": [
+      "Georgia"
+     ],
+     "start": null,
+     "roots": null,
+     "phase": null,
+     "summary": "Abkhazia and the Tskhinvali region (South Ossetia) have been outside Georgian government control since the early 1990s and the 2008 war. The General Assembly resolution adopted on 4 June 2026 concerns the status and return of internally displaced persons and refugees from these regions; Georgia registered nearly 300,000 IDPs in Georgia, per the debate record.",
+     "sides": [
+      {
+       "id": "a",
+       "role": "grey1",
+       "parties": [
+        "Georgia"
+       ]
+      },
+      {
+       "id": "b",
+       "role": "grey2",
+       "parties": [
+        "De facto authorities of Abkhazia and the Tskhinvali region/South Ossetia"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "transnistria-moldova",
+   "ask": "finding (General Assembly resolution 72/282 and later), start, phase, roots",
+   "current": [
+    {
+     "name": "Transnistria (Moldova)",
+     "countries": [
+      "Moldova"
+     ],
+     "start": null,
+     "roots": null,
+     "phase": null,
+     "summary": "Russian forces (the Operational Group of Russian Forces) remain in Transnistria, a region of Moldova that its de facto authorities run outside Chisinau's control. In April 2026 Moldova declared the group's senior officers persona non grata; the 2018 General Assembly resolution calls for their withdrawal.",
+     "sides": [
+      {
+       "id": "a",
+       "role": "grey1",
+       "parties": [
+        "Moldova"
+       ]
+      },
+      {
+       "id": "b",
+       "role": "grey2",
+       "parties": [
+        "Operational Group of Russian Forces"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dr-congo-afc-m23-conflict",
+   "ask": "finding on Rwanda's forces (for example Security Council resolution 2773 of 2025 and later), start, phase, roots; also `rwanda`: is Rwanda named in a resolution as having forces in DR Congo, quote and src",
+   "current": [
+    {
+     "name": "DR Congo: AFC/M23 conflict",
+     "countries": [
+      "DR Congo",
+      "Burundi"
+     ],
+     "start": {
+      "date": "2025-01",
+      "label": "AFC/M23 advances on Goma and Bukavu, east DR Congo (rebels resume attacks, Feb 2025 report)",
+      "src": "https://www.aljazeera.com/news/2025/2/11/m23-rebels-resume-attacks-in-dr-congo-after-two-day-pause"
+     },
+     "roots": null,
+     "phase": null,
+     "summary": "The Congolese army and allied forces, including Burundian troops and local Wazalendo militias, fight the AFC/M23 rebel coalition in eastern DR Congo. Rebels have held parts of North and South Kivu, including Goma and Bukavu, since early 2025, and fighting moved toward Uvira in December 2025 and into Tshopo Province in March 2026. Peace deals signed in Washington and Doha did not stop the fighting, and UNHCR reports continued insecurity through July 2026.",
+     "sides": [
+      {
+       "id": "a",
+       "role": "blue",
+       "parties": [
+        "Government of DR Congo"
+       ]
+      },
+      {
+       "id": "b",
+       "role": "red",
+       "parties": [
+        "AFC/M23"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

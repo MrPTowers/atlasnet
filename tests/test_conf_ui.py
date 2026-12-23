@@ -335,3 +335,24 @@ def test_dossier_counts_as_open_side_and_escape_closes(page):
     page.keyboard.press('Escape')
     page.wait_for_timeout(200)
     assert page.evaluate('__atlas.S.conf.sel') is None
+
+
+def test_merged_conflict_alias_and_records(browser):
+    """a merged conflict opens under its old id, collects stories tagged with it, and shows the UCDP records it adds up"""
+    fix = json.loads(json.dumps(FIX))
+    fix['aliases'] = {'sudan-old-front': 'sudan-war'}
+    s = fix['conflicts'][1]
+    s['records'] = [{'id': 1, 'deaths': 12000, 'src': S + 'u1'}, {'id': 2, 'deaths': 269, 'src': S + 'u2'}]
+    s['checked'] = '2026-12-05'
+    s['stopped'] = {'date': '2026-01-10', 'text': 'ceasefire', 'src': S}
+    s['sides'][1]['editorial'] = True
+    news = {**NEWS, 'days': [{'date': '2026-12-03', 'stories': [{**NEWS_STORY, 'id': 'darfur', 'headline': 'Darfur story', 'conflict': ['sudan-old-front', 'sudan-war']}]}]}
+    pg = boot(browser, conf=fix, news=news)
+    mode(pg, 'conf')
+    select(pg, 'sudan-war')
+    t = pg.inner_text('#card')
+    assert 'as 2 conflicts' in t and '12,000 + 269' in t and 'Darfur story' in t and 'Last researched 5 Dec 2026' in t
+    assert 'Fighting stopped 10 Jan 2026: ceasefire' in t and t.count('Socialist analysis, opinion') == 1
+    assert pg.evaluate("()=>__atlas.conf.data().byId['sudan-old-front'].id") == 'sudan-war'
+    assert pg.evaluate("()=>document.querySelectorAll('#list [data-conf]').length||__atlas.conf.data().conflicts.length") == 4
+    pg.context.close()

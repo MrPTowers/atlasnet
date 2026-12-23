@@ -1,0 +1,3409 @@
+{
+ "iso3": "JPN",
+ "country": "Japan",
+ "senate": {
+  "name": "2025 Japanese House of Councillors election",
+  "date": "2025-07-20",
+  "body": "House of Councillors",
+  "vote": "National proportional list vote",
+  "scope": "125 of 248 seats: 50 list, 75 district",
+  "notUp": [],
+  "flags": [],
+  "newerUncertified": "",
+  "certified": "2025, Ministry of Internal Affairs and Communications 結果調 (final compilation; date not stated)",
+  "sourceType": "official",
+  "national": [
+   {
+    "party": "Liberal Democratic Party (Japan)",
+    "short": "LDP",
+    "pct": 21.64,
+    "votes": 12808307,
+    "color": "#D7003A"
+   },
+   {
+    "party": "Democratic Party For the People",
+    "short": "DPP",
+    "pct": 12.88,
+    "votes": 7620493,
+    "color": "#FFBA00"
+   },
+   {
+    "party": "Sanseitō",
+    "short": "Sanseito",
+    "pct": 12.55,
+    "votes": 7425054,
+    "color": "#EE7300"
+   },
+   {
+    "party": "Constitutional Democratic Party of Japan",
+    "short": "CDP",
+    "pct": 12.5,
+    "votes": 7397457
+   },
+   {
+    "party": "Komeito",
+    "short": "Komeito",
+    "pct": 8.8,
+    "votes": 5210569
+   },
+   {
+    "party": "Japan Innovation Party",
+    "short": "Ishin",
+    "pct": 7.39,
+    "votes": 4375928,
+    "color": "#86b6e8"
+   },
+   {
+    "party": "Reiwa Shinsengumi",
+    "short": "Reiwa",
+    "pct": 6.56,
+    "votes": 3879914,
+    "color": "#ED008C"
+   },
+   {
+    "party": "Conservative Party of Japan",
+    "short": "Conservative",
+    "pct": 5.04,
+    "votes": 2982093,
+    "color": "#0A82DC"
+   },
+   {
+    "party": "Japanese Communist Party",
+    "short": "JCP",
+    "pct": 4.84,
+    "votes": 2864738,
+    "color": "#CC0099"
+   },
+   {
+    "party": "Team Mirai",
+    "short": "Mirai",
+    "pct": 2.56,
+    "votes": 1517890,
+    "color": "#84E6D5"
+   },
+   {
+    "party": "Social Democratic Party (Japan)",
+    "short": "SDP",
+    "pct": 2.06,
+    "votes": 1217823,
+    "color": "#FF3300"
+   },
+   {
+    "party": "NHK Party",
+    "short": "NHK",
+    "pct": 1.15,
+    "votes": 682626
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 2.03,
+    "votes": 1202505,
+    "color": "#5B636B"
+   }
+  ],
+  "regions": {
+   "JP-46": {
+    "total": 710469,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 31.89,
+      "votes": 226583
+     },
+     {
+      "short": "DPP",
+      "pct": 7.8,
+      "votes": 55395
+     },
+     {
+      "short": "Sanseito",
+      "pct": 14.21,
+      "votes": 100949
+     },
+     {
+      "short": "CDP",
+      "pct": 12.4,
+      "votes": 88082
+     },
+     {
+      "short": "Komeito",
+      "pct": 9.2,
+      "votes": 65342
+     },
+     {
+      "short": "Ishin",
+      "pct": 4.12,
+      "votes": 29274
+     },
+     {
+      "short": "Reiwa",
+      "pct": 7.42,
+      "votes": 52722
+     },
+     {
+      "short": "Conservative",
+      "pct": 3.86,
+      "votes": 27458
+     },
+     {
+      "short": "JCP",
+      "pct": 2.66,
+      "votes": 18921
+     },
+     {
+      "short": "Mirai",
+      "pct": 1.11,
+      "votes": 7874
+     },
+     {
+      "short": "SDP",
+      "pct": 2.5,
+      "votes": 17736
+     },
+     {
+      "short": "NHK",
+      "pct": 0.96,
+      "votes": 6792
+     },
+     {
+      "short": "Others",
+      "pct": 1.88,
+      "votes": 13340
+     }
+    ]
+   },
+   "JP-44": {
+    "total": 529116,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 24.82,
+      "votes": 131328
+     },
+     {
+      "short": "DPP",
+      "pct": 9.39,
+      "votes": 49674
+     },
+     {
+      "short": "Sanseito",
+      "pct": 12.24,
+      "votes": 64748
+     },
+     {
+      "short": "CDP",
+      "pct": 18.0,
+      "votes": 95251
+     },
+     {
+      "short": "Komeito",
+      "pct": 10.17,
+      "votes": 53823
+     },
+     {
+      "short": "Ishin",
+      "pct": 3.61,
+      "votes": 19126
+     },
+     {
+      "short": "Reiwa",
+      "pct": 6.7,
+      "votes": 35472
+     },
+     {
+      "short": "Conservative",
+      "pct": 4.15,
+      "votes": 21933
+     },
+     {
+      "short": "JCP",
+      "pct": 3.35,
+      "votes": 17740
+     },
+     {
+      "short": "Mirai",
+      "pct": 1.05,
+      "votes": 5557
+     },
+     {
+      "short": "SDP",
+      "pct": 3.66,
+      "votes": 19368
+     },
+     {
+      "short": "NHK",
+      "pct": 1.04,
+      "votes": 5521
+     },
+     {
+      "short": "Others",
+      "pct": 1.81,
+      "votes": 9575
+     }
+    ]
+   },
+   "JP-40": {
+    "total": 2287844,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 19.84,
+      "votes": 453899
+     },
+     {
+      "short": "DPP",
+      "pct": 12.6,
+      "votes": 288177
+     },
+     {
+      "short": "Sanseito",
+      "pct": 14.95,
+      "votes": 342011
+     },
+     {
+      "short": "CDP",
+      "pct": 11.65,
+      "votes": 266498
+     },
+     {
+      "short": "Komeito",
+      "pct": 10.94,
+      "votes": 250184
+     },
+     {
+      "short": "Ishin",
+      "pct": 4.92,
+      "votes": 112564
+     },
+     {
+      "short": "Reiwa",
+      "pct": 7.28,
+      "votes": 166608
+     },
+     {
+      "short": "Conservative",
+      "pct": 6.07,
+      "votes": 138908
+     },
+     {
+      "short": "JCP",
+      "pct": 3.91,
+      "votes": 89461
+     },
+     {
+      "short": "Mirai",
+      "pct": 2.37,
+      "votes": 54221
+     },
+     {
+      "short": "SDP",
+      "pct": 2.23,
+      "votes": 50986
+     },
+     {
+      "short": "NHK",
+      "pct": 1.03,
+      "votes": 23606
+     },
+     {
+      "short": "Others",
+      "pct": 2.22,
+      "votes": 50721
+     }
+    ]
+   },
+   "JP-41": {
+    "total": 382716,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 30.69,
+      "votes": 117439
+     },
+     {
+      "short": "DPP",
+      "pct": 9.54,
+      "votes": 36500
+     },
+     {
+      "short": "Sanseito",
+      "pct": 13.01,
+      "votes": 49793
+     },
+     {
+      "short": "CDP",
+      "pct": 16.58,
+      "votes": 63453
+     },
+     {
+      "short": "Komeito",
+      "pct": 8.34,
+      "votes": 31903
+     },
+     {
+      "short": "Ishin",
+      "pct": 2.94,
+      "votes": 11253
+     },
+     {
+      "short": "Reiwa",
+      "pct": 6.54,
+      "votes": 25043
+     },
+     {
+      "short": "Conservative",
+      "pct": 3.98,
+      "votes": 15236
+     },
+     {
+      "short": "JCP",
+      "pct": 2.6,
+      "votes": 9962
+     },
+     {
+      "short": "Mirai",
+      "pct": 1.04,
+      "votes": 3973
+     },
+     {
+      "short": "SDP",
+      "pct": 2.15,
+      "votes": 8243
+     },
+     {
+      "short": "NHK",
+      "pct": 0.95,
+      "votes": 3650
+     },
+     {
+      "short": "Others",
+      "pct": 1.64,
+      "votes": 6268
+     }
+    ]
+   },
+   "JP-42": {
+    "total": 576834,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 30.64,
+      "votes": 176767
+     },
+     {
+      "short": "DPP",
+      "pct": 13.6,
+      "votes": 78429
+     },
+     {
+      "short": "Sanseito",
+      "pct": 12.75,
+      "votes": 73559
+     },
+     {
+      "short": "CDP",
+      "pct": 10.79,
+      "votes": 62228
+     },
+     {
+      "short": "Komeito",
+      "pct": 10.58,
+      "votes": 61051
+     },
+     {
+      "short": "Ishin",
+      "pct": 3.58,
+      "votes": 20644
+     },
+     {
+      "short": "Reiwa",
+      "pct": 5.77,
+      "votes": 33290
+     },
+     {
+      "short": "Conservative",
+      "pct": 3.42,
+      "votes": 19748
+     },
+     {
+      "short": "JCP",
+      "pct": 3.15,
+      "votes": 18179
+     },
+     {
+      "short": "Mirai",
+      "pct": 1.0,
+      "votes": 5751
+     },
+     {
+      "short": "SDP",
+      "pct": 2.19,
+      "votes": 12650
+     },
+     {
+      "short": "NHK",
+      "pct": 0.86,
+      "votes": 4935
+     },
+     {
+      "short": "Others",
+      "pct": 1.66,
+      "votes": 9603
+     }
+    ]
+   },
+   "JP-43": {
+    "total": 811376,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 29.93,
+      "votes": 242863
+     },
+     {
+      "short": "DPP",
+      "pct": 8.62,
+      "votes": 69968
+     },
+     {
+      "short": "Sanseito",
+      "pct": 14.69,
+      "votes": 119195
+     },
+     {
+      "short": "CDP",
+      "pct": 13.91,
+      "votes": 112899
+     },
+     {
+      "short": "Komeito",
+      "pct": 9.9,
+      "votes": 80303
+     },
+     {
+      "short": "Ishin",
+      "pct": 3.91,
+      "votes": 31723
+     },
+     {
+      "short": "Reiwa",
+      "pct": 6.54,
+      "votes": 53093
+     },
+     {
+      "short": "Conservative",
+      "pct": 4.04,
+      "votes": 32817
+     },
+     {
+      "short": "JCP",
+      "pct": 2.47,
+      "votes": 20076
+     },
+     {
+      "short": "Mirai",
+      "pct": 1.15,
+      "votes": 9371
+     },
+     {
+      "short": "SDP",
+      "pct": 2.07,
+      "votes": 16770
+     },
+     {
+      "short": "NHK",
+      "pct": 0.94,
+      "votes": 7597
+     },
+     {
+      "short": "Others",
+      "pct": 1.81,
+      "votes": 14702
+     }
+    ]
+   },
+   "JP-45": {
+    "total": 484295,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 27.92,
+      "votes": 135201
+     },
+     {
+      "short": "DPP",
+      "pct": 9.36,
+      "votes": 45325
+     },
+     {
+      "short": "Sanseito",
+      "pct": 13.78,
+      "votes": 66717
+     },
+     {
+      "short": "CDP",
+      "pct": 14.52,
+      "votes": 70340
+     },
+     {
+      "short": "Komeito",
+      "pct": 10.76,
+      "votes": 52122
+     },
+     {
+      "short": "Ishin",
+      "pct": 3.55,
+      "votes": 17200
+     },
+     {
+      "short": "Reiwa",
+      "pct": 7.24,
+      "votes": 35061
+     },
+     {
+      "short": "Conservative",
+      "pct": 3.82,
+      "votes": 18495
+     },
+     {
+      "short": "JCP",
+      "pct": 2.68,
+      "votes": 12963
+     },
+     {
+      "short": "Mirai",
+      "pct": 0.83,
+      "votes": 4032
+     },
+     {
+      "short": "SDP",
+      "pct": 3.11,
+      "votes": 15044
+     },
+     {
+      "short": "NHK",
+      "pct": 0.86,
+      "votes": 4141
+     },
+     {
+      "short": "Others",
+      "pct": 1.58,
+      "votes": 7654
+     }
+    ]
+   },
+   "JP-36": {
+    "total": 292840,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 26.36,
+      "votes": 77202
+     },
+     {
+      "short": "DPP",
+      "pct": 11.55,
+      "votes": 33838
+     },
+     {
+      "short": "Sanseito",
+      "pct": 13.87,
+      "votes": 40605
+     },
+     {
+      "short": "CDP",
+      "pct": 10.05,
+      "votes": 29427
+     },
+     {
+      "short": "Komeito",
+      "pct": 10.4,
+      "votes": 30465
+     },
+     {
+      "short": "Ishin",
+      "pct": 5.83,
+      "votes": 17083
+     },
+     {
+      "short": "Reiwa",
+      "pct": 6.86,
+      "votes": 20078
+     },
+     {
+      "short": "Conservative",
+      "pct": 5.07,
+      "votes": 14861
+     },
+     {
+      "short": "JCP",
+      "pct": 3.88,
+      "votes": 11359
+     },
+     {
+      "short": "Mirai",
+      "pct": 1.24,
+      "votes": 3619
+     },
+     {
+      "short": "SDP",
+      "pct": 1.44,
+      "votes": 4215
+     },
+     {
+      "short": "NHK",
+      "pct": 1.48,
+      "votes": 4320
+     },
+     {
+      "short": "Others",
+      "pct": 1.97,
+      "votes": 5767
+     }
+    ]
+   },
+   "JP-37": {
+    "total": 435897,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 23.13,
+      "votes": 100822
+     },
+     {
+      "short": "DPP",
+      "pct": 27.12,
+      "votes": 118198
+     },
+     {
+      "short": "Sanseito",
+      "pct": 11.24,
+      "votes": 49013
+     },
+     {
+      "short": "CDP",
+      "pct": 8.29,
+      "votes": 36125
+     },
+     {
+      "short": "Komeito",
+      "pct": 9.2,
+      "votes": 40124
+     },
+     {
+      "short": "Ishin",
+      "pct": 3.41,
+      "votes": 14882
+     },
+     {
+      "short": "Reiwa",
+      "pct": 4.69,
+      "votes": 20435
+     },
+     {
+      "short": "Conservative",
+      "pct": 4.14,
+      "votes": 18047
+     },
+     {
+      "short": "JCP",
+      "pct": 3.34,
+      "votes": 14576
+     },
+     {
+      "short": "Mirai",
+      "pct": 1.17,
+      "votes": 5118
+     },
+     {
+      "short": "SDP",
+      "pct": 1.59,
+      "votes": 6911
+     },
+     {
+      "short": "NHK",
+      "pct": 1.11,
+      "votes": 4847
+     },
+     {
+      "short": "Others",
+      "pct": 1.56,
+      "votes": 6799
+     }
+    ]
+   },
+   "JP-38": {
+    "total": 601547,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 27.81,
+      "votes": 167318
+     },
+     {
+      "short": "DPP",
+      "pct": 10.25,
+      "votes": 61664
+     },
+     {
+      "short": "Sanseito",
+      "pct": 14.07,
+      "votes": 84635
+     },
+     {
+      "short": "CDP",
+      "pct": 10.68,
+      "votes": 64254
+     },
+     {
+      "short": "Komeito",
+      "pct": 11.33,
+      "votes": 68154
+     },
+     {
+      "short": "Ishin",
+      "pct": 4.9,
+      "votes": 29449
+     },
+     {
+      "short": "Reiwa",
+      "pct": 6.71,
+      "votes": 40371
+     },
+     {
+      "short": "Conservative",
+      "pct": 4.21,
+      "votes": 25339
+     },
+     {
+      "short": "JCP",
+      "pct": 3.81,
+      "votes": 22909
+     },
+     {
+      "short": "Mirai",
+      "pct": 1.58,
+      "votes": 9520
+     },
+     {
+      "short": "SDP",
+      "pct": 1.73,
+      "votes": 10433
+     },
+     {
+      "short": "NHK",
+      "pct": 1.1,
+      "votes": 6633
+     },
+     {
+      "short": "Others",
+      "pct": 1.81,
+      "votes": 10869
+     }
+    ]
+   },
+   "JP-39": {
+    "total": 308631,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 27.41,
+      "votes": 84601
+     },
+     {
+      "short": "DPP",
+      "pct": 9.59,
+      "votes": 29604
+     },
+     {
+      "short": "Sanseito",
+      "pct": 12.31,
+      "votes": 37985
+     },
+     {
+      "short": "CDP",
+      "pct": 10.3,
+      "votes": 31793
+     },
+     {
+      "short": "Komeito",
+      "pct": 10.52,
+      "votes": 32454
+     },
+     {
+      "short": "Ishin",
+      "pct": 3.74,
+      "votes": 11553
+     },
+     {
+      "short": "Reiwa",
+      "pct": 6.72,
+      "votes": 20753
+     },
+     {
+      "short": "Conservative",
+      "pct": 4.19,
+      "votes": 12916
+     },
+     {
+      "short": "JCP",
+      "pct": 8.68,
+      "votes": 26774
+     },
+     {
+      "short": "Mirai",
+      "pct": 1.02,
+      "votes": 3162
+     },
+     {
+      "short": "SDP",
+      "pct": 2.43,
+      "votes": 7489
+     },
+     {
+      "short": "NHK",
+      "pct": 1.1,
+      "votes": 3402
+     },
+     {
+      "short": "Others",
+      "pct": 1.99,
+      "votes": 6145
+     }
+    ]
+   },
+   "JP-32": {
+    "total": 313890,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 37.07,
+      "votes": 116367
+     },
+     {
+      "short": "DPP",
+      "pct": 10.35,
+      "votes": 32492
+     },
+     {
+      "short": "Sanseito",
+      "pct": 10.73,
+      "votes": 33678
+     },
+     {
+      "short": "CDP",
+      "pct": 11.03,
+      "votes": 34623
+     },
+     {
+      "short": "Komeito",
+      "pct": 8.74,
+      "votes": 27434
+     },
+     {
+      "short": "Ishin",
+      "pct": 3.74,
+      "votes": 11724
+     },
+     {
+      "short": "Reiwa",
+      "pct": 4.87,
+      "votes": 15276
+     },
+     {
+      "short": "Conservative",
+      "pct": 3.29,
+      "votes": 10321
+     },
+     {
+      "short": "JCP",
+      "pct": 4.84,
+      "votes": 15183
+     },
+     {
+      "short": "Mirai",
+      "pct": 1.09,
+      "votes": 3427
+     },
+     {
+      "short": "SDP",
+      "pct": 1.7,
+      "votes": 5336
+     },
+     {
+      "short": "NHK",
+      "pct": 0.85,
+      "votes": 2672
+     },
+     {
+      "short": "Others",
+      "pct": 1.71,
+      "votes": 5357
+     }
+    ]
+   },
+   "JP-35": {
+    "total": 592194,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 29.07,
+      "votes": 172158
+     },
+     {
+      "short": "DPP",
+      "pct": 13.51,
+      "votes": 80011
+     },
+     {
+      "short": "Sanseito",
+      "pct": 13.73,
+      "votes": 81323
+     },
+     {
+      "short": "CDP",
+      "pct": 9.91,
+      "votes": 58666
+     },
+     {
+      "short": "Komeito",
+      "pct": 10.2,
+      "votes": 60396
+     },
+     {
+      "short": "Ishin",
+      "pct": 3.69,
+      "votes": 21852
+     },
+     {
+      "short": "Reiwa",
+      "pct": 6.01,
+      "votes": 35611
+     },
+     {
+      "short": "Conservative",
+      "pct": 4.82,
+      "votes": 28568
+     },
+     {
+      "short": "JCP",
+      "pct": 3.26,
+      "votes": 19290
+     },
+     {
+      "short": "Mirai",
+      "pct": 1.31,
+      "votes": 7778
+     },
+     {
+      "short": "SDP",
+      "pct": 1.53,
+      "votes": 9069
+     },
+     {
+      "short": "NHK",
+      "pct": 0.99,
+      "votes": 5871
+     },
+     {
+      "short": "Others",
+      "pct": 1.96,
+      "votes": 11601
+     }
+    ]
+   },
+   "JP-31": {
+    "total": 242199,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 41.0,
+      "votes": 99299
+     },
+     {
+      "short": "DPP",
+      "pct": 9.12,
+      "votes": 22086
+     },
+     {
+      "short": "Sanseito",
+      "pct": 10.25,
+      "votes": 24837
+     },
+     {
+      "short": "CDP",
+      "pct": 8.01,
+      "votes": 19388
+     },
+     {
+      "short": "Komeito",
+      "pct": 10.36,
+      "votes": 25100
+     },
+     {
+      "short": "Ishin",
+      "pct": 3.37,
+      "votes": 8155
+     },
+     {
+      "short": "Reiwa",
+      "pct": 5.09,
+      "votes": 12323
+     },
+     {
+      "short": "Conservative",
+      "pct": 3.57,
+      "votes": 8648
+     },
+     {
+      "short": "JCP",
+      "pct": 3.71,
+      "votes": 8993
+     },
+     {
+      "short": "Mirai",
+      "pct": 1.32,
+      "votes": 3200
+     },
+     {
+      "short": "SDP",
+      "pct": 1.5,
+      "votes": 3636
+     },
+     {
+      "short": "NHK",
+      "pct": 1.13,
+      "votes": 2732
+     },
+     {
+      "short": "Others",
+      "pct": 1.57,
+      "votes": 3801
+     }
+    ]
+   },
+   "JP-28": {
+    "total": 2640677,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 17.86,
+      "votes": 471557
+     },
+     {
+      "short": "DPP",
+      "pct": 10.87,
+      "votes": 287053
+     },
+     {
+      "short": "Sanseito",
+      "pct": 12.51,
+      "votes": 330455
+     },
+     {
+      "short": "CDP",
+      "pct": 8.89,
+      "votes": 234676
+     },
+     {
+      "short": "Komeito",
+      "pct": 9.61,
+      "votes": 253763
+     },
+     {
+      "short": "Ishin",
+      "pct": 15.9,
+      "votes": 419848
+     },
+     {
+      "short": "Reiwa",
+      "pct": 5.8,
+      "votes": 153278
+     },
+     {
+      "short": "Conservative",
+      "pct": 5.05,
+      "votes": 133335
+     },
+     {
+      "short": "JCP",
+      "pct": 4.32,
+      "votes": 114162
+     },
+     {
+      "short": "Mirai",
+      "pct": 2.25,
+      "votes": 59377
+     },
+     {
+      "short": "SDP",
+      "pct": 2.08,
+      "votes": 55040
+     },
+     {
+      "short": "NHK",
+      "pct": 2.96,
+      "votes": 78073
+     },
+     {
+      "short": "Others",
+      "pct": 1.9,
+      "votes": 50060
+     }
+    ]
+   },
+   "JP-26": {
+    "total": 1183599,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 16.58,
+      "votes": 196292
+     },
+     {
+      "short": "DPP",
+      "pct": 10.54,
+      "votes": 124794
+     },
+     {
+      "short": "Sanseito",
+      "pct": 12.03,
+      "votes": 142434
+     },
+     {
+      "short": "CDP",
+      "pct": 9.62,
+      "votes": 113885
+     },
+     {
+      "short": "Komeito",
+      "pct": 7.94,
+      "votes": 93960
+     },
+     {
+      "short": "Ishin",
+      "pct": 16.6,
+      "votes": 196472
+     },
+     {
+      "short": "Reiwa",
+      "pct": 6.25,
+      "votes": 73985
+     },
+     {
+      "short": "Conservative",
+      "pct": 4.69,
+      "votes": 55505
+     },
+     {
+      "short": "JCP",
+      "pct": 9.83,
+      "votes": 116328
+     },
+     {
+      "short": "Mirai",
+      "pct": 1.82,
+      "votes": 21592
+     },
+     {
+      "short": "SDP",
+      "pct": 1.37,
+      "votes": 16217
+     },
+     {
+      "short": "NHK",
+      "pct": 1.05,
+      "votes": 12465
+     },
+     {
+      "short": "Others",
+      "pct": 1.66,
+      "votes": 19671
+     }
+    ]
+   },
+   "JP-18": {
+    "total": 365492,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 30.16,
+      "votes": 110215
+     },
+     {
+      "short": "DPP",
+      "pct": 14.47,
+      "votes": 52895
+     },
+     {
+      "short": "Sanseito",
+      "pct": 14.59,
+      "votes": 53333
+     },
+     {
+      "short": "CDP",
+      "pct": 10.53,
+      "votes": 38484
+     },
+     {
+      "short": "Komeito",
+      "pct": 6.26,
+      "votes": 22892
+     },
+     {
+      "short": "Ishin",
+      "pct": 4.9,
+      "votes": 17896
+     },
+     {
+      "short": "Reiwa",
+      "pct": 6.25,
+      "votes": 22855
+     },
+     {
+      "short": "Conservative",
+      "pct": 4.69,
+      "votes": 17156
+     },
+     {
+      "short": "JCP",
+      "pct": 3.05,
+      "votes": 11136
+     },
+     {
+      "short": "Mirai",
+      "pct": 1.23,
+      "votes": 4482
+     },
+     {
+      "short": "SDP",
+      "pct": 1.36,
+      "votes": 4962
+     },
+     {
+      "short": "NHK",
+      "pct": 0.87,
+      "votes": 3179
+     },
+     {
+      "short": "Others",
+      "pct": 1.64,
+      "votes": 6006
+     }
+    ]
+   },
+   "JP-17": {
+    "total": 519342,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 28.43,
+      "votes": 147633
+     },
+     {
+      "short": "DPP",
+      "pct": 14.4,
+      "votes": 74761
+     },
+     {
+      "short": "Sanseito",
+      "pct": 16.03,
+      "votes": 83229
+     },
+     {
+      "short": "CDP",
+      "pct": 10.38,
+      "votes": 53911
+     },
+     {
+      "short": "Komeito",
+      "pct": 5.81,
+      "votes": 30150
+     },
+     {
+      "short": "Ishin",
+      "pct": 5.34,
+      "votes": 27728
+     },
+     {
+      "short": "Reiwa",
+      "pct": 6.08,
+      "votes": 31589
+     },
+     {
+      "short": "Conservative",
+      "pct": 4.41,
+      "votes": 22913
+     },
+     {
+      "short": "JCP",
+      "pct": 3.33,
+      "votes": 17284
+     },
+     {
+      "short": "Mirai",
+      "pct": 1.63,
+      "votes": 8476
+     },
+     {
+      "short": "SDP",
+      "pct": 1.44,
+      "votes": 7485
+     },
+     {
+      "short": "NHK",
+      "pct": 1.04,
+      "votes": 5401
+     },
+     {
+      "short": "Others",
+      "pct": 1.69,
+      "votes": 8781
+     }
+    ]
+   },
+   "JP-16": {
+    "total": 479235,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 30.19,
+      "votes": 144693
+     },
+     {
+      "short": "DPP",
+      "pct": 15.86,
+      "votes": 76006
+     },
+     {
+      "short": "Sanseito",
+      "pct": 11.48,
+      "votes": 55038
+     },
+     {
+      "short": "CDP",
+      "pct": 8.22,
+      "votes": 39383
+     },
+     {
+      "short": "Komeito",
+      "pct": 6.08,
+      "votes": 29127
+     },
+     {
+      "short": "Ishin",
+      "pct": 8.98,
+      "votes": 43051
+     },
+     {
+      "short": "Reiwa",
+      "pct": 5.55,
+      "votes": 26616
+     },
+     {
+      "short": "Conservative",
+      "pct": 4.46,
+      "votes": 21353
+     },
+     {
+      "short": "JCP",
+      "pct": 3.07,
+      "votes": 14724
+     },
+     {
+      "short": "Mirai",
+      "pct": 1.34,
+      "votes": 6445
+     },
+     {
+      "short": "SDP",
+      "pct": 2.33,
+      "votes": 11186
+     },
+     {
+      "short": "NHK",
+      "pct": 1.08,
+      "votes": 5162
+     },
+     {
+      "short": "Others",
+      "pct": 1.35,
+      "votes": 6450
+     }
+    ]
+   },
+   "JP-15": {
+    "total": 1074191,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 29.77,
+      "votes": 319813
+     },
+     {
+      "short": "DPP",
+      "pct": 9.66,
+      "votes": 103780
+     },
+     {
+      "short": "Sanseito",
+      "pct": 11.06,
+      "votes": 118796
+     },
+     {
+      "short": "CDP",
+      "pct": 21.18,
+      "votes": 227539
+     },
+     {
+      "short": "Komeito",
+      "pct": 5.69,
+      "votes": 61141
+     },
+     {
+      "short": "Ishin",
+      "pct": 3.48,
+      "votes": 37409
+     },
+     {
+      "short": "Reiwa",
+      "pct": 6.25,
+      "votes": 67089
+     },
+     {
+      "short": "Conservative",
+      "pct": 3.52,
+      "votes": 37758
+     },
+     {
+      "short": "JCP",
+      "pct": 3.68,
+      "votes": 39531
+     },
+     {
+      "short": "Mirai",
+      "pct": 1.14,
+      "votes": 12255
+     },
+     {
+      "short": "SDP",
+      "pct": 2.06,
+      "votes": 22146
+     },
+     {
+      "short": "NHK",
+      "pct": 0.99,
+      "votes": 10600
+     },
+     {
+      "short": "Others",
+      "pct": 1.52,
+      "votes": 16335
+     }
+    ]
+   },
+   "JP-06": {
+    "total": 518565,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 31.72,
+      "votes": 164484
+     },
+     {
+      "short": "DPP",
+      "pct": 12.89,
+      "votes": 66836
+     },
+     {
+      "short": "Sanseito",
+      "pct": 10.64,
+      "votes": 55153
+     },
+     {
+      "short": "CDP",
+      "pct": 13.23,
+      "votes": 68598
+     },
+     {
+      "short": "Komeito",
+      "pct": 7.02,
+      "votes": 36381
+     },
+     {
+      "short": "Ishin",
+      "pct": 3.11,
+      "votes": 16102
+     },
+     {
+      "short": "Reiwa",
+      "pct": 7.52,
+      "votes": 39018
+     },
+     {
+      "short": "Conservative",
+      "pct": 3.02,
+      "votes": 15682
+     },
+     {
+      "short": "JCP",
+      "pct": 4.17,
+      "votes": 21616
+     },
+     {
+      "short": "Mirai",
+      "pct": 1.16,
+      "votes": 6040
+     },
+     {
+      "short": "SDP",
+      "pct": 3.29,
+      "votes": 17056
+     },
+     {
+      "short": "NHK",
+      "pct": 0.8,
+      "votes": 4159
+     },
+     {
+      "short": "Others",
+      "pct": 1.43,
+      "votes": 7441
+     }
+    ]
+   },
+   "JP-05": {
+    "total": 444347,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 35.44,
+      "votes": 157492
+     },
+     {
+      "short": "DPP",
+      "pct": 12.03,
+      "votes": 53440
+     },
+     {
+      "short": "Sanseito",
+      "pct": 9.39,
+      "votes": 41725
+     },
+     {
+      "short": "CDP",
+      "pct": 13.69,
+      "votes": 60814
+     },
+     {
+      "short": "Komeito",
+      "pct": 7.24,
+      "votes": 32189
+     },
+     {
+      "short": "Ishin",
+      "pct": 3.26,
+      "votes": 14474
+     },
+     {
+      "short": "Reiwa",
+      "pct": 5.97,
+      "votes": 26543
+     },
+     {
+      "short": "Conservative",
+      "pct": 3.63,
+      "votes": 16136
+     },
+     {
+      "short": "JCP",
+      "pct": 3.57,
+      "votes": 15864
+     },
+     {
+      "short": "Mirai",
+      "pct": 0.87,
+      "votes": 3880
+     },
+     {
+      "short": "SDP",
+      "pct": 2.75,
+      "votes": 12230
+     },
+     {
+      "short": "NHK",
+      "pct": 0.87,
+      "votes": 3850
+     },
+     {
+      "short": "Others",
+      "pct": 1.29,
+      "votes": 5710
+     }
+    ]
+   },
+   "JP-02": {
+    "total": 538933,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 29.01,
+      "votes": 156328
+     },
+     {
+      "short": "DPP",
+      "pct": 9.75,
+      "votes": 52546
+     },
+     {
+      "short": "Sanseito",
+      "pct": 11.35,
+      "votes": 61158
+     },
+     {
+      "short": "CDP",
+      "pct": 19.36,
+      "votes": 104349
+     },
+     {
+      "short": "Komeito",
+      "pct": 7.45,
+      "votes": 40125
+     },
+     {
+      "short": "Ishin",
+      "pct": 2.19,
+      "votes": 11800
+     },
+     {
+      "short": "Reiwa",
+      "pct": 7.35,
+      "votes": 39599
+     },
+     {
+      "short": "Conservative",
+      "pct": 3.42,
+      "votes": 18407
+     },
+     {
+      "short": "JCP",
+      "pct": 5.44,
+      "votes": 29339
+     },
+     {
+      "short": "Mirai",
+      "pct": 0.87,
+      "votes": 4700
+     },
+     {
+      "short": "SDP",
+      "pct": 1.68,
+      "votes": 9072
+     },
+     {
+      "short": "NHK",
+      "pct": 0.86,
+      "votes": 4635
+     },
+     {
+      "short": "Others",
+      "pct": 1.28,
+      "votes": 6876
+     }
+    ]
+   },
+   "JP-03": {
+    "total": 565852,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 23.69,
+      "votes": 134061
+     },
+     {
+      "short": "DPP",
+      "pct": 11.01,
+      "votes": 62303
+     },
+     {
+      "short": "Sanseito",
+      "pct": 11.54,
+      "votes": 65302
+     },
+     {
+      "short": "CDP",
+      "pct": 22.73,
+      "votes": 128614
+     },
+     {
+      "short": "Komeito",
+      "pct": 6.27,
+      "votes": 35461
+     },
+     {
+      "short": "Ishin",
+      "pct": 2.89,
+      "votes": 16377
+     },
+     {
+      "short": "Reiwa",
+      "pct": 7.59,
+      "votes": 42953
+     },
+     {
+      "short": "Conservative",
+      "pct": 3.25,
+      "votes": 18376
+     },
+     {
+      "short": "JCP",
+      "pct": 4.86,
+      "votes": 27495
+     },
+     {
+      "short": "Mirai",
+      "pct": 1.2,
+      "votes": 6783
+     },
+     {
+      "short": "SDP",
+      "pct": 2.56,
+      "votes": 14511
+     },
+     {
+      "short": "NHK",
+      "pct": 1.06,
+      "votes": 5989
+     },
+     {
+      "short": "Others",
+      "pct": 1.35,
+      "votes": 7626
+     }
+    ]
+   },
+   "JP-04": {
+    "total": 1025189,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 24.46,
+      "votes": 250727
+     },
+     {
+      "short": "DPP",
+      "pct": 11.43,
+      "votes": 117162
+     },
+     {
+      "short": "Sanseito",
+      "pct": 11.26,
+      "votes": 115396
+     },
+     {
+      "short": "CDP",
+      "pct": 16.31,
+      "votes": 167214
+     },
+     {
+      "short": "Komeito",
+      "pct": 7.94,
+      "votes": 81382
+     },
+     {
+      "short": "Ishin",
+      "pct": 3.7,
+      "votes": 37963
+     },
+     {
+      "short": "Reiwa",
+      "pct": 8.4,
+      "votes": 86070
+     },
+     {
+      "short": "Conservative",
+      "pct": 4.64,
+      "votes": 47553
+     },
+     {
+      "short": "JCP",
+      "pct": 4.39,
+      "votes": 45027
+     },
+     {
+      "short": "Mirai",
+      "pct": 2.85,
+      "votes": 29201
+     },
+     {
+      "short": "SDP",
+      "pct": 2.05,
+      "votes": 20993
+     },
+     {
+      "short": "NHK",
+      "pct": 1.0,
+      "votes": 10214
+     },
+     {
+      "short": "Others",
+      "pct": 1.59,
+      "votes": 16287
+     }
+    ]
+   },
+   "JP-07": {
+    "total": 847416,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 26.17,
+      "votes": 221751
+     },
+     {
+      "short": "DPP",
+      "pct": 11.64,
+      "votes": 98666
+     },
+     {
+      "short": "Sanseito",
+      "pct": 12.66,
+      "votes": 107269
+     },
+     {
+      "short": "CDP",
+      "pct": 18.16,
+      "votes": 153865
+     },
+     {
+      "short": "Komeito",
+      "pct": 7.99,
+      "votes": 67714
+     },
+     {
+      "short": "Ishin",
+      "pct": 3.21,
+      "votes": 27163
+     },
+     {
+      "short": "Reiwa",
+      "pct": 6.76,
+      "votes": 57260
+     },
+     {
+      "short": "Conservative",
+      "pct": 3.28,
+      "votes": 27791
+     },
+     {
+      "short": "JCP",
+      "pct": 4.74,
+      "votes": 40177
+     },
+     {
+      "short": "Mirai",
+      "pct": 0.94,
+      "votes": 8000
+     },
+     {
+      "short": "SDP",
+      "pct": 2.19,
+      "votes": 18555
+     },
+     {
+      "short": "NHK",
+      "pct": 0.91,
+      "votes": 7682
+     },
+     {
+      "short": "Others",
+      "pct": 1.36,
+      "votes": 11524
+     }
+    ]
+   },
+   "JP-08": {
+    "total": 1264931,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 24.05,
+      "votes": 304233
+     },
+     {
+      "short": "DPP",
+      "pct": 13.65,
+      "votes": 172723
+     },
+     {
+      "short": "Sanseito",
+      "pct": 14.2,
+      "votes": 179563
+     },
+     {
+      "short": "CDP",
+      "pct": 12.95,
+      "votes": 163836
+     },
+     {
+      "short": "Komeito",
+      "pct": 9.95,
+      "votes": 125805
+     },
+     {
+      "short": "Ishin",
+      "pct": 4.95,
+      "votes": 62575
+     },
+     {
+      "short": "Reiwa",
+      "pct": 6.33,
+      "votes": 80014
+     },
+     {
+      "short": "Conservative",
+      "pct": 4.02,
+      "votes": 50876
+     },
+     {
+      "short": "JCP",
+      "pct": 3.94,
+      "votes": 49895
+     },
+     {
+      "short": "Mirai",
+      "pct": 1.52,
+      "votes": 19245
+     },
+     {
+      "short": "SDP",
+      "pct": 1.68,
+      "votes": 21294
+     },
+     {
+      "short": "NHK",
+      "pct": 1.03,
+      "votes": 12968
+     },
+     {
+      "short": "Others",
+      "pct": 1.73,
+      "votes": 21904
+     }
+    ]
+   },
+   "JP-12": {
+    "total": 2878038,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 20.65,
+      "votes": 594373
+     },
+     {
+      "short": "DPP",
+      "pct": 14.34,
+      "votes": 412822
+     },
+     {
+      "short": "Sanseito",
+      "pct": 12.7,
+      "votes": 365382
+     },
+     {
+      "short": "CDP",
+      "pct": 14.97,
+      "votes": 430950
+     },
+     {
+      "short": "Komeito",
+      "pct": 8.87,
+      "votes": 255186
+     },
+     {
+      "short": "Ishin",
+      "pct": 4.93,
+      "votes": 141885
+     },
+     {
+      "short": "Reiwa",
+      "pct": 6.46,
+      "votes": 185940
+     },
+     {
+      "short": "Conservative",
+      "pct": 4.93,
+      "votes": 141986
+     },
+     {
+      "short": "JCP",
+      "pct": 4.54,
+      "votes": 130704
+     },
+     {
+      "short": "Mirai",
+      "pct": 2.83,
+      "votes": 81488
+     },
+     {
+      "short": "SDP",
+      "pct": 1.66,
+      "votes": 47835
+     },
+     {
+      "short": "NHK",
+      "pct": 1.07,
+      "votes": 30894
+     },
+     {
+      "short": "Others",
+      "pct": 2.04,
+      "votes": 58594
+     }
+    ]
+   },
+   "JP-13": {
+    "total": 6975581,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 17.67,
+      "votes": 1232489
+     },
+     {
+      "short": "DPP",
+      "pct": 15.42,
+      "votes": 1075916
+     },
+     {
+      "short": "Sanseito",
+      "pct": 11.31,
+      "votes": 788983
+     },
+     {
+      "short": "CDP",
+      "pct": 11.71,
+      "votes": 816963
+     },
+     {
+      "short": "Komeito",
+      "pct": 7.68,
+      "votes": 536029
+     },
+     {
+      "short": "Ishin",
+      "pct": 5.63,
+      "votes": 392471
+     },
+     {
+      "short": "Reiwa",
+      "pct": 5.33,
+      "votes": 371737
+     },
+     {
+      "short": "Conservative",
+      "pct": 6.14,
+      "votes": 428340
+     },
+     {
+      "short": "JCP",
+      "pct": 6.43,
+      "votes": 448647
+     },
+     {
+      "short": "Mirai",
+      "pct": 6.18,
+      "votes": 431085
+     },
+     {
+      "short": "SDP",
+      "pct": 2.38,
+      "votes": 166329
+     },
+     {
+      "short": "NHK",
+      "pct": 1.16,
+      "votes": 80913
+     },
+     {
+      "short": "Others",
+      "pct": 2.95,
+      "votes": 205679
+     }
+    ]
+   },
+   "JP-14": {
+    "total": 4567287,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 19.78,
+      "votes": 903447
+     },
+     {
+      "short": "DPP",
+      "pct": 14.5,
+      "votes": 662342
+     },
+     {
+      "short": "Sanseito",
+      "pct": 11.87,
+      "votes": 541928
+     },
+     {
+      "short": "CDP",
+      "pct": 12.13,
+      "votes": 553832
+     },
+     {
+      "short": "Komeito",
+      "pct": 8.11,
+      "votes": 370351
+     },
+     {
+      "short": "Ishin",
+      "pct": 6.54,
+      "votes": 298910
+     },
+     {
+      "short": "Reiwa",
+      "pct": 6.62,
+      "votes": 302211
+     },
+     {
+      "short": "Conservative",
+      "pct": 5.02,
+      "votes": 229431
+     },
+     {
+      "short": "JCP",
+      "pct": 5.28,
+      "votes": 241033
+     },
+     {
+      "short": "Mirai",
+      "pct": 4.08,
+      "votes": 186395
+     },
+     {
+      "short": "SDP",
+      "pct": 2.48,
+      "votes": 113101
+     },
+     {
+      "short": "NHK",
+      "pct": 1.1,
+      "votes": 50368
+     },
+     {
+      "short": "Others",
+      "pct": 2.49,
+      "votes": 113936
+     }
+    ]
+   },
+   "JP-23": {
+    "total": 3577843,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 18.21,
+      "votes": 651559
+     },
+     {
+      "short": "DPP",
+      "pct": 16.4,
+      "votes": 586773
+     },
+     {
+      "short": "Sanseito",
+      "pct": 13.05,
+      "votes": 466910
+     },
+     {
+      "short": "CDP",
+      "pct": 12.72,
+      "votes": 455180
+     },
+     {
+      "short": "Komeito",
+      "pct": 8.05,
+      "votes": 288142
+     },
+     {
+      "short": "Ishin",
+      "pct": 5.45,
+      "votes": 194828
+     },
+     {
+      "short": "Reiwa",
+      "pct": 7.27,
+      "votes": 260001
+     },
+     {
+      "short": "Conservative",
+      "pct": 7.59,
+      "votes": 271630
+     },
+     {
+      "short": "JCP",
+      "pct": 3.84,
+      "votes": 137534
+     },
+     {
+      "short": "Mirai",
+      "pct": 2.69,
+      "votes": 96419
+     },
+     {
+      "short": "SDP",
+      "pct": 1.59,
+      "votes": 56709
+     },
+     {
+      "short": "NHK",
+      "pct": 1.11,
+      "votes": 39611
+     },
+     {
+      "short": "Others",
+      "pct": 2.03,
+      "votes": 72546
+     }
+    ]
+   },
+   "JP-24": {
+    "total": 846233,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 23.33,
+      "votes": 197404
+     },
+     {
+      "short": "DPP",
+      "pct": 11.43,
+      "votes": 96685
+     },
+     {
+      "short": "Sanseito",
+      "pct": 12.56,
+      "votes": 106268
+     },
+     {
+      "short": "CDP",
+      "pct": 18.25,
+      "votes": 154406
+     },
+     {
+      "short": "Komeito",
+      "pct": 8.87,
+      "votes": 75028
+     },
+     {
+      "short": "Ishin",
+      "pct": 4.85,
+      "votes": 41011
+     },
+     {
+      "short": "Reiwa",
+      "pct": 6.99,
+      "votes": 59164
+     },
+     {
+      "short": "Conservative",
+      "pct": 5.03,
+      "votes": 42567
+     },
+     {
+      "short": "JCP",
+      "pct": 3.36,
+      "votes": 28434
+     },
+     {
+      "short": "Mirai",
+      "pct": 1.2,
+      "votes": 10148
+     },
+     {
+      "short": "SDP",
+      "pct": 1.71,
+      "votes": 14458
+     },
+     {
+      "short": "NHK",
+      "pct": 0.97,
+      "votes": 8186
+     },
+     {
+      "short": "Others",
+      "pct": 1.47,
+      "votes": 12473
+     }
+    ]
+   },
+   "JP-30": {
+    "total": 437471,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 24.43,
+      "votes": 106887
+     },
+     {
+      "short": "DPP",
+      "pct": 8.86,
+      "votes": 38755
+     },
+     {
+      "short": "Sanseito",
+      "pct": 14.86,
+      "votes": 65008
+     },
+     {
+      "short": "CDP",
+      "pct": 7.34,
+      "votes": 32101
+     },
+     {
+      "short": "Komeito",
+      "pct": 11.52,
+      "votes": 50404
+     },
+     {
+      "short": "Ishin",
+      "pct": 13.18,
+      "votes": 57665
+     },
+     {
+      "short": "Reiwa",
+      "pct": 5.84,
+      "votes": 25549
+     },
+     {
+      "short": "Conservative",
+      "pct": 4.05,
+      "votes": 17715
+     },
+     {
+      "short": "JCP",
+      "pct": 5.19,
+      "votes": 22705
+     },
+     {
+      "short": "Mirai",
+      "pct": 0.87,
+      "votes": 3810
+     },
+     {
+      "short": "SDP",
+      "pct": 1.17,
+      "votes": 5110
+     },
+     {
+      "short": "NHK",
+      "pct": 1.18,
+      "votes": 5168
+     },
+     {
+      "short": "Others",
+      "pct": 1.51,
+      "votes": 6596
+     }
+    ]
+   },
+   "JP-27": {
+    "total": 4213475,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 11.48,
+      "votes": 483717
+     },
+     {
+      "short": "DPP",
+      "pct": 9.03,
+      "votes": 380424
+     },
+     {
+      "short": "Sanseito",
+      "pct": 12.52,
+      "votes": 527515
+     },
+     {
+      "short": "CDP",
+      "pct": 5.76,
+      "votes": 242848
+     },
+     {
+      "short": "Komeito",
+      "pct": 10.63,
+      "votes": 447924
+     },
+     {
+      "short": "Ishin",
+      "pct": 27.43,
+      "votes": 1155625
+     },
+     {
+      "short": "Reiwa",
+      "pct": 5.88,
+      "votes": 247713
+     },
+     {
+      "short": "Conservative",
+      "pct": 5.53,
+      "votes": 232986
+     },
+     {
+      "short": "JCP",
+      "pct": 5.4,
+      "votes": 227409
+     },
+     {
+      "short": "Mirai",
+      "pct": 2.09,
+      "votes": 88065
+     },
+     {
+      "short": "SDP",
+      "pct": 1.18,
+      "votes": 49821
+     },
+     {
+      "short": "NHK",
+      "pct": 1.2,
+      "votes": 50727
+     },
+     {
+      "short": "Others",
+      "pct": 1.87,
+      "votes": 78702
+     }
+    ]
+   },
+   "JP-33": {
+    "total": 811753,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 25.61,
+      "votes": 207868
+     },
+     {
+      "short": "DPP",
+      "pct": 11.17,
+      "votes": 90689
+     },
+     {
+      "short": "Sanseito",
+      "pct": 13.35,
+      "votes": 108400
+     },
+     {
+      "short": "CDP",
+      "pct": 13.49,
+      "votes": 109531
+     },
+     {
+      "short": "Komeito",
+      "pct": 10.63,
+      "votes": 86310
+     },
+     {
+      "short": "Ishin",
+      "pct": 4.86,
+      "votes": 39488
+     },
+     {
+      "short": "Reiwa",
+      "pct": 5.76,
+      "votes": 46735
+     },
+     {
+      "short": "Conservative",
+      "pct": 4.7,
+      "votes": 38173
+     },
+     {
+      "short": "JCP",
+      "pct": 4.25,
+      "votes": 34459
+     },
+     {
+      "short": "Mirai",
+      "pct": 1.33,
+      "votes": 10784
+     },
+     {
+      "short": "SDP",
+      "pct": 1.61,
+      "votes": 13030
+     },
+     {
+      "short": "NHK",
+      "pct": 1.27,
+      "votes": 10303
+     },
+     {
+      "short": "Others",
+      "pct": 1.97,
+      "votes": 15982
+     }
+    ]
+   },
+   "JP-34": {
+    "total": 1197532,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 24.84,
+      "votes": 297496
+     },
+     {
+      "short": "DPP",
+      "pct": 11.27,
+      "votes": 134993
+     },
+     {
+      "short": "Sanseito",
+      "pct": 13.66,
+      "votes": 163610
+     },
+     {
+      "short": "CDP",
+      "pct": 12.31,
+      "votes": 147437
+     },
+     {
+      "short": "Komeito",
+      "pct": 9.52,
+      "votes": 114036
+     },
+     {
+      "short": "Ishin",
+      "pct": 4.84,
+      "votes": 57912
+     },
+     {
+      "short": "Reiwa",
+      "pct": 6.66,
+      "votes": 79764
+     },
+     {
+      "short": "Conservative",
+      "pct": 4.64,
+      "votes": 55547
+     },
+     {
+      "short": "JCP",
+      "pct": 3.84,
+      "votes": 46032
+     },
+     {
+      "short": "Mirai",
+      "pct": 1.7,
+      "votes": 20346
+     },
+     {
+      "short": "SDP",
+      "pct": 2.34,
+      "votes": 28044
+     },
+     {
+      "short": "NHK",
+      "pct": 0.99,
+      "votes": 11803
+     },
+     {
+      "short": "Others",
+      "pct": 3.38,
+      "votes": 40512
+     }
+    ]
+   },
+   "JP-01": {
+    "total": 2541889,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 24.59,
+      "votes": 624976
+     },
+     {
+      "short": "DPP",
+      "pct": 11.46,
+      "votes": 291341
+     },
+     {
+      "short": "Sanseito",
+      "pct": 10.83,
+      "votes": 275374
+     },
+     {
+      "short": "CDP",
+      "pct": 17.39,
+      "votes": 441998
+     },
+     {
+      "short": "Komeito",
+      "pct": 8.63,
+      "votes": 219289
+     },
+     {
+      "short": "Ishin",
+      "pct": 2.97,
+      "votes": 75510
+     },
+     {
+      "short": "Reiwa",
+      "pct": 7.46,
+      "votes": 189563
+     },
+     {
+      "short": "Conservative",
+      "pct": 4.8,
+      "votes": 121946
+     },
+     {
+      "short": "JCP",
+      "pct": 5.81,
+      "votes": 147611
+     },
+     {
+      "short": "Mirai",
+      "pct": 1.64,
+      "votes": 41605
+     },
+     {
+      "short": "SDP",
+      "pct": 1.86,
+      "votes": 47154
+     },
+     {
+      "short": "NHK",
+      "pct": 0.96,
+      "votes": 24361
+     },
+     {
+      "short": "Others",
+      "pct": 1.62,
+      "votes": 41162
+     }
+    ]
+   },
+   "JP-47": {
+    "total": 632913,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 16.92,
+      "votes": 107120
+     },
+     {
+      "short": "DPP",
+      "pct": 9.02,
+      "votes": 57060
+     },
+     {
+      "short": "Sanseito",
+      "pct": 12.87,
+      "votes": 81474
+     },
+     {
+      "short": "CDP",
+      "pct": 9.78,
+      "votes": 61918
+     },
+     {
+      "short": "Komeito",
+      "pct": 10.64,
+      "votes": 67345
+     },
+     {
+      "short": "Ishin",
+      "pct": 5.78,
+      "votes": 36602
+     },
+     {
+      "short": "Reiwa",
+      "pct": 10.36,
+      "votes": 65588
+     },
+     {
+      "short": "Conservative",
+      "pct": 3.77,
+      "votes": 23832
+     },
+     {
+      "short": "JCP",
+      "pct": 5.74,
+      "votes": 36314
+     },
+     {
+      "short": "Mirai",
+      "pct": 1.59,
+      "votes": 10053
+     },
+     {
+      "short": "SDP",
+      "pct": 9.55,
+      "votes": 60453
+     },
+     {
+      "short": "NHK",
+      "pct": 1.22,
+      "votes": 7739
+     },
+     {
+      "short": "Others",
+      "pct": 2.75,
+      "votes": 17415
+     }
+    ]
+   },
+   "JP-10": {
+    "total": 841638,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 25.95,
+      "votes": 218422
+     },
+     {
+      "short": "DPP",
+      "pct": 11.52,
+      "votes": 96991
+     },
+     {
+      "short": "Sanseito",
+      "pct": 15.33,
+      "votes": 129012
+     },
+     {
+      "short": "CDP",
+      "pct": 12.41,
+      "votes": 104437
+     },
+     {
+      "short": "Komeito",
+      "pct": 8.92,
+      "votes": 75038
+     },
+     {
+      "short": "Ishin",
+      "pct": 3.53,
+      "votes": 29730
+     },
+     {
+      "short": "Reiwa",
+      "pct": 6.9,
+      "votes": 58078
+     },
+     {
+      "short": "Conservative",
+      "pct": 4.18,
+      "votes": 35192
+     },
+     {
+      "short": "JCP",
+      "pct": 4.9,
+      "votes": 41243
+     },
+     {
+      "short": "Mirai",
+      "pct": 1.37,
+      "votes": 11566
+     },
+     {
+      "short": "SDP",
+      "pct": 2.04,
+      "votes": 17158
+     },
+     {
+      "short": "NHK",
+      "pct": 1.05,
+      "votes": 8813
+     },
+     {
+      "short": "Others",
+      "pct": 1.9,
+      "votes": 15959
+     }
+    ]
+   },
+   "JP-20": {
+    "total": 1001361,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 22.71,
+      "votes": 227451
+     },
+     {
+      "short": "DPP",
+      "pct": 10.47,
+      "votes": 104835
+     },
+     {
+      "short": "Sanseito",
+      "pct": 11.27,
+      "votes": 112903
+     },
+     {
+      "short": "CDP",
+      "pct": 19.06,
+      "votes": 190862
+     },
+     {
+      "short": "Komeito",
+      "pct": 7.31,
+      "votes": 73179
+     },
+     {
+      "short": "Ishin",
+      "pct": 3.93,
+      "votes": 39349
+     },
+     {
+      "short": "Reiwa",
+      "pct": 7.02,
+      "votes": 70313
+     },
+     {
+      "short": "Conservative",
+      "pct": 4.58,
+      "votes": 45878
+     },
+     {
+      "short": "JCP",
+      "pct": 6.29,
+      "votes": 63009
+     },
+     {
+      "short": "Mirai",
+      "pct": 2.59,
+      "votes": 25966
+     },
+     {
+      "short": "SDP",
+      "pct": 2.29,
+      "votes": 22980
+     },
+     {
+      "short": "NHK",
+      "pct": 0.96,
+      "votes": 9614
+     },
+     {
+      "short": "Others",
+      "pct": 1.5,
+      "votes": 15023
+     }
+    ]
+   },
+   "JP-09": {
+    "total": 828497,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 25.76,
+      "votes": 213437
+     },
+     {
+      "short": "DPP",
+      "pct": 12.51,
+      "votes": 103630
+     },
+     {
+      "short": "Sanseito",
+      "pct": 13.24,
+      "votes": 109691
+     },
+     {
+      "short": "CDP",
+      "pct": 15.35,
+      "votes": 127149
+     },
+     {
+      "short": "Komeito",
+      "pct": 8.69,
+      "votes": 71980
+     },
+     {
+      "short": "Ishin",
+      "pct": 3.65,
+      "votes": 30236
+     },
+     {
+      "short": "Reiwa",
+      "pct": 7.46,
+      "votes": 61797
+     },
+     {
+      "short": "Conservative",
+      "pct": 4.07,
+      "votes": 33717
+     },
+     {
+      "short": "JCP",
+      "pct": 3.08,
+      "votes": 25522
+     },
+     {
+      "short": "Mirai",
+      "pct": 1.4,
+      "votes": 11607
+     },
+     {
+      "short": "SDP",
+      "pct": 1.95,
+      "votes": 16121
+     },
+     {
+      "short": "NHK",
+      "pct": 1.11,
+      "votes": 9206
+     },
+     {
+      "short": "Others",
+      "pct": 1.74,
+      "votes": 14403
+     }
+    ]
+   },
+   "JP-21": {
+    "total": 924457,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 26.49,
+      "votes": 244932
+     },
+     {
+      "short": "DPP",
+      "pct": 11.52,
+      "votes": 106488
+     },
+     {
+      "short": "Sanseito",
+      "pct": 12.91,
+      "votes": 119306
+     },
+     {
+      "short": "CDP",
+      "pct": 14.0,
+      "votes": 129409
+     },
+     {
+      "short": "Komeito",
+      "pct": 8.02,
+      "votes": 74170
+     },
+     {
+      "short": "Ishin",
+      "pct": 4.47,
+      "votes": 41282
+     },
+     {
+      "short": "Reiwa",
+      "pct": 7.63,
+      "votes": 70507
+     },
+     {
+      "short": "Conservative",
+      "pct": 5.07,
+      "votes": 46877
+     },
+     {
+      "short": "JCP",
+      "pct": 4.15,
+      "votes": 38356
+     },
+     {
+      "short": "Mirai",
+      "pct": 1.41,
+      "votes": 13079
+     },
+     {
+      "short": "SDP",
+      "pct": 1.39,
+      "votes": 12821
+     },
+     {
+      "short": "NHK",
+      "pct": 1.08,
+      "votes": 9990
+     },
+     {
+      "short": "Others",
+      "pct": 1.87,
+      "votes": 17242
+     }
+    ]
+   },
+   "JP-25": {
+    "total": 674252,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 20.04,
+      "votes": 135148
+     },
+     {
+      "short": "DPP",
+      "pct": 13.54,
+      "votes": 91284
+     },
+     {
+      "short": "Sanseito",
+      "pct": 12.95,
+      "votes": 87288
+     },
+     {
+      "short": "CDP",
+      "pct": 8.86,
+      "votes": 59754
+     },
+     {
+      "short": "Komeito",
+      "pct": 6.57,
+      "votes": 44266
+     },
+     {
+      "short": "Ishin",
+      "pct": 15.8,
+      "votes": 106536
+     },
+     {
+      "short": "Reiwa",
+      "pct": 6.55,
+      "votes": 44178
+     },
+     {
+      "short": "Conservative",
+      "pct": 4.59,
+      "votes": 30960
+     },
+     {
+      "short": "JCP",
+      "pct": 5.11,
+      "votes": 34443
+     },
+     {
+      "short": "Mirai",
+      "pct": 1.69,
+      "votes": 11386
+     },
+     {
+      "short": "SDP",
+      "pct": 1.51,
+      "votes": 10164
+     },
+     {
+      "short": "NHK",
+      "pct": 1.08,
+      "votes": 7252
+     },
+     {
+      "short": "Others",
+      "pct": 1.72,
+      "votes": 11594
+     }
+    ]
+   },
+   "JP-11": {
+    "total": 3420125,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 18.92,
+      "votes": 647214
+     },
+     {
+      "short": "DPP",
+      "pct": 14.68,
+      "votes": 501953
+     },
+     {
+      "short": "Sanseito",
+      "pct": 12.84,
+      "votes": 439062
+     },
+     {
+      "short": "CDP",
+      "pct": 12.81,
+      "votes": 437994
+     },
+     {
+      "short": "Komeito",
+      "pct": 9.87,
+      "votes": 337617
+     },
+     {
+      "short": "Ishin",
+      "pct": 4.73,
+      "votes": 161901
+     },
+     {
+      "short": "Reiwa",
+      "pct": 7.15,
+      "votes": 244663
+     },
+     {
+      "short": "Conservative",
+      "pct": 5.38,
+      "votes": 184071
+     },
+     {
+      "short": "JCP",
+      "pct": 5.55,
+      "votes": 189666
+     },
+     {
+      "short": "Mirai",
+      "pct": 3.01,
+      "votes": 103069
+     },
+     {
+      "short": "SDP",
+      "pct": 2.04,
+      "votes": 69785
+     },
+     {
+      "short": "NHK",
+      "pct": 1.1,
+      "votes": 37635
+     },
+     {
+      "short": "Others",
+      "pct": 1.91,
+      "votes": 65494
+     }
+    ]
+   },
+   "JP-19": {
+    "total": 397892,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 26.32,
+      "votes": 104724
+     },
+     {
+      "short": "DPP",
+      "pct": 14.51,
+      "votes": 57718
+     },
+     {
+      "short": "Sanseito",
+      "pct": 12.31,
+      "votes": 48965
+     },
+     {
+      "short": "CDP",
+      "pct": 14.5,
+      "votes": 57682
+     },
+     {
+      "short": "Komeito",
+      "pct": 8.66,
+      "votes": 34476
+     },
+     {
+      "short": "Ishin",
+      "pct": 3.19,
+      "votes": 12707
+     },
+     {
+      "short": "Reiwa",
+      "pct": 7.07,
+      "votes": 28132
+     },
+     {
+      "short": "Conservative",
+      "pct": 3.59,
+      "votes": 14286
+     },
+     {
+      "short": "JCP",
+      "pct": 4.45,
+      "votes": 17710
+     },
+     {
+      "short": "Mirai",
+      "pct": 1.24,
+      "votes": 4931
+     },
+     {
+      "short": "SDP",
+      "pct": 1.55,
+      "votes": 6169
+     },
+     {
+      "short": "NHK",
+      "pct": 0.84,
+      "votes": 3351
+     },
+     {
+      "short": "Others",
+      "pct": 1.77,
+      "votes": 7042
+     }
+    ]
+   },
+   "JP-29": {
+    "total": 661436,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 19.81,
+      "votes": 131057
+     },
+     {
+      "short": "DPP",
+      "pct": 11.7,
+      "votes": 77398
+     },
+     {
+      "short": "Sanseito",
+      "pct": 12.14,
+      "votes": 80319
+     },
+     {
+      "short": "CDP",
+      "pct": 10.15,
+      "votes": 67164
+     },
+     {
+      "short": "Komeito",
+      "pct": 8.98,
+      "votes": 59365
+     },
+     {
+      "short": "Ishin",
+      "pct": 15.49,
+      "votes": 102454
+     },
+     {
+      "short": "Reiwa",
+      "pct": 5.43,
+      "votes": 35894
+     },
+     {
+      "short": "Conservative",
+      "pct": 5.14,
+      "votes": 33990
+     },
+     {
+      "short": "JCP",
+      "pct": 5.01,
+      "votes": 33108
+     },
+     {
+      "short": "Mirai",
+      "pct": 1.91,
+      "votes": 12623
+     },
+     {
+      "short": "SDP",
+      "pct": 1.43,
+      "votes": 9463
+     },
+     {
+      "short": "NHK",
+      "pct": 1.1,
+      "votes": 7306
+     },
+     {
+      "short": "Others",
+      "pct": 1.71,
+      "votes": 11294
+     }
+    ]
+   },
+   "JP-22": {
+    "total": 1718116,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 23.13,
+      "votes": 397457
+     },
+     {
+      "short": "DPP",
+      "pct": 17.93,
+      "votes": 308070
+     },
+     {
+      "short": "Sanseito",
+      "pct": 13.37,
+      "votes": 229755
+     },
+     {
+      "short": "CDP",
+      "pct": 10.92,
+      "votes": 187651
+     },
+     {
+      "short": "Komeito",
+      "pct": 8.24,
+      "votes": 141494
+     },
+     {
+      "short": "Ishin",
+      "pct": 4.34,
+      "votes": 74485
+     },
+     {
+      "short": "Reiwa",
+      "pct": 6.95,
+      "votes": 119384
+     },
+     {
+      "short": "Conservative",
+      "pct": 4.47,
+      "votes": 76836
+     },
+     {
+      "short": "JCP",
+      "pct": 4.18,
+      "votes": 71836
+     },
+     {
+      "short": "Mirai",
+      "pct": 1.54,
+      "votes": 26389
+     },
+     {
+      "short": "SDP",
+      "pct": 1.89,
+      "votes": 32485
+     },
+     {
+      "short": "NHK",
+      "pct": 1.06,
+      "votes": 18292
+     },
+     {
+      "short": "Others",
+      "pct": 1.98,
+      "votes": 33982
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://www.soumu.go.jp/senkyo/senkyo_s/data/sangiin27/index.html",
+   "https://www.soumu.go.jp/main_content/001027815.xlsx",
+   "https://www.soumu.go.jp/main_content/001027818.xlsx",
+   "https://www.soumu.go.jp/main_content/001027822.xlsx",
+   "https://www.soumu.go.jp/main_content/001034533.pdf"
+  ],
+  "notes": "Direct election with two separate ballots (district and nationwide proportional list), separate from any lower-house vote; the list vote is used, per the upper-house rules. Figures from the MIC (総務省) 結果調: table (4)/(9) national party votes, table (6) by prefecture; prefecture sums equal national totals and each prefecture's parties sum to its valid total (59,185,398.465 nationally). Apportioned fractional votes are rounded to whole votes; a party's votes include its candidates' preference votes. Others = 無所属連合, 日本誠真会, 日本改革党, 再生の道 (みんなでつくる党 and 諸派 have none). 125 seats = 124 regular plus one Tokyo district vacancy filled the same day; all 47 prefectures voted. The MIC web page is still headed 速報結果 (preliminary report); the published 99-page 結果調 full version is used as the official final compilation and no other 確定 publication was located (same treatment as the 2026 lower house)."
+ },
+ "senate_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

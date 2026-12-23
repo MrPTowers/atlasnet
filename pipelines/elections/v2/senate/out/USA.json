@@ -1,0 +1,728 @@
+{
+ "iso3": "USA",
+ "country": "United States",
+ "senate": {
+  "name": "2024 United States Senate elections",
+  "date": "2024-11-05",
+  "body": "Senate",
+  "vote": "statewide candidate votes, summed by party",
+  "scope": "34 of 100 seats: class 1 plus Nebraska special",
+  "notUp": [
+   "US-ID",
+   "US-NH",
+   "US-AK",
+   "US-LA",
+   "US-AL",
+   "US-GA",
+   "US-SC",
+   "US-NC",
+   "US-DC",
+   "US-OR",
+   "US-CO",
+   "US-SD",
+   "US-KS",
+   "US-OK",
+   "US-IA",
+   "US-IL",
+   "US-KY",
+   "US-AR"
+  ],
+  "flags": [],
+  "newerUncertified": "2026-11-03, no national official results yet",
+  "certified": "2025-03-10, Office of the Clerk, U.S. House of Representatives",
+  "sourceType": "official",
+  "national": [
+   {
+    "party": "Republican Party",
+    "short": "REP",
+    "pct": 47.29,
+    "votes": 61198248,
+    "color": "#E81B23"
+   },
+   {
+    "party": "Democratic Party",
+    "short": "DEM",
+    "pct": 50.33,
+    "votes": 65126069,
+    "color": "#0044C9"
+   },
+   {
+    "party": "Independent",
+    "short": "IND",
+    "pct": 1.02,
+    "votes": 1321644
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 1.36,
+    "votes": 1758521,
+    "color": "#5B636B"
+   }
+  ],
+  "regions": {
+   "US-AZ": {
+    "total": 3348814,
+    "results": [
+     {
+      "short": "REP",
+      "pct": 47.65,
+      "votes": 1595761
+     },
+     {
+      "short": "DEM",
+      "pct": 50.06,
+      "votes": 1676335
+     },
+     {
+      "short": "Others",
+      "pct": 2.29,
+      "votes": 76718
+     }
+    ]
+   },
+   "US-CA": {
+    "total": 30390534,
+    "results": [
+     {
+      "short": "REP",
+      "pct": 41.19,
+      "votes": 12517231
+     },
+     {
+      "short": "DEM",
+      "pct": 58.81,
+      "votes": 17873303
+     }
+    ]
+   },
+   "US-CT": {
+    "total": 1708259,
+    "results": [
+     {
+      "short": "REP",
+      "pct": 39.7,
+      "votes": 678256
+     },
+     {
+      "short": "DEM",
+      "pct": 58.58,
+      "votes": 1000695
+     },
+     {
+      "short": "Others",
+      "pct": 1.72,
+      "votes": 29308
+     }
+    ]
+   },
+   "US-DE": {
+    "total": 500606,
+    "results": [
+     {
+      "short": "REP",
+      "pct": 39.5,
+      "votes": 197753
+     },
+     {
+      "short": "DEM",
+      "pct": 56.59,
+      "votes": 283298
+     },
+     {
+      "short": "IND",
+      "pct": 3.91,
+      "votes": 19555
+     }
+    ]
+   },
+   "US-FL": {
+    "total": 10757428,
+    "results": [
+     {
+      "short": "REP",
+      "pct": 55.57,
+      "votes": 5977706
+     },
+     {
+      "short": "DEM",
+      "pct": 42.79,
+      "votes": 4603077
+     },
+     {
+      "short": "IND",
+      "pct": 1.11,
+      "votes": 119269
+     },
+     {
+      "short": "Others",
+      "pct": 0.53,
+      "votes": 57376
+     }
+    ]
+   },
+   "US-HI": {
+    "total": 501763,
+    "results": [
+     {
+      "short": "REP",
+      "pct": 31.9,
+      "votes": 160075
+     },
+     {
+      "short": "DEM",
+      "pct": 64.61,
+      "votes": 324194
+     },
+     {
+      "short": "Others",
+      "pct": 3.49,
+      "votes": 17494
+     }
+    ]
+   },
+   "US-IN": {
+    "total": 2829897,
+    "results": [
+     {
+      "short": "REP",
+      "pct": 58.64,
+      "votes": 1659416
+     },
+     {
+      "short": "DEM",
+      "pct": 38.77,
+      "votes": 1097061
+     },
+     {
+      "short": "Others",
+      "pct": 2.59,
+      "votes": 73420
+     }
+    ]
+   },
+   "US-MA": {
+    "total": 3413329,
+    "results": [
+     {
+      "short": "REP",
+      "pct": 40.0,
+      "votes": 1365440
+     },
+     {
+      "short": "DEM",
+      "pct": 59.81,
+      "votes": 2041668
+     },
+     {
+      "short": "Others",
+      "pct": 0.18,
+      "votes": 6221
+     }
+    ]
+   },
+   "US-MD": {
+    "total": 3021378,
+    "results": [
+     {
+      "short": "REP",
+      "pct": 42.84,
+      "votes": 1294344
+     },
+     {
+      "short": "DEM",
+      "pct": 54.64,
+      "votes": 1650912
+     },
+     {
+      "short": "Others",
+      "pct": 2.52,
+      "votes": 76122
+     }
+    ]
+   },
+   "US-ME": {
+    "total": 820782,
+    "results": [
+     {
+      "short": "REP",
+      "pct": 34.64,
+      "votes": 284338
+     },
+     {
+      "short": "DEM",
+      "pct": 10.83,
+      "votes": 88891
+     },
+     {
+      "short": "IND",
+      "pct": 54.53,
+      "votes": 447553
+     }
+    ]
+   },
+   "US-MI": {
+    "total": 5577187,
+    "results": [
+     {
+      "short": "REP",
+      "pct": 48.3,
+      "votes": 2693680
+     },
+     {
+      "short": "DEM",
+      "pct": 48.64,
+      "votes": 2712686
+     },
+     {
+      "short": "Others",
+      "pct": 3.06,
+      "votes": 170821
+     }
+    ]
+   },
+   "US-MN": {
+    "total": 3189323,
+    "results": [
+     {
+      "short": "REP",
+      "pct": 40.5,
+      "votes": 1291712
+     },
+     {
+      "short": "DEM",
+      "pct": 56.2,
+      "votes": 1792441
+     },
+     {
+      "short": "Others",
+      "pct": 3.3,
+      "votes": 105170
+     }
+    ]
+   },
+   "US-MO": {
+    "total": 2972559,
+    "results": [
+     {
+      "short": "REP",
+      "pct": 55.57,
+      "votes": 1651907
+     },
+     {
+      "short": "DEM",
+      "pct": 41.84,
+      "votes": 1243728
+     },
+     {
+      "short": "Others",
+      "pct": 2.59,
+      "votes": 76924
+     }
+    ]
+   },
+   "US-MS": {
+    "total": 1215401,
+    "results": [
+     {
+      "short": "REP",
+      "pct": 62.81,
+      "votes": 763420
+     },
+     {
+      "short": "DEM",
+      "pct": 37.19,
+      "votes": 451981
+     }
+    ]
+   },
+   "US-MT": {
+    "total": 607262,
+    "results": [
+     {
+      "short": "REP",
+      "pct": 52.64,
+      "votes": 319682
+     },
+     {
+      "short": "DEM",
+      "pct": 45.5,
+      "votes": 276305
+     },
+     {
+      "short": "Others",
+      "pct": 1.86,
+      "votes": 11275
+     }
+    ]
+   },
+   "US-ND": {
+    "total": 364327,
+    "results": [
+     {
+      "short": "REP",
+      "pct": 66.31,
+      "votes": 241569
+     },
+     {
+      "short": "DEM",
+      "pct": 33.38,
+      "votes": 121602
+     },
+     {
+      "short": "Others",
+      "pct": 0.32,
+      "votes": 1156
+     }
+    ]
+   },
+   "US-NE": {
+    "total": 1873341,
+    "results": [
+     {
+      "short": "REP",
+      "pct": 57.88,
+      "votes": 1084227
+     },
+     {
+      "short": "DEM",
+      "pct": 18.68,
+      "votes": 349902
+     },
+     {
+      "short": "IND",
+      "pct": 23.3,
+      "votes": 436493
+     },
+     {
+      "short": "Others",
+      "pct": 0.15,
+      "votes": 2719
+     }
+    ]
+   },
+   "US-NJ": {
+    "total": 4031795,
+    "results": [
+     {
+      "short": "REP",
+      "pct": 43.99,
+      "votes": 1773589
+     },
+     {
+      "short": "DEM",
+      "pct": 53.61,
+      "votes": 2161491
+     },
+     {
+      "short": "Others",
+      "pct": 2.4,
+      "votes": 96715
+     }
+    ]
+   },
+   "US-NM": {
+    "total": 903311,
+    "results": [
+     {
+      "short": "REP",
+      "pct": 44.94,
+      "votes": 405978
+     },
+     {
+      "short": "DEM",
+      "pct": 55.06,
+      "votes": 497333
+     }
+    ]
+   },
+   "US-NV": {
+    "total": 1420348,
+    "results": [
+     {
+      "short": "REP",
+      "pct": 47.67,
+      "votes": 677046
+     },
+     {
+      "short": "DEM",
+      "pct": 49.36,
+      "votes": 701105
+     },
+     {
+      "short": "Others",
+      "pct": 2.97,
+      "votes": 42197
+     }
+    ]
+   },
+   "US-NY": {
+    "total": 8010317,
+    "results": [
+     {
+      "short": "REP",
+      "pct": 40.52,
+      "votes": 3246114
+     },
+     {
+      "short": "DEM",
+      "pct": 58.82,
+      "votes": 4711298
+     },
+     {
+      "short": "Others",
+      "pct": 0.66,
+      "votes": 52905
+     }
+    ]
+   },
+   "US-OH": {
+    "total": 5704620,
+    "results": [
+     {
+      "short": "REP",
+      "pct": 50.09,
+      "votes": 2857383
+     },
+     {
+      "short": "DEM",
+      "pct": 46.47,
+      "votes": 2650949
+     },
+     {
+      "short": "Others",
+      "pct": 3.44,
+      "votes": 196288
+     }
+    ]
+   },
+   "US-PA": {
+    "total": 6963137,
+    "results": [
+     {
+      "short": "REP",
+      "pct": 48.82,
+      "votes": 3399295
+     },
+     {
+      "short": "DEM",
+      "pct": 48.6,
+      "votes": 3384180
+     },
+     {
+      "short": "Others",
+      "pct": 2.58,
+      "votes": 179662
+     }
+    ]
+   },
+   "US-RI": {
+    "total": 491948,
+    "results": [
+     {
+      "short": "REP",
+      "pct": 39.85,
+      "votes": 196039
+     },
+     {
+      "short": "DEM",
+      "pct": 59.9,
+      "votes": 294665
+     },
+     {
+      "short": "Others",
+      "pct": 0.25,
+      "votes": 1244
+     }
+    ]
+   },
+   "US-TN": {
+    "total": 3007608,
+    "results": [
+     {
+      "short": "REP",
+      "pct": 63.8,
+      "votes": 1918743
+     },
+     {
+      "short": "DEM",
+      "pct": 34.16,
+      "votes": 1027461
+     },
+     {
+      "short": "IND",
+      "pct": 2.04,
+      "votes": 61404
+     }
+    ]
+   },
+   "US-TX": {
+    "total": 11291854,
+    "results": [
+     {
+      "short": "REP",
+      "pct": 53.05,
+      "votes": 5990741
+     },
+     {
+      "short": "DEM",
+      "pct": 44.56,
+      "votes": 5031249
+     },
+     {
+      "short": "Others",
+      "pct": 2.39,
+      "votes": 269864
+     }
+    ]
+   },
+   "US-UT": {
+    "total": 1463509,
+    "results": [
+     {
+      "short": "REP",
+      "pct": 62.5,
+      "votes": 914700
+     },
+     {
+      "short": "DEM",
+      "pct": 31.74,
+      "votes": 464515
+     },
+     {
+      "short": "Others",
+      "pct": 5.76,
+      "votes": 84294
+     }
+    ]
+   },
+   "US-VA": {
+    "total": 4445535,
+    "results": [
+     {
+      "short": "REP",
+      "pct": 45.44,
+      "votes": 2019911
+     },
+     {
+      "short": "DEM",
+      "pct": 54.37,
+      "votes": 2417115
+     },
+     {
+      "short": "Others",
+      "pct": 0.19,
+      "votes": 8509
+     }
+    ]
+   },
+   "US-VT": {
+    "total": 363253,
+    "results": [
+     {
+      "short": "REP",
+      "pct": 32.07,
+      "votes": 116512
+     },
+     {
+      "short": "IND",
+      "pct": 65.35,
+      "votes": 237370
+     },
+     {
+      "short": "Others",
+      "pct": 2.58,
+      "votes": 9371
+     }
+    ]
+   },
+   "US-WA": {
+    "total": 3812391,
+    "results": [
+     {
+      "short": "REP",
+      "pct": 40.64,
+      "votes": 1549187
+     },
+     {
+      "short": "DEM",
+      "pct": 59.09,
+      "votes": 2252577
+     },
+     {
+      "short": "Others",
+      "pct": 0.28,
+      "votes": 10627
+     }
+    ]
+   },
+   "US-WI": {
+    "total": 3390787,
+    "results": [
+     {
+      "short": "REP",
+      "pct": 48.48,
+      "votes": 1643996
+     },
+     {
+      "short": "DEM",
+      "pct": 49.33,
+      "votes": 1672777
+     },
+     {
+      "short": "Others",
+      "pct": 2.18,
+      "votes": 74014
+     }
+    ]
+   },
+   "US-WV": {
+    "total": 747717,
+    "results": [
+     {
+      "short": "REP",
+      "pct": 68.75,
+      "votes": 514079
+     },
+     {
+      "short": "DEM",
+      "pct": 27.76,
+      "votes": 207548
+     },
+     {
+      "short": "Others",
+      "pct": 3.49,
+      "votes": 26090
+     }
+    ]
+   },
+   "US-WY": {
+    "total": 264162,
+    "results": [
+     {
+      "short": "REP",
+      "pct": 75.11,
+      "votes": 198418
+     },
+     {
+      "short": "DEM",
+      "pct": 24.12,
+      "votes": 63727
+     },
+     {
+      "short": "Others",
+      "pct": 0.76,
+      "votes": 2017
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://clerk.house.gov/member_info/electionInfo/2024/statistics2024.pdf"
+  ],
+  "notes": "2026 round (Nov 3, 35 seats) not used: the Clerk has no 2026 statistics (statistics2026.pdf returns 404 on 2026-12-22) and no national official certification was found; state-by-state certifications were not checked. Same treatment as the House figures, which stay on 2024; owner to confirm. Figures are summed from every candidate line of the Clerk's official 2024 statistics; all 33 state Senate recapitulations match (candidate lines plus blank votes). Seats: 33 class 1 plus Nebraska's class 2 special (34 seats). California had two separate ballots for the same seat (full term and the term ending January 3, 2025); both are summed, as the Clerk's national Senate table does and as UPPER.md includes same-day specials; Nebraska's two ballots are both summed too. Without the California unexpired-term ballot the national shares would be REP 48.09%, DEM 49.22%, OTH 1.54%, IND 1.16%. Fusion convention (owner decision 2026-12-22): a candidate with a Republican or Democratic line has all their lines counted for REP or DEM (NY Conservative 329,070 to REP; NY Working Families 392,395 and CT Working Families 47,049 to DEM). The Clerk's own national Senate party-column totals are Republican 60,869,178 and Democratic 64,686,625 (total 129,977,303, which includes 572,821 blank, over, under and None of These Candidates votes, left out here). DEM includes Democratic-Farmer-Labor and Democratic-NPL. IND = candidates listed as Independent, No Party Affiliation or By Petition (King, Sanders, Osborn and others); write-ins stay in Others. notUp: 17 states and DC had no Senate election."
+ },
+ "senate_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

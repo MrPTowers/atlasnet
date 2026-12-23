@@ -1,0 +1,105 @@
+{
+ "id": "togo-jnim-insurgency-in-the-north",
+ "aliases": [],
+ "ucdp": [
+  358
+ ],
+ "name": "Togo: jihadist insurgency in the north",
+ "type": "intrastate",
+ "countries": [
+  "Togo"
+ ],
+ "centre": [
+  0.4,
+  10.6
+ ],
+ "start": {
+  "date": "2022-05-10",
+  "label": "JNIM ambush on a northern army post at Kpekankandi kills eight soldiers (first deadly jihadist attack in Togo)",
+  "src": "https://www.aljazeera.com/amp/news/2022/5/11/togo-eight-soldiers-killed-in-attack-by-suspected-terrorists"
+ },
+ "roots": null,
+ "phase": null,
+ "summary": "Togo's government fights JNIM, the Al Qaeda affiliate, in the northern Savanes and Kara regions along the Burkina Faso border. The government reported 54 civilians and eight soldiers killed by JNIM in the first seven months of 2025, and Togo is reworking its counterinsurgency strategy with forward bases and new aircraft.",
+ "summarySrc": [
+  "https://www.myjoyonline.com/al-qaeda-affiliate-has-killed-dozens-of-civilians-in-togo-this-year-minister-says/",
+  "https://www.aol.com/news/al-qaeda-affiliate-killed-dozens-174208514.html",
+  "https://adf-magazine.com/2026/05/super-tucano-aircraft-to-help-togo-address-terror-threats/",
+  "https://worldview.stratfor.com/situation-report/togo-government-strengthens-counterterrorism-strategy-deepens-security-cooperation"
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "role": "blue",
+   "basis": "Government of Togo holds Togo's UN seat; the Togolese foreign minister spoke at the UN General Assembly (80th session)",
+   "basisSrc": "https://press.un.org/en/2025/ga12712.doc.htm",
+   "parties": [
+    {
+     "name": "Togolese Armed Forces",
+     "n": "Togo",
+     "kind": "state",
+     "src": "https://www.myjoyonline.com/al-qaeda-affiliate-has-killed-dozens-of-civilians-in-togo-this-year-minister-says/"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "role": "red",
+   "basis": "Armed group fighting the government that holds the UN seat",
+   "basisSrc": "https://press.un.org/en/2025/ga12712.doc.htm",
+   "parties": [
+    {
+     "name": "JNIM (Jama'at Nusrat al-Islam wal-Muslimin)",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://www.myjoyonline.com/al-qaeda-affiliate-has-killed-dozens-of-civilians-in-togo-this-year-minister-says/"
+    }
+   ]
+  }
+ ],
+ "backers": [],
+ "support": [],
+ "casualties": [
+  {
+   "type": "civilians_killed",
+   "value": 54,
+   "low": null,
+   "high": null,
+   "period": "1 Jan to 30 Jul 2025 (northern Togo, 15 JNIM attacks)",
+   "asOf": "2025-07-29",
+   "srcName": "Government of Togo, Foreign Minister Robert Dussey (as reported by Reuters)",
+   "src": "https://www.myjoyonline.com/al-qaeda-affiliate-has-killed-dozens-of-civilians-in-togo-this-year-minister-says/"
+  },
+  {
+   "type": "military_killed",
+   "value": 8,
+   "low": null,
+   "high": null,
+   "period": "1 Jan to 30 Jul 2025 (northern Togo, 15 JNIM attacks)",
+   "asOf": "2025-07-29",
+   "srcName": "Government of Togo, Foreign Minister Robert Dussey (as reported by Reuters)",
+   "src": "https://www.myjoyonline.com/al-qaeda-affiliate-has-killed-dozens-of-civilians-in-togo-this-year-minister-says/"
+  }
+ ],
+ "control": {
+  "method": "none",
+  "asOf": null,
+  "rest": null,
+  "restSrc": null,
+  "srcName": null,
+  "src": null,
+  "licence": null,
+  "areas": []
+ },
+ "sources": [
+  "https://www.aljazeera.com/amp/news/2022/5/11/togo-eight-soldiers-killed-in-attack-by-suspected-terrorists",
+  "https://www.myjoyonline.com/al-qaeda-affiliate-has-killed-dozens-of-civilians-in-togo-this-year-minister-says/",
+  "https://press.un.org/en/2025/ga12712.doc.htm",
+  "https://adf-magazine.com/2026/05/super-tucano-aircraft-to-help-togo-address-terror-threats/",
+  "https://worldview.stratfor.com/situation-report/togo-government-strengthens-counterterrorism-strategy-deepens-security-cooperation",
+  "https://acleddata.com/update/africa-overview-may-2025"
+ ],
+ "frozenBasis": null,
+ "checked": "2026-12-05",
+ "notes": null
+}

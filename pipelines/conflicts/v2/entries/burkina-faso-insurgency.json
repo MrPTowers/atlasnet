@@ -1,0 +1,113 @@
+{
+ "id": "burkina-faso-insurgency",
+ "aliases": [
+  "burkina-faso-jnim",
+  "burkina-faso-jihadist-insurgency-is-and-jnim"
+ ],
+ "ucdp": [
+  360,
+  13840
+ ],
+ "name": "Burkina Faso: jihadist insurgency",
+ "type": "internationalized",
+ "countries": [
+  "Burkina Faso",
+  "Ghana"
+ ],
+ "centre": [
+  -1.5,
+  12.3
+ ],
+ "start": {
+  "date": "2016",
+  "label": "Armed groups linked to al-Qaeda and the Islamic State, entering from Mali, begin the conflict",
+  "src": "https://www.hrw.org/report/2026/04/02/none-can-run-away/war-crimes-and-crimes-against-humanity-in-burkina-faso-by-all"
+ },
+ "roots": null,
+ "phase": {
+  "date": "2022",
+  "label": "Violence intensifies; more than half of civilian deaths since 2016 date from after the military took power",
+  "src": "https://www.hrw.org/report/2026/04/02/none-can-run-away/war-crimes-and-crimes-against-humanity-in-burkina-faso-by-all"
+ },
+ "summary": "Burkina Faso's transitional government and its volunteer militias are fighting JNIM, which holds or influences large rural areas, and the smaller Islamic State Sahel Province. The two jihadist groups also fight each other for territory. Estimates of who holds what differ widely; the government claims over 74 percent of the country.",
+ "summarySrc": [
+  "https://aljazeera.com/news/2026/11/13/burkina-fasos-rival-armed-groups-turn-on-each-other-as-state-loses-ground",
+  "https://www.acleddata.com/report/economic-warfare-escalates-militants-expand-beyond-sahel",
+  "https://www.hrw.org/news/2026/03/12/burkina-faso-islamist-armed-group-commits-new-atrocities"
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "role": "blue",
+   "basis": "The General Assembly accepted the credentials of Burkina Faso's government for its 80th session (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "Government of Burkina Faso (armed forces and Volunteers for the Defence of the Homeland)",
+     "n": "Burkina Faso",
+     "kind": "state",
+     "src": "https://aljazeera.com/news/2026/11/13/burkina-fasos-rival-armed-groups-turn-on-each-other-as-state-loses-ground"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "role": "red",
+   "basis": "Armed group fighting the government that holds Burkina Faso's UN seat (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "JNIM",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://aljazeera.com/news/2026/11/13/burkina-fasos-rival-armed-groups-turn-on-each-other-as-state-loses-ground"
+    },
+    {
+     "name": "Islamic State Sahel Province",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://ucdp.uu.se/conflict/13840"
+    }
+   ]
+  }
+ ],
+ "backers": [],
+ "support": [],
+ "casualties": [
+  {
+   "type": "displaced_internal",
+   "value": 2100000,
+   "low": null,
+   "high": null,
+   "period": "as of 2026-04-29",
+   "asOf": "2026-04-29",
+   "srcName": "OCHA regional overview (Burkina Faso, Mali and western Niger)",
+   "src": "https://reliefweb.int/report/burkina-faso/burkina-faso-mali-and-western-niger-humanitarian-overview-29-april-2026"
+  }
+ ],
+ "control": {
+  "method": "none",
+  "asOf": null,
+  "rest": null,
+  "restSrc": null,
+  "srcName": null,
+  "src": null,
+  "licence": null,
+  "areas": []
+ },
+ "sources": [
+  "https://aljazeera.com/news/2026/11/13/burkina-fasos-rival-armed-groups-turn-on-each-other-as-state-loses-ground",
+  "https://reliefweb.int/report/burkina-faso/burkina-faso-mali-and-western-niger-humanitarian-overview-29-april-2026",
+  "https://www.acleddata.com/report/economic-warfare-escalates-militants-expand-beyond-sahel",
+  "https://www.washingtonexaminer.com/?p=4560447",
+  "https://ucdp.uu.se/conflict/13840",
+  "https://www.hrw.org/news/2026/03/12/burkina-faso-islamist-armed-group-commits-new-atrocities",
+  "https://www.hrw.org/news/2026/11/04/burkina-faso-islamist-armed-group-targets-civilians",
+  "https://press.un.org/en/2026/sc16413.doc.htm",
+  "https://www.riotimesonline.com/burkina-faso-territory-control-claim-2026/",
+  "https://www.hrw.org/report/2026/04/02/none-can-run-away/war-crimes-and-crimes-against-humanity-in-burkina-faso-by-all"
+ ],
+ "frozenBasis": null,
+ "checked": "2026-12-05",
+ "notes": null
+}

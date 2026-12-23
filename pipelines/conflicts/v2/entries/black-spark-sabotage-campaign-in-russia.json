@@ -1,0 +1,77 @@
+{
+ "id": "black-spark-sabotage-campaign-in-russia",
+ "aliases": [],
+ "ucdp": [
+  399
+ ],
+ "name": "Russia: Black Spark sabotage campaign",
+ "type": "intrastate",
+ "countries": [
+  "Russia"
+ ],
+ "centre": [
+  39.7,
+  47.2
+ ],
+ "start": {
+  "date": "2025-09-07",
+  "label": "Ukraine's Special Operations Forces credit a Krasnodar cell with helping strike the Ilsky refinery; the group first becomes public",
+  "src": "https://meduza.io/en/feature/2026/08/13/an-underground-network-of-russians-says-it-s-helped-ukraine-hit-nine-refineries-almost-everything-we-know-about-the-group-comes-from-one-man-a-former-gazprom-executive"
+ },
+ "roots": null,
+ "phase": null,
+ "summary": "Black Spark (also rendered Chernaya Iskra), an underground group that says its members are Russian citizens inside Russia, claims sabotage against oil refineries, gas pipelines and rail, including torched locomotives. Its aim, as stated by its spokesman, is to weaken the Russian government; the Russian authorities have not commented in the cited reporting. The group's claims are not independently verified, and Ukraine's military reportedly cooperates with it, which the group's spokesman says does not amount to command.",
+ "summarySrc": [
+  "https://meduza.io/en/feature/2026/08/13/an-underground-network-of-russians-says-it-s-helped-ukraine-hit-nine-refineries-almost-everything-we-know-about-the-group-comes-from-one-man-a-former-gazprom-executive"
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "role": "blue",
+   "basis": "The General Assembly accepted the credentials of Russia's government for its 80th session (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "Government of Russia",
+     "n": "Russia",
+     "kind": "state",
+     "src": "https://ucdp.uu.se/conflict/399"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "role": "red",
+   "basis": "Armed group fighting the government that holds Russia's UN seat (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "Black Spark",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://meduza.io/en/feature/2026/08/13/an-underground-network-of-russians-says-it-s-helped-ukraine-hit-nine-refineries-almost-everything-we-know-about-the-group-comes-from-one-man-a-former-gazprom-executive"
+    }
+   ]
+  }
+ ],
+ "backers": [],
+ "support": [],
+ "casualties": [],
+ "control": {
+  "method": "none",
+  "asOf": null,
+  "rest": null,
+  "restSrc": null,
+  "srcName": null,
+  "src": null,
+  "licence": null,
+  "areas": []
+ },
+ "sources": [
+  "https://ucdp.uu.se/conflict/399",
+  "https://meduza.io/en/feature/2026/08/13/an-underground-network-of-russians-says-it-s-helped-ukraine-hit-nine-refineries-almost-everything-we-know-about-the-group-comes-from-one-man-a-former-gazprom-executive"
+ ],
+ "frozenBasis": null,
+ "checked": "2026-12-05",
+ "notes": null
+}

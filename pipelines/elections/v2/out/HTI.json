@@ -1,0 +1,66 @@
+{
+ "iso3": "HTI",
+ "country": "Haiti",
+ "legislative": null,
+ "legislative_reason": "No legislative election result is held in ATLAS and none can be added from a certified source read in this run: the Wikipedia page for the 2027 Haitian general election (read) shows no election held since 2015-2017 and the next general election scheduled for 18 July 2027 after an indefinite postponement (France 24, 2026-10-07); the 2015-17 legislative rounds were not reviewed (multi-round constituency contests, no national party tally found).",
+ "presidential": {
+  "name": "2016 Haitian presidential election (first round, re-run)",
+  "date": "2016-11-20",
+  "round": "single round (first-round winner with more than 50%; no runoff needed)",
+  "certified": "2017-01-03, Provisional Electoral Council (CEP) final results",
+  "national": [
+   {
+    "party": "Haitian Tèt Kale Party (PHTK)",
+    "short": "Moïse",
+    "candidate": "Jovenel Moïse",
+    "pct": 55.6,
+    "votes": 590927,
+    "color": "#F2CC8F",
+    "colorGuess": true
+   },
+   {
+    "party": "Alternative League for Haitian Progress and Emancipation (LAPEH)",
+    "short": "Célestin",
+    "candidate": "Jude Célestin",
+    "pct": 19.57,
+    "votes": 207988,
+    "color": "#7BDFF2",
+    "colorGuess": true
+   },
+   {
+    "party": "Platfòm Pitit Desalin",
+    "short": "J-C Moïse",
+    "candidate": "Jean-Charles Moïse",
+    "pct": 11.04,
+    "votes": 117349,
+    "color": "#EB1A22"
+   },
+   {
+    "party": "Fanmi Lavalas",
+    "short": "Narcisse",
+    "candidate": "Maryse Narcisse",
+    "pct": 9.01,
+    "votes": 95765,
+    "color": "#0047AB"
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 4.78,
+    "votes": 50810,
+    "color": "#5B636B"
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/November_2016_Haitian_presidential_election",
+   "https://www.haitilibre.com/en/news-19698-haiti-presidential-2016-final-results-jovenel-moise-58th-president.html",
+   "https://www.cephaiti.ht"
+  ],
+  "notes": "Re-checked 2026-12-22. No newer election: Wikipedia's 2027 Haitian general election page (read) says elections are scheduled for 18 July 2027 after an indefinite postponement reported by France 24 on 2026-10-07; none has been held. National votes re-summed from the Wikipedia results table (28 lines, 1,062,839 valid votes incl. 7,203 none of the above): Moise 590,927 (55.60%), Celestin 207,988 (19.57%), J-C Moise 117,349 (11.04%), Narcisse 95,765 (9.01%), Others 50,810 (4.78%): all match the previous file. The official CEP site (cephaiti.ht, opened) holds no 2016 result pages; haitilibre.com returned HTTP 403 to curl and WebFetch. Regions stay empty: the only department figures found are the CEP's preliminary count (HaitiLibre 2 Dec 2016, not opened: blocked), which differ from the final figures and are partial in what was seen, so they cannot be mixed with the certified national result. Sources of the national figures are Wikipedia (sourceType wikipedia); the previous HaitiLibre citation could not be re-opened.",
+  "sourceType": "wikipedia"
+ },
+ "presidential_reason": "",
+ "changes": [],
+ "checked": "2026-12-22"
+}

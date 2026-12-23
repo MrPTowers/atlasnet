@@ -1,0 +1,56 @@
+{
+ "iso3": "TCD",
+ "country": "Chad",
+ "presidential": {
+  "name": "2024 Chadian presidential election",
+  "date": "2024-05-06",
+  "round": "single round (Déby above 50%)",
+  "certified": "2024-05-16, Constitutional Council of Chad (final results; Déby proclaimed)",
+  "national": [
+   {
+    "party": "Patriotic Salvation Movement",
+    "short": "Déby",
+    "candidate": "Mahamat Idriss Déby",
+    "pct": 61.0,
+    "votes": 3777279,
+    "color": "#1D3A92"
+   },
+   {
+    "party": "Les Transformateurs",
+    "short": "Masra",
+    "candidate": "Succès Masra",
+    "pct": 18.54,
+    "votes": 1148245,
+    "color": "#0048D1"
+   },
+   {
+    "party": "National Rally for Democracy in Chad",
+    "short": "Pahimi",
+    "candidate": "Albert Pahimi Padacké",
+    "pct": 16.93,
+    "votes": 1048015,
+    "color": "#055737"
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "candidate": "Other candidates (7)",
+    "pct": 3.52,
+    "votes": 218242,
+    "color": "#5B636B"
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Chadian_presidential_election",
+   "https://tchadinfos.com/mahamat-idriss-deby-remporte-definitivement-la-presidentielle-avec-61-des-voix/"
+  ],
+  "notes": "Vote totals are from the Wikipedia results box (Africa 24 source). The Wikipedia article text gives 61.3% for Déby, which does not match its own box (box votes give 61.00% of valid votes); the box votes are used. Masra's 18.54% matches the final Constitutional Council figure reported in the press. Final proclamation 16 May 2024 (press reports). Only the national table is available: the article has no regional results, so regions is empty. Others = seven minor candidates (incl. Beassemda 59,632 at 0.96%, under the 1% listing threshold). Percentages are of valid votes. Re-checked 2026-12-22 against Wikipedia's results box: all national votes unchanged. No newer direct presidential election since 2024. ANGE/Constitutional Council sites unreachable, so no official page was opened; no regional results found.",
+  "sourceType": "wikipedia"
+ },
+ "legislative": null,
+ "legislative_reason": "The 29 Dec 2024 National Assembly election was proclaimed final by the Constitutional Council on 21 Jan 2025 (seats; one Lac-Leré seat reassigned, 2,312 polling stations invalidated; alwihdainfo.com), but no page with certified party vote totals could be opened: ange.td and conseilconstitutionnel.td did not respond, and Wikipedia's party votes (MPS 1,814,429 etc.) are ANGE's provisional count (published 12 Jan 2025), before the invalidations. Kept null to avoid showing uncertified figures (consistent with the known provisional-only gap).",
+ "presidential_reason": "",
+ "changes": [],
+ "checked": "2026-12-22"
+}

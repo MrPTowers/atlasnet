@@ -1,0 +1,106 @@
+{
+ "iso3": "ASM",
+ "country": "American Samoa",
+ "referendum": {
+  "name": "2024 American Samoa constitutional referendum",
+  "date": "2024-11-05",
+  "question": "Should the Fono (legislature) be able to override the Governor's veto?",
+  "turnout": 61.23,
+  "rule": "",
+  "outcome": "rejected",
+  "others": [],
+  "context": "",
+  "contextSource": "",
+  "newerUncertified": "",
+  "certified": "Announced 2024-11-13 (no challenges filed by 2024-11-12), American Samoa Election Office",
+  "sourceType": "other",
+  "national": [
+   {
+    "party": "Yes",
+    "short": "Yes",
+    "pct": 42.33,
+    "votes": 4134
+   },
+   {
+    "party": "No",
+    "short": "No",
+    "pct": 57.67,
+    "votes": 5631
+   }
+  ],
+  "regions": {
+   "ASM-1": {
+    "total": 4268,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 42.13,
+      "votes": 1798
+     },
+     {
+      "short": "No",
+      "pct": 57.87,
+      "votes": 2470
+     }
+    ]
+   },
+   "ASM-2": {
+    "total": 4661,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 42.14,
+      "votes": 1964
+     },
+     {
+      "short": "No",
+      "pct": 57.86,
+      "votes": 2697
+     }
+    ]
+   },
+   "ASM-3": {
+    "total": 830,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 44.34,
+      "votes": 368
+     },
+     {
+      "short": "No",
+      "pct": 55.66,
+      "votes": 462
+     }
+    ]
+   },
+   "ASM-5": {
+    "total": 6,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 66.67,
+      "votes": 4
+     },
+     {
+      "short": "No",
+      "pct": 33.33,
+      "votes": 2
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://www.talanei.com/?p=118635",
+   "https://dehayf5mhw1h7.cloudfront.net/wp-content/uploads/sites/594/2024/11/13203015/2024-referendum-tally.pdf",
+   "https://www.eac.gov/sites/default/files/2026-07/2024_EAVS_Data_Brief_AS.pdf",
+   "https://en.wikipedia.org/wiki/Administrative_divisions_of_American_Samoa",
+   "https://asfono.gov/sjr38-2",
+   "https://www.rnz.co.nz/international/pacific-news/532967/american-samoa-elections-2024-voters-to-elect-governor-lieutenant-governor-and-us-congress-rep"
+  ],
+  "notes": "Certified totals as reported by Talanei; district figures from the Election Office tally sheet hosted by Talanei (headed 'unofficial results', totals identical to the certified ones). The amendment would have moved the veto override from the US Secretary of the Interior to the Fono. Turnout computed: 9,765 votes / 15,948 active registered voters (US EAC data brief; RNZ reports other counts). Regions: House districts 1-2 = Manu'a, 3-12 = Eastern, 13-17 = Western (by county, per Wikipedia's administrative divisions table), Swains Island separate. ASM-4 Rose Atoll is uninhabited: no votes. No amendment found on the 3 November 2026 ballot (Election Office 2026 results PDF read)."
+ },
+ "referendum_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

@@ -1,0 +1,43 @@
+{
+ "iso3": "CAF",
+ "country": "Central African Republic",
+ "referendum": {
+  "name": "2023 Central African constitutional referendum",
+  "date": "2023-07-30",
+  "question": "Do you approve the new constitution?",
+  "turnout": 57.23,
+  "rule": "",
+  "outcome": "approved",
+  "others": [],
+  "context": "Main opposition groups boycotted the vote",
+  "contextSource": "https://www.rfi.fr/fr/afrique/20230821-centrafrique-la-cour-constitutionnelle-valide-la-victoire-du-oui-au-r%C3%A9f%C3%A9rendum-constitutionnel",
+  "newerUncertified": "",
+  "certified": "2023-08-21, Constitutional Court of the Central African Republic",
+  "sourceType": "other",
+  "national": [
+   {
+    "party": "Yes",
+    "short": "Yes",
+    "pct": 95.03,
+    "votes": 960660
+   },
+   {
+    "party": "No",
+    "short": "No",
+    "pct": 4.97,
+    "votes": 50235
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://oubanguimedias.com/2023/08/21/centrafrique-la-cour-constitutionnelle-approuve-avec-95-les-resultats-du-referendum-constitutionnel/",
+   "https://www.radiondekeluka.org/actualites/politique/40963-centrafrique-la-cour-constitutionnelle-valide-la-nouvelle-constitution-soumise-au-referendum.html",
+   "https://mjp.univ-perp.fr/constit/cf2023.htm",
+   "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_centrafricain_de_2023"
+  ],
+  "notes": "Constitutional Court final figures as reported by Oubangui Medias: 1,858,230 registered, 1,063,475 voters, 47,152 invalid (38,302 invalidated proxy votes and 8,850 null) and 5,428 blank, together 4.9% of ballots, left out. The MJP page citing the Journal officiel prints 1,010,895 as 'Pour' with 95.03%; that number is Yes plus No (valid votes), so Yes = 960,660. The opposition disputed the official turnout. courconstitutionnelle.cf did not connect. The Court reviewed results by prefecture but no final prefecture table was found, so regions are empty. Wikipedia's category of referendums lists none after 2023."
+ },
+ "referendum_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

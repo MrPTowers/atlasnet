@@ -1,0 +1,765 @@
+{
+ "job": "R02",
+ "countries": [
+  {
+   "iso3": "PRI",
+   "country": "Puerto Rico",
+   "regions": [
+    {
+     "id": "PR-013",
+     "name": "Arecibo",
+     "also": []
+    },
+    {
+     "id": "PR-019",
+     "name": "Barranquitas",
+     "also": []
+    },
+    {
+     "id": "PR-025",
+     "name": "Caguas",
+     "also": []
+    },
+    {
+     "id": "PR-031",
+     "name": "Carolina",
+     "also": []
+    },
+    {
+     "id": "PR-045",
+     "name": "Comerío",
+     "also": []
+    },
+    {
+     "id": "PR-054",
+     "name": "Florida",
+     "also": []
+    },
+    {
+     "id": "PR-061",
+     "name": "Guaynabo",
+     "also": []
+    },
+    {
+     "id": "PR-069",
+     "name": "Humacao",
+     "also": []
+    },
+    {
+     "id": "PR-083",
+     "name": "Las Marías",
+     "also": []
+    },
+    {
+     "id": "PR-093",
+     "name": "Maricao",
+     "also": []
+    },
+    {
+     "id": "PR-105",
+     "name": "Naranjito",
+     "also": []
+    },
+    {
+     "id": "PR-115",
+     "name": "Quebradillas",
+     "also": []
+    },
+    {
+     "id": "PR-129",
+     "name": "San Lorenzo",
+     "also": []
+    },
+    {
+     "id": "PR-135",
+     "name": "Toa Alta",
+     "also": []
+    },
+    {
+     "id": "PR-145",
+     "name": "Vega Baja",
+     "also": []
+    },
+    {
+     "id": "PR-027",
+     "name": "Camuy",
+     "also": []
+    },
+    {
+     "id": "PR-035",
+     "name": "Cayey",
+     "also": []
+    },
+    {
+     "id": "PR-041",
+     "name": "Cidra",
+     "also": []
+    },
+    {
+     "id": "PR-043",
+     "name": "Coamo",
+     "also": []
+    },
+    {
+     "id": "PR-053",
+     "name": "Fajardo",
+     "also": []
+    },
+    {
+     "id": "PR-055",
+     "name": "Guánica",
+     "also": []
+    },
+    {
+     "id": "PR-059",
+     "name": "Guayanilla",
+     "also": []
+    },
+    {
+     "id": "PR-067",
+     "name": "Hormigueros",
+     "also": []
+    },
+    {
+     "id": "PR-073",
+     "name": "Jayuya",
+     "also": []
+    },
+    {
+     "id": "PR-005",
+     "name": "Aguadilla",
+     "also": []
+    },
+    {
+     "id": "PR-079",
+     "name": "Lajas",
+     "also": []
+    },
+    {
+     "id": "PR-081",
+     "name": "Lares",
+     "also": []
+    },
+    {
+     "id": "PR-089",
+     "name": "Luquillo",
+     "also": []
+    },
+    {
+     "id": "PR-095",
+     "name": "Maunabo",
+     "also": []
+    },
+    {
+     "id": "PR-101",
+     "name": "Morovis",
+     "also": []
+    },
+    {
+     "id": "PR-103",
+     "name": "Naguabo",
+     "also": []
+    },
+    {
+     "id": "PR-109",
+     "name": "Patillas",
+     "also": []
+    },
+    {
+     "id": "PR-117",
+     "name": "Rincón",
+     "also": []
+    },
+    {
+     "id": "PR-119",
+     "name": "Río Grande",
+     "also": []
+    },
+    {
+     "id": "PR-125",
+     "name": "San Germán",
+     "also": []
+    },
+    {
+     "id": "PR-131",
+     "name": "San Sebastián",
+     "also": []
+    },
+    {
+     "id": "PR-137",
+     "name": "Toa Baja",
+     "also": []
+    },
+    {
+     "id": "PR-143",
+     "name": "Vega Alta",
+     "also": []
+    },
+    {
+     "id": "PR-075",
+     "name": "Juana Díaz",
+     "also": []
+    },
+    {
+     "id": "PR-147",
+     "name": "Vieques",
+     "also": []
+    },
+    {
+     "id": "PR-151",
+     "name": "Yabucoa",
+     "also": []
+    },
+    {
+     "id": "PR-153",
+     "name": "Yauco",
+     "also": []
+    },
+    {
+     "id": "PR-149",
+     "name": "Villalba",
+     "also": []
+    },
+    {
+     "id": "PR-017",
+     "name": "Barceloneta",
+     "also": []
+    },
+    {
+     "id": "PR-021",
+     "name": "Bayamón",
+     "also": []
+    },
+    {
+     "id": "PR-029",
+     "name": "Canóvanas",
+     "also": []
+    },
+    {
+     "id": "PR-039",
+     "name": "Ciales",
+     "also": []
+    },
+    {
+     "id": "PR-051",
+     "name": "Dorado",
+     "also": []
+    },
+    {
+     "id": "PR-063",
+     "name": "Gurabo",
+     "also": []
+    },
+    {
+     "id": "PR-077",
+     "name": "Juncos",
+     "also": []
+    },
+    {
+     "id": "PR-085",
+     "name": "Las Piedras",
+     "also": []
+    },
+    {
+     "id": "PR-099",
+     "name": "Moca",
+     "also": []
+    },
+    {
+     "id": "PR-111",
+     "name": "Peñuelas",
+     "also": []
+    },
+    {
+     "id": "PR-123",
+     "name": "Salinas",
+     "also": []
+    },
+    {
+     "id": "PR-139",
+     "name": "Trujillo Alto",
+     "also": []
+    },
+    {
+     "id": "PR-001",
+     "name": "Adjuntas",
+     "also": []
+    },
+    {
+     "id": "PR-007",
+     "name": "Aguas Buenas",
+     "also": []
+    },
+    {
+     "id": "PR-011",
+     "name": "Añasco",
+     "also": []
+    },
+    {
+     "id": "PR-023",
+     "name": "Cabo Rojo",
+     "also": []
+    },
+    {
+     "id": "PR-033",
+     "name": "Cataño",
+     "also": []
+    },
+    {
+     "id": "PR-037",
+     "name": "Ceiba",
+     "also": []
+    },
+    {
+     "id": "PR-047",
+     "name": "Corozal",
+     "also": []
+    },
+    {
+     "id": "PR-049",
+     "name": "Culebra",
+     "also": []
+    },
+    {
+     "id": "PR-057",
+     "name": "Guayama",
+     "also": []
+    },
+    {
+     "id": "PR-065",
+     "name": "Hatillo",
+     "also": []
+    },
+    {
+     "id": "PR-087",
+     "name": "Loíza",
+     "also": []
+    },
+    {
+     "id": "PR-091",
+     "name": "Manatí",
+     "also": []
+    },
+    {
+     "id": "PR-097",
+     "name": "Mayagüez",
+     "also": []
+    },
+    {
+     "id": "PR-107",
+     "name": "Orocovis",
+     "also": []
+    },
+    {
+     "id": "PR-113",
+     "name": "Ponce",
+     "also": []
+    },
+    {
+     "id": "PR-121",
+     "name": "Sabana Grande",
+     "also": []
+    },
+    {
+     "id": "PR-127",
+     "name": "San Juan",
+     "also": []
+    },
+    {
+     "id": "PR-133",
+     "name": "Santa Isabel",
+     "also": []
+    },
+    {
+     "id": "PR-141",
+     "name": "Utuado",
+     "also": []
+    },
+    {
+     "id": "PR-071",
+     "name": "Isabela",
+     "also": []
+    },
+    {
+     "id": "PR-003",
+     "name": "Aguada",
+     "also": []
+    },
+    {
+     "id": "PR-009",
+     "name": "Aibonito",
+     "also": []
+    },
+    {
+     "id": "PR-015",
+     "name": "Arroyo",
+     "also": []
+    }
+   ],
+   "lead": "2024 status"
+  },
+  {
+   "iso3": "TCD",
+   "country": "Chad",
+   "regions": [
+    {
+     "id": "TD-LC",
+     "name": "Lac",
+     "also": [
+      "Lac Region"
+     ]
+    },
+    {
+     "id": "TD-SI",
+     "name": "Sila",
+     "also": []
+    },
+    {
+     "id": "TD-SA",
+     "name": "Salamat",
+     "also": [
+      "Salamat Region"
+     ]
+    },
+    {
+     "id": "TD-MC",
+     "name": "Moyen-Chari",
+     "also": [
+      "Moyen-Chari Region"
+     ]
+    },
+    {
+     "id": "TD-MA",
+     "name": "Mandoul",
+     "also": []
+    },
+    {
+     "id": "TD-LR",
+     "name": "Logone Oriental",
+     "also": [
+      "Logone Oriental Region",
+      "Logone-Oriental"
+     ]
+    },
+    {
+     "id": "TD-HL",
+     "name": "Hadjer-Lamis",
+     "also": []
+    },
+    {
+     "id": "TD-CB",
+     "name": "Chari-Baguirmi",
+     "also": [
+      "Chari-Baguirmi Region"
+     ]
+    },
+    {
+     "id": "TD-ND",
+     "name": "Ville de N'Djamena",
+     "also": [
+      "N'Djamena"
+     ]
+    },
+    {
+     "id": "TD-ME",
+     "name": "Mayo-Kebbi Est",
+     "also": [
+      "Mayo-Kebbi East Region"
+     ]
+    },
+    {
+     "id": "TD-MO",
+     "name": "Mayo-Kebbi Ouest",
+     "also": [
+      "Mayo-Kebbi West Region"
+     ]
+    },
+    {
+     "id": "TCD-12",
+     "name": "Ennedi",
+     "also": [
+      "Ennedi Region"
+     ]
+    },
+    {
+     "id": "TD-BO",
+     "name": "Borkou",
+     "also": [
+      "Borkou Region"
+     ]
+    },
+    {
+     "id": "TD-TI",
+     "name": "Tibesti",
+     "also": [
+      "Tibesti Region"
+     ]
+    },
+    {
+     "id": "TD-KA",
+     "name": "Kanem",
+     "also": [
+      "Kanem Region"
+     ]
+    },
+    {
+     "id": "TD-OD",
+     "name": "Ouaddaï",
+     "also": [
+      "Ouadaï",
+      "Ouaddai",
+      "Ouaddai Region"
+     ]
+    },
+    {
+     "id": "TD-WF",
+     "name": "Wadi Fira",
+     "also": [
+      "Biltine",
+      "Wadi Fira Region"
+     ]
+    },
+    {
+     "id": "TD-BG",
+     "name": "Barh El Gazel",
+     "also": [
+      "Bahr el Gazel",
+      "Barh el Gazel"
+     ]
+    },
+    {
+     "id": "TD-TA",
+     "name": "Tandjilé",
+     "also": [
+      "Tandjile",
+      "Tandjile Region"
+     ]
+    },
+    {
+     "id": "TD-LO",
+     "name": "Logone Occidental",
+     "also": [
+      "Logone Occidental Region",
+      "Logone-Occidental"
+     ]
+    },
+    {
+     "id": "TD-GR",
+     "name": "Guéra",
+     "also": [
+      "Baguirmi",
+      "Guera",
+      "Guera Region"
+     ]
+    },
+    {
+     "id": "TD-BA",
+     "name": "Batha",
+     "also": [
+      "Batha Region"
+     ]
+    }
+   ],
+   "lead": "2023 constitutional"
+  },
+  {
+   "iso3": "UZB",
+   "country": "Uzbekistan",
+   "regions": [
+    {
+     "id": "UZ-FA",
+     "name": "Ferghana",
+     "also": [
+      "Farg`ona",
+      "Farghona",
+      "Fergana"
+     ]
+    },
+    {
+     "id": "UZB-2",
+     "name": "Tashkent",
+     "also": [
+      "Taschkent",
+      "Toshkent",
+      "Toshkent Viloyati"
+     ]
+    },
+    {
+     "id": "UZ-NG",
+     "name": "Namangan",
+     "also": [
+      "Namangan Province"
+     ]
+    },
+    {
+     "id": "UZ-AN",
+     "name": "Andijon",
+     "also": [
+      "Andijan",
+      "Andizhan"
+     ]
+    },
+    {
+     "id": "UZ-SI",
+     "name": "Sirdaryo",
+     "also": [
+      "Sirdaryo Viloyati",
+      "Syr-Dar'ya"
+     ]
+    },
+    {
+     "id": "UZ-JI",
+     "name": "Jizzakh",
+     "also": [
+      "Dzhizak",
+      "Jizzakh Province",
+      "Jizzax"
+     ]
+    },
+    {
+     "id": "UZ-SA",
+     "name": "Samarkand",
+     "also": [
+      "Samarqand",
+      "Samarqand Viloyati"
+     ]
+    },
+    {
+     "id": "UZ-QA",
+     "name": "Kashkadarya",
+     "also": [
+      "Kashka-Dar'ya",
+      "Kashkadar",
+      "Kashkadar'ya",
+      "Qashqadaryo",
+      "Qashqadaryo Province"
+     ]
+    },
+    {
+     "id": "UZ-SU",
+     "name": "Surkhandarya",
+     "also": [
+      "Sukhan-Dar'ya",
+      "Surkhan-Dar'ya",
+      "Surxondaryo",
+      "Surxondaryo Viloyati"
+     ]
+    },
+    {
+     "id": "UZ-QR",
+     "name": "Karakalpakstan",
+     "also": [
+      "Kara-Kalpakia",
+      "Qoraqalpog`iston",
+      "Qoraqalpog`iston autonomous republic",
+      "Qoraqalpoghiston",
+      "Qoraqalpoghiston Respublikasi"
+     ]
+    },
+    {
+     "id": "UZ-NW",
+     "name": "Navoi",
+     "also": [
+      "Navoiy",
+      "Navoiy Province"
+     ]
+    },
+    {
+     "id": "UZ-XO",
+     "name": "Khorezm",
+     "also": [
+      "Khiva",
+      "Khorazm",
+      "Khwarazm",
+      "Xorazm",
+      "Xorazm Viloyati"
+     ]
+    },
+    {
+     "id": "UZ-BU",
+     "name": "Bukhoro",
+     "also": [
+      "Bukhara",
+      "Bukhara Province",
+      "Buxoro",
+      "Mawarranahr",
+      "Transoxania",
+      "Turan"
+     ]
+    }
+   ],
+   "lead": "2023 constitutional"
+  },
+  {
+   "iso3": "SVK",
+   "country": "Slovakia",
+   "regions": [
+    {
+     "id": "SK-ZI",
+     "name": "Žilinský",
+     "also": [
+      "Zilinsky kraj",
+      "Žilina"
+     ]
+    },
+    {
+     "id": "SK-PV",
+     "name": "Prešov",
+     "also": [
+      "Presovsky kraj"
+     ]
+    },
+    {
+     "id": "SK-KI",
+     "name": "Košický",
+     "also": [
+      "Kosicky kraj",
+      "Košice"
+     ]
+    },
+    {
+     "id": "SK-BL",
+     "name": "Bratislavský",
+     "also": [
+      "Bratislava",
+      "Bratislavsky kraj"
+     ]
+    },
+    {
+     "id": "SK-TA",
+     "name": "Trnavský",
+     "also": [
+      "Trnava",
+      "Trnavsky kraj"
+     ]
+    },
+    {
+     "id": "SK-TC",
+     "name": "Trenciansky",
+     "also": [
+      "Trenciansky kraj",
+      "Trencín",
+      "Trenčín"
+     ]
+    },
+    {
+     "id": "SK-BC",
+     "name": "Banskobystrický",
+     "also": [
+      "Banskobystricky kraj",
+      "Banská Bystrica"
+     ]
+    },
+    {
+     "id": "SK-NI",
+     "name": "Nitriansky",
+     "also": [
+      "Nitra",
+      "Nitriansky kraj"
+     ]
+    }
+   ],
+   "lead": "2026"
+  }
+ ]
+}

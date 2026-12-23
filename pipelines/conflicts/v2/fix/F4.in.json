@@ -1,0 +1,781 @@
+{
+ "job": "F4",
+ "items": [
+  {
+   "id": "yemen-houthis-vs-government-plc-forces",
+   "ask": "start, phase, roots",
+   "current": [
+    {
+     "name": "Yemen: Houthis vs government (PLC) forces",
+     "countries": [
+      "Yemen"
+     ],
+     "start": {
+      "date": "2025-12",
+      "label": "STC seizes Hadramawt and al-Mahra provinces",
+      "src": "https://www.aljazeera.com/news/2026/1/12/yemens-saudi-backed-government-retakes-southern-areas-from-stc-what-next"
+     },
+     "roots": {
+      "date": "1948-03-15",
+      "label": "UCDP-recorded start of the Yemen conflict",
+      "src": "https://ucdp.uu.se/conflict/230"
+     },
+     "phase": {
+      "date": "2026-01-07",
+      "label": "PLC expels STC leadership; government forces retake Hadramawt and al-Mahra",
+      "src": "https://www.aljazeera.com/news/2026/1/12/yemens-saudi-backed-government-retakes-southern-areas-from-stc-what-next"
+     },
+     "summary": "The internationally recognised government and its Presidential Leadership Council (PLC) fight the Houthis (Ansar Allah), who hold the northwest including Sanaa, and the Southern Transitional Council (STC), whose seizure of Hadramawt and al-Mahra in December 2025 led to a Saudi-backed government counter-offensive in January 2026. Reporting in August and October 2026 describes renewed Houthi strikes and a Saudi-led air campaign against Houthi positions.",
+     "sides": [
+      {
+       "id": "a",
+       "role": "grey1",
+       "parties": [
+        "Houthi authorities (Ansar Allah), coded by UCDP as Government of Yemen (North Yemen)"
+       ]
+      },
+      {
+       "id": "b",
+       "role": "grey2",
+       "parties": [
+        "Forces of the Presidential Leadership Council"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mali-war",
+   "ask": "start, phase, roots; also `relations`: one sentence with src on how JNIM, the FLA and Islamic State relate to each other today",
+   "current": [
+    {
+     "name": "Mali: JNIM insurgency",
+     "countries": [
+      "Mali"
+     ],
+     "start": {
+      "date": "2026-04-25",
+      "label": "JNIM and the FLA launch coordinated attacks across Mali; the FLA takes Kidal in late April",
+      "src": "https://www.aljazeera.com/news/2026/10/6/tuareg-rebels-withdraw-from-strategic-town-of-kidal-in-northern-mali"
+     },
+     "roots": {
+      "date": "2025-09",
+      "label": "JNIM announces an economic and transport blockade of Mali's main cities (per Critical Threats/Africa Index summaries; primary source not opened)",
+      "src": "https://www.criticalthreats.org/analysis/mali-jnim-fla-somalia-shabaab-houthi-sudan-rsf-saf-nile-mozambique-prc-drc-m23-africa-file-april-30-2026"
+     },
+     "phase": {
+      "date": "2026-04-28",
+      "label": "JNIM declares a blockade of Bamako",
+      "src": "https://en.wikipedia.org/wiki/2026_Mali_offensives"
+     },
+     "summary": "JNIM, an al-Qaeda affiliate, is fighting the Malian government and its Russian partners, with a fuel and transport blockade around Bamako since 2025 and a coordinated offensive from late April 2026 with the Tuareg-led Azawad Liberation Front (FLA). Malian forces and Russia's Africa Corps retook Kidal on 6 October 2026 after the FLA withdrew. Human rights groups report abuses by all sides.",
+     "sides": [
+      {
+       "id": "a",
+       "role": "blue",
+       "parties": [
+        "Mali"
+       ]
+      },
+      {
+       "id": "b",
+       "role": "red",
+       "parties": [
+        "JNIM"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Mali: FLA (Azawad conflict)",
+     "countries": [
+      "Mali"
+     ],
+     "start": {
+      "date": "2023-08-04",
+      "label": "UCDP conflict start (FLA vs government of Mali)",
+      "src": "https://ucdp.uu.se/conflict/16038"
+     },
+     "roots": null,
+     "phase": {
+      "date": "2026-04-25",
+      "label": "joint FLA and JNIM offensive: coordinated attacks across northern and central Mali; defence minister Sadio Camara killed",
+      "src": "https://www.pbs.org/newshour/world/malian-defense-minister-killed-in-attack-as-jihadi-and-rebel-forces-seized-towns-and-military-bases"
+     },
+     "summary": "The Azawad Liberation Front (FLA), a separatist movement seeking independence for Azawad in northern Mali, fights the government of Mali, which is supported by Russia's Africa Corps. A joint FLA and JNIM offensive from 25 April 2026 seized towns in the north. In early October 2026 the army said it had taken Kidal with Russian help, while the FLA described a 'strategic and controlled withdrawal'.",
+     "sides": [
+      {
+       "id": "a",
+       "role": "blue",
+       "parties": [
+        "Government of Mali (Malian Armed Forces)"
+       ]
+      },
+      {
+       "id": "b",
+       "role": "red",
+       "parties": [
+        "Azawad Liberation Front (FLA)"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Mali: IS (Islamic State Sahel Province)",
+     "countries": [
+      "Mali"
+     ],
+     "start": {
+      "date": "2017-02-04",
+      "label": "UCDP conflict start (government of Mali vs IS)",
+      "src": "https://ucdp.uu.se/conflict/14113"
+     },
+     "roots": null,
+     "phase": {
+      "date": "2026-10-18",
+      "label": "retaliatory attacks in Menaka region killed at least 48 civilians (provisional; Reuters)",
+      "src": "https://www.thestar.com.my/news/world/2026/10/20/islamic-state-linked-militants-kill-at-least-48-civilians-in-eastern-mali-sources-say"
+     },
+     "summary": "The Islamic State Sahel Province (ISSP) fights the government of Mali, which is supported by Russia's Africa Corps and allied militias. ISSP joined the wider April 2026 offensive in Mali and, in October 2026, carried out attacks in at least five localities in the Menaka region that Reuters reported killed at least 48 civilians, according to four sources; the group has not claimed the attacks.",
+     "sides": [
+      {
+       "id": "a",
+       "role": "blue",
+       "parties": [
+        "Government of Mali (Malian Armed Forces)"
+       ]
+      },
+      {
+       "id": "b",
+       "role": "red",
+       "parties": [
+        "Islamic State Sahel Province (ISSP)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "burkina-faso-insurgency",
+   "ask": "start, phase, roots",
+   "current": [
+    {
+     "name": "Burkina Faso: JNIM",
+     "countries": [
+      "Burkina Faso",
+      "Ghana"
+     ],
+     "start": {
+      "date": "2018-05-22",
+      "label": "start of the current episode as recorded by UCDP",
+      "src": "https://ucdp.uu.se/conflict/360"
+     },
+     "roots": {
+      "date": "1987-10-15",
+      "label": "first recorded onset of this armed conflict (UCDP)",
+      "src": "https://ucdp.uu.se/conflict/360"
+     },
+     "phase": null,
+     "summary": "Burkina Faso's transitional government and its allied volunteer and army forces are fighting the JNIM jihadist group, which holds influence or control over large rural areas. Rival armed groups have also clashed with each other in 2026, according to Al Jazeera. Estimates of territory differ widely by source and the government claims over 74 percent state control.",
+     "sides": [
+      {
+       "id": "a",
+       "role": "blue",
+       "parties": [
+        "Government of Burkina Faso (armed forces and Volunteers for the Defence of the Homeland)"
+       ]
+      },
+      {
+       "id": "b",
+       "role": "red",
+       "parties": [
+        "JNIM"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Burkina Faso: jihadist insurgency (IS and JNIM)",
+     "countries": [
+      "Burkina Faso"
+     ],
+     "start": {
+      "date": "2017-10-23",
+      "label": "UCDP conflict start date (no wire article found for the outbreak)",
+      "src": "https://ucdp.uu.se/conflict/13840"
+     },
+     "roots": null,
+     "phase": null,
+     "summary": "Burkina Faso's armed forces and state-backed volunteer militias are fighting jihadist groups, mainly JNIM and Islamic State Sahel Province, in the north and east. A February-March 2026 offensive by JNIM killed more than 120 soldiers, forest guards and militia members according to ACLED as cited by HRW. Al Jazeera (Nov 2026) reports the two jihadist groups compete for territory while the state loses ground.",
+     "sides": [
+      {
+       "id": "a",
+       "role": "blue",
+       "parties": [
+        "Government of Burkina Faso (armed forces and VDP militias)"
+       ]
+      },
+      {
+       "id": "b",
+       "role": "red",
+       "parties": [
+        "Islamic State Sahel Province",
+        "JNIM (Jama'at Nusrat al-Islam wal-Muslimin)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "niger-insurgency",
+   "ask": "start, phase, roots",
+   "current": [
+    {
+     "name": "Niger: Islamic State Sahel insurgency",
+     "countries": [
+      "Niger"
+     ],
+     "start": {
+      "date": "2015-03-30",
+      "label": "start of the current episode as recorded by UCDP",
+      "src": "https://ucdp.uu.se/conflict/13639"
+     },
+     "roots": {
+      "date": "2015-03-26",
+      "label": "first recorded onset of this armed conflict (UCDP)",
+      "src": "https://ucdp.uu.se/conflict/13639"
+     },
+     "phase": null,
+     "summary": "The Islamic State Sahel Province (ISSP) fights Niger's government and its security forces, mainly in the west (Tillaberi) and north of Niamey. In January 2026 ISSP attacked Diori Hamani airport and Air Base 101 in Niamey, and in January 2026 it killed civilians in Tillaberi, according to Human Rights Watch. ISSP attacks on Nigerien forces continued through 2026.",
+     "sides": [
+      {
+       "id": "a",
+       "role": "blue",
+       "parties": [
+        "Government of Niger"
+       ]
+      },
+      {
+       "id": "b",
+       "role": "red",
+       "parties": [
+        "Islamic State Sahel Province (ISSP)"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Niger: JNIM insurgency and Islamic State Sahel attacks",
+     "countries": [
+      "Niger"
+     ],
+     "start": {
+      "date": "1991-10-25",
+      "label": "UCDP-recorded start of the conflict",
+      "src": "https://ucdp.uu.se/conflict/430"
+     },
+     "roots": null,
+     "phase": {
+      "date": "2026-01-18",
+      "label": "Islamic State Sahel attacks on Bossieye and Alfaga villages in Tillaberi",
+      "src": "https://www.hrw.org/news/2026/02/12/niger-islamist-armed-group-massacres-villagers-in-west"
+     },
+     "summary": "Armed Islamist groups fight the Niger government, mainly in the western Tillaberi and Tahoua regions. In 2026 the Islamic State Sahel and JNIM both carried out major attacks, including on army bases and a June 2026 attack on Niamey airport. Villagers are targeted in attacks attributed to IS Sahel.",
+     "sides": [
+      {
+       "id": "a",
+       "role": "blue",
+       "parties": [
+        "Government of Niger"
+       ]
+      },
+      {
+       "id": "b",
+       "role": "red",
+       "parties": [
+        "JNIM"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nigeria-insurgency",
+   "ask": "start, phase, roots",
+   "current": [
+    {
+     "name": "Nigeria: IS",
+     "countries": [
+      "Nigeria"
+     ],
+     "start": {
+      "date": "2015-03-07",
+      "label": "Boko Haram leader pledges allegiance to Islamic State; faction becomes ISWAP",
+      "src": "https://acleddata.com/methodology/acled-methodology-coding-boko-haram-and-iswap-factions"
+     },
+     "roots": null,
+     "phase": null,
+     "summary": "Nigeria's government, with support from Cameroon, Niger and the United States, is fighting the Islamic State West Africa Province (ISWAP) in the northeast, mainly Borno State. In 2026 ISWAP raided military bases in Borno, with large attacks in February, March and October. Nigeria and the US say they killed ISWAP fighters in a joint operation.",
+     "sides": [
+      {
+       "id": "a",
+       "role": "blue",
+       "parties": [
+        "Government of Nigeria (Nigerian Armed Forces)"
+       ]
+      },
+      {
+       "id": "b",
+       "role": "red",
+       "parties": [
+        "Islamic State West Africa Province"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Nigeria: JAS (Boko Haram) in the Lake Chad basin",
+     "countries": [
+      "Nigeria",
+      "Chad",
+      "Niger"
+     ],
+     "start": {
+      "date": "1966-01-15",
+      "label": "UCDP conflict start (Nigeria: JAS, id 297, as copied from the job)",
+      "src": "https://ucdp.uu.se/conflict/297"
+     },
+     "roots": null,
+     "phase": null,
+     "summary": "The Nigerian government, with Chad and Niger acting alongside it, is fighting the jihadist group JAS (Boko Haram, Sadiku faction) in northeast Nigeria and the Lake Chad basin. In May 2026 a JAS-attributed attack on a Chadian base at Barka Tolorom killed at least 23 soldiers, and Chad declared a state of emergency and launched Operation Haskanite.",
+     "sides": [
+      {
+       "id": "a",
+       "role": "blue",
+       "parties": [
+        "Government of Nigeria"
+       ]
+      },
+      {
+       "id": "b",
+       "role": "red",
+       "parties": [
+        "Jama'atu Ahlis Sunna (JAS, Boko Haram)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cameroon-far-north-insurgency",
+   "ask": "start, phase, roots",
+   "current": [
+    {
+     "name": "Cameroon vs Islamic State (Boko Haram / ISWAP) in the Far North",
+     "countries": [
+      "Cameroon",
+      "Nigeria"
+     ],
+     "start": {
+      "date": "2015-03-19",
+      "label": "UCDP dates the conflict from 2015-03-19",
+      "src": "https://ucdp.uu.se/conflict/13638"
+     },
+     "roots": null,
+     "phase": null,
+     "summary": "Cameroon's government forces fight Islamic State-affiliated groups (Boko Haram and ISWAP) in the Far North region, with Nigeria's government as a participant in the Multinational Joint Task Force. Attacks continued into 2026, including a 17 September 2026 raid on Madegoua near Makary that killed at least 15 people, according to Reuters reporting.",
+     "sides": [
+      {
+       "id": "a",
+       "role": "grey1",
+       "parties": [
+        "Government of Cameroon"
+       ]
+      },
+      {
+       "id": "b",
+       "role": "grey2",
+       "parties": [
+        "Boko Haram / ISWAP (Islamic State West Africa Province)"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Cameroon: Boko Haram/JAS insurgency in the Far North",
+     "countries": [
+      "Cameroon"
+     ],
+     "start": {
+      "date": "2022-08-04",
+      "label": "start of the current episode as recorded by UCDP",
+      "src": "https://ucdp.uu.se/conflict/353"
+     },
+     "roots": {
+      "date": "1960-01-31",
+      "label": "first recorded onset of this armed conflict (UCDP)",
+      "src": "https://ucdp.uu.se/conflict/353"
+     },
+     "phase": null,
+     "summary": "Boko Haram factions, including the group tagged JAS, attack security forces and villages in Cameroon's Far North and North regions, with commanders who are Cameroonian extending the group's reach. ISS counts 714 attacks in 2025 and 227 in January to June 2026 under Cameroonian leaders. The government is expanding its Lake Chad force.",
+     "sides": [
+      {
+       "id": "a",
+       "role": "grey1",
+       "parties": [
+        "Government of Cameroon (Cameroonian armed forces, incl. the Lake Chad task force)"
+       ]
+      },
+      {
+       "id": "b",
+       "role": "grey2",
+       "parties": [
+        "JAS (Jama'tu Ahlis Sunna Lidda'awati Wal-Jihad, Boko Haram)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "myanmar-civil-war",
+   "ask": "start, phase, roots",
+   "current": [
+    {
+     "name": "Myanmar civil war (NUG, PSLF)",
+     "countries": [
+      "Myanmar"
+     ],
+     "start": {
+      "date": "2021-05-03",
+      "label": "start of the current episode as recorded by UCDP",
+      "src": "https://ucdp.uu.se/conflict/222"
+     },
+     "roots": {
+      "date": "1948-02-29",
+      "label": "first recorded onset of this armed conflict (UCDP)",
+      "src": "https://ucdp.uu.se/conflict/222"
+     },
+     "phase": null,
+     "summary": "Myanmar's military government fights the National Unity Government's People's Defense Forces and allied ethnic armed organisations across much of the country. No single authoritative control source was found; the NUG claims it controls more than half the country, a claim not independently verified, while a 2026 UN Security Council briefing cited a junta footprint of about 21 percent.",
+     "sides": [
+      {
+       "id": "a",
+       "role": "grey1",
+       "parties": [
+        "Myanmar Armed Forces (military government)"
+       ]
+      },
+      {
+       "id": "b",
+       "role": "grey2",
+       "parties": [
+        "National Unity Government People's Defense Forces"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Myanmar (Burma): Arakan Army / United League of Arakan",
+     "countries": [
+      "Myanmar"
+     ],
+     "start": {
+      "date": "1948-01-31",
+      "label": "UCDP conflict start (Myanmar/Burma conflict, id 223, as copied from the job)",
+      "src": "https://ucdp.uu.se/conflict/223"
+     },
+     "roots": null,
+     "phase": null,
+     "summary": "The Arakan Army (AA), the armed wing of the United League of Arakan (ULA), is fighting Myanmar's military government for control of Rakhine State. According to Al Jazeera (Aug 2025) the AA held 14 of Rakhine's 17 townships; later reports (Irrawaddy, 2026) describe the junta still holding Sittwe, Kyaukphyu and Manaung, with fighting near Sittwe.",
+     "sides": [
+      {
+       "id": "a",
+       "role": "grey1",
+       "parties": [
+        "Government of Myanmar (Burma) (military authorities)"
+       ]
+      },
+      {
+       "id": "b",
+       "role": "grey2",
+       "parties": [
+        "Arakan Army (AA) / United League of Arakan (ULA)"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Myanmar: Kachin Independence Organisation fighting the military government",
+     "countries": [
+      "Myanmar"
+     ],
+     "start": {
+      "date": "1949-12-31",
+      "label": "UCDP-recorded start of the conflict",
+      "src": "https://ucdp.uu.se/conflict/231"
+     },
+     "roots": null,
+     "phase": null,
+     "summary": "The Kachin Independence Army (KIA) fights the military government across Kachin and northern Shan states. In 2026 the fighting concentrates on Bhamo, Waingmaw, Hpakant and Shwegu, with junta airstrikes reaching Laiza, the KIA headquarters, and renewed fighting in Mongmit Township in August.",
+     "sides": [
+      {
+       "id": "a",
+       "role": "grey1",
+       "parties": [
+        "Government of Myanmar (military council)"
+       ]
+      },
+      {
+       "id": "b",
+       "role": "grey2",
+       "parties": [
+        "Kachin Independence Army"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Myanmar (Burma) Karen conflict: KNU/KNLA vs military",
+     "countries": [
+      "Myanmar"
+     ],
+     "start": {
+      "date": "1948-12-31",
+      "label": "UCDP record start for the Karen conflict; no wire article dating the outbreak was found",
+      "src": "https://ucdp.uu.se/conflict/221"
+     },
+     "roots": null,
+     "phase": {
+      "date": "2026-05-20",
+      "label": "military retakes the Thai border town of Mawtaung after a two-week offensive, after the KNU had held it since November 2025",
+      "src": "https://www.khaosodenglish.com/news/international/2026/05/21/myanmar-military-retakes-thai-border-town-after-siege-forcing-4000-to-flee/"
+     },
+     "summary": "The Karen National Union and its armed wing (KNLA) are fighting Myanmar's military and allied Karen militias in Karen State and neighbouring regions. In 2026 the KNU retook the Kabawtu base in Hpapun District (25 April), and the military retook Mawtaung on the Thai border (20 May) after a siege. Irrawaddy and DVB report continuing counteroffensives in southern Karen State.",
+     "sides": [
+      {
+       "id": "a",
+       "role": "grey1",
+       "parties": [
+        "Government of Myanmar (Burma) / military"
+       ]
+      },
+      {
+       "id": "b",
+       "role": "grey2",
+       "parties": [
+        "Karen National Union (KNU) and Karen National Liberation Army (KNLA)"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Karenni (Kayah) State conflict: junta vs KNPP",
+     "countries": [
+      "Myanmar"
+     ],
+     "start": {
+      "date": "2023-11",
+      "label": "Karenni resistance Operation 1111 offensive; Karenni forces take most of Loikaw",
+      "src": "https://www.irrawaddy.com/news/war-against-the-junta/myanmar-junta-claims-major-gain-in-karenni-counteroffensive.html"
+     },
+     "roots": null,
+     "phase": null,
+     "summary": "Myanmar's military government fights Karenni resistance forces led by the Karenni National Progressive Party (KNPP) and its Karenni Army in Karenni (Kayah) State. Resistance forces have besieged the state capital Loikaw for about two years, and airstrikes against resistance areas continue, with civilian deaths reported by local groups. Three administrations now operate in parts of the state.",
+     "sides": [
+      {
+       "id": "a",
+       "role": "grey1",
+       "parties": [
+        "Myanmar Armed Forces (State Administration Council)"
+       ]
+      },
+      {
+       "id": "b",
+       "role": "grey2",
+       "parties": [
+        "Karenni National Progressive Party (Karenni Army)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "somalia-al-shabaab",
+   "ask": "start, phase, roots",
+   "current": [
+    {
+     "name": "Somalia: Al-Shabaab",
+     "countries": [
+      "Somalia"
+     ],
+     "start": {
+      "date": "2006-10-24",
+      "label": "start of the current episode as recorded by UCDP",
+      "src": "https://ucdp.uu.se/conflict/337"
+     },
+     "roots": {
+      "date": "1982-01-18",
+      "label": "first recorded onset of this armed conflict (UCDP)",
+      "src": "https://ucdp.uu.se/conflict/337"
+     },
+     "phase": {
+      "date": "2025-02",
+      "label": "Al-Shabaab offensive in Hiraan and Middle Shabelle regains territory lost since 2022",
+      "src": "https://www.euaa.europa.eu/somalia-security-situation/122-al-shabaab-control-areas-presence-and-influence"
+     },
+     "summary": "Somalia's federal government and allied forces, supported by an African Union mission, are fighting the Al-Shabaab armed group. Al-Shabaab regained ground in central and southern regions after a February 2025 offensive, according to EUAA mapping and analysis. The UN Security Council renewed the Al-Shabaab sanctions regime in late 2026 (Resolution 2839).",
+     "sides": [
+      {
+       "id": "a",
+       "role": "blue",
+       "parties": [
+        "Government of Somalia",
+        "Somali Armed Forces (federal security forces)"
+       ]
+      },
+      {
+       "id": "b",
+       "role": "red",
+       "parties": [
+        "Al-Shabaab"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pakistan-hgb-imp-ttp",
+   "ask": "start, phase, roots",
+   "current": [
+    {
+     "name": "Pakistan: HGB, IMP, TTP",
+     "countries": [
+      "Pakistan",
+      "Afghanistan"
+     ],
+     "start": {
+      "date": "2007-07-15",
+      "label": "start of the current episode as recorded by UCDP",
+      "src": "https://ucdp.uu.se/conflict/404"
+     },
+     "roots": {
+      "date": "1990-02-11",
+      "label": "first recorded onset of this armed conflict (UCDP)",
+      "src": "https://ucdp.uu.se/conflict/404"
+     },
+     "phase": null,
+     "summary": "Pakistan's government is fighting Baloch and Pashtun militant groups, mainly the Balochistan Liberation Army and the Tehreek-e-Taliban Pakistan. Balochistan has been the most affected province through most of 2026, according to PICSS data reported by Dawn and Al Jazeera. The January 2026 coordinated attacks in Balochistan killed dozens of people, including civilians.",
+     "sides": [
+      {
+       "id": "a",
+       "role": "blue",
+       "parties": [
+        "Government of Pakistan"
+       ]
+      },
+      {
+       "id": "b",
+       "role": "red",
+       "parties": [
+        "Balochistan Liberation Army",
+        "Tehreek-e-Taliban Pakistan"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "haiti-gang-conflict-viv-ansanm",
+   "ask": "start, phase, roots",
+   "current": [
+    {
+     "name": "Haiti gang conflict (Viv Ansanm)",
+     "countries": [
+      "Haiti"
+     ],
+     "start": {
+      "date": "2024-03-06",
+      "label": "start of the current episode as recorded by UCDP",
+      "src": "https://ucdp.uu.se/conflict/381"
+     },
+     "roots": {
+      "date": "1989-04-03",
+      "label": "first recorded onset of this armed conflict (UCDP)",
+      "src": "https://ucdp.uu.se/conflict/381"
+     },
+     "phase": null,
+     "summary": "Haiti's government and national police fight the Viv Ansanm gang coalition, which dominates much of Port-au-Prince and has spread into the Centre and Artibonite departments. A UN Panel of Experts letter from September 2026 reported violent fractures within the coalition.",
+     "sides": [
+      {
+       "id": "a",
+       "role": "blue",
+       "parties": [
+        "Haitian National Police"
+       ]
+      },
+      {
+       "id": "b",
+       "role": "red",
+       "parties": [
+        "Viv Ansanm"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "balochistan-insurgency-bras",
+   "ask": "start, phase, roots",
+   "current": [
+    {
+     "name": "Balochistan insurgency (BRAS)",
+     "countries": [
+      "Pakistan"
+     ],
+     "start": {
+      "date": "2019-05-11",
+      "label": "start of the current episode as recorded by UCDP",
+      "src": "https://ucdp.uu.se/conflict/325"
+     },
+     "roots": {
+      "date": "1973-05-18",
+      "label": "first recorded onset of this armed conflict (UCDP)",
+      "src": "https://ucdp.uu.se/conflict/325"
+     },
+     "phase": {
+      "date": "2026-01-31",
+      "label": "BLA-led coordinated attacks across southern Balochistan; Pakistan's military reports at least 145 militants killed in the response",
+      "src": "https://www.aljazeera.com/news/2026/1/31/suspected-separatists-kill-8-pakistani-policemen-in-coordinated-attacks"
+     },
+     "summary": "Baloch separatist groups, mainly the Balochistan Liberation Army, are fighting Pakistan's security forces in Balochistan. Violence rose through 2026, and July 2026 was the deadliest month of the year nationally according to PICSS.",
+     "sides": [
+      {
+       "id": "a",
+       "role": "blue",
+       "parties": [
+        "Pakistan Armed Forces"
+       ]
+      },
+      {
+       "id": "b",
+       "role": "red",
+       "parties": [
+        "Balochistan Liberation Army"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

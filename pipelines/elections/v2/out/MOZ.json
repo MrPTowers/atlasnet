@@ -1,0 +1,71 @@
+{
+ "iso3": "MOZ",
+ "country": "Mozambique",
+ "legislative": null,
+ "presidential": {
+  "name": "2024 Mozambican presidential election",
+  "date": "2024-10-09",
+  "round": "single round",
+  "certified": "2024-12-22, Constitutional Council (Acórdão n.º 24/CC/2024, Processo n.º 50/CC/2024, validation and proclamation; reported proclaimed 23 Dec)",
+  "national": [
+   {
+    "party": "FRELIMO",
+    "short": "FRELIMO",
+    "candidate": "Daniel Chapo",
+    "pct": 65.17,
+    "votes": 4416306,
+    "color": "#E61923"
+   },
+   {
+    "party": "Optimist Party for the Development of Mozambique (PODEMOS)",
+    "short": "PODEMOS",
+    "candidate": "Venâncio Mondlane",
+    "pct": 24.19,
+    "votes": 1639333,
+    "color": "#FFD600"
+   },
+   {
+    "party": "RENAMO",
+    "short": "RENAMO",
+    "candidate": "Ossufo Momade",
+    "pct": 6.62,
+    "votes": 448738,
+    "color": "#2E3192"
+   },
+   {
+    "party": "Democratic Movement of Mozambique (MDM)",
+    "short": "MDM",
+    "candidate": "Lutero Simango",
+    "pct": 4.02,
+    "votes": 272736,
+    "color": "#FFA825"
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://cconstitucional.org.mz/wp-content/uploads/2024/12/Acordao-50-2024-Proclamacao.pdf",
+   "https://cconstitucional.org.mz/jurisprudencia/acordao-n-o-24-cc-2024-de-22-de-dezembro/"
+  ],
+  "notes": "National figures re-read from the Constitutional Council's Acórdão 24/CC/2024 (22 Dec 2024), Decision section, p.32 (scanned PDF, read as images): valid votes 6,777,113; Chapo 4,416,306 (65.17%), Mondlane 1,639,333 (24.19%), Momade 448,738 (6.62%), Simango 272,736 (4.02%); all identical to the previous file. Regions left empty: the Acórdão gives provincial figures only for the legislative seats and the provincial assemblies/governors; no per-province presidential tally was found. The CNE/STAE sites (cne.org.mz, stae.org.mz, resultados.stae.org.mz) did not answer, and the English Wikipedia province table for the 2024 general election is empty. The English page was read through the WebFetch tool because plain curl to Wikipedia is rate-blocked (HTTP 429).",
+  "sourceType": "official"
+ },
+ "legislative_reason": "Only seats are certified: the Constitutional Council (Acórdão 24/CC/2024, 22 Dec 2024) validated the 250 seats by province and the totals of voters (7,245,651) but publishes no party vote counts. The party votes/shares on Wikipedia (FRELIMO 71.43%, PODEMOS 12.94%, RENAMO 8.11%, MDM 3.50%) come from the CNE/STAE preliminary count (total voters 7,535,344, which the Council's validation superseded; for the presidential race the Council cut Chapo from the CNE's ~71% to 65.17%), so they are not certified. CNE/STAE sites unreachable to get a final tally. Seats: FRELIMO 171, PODEMOS 43, RENAMO 28, MDM 8 per the Council's table.",
+ "presidential_reason": "",
+ "changes": [
+  {
+   "election": "legislative",
+   "what": "removed: previous file used CNE preliminary party shares (not certified); Constitutional Council validated seats only, no party votes",
+   "old": "FRELIMO 71.43 / PODEMOS 12.94 / RENAMO 8.11 / MDM 3.5",
+   "new": null,
+   "source": "https://cconstitucional.org.mz/wp-content/uploads/2024/12/Acordao-50-2024-Proclamacao.pdf"
+  },
+  {
+   "election": "presidential",
+   "what": "sourceType upgraded to official (Constitutional Council Acórdão 24/CC/2024); certification date 2024-12-23 -> 2024-12-22 (date of the Acórdão); figures unchanged",
+   "old": null,
+   "new": null,
+   "source": "https://cconstitucional.org.mz/wp-content/uploads/2024/12/Acordao-50-2024-Proclamacao.pdf"
+  }
+ ],
+ "checked": "2026-12-22"
+}

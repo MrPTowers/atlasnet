@@ -1,0 +1,62 @@
+{
+ "iso3": "VEN",
+ "country": "Venezuela",
+ "legislative": {
+  "name": "2025 Venezuelan parliamentary election",
+  "date": "2025-05-25",
+  "body": "National Assembly",
+  "vote": "list vote, from a near-complete bulletin (99.88% of tally sheets) announced by the electoral council, not a published final count",
+  "certified": "Not certified. National-list deputies were proclaimed on 2025-05-27 by the National Electoral Council (CNE), which gave these totals as a second bulletin; no final count was published.",
+  "sourceType": "other",
+  "national": [
+   {
+    "party": "Great Patriotic Pole",
+    "short": "GPPSB",
+    "pct": 83.54,
+    "votes": 5024475
+   },
+   {
+    "party": "Democratic Alliance",
+    "short": "AD Alliance",
+    "pct": 6.02,
+    "votes": 361769
+   },
+   {
+    "party": "Un Nuevo Tiempo - UNICA Alliance",
+    "short": "UNT-UNICA",
+    "pct": 5.06,
+    "votes": 304425
+   },
+   {
+    "party": "Neighborhood Force",
+    "short": "Fuerza Vecinal",
+    "pct": 2.35,
+    "votes": 141588
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 3.02,
+    "votes": 181926
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.ultimasnoticias.com.ve/el-informante/proclamados-y-adjudicados/"
+  ],
+  "notes": "Figures read from https://en.ultimasnoticias.com.ve/el-informante/proclamados-y-adjudicados/ (28 May 2025): CNE vice president Carlos Quintero at the 27 May proclamation, 99.88% of tally sheets transmitted. Shares here are of valid votes (6,014,183); the page gives 83.42 / 6.01 / 5.05 / 2.35 / 3.02% including 8,813 invalid votes (0.15%). Others (181,926) includes the Pencil Alliance, which won one seat; no separate vote total for it is given there. cne.gob.ve did not resolve, so no official page was read and no final count was found. No state table of the list vote was found, so national only. Experts have questioned the turnout figure and the allocation of national-list seats (https://es.wikipedia.org/wiki/Elecciones_parlamentarias_de_Venezuela_de_2025, section on inconsistent figures). Many opposition politicians called for a boycott and Maria Corina Machado and Edmundo Gonzalez rejected the vote, while Henrique Capriles took part (https://en.wikipedia.org/wiki/2025_Venezuelan_parliamentary_election)."
+ },
+ "presidential": null,
+ "legislative_reason": "",
+ "presidential_reason": "28 July 2024: the CNE declared Nicolas Maduro the winner (6,408,844 votes) but the result is disputed; the opposition's tally-sheet count differs (https://en.wikipedia.org/wiki/2024_Venezuelan_presidential_election). Left as a gap, as the project has decided. cne.gob.ve did not resolve. No newer presidential election has been held (https://en.wikipedia.org/wiki/Next_Venezuelan_presidential_election).",
+ "changes": [
+  {
+   "election": "legislative",
+   "what": "added 2025 National Assembly list vote (owner decision; CNE bulletin at 99.88% of tally sheets, not a certified final count)",
+   "old": null,
+   "new": null,
+   "source": "https://en.ultimasnoticias.com.ve/el-informante/proclamados-y-adjudicados/"
+  }
+ ],
+ "checked": "2026-12-22"
+}

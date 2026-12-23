@@ -1,0 +1,43 @@
+{
+ "iso3": "COM",
+ "country": "Comoros",
+ "referendum": {
+  "name": "2018 Comorian constitutional referendum",
+  "date": "2018-07-30",
+  "question": "Do you approve the draft revision of the 2001 Constitution (as revised in 2009 and 2013)?",
+  "turnout": 62.71,
+  "rule": "",
+  "outcome": "approved",
+  "others": [],
+  "context": "Opposition called for a boycott; protest leaders were detained",
+  "contextSource": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_comorien_de_2018",
+  "newerUncertified": "",
+  "certified": "2018-08-06, Supreme Court of the Comoros (decision No. 18-006/CS)",
+  "sourceType": "official",
+  "national": [
+   {
+    "party": "Yes",
+    "short": "Yes",
+    "pct": 92.34,
+    "votes": 155734
+   },
+   {
+    "party": "No",
+    "short": "No",
+    "pct": 7.66,
+    "votes": 12925
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://web.archive.org/web/20180813175452/https://www.gouvernement.km/actualites/r%C3%A9sultats-d%C3%A9finitifs-du-r%C3%A9f%C3%A9rendum-du-30-juillet-2018-1109.html",
+   "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_comorien_de_2018",
+   "https://sudd.ch/event.php?lang=en&id=km012018",
+   "https://en.wikipedia.org/wiki/2018_Comorian_constitutional_referendum"
+  ],
+  "notes": "Government page (archived copy) with the Supreme Court's definitive results: 301,006 registered, 188,750 voted (62.71%), 8,334 blank or spoiled (4.4% of voters), 11,757 votes annulled by the court, 168,659 valid. Regions empty: no island breakdown of the result was found on the government page or in English or French Wikipedia; coursupreme.gouv.km did not respond. No later referendum listed (en.wikipedia 'Elections in the Comoros'). sudd.ch gives the same figures, the decision number, and that the opposition called the published figures falsified."
+ },
+ "referendum_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

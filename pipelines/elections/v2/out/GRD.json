@@ -1,0 +1,185 @@
+{
+ "iso3": "GRD",
+ "country": "Grenada",
+ "legislative": {
+  "name": "2022 Grenadian general election",
+  "date": "2022-06-23",
+  "body": "House of Representatives",
+  "vote": "first-past-the-post constituency votes, summed",
+  "certified": "not dated in sources; 2022 results from the Parliamentary Elections Office as tabulated on Wikipedia (PEO page footer reads 'provisional until officially certified' for every year)",
+  "national": [
+   {
+    "party": "National Democratic Congress",
+    "short": "NDC",
+    "pct": 51.84,
+    "votes": 31430,
+    "color": "#FECA09"
+   },
+   {
+    "party": "New National Party",
+    "short": "NNP",
+    "pct": 47.76,
+    "votes": 28959,
+    "color": "#026701"
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 0.4,
+    "votes": 241,
+    "color": "#5B636B"
+   }
+  ],
+  "regions": {
+   "GD-01": {
+    "total": 15115,
+    "results": [
+     {
+      "short": "NNP",
+      "pct": 50.84,
+      "votes": 7685
+     },
+     {
+      "short": "NDC",
+      "pct": 49.09,
+      "votes": 7420
+     },
+     {
+      "short": "Others",
+      "pct": 0.07,
+      "votes": 10
+     }
+    ]
+   },
+   "GD-02": {
+    "total": 7174,
+    "results": [
+     {
+      "short": "NDC",
+      "pct": 61.53,
+      "votes": 4414
+     },
+     {
+      "short": "NNP",
+      "pct": 38.22,
+      "votes": 2742
+     },
+     {
+      "short": "Others",
+      "pct": 0.25,
+      "votes": 18
+     }
+    ]
+   },
+   "GD-03": {
+    "total": 21593,
+    "results": [
+     {
+      "short": "NDC",
+      "pct": 52.16,
+      "votes": 11262
+     },
+     {
+      "short": "NNP",
+      "pct": 47.55,
+      "votes": 10268
+     },
+     {
+      "short": "Others",
+      "pct": 0.29,
+      "votes": 63
+     }
+    ]
+   },
+   "GD-04": {
+    "total": 4444,
+    "results": [
+     {
+      "short": "NDC",
+      "pct": 49.86,
+      "votes": 2216
+     },
+     {
+      "short": "NNP",
+      "pct": 49.71,
+      "votes": 2209
+     },
+     {
+      "short": "Others",
+      "pct": 0.43,
+      "votes": 19
+     }
+    ]
+   },
+   "GD-05": {
+    "total": 2483,
+    "results": [
+     {
+      "short": "NNP",
+      "pct": 59.2,
+      "votes": 1470
+     },
+     {
+      "short": "NDC",
+      "pct": 40.07,
+      "votes": 995
+     },
+     {
+      "short": "Others",
+      "pct": 0.72,
+      "votes": 18
+     }
+    ]
+   },
+   "GD-06": {
+    "total": 6062,
+    "results": [
+     {
+      "short": "NDC",
+      "pct": 52.28,
+      "votes": 3169
+     },
+     {
+      "short": "NNP",
+      "pct": 45.86,
+      "votes": 2780
+     },
+     {
+      "short": "Others",
+      "pct": 1.86,
+      "votes": 113
+     }
+    ]
+   },
+   "GD-10": {
+    "total": 3759,
+    "results": [
+     {
+      "short": "NDC",
+      "pct": 51.98,
+      "votes": 1954
+     },
+     {
+      "short": "NNP",
+      "pct": 48.02,
+      "votes": 1805
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/2022_Grenadian_general_election",
+   "https://elections.gd/2022/",
+   "http://elections2022.gd/",
+   "https://elections.gd/2026/",
+   "https://en.wikipedia.org/wiki/2026_Grenadian_general_election"
+  ],
+  "notes": "Newer election checked: 5 Nov 2026 snap election (NDC 37,373 / NNP 22,618 on Wikipedia, sourced to the PEO). The PEO 2026 page (read 2026-12-22) still says 'All data is provisional until officially certified' and a web search found no certification or Gazette notice (a Rio Times report of 9 Nov said no certified result yet), so the 2022 election is kept. Figures: the official PEO pages (elections.gd/2022/, elections2022.gd) render results client-side; only the totals are readable (valid votes 60,635, rejected 218, turnout 69.5%), no party figures, so national and constituency figures come from Wikipedia's 2022 results and by-constituency tables (citing the PEO). Re-parsed Wikipedia's 15-constituency table with a script and summed by parish: every parish and national figure equals current exactly (NDC 31,430; NNP 28,959; Others 241). Each constituency lies inside one parish (St Andrew 4, St George 5 incl. Town of St George, St Patrick 2, St David 1, St John 1, St Mark 1, Carriacou and Petite Martinique 1). Others = IFP 60, GRP 31, GULP 64, independents 86. Percentages use the party total 60,630 as valid votes; the PEO page shows 60,635 valid votes (5-vote gap, not reconciled). Regions cover all 7 map regions (100%). Presidential: none (parliamentary monarchy).",
+  "sourceType": "wikipedia"
+ },
+ "presidential": null,
+ "legislative_reason": "",
+ "presidential_reason": "Grenada is a parliamentary monarchy; the head of state is the King, with no direct election.",
+ "changes": [],
+ "checked": "2026-12-22"
+}

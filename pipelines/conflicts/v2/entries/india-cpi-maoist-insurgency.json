@@ -1,0 +1,85 @@
+{
+ "id": "india-cpi-maoist-insurgency",
+ "aliases": [],
+ "ucdp": [
+  227
+ ],
+ "name": "India: Maoist (Naxalite) insurgency",
+ "type": "intrastate",
+ "countries": [
+  "India"
+ ],
+ "centre": [
+  81.5,
+  19.0
+ ],
+ "start": {
+  "date": "1996-04-03",
+  "label": "start recorded by the Uppsala conflict database",
+  "src": "https://ucdp.uu.se/conflict/227"
+ },
+ "roots": {
+  "date": "1948-05-01",
+  "label": "first fighting recorded by the Uppsala conflict database",
+  "src": "https://ucdp.uu.se/conflict/227"
+ },
+ "phase": null,
+ "summary": "Indian security forces fight the Communist Party of India (Maoist) (CPI-Maoist) insurgency, concentrated in Chhattisgarh's Bastar region. The government set a 31 March 2026 deadline to end the insurgency, and Andhra Pradesh police declared the state free of CPI-Maoist in March 2026. Security forces killed Maoists in gunfights in Sukma and Bijapur in January 2026 (14 killed, per Scroll.in and Swarajya reports).",
+ "summarySrc": [
+  "https://organiser.org/2025/10/08/319720/bharat/forces-to-intensify-ops-in-bastar-as-union-home-minister-cites-march-26-deadline-rejects-talk-with-maoists/",
+  "https://scroll.in/latest/1089739/scroll_in",
+  "https://www.eurasiareview.com/14042026-india-impending-maoist-collapse-in-andhra-pradesh-analysis/"
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "role": "blue",
+   "basis": "The General Assembly accepted the credentials of India's government for its 80th session (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "Government of India (security forces)",
+     "n": "India",
+     "kind": "state",
+     "src": "https://ucdp.uu.se/conflict/227"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "role": "red",
+   "basis": "Armed group fighting the government that holds India's UN seat (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "CPI-Maoist",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://ucdp.uu.se/conflict/227"
+    }
+   ]
+  }
+ ],
+ "backers": [],
+ "support": [],
+ "casualties": [],
+ "control": {
+  "method": "none",
+  "asOf": null,
+  "rest": null,
+  "restSrc": null,
+  "srcName": null,
+  "src": null,
+  "licence": null,
+  "areas": []
+ },
+ "sources": [
+  "https://organiser.org/2025/10/08/319720/bharat/forces-to-intensify-ops-in-bastar-as-union-home-minister-cites-march-26-deadline-rejects-talk-with-maoists/",
+  "https://scroll.in/latest/1089739/scroll_in",
+  "https://www.eurasiareview.com/14042026-india-impending-maoist-collapse-in-andhra-pradesh-analysis/",
+  "https://ucdp.uu.se/conflict/227"
+ ],
+ "frozenBasis": null,
+ "checked": "2026-12-05",
+ "notes": null
+}

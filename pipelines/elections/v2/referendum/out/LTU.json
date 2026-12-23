@@ -1,0 +1,42 @@
+{
+ "iso3": "LTU",
+ "country": "Lithuania",
+ "referendum": {
+  "name": "2024 Lithuanian constitutional referendum",
+  "date": "2024-05-12",
+  "question": "Should Article 12 of the Constitution be amended to let citizens keep Lithuanian citizenship alongside another?",
+  "turnout": 59.51,
+  "rule": "Approval by more than half of all registered voters needed",
+  "outcome": "not valid",
+  "others": [],
+  "context": "",
+  "contextSource": "",
+  "newerUncertified": "",
+  "certified": "2024-05-19, Central Electoral Commission (VRK)",
+  "sourceType": "wikipedia",
+  "national": [
+   {
+    "party": "Yes",
+    "short": "Yes",
+    "pct": 74.49,
+    "votes": 1043265
+   },
+   {
+    "party": "No",
+    "short": "No",
+    "pct": 25.51,
+    "votes": 357274
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://lt.wikipedia.org/wiki/2024_m._privalomasis_referendumas_d%C4%97l_Lietuvos_Respublikos_Konstitucijos_12_straipsnio_pakeitimo",
+   "https://en.wikipedia.org/wiki/2024_Lithuanian_constitutional_referendum",
+   "https://alkas.lt/2024/05/20/vrk-patvirtino-prezidento-rinkimu-ir-referendumo-rezultatus/"
+  ],
+  "notes": "Turnout passed the 50% needed for the vote to count (1,429,382 of 2,401,807), but Yes was 43.44% of registered voters, short of the more-than-half needed, so the amendment was not adopted. Invalid ballots 28,843 (2.02%). Certification date from the Alkas.lt report of the VRK meeting of 19 May. Official pages (vrk.lt, rezultatai.vrk.lt, e-tar.lt, e-seimas.lrs.lt) returned 403 to curl, so Wikipedia is used. No county results in the English or Lithuanian Wikipedia pages: regions left empty. No later referendum in Wikipedia's list."
+ },
+ "referendum_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

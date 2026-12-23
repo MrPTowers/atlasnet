@@ -1,0 +1,94 @@
+{
+ "iso3": "PRY",
+ "country": "Paraguay",
+ "senate": {
+  "name": "2023 Paraguayan Senate election",
+  "date": "2023-04-30",
+  "body": "Senate",
+  "vote": "national closed-list vote",
+  "scope": "all 45 seats",
+  "notUp": [],
+  "flags": [],
+  "newerUncertified": "",
+  "certified": "2023-05-24, Tribunal Superior de Justicia Electoral (TSJE)",
+  "sourceType": "wikipedia",
+  "national": [
+   {
+    "party": "Colorado Party",
+    "short": "PC",
+    "pct": 45.73,
+    "votes": 1319617,
+    "color": "#EE1D23"
+   },
+   {
+    "party": "National Concertation (Alliance of Senators for the Fatherland)",
+    "short": "Concertación",
+    "pct": 24.35,
+    "votes": 702776,
+    "color": "#FF9F1C"
+   },
+   {
+    "party": "National Crusade Party",
+    "short": "PCN",
+    "pct": 11.5,
+    "votes": 331945,
+    "color": "#080808"
+   },
+   {
+    "party": "National Encounter Alliance",
+    "short": "ENC",
+    "pct": 5.15,
+    "votes": 148505,
+    "color": "#F2CC8F"
+   },
+   {
+    "party": "Beloved Fatherland Party",
+    "short": "PPB",
+    "pct": 2.51,
+    "votes": 72357,
+    "color": "#9BD5EB"
+   },
+   {
+    "party": "Guasú Ñemongeta Front",
+    "short": "Guasú",
+    "pct": 2.11,
+    "votes": 60774
+   },
+   {
+    "party": "I Believe (Yo Creo)",
+    "short": "Yo Creo",
+    "pct": 1.95,
+    "votes": 56386,
+    "color": "#2EC4B6"
+   },
+   {
+    "party": "New Republic Movement",
+    "short": "MNR",
+    "pct": 1.55,
+    "votes": 44704
+   },
+   {
+    "party": "National Union of Ethical Citizens",
+    "short": "NUEC",
+    "pct": 1.06,
+    "votes": 30545
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 4.09,
+    "votes": 118047,
+    "color": "#5B636B"
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2023_Paraguayan_general_election",
+   "https://www.eeas.europa.eu/sites/default/files/documents/2023/EUEOM%20Paraguay%202023_Final%20Report_ES.pdf"
+  ],
+  "notes": "National figures from the English Wikipedia Senate results table, whose stated source is TSJE 'Resultados Definitivos'; 18 lists summed by script: 2,885,656 valid list votes (blank 120,825 and invalid 13,706 excluded, as for the lower house). The Spanish Wikipedia Senate table gives different figures (ANR 1,317,463; total 2,881,622) citing the preliminary TREP results site, so it was not used. Official pages tried: tsje.gov.py/descarga_rrhh.php?id=SENADORES_2023.pdf and tsje.gov.py/consulta_candidatos_electos_2023/ (HTTP 403), resultados.tsje.gov.py certificate viewer (preliminary TREP system only), datos.gov.py per-table dataset (site under maintenance). Certification date from the EU Election Observation Mission final report (TSJE published definitive results on 24 May 2023). Separate Senate vote: single national constituency, with totals distinct from the Chamber's. Regions: the Senate is one national constituency and no certified by-department Senate table could be read, so regions is {} (the 18 validator-missing regions). Parties from 1% listed; Others = the other 9 lists. No newer election (next April 2028)."
+ },
+ "senate_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

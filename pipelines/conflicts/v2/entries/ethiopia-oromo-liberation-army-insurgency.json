@@ -1,0 +1,85 @@
+{
+ "id": "ethiopia-oromo-liberation-army-insurgency",
+ "aliases": [],
+ "ucdp": [
+  413
+ ],
+ "name": "Ethiopia: Oromo insurgency (OLA)",
+ "type": "internationalized",
+ "countries": [
+  "Ethiopia"
+ ],
+ "centre": [
+  39.5,
+  8.0
+ ],
+ "start": {
+  "date": "2019-10-06",
+  "label": "start recorded by the Uppsala conflict database",
+  "src": "https://ucdp.uu.se/conflict/413"
+ },
+ "roots": {
+  "date": "1974-08-31",
+  "label": "first fighting recorded by the Uppsala conflict database",
+  "src": "https://ucdp.uu.se/conflict/413"
+ },
+ "phase": null,
+ "summary": "The Oromo Liberation Army (OLA) fights federal and regional forces in Oromia, a conflict the government has fought since 2018 and that the government calls terrorism. In October 2026 at least 48 civilians were reported killed in Shirka woreda, Arsi Zone, according to residents cited by Addis Standard; the regional government blamed the violence on another group. The wider northern conflict escalated in September 2026.",
+ "summarySrc": [
+  "https://allafrica.com/stories/202610260665.html",
+  "https://www.aljazeera.com/news/2026/9/24/ethiopian-army-says-272-tigrayan-fighters-killed-as-conflict-escalates",
+  "https://www.gov.uk/government/publications/ethiopia-country-policy-and-information-notes/country-policy-and-information-note-oromos-the-oromo-liberation-front-and-the-oromo-liberation-army-ethiopia-march-2022-accessible"
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "role": "blue",
+   "basis": "The General Assembly accepted the credentials of Ethiopia's government for its 80th session (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "Government of Ethiopia",
+     "n": "Ethiopia",
+     "kind": "state",
+     "src": "https://ucdp.uu.se/conflict/413"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "role": "red",
+   "basis": "Armed group fighting the government that holds Ethiopia's UN seat (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "Oromo Liberation Army (OLA)",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://ucdp.uu.se/conflict/413"
+    }
+   ]
+  }
+ ],
+ "backers": [],
+ "support": [],
+ "casualties": [],
+ "control": {
+  "method": "none",
+  "asOf": null,
+  "rest": null,
+  "restSrc": null,
+  "srcName": null,
+  "src": null,
+  "licence": null,
+  "areas": []
+ },
+ "sources": [
+  "https://allafrica.com/stories/202610260665.html",
+  "https://www.gov.uk/government/publications/ethiopia-country-policy-and-information-notes/country-policy-and-information-note-oromos-the-oromo-liberation-front-and-the-oromo-liberation-army-ethiopia-march-2022-accessible",
+  "https://www.cp24.com/news/world/2026/09/24/renewed-fighting-in-northern-ethiopia-effectively-shatters-2022-peace-deal-that-ended-war/",
+  "https://www.ecoi.net/en/file/local/2147614/ACCORD_Oromia_November2026.pdf"
+ ],
+ "frozenBasis": null,
+ "checked": "2026-12-05",
+ "notes": null
+}

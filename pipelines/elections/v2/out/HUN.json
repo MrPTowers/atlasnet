@@ -1,0 +1,678 @@
+{
+ "iso3": "HUN",
+ "country": "Hungary",
+ "legislative": {
+  "name": "2026 Hungarian parliamentary election",
+  "date": "2026-04-12",
+  "body": "National Assembly",
+  "vote": "party-list (proportional) vote, nationwide; 93 of 199 seats. National figures = all valid list votes incl. domestic, postal and mail votes, as published by the NVI; regional figures = county party-list votes (domestic polling-station and notification votes by county; postal votes of non-resident citizens are not allocated to counties), Budapest included. Percentages are of all valid list votes (party lists plus national-minority lists)",
+  "certified": "2026-05-07 data release of the National Election Office (NVI), national result marked legally final (jogerős); mandate calculation published 2026-04-15",
+  "sourceType": "official",
+  "national": [
+   {
+    "party": "Tisza Party",
+    "short": "TISZA",
+    "pct": 53.18,
+    "votes": 3385890,
+    "color": "#88E8FF"
+   },
+   {
+    "party": "Fidesz–KDNP",
+    "short": "Fidesz-KDNP",
+    "pct": 38.61,
+    "votes": 2458337,
+    "color": "#FF6A00"
+   },
+   {
+    "party": "Our Homeland Movement",
+    "short": "MHM",
+    "pct": 5.63,
+    "votes": 358372,
+    "color": "#688D1B"
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 1.47,
+    "votes": 93836,
+    "color": "#5B636B"
+   },
+   {
+    "party": "Democratic Coalition (Hungary)",
+    "short": "DK",
+    "pct": 1.1,
+    "votes": 70298,
+    "color": "#2A61A4"
+   }
+  ],
+  "regions": {
+   "HUN-1": {
+    "total": 319150,
+    "results": [
+     {
+      "short": "TISZA",
+      "pct": 49.78,
+      "votes": 158884
+     },
+     {
+      "short": "Fidesz-KDNP",
+      "pct": 43.35,
+      "votes": 138346
+     },
+     {
+      "short": "MHM",
+      "pct": 4.8,
+      "votes": 15319
+     },
+     {
+      "short": "Others",
+      "pct": 1.27,
+      "votes": 4059
+     },
+     {
+      "short": "DK",
+      "pct": 0.8,
+      "votes": 2542
+     }
+    ]
+   },
+   "HUN-2": {
+    "total": 203884,
+    "results": [
+     {
+      "short": "TISZA",
+      "pct": 54.59,
+      "votes": 111302
+     },
+     {
+      "short": "Fidesz-KDNP",
+      "pct": 36.58,
+      "votes": 74586
+     },
+     {
+      "short": "MHM",
+      "pct": 6.4,
+      "votes": 13045
+     },
+     {
+      "short": "Others",
+      "pct": 1.44,
+      "votes": 2942
+     },
+     {
+      "short": "DK",
+      "pct": 0.99,
+      "votes": 2009
+     }
+    ]
+   },
+   "HUN-3": {
+    "total": 317531,
+    "results": [
+     {
+      "short": "TISZA",
+      "pct": 52.92,
+      "votes": 168037
+     },
+     {
+      "short": "Fidesz-KDNP",
+      "pct": 38.72,
+      "votes": 122952
+     },
+     {
+      "short": "MHM",
+      "pct": 5.86,
+      "votes": 18607
+     },
+     {
+      "short": "Others",
+      "pct": 1.61,
+      "votes": 5113
+     },
+     {
+      "short": "DK",
+      "pct": 0.89,
+      "votes": 2822
+     }
+    ]
+   },
+   "HUN-4": {
+    "total": 250941,
+    "results": [
+     {
+      "short": "TISZA",
+      "pct": 59.85,
+      "votes": 150183
+     },
+     {
+      "short": "Fidesz-KDNP",
+      "pct": 31.25,
+      "votes": 78424
+     },
+     {
+      "short": "MHM",
+      "pct": 6.72,
+      "votes": 16851
+     },
+     {
+      "short": "DK",
+      "pct": 1.16,
+      "votes": 2920
+     },
+     {
+      "short": "Others",
+      "pct": 1.02,
+      "votes": 2563
+     }
+    ]
+   },
+   "HUN-5": {
+    "total": 298017,
+    "results": [
+     {
+      "short": "TISZA",
+      "pct": 52.61,
+      "votes": 156790
+     },
+     {
+      "short": "Fidesz-KDNP",
+      "pct": 39.21,
+      "votes": 116850
+     },
+     {
+      "short": "MHM",
+      "pct": 6.06,
+      "votes": 18047
+     },
+     {
+      "short": "Others",
+      "pct": 1.17,
+      "votes": 3500
+     },
+     {
+      "short": "DK",
+      "pct": 0.95,
+      "votes": 2830
+     }
+    ]
+   },
+   "HUN-6": {
+    "total": 165563,
+    "results": [
+     {
+      "short": "TISZA",
+      "pct": 48.79,
+      "votes": 80781
+     },
+     {
+      "short": "Fidesz-KDNP",
+      "pct": 43.21,
+      "votes": 71545
+     },
+     {
+      "short": "MHM",
+      "pct": 5.85,
+      "votes": 9687
+     },
+     {
+      "short": "DK",
+      "pct": 1.08,
+      "votes": 1796
+     },
+     {
+      "short": "Others",
+      "pct": 1.06,
+      "votes": 1754
+     }
+    ]
+   },
+   "HUN-7": {
+    "total": 308301,
+    "results": [
+     {
+      "short": "TISZA",
+      "pct": 52.03,
+      "votes": 160416
+     },
+     {
+      "short": "Fidesz-KDNP",
+      "pct": 38.84,
+      "votes": 119733
+     },
+     {
+      "short": "MHM",
+      "pct": 6.84,
+      "votes": 21093
+     },
+     {
+      "short": "Others",
+      "pct": 1.31,
+      "votes": 4027
+     },
+     {
+      "short": "DK",
+      "pct": 0.98,
+      "votes": 3032
+     }
+    ]
+   },
+   "HUN-8": {
+    "total": 173443,
+    "results": [
+     {
+      "short": "TISZA",
+      "pct": 51.64,
+      "votes": 89568
+     },
+     {
+      "short": "Fidesz-KDNP",
+      "pct": 40.1,
+      "votes": 69555
+     },
+     {
+      "short": "MHM",
+      "pct": 6.1,
+      "votes": 10583
+     },
+     {
+      "short": "DK",
+      "pct": 1.14,
+      "votes": 1974
+     },
+     {
+      "short": "Others",
+      "pct": 1.02,
+      "votes": 1763
+     }
+    ]
+   },
+   "HUN-9": {
+    "total": 185927,
+    "results": [
+     {
+      "short": "TISZA",
+      "pct": 51.38,
+      "votes": 95525
+     },
+     {
+      "short": "Fidesz-KDNP",
+      "pct": 40.5,
+      "votes": 75307
+     },
+     {
+      "short": "MHM",
+      "pct": 5.66,
+      "votes": 10515
+     },
+     {
+      "short": "Others",
+      "pct": 1.24,
+      "votes": 2300
+     },
+     {
+      "short": "DK",
+      "pct": 1.23,
+      "votes": 2280
+     }
+    ]
+   },
+   "HUN-10": {
+    "total": 221774,
+    "results": [
+     {
+      "short": "TISZA",
+      "pct": 55.22,
+      "votes": 122470
+     },
+     {
+      "short": "Fidesz-KDNP",
+      "pct": 34.51,
+      "votes": 76538
+     },
+     {
+      "short": "MHM",
+      "pct": 5.22,
+      "votes": 11579
+     },
+     {
+      "short": "Others",
+      "pct": 3.73,
+      "votes": 8271
+     },
+     {
+      "short": "DK",
+      "pct": 1.31,
+      "votes": 2916
+     }
+    ]
+   },
+   "HUN-11": {
+    "total": 363931,
+    "results": [
+     {
+      "short": "TISZA",
+      "pct": 54.16,
+      "votes": 197116
+     },
+     {
+      "short": "Fidesz-KDNP",
+      "pct": 37.26,
+      "votes": 135602
+     },
+     {
+      "short": "MHM",
+      "pct": 5.89,
+      "votes": 21420
+     },
+     {
+      "short": "Others",
+      "pct": 1.7,
+      "votes": 6175
+     },
+     {
+      "short": "DK",
+      "pct": 0.99,
+      "votes": 3618
+     }
+    ]
+   },
+   "HUN-12": {
+    "total": 112964,
+    "results": [
+     {
+      "short": "TISZA",
+      "pct": 47.42,
+      "votes": 53567
+     },
+     {
+      "short": "Fidesz-KDNP",
+      "pct": 42.24,
+      "votes": 47716
+     },
+     {
+      "short": "MHM",
+      "pct": 7.25,
+      "votes": 8193
+     },
+     {
+      "short": "Others",
+      "pct": 2.04,
+      "votes": 2306
+     },
+     {
+      "short": "DK",
+      "pct": 1.05,
+      "votes": 1182
+     }
+    ]
+   },
+   "HU-KE": {
+    "total": 189544,
+    "results": [
+     {
+      "short": "TISZA",
+      "pct": 56.08,
+      "votes": 106288
+     },
+     {
+      "short": "Fidesz-KDNP",
+      "pct": 35.3,
+      "votes": 66913
+     },
+     {
+      "short": "MHM",
+      "pct": 5.9,
+      "votes": 11178
+     },
+     {
+      "short": "Others",
+      "pct": 1.47,
+      "votes": 2788
+     },
+     {
+      "short": "DK",
+      "pct": 1.25,
+      "votes": 2377
+     }
+    ]
+   },
+   "HUN-14": {
+    "total": 869027,
+    "results": [
+     {
+      "short": "TISZA",
+      "pct": 56.87,
+      "votes": 494180
+     },
+     {
+      "short": "Fidesz-KDNP",
+      "pct": 34.29,
+      "votes": 298026
+     },
+     {
+      "short": "MHM",
+      "pct": 6.26,
+      "votes": 54442
+     },
+     {
+      "short": "Others",
+      "pct": 1.55,
+      "votes": 13509
+     },
+     {
+      "short": "DK",
+      "pct": 1.02,
+      "votes": 8870
+     }
+    ]
+   },
+   "HUN-15": {
+    "total": 217727,
+    "results": [
+     {
+      "short": "TISZA",
+      "pct": 52.63,
+      "votes": 114591
+     },
+     {
+      "short": "Fidesz-KDNP",
+      "pct": 38.54,
+      "votes": 83902
+     },
+     {
+      "short": "MHM",
+      "pct": 6.64,
+      "votes": 14465
+     },
+     {
+      "short": "Others",
+      "pct": 1.2,
+      "votes": 2618
+     },
+     {
+      "short": "DK",
+      "pct": 0.99,
+      "votes": 2151
+     }
+    ]
+   },
+   "HUN-16": {
+    "total": 272840,
+    "results": [
+     {
+      "short": "TISZA",
+      "pct": 53.72,
+      "votes": 146580
+     },
+     {
+      "short": "Fidesz-KDNP",
+      "pct": 37.4,
+      "votes": 102041
+     },
+     {
+      "short": "MHM",
+      "pct": 6.23,
+      "votes": 16993
+     },
+     {
+      "short": "Others",
+      "pct": 1.46,
+      "votes": 3979
+     },
+     {
+      "short": "DK",
+      "pct": 1.19,
+      "votes": 3247
+     }
+    ]
+   },
+   "HUN-17": {
+    "total": 222372,
+    "results": [
+     {
+      "short": "TISZA",
+      "pct": 54.09,
+      "votes": 120288
+     },
+     {
+      "short": "Fidesz-KDNP",
+      "pct": 36.96,
+      "votes": 82181
+     },
+     {
+      "short": "MHM",
+      "pct": 6.13,
+      "votes": 13634
+     },
+     {
+      "short": "Others",
+      "pct": 1.61,
+      "votes": 3572
+     },
+     {
+      "short": "DK",
+      "pct": 1.21,
+      "votes": 2697
+     }
+    ]
+   },
+   "HUN-18": {
+    "total": 131822,
+    "results": [
+     {
+      "short": "TISZA",
+      "pct": 48.16,
+      "votes": 63484
+     },
+     {
+      "short": "Fidesz-KDNP",
+      "pct": 42.4,
+      "votes": 55893
+     },
+     {
+      "short": "MHM",
+      "pct": 6.39,
+      "votes": 8427
+     },
+     {
+      "short": "Others",
+      "pct": 2.08,
+      "votes": 2747
+     },
+     {
+      "short": "DK",
+      "pct": 0.96,
+      "votes": 1271
+     }
+    ]
+   },
+   "HU-BU": {
+    "total": 1025599,
+    "results": [
+     {
+      "short": "TISZA",
+      "pct": 63.76,
+      "votes": 653903
+     },
+     {
+      "short": "Fidesz-KDNP",
+      "pct": 28.36,
+      "votes": 290825
+     },
+     {
+      "short": "MHM",
+      "pct": 4.59,
+      "votes": 47120
+     },
+     {
+      "short": "DK",
+      "pct": 1.69,
+      "votes": 17357
+     },
+     {
+      "short": "Others",
+      "pct": 1.6,
+      "votes": 16394
+     }
+    ]
+   },
+   "HU-HE": {
+    "total": 180781,
+    "results": [
+     {
+      "short": "TISZA",
+      "pct": 52.87,
+      "votes": 95574
+     },
+     {
+      "short": "Fidesz-KDNP",
+      "pct": 38.02,
+      "votes": 68736
+     },
+     {
+      "short": "MHM",
+      "pct": 6.81,
+      "votes": 12315
+     },
+     {
+      "short": "Others",
+      "pct": 1.26,
+      "votes": 2280
+     },
+     {
+      "short": "DK",
+      "pct": 1.04,
+      "votes": 1876
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://vtr.valasztas.hu/ogy2026/eredmenyek",
+   "https://vtr.valasztas.hu/ogy2026/data/05071600/szavossz/ListasJkv.json",
+   "https://vtr.valasztas.hu/ogy2026/data/05071600/szavossz/SzervezetekEredmenye.json",
+   "https://vtr.valasztas.hu/ogy2026/data/04112100/ver/ListakEsJeloltek.json",
+   "https://en.wikipedia.org/wiki/2026_Hungarian_parliamentary_election"
+  ],
+  "notes": "Official source: NVI results portal vtr.valasztas.hu/ogy2026 (its JSON data files; the page itself is a script app). National figures (votes, pct) match the previous file exactly (no change); final data release dated 2026-05-07 (national row jogeros=I, legally final; county rows are not individually flagged final). No newer election: the next is due 2030. Regional figures replaced: the previous file used Wikipedia county percentages computed on party-list valid votes only (excluding national-minority lists, e.g. Budapest TISZA 63.87); the official county rows give votes, so percentages are now of all valid list votes (szl_ervenyes, same basis as the national figures; Budapest TISZA 63.76) and region total + votes are added. County totals exclude postal votes of non-resident citizens (not allocated to counties): regions hold 6,031,138 of 6,366,733 valid list votes (94.7%). Others = valid list votes minus TISZA, Fidesz-KDNP, MHM and DK (includes MKKP 0.82% and national-minority lists). Fidesz and KDNP appear as separate organisations in the NVI table (same 2,458,337 joint-list votes), used once. The exact date of certification of the mandate calculation (15 April) is from the earlier file; the NVI mandate-calculation page is a script app and was not independently read."
+ },
+ "presidential": null,
+ "presidential_reason": "The President of Hungary is elected by the National Assembly, not by direct popular vote.",
+ "changes": [
+  {
+   "election": "legislative",
+   "what": "regions: county percentages recomputed on all valid list votes (official county vote counts); 3-5 figures per county differ by more than 0.05 points (basis change, e.g. HU-BU TISZA 63.87 -> 63.76); region total and votes added for all 20 regions",
+   "old": null,
+   "new": null,
+   "source": "https://vtr.valasztas.hu/ogy2026/data/05071600/szavossz/ListasJkv.json"
+  },
+  {
+   "election": "legislative",
+   "what": "sourceType wikipedia/mixed -> official",
+   "old": null,
+   "new": null,
+   "source": "https://vtr.valasztas.hu/ogy2026/eredmenyek"
+  }
+ ],
+ "checked": "2026-12-22"
+}

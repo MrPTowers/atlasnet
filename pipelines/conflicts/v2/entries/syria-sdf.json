@@ -1,0 +1,85 @@
+{
+ "id": "syria-sdf",
+ "aliases": [],
+ "ucdp": [
+  13809
+ ],
+ "name": "Syria: government–SDF conflict",
+ "type": "internationalized",
+ "countries": [
+  "Syria"
+ ],
+ "centre": [
+  40.8,
+  36.5
+ ],
+ "start": {
+  "date": "2015-12-06",
+  "label": "start recorded by the Uppsala conflict database",
+  "src": "https://ucdp.uu.se/conflict/13809"
+ },
+ "roots": null,
+ "phase": {
+  "date": "2026-01-30",
+  "label": "after a government offensive in January 2026 and ceasefires, the government and the SDF agreed a phased integration of SDF forces and institutions into the state",
+  "src": "https://www.aljazeera.com/news/2026/1/30/kurdish-led-sdf-agrees-integration-with-syrian-government-forces"
+ },
+ "summary": "The Syrian government and the Kurdish-led Syrian Democratic Forces (SDF) have been in conflict in north-east Syria. In January 2026 government forces took most of the territory the SDF held; a ceasefire followed and, on 30 January 2026, the two sides agreed a phased integration of SDF forces and institutions into the state. The UN Security Council welcomed the agreement on 13 February 2026, and implementation was reported as ongoing in mid-2026.",
+ "summarySrc": [
+  "https://www.aljazeera.com/news/2026/1/30/kurdish-led-sdf-agrees-integration-with-syrian-government-forces",
+  "https://www.euaa.europa.eu/syria-country-focus/113-developments-relationship-between-transitional-government-and-sdf",
+  "https://qna.org.qa/en/News-Area/News/2026-2/13/security-council-welcomes-comprehensive-syrian-government-sdf-agreement"
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "role": "blue",
+   "basis": "The General Assembly accepted the credentials of Syria's government for its 80th session (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "Government of Syria (Syrian Armed Forces)",
+     "n": "Syria",
+     "kind": "state",
+     "src": "https://www.aljazeera.com/news/2026/1/30/kurdish-led-sdf-agrees-integration-with-syrian-government-forces"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "role": "red",
+   "basis": "Armed group fighting the government that holds Syria's UN seat (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "Syrian Democratic Forces (SDF)",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://www.aljazeera.com/news/2026/1/30/kurdish-led-sdf-agrees-integration-with-syrian-government-forces"
+    }
+   ]
+  }
+ ],
+ "backers": [],
+ "support": [],
+ "casualties": [],
+ "control": {
+  "method": "none",
+  "asOf": null,
+  "rest": null,
+  "restSrc": null,
+  "srcName": null,
+  "src": null,
+  "licence": null,
+  "areas": []
+ },
+ "sources": [
+  "https://www.aljazeera.com/news/2026/1/30/kurdish-led-sdf-agrees-integration-with-syrian-government-forces",
+  "https://www.euaa.europa.eu/syria-country-focus/113-developments-relationship-between-transitional-government-and-sdf",
+  "https://qna.org.qa/en/News-Area/News/2026-2/13/security-council-welcomes-comprehensive-syrian-government-sdf-agreement",
+  "https://www.euaa.europa.eu/syria-country-focus/111-territorial-control"
+ ],
+ "frozenBasis": null,
+ "checked": "2026-12-05",
+ "notes": null
+}

@@ -1,0 +1,567 @@
+{
+ "iso3": "LBR",
+ "country": "Liberia",
+ "senate": {
+  "name": "2023 Liberian Senate election",
+  "date": "2023-10-10",
+  "body": "Senate",
+  "vote": "Separate Senate ballot, one seat per county",
+  "scope": "15 of 30 seats: one senator in each county",
+  "notUp": [],
+  "flags": [],
+  "newerUncertified": "",
+  "certified": "2023-12-08 onwards, National Elections Commission",
+  "sourceType": "wikipedia",
+  "national": [
+   {
+    "party": "Coalition for Democratic Change",
+    "short": "CDC",
+    "pct": 34.26,
+    "votes": 620892,
+    "color": "#183883"
+   },
+   {
+    "party": "Independent candidates",
+    "short": "IND",
+    "pct": 24.34,
+    "votes": 441001,
+    "color": "#9AA3AB"
+   },
+   {
+    "party": "Unity Party",
+    "short": "UP",
+    "pct": 12.04,
+    "votes": 218138,
+    "color": "#026536"
+   },
+   {
+    "party": "Movement for Democracy and Reconstruction",
+    "short": "MDR",
+    "pct": 7.09,
+    "votes": 128437,
+    "color": "#003399"
+   },
+   {
+    "party": "People's Unification Party",
+    "short": "PUP",
+    "pct": 4.77,
+    "votes": 86466,
+    "color": "#EE7543"
+   },
+   {
+    "party": "Collaborating Political Parties (Alternative National Congress–Liberty Party)",
+    "short": "ANC-LP",
+    "pct": 4.6,
+    "votes": 83423,
+    "color": "#F2CC8F"
+   },
+   {
+    "party": "Liberia National Union",
+    "short": "LNU",
+    "pct": 2.3,
+    "votes": 41681,
+    "color": "#2E7286"
+   },
+   {
+    "party": "Liberian People's Party",
+    "short": "LPP",
+    "pct": 2.19,
+    "votes": 39718,
+    "color": "#DC143C"
+   },
+   {
+    "party": "United Independent Democrats",
+    "short": "UID",
+    "pct": 1.66,
+    "votes": 30149
+   },
+   {
+    "party": "All Liberia Coalition Party",
+    "short": "ALCP",
+    "pct": 1.62,
+    "votes": 29362,
+    "color": "#000000"
+   },
+   {
+    "party": "Liberia Restoration Party",
+    "short": "LRP",
+    "pct": 1.47,
+    "votes": 26575
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 3.66,
+    "votes": 66321,
+    "color": "#5B636B"
+   }
+  ],
+  "regions": {
+   "LR-BM": {
+    "total": 47907,
+    "results": [
+     {
+      "short": "IND",
+      "pct": 95.87,
+      "votes": 45928
+     },
+     {
+      "short": "Others",
+      "pct": 4.13,
+      "votes": 1979
+     }
+    ]
+   },
+   "LR-BG": {
+    "total": 177114,
+    "results": [
+     {
+      "short": "IND",
+      "pct": 44.11,
+      "votes": 78122
+     },
+     {
+      "short": "PUP",
+      "pct": 31.63,
+      "votes": 56015
+     },
+     {
+      "short": "ALCP",
+      "pct": 3.22,
+      "votes": 5698
+     },
+     {
+      "short": "LRP",
+      "pct": 2.39,
+      "votes": 4233
+     },
+     {
+      "short": "UP",
+      "pct": 2.28,
+      "votes": 4034
+     },
+     {
+      "short": "Others",
+      "pct": 16.38,
+      "votes": 29012
+     }
+    ]
+   },
+   "LBR-2": {
+    "total": 37432,
+    "results": [
+     {
+      "short": "IND",
+      "pct": 31.13,
+      "votes": 11651
+     },
+     {
+      "short": "CDC",
+      "pct": 24.85,
+      "votes": 9303
+     },
+     {
+      "short": "LNU",
+      "pct": 13.61,
+      "votes": 5095
+     },
+     {
+      "short": "LRP",
+      "pct": 10.76,
+      "votes": 4029
+     },
+     {
+      "short": "LPP",
+      "pct": 5.9,
+      "votes": 2210
+     },
+     {
+      "short": "ANC-LP",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "Others",
+      "pct": 13.74,
+      "votes": 5144
+     }
+    ]
+   },
+   "LR-GB": {
+    "total": 106486,
+    "results": [
+     {
+      "short": "IND",
+      "pct": 72.65,
+      "votes": 77363
+     },
+     {
+      "short": "CDC",
+      "pct": 23.84,
+      "votes": 25384
+     },
+     {
+      "short": "Others",
+      "pct": 3.51,
+      "votes": 3739
+     }
+    ]
+   },
+   "LR-CM": {
+    "total": 61097,
+    "results": [
+     {
+      "short": "IND",
+      "pct": 39.61,
+      "votes": 24200
+     },
+     {
+      "short": "UP",
+      "pct": 20.4,
+      "votes": 12465
+     },
+     {
+      "short": "CDC",
+      "pct": 14.94,
+      "votes": 9128
+     },
+     {
+      "short": "UID",
+      "pct": 13.5,
+      "votes": 8250
+     },
+     {
+      "short": "LPP",
+      "pct": 3.04,
+      "votes": 1855
+     },
+     {
+      "short": "PUP",
+      "pct": 1.36,
+      "votes": 832
+     },
+     {
+      "short": "ALCP",
+      "pct": 1.06,
+      "votes": 648
+     },
+     {
+      "short": "Others",
+      "pct": 6.09,
+      "votes": 3719
+     }
+    ]
+   },
+   "LR-GG": {
+    "total": 44191,
+    "results": [
+     {
+      "short": "LRP",
+      "pct": 41.44,
+      "votes": 18313
+     },
+     {
+      "short": "CDC",
+      "pct": 26.91,
+      "votes": 11891
+     },
+     {
+      "short": "UP",
+      "pct": 18.05,
+      "votes": 7977
+     },
+     {
+      "short": "ANC-LP",
+      "pct": 9.32,
+      "votes": 4118
+     },
+     {
+      "short": "LNU",
+      "pct": 4.28,
+      "votes": 1892
+     }
+    ]
+   },
+   "LR-GK": {
+    "total": 31326,
+    "results": [
+     {
+      "short": "CDC",
+      "pct": 82.55,
+      "votes": 25861
+     },
+     {
+      "short": "ANC-LP",
+      "pct": 17.45,
+      "votes": 5465
+     }
+    ]
+   },
+   "LR-LO": {
+    "total": 132053,
+    "results": [
+     {
+      "short": "IND",
+      "pct": 48.82,
+      "votes": 64470
+     },
+     {
+      "short": "CDC",
+      "pct": 28.17,
+      "votes": 37200
+     },
+     {
+      "short": "UP",
+      "pct": 12.01,
+      "votes": 15862
+     },
+     {
+      "short": "ALCP",
+      "pct": 4.85,
+      "votes": 6403
+     },
+     {
+      "short": "Others",
+      "pct": 6.15,
+      "votes": 8118
+     }
+    ]
+   },
+   "LR-MG": {
+    "total": 132713,
+    "results": [
+     {
+      "short": "CDC",
+      "pct": 39.89,
+      "votes": 52934
+     },
+     {
+      "short": "PUP",
+      "pct": 18.39,
+      "votes": 24404
+     },
+     {
+      "short": "UP",
+      "pct": 17.71,
+      "votes": 23506
+     },
+     {
+      "short": "IND",
+      "pct": 13.66,
+      "votes": 18125
+     },
+     {
+      "short": "ANC-LP",
+      "pct": 5.17,
+      "votes": 6863
+     },
+     {
+      "short": "LPP",
+      "pct": 2.57,
+      "votes": 3412
+     },
+     {
+      "short": "Others",
+      "pct": 2.61,
+      "votes": 3469
+     }
+    ]
+   },
+   "LR-MY": {
+    "total": 49705,
+    "results": [
+     {
+      "short": "IND",
+      "pct": 31.57,
+      "votes": 15690
+     },
+     {
+      "short": "CDC",
+      "pct": 25.61,
+      "votes": 12729
+     },
+     {
+      "short": "LNU",
+      "pct": 23.37,
+      "votes": 11618
+     },
+     {
+      "short": "ANC-LP",
+      "pct": 16.53,
+      "votes": 8217
+     },
+     {
+      "short": "Others",
+      "pct": 2.92,
+      "votes": 1451
+     }
+    ]
+   },
+   "LR-MO": {
+    "total": 665023,
+    "results": [
+     {
+      "short": "CDC",
+      "pct": 56.45,
+      "votes": 375392
+     },
+     {
+      "short": "UP",
+      "pct": 22.86,
+      "votes": 152040
+     },
+     {
+      "short": "ANC-LP",
+      "pct": 7.56,
+      "votes": 50292
+     },
+     {
+      "short": "LNU",
+      "pct": 3.47,
+      "votes": 23076
+     },
+     {
+      "short": "UID",
+      "pct": 3.29,
+      "votes": 21899
+     },
+     {
+      "short": "LPP",
+      "pct": 2.94,
+      "votes": 19571
+     },
+     {
+      "short": "IND",
+      "pct": 1.76,
+      "votes": 11714
+     },
+     {
+      "short": "ALCP",
+      "pct": 1.66,
+      "votes": 11039
+     }
+    ]
+   },
+   "LR-NI": {
+    "total": 233843,
+    "results": [
+     {
+      "short": "MDR",
+      "pct": 54.92,
+      "votes": 128437
+     },
+     {
+      "short": "IND",
+      "pct": 27.91,
+      "votes": 65277
+     },
+     {
+      "short": "CDC",
+      "pct": 8.56,
+      "votes": 20015
+     },
+     {
+      "short": "LPP",
+      "pct": 4.67,
+      "votes": 10931
+     },
+     {
+      "short": "ALCP",
+      "pct": 2.38,
+      "votes": 5574
+     },
+     {
+      "short": "Others",
+      "pct": 1.54,
+      "votes": 3609
+     }
+    ]
+   },
+   "LR-RI": {
+    "total": 26688,
+    "results": [
+     {
+      "short": "CDC",
+      "pct": 47.89,
+      "votes": 12780
+     },
+     {
+      "short": "ANC-LP",
+      "pct": 31.73,
+      "votes": 8468
+     },
+     {
+      "short": "LPP",
+      "pct": 3.28,
+      "votes": 875
+     },
+     {
+      "short": "Others",
+      "pct": 17.11,
+      "votes": 4565
+     }
+    ]
+   },
+   "LBR-6": {
+    "total": 27758,
+    "results": [
+     {
+      "short": "IND",
+      "pct": 36.4,
+      "votes": 10104
+     },
+     {
+      "short": "CDC",
+      "pct": 28.12,
+      "votes": 7805
+     },
+     {
+      "short": "PUP",
+      "pct": 18.79,
+      "votes": 5215
+     },
+     {
+      "short": "UP",
+      "pct": 8.12,
+      "votes": 2254
+     },
+     {
+      "short": "LPP",
+      "pct": 3.11,
+      "votes": 864
+     },
+     {
+      "short": "Others",
+      "pct": 5.46,
+      "votes": 1516
+     }
+    ]
+   },
+   "LR-SI": {
+    "total": 38827,
+    "results": [
+     {
+      "short": "CDC",
+      "pct": 52.72,
+      "votes": 20470
+     },
+     {
+      "short": "IND",
+      "pct": 47.28,
+      "votes": 18357
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/2023_Liberian_general_election",
+   "https://dubawa.org/few-facts-about-liberias-election-2023/",
+   "https://thenewdawnliberia.com/nec-certificates-incoming-lawmakers/",
+   "https://www.thenewdawnliberia.com/s-court-declares-alex-tyler-winner/"
+  ],
+  "notes": "Separate ballot: Dubawa lists a blue senatorial ballot beside the red presidential and green representative ones. Figures from the county tables on English Wikipedia (citing the NEC), summed with a script: 1,812,163 valid votes, matching the sum of its national table. The official NEC results site (necliberia.org) answers with a 403 / Cloudflare \"Just a moment\" challenge (not bypassed); no results file was found on nec.gov.lr. Certification: New Dawn reports NEC certificated 73 of 88 legislative winners on 2023-12-08, the rest after disputes (the report gives no Senate/House split); the Supreme Court ordered the Bomi senator certified on 2023-12-19. Independent candidates are summed into one entry. No newer regular Senate round (next 2029)."
+ },
+ "senate_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

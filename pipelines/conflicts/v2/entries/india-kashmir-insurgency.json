@@ -1,0 +1,83 @@
+{
+ "id": "india-kashmir-insurgency",
+ "aliases": [],
+ "ucdp": [
+  364
+ ],
+ "name": "India: Kashmir insurgency",
+ "type": "intrastate",
+ "countries": [
+  "India"
+ ],
+ "centre": [
+  75.0,
+  33.8
+ ],
+ "start": {
+  "date": "1984-02-06",
+  "label": "start recorded by the Uppsala conflict database",
+  "src": "https://ucdp.uu.se/conflict/364"
+ },
+ "roots": null,
+ "phase": null,
+ "summary": "Indian security forces continue counter-insurgency operations against militants in Jammu and Kashmir. Reported 2026 encounters include Kishtwar (Jaish-e-Mohammad, January and February), Shopian (Lashkar, July), Udhampur (two Pakistani militants killed, September) and Kulgam (November). The sources reviewed give militant and soldier casualties but no civilian death figures for 2026.",
+ "summarySrc": [
+  "https://m.thewire.in/article/security/kishtwar-jammu-kashmir-militant-encounter-jaish-e-mohammad-soldiers-injured",
+  "https://www.ibtimes.co.in/two-pakistani-jem-terrorists-killed-udhampur-encounter-jk-search-operation-continues-906014",
+  "https://m.thewire.in/article/government/let-commander-killed-shopian-security-forces-jammu-and-kashmir"
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "role": "blue",
+   "basis": "The General Assembly accepted the credentials of India's government for its 80th session (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "Government of India (security forces)",
+     "n": "India",
+     "kind": "state",
+     "src": "https://ucdp.uu.se/conflict/364"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "role": "red",
+   "basis": "Armed group fighting the government that holds India's UN seat (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "Kashmir militant groups (including Jaish-e-Mohammad and Lashkar-e-Taiba)",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://m.thewire.in/article/security/kishtwar-jammu-kashmir-militant-encounter-jaish-e-mohammad-soldiers-injured"
+    }
+   ]
+  }
+ ],
+ "backers": [],
+ "support": [],
+ "casualties": [],
+ "control": {
+  "method": "none",
+  "asOf": null,
+  "rest": null,
+  "restSrc": null,
+  "srcName": null,
+  "src": null,
+  "licence": null,
+  "areas": []
+ },
+ "sources": [
+  "https://ucdp.uu.se/conflict/364",
+  "https://m.thewire.in/article/security/kishtwar-jammu-kashmir-militant-encounter-jaish-e-mohammad-soldiers-injured",
+  "https://www.deccanherald.com/amp/story/india%2Fjammu-and-kashmir%2F7-soldiers-injured-in-jks-kishtwar-encounter-jaish-terrorist-holed-up-3866617",
+  "https://theprint.in/india/3-jem-terrorists-killed-in-kishtwar-encounter-army-reaffirms-resolve-for-terror-free-jk/2860965",
+  "https://www.ibtimes.co.in/two-pakistani-jem-terrorists-killed-udhampur-encounter-jk-search-operation-continues-906014",
+  "https://m.thewire.in/article/government/let-commander-killed-shopian-security-forces-jammu-and-kashmir"
+ ],
+ "frozenBasis": null,
+ "checked": "2026-12-05",
+ "notes": null
+}

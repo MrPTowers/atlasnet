@@ -1,0 +1,132 @@
+{
+ "iso3": "BLZ",
+ "country": "Belize",
+ "referendum": {
+  "name": "2019 referendum on taking Guatemala's territorial claim to the ICJ",
+  "date": "2019-05-08",
+  "question": "Should Guatemala's claim to Belize's land, islands and waters go to the International Court of Justice?",
+  "turnout": 65.4,
+  "rule": "",
+  "outcome": "approved",
+  "others": [],
+  "context": "",
+  "contextSource": "",
+  "certified": "2019-05-08, Elections and Boundaries Department (certificate of results)",
+  "sourceType": "official",
+  "national": [
+   {
+    "party": "Yes",
+    "short": "Yes",
+    "pct": 55.37,
+    "votes": 53388
+   },
+   {
+    "party": "No",
+    "short": "No",
+    "pct": 44.63,
+    "votes": 43029
+   }
+  ],
+  "regions": {
+   "BZ-BZ": {
+    "total": 30059,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 64.31,
+      "votes": 19330
+     },
+     {
+      "short": "No",
+      "pct": 35.69,
+      "votes": 10729
+     }
+    ]
+   },
+   "BZ-CZL": {
+    "total": 13663,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 52.35,
+      "votes": 7152
+     },
+     {
+      "short": "No",
+      "pct": 47.65,
+      "votes": 6511
+     }
+    ]
+   },
+   "BZ-OW": {
+    "total": 15435,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 50.28,
+      "votes": 7760
+     },
+     {
+      "short": "No",
+      "pct": 49.72,
+      "votes": 7675
+     }
+    ]
+   },
+   "BZ-CY": {
+    "total": 22753,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 51.35,
+      "votes": 11683
+     },
+     {
+      "short": "No",
+      "pct": 48.65,
+      "votes": 11070
+     }
+    ]
+   },
+   "BZ-SC": {
+    "total": 7387,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 56.15,
+      "votes": 4148
+     },
+     {
+      "short": "No",
+      "pct": 43.85,
+      "votes": 3239
+     }
+    ]
+   },
+   "BZ-TOL": {
+    "total": 7120,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 46.56,
+      "votes": 3315
+     },
+     {
+      "short": "No",
+      "pct": 53.44,
+      "votes": 3805
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://elections.gov.bz/wp-content/uploads/2023/12/2019-Referendum-Results.pdf",
+   "https://elections.gov.bz/referendum/",
+   "https://en.wikipedia.org/wiki/2019_Belizean_territorial_dispute_referendum"
+  ],
+  "notes": "Summed with python from the 31 divisions of the official certificate (53,388 Yes, 43,029 No, 702 rejected, 97,119 cast, 148,500 registered; rejected 0.7%). National totals match Wikipedia. Districts: Belize = the ten Belize City divisions plus the three Belize Rural ones; Belmopan is in Cayo. The department's referendum page lists no later national referendum (only 2008, 2019 and the local Caye Caulker one)."
+ },
+ "referendum_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

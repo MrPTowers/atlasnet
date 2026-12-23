@@ -1,0 +1,96 @@
+{
+ "id": "islamic-state-insurgency-in-iraq",
+ "aliases": [],
+ "ucdp": [
+  259
+ ],
+ "name": "Iraq: Islamic State insurgency",
+ "type": "internationalized",
+ "countries": [
+  "Iraq"
+ ],
+ "centre": [
+  44.3,
+  35.5
+ ],
+ "start": {
+  "date": "2014-06-10",
+  "label": "Islamic State fighters seize Mosul",
+  "src": "https://www.aljazeera.com/news/2014/06/11/iraqis-flee-mosul-after-fighters-seize-city/"
+ },
+ "roots": null,
+ "phase": {
+  "date": "2026-09-30",
+  "label": "US-led coalition formally concludes Operation Inherent Resolve in Iraq; the US military completes its withdrawal",
+  "src": "https://www.malaymail.com/news/world/2026/09/30/us-formally-ends-iraq-mission-after-more-than-a-decade-fighting-islamic-state/237151"
+ },
+ "summary": "Islamic State continues an insurgency in Iraq after losing its territory in 2017. The Iraqi government declared victory in December 2017. Since the US-led coalition formally ended its mission on 30 September 2026, IS has attacked Iraqi security forces, notably around Kirkuk and in Saladin, and Iraqi officials have warned of a resurgence.",
+ "summarySrc": [
+  "https://www.thenationalnews.com/news/mena/2026/10/06/iraqi-police-officer-killed-in-isis-attack-near-kirkuk/",
+  "https://english.aawsat.com/arab-world/5327271-iraq-warns-isis-resurgence-after-attacks-north-baghdad",
+  "https://www.aa.com.tr/en/world/timeline-us-ends-military-presence-in-iraq-after-23-years/4073521"
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "role": "blue",
+   "basis": "Government of Iraq holds Iraq's UN seat; the Council's 5 Aug 2026 ISIL briefing covers the threat, the Iraqi speaker was not confirmed",
+   "basisSrc": "https://press.un.org/en/2026/sc16426.doc.htm",
+   "parties": [
+    {
+     "name": "Iraqi Security Forces",
+     "n": "Iraq",
+     "kind": "state",
+     "src": "https://www.thenationalnews.com/news/mena/2026/10/06/iraqi-police-officer-killed-in-isis-attack-near-kirkuk/"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "role": "red",
+   "basis": "Armed group fighting the government that holds the UN seat",
+   "basisSrc": "https://press.un.org/en/2026/sc16426.doc.htm",
+   "parties": [
+    {
+     "name": "Islamic State (ISIL/Daesh)",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://www.thenationalnews.com/news/mena/2026/10/06/iraqi-police-officer-killed-in-isis-attack-near-kirkuk/"
+    }
+   ]
+  }
+ ],
+ "backers": [],
+ "support": [
+  {
+   "n": "United States",
+   "side": "a",
+   "kind": "training/advising",
+   "alleged": false,
+   "src": "https://www.aa.com.tr/en/world/timeline-us-ends-military-presence-in-iraq-after-23-years/4073521"
+  }
+ ],
+ "casualties": [],
+ "control": {
+  "method": "none",
+  "asOf": null,
+  "rest": null,
+  "restSrc": null,
+  "srcName": null,
+  "src": null,
+  "licence": null,
+  "areas": []
+ },
+ "sources": [
+  "https://www.aljazeera.com/news/2014/06/11/iraqis-flee-mosul-after-fighters-seize-city/",
+  "https://www.malaymail.com/news/world/2026/09/30/us-formally-ends-iraq-mission-after-more-than-a-decade-fighting-islamic-state/237151",
+  "https://www.aa.com.tr/en/world/timeline-us-ends-military-presence-in-iraq-after-23-years/4073521",
+  "https://www.thenationalnews.com/news/mena/2026/10/06/iraqi-police-officer-killed-in-isis-attack-near-kirkuk/",
+  "https://english.aawsat.com/arab-world/5327271-iraq-warns-isis-resurgence-after-attacks-north-baghdad",
+  "https://www.rudaw.net/english/categories/iraq/1079542",
+  "https://press.un.org/en/2026/sc16426.doc.htm"
+ ],
+ "frozenBasis": null,
+ "checked": "2026-12-05",
+ "notes": null
+}

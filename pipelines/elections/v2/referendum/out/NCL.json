@@ -1,0 +1,88 @@
+{
+ "iso3": "NCL",
+ "country": "New Caledonia",
+ "referendum": {
+  "name": "2021 New Caledonian independence referendum",
+  "date": "2021-12-12",
+  "question": "Do you want New Caledonia to accede to full sovereignty and become independent?",
+  "turnout": 43.87,
+  "rule": "",
+  "outcome": "rejected",
+  "others": [],
+  "context": "Pro-independence parties boycotted the vote",
+  "contextSource": "https://en.wikipedia.org/wiki/2021_New_Caledonian_independence_referendum",
+  "newerUncertified": "",
+  "certified": "2021-12-13, Commission de contrôle",
+  "sourceType": "official",
+  "national": [
+   {
+    "party": "Yes",
+    "short": "Yes",
+    "pct": 3.5,
+    "votes": 2747
+   },
+   {
+    "party": "No",
+    "short": "No",
+    "pct": 96.5,
+    "votes": 75720
+   }
+  ],
+  "regions": {
+   "NCL-1": {
+    "total": 6679,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 6.47,
+      "votes": 432
+     },
+     {
+      "short": "No",
+      "pct": 93.53,
+      "votes": 6247
+     }
+    ]
+   },
+   "NCL-2": {
+    "total": 70850,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 3.08,
+      "votes": 2180
+     },
+     {
+      "short": "No",
+      "pct": 96.92,
+      "votes": 68670
+     }
+    ]
+   },
+   "NCL-3": {
+    "total": 938,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 14.39,
+      "votes": 135
+     },
+     {
+      "short": "No",
+      "pct": 85.61,
+      "votes": 803
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://www.nouvelle-caledonie.gouv.fr/content/download/9258/71413/file/R%C3%A9sultats%20d%C3%A9finitifs%20R%C3%A9f%C3%A9rendum%20NC%20du%2012%20d%C3%A9cembre%202021.pdf",
+   "https://en.wikipedia.org/wiki/2021_New_Caledonian_independence_referendum",
+   "https://en.wikipedia.org/wiki/Bougival_Accord"
+  ],
+  "notes": "Official final results proclaimed by the Commission de contrôle (provinces add up to the national Yes and No). Electorate 184,364; blank 1,153 (1.43%) and invalid 1,261 (1.56%) left out. Question wording from fr.wikipedia. No later vote: the local referendum on the 2025 Bougival Accord, planned for February 2026, has been delayed indefinitely (Wikipedia, Bougival Accord)."
+ },
+ "referendum_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

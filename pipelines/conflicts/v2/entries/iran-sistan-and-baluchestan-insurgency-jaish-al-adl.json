@@ -1,0 +1,93 @@
+{
+ "id": "iran-sistan-and-baluchestan-insurgency-jaish-al-adl",
+ "aliases": [],
+ "ucdp": [
+  338
+ ],
+ "name": "Iran: Baluchestan insurgency (Jaish al-Adl)",
+ "type": "intrastate",
+ "countries": [
+  "Iran"
+ ],
+ "centre": [
+  60.9,
+  29.5
+ ],
+ "start": {
+  "date": "2023-12-15",
+  "label": "start recorded by the Uppsala conflict database",
+  "src": "https://ucdp.uu.se/conflict/338"
+ },
+ "roots": {
+  "date": "1972-08-13",
+  "label": "first fighting recorded by the Uppsala conflict database",
+  "src": "https://ucdp.uu.se/conflict/338"
+ },
+ "phase": {
+  "date": "2025-12",
+  "label": "Jaish al-Adl joins the Baluch coalition JMM, formed with three other groups",
+  "src": "https://www.longwarjournal.org/archives/2026/10/insurgent-attacks-surge-in-southeastern-iran.php"
+ },
+ "summary": "Jaish al-Adl, now part of the Baluch insurgent coalition JMM, and Ansar al-Furqan have carried out armed attacks against Iranian police, IRGC and border guard personnel in Sistan and Baluchestan through 2026. Long War Journal counted at least 37 armed incidents in the province since January 2026, many against police in Saravan, Rask, Iranshahr and Zahedan.",
+ "summarySrc": [
+  "https://www.longwarjournal.org/archives/2026/10/insurgent-attacks-surge-in-southeastern-iran.php",
+  "https://www.dawn.com/news/1934149/five-iran-police-killed-in-ambush-in-southeast"
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "role": "blue",
+   "basis": "The General Assembly accepted the credentials of Iran's government for its 80th session (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "Government of Iran (security forces, police, IRGC)",
+     "n": "Iran",
+     "kind": "state",
+     "src": "https://www.longwarjournal.org/archives/2026/10/insurgent-attacks-surge-in-southeastern-iran.php"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "role": "red",
+   "basis": "Armed group fighting the government that holds Iran's UN seat (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "Jaish al-Adl",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://www.longwarjournal.org/archives/2026/10/insurgent-attacks-surge-in-southeastern-iran.php"
+    },
+    {
+     "name": "Ansar al-Furqan",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://www.longwarjournal.org/archives/2026/10/insurgent-attacks-surge-in-southeastern-iran.php"
+    }
+   ]
+  }
+ ],
+ "backers": [],
+ "support": [],
+ "casualties": [],
+ "control": {
+  "method": "none",
+  "asOf": null,
+  "rest": null,
+  "restSrc": null,
+  "srcName": null,
+  "src": null,
+  "licence": null,
+  "areas": []
+ },
+ "sources": [
+  "https://www.longwarjournal.org/archives/2026/10/insurgent-attacks-surge-in-southeastern-iran.php",
+  "https://www.dawn.com/news/1934149/five-iran-police-killed-in-ambush-in-southeast",
+  "https://www.dawn.com/news/1926710/6-killed-in-courthouse-attack-in-irans-sistan-baluchestan-province-report"
+ ],
+ "frozenBasis": null,
+ "checked": "2026-12-05",
+ "notes": null
+}

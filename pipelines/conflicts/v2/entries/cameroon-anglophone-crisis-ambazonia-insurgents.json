@@ -1,0 +1,92 @@
+{
+ "id": "cameroon-anglophone-crisis-ambazonia-insurgents",
+ "aliases": [],
+ "ucdp": [
+  14129
+ ],
+ "name": "Cameroon: Anglophone (Ambazonia) conflict",
+ "type": "intrastate",
+ "countries": [
+  "Cameroon"
+ ],
+ "centre": [
+  10.15,
+  5.96
+ ],
+ "start": {
+  "date": "2017-09-16",
+  "label": "start recorded by the Uppsala conflict database",
+  "src": "https://ucdp.uu.se/conflict/14129"
+ },
+ "roots": null,
+ "phase": null,
+ "summary": "Separatist armed groups in Cameroon's Northwest and Southwest regions, who declared independence for 'Ambazonia' in 2017, are fighting government security forces. Al Jazeera reports in November 2026 that dozens of smaller factions now operate in both regions, and that some ex-fighters have been presented as renouncing armed struggle. OCHA describes the humanitarian situation in early 2026 as severe.",
+ "summarySrc": [
+  "https://aljazeera.com/news/2026/11/23/cameroons-ex-rebels-caught-between-hiding-and-broken-promises",
+  "https://irb-cisr.gc.ca/en/country-information/rir/Pages/index.aspx?doc=459139"
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "role": "blue",
+   "basis": "Cameroon's government holds the UN seat and its foreign minister addressed the UN General Assembly on behalf of President Paul Biya (2025)",
+   "basisSrc": "https://gadebate.un.org/en/node/80031",
+   "parties": [
+    {
+     "name": "Government of Cameroon",
+     "n": "Cameroon",
+     "kind": "state",
+     "src": "https://gadebate.un.org/en/node/80031"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "role": "red",
+   "basis": "Armed groups fighting the government that holds the UN seat",
+   "basisSrc": "https://gadebate.un.org/en/node/80031",
+   "parties": [
+    {
+     "name": "Ambazonia separatist armed groups",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://aljazeera.com/news/2026/11/23/cameroons-ex-rebels-caught-between-hiding-and-broken-promises"
+    }
+   ]
+  }
+ ],
+ "backers": [],
+ "support": [],
+ "casualties": [
+  {
+   "type": "killed_total",
+   "value": null,
+   "low": 7000,
+   "high": null,
+   "period": "since 2017 (peak years included)",
+   "asOf": null,
+   "srcName": "Crisis Group, as cited by the Canadian IRB",
+   "src": "https://irb-cisr.gc.ca/en/country-information/rir/Pages/index.aspx?doc=459139"
+  }
+ ],
+ "control": {
+  "method": "none",
+  "asOf": null,
+  "rest": null,
+  "restSrc": null,
+  "srcName": null,
+  "src": null,
+  "licence": null,
+  "areas": []
+ },
+ "sources": [
+  "https://aljazeera.com/news/2026/11/23/cameroons-ex-rebels-caught-between-hiding-and-broken-promises",
+  "https://irb-cisr.gc.ca/en/country-information/rir/Pages/index.aspx?doc=459139",
+  "https://globalr2p.org/countries/cameroon",
+  "https://gadebate.un.org/en/node/80031",
+  "https://ucdp.uu.se/conflict/14129"
+ ],
+ "frozenBasis": null,
+ "checked": "2026-12-05",
+ "notes": null
+}

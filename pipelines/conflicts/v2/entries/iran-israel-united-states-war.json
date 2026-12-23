@@ -1,0 +1,128 @@
+{
+ "id": "iran-israel-united-states-war",
+ "aliases": [],
+ "ucdp": [
+  16905
+ ],
+ "name": "Iran war (Israel and United States)",
+ "type": "interstate",
+ "countries": [
+  "Iran",
+  "United Arab Emirates",
+  "Israel",
+  "Kuwait",
+  "Iraq",
+  "Lebanon",
+  "Bahrain",
+  "Saudi Arabia",
+  "Jordan",
+  "Oman",
+  "Sri Lanka",
+  "Syria"
+ ],
+ "centre": [
+  53.7,
+  32.4
+ ],
+ "start": {
+  "date": "2026-02-28",
+  "label": "US and Israeli strikes on Iran begin (UN experts: unlawful operations from 28 February to early April 2026)",
+  "src": "https://www.globalsecurity.org/wmd/library/news/iran/2026/07/iran-260724-ohchr01.htm"
+ },
+ "roots": null,
+ "phase": {
+  "date": "2026-04-07",
+  "label": "two-week US–Israel–Iran ceasefire agreed; Israel says it does not cover Lebanon",
+  "src": "https://www.clickondetroit.com/news/world/2026/04/08/the-latest-trump-pulls-back-on-threats-as-us-israel-and-iran-reach-a-2-week-ceasefire-deal/"
+ },
+ "summary": "The United States and Israel began striking Iran on 28 February 2026; a ceasefire in April and a US-Iran memorandum in June did not last, and fire resumed in July. As of late December 2026 no ceasefire is reported: the US naval blockade of Iran continues, Iran's Revolutionary Guard reports mine strikes on tankers in the Strait of Hormuz, and mediation by Qatar and Pakistan has not produced a deal. US Secretary of State Marco Rubio said on 21 December that the United States was no closer to resolving the conflict.",
+ "summarySrc": [
+  "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html"
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "role": "grey1",
+   "basis": null,
+   "basisSrc": null,
+   "parties": [
+    {
+     "name": "Government of Iran",
+     "n": "Iran",
+     "kind": "state",
+     "src": "https://www.clickondetroit.com/news/world/2026/04/08/the-latest-trump-pulls-back-on-threats-as-us-israel-and-iran-reach-a-2-week-ceasefire-deal/"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "role": "grey2",
+   "basis": null,
+   "basisSrc": null,
+   "parties": [
+    {
+     "name": "Government of Israel",
+     "n": "Israel",
+     "kind": "state",
+     "src": "https://www.clickondetroit.com/news/world/2026/04/08/the-latest-trump-pulls-back-on-threats-as-us-israel-and-iran-reach-a-2-week-ceasefire-deal/"
+    },
+    {
+     "name": "Government of United States of America",
+     "n": "United States",
+     "kind": "state",
+     "src": "https://www.aljazeera.com/news/2026/9/17/un-fact-finding-mission-says-us-committed-possible-war-crimes-in-iran"
+    }
+   ]
+  }
+ ],
+ "backers": [
+  {
+   "n": "United States",
+   "side": "b",
+   "kind": "strikes",
+   "from": null,
+   "to": null,
+   "src": "https://www.aljazeera.com/news/2026/9/17/un-fact-finding-mission-says-us-committed-possible-war-crimes-in-iran"
+  },
+  {
+   "n": "Israel",
+   "side": "b",
+   "kind": "strikes",
+   "from": null,
+   "to": null,
+   "src": "https://www.clickondetroit.com/news/world/2026/04/08/the-latest-trump-pulls-back-on-threats-as-us-israel-and-iran-reach-a-2-week-ceasefire-deal/"
+  }
+ ],
+ "support": [],
+ "casualties": [
+  {
+   "type": "civilians_killed",
+   "value": 3375,
+   "low": null,
+   "high": null,
+   "period": "28 Feb–early Apr 2026",
+   "asOf": "2026-07-24",
+   "srcName": "UN Special Procedures experts (OHCHR), July 2026 statement",
+   "src": "https://www.globalsecurity.org/wmd/library/news/iran/2026/07/iran-260724-ohchr01.htm"
+  }
+ ],
+ "control": {
+  "method": "none",
+  "asOf": null,
+  "rest": null,
+  "restSrc": null,
+  "srcName": null,
+  "src": null,
+  "licence": null,
+  "areas": []
+ },
+ "sources": [
+  "https://www.globalsecurity.org/wmd/library/news/iran/2026/07/iran-260724-ohchr01.htm",
+  "https://www.aljazeera.com/news/2026/9/17/un-fact-finding-mission-says-us-committed-possible-war-crimes-in-iran",
+  "https://www.clickondetroit.com/news/world/2026/04/08/the-latest-trump-pulls-back-on-threats-as-us-israel-and-iran-reach-a-2-week-ceasefire-deal/",
+  "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html"
+ ],
+ "frozenBasis": null,
+ "checked": "2026-12-05",
+ "notes": "Owner decision: 2817 refers to 'armed attacks by the Islamic Republic of Iran' and 'egregious attacks' on third states, not on Israel or the US; judged not enough under the rule. Other summary sources read: https://jinsa.org/wp-content/uploads/2026/12/Iran-War-Update-12.7.2026.pdf (MoU of 17 June declared over 8 July; a think tank) and https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/ (blockade, mediation, 3 December). The April ceasefire is from the existing entry."
+}

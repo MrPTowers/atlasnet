@@ -1,0 +1,86 @@
+{
+ "id": "transnistria-moldova",
+ "aliases": [],
+ "ucdp": [],
+ "name": "Moldova: Transnistria",
+ "type": "occupation",
+ "countries": [
+  "Moldova"
+ ],
+ "centre": [
+  29.4,
+  47.2
+ ],
+ "start": {
+  "date": "1992-03-02",
+  "label": "War between Moldovan forces and Transnistrian separatists breaks out around Dubasari; ceasefire on 21 July 1992",
+  "src": "https://www.veridica.ro/en/analyses/30-years-since-the-war-in-transnistria-a-chronology-of-fighting-and-truce"
+ },
+ "roots": {
+  "date": "1990-09-02",
+  "label": "A Transnistrian Moldovan Republic is proclaimed in Tiraspol",
+  "src": "https://www.osce.org/files/f/documents/4/3/42308.pdf"
+ },
+ "phase": null,
+ "summary": "Russian forces (the Operational Group of Russian Forces) remain in Transnistria, a region of Moldova that its de facto authorities run outside Chisinau's control. In April 2026 Moldova declared the group's senior officers persona non grata; the 2018 General Assembly resolution calls for their withdrawal.",
+ "summarySrc": [
+  "https://www.eurointegration.com.ua/eng/news/2026/04/17/7235667/",
+  "https://press.un.org/en/2018/ga12030.doc.htm"
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "role": "blue",
+   "basis": "The forces are in Moldova without its consent, resolution 72/282 says",
+   "basisSrc": "https://documents.un.org/api/symbol/access?l=en&s=A/RES/72/282",
+   "parties": [
+    {
+     "name": "Moldova",
+     "n": "Moldova",
+     "kind": "state",
+     "src": "https://press.un.org/en/2018/ga12030.doc.htm"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "role": "red",
+   "basis": "General Assembly resolution 72/282 (2018) urges Russia by name to withdraw its forces unconditionally. It does not use the words occupation or aggression",
+   "basisSrc": "https://documents.un.org/api/symbol/access?l=en&s=A/RES/72/282",
+   "parties": [
+    {
+     "name": "Operational Group of Russian Forces",
+     "n": "Russia",
+     "kind": "state",
+     "src": "https://www.eurointegration.com.ua/eng/news/2026/04/17/7235667/"
+    }
+   ]
+  }
+ ],
+ "backers": [],
+ "support": [],
+ "casualties": [],
+ "control": {
+  "method": "none",
+  "asOf": null,
+  "rest": null,
+  "restSrc": null,
+  "srcName": null,
+  "src": null,
+  "licence": null,
+  "areas": []
+ },
+ "sources": [
+  "https://press.un.org/en/2018/ga12030.doc.htm",
+  "https://www.eurointegration.com.ua/eng/news/2026/04/17/7235667/",
+  "https://www.veridica.ro/en/analyses/30-years-since-the-war-in-transnistria-a-chronology-of-fighting-and-truce",
+  "https://www.osce.org/files/f/documents/4/3/42308.pdf",
+  "https://documents.un.org/api/symbol/access?l=en&s=A/RES/72/282"
+ ],
+ "frozenBasis": {
+  "text": "UN General Assembly resolution 72/282, adopted 22 June 2018 (64-15-83), on the complete and unconditional withdrawal of foreign military forces from the Republic of Moldova. It calls on Russia to withdraw the Operational Group of Russian Forces. No later GA resolution on this item was found in the search, so this is the latest text located. The GA record was seen only as a search-result snippet; the undocs page returned HTTP 403.",
+  "src": "https://press.un.org/en/2018/ga12030.doc.htm"
+ },
+ "checked": "2026-12-05",
+ "notes": "The wording is 'urges', not 'demands', and does not use 'occupation' or 'aggression'; it is a demand that a named state withdraw in substance. First armed clashes were on 2 November 1990 (OSCE factsheet)."
+}

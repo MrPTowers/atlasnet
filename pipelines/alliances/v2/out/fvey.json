@@ -1,0 +1,76 @@
+{
+ "predecessor": "BRUSA Agreement of 17 May 1943 between the US War Department and the British Government Code and Cypher School",
+ "predecessorSrc": "https://www.gchq.gov.uk/information/brief-history-of-ukusa",
+ "statusDefs": {},
+ "unmapped": [],
+ "treaties": [],
+ "psc": [],
+ "ended": null,
+ "checked": "2026-12-22",
+ "id": "fvey",
+ "founded": "1946-03-05",
+ "hq": null,
+ "purpose": "An arrangement, built on the UKUSA signals intelligence agreement, under which the five governments' agencies share intelligence with one another.",
+ "purposeSrc": "https://www.gchq.gov.uk/information/brief-history-of-ukusa",
+ "members": [
+  {
+   "n": "United States",
+   "status": "member",
+   "from": "1946-03-05",
+   "to": null,
+   "note": "Signatory of the 1946 agreement.",
+   "src": "https://www.gchq.gov.uk/information/brief-history-of-ukusa",
+   "wiki": false
+  },
+  {
+   "n": "United Kingdom",
+   "status": "member",
+   "from": "1946-03-05",
+   "to": null,
+   "note": "Signatory of the 1946 agreement.",
+   "src": "https://www.gchq.gov.uk/information/brief-history-of-ukusa",
+   "wiki": false
+  },
+  {
+   "n": "Canada",
+   "status": "member",
+   "from": "1949",
+   "to": null,
+   "note": "Year given by GCHQ (exchange of letters with the United States in 1949); some accounts give 1948.",
+   "src": "https://www.gchq.gov.uk/information/brief-history-of-ukusa",
+   "wiki": false
+  },
+  {
+   "n": "Australia",
+   "status": "member",
+   "from": "1956",
+   "to": null,
+   "note": "Year given by GCHQ. The 1955 text of the agreement already names it as a collaborating Commonwealth country.",
+   "src": "https://www.gchq.gov.uk/information/brief-history-of-ukusa",
+   "wiki": false
+  },
+  {
+   "n": "New Zealand",
+   "status": "member",
+   "from": "1956",
+   "to": null,
+   "note": "Year given by GCHQ. The 1955 text of the agreement already names it as a collaborating Commonwealth country.",
+   "src": "https://www.gchq.gov.uk/information/brief-history-of-ukusa",
+   "wiki": false
+  }
+ ],
+ "officialCount": 5,
+ "officialCountSrc": "https://www.gchq.gov.uk/information/brief-history-of-ukusa",
+ "sources": [
+  "https://www.gchq.gov.uk/information/brief-history-of-ukusa",
+  "https://documents.theblackvault.com/documents/ukusa/new_ukusa_agree_10may55.pdf",
+  "https://unredacted.uk/briefings/ukusa-origins/",
+  "https://en.wikipedia.org/wiki/Five_Eyes"
+ ],
+ "changes": [
+  "Canada: 1948 changed to 1949 (GCHQ).",
+  "All rows now sourced to GCHQ's history instead of Wikipedia.",
+  "Added predecessor (1943 BRUSA)."
+ ],
+ "gaps": "Only years are sourced for Canada, Australia and New Zealand. nsa.gov refused (403); the 10 May 1955 agreement was read from a copy of the declassified release on theblackvault.com. National Archives and GCSB pages did not open, and the Australian Signals Directorate page did not respond. Third-party partners are not a tier of the group and are not listed."
+}

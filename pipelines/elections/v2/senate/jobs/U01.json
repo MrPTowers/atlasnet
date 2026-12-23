@@ -1,0 +1,418 @@
+{
+ "job": "U01",
+ "countries": [
+  {
+   "iso3": "ARG",
+   "country": "Argentina",
+   "regions": [
+    {
+     "id": "AR-E",
+     "name": "Entre Ríos",
+     "also": [
+      "Entre-Rios",
+      "Provincia de Entre Rios"
+     ]
+    },
+    {
+     "id": "AR-A",
+     "name": "Salta",
+     "also": [
+      "Provincia de Salta"
+     ]
+    },
+    {
+     "id": "AR-Y",
+     "name": "Jujuy",
+     "also": [
+      "Provincia de Jujuy"
+     ]
+    },
+    {
+     "id": "AR-P",
+     "name": "Formosa",
+     "also": [
+      "Provincia de Formosa"
+     ]
+    },
+    {
+     "id": "AR-N",
+     "name": "Misiones",
+     "also": [
+      "Missões",
+      "Provincia de Misiones"
+     ]
+    },
+    {
+     "id": "AR-H",
+     "name": "Chaco",
+     "also": [
+      "El Chaco",
+      "Presidente Juan Per¢n",
+      "Provincia del Chaco"
+     ]
+    },
+    {
+     "id": "AR-W",
+     "name": "Corrientes",
+     "also": [
+      "Provincia de Corrientes"
+     ]
+    },
+    {
+     "id": "AR-K",
+     "name": "Catamarca",
+     "also": [
+      "Provincia de Catamarca"
+     ]
+    },
+    {
+     "id": "AR-F",
+     "name": "La Rioja",
+     "also": [
+      "Provincia de La Rioja"
+     ]
+    },
+    {
+     "id": "AR-J",
+     "name": "San Juan",
+     "also": [
+      "Provincia de San Juan"
+     ]
+    },
+    {
+     "id": "AR-M",
+     "name": "Mendoza",
+     "also": [
+      "Provincia de Mendoza"
+     ]
+    },
+    {
+     "id": "AR-Q",
+     "name": "Neuquén",
+     "also": [
+      "Neuquém",
+      "Provincia del Neuquen"
+     ]
+    },
+    {
+     "id": "AR-U",
+     "name": "Chubut",
+     "also": [
+      "Provincia del Chubut"
+     ]
+    },
+    {
+     "id": "AR-R",
+     "name": "Río Negro",
+     "also": [
+      "Provincia de Rio Negro"
+     ]
+    },
+    {
+     "id": "AR-Z",
+     "name": "Santa Cruz",
+     "also": [
+      "Provincia de Santa Cruz"
+     ]
+    },
+    {
+     "id": "AR-V",
+     "name": "Tierra del Fuego",
+     "also": [
+      "Antártida e Islas del Atlántico Sur",
+      "Feuerland",
+      "Provincia de Tierra del Fuego, Antartida e Islas del Atlantico Sur",
+      "Terra del Fuoco",
+      "Terra do Fogo",
+      "Terre de Feu"
+     ]
+    },
+    {
+     "id": "AR-B",
+     "name": "Buenos Aires",
+     "also": [
+      "Provincia de Buenos Aires"
+     ]
+    },
+    {
+     "id": "AR-C",
+     "name": "Ciudad de Buenos Aires",
+     "also": [
+      "BUENOS AIRES D.F.",
+      "Buenos Aires",
+      "Capital Federal",
+      "Ciudad Autonoma de Buenos Aires",
+      "Distretto Federale",
+      "Distrito Federal"
+     ]
+    },
+    {
+     "id": "AR-S",
+     "name": "Santa Fe",
+     "also": [
+      "Provincia de Santa Fe",
+      "Santa Fé"
+     ]
+    },
+    {
+     "id": "AR-T",
+     "name": "Tucumán",
+     "also": [
+      "Provincia de Tucuman",
+      "Tucumão"
+     ]
+    },
+    {
+     "id": "AR-G",
+     "name": "Santiago del Estero",
+     "also": [
+      "Provincia de Santiago del Estero"
+     ]
+    },
+    {
+     "id": "AR-D",
+     "name": "San Luis",
+     "also": [
+      "Provincia de San Luis"
+     ]
+    },
+    {
+     "id": "AR-L",
+     "name": "La Pampa",
+     "also": [
+      "El Pampa",
+      "Eva Perln",
+      "Provincia de La Pampa"
+     ]
+    },
+    {
+     "id": "AR-X",
+     "name": "Córdoba",
+     "also": [
+      "Cordova",
+      "Provincia de Cordoba"
+     ]
+    }
+   ],
+   "calendar": [
+    {
+     "type": "upper house",
+     "body": "Senate",
+     "direct": true,
+     "term_years": 6,
+     "fixed_term": true,
+     "system_note": "One third renewed every two years; three seats per province plus the capital.",
+     "last": {
+      "date": "2025-10-26",
+      "name": "2025 Argentine legislative election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": "2027-10-24",
+      "earliest": null,
+      "latest": null,
+      "status": "scheduled",
+      "name": "2027 Argentine general election"
+     },
+     "cert_lag_days": 14,
+     "results_url": null
+    }
+   ],
+   "lowerHouseParties": [
+    {
+     "party": "La Libertad Avanza",
+     "short": "LLA",
+     "color": "#6C4C99"
+    },
+    {
+     "party": "Fuerza Patria",
+     "short": "FP",
+     "color": "#36B3ED"
+    },
+    {
+     "party": "Others",
+     "short": "Others",
+     "color": "#5B636B"
+    },
+    {
+     "party": "Provincias Unidas",
+     "short": "PU",
+     "color": "#e6d27c"
+    },
+    {
+     "party": "Frente de Izquierda y de Trabajadores - Unidad",
+     "short": "FIT",
+     "color": "#E71D36"
+    },
+    {
+     "party": "Innovación Federal",
+     "short": "IF",
+     "color": "#B388EB"
+    },
+    {
+     "party": "Propuesta Federal para el Cambio",
+     "short": "PFC",
+     "color": "#FF9F1C"
+    }
+   ]
+  },
+  {
+   "iso3": "AUS",
+   "country": "Australia",
+   "regions": [
+    {
+     "id": "AU-WA",
+     "name": "Western Australia",
+     "also": [
+      "State of Western Australia"
+     ]
+    },
+    {
+     "id": "AU-NT",
+     "name": "Northern Territory",
+     "also": []
+    },
+    {
+     "id": "AU-SA",
+     "name": "South Australia",
+     "also": [
+      "State of South Australia"
+     ]
+    },
+    {
+     "id": "AU-QLD",
+     "name": "Queensland",
+     "also": [
+      "State of Queensland"
+     ]
+    },
+    {
+     "id": "AU-NSW",
+     "name": "New South Wales",
+     "also": [
+      "State of New South Wales"
+     ]
+    },
+    {
+     "id": "AU-X02~",
+     "name": "Jervis Bay Territory",
+     "also": [
+      "Australian Capital Territory"
+     ]
+    },
+    {
+     "id": "AU-VIC",
+     "name": "Victoria",
+     "also": [
+      "State of Victoria"
+     ]
+    },
+    {
+     "id": "AU-TAS",
+     "name": "Tasmania",
+     "also": [
+      "State of Tasmania"
+     ]
+    },
+    {
+     "id": "AU-X03~",
+     "name": "Macquarie Island",
+     "also": []
+    },
+    {
+     "id": "AU-NSW-2",
+     "name": "Lord Howe Island",
+     "also": []
+    },
+    {
+     "id": "AU-ACT",
+     "name": "Australian Capital Territory",
+     "also": []
+    }
+   ],
+   "calendar": [
+    {
+     "type": "upper house",
+     "body": "Senate",
+     "direct": true,
+     "term_years": 6,
+     "fixed_term": true,
+     "system_note": "Half of the Senate renewed at each election; state-based proportional voting (single transferable vote). Election date not verified.",
+     "last": {
+      "date": "2025-05-03",
+      "name": "2025 Australian federal election (half-Senate)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": "2028-05-20",
+      "status": "due by",
+      "name": "2028 half-Senate election, due by 20 May 2028 per ATLAS record"
+     },
+     "cert_lag_days": 28,
+     "results_url": "https://www.aec.gov.au/Elections/"
+    }
+   ],
+   "lowerHouseParties": [
+    {
+     "party": "Australian Labor Party",
+     "short": "ALP",
+     "color": "#E03A40"
+    },
+    {
+     "party": "Liberal Party of Australia",
+     "short": "LP",
+     "color": "#1C4F9C"
+    },
+    {
+     "party": "Australian Greens",
+     "short": "GRN",
+     "color": "#10C25B"
+    },
+    {
+     "party": "Independents",
+     "short": "IND",
+     "color": "#9AA3AB"
+    },
+    {
+     "party": "Liberal National Party of Queensland",
+     "short": "LNP",
+     "color": "#1456F1"
+    },
+    {
+     "party": "Pauline Hanson's One Nation",
+     "short": "ON",
+     "color": "#FF6900"
+    },
+    {
+     "party": "National Party of Australia",
+     "short": "NP",
+     "color": "#008000"
+    },
+    {
+     "party": "Others",
+     "short": "Others",
+     "color": "#5B636B"
+    },
+    {
+     "party": "Trumpet of Patriots",
+     "short": "TOP",
+     "color": "#F2CC8F"
+    },
+    {
+     "party": "Family First Party (2021)",
+     "short": "FF",
+     "color": "#5A58A6"
+    },
+    {
+     "party": "Legalise Cannabis Australia",
+     "short": "LC",
+     "color": "#6FC442"
+    }
+   ]
+  }
+ ]
+}

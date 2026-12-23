@@ -1,0 +1,863 @@
+{
+ "job": "R01",
+ "countries": [
+  {
+   "iso3": "TUR",
+   "country": "Turkey",
+   "regions": [
+    {
+     "id": "TR-75",
+     "name": "Ardahan",
+     "also": []
+    },
+    {
+     "id": "TR-08",
+     "name": "Artvin",
+     "also": [
+      "Çoruh"
+     ]
+    },
+    {
+     "id": "TR-73",
+     "name": "Sirnak",
+     "also": [
+      "Şırnak"
+     ]
+    },
+    {
+     "id": "TR-30",
+     "name": "Hakkari",
+     "also": [
+      "Hakkâri"
+     ]
+    },
+    {
+     "id": "TR-76",
+     "name": "Iğdir",
+     "also": [
+      "Igdir",
+      "Iğdır"
+     ]
+    },
+    {
+     "id": "TR-04",
+     "name": "Agri",
+     "also": [
+      "Ağri",
+      "Ağrı",
+      "Karaköse"
+     ]
+    },
+    {
+     "id": "TR-65",
+     "name": "Van",
+     "also": []
+    },
+    {
+     "id": "TR-39",
+     "name": "Kirklareli",
+     "also": [
+      "Kırklareli"
+     ]
+    },
+    {
+     "id": "TR-22",
+     "name": "Edirne",
+     "also": [
+      "Adrianopel",
+      "Adrianople"
+     ]
+    },
+    {
+     "id": "TR-36",
+     "name": "Kars",
+     "also": []
+    },
+    {
+     "id": "TR-47",
+     "name": "Mardin",
+     "also": []
+    },
+    {
+     "id": "TR-63",
+     "name": "Sanliurfa",
+     "also": [
+      "Urfa",
+      "Şanlıurfa"
+     ]
+    },
+    {
+     "id": "TR-79",
+     "name": "Kilis",
+     "also": []
+    },
+    {
+     "id": "TR-27",
+     "name": "Gaziantep",
+     "also": []
+    },
+    {
+     "id": "TR-31",
+     "name": "Hatay",
+     "also": []
+    },
+    {
+     "id": "TR-34",
+     "name": "Istanbul",
+     "also": [
+      "Constantinople",
+      "Estambul",
+      "Istambul",
+      "Konstantinopel",
+      "Stamboul",
+      "İstanbul"
+     ]
+    },
+    {
+     "id": "TR-59",
+     "name": "Tekirdag",
+     "also": [
+      "Tekirdağ"
+     ]
+    },
+    {
+     "id": "TR-17",
+     "name": "Çanakkale",
+     "also": [
+      "Canakkale"
+     ]
+    },
+    {
+     "id": "TR-53",
+     "name": "Rize",
+     "also": []
+    },
+    {
+     "id": "TR-61",
+     "name": "Trabzon",
+     "also": [
+      "Trapezunt",
+      "Trebizond",
+      "Trebizonda",
+      "Trébizonde"
+     ]
+    },
+    {
+     "id": "TR-28",
+     "name": "Giresun",
+     "also": [
+      "Kerasund"
+     ]
+    },
+    {
+     "id": "TR-52",
+     "name": "Ordu",
+     "also": []
+    },
+    {
+     "id": "TR-55",
+     "name": "Samsun",
+     "also": []
+    },
+    {
+     "id": "TR-57",
+     "name": "Sinop",
+     "also": []
+    },
+    {
+     "id": "TR-37",
+     "name": "Kastamonu",
+     "also": []
+    },
+    {
+     "id": "TR-74",
+     "name": "Bartın",
+     "also": [
+      "Bartin"
+     ]
+    },
+    {
+     "id": "TR-67",
+     "name": "Zinguldak",
+     "also": [
+      "Zonguldak"
+     ]
+    },
+    {
+     "id": "TR-81",
+     "name": "Düzce",
+     "also": [
+      "Duezce"
+     ]
+    },
+    {
+     "id": "TR-54",
+     "name": "Sakarya",
+     "also": []
+    },
+    {
+     "id": "TR-41",
+     "name": "Kocaeli",
+     "also": [
+      "İzmit"
+     ]
+    },
+    {
+     "id": "TR-77",
+     "name": "Yalova",
+     "also": []
+    },
+    {
+     "id": "TR-16",
+     "name": "Bursa",
+     "also": [
+      "Brousse",
+      "Brusa",
+      "Brussa",
+      "Burssa"
+     ]
+    },
+    {
+     "id": "TR-10",
+     "name": "Balikesir",
+     "also": [
+      "Balikisri",
+      "Balıkesir"
+     ]
+    },
+    {
+     "id": "TR-35",
+     "name": "Izmir",
+     "also": [
+      "Esmirna",
+      "Smirne",
+      "Smyrna",
+      "İzmir"
+     ]
+    },
+    {
+     "id": "TR-09",
+     "name": "Aydin",
+     "also": [
+      "Aydın"
+     ]
+    },
+    {
+     "id": "TR-48",
+     "name": "Mugla",
+     "also": [
+      "Muğla"
+     ]
+    },
+    {
+     "id": "TR-07",
+     "name": "Antalya",
+     "also": [
+      "Adalia",
+      "Anatolia"
+     ]
+    },
+    {
+     "id": "TR-33",
+     "name": "Mersin",
+     "also": [
+      "Icel",
+      "İçel"
+     ]
+    },
+    {
+     "id": "TR-01",
+     "name": "Adana",
+     "also": [
+      "Seyhan"
+     ]
+    },
+    {
+     "id": "TR-14",
+     "name": "Bolu",
+     "also": []
+    },
+    {
+     "id": "TR-06",
+     "name": "Ankara",
+     "also": [
+      "Ancara",
+      "Angora"
+     ]
+    },
+    {
+     "id": "TR-11",
+     "name": "Bilecik",
+     "also": []
+    },
+    {
+     "id": "TR-26",
+     "name": "Eskisehir",
+     "also": [
+      "Eskişehir"
+     ]
+    },
+    {
+     "id": "TR-18",
+     "name": "Çankiri",
+     "also": [
+      "Cankiri",
+      "Changra",
+      "Çankırı"
+     ]
+    },
+    {
+     "id": "TR-78",
+     "name": "Karabük",
+     "also": [
+      "Karabuek"
+     ]
+    },
+    {
+     "id": "TR-60",
+     "name": "Tokat",
+     "also": []
+    },
+    {
+     "id": "TR-58",
+     "name": "Sivas",
+     "also": []
+    },
+    {
+     "id": "TR-19",
+     "name": "Çorum",
+     "also": [
+      "Corum"
+     ]
+    },
+    {
+     "id": "TR-05",
+     "name": "Amasya",
+     "also": []
+    },
+    {
+     "id": "TR-43",
+     "name": "Kütahya",
+     "also": [
+      "Kuetahya",
+      "Kütanya"
+     ]
+    },
+    {
+     "id": "TR-42",
+     "name": "Konya",
+     "also": [
+      "Konieh",
+      "Kunja"
+     ]
+    },
+    {
+     "id": "TR-70",
+     "name": "Karaman",
+     "also": []
+    },
+    {
+     "id": "TR-51",
+     "name": "Nigde",
+     "also": [
+      "Niğde"
+     ]
+    },
+    {
+     "id": "TR-38",
+     "name": "Kayseri",
+     "also": []
+    },
+    {
+     "id": "TR-32",
+     "name": "Isparta",
+     "also": []
+    },
+    {
+     "id": "TR-45",
+     "name": "Manisa",
+     "also": []
+    },
+    {
+     "id": "TR-20",
+     "name": "Denizli",
+     "also": []
+    },
+    {
+     "id": "TR-15",
+     "name": "Burdur",
+     "also": []
+    },
+    {
+     "id": "TR-68",
+     "name": "Aksaray",
+     "also": []
+    },
+    {
+     "id": "TR-50",
+     "name": "Nevsehir",
+     "also": [
+      "Nevşehir"
+     ]
+    },
+    {
+     "id": "TR-66",
+     "name": "Yozgat",
+     "also": []
+    },
+    {
+     "id": "TR-40",
+     "name": "Kirsehir",
+     "also": [
+      "Kırşehir"
+     ]
+    },
+    {
+     "id": "TR-64",
+     "name": "Usak",
+     "also": [
+      "Uşak"
+     ]
+    },
+    {
+     "id": "TR-24",
+     "name": "Erzincan",
+     "also": []
+    },
+    {
+     "id": "TR-62",
+     "name": "Tunceli",
+     "also": []
+    },
+    {
+     "id": "TR-03",
+     "name": "Afyonkarahisar",
+     "also": [
+      "Afyon"
+     ]
+    },
+    {
+     "id": "TR-71",
+     "name": "Kinkkale",
+     "also": [
+      "Kirikkale",
+      "Kırıkkale"
+     ]
+    },
+    {
+     "id": "TR-46",
+     "name": "K. Maras",
+     "also": [
+      "Kahramanmaras",
+      "Kahramanmaraş"
+     ]
+    },
+    {
+     "id": "TR-49",
+     "name": "Mus",
+     "also": [
+      "Muş"
+     ]
+    },
+    {
+     "id": "TR-25",
+     "name": "Erzurum",
+     "also": []
+    },
+    {
+     "id": "TR-44",
+     "name": "Malatya",
+     "also": []
+    },
+    {
+     "id": "TR-23",
+     "name": "Elazig",
+     "also": [
+      "Elazığ"
+     ]
+    },
+    {
+     "id": "TR-13",
+     "name": "Bitlis",
+     "also": []
+    },
+    {
+     "id": "TR-12",
+     "name": "Bingöl",
+     "also": [
+      "Bingoel",
+      "Çapakçur"
+     ]
+    },
+    {
+     "id": "TR-80",
+     "name": "Osmaniye",
+     "also": []
+    },
+    {
+     "id": "TR-02",
+     "name": "Adiyaman",
+     "also": [
+      "Adıyaman"
+     ]
+    },
+    {
+     "id": "TR-21",
+     "name": "Diyarbakir",
+     "also": [
+      "Diyarbakır"
+     ]
+    },
+    {
+     "id": "TR-72",
+     "name": "Batman",
+     "also": []
+    },
+    {
+     "id": "TR-56",
+     "name": "Siirt",
+     "also": []
+    },
+    {
+     "id": "TR-69",
+     "name": "Bayburt",
+     "also": []
+    },
+    {
+     "id": "TR-29",
+     "name": "Gümüshane",
+     "also": [
+      "Guemueshane",
+      "Gümüşhane"
+     ]
+    }
+   ],
+   "lead": "2017 constitutional"
+  },
+  {
+   "iso3": "GTM",
+   "country": "Guatemala",
+   "regions": [
+    {
+     "id": "GT-JU",
+     "name": "Jutiapa",
+     "also": [
+      "Departamento de Jutiapa"
+     ]
+    },
+    {
+     "id": "GT-CQ",
+     "name": "Chiquimula",
+     "also": [
+      "Departamento de Chiquimula"
+     ]
+    },
+    {
+     "id": "GT-PE",
+     "name": "Petén",
+     "also": [
+      "Departamento del Peten"
+     ]
+    },
+    {
+     "id": "GT-SM",
+     "name": "San Marcos",
+     "also": [
+      "Departamento de San Marcos"
+     ]
+    },
+    {
+     "id": "GT-HU",
+     "name": "Huehuetenango",
+     "also": [
+      "Departamento de Huehuetenango"
+     ]
+    },
+    {
+     "id": "GT-QC",
+     "name": "Quiché",
+     "also": [
+      "Departamento del Quiche"
+     ]
+    },
+    {
+     "id": "GT-AV",
+     "name": "Alta Verapaz",
+     "also": [
+      "Departamento de Alta Verapaz"
+     ]
+    },
+    {
+     "id": "GT-IZ",
+     "name": "Izabal",
+     "also": [
+      "Departamento de Izabal"
+     ]
+    },
+    {
+     "id": "GT-ZA",
+     "name": "Zacapa",
+     "also": [
+      "Departamento de Zacapa"
+     ]
+    },
+    {
+     "id": "GT-RE",
+     "name": "Retalhuleu",
+     "also": [
+      "Departamento de Retalhuleu"
+     ]
+    },
+    {
+     "id": "GT-SU",
+     "name": "Suchitepéquez",
+     "also": [
+      "Departamento de Suchitepequez"
+     ]
+    },
+    {
+     "id": "GT-ES",
+     "name": "Escuintla",
+     "also": [
+      "Departamento de Escuintla"
+     ]
+    },
+    {
+     "id": "GT-SR",
+     "name": "Santa Rosa",
+     "also": [
+      "Departamento de Santa Rosa"
+     ]
+    },
+    {
+     "id": "GT-CM",
+     "name": "Chimaltenango",
+     "also": [
+      "Departamento de Chimaltenango"
+     ]
+    },
+    {
+     "id": "GT-SA",
+     "name": "Sacatepéquez",
+     "also": [
+      "Departamento de Sacatepequez"
+     ]
+    },
+    {
+     "id": "GT-GU",
+     "name": "Guatemala",
+     "also": [
+      "Departamento de Guatemala"
+     ]
+    },
+    {
+     "id": "GT-JA",
+     "name": "Jalapa",
+     "also": [
+      "Departamento de Jalapa"
+     ]
+    },
+    {
+     "id": "GT-PR",
+     "name": "El Progreso",
+     "also": [
+      "Departamento de El Progreso",
+      "Guastatoya"
+     ]
+    },
+    {
+     "id": "GT-SO",
+     "name": "Sololá",
+     "also": [
+      "Departamento de Solola"
+     ]
+    },
+    {
+     "id": "GT-QZ",
+     "name": "Quezaltenango",
+     "also": [
+      "Departamento de Quetzaltenango",
+      "Quetzaltenango"
+     ]
+    },
+    {
+     "id": "GT-BV",
+     "name": "Baja Verapaz",
+     "also": [
+      "Departamento de Baja Verapaz"
+     ]
+    },
+    {
+     "id": "GT-TO",
+     "name": "Totonicapán",
+     "also": [
+      "Departamento de Totonicapan"
+     ]
+    }
+   ],
+   "lead": "2018 territorial dispute"
+  },
+  {
+   "iso3": "MRT",
+   "country": "Mauritania",
+   "regions": [
+    {
+     "id": "MR-11",
+     "name": "Tiris Zemmour",
+     "also": []
+    },
+    {
+     "id": "MR-08",
+     "name": "Dakhlet Nouadhibou",
+     "also": [
+      "Baie du Lévrier",
+      "Dakhlet Nouâdhibou",
+      "Lévrier Bay"
+     ]
+    },
+    {
+     "id": "MR-07",
+     "name": "Adrar",
+     "also": []
+    },
+    {
+     "id": "MR-05",
+     "name": "Brakna",
+     "also": []
+    },
+    {
+     "id": "MR-06",
+     "name": "Trarza",
+     "also": [
+      "Wilaya du Trarza"
+     ]
+    },
+    {
+     "id": "MR-04",
+     "name": "Gorgol",
+     "also": []
+    },
+    {
+     "id": "MR-10",
+     "name": "Guidimaka",
+     "also": [
+      "Guidimagha",
+      "Guidimakha"
+     ]
+    },
+    {
+     "id": "MR-01",
+     "name": "Hodh ech Chargui",
+     "also": [
+      "Eastern Hodh",
+      "Hodh Charghi",
+      "Hodh Ech Chargui",
+      "Hodh Oriental"
+     ]
+    },
+    {
+     "id": "MR-02",
+     "name": "Hodh el Gharbi",
+     "also": [
+      "Hodh El Gharbi",
+      "Hodh Occidental",
+      "Western Hodh"
+     ]
+    },
+    {
+     "id": "MR-03",
+     "name": "Assaba",
+     "also": [
+      "Açaba",
+      "el-`Açâba"
+     ]
+    },
+    {
+     "id": "MR-12",
+     "name": "Inchiri",
+     "also": []
+    },
+    {
+     "id": "MR-NKC",
+     "name": "Nouakchott",
+     "also": [
+      "District de Nouakchott"
+     ]
+    },
+    {
+     "id": "MR-09",
+     "name": "Tagant",
+     "also": []
+    }
+   ],
+   "lead": "2017 constitutional"
+  },
+  {
+   "iso3": "GIN",
+   "country": "Guinea",
+   "regions": [
+    {
+     "id": "GIN-1",
+     "name": "Faranah",
+     "also": [
+      "Faranah Prefecture"
+     ]
+    },
+    {
+     "id": "GIN-2",
+     "name": "Kindia",
+     "also": [
+      "Prefecture de Kindia"
+     ]
+    },
+    {
+     "id": "GIN-3",
+     "name": "Mamou",
+     "also": [
+      "Mamou Prefecture"
+     ]
+    },
+    {
+     "id": "GIN-4",
+     "name": "Nzérékoré",
+     "also": [
+      "Guéckédou",
+      "Guéckédou Prefecture",
+      "Prefecture de Guekedou"
+     ]
+    },
+    {
+     "id": "GIN-5",
+     "name": "Kankan",
+     "also": [
+      "Kankan Prefecture"
+     ]
+    },
+    {
+     "id": "GIN-6",
+     "name": "Boke",
+     "also": [
+      "Koundara",
+      "Koundara Prefecture"
+     ]
+    },
+    {
+     "id": "GIN-7",
+     "name": "Labé",
+     "also": [
+      "Mali",
+      "Mali Prefecture"
+     ]
+    },
+    {
+     "id": "GN-C",
+     "name": "Conakry",
+     "also": [
+      "Conakry Region"
+     ]
+    }
+   ],
+   "lead": "2025 constitutional"
+  }
+ ]
+}

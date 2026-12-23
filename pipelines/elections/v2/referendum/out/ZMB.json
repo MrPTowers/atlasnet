@@ -1,0 +1,44 @@
+{
+ "iso3": "ZMB",
+ "country": "Zambia",
+ "referendum": {
+  "name": "2016 Zambian constitutional referendum",
+  "date": "2016-08-11",
+  "question": "Do you agree to enhance the Bill of Rights in the Constitution and to repeal and replace Article 79?",
+  "turnout": 44.44,
+  "rule": "At least 50% of those entitled to register as voters had to take part",
+  "outcome": "not valid",
+  "others": [],
+  "context": "",
+  "contextSource": "",
+  "newerUncertified": "",
+  "certified": "2016-08-19, results released by the Electoral Commission of Zambia",
+  "sourceType": "official",
+  "national": [
+   {
+    "party": "Yes",
+    "short": "Yes",
+    "pct": 71.09,
+    "votes": 1852559
+   },
+   {
+    "party": "No",
+    "short": "No",
+    "pct": 28.91,
+    "votes": 753549
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://web.archive.org/web/20160920023939/https://www.elections.org.zm/results/2016_referendum",
+   "https://www.elections.org.zm/?page_id=2050",
+   "https://www.ecoi.net/en/file/local/1311250/1504_1218110103_constitution-of-zambia-1991-last-amended-1996.pdf",
+   "https://constitutionnet.org/news/zambias-failed-constitutional-referendum-what-next",
+   "https://en.wikipedia.org/wiki/2016_Zambian_constitutional_referendum"
+  ],
+  "notes": "Official figures from an archived copy of the ECZ results page (156 of 156 constituencies): 7,528,091 eligible, 3,345,471 votes cast, 739,363 rejected (22.1%, left out of the percentages). The rule is from Article 79(3) of the 1991 constitution and the ECZ page's 'Threshold for the Referendum - 50% of 7,528,091'; the ECZ handbook and sudd.ch word it as at least 50% of eligible voters approving (only 24.61% voted Yes), so the threshold was missed on either reading. Regions empty: results.elections.org.zm answered 503, and the Internet Archive listing for that site showed only the Western province page and one district page besides the national one (under half of the votes). lusakatimes.com and chalochatu.org refused automated fetches and were not used."
+ },
+ "referendum_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

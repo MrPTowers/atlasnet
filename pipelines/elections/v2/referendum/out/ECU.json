@@ -1,0 +1,47 @@
+{
+ "iso3": "ECU",
+ "country": "Ecuador",
+ "referendum": {
+  "name": "2025 constitutional referendum and popular consultation",
+  "date": "2025-11-16",
+  "question": "Should the ban on foreign military bases and ceding national bases to foreign forces be removed?",
+  "turnout": 80.27,
+  "rule": "",
+  "outcome": "rejected",
+  "others": [
+   "End state funding of political parties: Yes 41.70%, No 58.30%",
+   "Cut the number of National Assembly members: Yes 46.29%, No 53.71%",
+   "Convene a Constituent Assembly: Yes 38.20%, No 61.80%"
+  ],
+  "context": "",
+  "contextSource": "",
+  "newerUncertified": "",
+  "certified": "2025-12-01, Consejo Nacional Electoral (CNE)",
+  "sourceType": "wikipedia",
+  "national": [
+   {
+    "party": "Yes",
+    "short": "Yes",
+    "pct": 39.18,
+    "votes": 4136617
+   },
+   {
+    "party": "No",
+    "short": "No",
+    "pct": 60.82,
+    "votes": 6422640
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_%C3%A9quatorien_de_2025",
+   "https://www.eldiario.ec/ecuador/cne-proclama-resultados-definitivos-no-gana-en-las-cuatro-preguntas-del-referendum-2025-01122025/",
+   "https://www.lexis.com.ec/noticias/cne-proclama-resultados-definitivos-de-la-consulta-popular-y-referendum-2025",
+   "https://es.wikipedia.org/wiki/Refer%C3%A9ndum_constitucional_y_consulta_popular_de_Ecuador_de_2025"
+  ],
+  "notes": "Question A had the most votes cast (11,186,444). Percentages are of Yes+No; blank 164,504 (1.47%) and null 461,370 (4.13%) are left out. Vote counts from French Wikipedia, citing the CNE final report; El Diario gives the same. Turnout: El Diario, Lexis and Primicias report the CNE's 80.27% (11,186,380 votes on question D, 2,750,086 absent; question A comes to the same 80.27%). French Wikipedia's 85.75% of 13,045,553 registered conflicts and was not used. Official sources tried: CNE proclamation article and resolution PDF and app01.cne.gob.ec show a bot check (not bypassed); resultadoscp2025.cne.gob.ec did not respond. No final provincial figures found (only preliminary ones in news), so no regions."
+ },
+ "referendum_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

@@ -1,0 +1,96 @@
+{
+ "id": "somalia-islamic-state-puntland",
+ "aliases": [],
+ "ucdp": [
+  14197
+ ],
+ "name": "Somalia: Islamic State in Puntland",
+ "type": "internationalized",
+ "countries": [
+  "Somalia"
+ ],
+ "centre": [
+  48.5,
+  9.3
+ ],
+ "start": {
+  "date": "2018-02-08",
+  "label": "start recorded by the Uppsala conflict database",
+  "src": "https://ucdp.uu.se/conflict/14197"
+ },
+ "roots": null,
+ "phase": null,
+ "summary": "Puntland's forces, with US special operations support in some operations, are fighting Islamic State remnants in the Cal Miskaad mountains of Bari region. Puntland is a federal member state; the operations have been pursued without federal government support according to reports from March 2026. The control picture is not verified for this run.",
+ "summarySrc": [
+  "https://garoweonline.com/en/news/somalia/somalia-us-puntland-joint-operation-hits-isis-stronghold-senior-militants-killed-and-captured",
+  "https://airwars.org/?p=424362"
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "role": "blue",
+   "basis": "The General Assembly accepted the credentials of Somalia's government for its 80th session (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "Government of Somalia",
+     "n": "Somalia",
+     "kind": "state",
+     "src": "https://ucdp.uu.se/conflict/14197"
+    },
+    {
+     "name": "Puntland Counter-Terrorism Forces (Puntland State)",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://garoweonline.com/en/news/somalia/somalia-us-puntland-joint-operation-hits-isis-stronghold-senior-militants-killed-and-captured"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "role": "red",
+   "basis": "Armed group fighting the government that holds Somalia's UN seat (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "Islamic State in Somalia",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://airwars.org/?p=424362"
+    }
+   ]
+  }
+ ],
+ "backers": [
+  {
+   "n": "United States",
+   "side": "a",
+   "kind": "strikes",
+   "from": "2025-11-25",
+   "to": null,
+   "src": "https://garoweonline.com/en/news/somalia/somalia-us-puntland-joint-operation-hits-isis-stronghold-senior-militants-killed-and-captured"
+  }
+ ],
+ "support": [],
+ "casualties": [],
+ "control": {
+  "method": "none",
+  "asOf": null,
+  "rest": null,
+  "restSrc": null,
+  "srcName": null,
+  "src": null,
+  "licence": null,
+  "areas": []
+ },
+ "sources": [
+  "https://ucdp.uu.se/conflict/14197",
+  "https://garoweonline.com/en/news/somalia/somalia-us-puntland-joint-operation-hits-isis-stronghold-senior-militants-killed-and-captured",
+  "https://airwars.org/?p=424362",
+  "https://www.euaa.europa.eu/somalia-security-situation/122-al-shabaab-control-areas-presence-and-influence",
+  "https://press.un.org/en/2026/260102_sc.doc.htm"
+ ],
+ "frozenBasis": null,
+ "checked": "2026-12-05",
+ "notes": null
+}

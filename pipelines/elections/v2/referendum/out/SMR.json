@@ -1,0 +1,179 @@
+{
+ "iso3": "SMR",
+ "country": "San Marino",
+ "referendum": {
+  "name": "2021 Sammarinese abortion referendum",
+  "date": "2021-09-26",
+  "question": "Allow abortion up to week 12, and later if the woman's life is at risk or fetal anomalies endanger her health?",
+  "turnout": 41.11,
+  "rule": "",
+  "outcome": "approved",
+  "others": [],
+  "context": "",
+  "contextSource": "",
+  "newerUncertified": "",
+  "certified": "2021-09-27, final results published by the Secretariat of State for Internal Affairs (proclamation date not found)",
+  "sourceType": "official",
+  "national": [
+   {
+    "party": "Yes",
+    "short": "Yes",
+    "pct": 77.3,
+    "votes": 11119
+   },
+   {
+    "party": "No",
+    "short": "No",
+    "pct": 22.7,
+    "votes": 3265
+   }
+  ],
+  "regions": {
+   "SM-07": {
+    "total": 1743,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 76.71,
+      "votes": 1337
+     },
+     {
+      "short": "No",
+      "pct": 23.29,
+      "votes": 406
+     }
+    ]
+   },
+   "SM-06": {
+    "total": 2836,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 75.99,
+      "votes": 2155
+     },
+     {
+      "short": "No",
+      "pct": 24.01,
+      "votes": 681
+     }
+    ]
+   },
+   "SM-09": {
+    "total": 4328,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 78.23,
+      "votes": 3386
+     },
+     {
+      "short": "No",
+      "pct": 21.77,
+      "votes": 942
+     }
+    ]
+   },
+   "SM-01": {
+    "total": 835,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 76.77,
+      "votes": 641
+     },
+     {
+      "short": "No",
+      "pct": 23.23,
+      "votes": 194
+     }
+    ]
+   },
+   "SM-02": {
+    "total": 451,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 72.95,
+      "votes": 329
+     },
+     {
+      "short": "No",
+      "pct": 27.05,
+      "votes": 122
+     }
+    ]
+   },
+   "SM-03": {
+    "total": 1508,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 74.47,
+      "votes": 1123
+     },
+     {
+      "short": "No",
+      "pct": 25.53,
+      "votes": 385
+     }
+    ]
+   },
+   "SM-04": {
+    "total": 488,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 81.76,
+      "votes": 399
+     },
+     {
+      "short": "No",
+      "pct": 18.24,
+      "votes": 89
+     }
+    ]
+   },
+   "SM-05": {
+    "total": 1063,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 81.19,
+      "votes": 863
+     },
+     {
+      "short": "No",
+      "pct": 18.81,
+      "votes": 200
+     }
+    ]
+   },
+   "SM-08": {
+    "total": 430,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 78.6,
+      "votes": 338
+     },
+     {
+      "short": "No",
+      "pct": 21.4,
+      "votes": 92
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://www.elezioni.sm/on-line/home/referendum/referendum-26092021/esito.html",
+   "https://www.elezioni.sm/on-line/home/referendum/referendum-26092021/affluenza.html",
+   "https://www.elezioni.sm/on-line/home/referendum/referendum-26092021/quesito.html",
+   "https://www.elezioni.sm/on-line/home/referendum.html"
+  ],
+  "notes": "Figures read from the official result and turnout tables (published as images): Yes 11,119, No 3,265, 98 blank, 77 spoiled; 35,411 registered, 14,558 voted. Regions are the 9 castles' internal polling stations (Borgo Maggiore includes the 53 special-station votes); the overseas stations (548 Yes, 154 No) are reported separately and are not added to any castle. The official referendum list shows no vote after 26 September 2021. No turnout quorum since 2016 (it.wikipedia 'Referendum a San Marino')."
+ },
+ "referendum_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

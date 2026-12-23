@@ -1,0 +1,164 @@
+{
+ "iso3": "KGZ",
+ "country": "Kyrgyzstan",
+ "referendum": {
+  "name": "2021 Kyrgyz constitutional referendum (April)",
+  "date": "2021-04-11",
+  "question": "Adopt the Law 'On the Constitution of the Kyrgyz Republic' (a new, presidential constitution)?",
+  "turnout": 36.66,
+  "rule": "More than 30% turnout needed",
+  "outcome": "approved",
+  "others": [],
+  "context": "",
+  "contextSource": "",
+  "newerUncertified": "",
+  "certified": "2021-04-30, Central Election Commission (resolution 173)",
+  "sourceType": "official",
+  "national": [
+   {
+    "party": "Yes",
+    "short": "Yes",
+    "pct": 85.25,
+    "votes": 1048660
+   },
+   {
+    "party": "No",
+    "short": "No",
+    "pct": 14.75,
+    "votes": 181370
+   }
+  ],
+  "regions": {
+   "KG-GB": {
+    "total": 125850,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 62.66,
+      "votes": 78854
+     },
+     {
+      "short": "No",
+      "pct": 37.34,
+      "votes": 46996
+     }
+    ]
+   },
+   "KG-O": {
+    "total": 321650,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 90.57,
+      "votes": 291330
+     },
+     {
+      "short": "No",
+      "pct": 9.43,
+      "votes": 30320
+     }
+    ]
+   },
+   "KG-B": {
+    "total": 101982,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 90.66,
+      "votes": 92458
+     },
+     {
+      "short": "No",
+      "pct": 9.34,
+      "votes": 9524
+     }
+    ]
+   },
+   "KG-J": {
+    "total": 246531,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 91.33,
+      "votes": 225168
+     },
+     {
+      "short": "No",
+      "pct": 8.67,
+      "votes": 21363
+     }
+    ]
+   },
+   "KG-N": {
+    "total": 78561,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 88.04,
+      "votes": 69167
+     },
+     {
+      "short": "No",
+      "pct": 11.96,
+      "votes": 9394
+     }
+    ]
+   },
+   "KG-T": {
+    "total": 63231,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 82.37,
+      "votes": 52083
+     },
+     {
+      "short": "No",
+      "pct": 17.63,
+      "votes": 11148
+     }
+    ]
+   },
+   "KG-C": {
+    "total": 179425,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 76.88,
+      "votes": 137946
+     },
+     {
+      "short": "No",
+      "pct": 23.12,
+      "votes": 41479
+     }
+    ]
+   },
+   "KG-Y": {
+    "total": 109648,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 90.44,
+      "votes": 99170
+     },
+     {
+      "short": "No",
+      "pct": 9.56,
+      "votes": 10478
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://shailoo.gov.kg/ru/ReferendumReferendum/zakon-naznachenii-referenduma3/itogi-referenduma-kr-11-aprelya-2021/",
+   "https://shailoo.gov.kg/media/askar/2021/05/22/_-_-_28042021_-_.pdf",
+   "https://kaktus.media/doc/429550_cifra_dnia:_skolko_chelovek_nyjno_chtoby_izmenit_gosydarstvennyu_sistemy_kyrgyzstana.html",
+   "https://en.wikipedia.org/wiki/2021_Kyrgyz_constitutional_referendum"
+  ],
+  "notes": "CEC results, excluding 21 annulled polling stations. Invalid ballots 91,472 (6.9% of ballots) left out; the CEC's own 79.32/13.72% are shares of all who took part. Osh region (KG-O) includes Osh city. Votes abroad (3,152) are in the national figures only. The 30% rule is taken from a January 2021 Kaktus report on the referendum law then in force. No later referendum found (CEC referendum menu; English Wikipedia '2026 in Kyrgyzstan')."
+ },
+ "referendum_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

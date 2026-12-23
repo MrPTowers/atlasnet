@@ -1,0 +1,121 @@
+{
+ "id": "somalia-al-shabaab",
+ "aliases": [],
+ "ucdp": [
+  337
+ ],
+ "name": "Somalia: al-Shabaab insurgency",
+ "type": "internationalized",
+ "countries": [
+  "Somalia"
+ ],
+ "centre": [
+  45.5,
+  2.5
+ ],
+ "start": {
+  "date": "2006-12",
+  "label": "Ethiopia invades and ousts the Islamic Courts Union; al-Shabaab turns to insurgency",
+  "src": "https://www.cfr.org/backgrounder/al-shabaab"
+ },
+ "roots": {
+  "date": "1991",
+  "label": "State collapse and civil war after Siad Barre's fall, out of which al-Shabaab's forerunner al-Itihaad emerged",
+  "src": "https://www.cfr.org/backgrounder/al-shabaab"
+ },
+ "phase": {
+  "date": "2025-02",
+  "label": "Al-Shabaab launches a counteroffensive, mainly in Middle Shabelle",
+  "src": "https://ctc.westpoint.edu/somalia-at-a-crossroads-resurgent-insurgents-fragmented-politics-and-the-uncertain-future-of-aussom/"
+ },
+ "summary": "Somalia's federal government and allied forces, supported by an African Union mission, are fighting the Al-Shabaab armed group. Al-Shabaab regained ground in central and southern regions after a February 2025 offensive, according to EUAA mapping and analysis. The UN Security Council renewed the Al-Shabaab sanctions regime in late 2026 (Resolution 2839).",
+ "summarySrc": [
+  "https://www.euaa.europa.eu/somalia-security-situation/122-al-shabaab-control-areas-presence-and-influence",
+  "https://www.wtop.com/world/2026/02/somalia-renews-its-us-backed-fight-against-al-shabab-militant-group-here-is-why-it-matters/",
+  "https://press.un.org/en/2026/sc16521.doc.htm"
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "role": "blue",
+   "basis": "Somalia's Federal Government holds the UN seat; its delegate speaks for the country in the Security Council (civil war rule)",
+   "basisSrc": "https://press.un.org/en/2025/sc16270.doc.htm",
+   "parties": [
+    {
+     "name": "Government of Somalia",
+     "n": "Somalia",
+     "kind": "state",
+     "src": "https://press.un.org/en/2026/sc16521.doc.htm"
+    },
+    {
+     "name": "Somali Armed Forces (federal security forces)",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://press.un.org/en/2026/sc16521.doc.htm"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "role": "red",
+   "basis": "Armed group fighting the government that holds the UN seat",
+   "basisSrc": "https://press.un.org/en/2026/sc16521.doc.htm",
+   "parties": [
+    {
+     "name": "Al-Shabaab",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://www.euaa.europa.eu/somalia-security-situation/122-al-shabaab-control-areas-presence-and-influence"
+    }
+   ]
+  }
+ ],
+ "backers": [],
+ "support": [],
+ "casualties": [],
+ "control": {
+  "method": "admin1",
+  "asOf": "2026-03-31",
+  "rest": null,
+  "restSrc": null,
+  "srcName": "EUAA, Somalia Security Situation (May 2026), territorial control maps as of 31 March 2026 (PolGeoNow)",
+  "src": "https://www.euaa.europa.eu/somalia-security-situation/121-territorial-control-maps",
+  "licence": null,
+  "areas": [
+   {
+    "side": "b",
+    "kind": "held",
+    "regions": [
+     "SO-JD"
+    ]
+   },
+   {
+    "side": null,
+    "kind": "contested",
+    "sides": [
+     "a",
+     "b"
+    ],
+    "regions": [
+     "SO-GE",
+     "SO-HI",
+     "SO-JH",
+     "SO-SH",
+     "SO-SD"
+    ]
+   }
+  ]
+ },
+ "sources": [
+  "https://www.euaa.europa.eu/somalia-security-situation/122-al-shabaab-control-areas-presence-and-influence",
+  "https://press.un.org/en/2025/sc16262.doc.htm",
+  "https://press.un.org/en/2026/sc16521.doc.htm",
+  "https://press.un.org/en/2025/sc16270.doc.htm",
+  "https://www.wtop.com/world/2026/02/somalia-renews-its-us-backed-fight-against-al-shabab-militant-group-here-is-why-it-matters/",
+  "https://www.cfr.org/backgrounder/al-shabaab",
+  "https://ctc.westpoint.edu/somalia-at-a-crossroads-resurgent-insurgents-fragmented-politics-and-the-uncertain-future-of-aussom/"
+ ],
+ "frozenBasis": null,
+ "checked": "2026-12-05",
+ "notes": null
+}

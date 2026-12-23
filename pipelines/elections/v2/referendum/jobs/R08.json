@@ -1,0 +1,505 @@
+{
+ "job": "R08",
+ "countries": [
+  {
+   "iso3": "MEX",
+   "country": "Mexico",
+   "regions": [
+    {
+     "id": "MX-SON",
+     "name": "Sonora",
+     "also": [
+      "Estado de Sonora"
+     ]
+    },
+    {
+     "id": "MX-BCN",
+     "name": "Baja California",
+     "also": [
+      "Estado de Baja California"
+     ]
+    },
+    {
+     "id": "MX-CHH",
+     "name": "Chihuahua",
+     "also": [
+      "Estado de Chihuahua"
+     ]
+    },
+    {
+     "id": "MX-COA",
+     "name": "Coahuila",
+     "also": [
+      "Estado de Coahuila de Zaragoza"
+     ]
+    },
+    {
+     "id": "MX-TAM",
+     "name": "Tamaulipas",
+     "also": [
+      "Estado de Tamaulipas"
+     ]
+    },
+    {
+     "id": "MX-NLE",
+     "name": "Nuevo León",
+     "also": [
+      "Estado de Nuevo Leon"
+     ]
+    },
+    {
+     "id": "MX-ROO",
+     "name": "Quintana Roo",
+     "also": [
+      "Estado de Quintana Roo"
+     ]
+    },
+    {
+     "id": "MX-CAM",
+     "name": "Campeche",
+     "also": [
+      "Estado de Campeche"
+     ]
+    },
+    {
+     "id": "MX-TAB",
+     "name": "Tabasco",
+     "also": [
+      "Estado de Tabasco"
+     ]
+    },
+    {
+     "id": "MX-CHP",
+     "name": "Chiapas",
+     "also": [
+      "Estado de Chiapas"
+     ]
+    },
+    {
+     "id": "MX-COL",
+     "name": "Colima",
+     "also": [
+      "Estado de Colima"
+     ]
+    },
+    {
+     "id": "MX-NAY",
+     "name": "Nayarit",
+     "also": [
+      "Estado de Nayarit"
+     ]
+    },
+    {
+     "id": "MX-BCS",
+     "name": "Baja California Sur",
+     "also": [
+      "Estado de Baja California Sur"
+     ]
+    },
+    {
+     "id": "MX-SIN",
+     "name": "Sinaloa",
+     "also": [
+      "Estado de Sinaloa"
+     ]
+    },
+    {
+     "id": "MX-YUC",
+     "name": "Yucatán",
+     "also": [
+      "Estado de Yucatan"
+     ]
+    },
+    {
+     "id": "MX-VER",
+     "name": "Veracruz",
+     "also": [
+      "Estado de Veracruz-Llave"
+     ]
+    },
+    {
+     "id": "MX-JAL",
+     "name": "Jalisco",
+     "also": [
+      "Estado de Jalisco"
+     ]
+    },
+    {
+     "id": "MX-MIC",
+     "name": "Michoacán",
+     "also": [
+      "Estado de Michoacan de Ocampo"
+     ]
+    },
+    {
+     "id": "MX-GRO",
+     "name": "Guerrero",
+     "also": [
+      "Estado de Guerrero"
+     ]
+    },
+    {
+     "id": "MX-OAX",
+     "name": "Oaxaca",
+     "also": [
+      "Estado de Oaxaca"
+     ]
+    },
+    {
+     "id": "MX-X01~",
+     "name": null,
+     "also": []
+    },
+    {
+     "id": "MX-MEX",
+     "name": "México",
+     "also": [
+      "Estado de Mexico",
+      "State of Mexico"
+     ]
+    },
+    {
+     "id": "MX-PUE",
+     "name": "Puebla",
+     "also": [
+      "Estado de Puebla"
+     ]
+    },
+    {
+     "id": "MX-MOR",
+     "name": "Morelos",
+     "also": [
+      "Estado de Morelos"
+     ]
+    },
+    {
+     "id": "MX-QUE",
+     "name": "Querétaro",
+     "also": [
+      "Estado de Queretaro de Arteaga"
+     ]
+    },
+    {
+     "id": "MX-HID",
+     "name": "Hidalgo",
+     "also": [
+      "Estado de Hidalgo"
+     ]
+    },
+    {
+     "id": "MX-GUA",
+     "name": "Guanajuato",
+     "also": [
+      "Estado de Guanajuato"
+     ]
+    },
+    {
+     "id": "MX-SLP",
+     "name": "San Luis Potosí",
+     "also": [
+      "Estado de San Luis Potosi"
+     ]
+    },
+    {
+     "id": "MX-ZAC",
+     "name": "Zacatecas",
+     "also": [
+      "Estado de Zacatecas"
+     ]
+    },
+    {
+     "id": "MX-AGU",
+     "name": "Aguascalientes",
+     "also": [
+      "Estado de Aguascalientes"
+     ]
+    },
+    {
+     "id": "MX-DUR",
+     "name": "Durango",
+     "also": [
+      "Estado de Durango"
+     ]
+    },
+    {
+     "id": "MX-TLA",
+     "name": "Tlaxcala",
+     "also": [
+      "Estado de Tlaxcala"
+     ]
+    },
+    {
+     "id": "MX-DIF",
+     "name": "Distrito Federal",
+     "also": [
+      "Mexico"
+     ]
+    }
+   ],
+   "lead": "2022 presidential recall"
+  },
+  {
+   "iso3": "URY",
+   "country": "Uruguay",
+   "regions": [
+    {
+     "id": "UY-PA",
+     "name": "Paysandú",
+     "also": [
+      "Departamento de Paysandu"
+     ]
+    },
+    {
+     "id": "UY-AR",
+     "name": "Artigas",
+     "also": [
+      "Departamento de Artigas"
+     ]
+    },
+    {
+     "id": "UY-SA",
+     "name": "Salto",
+     "also": [
+      "Departamento de Salto"
+     ]
+    },
+    {
+     "id": "UY-RV",
+     "name": "Rivera",
+     "also": [
+      "Departamento de Rivera"
+     ]
+    },
+    {
+     "id": "UY-RO",
+     "name": "Rocha",
+     "also": [
+      "Departamento de Rocha"
+     ]
+    },
+    {
+     "id": "UY-TT",
+     "name": "Treinta y Tres",
+     "also": [
+      "Departamento de Treinta y Tres"
+     ]
+    },
+    {
+     "id": "UY-CL",
+     "name": "Cerro Largo",
+     "also": [
+      "Departamento de Cerro Largo"
+     ]
+    },
+    {
+     "id": "UY-MA",
+     "name": "Maldonado",
+     "also": [
+      "Departamento de Maldonado"
+     ]
+    },
+    {
+     "id": "UY-CA",
+     "name": "Canelones",
+     "also": [
+      "Departamento de Canelones"
+     ]
+    },
+    {
+     "id": "UY-MO",
+     "name": "Montevideo",
+     "also": [
+      "Departamento de Montevideo",
+      "Montevidéu"
+     ]
+    },
+    {
+     "id": "UY-SJ",
+     "name": "San José",
+     "also": [
+      "Departamento de San Jose"
+     ]
+    },
+    {
+     "id": "UY-CO",
+     "name": "Colonia",
+     "also": [
+      "Departamento de Colonia"
+     ]
+    },
+    {
+     "id": "UY-SO",
+     "name": "Soriano",
+     "also": [
+      "Departamento de Soriano"
+     ]
+    },
+    {
+     "id": "UY-RN",
+     "name": "Río Negro",
+     "also": [
+      "Departamento de Rio Negro"
+     ]
+    },
+    {
+     "id": "UY-TA",
+     "name": "Tacuarembó",
+     "also": [
+      "Departamento de Tacuarembo"
+     ]
+    },
+    {
+     "id": "UY-DU",
+     "name": "Durazno",
+     "also": [
+      "Departamento de Durazno"
+     ]
+    },
+    {
+     "id": "UY-FS",
+     "name": "Flores",
+     "also": [
+      "Departamento de Flores"
+     ]
+    },
+    {
+     "id": "UY-FD",
+     "name": "Florida",
+     "also": [
+      "Departamento de Florida"
+     ]
+    },
+    {
+     "id": "UY-LA",
+     "name": "Lavalleja",
+     "also": [
+      "Departamento de Lavalleja"
+     ]
+    }
+   ],
+   "lead": "2024 constitutional"
+  },
+  {
+   "iso3": "COK",
+   "country": "Cook Islands",
+   "regions": [
+    {
+     "id": "COK-1",
+     "name": "Mangaia",
+     "also": []
+    },
+    {
+     "id": "COK-2",
+     "name": "Mitiaro",
+     "also": []
+    },
+    {
+     "id": "COK-3",
+     "name": "Penrhyn",
+     "also": [
+      "Hararanga",
+      "Mangarongaro",
+      "Penrhyn Atoll",
+      "Te Pitaka",
+      "Tongareva"
+     ]
+    },
+    {
+     "id": "COK-4",
+     "name": "Rarotonga",
+     "also": []
+    },
+    {
+     "id": "COK-5",
+     "name": "Mauke",
+     "also": []
+    },
+    {
+     "id": "COK-6",
+     "name": "Atiu",
+     "also": []
+    },
+    {
+     "id": "COK-7",
+     "name": "Aitutaki",
+     "also": []
+    },
+    {
+     "id": "COK-8",
+     "name": "Pukapuka",
+     "also": []
+    },
+    {
+     "id": "COK-9",
+     "name": "Manihiki",
+     "also": []
+    },
+    {
+     "id": "COK-10",
+     "name": "Rakahanga",
+     "also": []
+    },
+    {
+     "id": "COK-11",
+     "name": "Palmerston",
+     "also": [
+      "Palmerston Island"
+     ]
+    }
+   ],
+   "lead": "2022 medical cannabis"
+  },
+  {
+   "iso3": "TJK",
+   "country": "Tajikistan",
+   "regions": [
+    {
+     "id": "TJ-SU",
+     "name": "Leninabad",
+     "also": [
+      "Hodžent",
+      "Khodzhent",
+      "Khujand",
+      "Leninabadskaya oblast'",
+      "Leninobod",
+      "Sogd"
+     ]
+    },
+    {
+     "id": "TJK-2",
+     "name": "Tadzhikistan Territories",
+     "also": [
+      "Region of Republican Subordination",
+      "districts of Republican Subordination"
+     ]
+    },
+    {
+     "id": "TJ-GB",
+     "name": "Gorno-Badakhshan",
+     "also": [
+      "Autonomes Gebiet der Berg-Badachschanen",
+      "Badakhshoni Kuni",
+      "Go",
+      "Gorno-Badahshanskaya avtonomnaya oblast'",
+      "Viloyati Mukhtori Kuhistoni Badakhshon"
+     ]
+    },
+    {
+     "id": "TJ-KT",
+     "name": "Khatlon",
+     "also": [
+      "Hationskaya oblast'",
+      "Hatlonskaja oblast'",
+      "Viloyati Khatlon"
+     ]
+    },
+    {
+     "id": "TJ-DU",
+     "name": "Dushanbe",
+     "also": []
+    }
+   ],
+   "lead": "2016 constitutional"
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "id": "yemen-stc-offensive-and-government-counter-offensive-2025-2026",
+ "aliases": [],
+ "ucdp": [
+  402
+ ],
+ "name": "Yemen: southern (STC) offensive",
+ "type": "intrastate",
+ "countries": [
+  "Yemen"
+ ],
+ "centre": [
+  45.03,
+  12.79
+ ],
+ "start": {
+  "date": "2025-12-02",
+  "label": "UAE-backed STC launches a rapid offensive across southern Yemen",
+  "src": "https://www.rusi.org/explore-our-research/publications/commentary/southern-yemens-power-shift-houthis-and-uae-saudi-rivalry?lang=en"
+ },
+ "roots": null,
+ "phase": {
+  "date": "2026-01-09",
+  "label": "Saudi-backed government forces retake Hadramawt, Al Mahrah and Mukalla; STC announces its dissolution (contested by STC supporters)",
+  "src": "https://www.aljazeera.com/amp/news/2026/1/12/yemens-saudi-backed-government-retakes-southern-areas-from-stc-what-next"
+ },
+ "summary": "The UAE-backed Southern Transitional Council seized most of Hadramawt and Al Mahrah and parts of Aden in December 2025. Saudi-backed government forces retook the east and south in early January 2026, and the STC announced its dissolution on 9 January 2026, although its supporters continue to protest and organise in Aden and Hadramawt.",
+ "summarySrc": [
+  "https://www.aljazeera.com/amp/news/2026/1/12/yemens-saudi-backed-government-retakes-southern-areas-from-stc-what-next",
+  "https://www.pbs.org/newshour/world/escalation-in-yemen-threatens-to-reignite-civil-war-and-heighten-gulf-region-tensions",
+  "https://sanaacenter.org/the-yemen-review/april-june-2026/28062"
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "role": "grey1",
+   "basis": null,
+   "basisSrc": null,
+   "parties": [
+    {
+     "name": "Government of Yemen (Presidential Leadership Council, Saudi-backed forces)",
+     "n": "Yemen",
+     "kind": "state",
+     "src": "https://www.aljazeera.com/amp/news/2026/1/12/yemens-saudi-backed-government-retakes-southern-areas-from-stc-what-next"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "role": "grey2",
+   "basis": null,
+   "basisSrc": null,
+   "parties": [
+    {
+     "name": "Southern Transitional Council",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://www.aljazeera.com/amp/news/2026/1/12/yemens-saudi-backed-government-retakes-southern-areas-from-stc-what-next"
+    }
+   ]
+  }
+ ],
+ "backers": [],
+ "support": [
+  {
+   "n": "United Arab Emirates",
+   "side": "b",
+   "kind": "military and financial support",
+   "alleged": true,
+   "src": "https://www.pbs.org/newshour/world/escalation-in-yemen-threatens-to-reignite-civil-war-and-heighten-gulf-region-tensions"
+  },
+  {
+   "n": "Saudi Arabia",
+   "side": "a",
+   "kind": "military support to the government",
+   "alleged": false,
+   "src": "https://www.aljazeera.com/amp/news/2026/1/12/yemens-saudi-backed-government-retakes-southern-areas-from-stc-what-next"
+  }
+ ],
+ "casualties": [],
+ "control": {
+  "method": "none",
+  "asOf": null,
+  "rest": null,
+  "restSrc": null,
+  "srcName": null,
+  "src": null,
+  "licence": null,
+  "areas": []
+ },
+ "sources": [
+  "https://www.rusi.org/explore-our-research/publications/commentary/southern-yemens-power-shift-houthis-and-uae-saudi-rivalry?lang=en",
+  "https://www.pbs.org/newshour/world/escalation-in-yemen-threatens-to-reignite-civil-war-and-heighten-gulf-region-tensions",
+  "https://www.aljazeera.com/amp/news/2026/1/12/yemens-saudi-backed-government-retakes-southern-areas-from-stc-what-next",
+  "https://sanaacenter.org/the-yemen-review/april-june-2026/28062"
+ ],
+ "frozenBasis": null,
+ "checked": "2026-12-05",
+ "notes": null
+}

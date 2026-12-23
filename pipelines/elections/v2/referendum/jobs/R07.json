@@ -1,0 +1,493 @@
+{
+ "job": "R07",
+ "countries": [
+  {
+   "iso3": "COL",
+   "country": "Colombia",
+   "regions": [
+    {
+     "id": "CO-NAR",
+     "name": "Nariño",
+     "also": [
+      "Departamento de Narino"
+     ]
+    },
+    {
+     "id": "CO-PUT",
+     "name": "Putumayo",
+     "also": [
+      "Departamento del Putumayo"
+     ]
+    },
+    {
+     "id": "CO-CHO",
+     "name": "Chocó",
+     "also": [
+      "Departamento del Choco"
+     ]
+    },
+    {
+     "id": "CO-GUA",
+     "name": "Guainía",
+     "also": [
+      "Departamento del Guainia",
+      "Guania"
+     ]
+    },
+    {
+     "id": "CO-VAU",
+     "name": "Vaupés",
+     "also": [
+      "Departamento del Vaupes"
+     ]
+    },
+    {
+     "id": "CO-AMA",
+     "name": "Amazonas",
+     "also": [
+      "Departamento del Amazonas"
+     ]
+    },
+    {
+     "id": "CO-LAG",
+     "name": "La Guajira",
+     "also": [
+      "Departamento de La Guajira",
+      "Goagira",
+      "Guajira",
+      "La Goajira"
+     ]
+    },
+    {
+     "id": "CO-CES",
+     "name": "Cesar",
+     "also": [
+      "Departamento del Cesar",
+      "El Cesar"
+     ]
+    },
+    {
+     "id": "CO-NSA",
+     "name": "Norte de Santander",
+     "also": [
+      "Departamento de Norte de Santander",
+      "Santander del Norte"
+     ]
+    },
+    {
+     "id": "CO-ARA",
+     "name": "Arauca",
+     "also": [
+      "Departamento de Arauca"
+     ]
+    },
+    {
+     "id": "CO-BOY",
+     "name": "Boyacá",
+     "also": [
+      "Departamento de Boyaca"
+     ]
+    },
+    {
+     "id": "CO-VID",
+     "name": "Vichada",
+     "also": [
+      "Departamento del Vichada"
+     ]
+    },
+    {
+     "id": "CO-CAU",
+     "name": "Cauca",
+     "also": [
+      "Departamento del Cauca"
+     ]
+    },
+    {
+     "id": "CO-VAC",
+     "name": "Valle del Cauca",
+     "also": [
+      "Departamento del Valle del Cauca",
+      "Valle"
+     ]
+    },
+    {
+     "id": "CO-ANT",
+     "name": "Antioquia",
+     "also": [
+      "Departamento de Antioquia"
+     ]
+    },
+    {
+     "id": "CO-COR",
+     "name": "Córdoba",
+     "also": [
+      "Departamento de Cordoba"
+     ]
+    },
+    {
+     "id": "CO-SUC",
+     "name": "Sucre",
+     "also": [
+      "Departamento de Sucre"
+     ]
+    },
+    {
+     "id": "CO-BOL",
+     "name": "Bolívar",
+     "also": [
+      "Departamento de Bolivar"
+     ]
+    },
+    {
+     "id": "CO-ATL",
+     "name": "Atlántico",
+     "also": [
+      "Departamento del Atlantico"
+     ]
+    },
+    {
+     "id": "CO-MAG",
+     "name": "Magdalena",
+     "also": [
+      "Departamento del Magdalena",
+      "La Magdalena"
+     ]
+    },
+    {
+     "id": "CO-SAP",
+     "name": "San Andrés y Providencia",
+     "also": [
+      "Archipelago of Saint Andréws",
+      "Providencia y Santa Catalina, Departamento de Archipielago de San Andres",
+      "Saint Andrew and Providence"
+     ]
+    },
+    {
+     "id": "CO-X01~",
+     "name": null,
+     "also": []
+    },
+    {
+     "id": "CO-CAQ",
+     "name": "Caquetá",
+     "also": [
+      "Departamento del Caqueta"
+     ]
+    },
+    {
+     "id": "CO-HUI",
+     "name": "Huila",
+     "also": [
+      "Departamento del Huila"
+     ]
+    },
+    {
+     "id": "CO-GUV",
+     "name": "Guaviare",
+     "also": [
+      "Departamento del Guaviare"
+     ]
+    },
+    {
+     "id": "CO-CAL",
+     "name": "Caldas",
+     "also": [
+      "Departamento de Caldas"
+     ]
+    },
+    {
+     "id": "CO-CAS",
+     "name": "Casanare",
+     "also": [
+      "Departamento de Casanare"
+     ]
+    },
+    {
+     "id": "CO-MET",
+     "name": "Meta",
+     "also": [
+      "Departamento del Meta"
+     ]
+    },
+    {
+     "id": "CO-DC",
+     "name": "Bogota",
+     "also": [
+      "Bogota Capital District",
+      "Bogotá",
+      "Distrito Capital de Bogota"
+     ]
+    },
+    {
+     "id": "CO-SAN",
+     "name": "Santander",
+     "also": [
+      "Departamento de Santander"
+     ]
+    },
+    {
+     "id": "CO-TOL",
+     "name": "Tolima",
+     "also": [
+      "Departamento de Tolima"
+     ]
+    },
+    {
+     "id": "CO-QUI",
+     "name": "Quindío",
+     "also": [
+      "Quindio Department"
+     ]
+    },
+    {
+     "id": "CO-CUN",
+     "name": "Cundinamarca",
+     "also": [
+      "Departamento de Cundinamarca"
+     ]
+    },
+    {
+     "id": "CO-RIS",
+     "name": "Risaralda",
+     "also": [
+      "Departamento de Risaralda"
+     ]
+    }
+   ],
+   "lead": "2018 anti-corruption"
+  },
+  {
+   "iso3": "CIV",
+   "country": "Côte d'Ivoire",
+   "regions": [
+    {
+     "id": "CI-10",
+     "name": "Denguélé",
+     "also": [
+      "Denguele"
+     ]
+    },
+    {
+     "id": "CI-17",
+     "name": "Bafing",
+     "also": []
+    },
+    {
+     "id": "CI-06",
+     "name": "Dix-Huit Montagnes",
+     "also": []
+    },
+    {
+     "id": "CI-08",
+     "name": "Zanzan",
+     "also": []
+    },
+    {
+     "id": "CI-05",
+     "name": "Comoe",
+     "also": [
+      "Comoé",
+      "Moyen-Comoe",
+      "Sud-Comoé"
+     ]
+    },
+    {
+     "id": "CI-13",
+     "name": "Sud-Comoé",
+     "also": [
+      "Region du Sud-Comoe"
+     ]
+    },
+    {
+     "id": "CI-03",
+     "name": "Savanes",
+     "also": []
+    },
+    {
+     "id": "CI-19",
+     "name": "Cavally",
+     "also": [
+      "Moyen-Cavally"
+     ]
+    },
+    {
+     "id": "CI-09",
+     "name": "Bas-Sassandra",
+     "also": []
+    },
+    {
+     "id": "CI-15",
+     "name": "Sud-Bandama",
+     "also": []
+    },
+    {
+     "id": "CI-01",
+     "name": "Lagunes",
+     "also": []
+    },
+    {
+     "id": "CI-02",
+     "name": "Haut-Sassandra",
+     "also": []
+    },
+    {
+     "id": "CI-16",
+     "name": "Agnéby",
+     "also": [
+      "Agneby"
+     ]
+    },
+    {
+     "id": "CI-11",
+     "name": "N'zi-Comoé",
+     "also": [
+      "N'zi-Comoe"
+     ]
+    },
+    {
+     "id": "CI-12",
+     "name": "Marahoué",
+     "also": [
+      "Marahoue"
+     ]
+    },
+    {
+     "id": "CI-18",
+     "name": "Fromager",
+     "also": []
+    },
+    {
+     "id": "CI-04",
+     "name": "Vallée du Bandama",
+     "also": [
+      "Vallee du Bandama"
+     ]
+    },
+    {
+     "id": "CI-07",
+     "name": "Lacs",
+     "also": []
+    },
+    {
+     "id": "CI-14",
+     "name": "Worodougou",
+     "also": []
+    }
+   ],
+   "lead": "2016 constitutional"
+  },
+  {
+   "iso3": "LIE",
+   "country": "Liechtenstein",
+   "regions": [
+    {
+     "id": "LI-09",
+     "name": "Triesen",
+     "also": []
+    },
+    {
+     "id": "LI-07",
+     "name": "Schaan",
+     "also": []
+    },
+    {
+     "id": "LI-10",
+     "name": "Triesenberg",
+     "also": []
+    },
+    {
+     "id": "LI-01",
+     "name": "Balzers",
+     "also": []
+    },
+    {
+     "id": "LI-05",
+     "name": "Planken",
+     "also": []
+    },
+    {
+     "id": "LI-02",
+     "name": "Eschen",
+     "also": []
+    },
+    {
+     "id": "LI-04",
+     "name": "Mauren",
+     "also": []
+    },
+    {
+     "id": "LI-08",
+     "name": "Schellenberg",
+     "also": []
+    },
+    {
+     "id": "LI-06",
+     "name": "Ruggell",
+     "also": []
+    },
+    {
+     "id": "LI-11",
+     "name": "Vaduz",
+     "also": []
+    },
+    {
+     "id": "LI-03",
+     "name": "Gamprin",
+     "also": [
+      "Gemeinde Gamprin"
+     ]
+    }
+   ],
+   "lead": "2024 or later"
+  },
+  {
+   "iso3": "VUT",
+   "country": "Vanuatu",
+   "regions": [
+    {
+     "id": "VU-TAE",
+     "name": "Tafea",
+     "also": [
+      "Tafea Province"
+     ]
+    },
+    {
+     "id": "VU-SEE",
+     "name": "Shefa",
+     "also": [
+      "Shefa Province"
+     ]
+    },
+    {
+     "id": "VU-MAP",
+     "name": "Malampa",
+     "also": [
+      "Malampa Province"
+     ]
+    },
+    {
+     "id": "VU-SAM",
+     "name": "Sanma",
+     "also": [
+      "Sanma Province"
+     ]
+    },
+    {
+     "id": "VU-PAM",
+     "name": "Penama",
+     "also": [
+      "Penama Province"
+     ]
+    },
+    {
+     "id": "VU-TOB",
+     "name": "Torba",
+     "also": [
+      "Torba Province"
+     ]
+    }
+   ],
+   "lead": "2024 constitutional"
+  }
+ ]
+}

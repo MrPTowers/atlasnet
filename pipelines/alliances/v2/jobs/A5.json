@@ -1,0 +1,239 @@
+{
+ "job": "A5",
+ "groups": [
+  {
+   "id": "sco",
+   "name": "Shanghai Cooperation Organisation",
+   "ask": "Members, observers and dialogue partners with the date of each status. Check how the 2025 Tianjin and 2026 summits changed the tiers (a merged \"SCO partner\" status) and the status of every country since; also Afghanistan and Mongolia. Rows change if the tier changed.",
+   "current": {
+    "founded": "2001-06-15",
+    "hq": null,
+    "purpose": "A regional intergovernmental organisation covering security, counter-terrorism, economic and cultural cooperation among its members, with observer and dialogue partner tiers.",
+    "purposeSrc": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation",
+    "statusDefs": {
+     "observer": {
+      "text": "A non-member tier granted by the SCO to states that take part in its meetings without full membership.",
+      "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"
+     },
+     "partner": {
+      "text": "The SCO 'dialogue partner' tier granted to states for regular dialogue and cooperation with the organisation.",
+      "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"
+     }
+    },
+    "members": [
+     {
+      "n": "China",
+      "status": "member",
+      "from": "2001-06-15",
+      "to": null,
+      "note": null,
+      "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"
+     },
+     {
+      "n": "Kazakhstan",
+      "status": "member",
+      "from": "2001-06-15",
+      "to": null,
+      "note": null,
+      "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"
+     },
+     {
+      "n": "Kyrgyzstan",
+      "status": "member",
+      "from": "2001-06-15",
+      "to": null,
+      "note": null,
+      "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"
+     },
+     {
+      "n": "Russia",
+      "status": "member",
+      "from": "2001-06-15",
+      "to": null,
+      "note": null,
+      "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"
+     },
+     {
+      "n": "Tajikistan",
+      "status": "member",
+      "from": "2001-06-15",
+      "to": null,
+      "note": null,
+      "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"
+     },
+     {
+      "n": "Uzbekistan",
+      "status": "member",
+      "from": "2001-06-15",
+      "to": null,
+      "note": null,
+      "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"
+     },
+     {
+      "n": "India",
+      "status": "observer",
+      "from": "2005-07-05",
+      "to": "2017-06-09",
+      "note": "Observer from 5 July 2005 per Wikipedia 'Former observers'.",
+      "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"
+     },
+     {
+      "n": "India",
+      "status": "member",
+      "from": "2017-06-09",
+      "to": null,
+      "note": "Accession began 10 June 2015; full member 9 June 2017.",
+      "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"
+     },
+     {
+      "n": "Pakistan",
+      "status": "member",
+      "from": "2017-06-09",
+      "to": null,
+      "note": "Full member June 2017 per article text. Observer start date not given in the source read; gap.",
+      "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"
+     },
+     {
+      "n": "Iran",
+      "status": "member",
+      "from": "2023-07-04",
+      "to": null,
+      "note": "Accession started 17 Sept 2021; full member 4 July 2023. The observer date of 2005 in the job is attributed to India in the source, not Iran; Iran's observer dates are not sourced.",
+      "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"
+     },
+     {
+      "n": "Belarus",
+      "status": "observer",
+      "from": "2015",
+      "to": "2024-07-04",
+      "note": "Observer 2015 per 'Former observers'.",
+      "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"
+     },
+     {
+      "n": "Belarus",
+      "status": "member",
+      "from": "2024-07-04",
+      "to": null,
+      "note": "Accession started 16 Sept 2022; full member July 2024.",
+      "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"
+     },
+     {
+      "n": "Mongolia",
+      "status": "observer",
+      "from": "2004",
+      "to": null,
+      "note": "Observer status granted 2004 per 'Current and former observer states'.",
+      "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"
+     },
+     {
+      "n": "Afghanistan",
+      "status": "observer",
+      "from": "2012-06-07",
+      "to": null,
+      "note": "Observer granted 7 June 2012; listed as inactive since 2021. Whether the status is still current is not clear from the source.",
+      "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"
+     },
+     {
+      "n": "Sri Lanka",
+      "status": "partner",
+      "from": "2010-05-06",
+      "to": null,
+      "note": "Dialogue partner granted 6 May 2010 (approved 15/16 June 2009).",
+      "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"
+     },
+     {
+      "n": "Turkey",
+      "status": "partner",
+      "from": "2013-04-26",
+      "to": null,
+      "note": "Dialogue partner granted 26 April 2013 (approved 7 June 2012).",
+      "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"
+     },
+     {
+      "n": "Cambodia",
+      "status": "partner",
+      "from": "2015-09-24",
+      "to": null,
+      "note": "Dialogue partner granted 24 Sept 2015 (approved 10 July 2015).",
+      "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"
+     },
+     {
+      "n": "Azerbaijan",
+      "status": "partner",
+      "from": "2016-03-14",
+      "to": null,
+      "note": "Dialogue partner 14 March 2016.",
+      "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"
+     },
+     {
+      "n": "Nepal",
+      "status": "partner",
+      "from": "2016-03-22",
+      "to": null,
+      "note": "Dialogue partner 22 March 2016.",
+      "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"
+     },
+     {
+      "n": "Armenia",
+      "status": "partner",
+      "from": "2016-04-16",
+      "to": null,
+      "note": "Dialogue partner 16 April 2016.",
+      "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"
+     },
+     {
+      "n": "Egypt",
+      "status": "partner",
+      "from": "2022-09-14",
+      "to": null,
+      "note": "Dialogue partner granted 14 Sept 2022 (approved 16 Sept 2021).",
+      "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"
+     },
+     {
+      "n": "Qatar",
+      "status": "partner",
+      "from": "2023-05-05",
+      "to": null,
+      "note": "Dialogue partner granted 5 May 2023 (approved 16 Sept 2022).",
+      "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"
+     },
+     {
+      "n": "Saudi Arabia",
+      "status": "partner",
+      "from": "2023-05-05",
+      "to": null,
+      "note": "Dialogue partner granted 5 May 2023 (approved 16 Sept 2022).",
+      "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"
+     },
+     {
+      "n": "Kuwait",
+      "status": "partner",
+      "from": "2023-05-05",
+      "to": null,
+      "note": "Dialogue partner granted 5 May 2023 (approved 16 Sept 2022).",
+      "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"
+     },
+     {
+      "n": "Laos",
+      "status": "partner",
+      "from": "2026-07-10",
+      "to": null,
+      "note": "Approved 1 Sept 2025; granted 10 July 2026 per Wikipedia table.",
+      "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"
+     },
+     {
+      "n": "Belarus",
+      "status": "partner",
+      "from": "2010-04-28",
+      "to": "2015",
+      "note": "Former dialogue partner; table lists 28 April 2010. End date not stated; 2015 is when Belarus became an observer. Treat end as unverified.",
+      "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"
+     }
+    ],
+    "psc": [],
+    "treaties": [],
+    "gaps": "Current members: 10 (China, Kazakhstan, Kyrgyzstan, Russia, Tajikistan, Uzbekistan, India, Pakistan, Iran, Belarus). The official SCO site (eng.sectsco.org) timed out and was not read; all figures come from Wikipedia. Not sourced: Pakistan observer dates; Iran observer dates (the 2005 date is India's); dialogue partner grant dates for Maldives, Myanmar, UAE and Bahrain (the source gives only 15 July 2023, unclear whether approval or grant), so they are left out; Belarus partner end date. Current dialogue partners named: Sri Lanka, Turkey, Cambodia, Azerbaijan, Nepal, Armenia, Egypt, Qatar, Saudi Arabia, Kuwait, Laos. Headquarters (Beijing) not sourced in this pass."
+   }
+  }
+ ]
+}

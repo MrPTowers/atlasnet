@@ -12,7 +12,7 @@ GAPS = ['Antarctica', 'Heard and McDonald Islands', 'Australian Indian Ocean Ter
 
 def test_names_match_countries_and_gaps_absent():
     assert set(ARMS) <= NAMES
-    assert len(ARMS) == 232
+    assert len(ARMS) == 233
     assert not set(GAPS) & set(ARMS)
 
 

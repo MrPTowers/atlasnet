@@ -152,6 +152,7 @@ select,.btn{white-space:nowrap;height:34px;border:1px solid var(--line);backgrou
 #eltip .tr span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#eltip .tr em{color:var(--dim);font-style:normal;font-size:11px}#eltip .tr b{font:500 12px "IBM Plex Mono",monospace}
 #eltip .tr u{grid-column:2/5;height:2px;border-radius:2px;display:block;opacity:.85}#eltip .tr small{font:10px "IBM Plex Mono",monospace;color:var(--dim)}
 .ell{min-width:250px;max-width:330px}.ellh{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}.ell .elx{color:var(--dim);padding:0 2px;font-size:13px;pointer-events:auto}
+.elq{color:var(--ink,#e8edf2);line-height:1.35}.elcav{color:#ffb02e;line-height:1.35}.elsrc a{color:inherit;text-decoration:underline;pointer-events:auto}
 .ellw{display:flex;flex-wrap:wrap;gap:4px 10px}.ellw span{display:inline-flex;align-items:center;gap:5px;color:var(--ink)}.ellw i{width:9px;height:9px;border-radius:2px}.ellw em{color:var(--dim);font-style:normal}
 body.elon .legend{pointer-events:auto}
 @media (max-width:760px){body.elon .legend{display:flex;left:12px;right:12px;bottom:calc(var(--tick) + 66px)}body.elon .ell{max-width:none;width:100%}body.elon #brief.up~.legend,body.elon.sideopen .legend{display:none}#eltip{pointer-events:auto}}
@@ -973,9 +974,10 @@ S.ctab='news';
 async function loadPol(){if(POL||polLoading)return;polLoading=true;try{const r=await fetch('data/politics.json');POL=r.ok?await r.json():{countries:{}}}catch(e){POL={countries:{}}}polLoading=false;if(S.country&&S.ctab==='politics')openCountry(S.country,false)}
 /* Socialist commentary: editorial opinion kept apart from the data layer. data/commentary/<area>.json = {updated, items:{key:{text, sources:[{name,url}], date}}};
    news stories carry s.commentary in the same shape. [n] in text links to sources[n-1]; a block whose markers point past its sources is not shown (every fact must be cited). */
-const CMT={politics:null,conflicts:null,loading:{}};
+const CMT={politics:null,conflicts:null,alliances:null,loading:{}};
 async function loadCmt(a){if(CMT[a]||CMT.loading[a])return;CMT.loading[a]=true;try{const r=await fetch('data/commentary/'+a+'.json');CMT[a]=r.ok?await r.json():{items:{}}}catch(e){CMT[a]={items:{}}}
- if(a==='politics'&&S.country&&S.ctab==='politics')openCountry(S.country,false);if(a==='conflicts'&&S.conf&&S.conf.sel&&$('#sidehead').textContent==='CONFLICT'&&CONF&&CONF.byId[S.conf.sel]){const t=$('#card').scrollTop;$('#card').innerHTML=confCardHTML(CONF.byId[S.conf.sel]);$('#card').scrollTop=t}}
+ if(a==='politics'&&S.country&&S.ctab==='politics')openCountry(S.country,false);if(a==='conflicts'&&S.conf&&S.conf.sel&&$('#sidehead').textContent==='CONFLICT'&&CONF&&CONF.byId[S.conf.sel]){const t=$('#card').scrollTop;$('#card').innerHTML=confCardHTML(CONF.byId[S.conf.sel]);$('#card').scrollTop=t}
+ if(a==='alliances'&&S.ally&&S.ally.sel&&!S.country&&(CMT[a].items||{})[S.ally.sel]){const t=$('#card').scrollTop;allyRenderGroup();$('#card').scrollTop=t}}
 function cmtOk(c){if(!c||!c.text)return false;const n=(c.sources||[]).length;const refs=[...String(c.text).matchAll(/\[(\d+)\]/g)].map(m=>+m[1]);return refs.every(i=>i>=1&&i<=n)&&(c.sources||[]).every(x=>/^https?:\/\//.test(x.url||''))}
 function cmtHTML(c){if(!cmtOk(c))return '';const src=c.sources||[];
  const body=String(c.text).split(/\n\s*\n/).map(par=>'<p>'+esc(par).replace(/\[(\d+)\]/g,(m,i)=>`<sup><a href="${esc(src[i-1].url)}" target="_blank" rel="noopener">[${i}]</a></sup>`)+'</p>').join('');
@@ -1052,7 +1054,7 @@ function polHTML(name){if(!POL){loadPol();return '<div class="empty">Loading pol
  const L=d.leaders||{},row=(k,v)=>v?`<div class="kv"><span>${esc(k)}</span><b style="font-weight:500">${esc(v)}</b></div>`:'';
  const ldr=x=>x&&x.name?(x.title?x.title+': ':'')+x.name:null,m=S.polMode;
  let h=row('System',d.system)+row('Head of state',ldr(L.headOfState))+row('Head of government',ldr(L.headOfGovernment))+row('Governing',d.ruling);
- {const ei=ELX&&ELX[name];if(!ELX)loadElIndex();if(ei){h+=`<div class="lbl">RESULTS MAP</div><div class="elbtns">${['legislative','presidential'].filter(k=>ei[k]).map(k=>`<button data-elmap="${k}" aria-pressed="${!!(S.el&&S.el.country===name&&S.el.kind===k)}"><b>${elLabel(ei.iso3,k)}</b><small>${esc(ei[k].name)}</small></button>`).join('')}</div><div class="soon">Shows the latest certified result on the globe, coloured by the leading ${ei.presidential?'party or candidate':'party'} in each region.</div>`}}
+ {const ei=ELX&&ELX[name];if(!ELX)loadElIndex();if(ei){h+=`<div class="lbl">RESULTS MAP</div><div class="elbtns">${['legislative','senate','presidential','referendum'].filter(k=>ei[k]).map(k=>`<button data-elmap="${k}" aria-pressed="${!!(S.el&&S.el.country===name&&S.el.kind===k)}"><b>${elLabel(ei.iso3,k)}</b><small>${esc(ei[k].name)}</small></button>`).join('')}</div><div class="soon">Shows the latest certified result on the globe (exceptions carry a ⚠ note), coloured by the leading ${ei.presidential?'party or candidate':'party'} in each region${ei.referendum?', or by the leading answer in a referendum':''}.</div>`}}
  if(d.chambers&&d.chambers.length){h+=`<div class="seg" role="group" aria-label="Chamber view"><button data-polmode="party" aria-pressed="${!GSEAT(m)}">Party</button><button data-polmode="bloc" aria-pressed="${GSEAT(m)}">Governing Bloc</button></div><button class="ovl" data-ovl aria-pressed="${OVL(m)}" title="Colour seats by left–right position"><i></i>Overlay</button>`;
   for(const ch of d.chambers){const hs=hasSides(ch),ps=[...ch.parties].sort(hs?((a,b)=>sideI(a)-sideI(b)||b.seats-a.seats):((a,b)=>b.seats-a.seats));
    const prow=p=>`<i style="background:${esc(pColor(p,OFFI(m)?'overview':'align'))}" data-o="${esc(pColor(p,'overview'))}" data-s="${esc(pColor(p,'align'))}"></i><span>${esc(p.short&&p.short!==p.name?p.short:p.name)} <em>${esc(p.short&&p.short!==p.name?p.name:'')}</em></span><b>${esc(p.seats)}</b>`;
@@ -1223,12 +1225,12 @@ try{const i=localStorage.getItem('atlas-ind');if(i&&IND[i]){S.ind=i;$('#ind').va
 /* data/alliances.json: groups with one row per status period (member / observer / partner / suspended), plus a
    territory -> sovereign map; a territory with no row of its own in a group takes its sovereign's status */
 let ALLY=null,allyLoading=null;
-const ALLY_DEF=['nato','csto','sco'],ALLY_Y0=1946,ALLY_Y1=new Date().getFullYear();
+const ALLY_DEF=['nato','csto','sco','aes'],ALLY_Y0=1946,ALLY_Y1=new Date().getFullYear();
 S.ally={shown:new Set(ALLY_DEF),year:ALLY_Y1,sel:null,playing:null};
 try{const a=JSON.parse(localStorage.getItem('atlas-ally')||'null');if(Array.isArray(a))S.ally.shown=new Set(a)}catch(e){}
 const yr4=s=>s==null?null:parseInt(String(s).slice(0,4),10);
 function allyIndex(){ALLY.groups=ALLY.groups||[];ALLY.territories=ALLY.territories||{};
- for(const g of ALLY.groups){g.by={};for(const r of g.members||[]){(g.by[r.n]=g.by[r.n]||[]).push(r);r.y0=yr4(r.from);r.y1=yr4(r.to)}}
+ for(const g of ALLY.groups){g.by={};for(const r of g.members||[]){(g.by[r.n]=g.by[r.n]||[]).push(r);r.y0=yr4(r.from);r.y1=yr4(r.to)}for(const r of g.unmapped||[]){r.y0=yr4(r.from);r.y1=yr4(r.to)}}
  ALLY.byId=Object.fromEntries(ALLY.groups.map(g=>[g.id,g]));if(typeof ALLY_PAT!=='undefined')ALLY_PAT.clear();if(!ALLY.failed)S.ally.shown=new Set([...S.ally.shown].filter(id=>ALLY.byId[id]))}
 function allySaveShown(){try{localStorage.setItem('atlas-ally',JSON.stringify([...S.ally.shown]))}catch(e){}}
 function loadAlly(){loadEco();if(ALLY)return Promise.resolve();if(allyLoading)return allyLoading;
@@ -1239,15 +1241,19 @@ const allyGroup=id=>ALLY&&ALLY.byId[id];
 function allyStatus(g,n,y){let rows=g.by[n];if(!rows){const p=ALLY.territories[n];rows=p&&g.by[p]}if(!rows)return null;let best=null;
  for(const r of rows)if(r.y0<=y&&(r.y1==null||r.y1>y)){if(r.status==='member')return r;best=best||r}return best}
 function allyMembers(g,y){const o=new Set();for(const r of g.members||[])if(r.status==='member'&&r.y0<=y&&(r.y1==null||r.y1>y))o.add(r.n);return [...o]}
+/* members counted as states: today's countries inside a former state (`as`: Soviet Union) count once, and states that can't be
+   drawn (`unmapped`: East Germany) count too */
+const allyOn=(r,y)=>r.y0<=y&&(r.y1==null||r.y1>y);
+function allyCount(g,y){const o=new Set();for(const r of [...(g.members||[]),...(g.unmapped||[])])if(r.status==='member'&&allyOn(r,y))o.add(r.as||r.n||r.name);return o.size}
 function allyState(n,y){const full=[],dim=[];if(ALLY)for(const g of ALLY.groups){if(!S.ally.shown.has(g.id))continue;const r=allyStatus(g,n,y);if(r)(r.status==='member'?full:dim).push(g.id)}return {full,dim}}
-const ALLY_SETS=[['western','WESTERN SECURITY'],['eurasian','EURASIAN BLOCS'],['regional','REGIONAL SECURITY']];
+const ALLY_SETS=[['western','WESTERN SECURITY'],['eurasian','EURASIAN BLOCS'],['regional','REGIONAL SECURITY'],['south','GLOBAL SOUTH'],['historic','HISTORIC']];
 const allyShownGroups=()=>ALLY?ALLY.groups.filter(g=>S.ally.shown.has(g.id)):[];
 /* countries in a group's non-member tiers (observer / partner / suspended) in year y */
 function allyDim(g,y){const o=new Set();for(const r of g.members||[])if(r.status!=='member'&&r.y0<=y&&(r.y1==null||r.y1>y)&&allyStatus(g,r.n,y)===r)o.add(r.n);return [...o]}
 function renderAllyList(){if(!ALLY){loadAlly();return '<div class="empty">Loading alliance data…</div>'}if(ALLY.failed)return NOINFO;const y=S.ally.year;
- return `<div class="allyhd"><span>${ALLY.groups.length} GROUPS · AS OF <em class="ayr">${y}</em></span><button class="mono" data-ally-clear>CLEAR</button></div>`+ALLY_SETS.map(([k,t])=>`<div class="aset">${t}</div>`+ALLY.groups.filter(g=>g.set===k).map(g=>{const n=allyMembers(g,y).length,d=allyDim(g,y).length,on=S.ally.shown.has(g.id);
+ return `<div class="allyhd"><span>${ALLY.groups.length} GROUPS · AS OF <em class="ayr">${y}</em></span><button class="mono" data-ally-clear>CLEAR</button></div>`+ALLY_SETS.filter(([k])=>ALLY.groups.some(g=>g.set===k)).map(([k,t])=>`<div class="aset">${t}</div>`+ALLY.groups.filter(g=>g.set===k).map(g=>{const n=allyCount(g,y),d=allyDim(g,y).length,on=S.ally.shown.has(g.id);
   return `<div class="grp${on?'':' off'}${S.ally.sel===g.id?' sel':''}" style="--c:${g.colour}"><button class="tg" data-ally-t="${g.id}" aria-pressed="${on}" aria-label="Show ${esc(g.name)} on the globe"></button><button class="gn" data-ally-g="${g.id}"><span>${esc(g.name)}</span>${d?`<em title="observers, partners or suspended">+${d}</em>`:''}<small>${n||'—'}</small></button></div>`}).join('')).join('')}
-function allyCounts(){const sh=allyShownGroups();return sh.length?sh.map(g=>{const n=allyMembers(g,S.ally.year).length;return `<span style="--c:${g.colour}"><i></i>${esc(g.name)} <b>${n||'—'}</b></span>`}).join(''):'No groups shown'}
+function allyCounts(){const sh=allyShownGroups();return sh.length?sh.map(g=>{const n=allyCount(g,S.ally.year);return `<span style="--c:${g.colour}"><i></i>${esc(g.name)} <b>${n||'—'}</b></span>`}).join(''):'No groups shown'}
 function allyLegend(){if(!ALLY||ALLY.failed)return '';const sh=allyShownGroups(),c=sh.map(g=>g.colour);for(const d of ['#3d7dff','#ff9a2e'])if(c.length<2&&!c.includes(d))c.push(d);
  return `<div class="alg"><div class="alk"><span><i class="sw" style="background:${rgba(c[0],.6)}"></i>member</span><span><i class="sw stripe" style="background:repeating-linear-gradient(45deg,${rgba(c[0],.75)} 0 4px,${rgba(c[1],.75)} 4px 8px)"></i>in 2+ shown groups</span><span><i class="sw" style="border:1.5px dashed ${c[0]}"></i>observer · partner · suspended</span></div>
   <div class="alt"><button class="btn" id="allyPlay" aria-label="Play the membership timeline">${S.ally.playing?'❚❚':'▶'}</button><b id="allyYr">${S.ally.year}</b><input type="range" id="allyYear" min="${ALLY_Y0}" max="${ALLY_Y1}" value="${S.ally.year}" aria-label="Year"></div>
@@ -1304,26 +1310,31 @@ function allyTotals(g){const o={gdp:null,pop:null,mil:null,wGdp:null,wPop:null,w
  for(const k of ['gdp','pop','mil']){let t=null,w=null;for(const n of mem){const x=v(n,k);if(x==null)o.missing[k].push(n);else t=(t||0)+x}
   for(const n in ECO.countries){const x=v(n,k);if(x!=null)w=(w||0)+x}o[k]=t;o['w'+k[0].toUpperCase()+k.slice(1)]=w}
  return o}
-function allyStatusCounts(g,y){const o={member:allyMembers(g,y).length};for(const r of g.members||[])if(r.status!=='member'&&r.y0<=y&&(r.y1==null||r.y1>y)&&allyStatus(g,r.n,y)===r)(o[r.status]=o[r.status]||new Set).add(r.n);
+function allyStatusCounts(g,y){const o={member:allyCount(g,y)};for(const r of g.members||[])if(r.status!=='member'&&r.y0<=y&&(r.y1==null||r.y1>y)&&allyStatus(g,r.n,y)===r)(o[r.status]=o[r.status]||new Set).add(r.n);
  for(const k in o)if(o[k] instanceof Set)o[k]=o[k].size;return o}
 function allyStatusRows(g){const y=S.ally.year,c=g.colour,cnt=allyStatusCounts(g,y);
  return ['member','observer','partner','suspended'].filter(s=>(g.members||[]).some(r=>r.status===s)).map(s=>`<div class="ast"><i class="sw" style="${s==='member'?`background:${rgba(c,.6)}`:`border:1.5px dashed ${c}`}"></i><span><b>${esc(allyStl(g,s))}</b><small>${esc(allyDef(g,s))}</small></span><em>${cnt[s]||'—'}</em></div>`).join('')}
 /* joins, status changes and leaves, by year */
-function allyEvents(g){const by={},rows=g.members||[],add=(y,t)=>(by[y]=by[y]||[]).push(t);
+function allyEvents(g){const by={},add=(y,t)=>(by[y]=by[y]||[]).push(t),rows=[],seen={};
+ /* a former state is one entry, whatever today's countries it covers */
+ for(const r of [...(g.members||[]),...(g.unmapped||[])]){if(!r.as){rows.push(r.n?r:{...r,n:r.name});continue}const k=r.as+r.status+r.y0;if(seen[k]){if(r.y1!=null&&seen[k].y1!=null)seen[k].y1=Math.max(seen[k].y1,r.y1);continue}rows.push(seen[k]={...r,n:r.as})}
  for(const r of rows){if(r.y0==null)continue;const before=rows.some(q=>q!==r&&q.n===r.n&&q.y0!=null&&q.y0<r.y0);
-  add(r.y0,r.status==='member'?(before?`${esc(r.n)} <s>(member)</s>`:esc(r.n)):`${esc(r.n)} <s>(${esc(allyStl(g,r.status).toLowerCase())})</s>`);
-  if(r.y1!=null&&!rows.some(q=>q!==r&&q.n===r.n&&q.y0===r.y1))add(r.y1,`${esc(r.n)} <s>(left)</s>`)}
+  /* the same membership carried on (Pakistan before and after Bangladesh's independence) is no event */
+  if(!rows.some(q=>q!==r&&q.n===r.n&&q.status===r.status&&q.to&&q.to===r.from))add(r.y0,r.status==='member'?(before?`${esc(r.n)} <s>(member)</s>`:esc(r.n)):`${esc(r.n)} <s>(${esc(allyStl(g,r.status).toLowerCase())})</s>`);
+  if(r.y1!=null&&!(g.ended&&r.y1>=yr4(g.ended))&&!rows.some(q=>q!==r&&q.n===r.n&&q.y0===r.y1))add(r.y1,`${esc(r.n)} <s>(left)</s>`)}
+ if(g.ended)add(yr4(g.ended),'Group dissolved');
  return Object.keys(by).map(Number).sort((a,b)=>a-b).map(y=>`<div class="yrrow${y>S.ally.year?' fut':''}"><span>${y}</span><span>${by[y].join(', ')}</span></div>`).join('')}
-function allySources(g){const u=new Set([...(g.sources||[]),g.purposeSrc,g.predecessorSrc,...(g.members||[]).map(r=>r.src),...(g.psc||[]).map(r=>r.src),...(g.treaties||[]).map(r=>r.src)].filter(x=>/^https?:/.test(x||'')));
+function allySources(g){const u=new Set([...(g.sources||[]),g.purposeSrc,g.predecessorSrc,...(g.members||[]).map(r=>r.src),...(g.unmapped||[]).map(r=>r.src),...(g.psc||[]).map(r=>r.src),...(g.treaties||[]).map(r=>r.src)].filter(x=>/^https?:/.test(x||'')));
  return [...u].map(x=>`<a href="${esc(x)}" target="_blank" rel="noopener">${esc(x.replace(/^https?:\/\/(www\.)?/,'').slice(0,48))}<span>open ↗</span></a>`).join('')}
 function allyGroupHTML(g){const y=S.ally.year,c=g.colour,set=(ALLY_SETS.find(s=>s[0]===g.set)||[0,''])[1];
  let h=`<div class="cat" style="--c:${c}"><i></i>${esc(set)}${g.hub?' · BILATERAL TREATIES':''}</div><h2>${esc(g.name)}</h2><div class="coord">${esc(g.full||'')}</div>
- <div class="facts"><span>FOUNDED <b>${esc(yr4(g.founded)||'—')}</b></span>${g.hq?`<span>HQ <b>${esc(g.hq)}</b></span>`:''}<span>MEMBERS · <span id="agY">${y}</span> <b id="agMem">${allyMembers(g,y).length}</b></span></div>
+ <div class="facts"><span>FOUNDED <b>${esc(yr4(g.founded)||'—')}</b></span>${g.hq?`<span>HQ <b>${esc(g.hq)}</b></span>`:''}<span>MEMBERS · <span id="agY">${y}</span> <b id="agMem">${allyCount(g,y)}</b></span></div>${g.ended?`<div class="dim" id="agEnd">Dissolved in ${yr4(g.ended)}. <button class="lnk" data-ally-y="${yr4(g.ended)-1}">Show ${yr4(g.ended)-1} on the map</button>${g.endedNote?' '+esc(g.endedNote):''}</div>`:''}
  <p class="gpur">${esc(g.purpose||'')}${g.purposeSrc?` <a href="${esc(g.purposeSrc)}" target="_blank" rel="noopener">source ↗</a>`:''}</p>
  ${g.predecessor?`<div class="dim">Predecessor: ${esc(g.predecessor)}. The timeline starts with the current treaty.</div>`:''}`;
- if(!ECO){loadEco();h+=`<div class="lbl">COMBINED · CURRENT MEMBERS</div><div class="empty">Loading economy data…</div>`}
+ if(g.ended);/* no current members to add up */
+ else if(!ECO){loadEco();h+=`<div class="lbl">COMBINED · CURRENT MEMBERS</div><div class="empty">Loading economy data…</div>`}
  else{const T=allyTotals(g),sh=(a,w)=>a!=null&&w?nf(a/w*100,1)+'% of world · ':'',
-   tl=(l,val,sub,miss)=>`<div class="tl${val==null?' na':''}"><span>${esc(l)}</span><b>${val==null?'No information':esc(val)}</b><small>${esc(sub)}</small>${val!=null&&miss.length?`<small>excludes: ${esc(miss.join(', '))}</small>`:''}</div>`;
+   tl=(l,val,sub,miss)=>`<div class="tl${val==null?' na':''}"><span>${esc(l)}</span><b>${val==null?'No information':esc(val)}</b><small>${esc(sub)}</small>${val!=null&&miss.length?`<small title="${esc(miss.join(', '))}">excludes: ${esc(miss.length>6?miss.slice(0,5).join(', ')+` and ${miss.length-5} more`:miss.join(', '))}</small>`:''}</div>`;
   h+=`<div class="lbl">COMBINED · CURRENT MEMBERS · ${T.year}</div><div class="tiles">`+
    tl('GDP (nominal)',T.gdp==null?null:fBn(T.gdp),sh(T.gdp,T.wGdp)+'IMF',T.missing.gdp)+tl('Population',T.pop==null?null:fPop(T.pop),sh(T.pop,T.wPop)+'IMF',T.missing.pop)+
    tl('Military spending',T.mil==null?null:fBn(T.mil),'SIPRI',T.missing.mil)+tl('% of world military',T.mil==null||!T.wMil?null:nf(T.mil/T.wMil*100,1)+'%','SIPRI',T.missing.mil)+'</div>'}
@@ -1333,11 +1344,14 @@ function allyGroupHTML(g){const y=S.ally.year,c=g.colour,set=(ALLY_SETS.find(s=>
  if(g.psc&&g.psc.length){h+=`<div class="lbl">PEACE AND SECURITY COUNCIL · CURRENT SEATS</div>`+g.psc.map(r=>`<div class="psc"><b>${esc(r.n)}</b><em>${esc(r.term||'')}</em></div>`).join('');
   if(g.psc.length<15)h+=`<div class="dim" style="margin-top:6px">${15-g.psc.length} of 15 seats: No information (not sourced).</div>`}
  if(g.treaties&&g.treaties.length)h+=`<div class="lbl">TREATIES</div>`+g.treaties.map(t=>`<div class="trt"><span><b>${esc(t.name)}</b><small>${esc((t.partners||[]).join(', '))}</small></span><em>${esc(t.signed||'')}</em></div>`).join('');
+ if((g.unmapped||[]).length)h+=`<div class="dim" style="margin-top:8px">Not drawn on the map: ${g.unmapped.map(r=>`${esc(r.name)} (${r.y0}–${r.y1||'now'})`).join(', ')}.</div>`;
+ if((g.members||[]).some(r=>r.as))h+=`<div class="dim" style="margin-top:8px">States of the time are drawn as today's countries and counted once: ${esc([...new Set(g.members.filter(r=>r.as).map(r=>r.as))].join(', '))}.</div>`;
+ h+=cmtFor('alliances',g.id);
  h+=`<div class="lbl">SOURCES</div><div class="src">${allySources(g)}</div><div class="dim" style="margin-top:8px">Territories are shown with their sovereign state; a treaty's coverage of a territory can differ.</div>`;
  return h}
 /* member count by year as a step line, with a dashed marker at the global timeline year */
 function allyChart(cv,g){if(!cv)return;const r=devicePixelRatio||1,w=cv.clientWidth||320,h=cv.clientHeight||120;cv.width=Math.round(w*r);cv.height=Math.round(h*r);const x=cv.getContext('2d');x.scale(r,r);
- const ys=(g.members||[]).map(m=>m.y0).filter(v=>v!=null),y0=Math.max(ALLY_Y0,Math.min(yr4(g.founded)||ALLY_Y1,...ys)),y1=ALLY_Y1,cnt=[];for(let y=y0;y<=y1;y++)cnt.push(allyMembers(g,y).length);
+ const ys=(g.members||[]).map(m=>m.y0).filter(v=>v!=null),y0=Math.max(ALLY_Y0,Math.min(yr4(g.founded)||ALLY_Y1,...ys)),y1=ALLY_Y1,cnt=[];for(let y=y0;y<=y1;y++)cnt.push(allyCount(g,y));
  const mx=Math.max(...cnt,1),c=g.colour,px=y=>28+(y-y0)/(y1-y0||1)*(w-36),py=v=>h-18-v/mx*(h-30);
  x.font='10px "IBM Plex Mono",monospace';x.fillStyle='#7d858e';x.strokeStyle='rgba(255,255,255,.07)';x.lineWidth=1;
  for(const v of [...new Set([0,Math.round(mx/2),mx])]){x.beginPath();x.moveTo(28,py(v));x.lineTo(w-8,py(v));x.stroke();x.fillText(v,4,py(v)+3)}
@@ -1349,7 +1363,7 @@ function allyChart(cv,g){if(!cv)return;const r=devicePixelRatio||1,w=cv.clientWi
 function allyRenderGroup(){const g=allyGroup(S.ally.sel);if(!g)return;const c=$('#card');c.innerHTML=allyGroupHTML(g);allyChart(c.querySelector('canvas.chart'),g)}
 /* the timeline moved: update the open dashboard in place (count, statuses, chart, dimmed rows) */
 function allyGroupYear(){const g=allyGroup(S.ally.sel),c=$('#card');if(!g||!c.querySelector('#agMem'))return;const y=S.ally.year;
- $('#agY').textContent=y;$('#agMem').textContent=allyMembers(g,y).length;$('#agSt').innerHTML=allyStatusRows(g);allyChart(c.querySelector('canvas.chart'),g);
+ $('#agY').textContent=y;$('#agMem').textContent=allyCount(g,y);$('#agSt').innerHTML=allyStatusRows(g);allyChart(c.querySelector('canvas.chart'),g);
  c.querySelectorAll('.yrrow').forEach(r=>r.classList.toggle('fut',+r.firstElementChild.textContent>y))}
 /* ---------- country panel: Alliances tab (as of the timeline year) ---------- */
 function allyHTML(name){if(!ALLY){loadAlly().then(()=>{if(S.country===name&&S.ctab==='alliances')openCountry(name,false)});return '<div class="empty">Loading alliances…</div>'}
@@ -1361,16 +1375,16 @@ function allyPut(el,html){const key=html.replace(/<em class="ayr">\d+<\/em>/g,''
  el.innerHTML=html;el._ak=key;el._an=el.firstElementChild}
 function allyTabBody(name){const y=S.ally.year,par=ALLY.territories[name],cur=[],past=[];
  for(const g of ALLY.groups){const r=allyStatus(g,name,y);if(r){cur.push([g,r]);continue}
-  const rows=(g.by[name]||par&&g.by[par]||[]).filter(q=>q.y1!=null&&q.y1<=y);if(rows.length)past.push([g,rows])}
+  const rows=(g.by[name]||par&&g.by[par]||[]).filter(q=>q.y1!=null&&q.y1<=y).reduce((o,q)=>{const p=o[o.length-1];if(p&&p.status===q.status&&p.to===q.from&&(!p.as||p.as===name))o[o.length-1]={...q,y0:p.y0};else o.push(q);return o},[]);if(rows.length)past.push([g,rows])}
  const sw=(g,s)=>s==='member'?`background:${rgba(g.colour,.6)}`:`border:1.5px dashed ${g.colour}`;
  let h=par?`<div class="dim" style="margin-top:12px">Territory of ${esc(par)}: shown through ${esc(par)}'s memberships. Territories are shown with their sovereign state; a treaty's coverage of a territory can differ.</div>`:'';
- h+=`<div class="lbl">MEMBERSHIPS · <em class="ayr">${y}</em></div>`+(cur.length?cur.map(([g,r])=>`<div class="amem"><i class="sw" style="${sw(g,r.status)}"></i><span><button class="lnk" data-ally-g="${g.id}">${esc(g.name)}</button><small>${esc(g.full||'')}</small>${r.status!=='member'?`<small class="def">${esc(allyStl(g,r.status))}: ${esc(allyDef(g,r.status))}</small>`:''}</span><em>${esc(allyStl(g,r.status))}<br>since ${r.y0}</em></div>`).join('')
+ h+=`<div class="lbl">MEMBERSHIPS · <em class="ayr">${y}</em></div>`+(cur.length?cur.map(([g,r])=>`<div class="amem"><i class="sw" style="${sw(g,r.status)}"></i><span><button class="lnk" data-ally-g="${g.id}">${esc(g.name)}</button><small>${esc(g.full||'')}</small>${r.status!=='member'?`<small class="def">${esc(allyStl(g,r.status))}: ${esc(allyDef(g,r.status))}</small>`:''}</span><em>${esc(allyStl(g,r.status))}<br>since ${r.y0}</em>${r.as&&r.as!==name?`<small class="def">as part of ${esc(r.as)}</small>`:''}</div>`).join('')
   :'<div class="empty">Not a member of any group ATLAS tracks.</div>');
- if(past.length)h+=`<div class="lbl">FORMER</div>`+past.map(([g,rows])=>`<div class="amem past"><i class="sw" style="${sw(g,'member')}"></i><span><button class="lnk" data-ally-g="${g.id}">${esc(g.name)}</button><small>${esc(g.full||'')}</small></span><em>${rows.map(q=>`${esc(allyStl(g,q.status))} ${q.y0}–${q.y1}`).join('<br>')}</em></div>`).join('');
+ if(past.length)h+=`<div class="lbl">FORMER</div>`+past.map(([g,rows])=>`<div class="amem past"><i class="sw" style="${sw(g,'member')}"></i><span><button class="lnk" data-ally-g="${g.id}">${esc(g.name)}</button><small>${esc(g.full||'')}</small></span><em>${rows.map(q=>`${esc(allyStl(g,q.status))} ${q.y0}–${q.y1}${q.as&&q.as!==name?`<br>as part of ${esc(q.as)}`:''}`).join('<br>')}</em></div>`).join('');
  return h+`<div class="dim" style="margin-top:12px">As of the timeline year in Alliances mode. Group names open the group's dashboard.</div>`}
 /* a group named in a country's Alliances tab: switch the globe to Alliances showing only that group, and open its dashboard */
 function allyFocus(id){if(!allyGroup(id))return;S.ally.shown.clear();S.ally.shown.add(id);allySaveShown();if(S.mode!=='ally')setMode('ally');allyRefresh();openGroup(id)}
-$('#card').addEventListener('click',e=>{const g=e.target.closest('[data-ally-g]');if(g)allyFocus(g.dataset.allyG)});
+$('#card').addEventListener('click',e=>{const yb=e.target.closest('[data-ally-y]');if(yb){allyStop();allySetYear(+yb.dataset.allyY);return}const g=e.target.closest('[data-ally-g]');if(g)allyFocus(g.dataset.allyG)});
 function openGroup(id){const g=allyGroup(id);if(!g)return;const prev=S.country,hadS=S.story;
  if(!S.ally.shown.has(id)){S.ally.shown.add(id);allySaveShown();if(S.mode==='ally'){renderFilters();allyRepaint()}}
  ARMS.hide();S.ally.sel=id;S.country=null;S.story=null;if(hadS)drawPolys();world.htmlElementsData([]);
@@ -1394,7 +1408,9 @@ let CONF=null,confLoading=null;S.conf={sel:null};
 const CONF_TIERS=[['war','WAR'],['minor','MINOR ARMED CONFLICT'],['frozen','FROZEN / OCCUPATION']],CONF_RANK={war:3,minor:2,frozen:1},
  CONF_FILL={war:'rgba(255,77,77,.75)',minor:'rgba(255,77,77,.3)'},CONF_GREY='rgba(200,206,214,.6)',
  CONF_MON='JAN FEB MAR APR MAY JUN JUL AUG SEP OCT NOV DEC'.split(' ');
-function confIndex(){CONF.conflicts=CONF.conflicts||[];CONF.byId=Object.fromEntries(CONF.conflicts.map(c=>[c.id,c]));const t={};
+function confIndex(){CONF.conflicts=CONF.conflicts||[];CONF.byId=Object.fromEntries(CONF.conflicts.map(c=>[c.id,c]));
+ /* merged conflicts keep their old ids as aliases: older news tags and links still open them */
+ for(const a in CONF.aliases||{})if(!CONF.byId[a]&&CONF.byId[CONF.aliases[a]])CONF.byId[a]=CONF.byId[CONF.aliases[a]];const t={};
  for(const c of CONF.conflicts)for(const n of c.countries||[])if(!t[n]||CONF_RANK[c.tier]>CONF_RANK[t[n]])t[n]=c.tier;CONF.tierOf=t;CONF_PAT.clear()}
 function loadConf(){if(CONF)return Promise.resolve();if(confLoading)return confLoading;
  confLoading=fetch('data/conflicts.json').then(r=>r.ok?r.json():Promise.reject()).catch(()=>({conflicts:[],failed:true}))
@@ -1408,7 +1424,7 @@ function confDurText(s,now,short){const d=confDur(s,now),sp=short?'':' ';if(conf
  return d.y?(d.m?`${d.y}${sp}y ${d.m}${sp}m`:`${d.y}${sp}y`):`${d.m}${sp}m`}
 function renderConfList(){if(!CONF){loadConf();return '<div class="empty">Loading conflict data…</div>'}if(CONF.failed||!CONF.conflicts.length)return NOINFO;const now=new Date(),deaths=c=>c.tierBasis&&c.tierBasis.deaths!=null?c.tierBasis.deaths:-1;
  return CONF_TIERS.map(([k,t])=>{const L=CONF.conflicts.filter(c=>c.tier===k).sort(k==='frozen'?(a,b)=>String(a.start&&a.start.date).localeCompare(String(b.start&&b.start.date)):(a,b)=>deaths(b)-deaths(a));if(!L.length)return '';
-  return `<div class="aset">${t}</div>`+L.map(c=>`<button class="item cf${S.conf.sel===c.id?' on':''}" data-conf="${esc(c.id)}" style="--c:${CONF_FILL[k]||CONF_GREY}"><span class="bar ${k}"></span><span class="cfn">${esc(c.name)}</span><small>${c.start&&c.start.date?esc(confDurText(c.start.date,now,true)):''}</small></button>`).join('')}).join('')}
+  return `<div class="aset">${t}</div>`+L.map(c=>`<button class="item cf${S.conf.sel===c.id?' on':''}" data-conf="${esc(c.id)}" style="--c:${CONF_FILL[k]||CONF_GREY}"><span class="bar ${k}"></span><span class="cfn">${esc(c.name)}</span><small>${c.start&&c.start.date?(c.stopped?'stopped':esc(confDurText(c.start.date,now,true))):''}</small></button>`).join('')}).join('')}
 /* 45-degree bands in the given colours (null = clear), 10 colour-layer px each; finer for the detail overlay, as allyPattern */
 const CONF_PAT=new Map();
 function confPattern(x,k,cols){const r=k>=1?1:Math.min(16,Math.ceil(1.2/k)),key=(x===MAP.ctx?'m':'d')+cols.join()+'|'+r;let p=CONF_PAT.get(key);if(p)return p;
@@ -1468,7 +1484,7 @@ function confArcs(c){const A=[];if(!c||!c.centre)return A;const [el,ea]=c.centre
  for(const b of c.backers||[]){const f=S.byName[b.n];if(!f)continue;const P=PLACES.D&&PLACES.D[b.n],[l,a]=P&&(P.k||P.g)||f.properties.c,s=confSide(c,b.side),p=s&&s.parties&&s.parties[0];
   A.push({startLat:a,startLng:l,endLat:ea,endLng:el,col:confSideCol(c,s),alpha:.9,conf:true,id:c.id,lbl:`${b.n} → ${p?p.name:'side '+b.side} (${b.kind})`})}return A}
 function confSetArcs(c){const A=c?confArcs(c):[];world.arcsData(A);ARC.set(A)}
-async function openConflict(id,go=true){await loadConf();const c=CONF&&CONF.byId&&CONF.byId[id];if(!c)return;
+async function openConflict(id,go=true){await loadConf();const c=CONF&&CONF.byId&&CONF.byId[id];if(!c)return;id=c.id;
  const prev=S.country,hadS=S.story;ARMS.hide();if(S.ally)S.ally.sel=null;S.country=null;S.story=null;world.htmlElementsData([]);
  S.conf.sel=id;S.conf.areas=undefined;S.conf.areasReady=false;
  $('#sidehead').textContent='CONFLICT';$('#card').innerHTML=typeof confCardHTML==='function'?confCardHTML(c):`<h2>${esc(c.name)}</h2>`;openSide();renderList();
@@ -1488,16 +1504,17 @@ function confDate(s){const p=confParse(s);return p.prec>=3?`${p.d} ${CONF_M[p.m-
 const confLnk=(u,t='source ↗')=>u?` <a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`:'';
 const confSideName=(c,id)=>{const s=confSide(c,id),p=s&&s.parties&&s.parties[0];return p?p.name:'side '+id};
 /* stories in the loaded news days tagged with this conflict, newest day first */
-function confStories(id){const o=[];((S.news&&S.news.days)||[]).forEach((d,i)=>{for(const st of d.stories||[])if((st.conflict||[]).includes(id))o.push({date:d.date,day:i,story:st})});return o}
+function confStories(id){const o=[];((S.news&&S.news.days)||[]).forEach((d,i)=>{for(const st of d.stories||[])if((st.conflict||[]).some(t=>t===id||(CONF&&CONF.aliases||{})[t]===id))o.push({date:d.date,day:i,story:st})});return o}
 function confCardHTML(c){const now=new Date(),ct=c.control||{},col=c.tier==='frozen'?CONF_GREY:'#ff4d4d';
  let h=`<div class="cat" style="--c:${col}"><i></i>${CONF_TIERN[c.tier]||''}${c.type?' · '+esc(c.type.toUpperCase()):''}</div><h2>${esc(c.name)}</h2>
- <div class="coord">${c.start&&c.start.date?`since ${esc(confDate(c.start.date))}${c.start.label?' ('+esc(c.start.label)+')':''} · ${esc(confDurText(c.start.date,now,false))}${confLnk(c.start.src)}`:'Start: No information'}</div>`;
+ <div class="coord">${c.start&&c.start.date?`since ${esc(confDate(c.start.date))}${c.start.label?' ('+esc(c.start.label)+')':''} ${c.stopped?'':'· '+esc(confDurText(c.start.date,now,false))}${confLnk(c.start.src)}`:'Start: No information'}</div>`;
+ if(c.stopped)h+=`<div class="dim">Fighting stopped ${esc(confDate(c.stopped.date))}: ${esc(c.stopped.text)}${confLnk(c.stopped.src)}. Listed because of its deaths in ${esc((c.tierBasis||{}).period||'the counted year')}.</div>`;
  for(const [k,l] of [['phase','Current phase'],['roots','Roots']])if(c[k]&&c[k].date)h+=`<div class="dim">${l}: ${esc(confDate(c[k].date))}${c[k].label?' · '+esc(c[k].label):''}${confLnk(c[k].src)}</div>`;
  if(c.summary)h+=`<p>${esc(c.summary)}${confLnk((c.summarySrc||[])[0])}</p>`;
  h+=`<div class="lbl">SIDES</div>`;
  if(c.sides&&c.sides.length){h+=`<div class="csides">`+c.sides.map(s=>`<div class="cside" style="--c:${confSideCol(c,s)};border-top-color:${confSideCol(c,s)}"><b>${(s.parties||[]).map(p=>esc(p.name)).join('<br>')||'No information'}</b>${(c.backers||[]).filter(b=>b.side===s.id).map(b=>`<small>+ ${esc(b.n)} (${esc(b.kind)})</small>`).join('')}</div>`).join('')+`</div>`;
   const bs=c.sides.filter(s=>(s.role==='red'||s.role==='blue')&&s.basis);
-  h+=bs.length?bs.map(s=>`<div class="dim">Colours · ${esc(confSideName(c,s.id))}: ${esc(s.basis)}${confLnk(s.basisSrc)}</div>`).join(''):''}
+  h+=bs.length?bs.map(s=>`<div class="dim">Colours${s.editorial?' · Socialist analysis, opinion':''} · ${esc(confSideName(c,s.id))}: ${esc(s.basis)}${confLnk(s.basisSrc)}</div>`).join(''):''}
  else h+=NOINFO;
  h+=`<div class="lbl">CONTROL${ct.asOf&&ct.method!=='none'?' · AS OF '+esc(confDate(ct.asOf).toUpperCase()):''}</div>`;
  if(ct.method==='none'||!ct.method||S.conf.areas===null)h+=NOINFO;
@@ -1506,15 +1523,17 @@ function confCardHTML(c){const now=new Date(),ct=c.control||{},col=c.tier==='fro
   for(const r of ct.shares||[])h+=`<div class="crow"><span>Held by ${esc(confSideName(c,r.side))}<small>computed from the source map</small></span><b>${nf(r.pct,1)}% of ${esc(r.of)}</b></div>`}
  const cas=(c.casualties||[]).slice().sort((a,b)=>Object.keys(CONF_CAS).indexOf(a.type)-Object.keys(CONF_CAS).indexOf(b.type));
  h+=`<div class="lbl">CASUALTIES</div>`+(cas.length?cas.map(r=>`<div class="crow"><span>${esc(CONF_CAS[r.type]||r.type)}<small>${esc(r.period||'')}${r.asOf?' · as of '+esc(confDate(r.asOf)):''}</small></span><b>${r.value!=null?nf(r.value):r.high!=null?nf(r.low)+'–'+nf(r.high):'at least '+nf(r.low)}</b>${confLnk(r.src,(r.srcName||'source')+' ↗')}</div>`).join(''):NOINFO);
+ if((c.records||[]).length>1)h+=`<div class="dim">UCDP counts this war as ${c.records.length} conflicts, added up here: ${c.records.map(r=>`<a href="${esc(r.src)}" target="_blank" rel="noopener">${nf(r.deaths)}</a>`).join(' + ')}</div>`;
  h+=`<div class="lbl">DIRECT BACKERS</div>`+((c.backers||[]).length?c.backers.map(b=>`<div class="crow"><span>${esc(b.n)} → ${esc(confSideName(c,b.side))}<small>${esc(b.kind)}${b.from?' · since '+esc(confDate(b.from)):''}${b.to?' · until '+esc(confDate(b.to)):''}</small></span>${confLnk(b.src)}</div>`).join(''):NOINFO);
  h+=`<div class="lbl">SUPPORT (SOURCED)</div>`+((c.support||[]).length?c.support.map(r=>`<div class="crow"><span>${esc(r.n)} → ${esc(confSideName(c,r.side))}<small>${esc(r.kind||'')}${r.alleged?' (alleged)':''}</small></span>${confLnk(r.src)}</div>`).join(''):NOINFO);
  h+=cmtFor('conflicts',c.id);
  const st=confStories(c.id);
  h+=`<div class="lbl">RELATED NEWS</div>`+(st.length?st.map(o=>`<button class="item" data-conf-story="${o.day}|${esc(o.story.id)}" style="--c:${CATS[o.story.cat]?CATS[o.story.cat].c:'#fff'};padding-inline:0"><span class="bar"></span><span><h3>${esc(o.story.headline)}</h3><span class="meta"><span>${esc(o.story.place)} · ${esc(o.date)}</span></span></span></button>`).join(''):'<div class="empty">No stories about this conflict in the last 7 days.</div>');
  h+=`<div class="lbl">SOURCES</div><div class="src">${(c.sources||[]).map(u=>{let host=u;try{host=new URL(u).hostname.replace(/^www\./,'')}catch(e){}return `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(host)}<span>open ↗</span></a>`}).join('')||NOINFO}</div>`;
+ if(c.checked)h+=`<div class="dim">Last researched ${esc(confDate(c.checked))}. Battle deaths update monthly.</div>`;
  return h}
 /* the story card's links to its conflicts; ids not in conflicts.json (a conflict that ended) are left out */
-function confLinks(s){return (s.conflict||[]).map(id=>CONF&&CONF.byId&&CONF.byId[id]).filter(Boolean).map(c=>`<button class="ct cfl" style="--c:#ff4d4d" data-conf-go="${esc(c.id)}">→ CONFLICT · ${esc(c.name)}</button>`).join('')}
+function confLinks(s){return [...new Set((s.conflict||[]).map(id=>CONF&&CONF.byId&&CONF.byId[id]).filter(Boolean))].map(c=>`<button class="ct cfl" style="--c:#ff4d4d" data-conf-go="${esc(c.id)}">→ CONFLICT · ${esc(c.name)}</button>`).join('')}
 function confStoryLinks(s){if(!(s.conflict||[]).length)return '';if(!CONF)loadConf().then(()=>{const el=$('#card [data-cfgo]');if(el&&S.story===s)el.innerHTML=confLinks(s)});return `<div class="cfgo cts" data-cfgo>${CONF?confLinks(s):''}</div>`}
 async function confFocus(id){if(S.mode!=='conf')setMode('conf');await loadConf();openConflict(id,true)}
 function confOpenStory(day,id){if(S.mode!=='news')setMode('news');if(day!==S.day&&S.news.days[day])setDay(day);const st=find(id);if(st)openStory(st,true)}
@@ -1539,11 +1558,13 @@ function elFeat(f){const p=new Path2D(),gm=f.geometry,polys=gm.type==='Polygon'?
 async function loadEl(iso,country){if(ELC[iso])return ELC[iso];const [g,d]=await Promise.all([fetch(`data/regions/${iso}.json`).then(r=>r.ok?r.json():{features:[]}).catch(()=>({features:[]})),fetch(`data/elections/${iso}.json`).then(r=>r.json())]);
  g.features.forEach(elFeat);const cf=S.byName[country];g.nat=cf?elFeat({type:'Feature',properties:{id:'_nat',n:country,c:cf.properties.c},geometry:cf.geometry}):null;
  return ELC[iso]={g,d}}
-const elLabel=(iso,k)=>k==='legislative'?'Legislative':iso==='PRI'?'Governor':'Presidential';
+/* the button and legend name; upper houses not called a senate say so */
+const elLabel=(iso,k)=>k==='referendum'?'Referendum':k==='legislative'?'Legislative':k==='senate'?(/^(CHE|JPN|MMR)$/.test(iso)?'Upper house':'Senate'):iso==='PRI'?'Governor':'Presidential';
 function elPrep(){const E=S.el,el=E.d[E.kind],nat={};for(const p of el.national)nat[p.short]=p;E.nat=nat;E.el=el;
  E.natOnly=!Object.keys(el.regions||{}).length;const regs=E.natOnly?{_nat:{results:el.national,total:el.national.reduce((s,p)=>s+(p.votes||0),0)||null}}:el.regions;
- E.regs=(E.natOnly?(E.g.nat?[E.g.nat]:[]):E.g.features).map(f=>{const r=regs[f.properties.id];if(!r||!r.results||!r.results.length)return{f,path:f.path,col:null};
-  const w=[...r.results].sort((a,b)=>b.pct-a.pct)[0],base=(nat[w.short]||{}).color||'#8b939c',t=Math.max(0,Math.min(1,(w.pct-30)/40));
+ E.regs=(E.natOnly?(E.g.nat?[E.g.nat]:[]):E.g.features).map(f=>{const r=regs[f.properties.id];if(!r||!r.results||!r.results.length)return{f,path:f.path,col:null,off:(el.notUp||[]).includes(f.properties.id)};
+  /* the leader is the largest named party: Others is a pool, not a winner (leaderUnknown: the source hides who leads, so the region stays grey) */
+  const top=[...r.results].sort((a,b)=>b.pct-a.pct),w=(el.leaderUnknown||[]).includes(f.properties.id)?{short:'Others',pct:30}:top.find(p=>p.short!=='Others')||top[0],base=(nat[w.short]||{}).color||'#8b939c',t=Math.max(0,Math.min(1,(w.pct-30)/40));
   return{f,path:f.path,r,w,col:mix('#1b2128',base,.45+.55*t),t}});
  const won={};for(const g of E.regs)if(g.w)won[g.w.short]=(won[g.w.short]||0)+1;E.won=Object.entries(won).sort((a,b)=>b[1]-a[1])}
 async function startEl(country,kind){const ix=ELX&&ELX[country];if(!ix)return;
@@ -1676,15 +1697,19 @@ function regionAt(lat,lng){const E=S.el;if(!E||!E.regs)return null;
   for(const poly of g.f.polys)if(inRing(poly[0],L,lat)&&!poly.slice(1).some(h=>inRing(h,L,lat)))return g}}return null}
 function elLegend(){const E=S.el;if(!E)return '';const el=E.el;
  return `<div class="elg ell"><div class="ellh"><b>${esc(el.name)}</b><button class="elx" data-elexit aria-label="Close results map">✕</button></div>
-  <span>${esc(elLabel(E.iso,E.kind))}${el.vote?' · '+esc(el.vote.replace(/\s*\(.*$/,'').slice(0,48)):''}${el.round?' · '+esc(el.round):''}</span>
-  <div class="ellw">${(E.natOnly?E.el.national.filter(p=>p.short!=='Others').slice(0,6).map(p=>[p.short,nf(p.pct,1)+'%']):E.won.slice(0,6)).map(([s,n])=>`<span><i style="background:${esc((E.nat[s]||{}).color||'#8b939c')}"></i>${esc(s)} <em>${n}</em></span>`).join('')}</div>
+  <span>${esc(elLabel(E.iso,E.kind))}${el.vote?' · '+esc(el.vote.replace(/\s*\(.*$/,'').slice(0,48)):''}${el.round?' · '+esc(el.round):''}${el.outcome?' · '+esc(el.outcome)+(el.turnout!=null?' · turnout '+nf(el.turnout,1)+'%':''):''}</span>
+  ${el.question?`<span class="elq">${esc(el.question)}</span>`:''}${E.kind==='referendum'&&!E.natOnly?`<span>National: ${el.national.slice(0,4).map(p=>`${esc(p.short)} ${nf(p.pct,1)}%`).join(' · ')}</span>`:''}
+  ${el.caveat?`<span class="elcav">⚠ ${esc(el.caveat)}</span>`:''}<div class="ellw">${(E.natOnly?E.el.national.filter(p=>p.short!=='Others').slice(0,6).map(p=>[p.short,nf(p.pct,1)+'%']):E.won.slice(0,6)).map(([s,n])=>`<span><i style="background:${esc((E.nat[s]||{}).color||'#8b939c')}"></i>${esc(s)} <em>${n}</em></span>`).join('')}</div>
   <div class="eramp" style="background:linear-gradient(90deg,#3a4149,#8b939c)"></div><div class="elr"><span>Lead share 30%</span><span>70%+</span></div>
-  <span class="end">${E.natOnly?'National results only (no regional breakdown) · '+(mobile()?'Tap':'Hover')+' the country':(mobile()?'Tap':'Hover')+' a region for full results'}</span></div>`}
+  <span class="end">${E.natOnly?'National results only (no regional breakdown) · '+(mobile()?'Tap':'Hover')+' the country':(mobile()?'Tap':'Hover')+' a region for full results'}</span>${elSrc(el)}</div>`}
+/* where the shown figures come from: official / Wikipedia / the site's name, linked to the page used */
+function elSrc(el){let h;try{const u=new URL(el.src);if(!/^https?:$/.test(u.protocol))return '';h=u.hostname.replace(/^www\./,'')}catch(e){return ''}
+ return `<span class="elsrc">Source: <a href="${esc(el.src)}" target="_blank" rel="noopener">${el.sourceType==='wikipedia'?'Wikipedia':(el.sourceType==='official'?'official · ':'')+esc(h)}</a></span>`}
 /* tooltip */
 const tip=document.createElement('div');tip.id='eltip';tip.hidden=true;document.body.appendChild(tip);
 function hideTip(){tip.hidden=true}
 function showTip(g,cx,cy){const E=S.el;if(!g||!E){hideTip();return}const n=g.f.properties.n;
- if(!g.r){tip.innerHTML=`<b>${esc(n)}</b><div class="noinfo" style="margin:6px 0 0">No information</div>`}
+ if(!g.r){tip.innerHTML=`<b>${esc(n)}</b><div class="noinfo" style="margin:6px 0 0">${g.off?'No seats up for election in this round':'No information'}</div>`}
  else{const res=[...g.r.results].sort((a,b)=>b.pct-a.pct);
   tip.innerHTML=`<b>${esc(n)}</b><small>${esc(E.el.name)}${g.r.total?' · '+nf(g.r.total)+' votes':''}</small>`+res.map(p=>{const N=E.nat[p.short]||{},c=N.color||'#8b939c';
    return `<div class="tr" title="${esc(N.party||p.short)}"><i style="background:${esc(c)}"></i><span>${esc(N.candidate||p.short)}${N.candidate?` <em>${esc(p.short)}</em>`:''}</span>${p.votes!=null?`<small>${nf(p.votes)}</small>`:'<small></small>'}<b>${nf(p.pct,1)}%</b><u style="width:${Math.min(100,p.pct)}%;background:${esc(c)}"></u></div>`}).join('')}

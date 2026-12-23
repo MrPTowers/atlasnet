@@ -1,0 +1,522 @@
+{
+ "iso3": "MEX",
+ "country": "Mexico",
+ "referendum": {
+  "name": "2022 presidential recall referendum",
+  "date": "2022-04-10",
+  "question": "Should President López Obrador's mandate be revoked for loss of confidence, or should he serve out his term?",
+  "turnout": 17.78,
+  "rule": "40% turnout needed; a recall also needs a majority of valid votes",
+  "outcome": "not valid",
+  "others": [],
+  "context": "Most opposition parties urged voters to abstain",
+  "contextSource": "https://www.wilsoncenter.org/article/lessons-mexicos-recall-vote",
+  "newerUncertified": "",
+  "certified": "2022-04-27, Electoral Tribunal of the Federal Judiciary (TEPJF), Sala Superior",
+  "sourceType": "official",
+  "national": [
+   {
+    "party": "Remain in office until the term ends",
+    "short": "Remain",
+    "pct": 93.45,
+    "votes": 15159323
+   },
+   {
+    "party": "Revoke the mandate for loss of confidence",
+    "short": "Revoke",
+    "pct": 6.55,
+    "votes": 1063209
+   }
+  ],
+  "regions": {
+   "MX-AGU": {
+    "total": 95178,
+    "results": [
+     {
+      "short": "Remain",
+      "pct": 89.02,
+      "votes": 84731
+     },
+     {
+      "short": "Revoke",
+      "pct": 10.98,
+      "votes": 10447
+     }
+    ]
+   },
+   "MX-BCN": {
+    "total": 380662,
+    "results": [
+     {
+      "short": "Remain",
+      "pct": 93.59,
+      "votes": 356268
+     },
+     {
+      "short": "Revoke",
+      "pct": 6.41,
+      "votes": 24394
+     }
+    ]
+   },
+   "MX-BCS": {
+    "total": 87008,
+    "results": [
+     {
+      "short": "Remain",
+      "pct": 94.35,
+      "votes": 82090
+     },
+     {
+      "short": "Revoke",
+      "pct": 5.65,
+      "votes": 4918
+     }
+    ]
+   },
+   "MX-CAM": {
+    "total": 181238,
+    "results": [
+     {
+      "short": "Remain",
+      "pct": 96.48,
+      "votes": 174865
+     },
+     {
+      "short": "Revoke",
+      "pct": 3.52,
+      "votes": 6373
+     }
+    ]
+   },
+   "MX-COA": {
+    "total": 350933,
+    "results": [
+     {
+      "short": "Remain",
+      "pct": 95.51,
+      "votes": 335192
+     },
+     {
+      "short": "Revoke",
+      "pct": 4.49,
+      "votes": 15741
+     }
+    ]
+   },
+   "MX-COL": {
+    "total": 85360,
+    "results": [
+     {
+      "short": "Remain",
+      "pct": 95.37,
+      "votes": 81407
+     },
+     {
+      "short": "Revoke",
+      "pct": 4.63,
+      "votes": 3953
+     }
+    ]
+   },
+   "MX-CHP": {
+    "total": 1188814,
+    "results": [
+     {
+      "short": "Remain",
+      "pct": 96.43,
+      "votes": 1146335
+     },
+     {
+      "short": "Revoke",
+      "pct": 3.57,
+      "votes": 42479
+     }
+    ]
+   },
+   "MX-CHH": {
+    "total": 334176,
+    "results": [
+     {
+      "short": "Remain",
+      "pct": 92.28,
+      "votes": 308377
+     },
+     {
+      "short": "Revoke",
+      "pct": 7.72,
+      "votes": 25799
+     }
+    ]
+   },
+   "MX-DIF": {
+    "total": 1481094,
+    "results": [
+     {
+      "short": "Remain",
+      "pct": 89.49,
+      "votes": 1325503
+     },
+     {
+      "short": "Revoke",
+      "pct": 10.51,
+      "votes": 155591
+     }
+    ]
+   },
+   "MX-DUR": {
+    "total": 143099,
+    "results": [
+     {
+      "short": "Remain",
+      "pct": 93.12,
+      "votes": 133250
+     },
+     {
+      "short": "Revoke",
+      "pct": 6.88,
+      "votes": 9849
+     }
+    ]
+   },
+   "MX-GUA": {
+    "total": 422595,
+    "results": [
+     {
+      "short": "Remain",
+      "pct": 90.42,
+      "votes": 382128
+     },
+     {
+      "short": "Revoke",
+      "pct": 9.58,
+      "votes": 40467
+     }
+    ]
+   },
+   "MX-GRO": {
+    "total": 611886,
+    "results": [
+     {
+      "short": "Remain",
+      "pct": 97.24,
+      "votes": 595028
+     },
+     {
+      "short": "Revoke",
+      "pct": 2.76,
+      "votes": 16858
+     }
+    ]
+   },
+   "MX-HID": {
+    "total": 448582,
+    "results": [
+     {
+      "short": "Remain",
+      "pct": 94.84,
+      "votes": 425421
+     },
+     {
+      "short": "Revoke",
+      "pct": 5.16,
+      "votes": 23161
+     }
+    ]
+   },
+   "MX-JAL": {
+    "total": 549036,
+    "results": [
+     {
+      "short": "Remain",
+      "pct": 88.57,
+      "votes": 486279
+     },
+     {
+      "short": "Revoke",
+      "pct": 11.43,
+      "votes": 62757
+     }
+    ]
+   },
+   "MX-MEX": {
+    "total": 1936968,
+    "results": [
+     {
+      "short": "Remain",
+      "pct": 90.38,
+      "votes": 1750622
+     },
+     {
+      "short": "Revoke",
+      "pct": 9.62,
+      "votes": 186346
+     }
+    ]
+   },
+   "MX-MIC": {
+    "total": 491482,
+    "results": [
+     {
+      "short": "Remain",
+      "pct": 93.66,
+      "votes": 460331
+     },
+     {
+      "short": "Revoke",
+      "pct": 6.34,
+      "votes": 31151
+     }
+    ]
+   },
+   "MX-MOR": {
+    "total": 272883,
+    "results": [
+     {
+      "short": "Remain",
+      "pct": 94.4,
+      "votes": 257605
+     },
+     {
+      "short": "Revoke",
+      "pct": 5.6,
+      "votes": 15278
+     }
+    ]
+   },
+   "MX-NAY": {
+    "total": 176889,
+    "results": [
+     {
+      "short": "Remain",
+      "pct": 95.72,
+      "votes": 169317
+     },
+     {
+      "short": "Revoke",
+      "pct": 4.28,
+      "votes": 7572
+     }
+    ]
+   },
+   "MX-NLE": {
+    "total": 442957,
+    "results": [
+     {
+      "short": "Remain",
+      "pct": 84.36,
+      "votes": 373693
+     },
+     {
+      "short": "Revoke",
+      "pct": 15.64,
+      "votes": 69264
+     }
+    ]
+   },
+   "MX-OAX": {
+    "total": 697381,
+    "results": [
+     {
+      "short": "Remain",
+      "pct": 96.54,
+      "votes": 673278
+     },
+     {
+      "short": "Revoke",
+      "pct": 3.46,
+      "votes": 24103
+     }
+    ]
+   },
+   "MX-PUE": {
+    "total": 900926,
+    "results": [
+     {
+      "short": "Remain",
+      "pct": 93.34,
+      "votes": 840964
+     },
+     {
+      "short": "Revoke",
+      "pct": 6.66,
+      "votes": 59962
+     }
+    ]
+   },
+   "MX-QUE": {
+    "total": 184857,
+    "results": [
+     {
+      "short": "Remain",
+      "pct": 90.5,
+      "votes": 167288
+     },
+     {
+      "short": "Revoke",
+      "pct": 9.5,
+      "votes": 17569
+     }
+    ]
+   },
+   "MX-ROO": {
+    "total": 284002,
+    "results": [
+     {
+      "short": "Remain",
+      "pct": 95.88,
+      "votes": 272302
+     },
+     {
+      "short": "Revoke",
+      "pct": 4.12,
+      "votes": 11700
+     }
+    ]
+   },
+   "MX-SLP": {
+    "total": 334368,
+    "results": [
+     {
+      "short": "Remain",
+      "pct": 93.52,
+      "votes": 312691
+     },
+     {
+      "short": "Revoke",
+      "pct": 6.48,
+      "votes": 21677
+     }
+    ]
+   },
+   "MX-SIN": {
+    "total": 424247,
+    "results": [
+     {
+      "short": "Remain",
+      "pct": 96.73,
+      "votes": 410362
+     },
+     {
+      "short": "Revoke",
+      "pct": 3.27,
+      "votes": 13885
+     }
+    ]
+   },
+   "MX-SON": {
+    "total": 297319,
+    "results": [
+     {
+      "short": "Remain",
+      "pct": 95.88,
+      "votes": 285060
+     },
+     {
+      "short": "Revoke",
+      "pct": 4.12,
+      "votes": 12259
+     }
+    ]
+   },
+   "MX-TAB": {
+    "total": 619936,
+    "results": [
+     {
+      "short": "Remain",
+      "pct": 98.46,
+      "votes": 610385
+     },
+     {
+      "short": "Revoke",
+      "pct": 1.54,
+      "votes": 9551
+     }
+    ]
+   },
+   "MX-TAM": {
+    "total": 484598,
+    "results": [
+     {
+      "short": "Remain",
+      "pct": 94.9,
+      "votes": 459874
+     },
+     {
+      "short": "Revoke",
+      "pct": 5.1,
+      "votes": 24724
+     }
+    ]
+   },
+   "MX-TLA": {
+    "total": 238172,
+    "results": [
+     {
+      "short": "Remain",
+      "pct": 94.33,
+      "votes": 224656
+     },
+     {
+      "short": "Revoke",
+      "pct": 5.67,
+      "votes": 13516
+     }
+    ]
+   },
+   "MX-VER": {
+    "total": 1549219,
+    "results": [
+     {
+      "short": "Remain",
+      "pct": 95.33,
+      "votes": 1476850
+     },
+     {
+      "short": "Revoke",
+      "pct": 4.67,
+      "votes": 72369
+     }
+    ]
+   },
+   "MX-YUC": {
+    "total": 351595,
+    "results": [
+     {
+      "short": "Remain",
+      "pct": 96.12,
+      "votes": 337959
+     },
+     {
+      "short": "Revoke",
+      "pct": 3.88,
+      "votes": 13636
+     }
+    ]
+   },
+   "MX-ZAC": {
+    "total": 166833,
+    "results": [
+     {
+      "short": "Remain",
+      "pct": 91.64,
+      "votes": 152888
+     },
+     {
+      "short": "Revoke",
+      "pct": 8.36,
+      "votes": 13945
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://te.gob.mx/media/SentenciasN/pdf/Superior/SUP-JIN-0001-2022.pdf",
+   "https://docs.mexico.justia.com/recursos/covid-19/2022-05-27/tribunal-electoral-del-poder-judicial-de-la-federacion-01.pdf"
+  ],
+  "notes": "National figures: TEPJF Sala Superior ruling SUP-JIN-1/2022 (te.gob.mx): revoke 1,063,209, remain 15,159,323, null 280,104 (1.70%), total 16,502,636, turnout 17.7785% of 92,823,216 (the ruling's percentages include null votes; ours are of valid votes). The ballot offered two named options, not Yes/No, so each is listed by name. States: per-district table of the TEPJF final computation as published in the DOF of 27 May 2022, read from a Justia copy of the DOF page (dof.gob.mx did not answer), summed by state with a script; 300 districts, and states plus the 8,287 votes cast abroad equal the national totals exactly. MX-DIF is Mexico City; MX-X01~ is an unnamed map shape with no figures. No later national referendum found (web search; the 2027/2028 recall has not been held)."
+ },
+ "referendum_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

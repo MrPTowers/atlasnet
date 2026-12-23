@@ -1,0 +1,73 @@
+{
+ "iso3": "ISL",
+ "country": "Iceland",
+ "referendum": {
+  "name": "2026 Icelandic referendum on resuming EU accession negotiations",
+  "date": "2026-08-29",
+  "question": "Should Iceland resume accession negotiations with the European Union?",
+  "turnout": 82.57,
+  "rule": "",
+  "outcome": "advisory",
+  "others": [],
+  "context": "",
+  "contextSource": "",
+  "newerUncertified": "",
+  "certified": "2026-09-22, National Electoral Commission (Landskjörstjórn)",
+  "sourceType": "official",
+  "national": [
+   {
+    "party": "Yes",
+    "short": "Yes",
+    "pct": 47.16,
+    "votes": 105338
+   },
+   {
+    "party": "No",
+    "short": "No",
+    "pct": 52.84,
+    "votes": 118047
+   }
+  ],
+  "regions": {
+   "IS-0": {
+    "total": 76769,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 56.02,
+      "votes": 43004
+     },
+     {
+      "short": "No",
+      "pct": 43.98,
+      "votes": 33765
+     }
+    ]
+   },
+   "IS-1": {
+    "total": 67689,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 46.95,
+      "votes": 31779
+     },
+     {
+      "short": "No",
+      "pct": 53.05,
+      "votes": 35910
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://island.is/s/landskjorstjorn/frett/landskjorstjorn-tilkynnir-nidurstodu-thjodaratkvaedagreidslu",
+   "https://assets.ctfassets.net/8k0h54kbe6bj/79iCOCyZXCBCCV8k6jz0QG/5ef76afbf75aebefad481fdc853f5ae3/0ae957db-7952-4e0b-bfbc-5992a7fdcbb4.pdf",
+   "https://en.wikipedia.org/wiki/2026_Icelandic_European_Union_membership_negotiations_referendum"
+  ],
+  "notes": "Advisory (Election Act art. 123(3)); No won with 52.8%. Electorate 272,543, 225,031 votes cast, blank or invalid 1,646 (0.7%). Figures from the commission announcement and its election report. Regions, as for the Althing map: IS-0 Reykjavík = Reykjavík North + South; IS-1 Höfuðborgarsvæði = Southwest constituency; together 64.7% of valid votes. The other seven map regions cross the remaining three constituencies and are not filled. Wikipedia gives 22,226 Yes for Reykjavík North; the official report gives 22,266, which adds up to the national total and is used."
+ },
+ "referendum_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

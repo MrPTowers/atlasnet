@@ -1,0 +1,57 @@
+{
+ "iso3": "PLW",
+ "country": "Palau",
+ "legislative": null,
+ "presidential": {
+  "name": "2024 Palauan presidential election",
+  "date": "2024-11-05",
+  "round": "single round (outright winner, no runoff)",
+  "certified": "date not found; the Palau Election Commission 'Election Full Summary' (all 16 of 16 precincts incl. absentee/early reporting, generated 13 Nov 2024) is headed UNOFFICIAL RESULTS; no later final report found",
+  "national": [
+   {
+    "party": "Surangel Whipps Jr.",
+    "short": "Whipps",
+    "candidate": "Surangel Whipps Jr.",
+    "pct": 57.74,
+    "votes": 5626,
+    "color": "#FF9F1C",
+    "colorGuess": true
+   },
+   {
+    "party": "Thomas Remengesau Jr.",
+    "short": "Remengesau",
+    "candidate": "Thomas Remengesau Jr.",
+    "pct": 42.11,
+    "votes": 4103,
+    "color": "#7BDFF2",
+    "colorGuess": true
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 0.15,
+    "votes": 15,
+    "color": "#5B636B"
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://drive.google.com/file/d/1MWWk5LTwv0uZxDuF-4BlDFbbUFXOVSk9/view?usp=sharing (Palau Election Commission Election Full Summary PDF, as linked from Wikipedia)",
+   "https://en.wikipedia.org/wiki/2024_Palauan_general_election"
+  ],
+  "notes": "Re-read 2026-12-22. Opened the Palau Election Commission PDF that Wikipedia cites (downloaded from the Drive link, 17 pages). It is an Electionware summary generated 11/13/2024 and headed UNOFFICIAL RESULTS, all 16 of 16 election-day and absentee/early precincts reporting: President Whipps 5,626, Remengesau 4,103, write-ins 15 (10 named write-in lines, incl. 2 for Remengesau), not assigned 4, total votes cast 9,744, overvotes 13, undervotes 70, registered 16,916, turnout 58.09%. These equal the current file; pct 57.74 / 42.11 / 0.15 of the 9,744 valid votes (the PDF's 'Not assigned 4' line is shown separately and is not part of the 9,744). The 5,626 + 4,103 + 15 = 9,744 base is kept. The RNZ article (4,323 vs 3,106) reports partial, unofficial counts and is not used. The PDF gives presidential totals only (single TOTAL column, no state or precinct split), and no state-level presidential results were found on palaugov.pw or Wikipedia, so regions stay {}. No final certification report or date was found; no newer election (next 2028).",
+  "sourceType": "official"
+ },
+ "legislative_reason": "The National Congress (House of Delegates, 16 single-member state seats, and Senate) is elected without political parties: all candidates stand as individuals, so there are no party results to map.",
+ "presidential_reason": "",
+ "changes": [
+  {
+   "election": "presidential",
+   "what": "figures re-verified against Palau Election Commission summary PDF; sourceType set to official, no figure changed",
+   "old": null,
+   "new": null,
+   "source": "https://drive.google.com/file/d/1MWWk5LTwv0uZxDuF-4BlDFbbUFXOVSk9/view?usp=sharing"
+  }
+ ],
+ "checked": "2026-12-22"
+}

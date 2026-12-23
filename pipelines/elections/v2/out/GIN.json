@@ -1,0 +1,66 @@
+{
+ "iso3": "GIN",
+ "country": "Guinea",
+ "presidential": {
+  "name": "2025 Guinean presidential election",
+  "date": "2025-12-28",
+  "round": "single round",
+  "certified": "2026-01-04, Supreme Court of Guinea (validated DGE final proclamation of 30 Dec 2025)",
+  "national": [
+   {
+    "party": "Independent",
+    "short": "Doumbouya",
+    "candidate": "Mamady Doumbouya",
+    "votes": 4594262,
+    "pct": 86.72,
+    "color": "#9AA3AB"
+   },
+   {
+    "party": "Democratic Front of Guinea",
+    "short": "Baldé",
+    "candidate": "Abdoulaye Yéro Baldé",
+    "votes": 349129,
+    "pct": 6.59,
+    "color": "#FF9F1C",
+    "colorGuess": true
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 3.06,
+    "votes": 162188,
+    "color": "#5B636B"
+   },
+   {
+    "party": "Liberal Bloc",
+    "short": "Millimono",
+    "candidate": "Faya Millimono",
+    "votes": 108177,
+    "pct": 2.04,
+    "color": "#297329"
+   },
+   {
+    "party": "Front for the National Alliance",
+    "short": "Camara",
+    "candidate": "Makalé Camara",
+    "votes": 84175,
+    "pct": 1.59,
+    "color": "#E71D36",
+    "colorGuess": true
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_Guinean_presidential_election",
+   "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_guin%C3%A9enne_de_2025",
+   "https://dge.gov.gn/resultats"
+  ],
+  "notes": "Re-read 2026-12-22: every national figure matches Wikipedia (en and fr), which cites the DGE proclamation of the final results on 4 Jan 2026 (video); valid votes 5,297,931, shares of valid votes. Official DGE site (dge.gov.gn/resultats) was opened but publishes no results table, so sourceType is wikipedia. Others = Sylla 46,261 + Nabe 44,102 + Kourouma 29,529 + Keita 27,529 + Tounkara 14,767 = 162,188. No regional breakdown on the official site, en or fr Wikipedia (only a regional map image without figures), so regions is {}. No newer presidential election.",
+  "sourceType": "wikipedia"
+ },
+ "legislative": null,
+ "legislative_reason": "OWNER DECISION NEEDED. The 31 May 2026 National Assembly election was held and the Supreme Court proclaimed final results on 19 Jun 2026 (guineenews.org, read). But the mixed system splits the vote: 49 national-list seats (the ruling GMD did not stand on that list; UMP 636,900 votes etc. per Supreme Court/Guineenews) and 98 constituency seats (GMD 93 seats, 2,354,014 provisional DGE votes, 67.29% per Wikipedia). The list vote alone would show a winner (UMP) with 9 seats while GMD holds 93 of 147; the constituency vote has only provisional DGE totals on Wikipedia. Left null until the owner picks which vote the map should show.",
+ "presidential_reason": "",
+ "changes": [],
+ "checked": "2026-12-22"
+}

@@ -1,0 +1,640 @@
+{
+ "iso3": "GBR",
+ "country": "United Kingdom",
+ "legislative": {
+  "name": "2024 United Kingdom general election",
+  "date": "2024-07-04",
+  "body": "House of Commons",
+  "vote": "single-member constituency (first past the post); constituency votes summed by region",
+  "certified": "2024-07-05, constituency returning officers (declarations; the UK has no single national certification step)",
+  "sourceType": "official",
+  "national": [
+   {
+    "party": "Labour Party",
+    "short": "Lab",
+    "pct": 33.7,
+    "votes": 9708716,
+    "color": "#FF0000"
+   },
+   {
+    "party": "Conservative Party",
+    "short": "Con",
+    "pct": 23.7,
+    "votes": 6828925,
+    "color": "#0087DC"
+   },
+   {
+    "party": "Reform UK",
+    "short": "Reform",
+    "pct": 14.29,
+    "votes": 4117610,
+    "color": "#1EB8D0"
+   },
+   {
+    "party": "Liberal Democrats",
+    "short": "LD",
+    "pct": 12.22,
+    "votes": 3519143,
+    "color": "#FAA61A"
+   },
+   {
+    "party": "Green Party of England and Wales",
+    "short": "Green",
+    "pct": 6.4,
+    "votes": 1843124,
+    "color": "#02A95B"
+   },
+   {
+    "party": "Scottish National Party",
+    "short": "SNP",
+    "pct": 2.52,
+    "votes": 724758,
+    "color": "#FDF38E"
+   },
+   {
+    "party": "Independent",
+    "short": "Ind",
+    "pct": 1.96,
+    "votes": 564042,
+    "color": "#9AA3AB"
+   },
+   {
+    "party": "Sinn Féin",
+    "short": "SF",
+    "pct": 0.73,
+    "votes": 210891,
+    "color": "#d7263d"
+   },
+   {
+    "party": "Plaid Cymru",
+    "short": "PC",
+    "pct": 0.68,
+    "votes": 194811,
+    "color": "#008672"
+   },
+   {
+    "party": "Democratic Unionist Party",
+    "short": "DUP",
+    "pct": 0.6,
+    "votes": 172058,
+    "color": "#D46A4C"
+   },
+   {
+    "party": "Alliance Party of Northern Ireland",
+    "short": "Alliance",
+    "pct": 0.41,
+    "votes": 117191,
+    "color": "#6495ED"
+   },
+   {
+    "party": "Ulster Unionist Party",
+    "short": "UUP",
+    "pct": 0.33,
+    "votes": 94779,
+    "color": "#6CA8C9"
+   },
+   {
+    "party": "Social Democratic and Labour Party",
+    "short": "SDLP",
+    "pct": 0.3,
+    "votes": 86861,
+    "color": "#2AA82C"
+   },
+   {
+    "party": "Traditional Unionist Voice",
+    "short": "TUV",
+    "pct": 0.17,
+    "votes": 48685,
+    "color": "#201863"
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 2.01,
+    "votes": 577746,
+    "color": "#5B636B"
+   }
+  ],
+  "regions": {
+   "GBR-2": {
+    "total": 1319076,
+    "results": [
+     {
+      "short": "Lab",
+      "pct": 36.97,
+      "votes": 487636
+     },
+     {
+      "short": "Con",
+      "pct": 18.19,
+      "votes": 240003
+     },
+     {
+      "short": "Reform",
+      "pct": 16.91,
+      "votes": 223018
+     },
+     {
+      "short": "PC",
+      "pct": 14.77,
+      "votes": 194811
+     },
+     {
+      "short": "LD",
+      "pct": 6.51,
+      "votes": 85911
+     },
+     {
+      "short": "Green",
+      "pct": 4.67,
+      "votes": 61662
+     },
+     {
+      "short": "Ind",
+      "pct": 1.33,
+      "votes": 17593
+     },
+     {
+      "short": "Others",
+      "pct": 0.64,
+      "votes": 8442
+     }
+    ]
+   },
+   "GBR-6": {
+    "total": 2414810,
+    "results": [
+     {
+      "short": "Lab",
+      "pct": 35.28,
+      "votes": 851897
+     },
+     {
+      "short": "SNP",
+      "pct": 30.01,
+      "votes": 724758
+     },
+     {
+      "short": "Con",
+      "pct": 12.73,
+      "votes": 307344
+     },
+     {
+      "short": "LD",
+      "pct": 9.7,
+      "votes": 234228
+     },
+     {
+      "short": "Reform",
+      "pct": 6.96,
+      "votes": 167979
+     },
+     {
+      "short": "Others",
+      "pct": 5.33,
+      "votes": 128604
+     }
+    ]
+   },
+   "GBR-11": {
+    "total": 4351416,
+    "results": [
+     {
+      "short": "Con",
+      "pct": 30.63,
+      "votes": 1332755
+     },
+     {
+      "short": "Lab",
+      "pct": 24.54,
+      "votes": 1067897
+     },
+     {
+      "short": "LD",
+      "pct": 21.86,
+      "votes": 951222
+     },
+     {
+      "short": "Reform",
+      "pct": 14.0,
+      "votes": 609281
+     },
+     {
+      "short": "Green",
+      "pct": 6.89,
+      "votes": 299665
+     },
+     {
+      "short": "Others",
+      "pct": 2.08,
+      "votes": 90596
+     }
+    ]
+   },
+   "GBR-4": {
+    "total": 2425857,
+    "results": [
+     {
+      "short": "Lab",
+      "pct": 33.99,
+      "votes": 824433
+     },
+     {
+      "short": "Con",
+      "pct": 27.59,
+      "votes": 669368
+     },
+     {
+      "short": "Reform",
+      "pct": 18.11,
+      "votes": 439278
+     },
+     {
+      "short": "LD",
+      "pct": 8.84,
+      "votes": 214493
+     },
+     {
+      "short": "Green",
+      "pct": 6.56,
+      "votes": 159140
+     },
+     {
+      "short": "Ind",
+      "pct": 3.18,
+      "votes": 77162
+     },
+     {
+      "short": "Others",
+      "pct": 1.73,
+      "votes": 41983
+     }
+    ]
+   },
+   "GBR-3": {
+    "total": 3092462,
+    "results": [
+     {
+      "short": "Lab",
+      "pct": 44.02,
+      "votes": 1361196
+     },
+     {
+      "short": "Con",
+      "pct": 18.79,
+      "votes": 581099
+     },
+     {
+      "short": "Reform",
+      "pct": 16.56,
+      "votes": 512115
+     },
+     {
+      "short": "LD",
+      "pct": 7.85,
+      "votes": 242662
+     },
+     {
+      "short": "Green",
+      "pct": 7.02,
+      "votes": 217092
+     },
+     {
+      "short": "Ind",
+      "pct": 2.34,
+      "votes": 72452
+     },
+     {
+      "short": "Others",
+      "pct": 3.42,
+      "votes": 105846
+     }
+    ]
+   },
+   "GBR-9": {
+    "total": 2133661,
+    "results": [
+     {
+      "short": "Lab",
+      "pct": 35.33,
+      "votes": 753723
+     },
+     {
+      "short": "Con",
+      "pct": 29.37,
+      "votes": 626568
+     },
+     {
+      "short": "Reform",
+      "pct": 18.91,
+      "votes": 403470
+     },
+     {
+      "short": "LD",
+      "pct": 6.42,
+      "votes": 136929
+     },
+     {
+      "short": "Green",
+      "pct": 6.25,
+      "votes": 133447
+     },
+     {
+      "short": "Ind",
+      "pct": 2.12,
+      "votes": 45202
+     },
+     {
+      "short": "Others",
+      "pct": 1.61,
+      "votes": 34322
+     }
+    ]
+   },
+   "GBR-12": {
+    "total": 3333982,
+    "results": [
+     {
+      "short": "Lab",
+      "pct": 42.97,
+      "votes": 1432622
+     },
+     {
+      "short": "Con",
+      "pct": 20.55,
+      "votes": 685082
+     },
+     {
+      "short": "LD",
+      "pct": 11.02,
+      "votes": 367424
+     },
+     {
+      "short": "Green",
+      "pct": 10.06,
+      "votes": 335479
+     },
+     {
+      "short": "Reform",
+      "pct": 8.68,
+      "votes": 289459
+     },
+     {
+      "short": "Ind",
+      "pct": 4.25,
+      "votes": 141560
+     },
+     {
+      "short": "Others",
+      "pct": 2.47,
+      "votes": 82356
+     }
+    ]
+   },
+   "GBR-8": {
+    "total": 2221947,
+    "results": [
+     {
+      "short": "Lab",
+      "pct": 40.85,
+      "votes": 907767
+     },
+     {
+      "short": "Con",
+      "pct": 22.79,
+      "votes": 506450
+     },
+     {
+      "short": "Reform",
+      "pct": 16.73,
+      "votes": 371658
+     },
+     {
+      "short": "Green",
+      "pct": 7.54,
+      "votes": 167514
+     },
+     {
+      "short": "LD",
+      "pct": 7.13,
+      "votes": 158326
+     },
+     {
+      "short": "Ind",
+      "pct": 2.74,
+      "votes": 60943
+     },
+     {
+      "short": "Others",
+      "pct": 2.22,
+      "votes": 49289
+     }
+    ]
+   },
+   "GBR-10": {
+    "total": 2839319,
+    "results": [
+     {
+      "short": "Con",
+      "pct": 30.62,
+      "votes": 869447
+     },
+     {
+      "short": "Lab",
+      "pct": 29.4,
+      "votes": 834896
+     },
+     {
+      "short": "Reform",
+      "pct": 17.48,
+      "votes": 496237
+     },
+     {
+      "short": "LD",
+      "pct": 13.23,
+      "votes": 375642
+     },
+     {
+      "short": "Green",
+      "pct": 6.89,
+      "votes": 195665
+     },
+     {
+      "short": "Ind",
+      "pct": 1.41,
+      "votes": 39990
+     },
+     {
+      "short": "Others",
+      "pct": 0.97,
+      "votes": 27442
+     }
+    ]
+   },
+   "GBR-5": {
+    "total": 2785430,
+    "results": [
+     {
+      "short": "Con",
+      "pct": 28.21,
+      "votes": 785672
+     },
+     {
+      "short": "LD",
+      "pct": 24.66,
+      "votes": 686921
+     },
+     {
+      "short": "Lab",
+      "pct": 24.49,
+      "votes": 682080
+     },
+     {
+      "short": "Reform",
+      "pct": 13.79,
+      "votes": 384240
+     },
+     {
+      "short": "Green",
+      "pct": 7.42,
+      "votes": 206780
+     },
+     {
+      "short": "Others",
+      "pct": 1.43,
+      "votes": 39737
+     }
+    ]
+   },
+   "GBR-1": {
+    "total": 779840,
+    "results": [
+     {
+      "short": "SF",
+      "pct": 27.04,
+      "votes": 210891
+     },
+     {
+      "short": "DUP",
+      "pct": 22.06,
+      "votes": 172058
+     },
+     {
+      "short": "Alliance",
+      "pct": 15.03,
+      "votes": 117191
+     },
+     {
+      "short": "UUP",
+      "pct": 12.15,
+      "votes": 94779
+     },
+     {
+      "short": "SDLP",
+      "pct": 11.14,
+      "votes": 86861
+     },
+     {
+      "short": "TUV",
+      "pct": 6.24,
+      "votes": 48685
+     },
+     {
+      "short": "Ind",
+      "pct": 3.03,
+      "votes": 23602
+     },
+     {
+      "short": "Others",
+      "pct": 3.3,
+      "votes": 25773
+     }
+    ]
+   },
+   "GBR-7": {
+    "total": 1111540,
+    "results": [
+     {
+      "short": "Lab",
+      "pct": 45.39,
+      "votes": 504569
+     },
+     {
+      "short": "Con",
+      "pct": 20.2,
+      "votes": 224584
+     },
+     {
+      "short": "Reform",
+      "pct": 19.87,
+      "votes": 220875
+     },
+     {
+      "short": "Green",
+      "pct": 6.0,
+      "votes": 66680
+     },
+     {
+      "short": "LD",
+      "pct": 5.88,
+      "votes": 65385
+     },
+     {
+      "short": "Ind",
+      "pct": 1.52,
+      "votes": 16941
+     },
+     {
+      "short": "Others",
+      "pct": 1.13,
+      "votes": 12506
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://electionresults.parliament.uk/general-elections/6",
+   "https://electionresults.parliament.uk/general-elections/6/candidacies.csv"
+  ],
+  "notes": "No newer UK general election (next due by 2029). Official House of Commons Library election-results site (electionresults.parliament.uk) read: party table and candidacies.csv; constituency votes summed by country/English region with python; 4,515 candidacies sum to the official 28,809,340 valid votes. Electoral Commission and Commons Library briefing pages returned 403 (Cloudflare) via curl. Independents = candidates flagged independent (564,042); the Speaker (25,238) is in Others. Green = 'Green Party' (England and Wales) as listed officially (1,843,124); Scottish Greens (92,685) and Green NI are in Others. Regions: East = East of England. Regional party lists show parties with at least 1% in the region; the rest are in Others."
+ },
+ "presidential": null,
+ "presidential_reason": "The UK has no directly elected head of state (monarchy).",
+ "legislative_reason": "",
+ "changes": [
+  {
+   "election": "legislative",
+   "what": "national Green votes/pct",
+   "old": [
+    6.4,
+    1841888
+   ],
+   "new": [
+    6.4,
+    1843124
+   ],
+   "source": "https://electionresults.parliament.uk/general-elections/6"
+  },
+  {
+   "election": "legislative",
+   "what": "national Ind votes/pct",
+   "old": [
+    2.0,
+    564243
+   ],
+   "new": [
+    1.96,
+    564042
+   ],
+   "source": "https://electionresults.parliament.uk/general-elections/6"
+  },
+  {
+   "election": "legislative",
+   "what": "regional figures re-summed from official candidacies.csv for all 12 regions (small differences, e.g. Others, Independents, Greens; region totals differ from old by a few hundred votes)",
+   "old": null,
+   "new": null,
+   "source": "https://electionresults.parliament.uk/general-elections/6/candidacies.csv"
+  }
+ ],
+ "checked": "2026-12-22"
+}

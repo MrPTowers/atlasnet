@@ -1,0 +1,97 @@
+{
+ "id": "united-kingdom-and-united-states-vs-houthi-run-government-of-yemen-north-yemen",
+ "aliases": [],
+ "ucdp": [
+  16099
+ ],
+ "name": "US and UK strikes on Houthi Yemen",
+ "type": "interstate",
+ "countries": [
+  "Yemen"
+ ],
+ "centre": [
+  44.2,
+  15.35
+ ],
+ "start": {
+  "date": "2024-01-11",
+  "label": "US and British forces begin air strikes on Houthi military targets in Yemen",
+  "src": "https://www.gov.uk/government/news/air-strikes-against-houthi-military-targets-in-yemen"
+ },
+ "roots": null,
+ "phase": {
+  "date": "2025-03-15",
+  "label": "US begins an expanded bombing campaign against the Houthis, ended by an Oman-brokered truce in May 2025",
+  "src": "https://www.congress.gov/crs_external_products/IF/HTML/IF12581.html"
+ },
+ "summary": "US and British forces began air strikes on the Houthis in Yemen in January 2024, after Houthi attacks on shipping in the Red Sea. The US widened its bombing in March 2025, and a truce brokered by Oman ended it in May 2025. The Houthis' war with the Yemeni government and Saudi Arabia has its own entry.",
+ "summarySrc": [
+  "https://www.congress.gov/crs_external_products/IF/HTML/IF12581.html",
+  "https://www.gov.uk/government/news/air-strikes-against-houthi-military-targets-in-yemen"
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "role": "grey1",
+   "basis": null,
+   "basisSrc": null,
+   "parties": [
+    {
+     "name": "United Kingdom",
+     "n": "United Kingdom",
+     "kind": "state",
+     "src": "https://ucdp.uu.se/conflict/16099"
+    },
+    {
+     "name": "United States",
+     "n": "United States",
+     "kind": "state",
+     "src": "https://ucdp.uu.se/conflict/16099"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "role": "grey2",
+   "basis": null,
+   "basisSrc": null,
+   "parties": [
+    {
+     "name": "Houthis (Ansar Allah)",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://www.thestar.com.my/news/world/2026/09/24/un-rights-chief-says-civilians-are-bearing-the-brunt-of-fighting-in-yemen"
+    }
+   ]
+  }
+ ],
+ "backers": [],
+ "support": [],
+ "casualties": [],
+ "control": {
+  "method": "none",
+  "asOf": null,
+  "rest": null,
+  "restSrc": null,
+  "srcName": null,
+  "src": null,
+  "licence": null,
+  "areas": []
+ },
+ "sources": [
+  "https://ucdp.uu.se/conflict/16099",
+  "https://www.thestar.com.my/news/world/2026/09/24/un-rights-chief-says-civilians-are-bearing-the-brunt-of-fighting-in-yemen",
+  "https://www.usnews.com/news/world/articles/2026-10-03/yemens-armed-forces-say-it-is-conducting-strikes-against-houthis-in-sanaa",
+  "https://www.aljazeera.com/news/2026/11/28/yemen-governmen-forces-hit-houthi-positions-as-un-warns-of-hunger-crisis",
+  "https://www.gov.uk/government/news/air-strikes-against-houthi-military-targets-in-yemen",
+  "https://www.congress.gov/crs_external_products/IF/HTML/IF12581.html"
+ ],
+ "frozenBasis": null,
+ "checked": "2026-12-05",
+ "notes": "Owner decision: this fighting is not continuing. CRS (updated July 2026) says the US-Houthi truce has held since May 2025; the US declined Saudi requests for strikes in September 2026 (https://tribune.com.pk/story/2628870/trump-declines-saudi-call-for-us-strikes-on-houthis); British jets sent in October 2026 are defensive only (https://www.aljazeera.com/news/2026/10/20/uk-to-deploy-raf-fighter-jets-to-defend-saudi-arabia-from-houthi-attacks). Consider moving it to ended. UCDP's 2023-12-31 start was not used. The 2837 page was read as a summary; the resolution text itself was not.",
+ "stopped": {
+  "date": "2025-05",
+  "text": "US–Houthi truce brokered by Oman, still holding in July 2026",
+  "src": "https://www.congress.gov/crs_external_products/IF/HTML/IF12581.html"
+ }
+}

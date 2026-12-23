@@ -1,0 +1,148 @@
+{
+ "id": "myanmar-civil-war",
+ "aliases": [
+  "myanmar-civil-war-nug-pslf",
+  "myanmar-burma-arakan-army-united-league-of-arakan",
+  "myanmar-kachin-independence-organisation-fighting-the-military-government",
+  "myanmar-burma-karen-conflict-knu-knla-vs-military",
+  "karenni-kayah-state-conflict-junta-vs-knpp"
+ ],
+ "ucdp": [
+  222,
+  223,
+  231,
+  221,
+  253
+ ],
+ "name": "Myanmar civil war",
+ "type": "intrastate",
+ "countries": [
+  "Myanmar"
+ ],
+ "centre": [
+  96.0,
+  21.0
+ ],
+ "start": {
+  "date": "2021-02",
+  "label": "Military coup triggers a nationwide civil war",
+  "src": "https://www.cfr.org/global-conflict-tracker/conflict/rohingya-crisis-myanmar"
+ },
+ "roots": {
+  "date": "1948",
+  "label": "Independence, followed by near-continuous conflict between the state and ethnic minority armed groups",
+  "src": "https://www.aljazeera.com/features/2026/3/27/who-is-fighting-in-myanmars-multi-front-civil-war"
+ },
+ "phase": null,
+ "summary": "Myanmar's military government is fighting the National Unity Government's People's Defence Forces and several ethnic armed organisations. The Arakan Army holds most of Rakhine State, and the main fronts in 2026 also include Kachin and northern Shan, Karen State and Karenni (Kayah) State. No single authoritative source on control was found.",
+ "summarySrc": [
+  "https://www.aljazeera.com/amp/features/2026/3/27/who-is-fighting-in-myanmars-multi-front-civil-war",
+  "https://asiatimes.com/2026/05/myanmars-political-makeover-unmasked-by-revolutionary-reality/",
+  "https://www.aljazeera.com/features/2025/8/23/china-india-watch-as-myanmar-rebels-advance-on-strategic-western-frontier",
+  "https://irrawaddy.com/news/war-against-the-junta/arakan-army-mounts-post-election-battle-for-key-rakhine-towns.html",
+  "https://www.irrawaddy.com/news/burma/heavy-fighting-in-kachin-as-regime-pushes-toward-bhamo.html",
+  "https://www.bnionline.net/en/news/clashes-erupt-four-kachin-state-townships-within-week",
+  "https://www.irrawaddy.com/news/war-against-the-junta/kia-announces-shift-to-defensive-strategy-as-regime-troops-pour-into-kachin-state.html",
+  "https://www.khaosodenglish.com/news/international/2026/05/21/myanmar-military-retakes-thai-border-town-after-siege-forcing-4000-to-flee/",
+  "https://www.irrawaddy.com/news/burma/knu-braces-for-battle-as-myanmar-junta-troops-mass-in-northern-karen-state.html",
+  "https://www.mappr.co/?p=58391",
+  "https://www.iseas.edu.sg/articles-commentaries/iseas-perspective/2026-51-the-karenni-model-wartime-governance-in-contested-territory-by-su-mon-thazin-aung/",
+  "https://www.bnionline.net/en/news/35-civilians-killed-karenni-state-within-one-month-due-military-attacks"
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "role": "grey1",
+   "basis": null,
+   "basisSrc": null,
+   "parties": [
+    {
+     "name": "Myanmar Armed Forces (military government)",
+     "n": "Myanmar",
+     "kind": "state",
+     "src": "https://www.aljazeera.com/amp/features/2026/3/27/who-is-fighting-in-myanmars-multi-front-civil-war"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "role": "grey2",
+   "basis": null,
+   "basisSrc": null,
+   "parties": [
+    {
+     "name": "National Unity Government People's Defense Forces",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://www.aljazeera.com/amp/features/2026/3/27/who-is-fighting-in-myanmars-multi-front-civil-war"
+    },
+    {
+     "name": "Arakan Army (AA) / United League of Arakan (ULA)",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://www.aljazeera.com/features/2025/8/23/china-india-watch-as-myanmar-rebels-advance-on-strategic-western-frontier"
+    },
+    {
+     "name": "Kachin Independence Army",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://ucdp.uu.se/conflict/231"
+    },
+    {
+     "name": "Karen National Union (KNU) and Karen National Liberation Army (KNLA)",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://www.irrawaddy.com/news/burma/knu-braces-for-battle-as-myanmar-junta-troops-mass-in-northern-karen-state.html"
+    },
+    {
+     "name": "Karenni National Progressive Party (Karenni Army)",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://www.mappr.co/?p=58391"
+    }
+   ]
+  }
+ ],
+ "backers": [],
+ "support": [],
+ "casualties": [],
+ "control": {
+  "method": "none",
+  "asOf": null,
+  "rest": null,
+  "restSrc": null,
+  "srcName": "none: no opened source gives dated province-level control",
+  "src": null,
+  "licence": null,
+  "areas": []
+ },
+ "sources": [
+  "https://www.aljazeera.com/amp/features/2026/3/27/who-is-fighting-in-myanmars-multi-front-civil-war",
+  "https://asiatimes.com/2026/05/myanmars-political-makeover-unmasked-by-revolutionary-reality/",
+  "https://www.mappr.co/?p=58391",
+  "https://ucdp.uu.se/conflict/223",
+  "https://www.aljazeera.com/features/2025/8/23/china-india-watch-as-myanmar-rebels-advance-on-strategic-western-frontier",
+  "https://irrawaddy.com/news/war-against-the-junta/arakan-army-mounts-post-election-battle-for-key-rakhine-towns.html",
+  "https://www.irrawaddy.com/?p=154180",
+  "https://ucdp.uu.se/conflict/231",
+  "https://www.irrawaddy.com/news/burma/heavy-fighting-in-kachin-as-regime-pushes-toward-bhamo.html",
+  "https://www.bnionline.net/en/news/clashes-erupt-four-kachin-state-townships-within-week",
+  "https://www.irrawaddy.com/news/war-against-the-junta/kia-announces-shift-to-defensive-strategy-as-regime-troops-pour-into-kachin-state.html",
+  "https://english.dvb.no/kachin-independence-army-resumes-offensive-as-regime-sends-reinforcements-into-kachin-state/",
+  "https://www.khaosodenglish.com/news/international/2026/05/21/myanmar-military-retakes-thai-border-town-after-siege-forcing-4000-to-flee/",
+  "https://www.irrawaddy.com/news/burma/knu-braces-for-battle-as-myanmar-junta-troops-mass-in-northern-karen-state.html",
+  "https://www.bnionline.net/en/node/114699",
+  "https://ispmyanmar.com/wp-content/uploads/2025/07/Map_105_ENG.pdf",
+  "https://ucdp.uu.se/conflict/221",
+  "https://www.thejakartapost.com/world/2026/09/13/myanmar-says-un-envoy-illegitimate-ahead-of-credentials-decision",
+  "https://www.iseas.edu.sg/articles-commentaries/iseas-perspective/2026-51-the-karenni-model-wartime-governance-in-contested-territory-by-su-mon-thazin-aung/",
+  "https://www.irrawaddy.com/news/war-against-the-junta/myanmar-junta-claims-major-gain-in-karenni-counteroffensive.html",
+  "https://www.bnionline.net/en/news/35-civilians-killed-karenni-state-within-one-month-due-military-attacks",
+  "https://www.fortifyrights.org/mya-inv-2026-08-04/",
+  "https://www.cfr.org/global-conflict-tracker/conflict/rohingya-crisis-myanmar",
+  "https://www.aljazeera.com/features/2026/3/27/who-is-fighting-in-myanmars-multi-front-civil-war"
+ ],
+ "frozenBasis": null,
+ "checked": "2026-12-05",
+ "notes": null
+}

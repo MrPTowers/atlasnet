@@ -1,0 +1,50 @@
+{
+ "iso3": "COL",
+ "country": "Colombia",
+ "referendum": {
+  "name": "2018 anti-corruption popular consultation",
+  "date": "2018-08-26",
+  "question": "Cut pay of members of Congress and top officials from 40 to 25 minimum wages?",
+  "turnout": 32.06,
+  "rule": "Binding only if a third of the electoral roll votes (12,140,342) and Yes passes half of valid votes",
+  "outcome": "not valid",
+  "others": [
+   "Q2 full prison terms and no state contracts for the corrupt: Yes 99.57%, No 0.43%",
+   "Q3 standard tender documents: Yes 99.42%, No 0.58%",
+   "Q4 public hearings on budgets: Yes 99.13%, No 0.87%",
+   "Q5 lawmakers must report on their work: Yes 99.61%, No 0.39%",
+   "Q6 elected officials must publish assets and interests: Yes 99.45%, No 0.55%",
+   "Q7 three-term limit in elected bodies: Yes 99.03%, No 0.97%"
+  ],
+  "context": "",
+  "contextSource": "",
+  "newerUncertified": "",
+  "certified": "2018-08-30, Consejo Nacional Electoral, Resolución 2587",
+  "sourceType": "official",
+  "national": [
+   {
+    "party": "Yes",
+    "short": "Yes",
+    "pct": 99.17,
+    "votes": 11437502
+   },
+   {
+    "party": "No",
+    "short": "No",
+    "pct": 0.83,
+    "votes": 95588
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://web.archive.org/web/20181019040937/http://www.cne.gov.co/notificaciones/0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.RESOLUCION%202587.pdf",
+   "https://consultorsalud.com/preguntas-y-condiciones-de-la-consulta-anticorrupcion-decreto-1028-de-2018/",
+   "https://en.wikipedia.org/wiki/2018_Colombian_anti-corruption_referendum",
+   "https://es.wikipedia.org/wiki/Consulta_popular_de_Colombia_de_2025"
+  ],
+  "notes": "National figures from CNE Resolution 2587 (operative part), read from the Internet Archive copy cited by Wikipedia because cne.gov.co did not respond. The PDF is a scan; the Yes/No figures used were checked against its two printed tables and Wikipedia. All seven questions have the same total of ballots (11,674,951), so the first listed question (Q1, pay) is used under the tie rule; by valid votes alone Q3 would be highest. Turnout = 11,674,951 / 36,421,026. Blank and invalid on Q1: 141,861 (1.2%). English Wikipedia's table lists the questions in another order; es.wikipedia has different (pre-final) counts. Regions: none. registraduria.gov.co returned HTTP 403 (not bypassed), mininterior.gov.co did not respond, and no page read gives Yes/No by department (Razón Pública gives only turnout by department). No later national popular vote found (the 2025 labour consultation was repealed before it was held, es.wikipedia)."
+ },
+ "referendum_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

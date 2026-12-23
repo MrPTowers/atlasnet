@@ -1,0 +1,84 @@
+{
+ "id": "philippines-dawlah-islamiyah-maute-group-islamic-state-in-mindanao",
+ "aliases": [],
+ "ucdp": [
+  14275
+ ],
+ "name": "Philippines: Islamic State in Mindanao",
+ "type": "intrastate",
+ "countries": [
+  "Philippines"
+ ],
+ "centre": [
+  124.3,
+  7.8
+ ],
+ "start": {
+  "date": "2017-05-23",
+  "label": "siege of Marawi begins after a raid targeting Isnilon Hapilon; Maute group and Abu Sayyaf respond",
+  "src": "https://www.aljazeera.com/amp/features/2017/10/29/what-happened-in-marawi"
+ },
+ "roots": null,
+ "phase": {
+  "date": "2026-01-23",
+  "label": "ambush in Munai, Lanao del Norte, kills four soldiers; military links it to Maute fighters",
+  "src": "https://www.arabnews.pk/node/2640366"
+ },
+ "summary": "Remnants of the Dawlah Islamiyah-Maute Group, which pledged allegiance to the Islamic State in 2015, fight the Philippine military in Lanao del Sur and nearby Mindanao provinces. On 17 April 2026 security forces killed ten members in a raid in Marantao, Lanao del Sur, including the faction chief. The army says the group now has fewer than 10 members.",
+ "summarySrc": [
+  "https://www.arabnews.pk/node/2640366",
+  "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/04/17/philippines-forces-kill-10-islamist-militants-in-arrest-gunfight"
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "role": "blue",
+   "basis": "The General Assembly accepted the credentials of Philippines's government for its 80th session (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "Government of the Philippines (Armed Forces of the Philippines, Western Mindanao Command, PNP)",
+     "n": "Philippines",
+     "kind": "state",
+     "src": "https://www.arabnews.pk/node/2640366"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "role": "red",
+   "basis": "Armed group fighting the government that holds Philippines's UN seat (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "Dawlah Islamiyah-Maute Group (Islamic State Lanao)",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://www.arabnews.pk/node/2640366"
+    }
+   ]
+  }
+ ],
+ "backers": [],
+ "support": [],
+ "casualties": [],
+ "control": {
+  "method": "none",
+  "asOf": null,
+  "rest": null,
+  "restSrc": null,
+  "srcName": null,
+  "src": null,
+  "licence": null,
+  "areas": []
+ },
+ "sources": [
+  "https://www.arabnews.pk/node/2640366",
+  "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/04/17/philippines-forces-kill-10-islamist-militants-in-arrest-gunfight",
+  "https://www.aljazeera.com/amp/features/2017/10/29/what-happened-in-marawi",
+  "https://www.aljazeera.com/amp/news/2026/9/22/hundreds-flee-homes-in-far-north-cameroon-after-armed-group-raid-kills-15"
+ ],
+ "frozenBasis": null,
+ "checked": "2026-12-05",
+ "notes": null
+}

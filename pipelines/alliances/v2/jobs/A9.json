@@ -1,0 +1,76 @@
+{
+ "job": "A9",
+ "groups": [
+  {
+   "id": "gccps",
+   "name": "GCC Peninsula Shield Force",
+   "ask": "Peninsula Shield Force: founding decision, member states, unified military command. Fill dates from the GCC secretariat or the states.",
+   "current": {
+    "founded": "1984",
+    "hq": null,
+    "purpose": "A joint military force of the Gulf Cooperation Council states, created to coordinate collective defence among the six GCC members.",
+    "purposeSrc": "https://en.wikipedia.org/wiki/Peninsula_Shield_Force",
+    "statusDefs": null,
+    "members": [
+     {
+      "n": "Bahrain",
+      "status": "member",
+      "from": "1984",
+      "to": null,
+      "note": "GCC member since the GCC's founding in 1981; membership in the force dated from 1984 as the force was created.",
+      "src": "https://en.wikipedia.org/wiki/Peninsula_Shield_Force"
+     },
+     {
+      "n": "Kuwait",
+      "status": "member",
+      "from": "1984",
+      "to": null,
+      "note": "GCC member since 1981; force membership dated from 1984.",
+      "src": "https://en.wikipedia.org/wiki/Peninsula_Shield_Force"
+     },
+     {
+      "n": "Oman",
+      "status": "member",
+      "from": "1984",
+      "to": null,
+      "note": "GCC member since 1981; force membership dated from 1984.",
+      "src": "https://en.wikipedia.org/wiki/Peninsula_Shield_Force"
+     },
+     {
+      "n": "Qatar",
+      "status": "member",
+      "from": "1984",
+      "to": null,
+      "note": "GCC member since 1981; force membership dated from 1984.",
+      "src": "https://en.wikipedia.org/wiki/Peninsula_Shield_Force"
+     },
+     {
+      "n": "Saudi Arabia",
+      "status": "member",
+      "from": "1984",
+      "to": null,
+      "note": "GCC member since 1981; force membership dated from 1984.",
+      "src": "https://en.wikipedia.org/wiki/Peninsula_Shield_Force"
+     },
+     {
+      "n": "United Arab Emirates",
+      "status": "member",
+      "from": "1984",
+      "to": null,
+      "note": "GCC member since 1981; force membership dated from 1984.",
+      "src": "https://en.wikipedia.org/wiki/Peninsula_Shield_Force"
+     }
+    ],
+    "psc": [],
+    "treaties": [],
+    "gaps": "Current members: 6 (Bahrain, Kuwait, Oman, Qatar, Saudi Arabia, UAE). The GCC official site returned 404, so the membership list rests on Wikipedia and Britannica. The 1984 start is the force's establishment year, not a sourced accession date for each state. The GCC founding date (25 May 1981, Abu Dhabi) is from the Arab News and Britannica results. HQ not sourced. Wikipedia names the force's status as the Unified Military Command, formerly the Peninsula Shield Force; the current status of the force is not sourced here."
+   }
+  },
+  {
+   "id": "aes",
+   "name": "Alliance of Sahel States",
+   "ask": "Liptako-Gourma Charter of 2023-09-16 (mutual defence), confederation treaty of 2024-07-06 (Niamey), and anything up to December 2026 (new members, joint force, exits). Mali, Burkina Faso, Niger. Fill treaties.",
+   "current": null
+  }
+ ]
+}

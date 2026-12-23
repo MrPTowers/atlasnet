@@ -1,0 +1,1287 @@
+{
+ "iso3": "RUS",
+ "country": "Russia",
+ "referendum": {
+  "name": "2020 All-Russian vote on constitutional amendments",
+  "date": "2020-07-01",
+  "question": "Do you approve the amendments to the Constitution of the Russian Federation?",
+  "turnout": 67.88,
+  "rule": "More than half of participants must vote yes",
+  "outcome": "approved",
+  "others": [],
+  "context": "Monitor Golos said one-sided campaigning unfairly skewed the vote",
+  "contextSource": "https://en.wikipedia.org/wiki/2020_Russian_constitutional_referendum",
+  "newerUncertified": "",
+  "certified": "2020-07-03, Central Election Commission (decision 256/1888-7)",
+  "sourceType": "wikipedia",
+  "national": [
+   {
+    "party": "Yes",
+    "short": "Yes",
+    "pct": 78.56,
+    "votes": 57747288
+   },
+   {
+    "party": "No",
+    "short": "No",
+    "pct": 21.44,
+    "votes": 15761978
+   }
+  ],
+  "regions": {
+   "RU-AD": {
+    "total": 277729,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 85.22,
+      "votes": 236686
+     },
+     {
+      "short": "No",
+      "pct": 14.78,
+      "votes": 41043
+     }
+    ]
+   },
+   "RU-ALT": {
+    "total": 886735,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 72.81,
+      "votes": 645603
+     },
+     {
+      "short": "No",
+      "pct": 27.19,
+      "votes": 241132
+     }
+    ]
+   },
+   "RU-AL": {
+    "total": 82724,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 66.84,
+      "votes": 55291
+     },
+     {
+      "short": "No",
+      "pct": 33.16,
+      "votes": 27433
+     }
+    ]
+   },
+   "RU-AMU": {
+    "total": 362274,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 71.37,
+      "votes": 258548
+     },
+     {
+      "short": "No",
+      "pct": 28.63,
+      "votes": 103726
+     }
+    ]
+   },
+   "RU-ARK": {
+    "total": 448367,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 66.34,
+      "votes": 297432
+     },
+     {
+      "short": "No",
+      "pct": 33.66,
+      "votes": 150935
+     }
+    ]
+   },
+   "RU-AST": {
+    "total": 531953,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 87.2,
+      "votes": 463866
+     },
+     {
+      "short": "No",
+      "pct": 12.8,
+      "votes": 68087
+     }
+    ]
+   },
+   "RU-BA": {
+    "total": 2741386,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 89.32,
+      "votes": 2448685
+     },
+     {
+      "short": "No",
+      "pct": 10.68,
+      "votes": 292701
+     }
+    ]
+   },
+   "RU-BEL": {
+    "total": 968808,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 82.43,
+      "votes": 798636
+     },
+     {
+      "short": "No",
+      "pct": 17.57,
+      "votes": 170172
+     }
+    ]
+   },
+   "RU-BRY": {
+    "total": 863758,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 86.8,
+      "votes": 749749
+     },
+     {
+      "short": "No",
+      "pct": 13.2,
+      "votes": 114009
+     }
+    ]
+   },
+   "RU-BU": {
+    "total": 450413,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 73.09,
+      "votes": 329208
+     },
+     {
+      "short": "No",
+      "pct": 26.91,
+      "votes": 121205
+     }
+    ]
+   },
+   "RU-CE": {
+    "total": 727041,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 98.06,
+      "votes": 712909
+     },
+     {
+      "short": "No",
+      "pct": 1.94,
+      "votes": 14132
+     }
+    ]
+   },
+   "RU-CHE": {
+    "total": 1695694,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 70.18,
+      "votes": 1190097
+     },
+     {
+      "short": "No",
+      "pct": 29.82,
+      "votes": 505597
+     }
+    ]
+   },
+   "RU-CHU": {
+    "total": 22349,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 81.19,
+      "votes": 18146
+     },
+     {
+      "short": "No",
+      "pct": 18.81,
+      "votes": 4203
+     }
+    ]
+   },
+   "RU-CU": {
+    "total": 581130,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 73.44,
+      "votes": 426779
+     },
+     {
+      "short": "No",
+      "pct": 26.56,
+      "votes": 154351
+     }
+    ]
+   },
+   "RU-DA": {
+    "total": 1508022,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 89.7,
+      "votes": 1352732
+     },
+     {
+      "short": "No",
+      "pct": 10.3,
+      "votes": 155290
+     }
+    ]
+   },
+   "RU-IN": {
+    "total": 171964,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 88.97,
+      "votes": 152992
+     },
+     {
+      "short": "No",
+      "pct": 11.03,
+      "votes": 18972
+     }
+    ]
+   },
+   "RU-IRK": {
+    "total": 816901,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 64.85,
+      "votes": 529770
+     },
+     {
+      "short": "No",
+      "pct": 35.15,
+      "votes": 287131
+     }
+    ]
+   },
+   "RU-IVA": {
+    "total": 508102,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 76.81,
+      "votes": 390256
+     },
+     {
+      "short": "No",
+      "pct": 23.19,
+      "votes": 117846
+     }
+    ]
+   },
+   "RU-YEV": {
+    "total": 89643,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 78.33,
+      "votes": 70213
+     },
+     {
+      "short": "No",
+      "pct": 21.67,
+      "votes": 19430
+     }
+    ]
+   },
+   "RU-KB": {
+    "total": 416534,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 87.09,
+      "votes": 362739
+     },
+     {
+      "short": "No",
+      "pct": 12.91,
+      "votes": 53795
+     }
+    ]
+   },
+   "RU-KGD": {
+    "total": 460096,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 72.76,
+      "votes": 334755
+     },
+     {
+      "short": "No",
+      "pct": 27.24,
+      "votes": 125341
+     }
+    ]
+   },
+   "RU-KL": {
+    "total": 146251,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 84.97,
+      "votes": 124265
+     },
+     {
+      "short": "No",
+      "pct": 15.03,
+      "votes": 21986
+     }
+    ]
+   },
+   "RU-KLU": {
+    "total": 478751,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 70.76,
+      "votes": 338748
+     },
+     {
+      "short": "No",
+      "pct": 29.24,
+      "votes": 140003
+     }
+    ]
+   },
+   "RU-KAM": {
+    "total": 104891,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 62.43,
+      "votes": 65485
+     },
+     {
+      "short": "No",
+      "pct": 37.57,
+      "votes": 39406
+     }
+    ]
+   },
+   "RU-KC": {
+    "total": 248530,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 84.96,
+      "votes": 211163
+     },
+     {
+      "short": "No",
+      "pct": 15.04,
+      "votes": 37367
+     }
+    ]
+   },
+   "RU-KR": {
+    "total": 236693,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 71.14,
+      "votes": 168389
+     },
+     {
+      "short": "No",
+      "pct": 28.86,
+      "votes": 68304
+     }
+    ]
+   },
+   "RU-KEM": {
+    "total": 1731893,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 87.89,
+      "votes": 1522151
+     },
+     {
+      "short": "No",
+      "pct": 12.11,
+      "votes": 209742
+     }
+    ]
+   },
+   "RU-KHA": {
+    "total": 431083,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 62.96,
+      "votes": 271421
+     },
+     {
+      "short": "No",
+      "pct": 37.04,
+      "votes": 159662
+     }
+    ]
+   },
+   "RU-KK": {
+    "total": 201139,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 70.29,
+      "votes": 141381
+     },
+     {
+      "short": "No",
+      "pct": 29.71,
+      "votes": 59758
+     }
+    ]
+   },
+   "RU-KHM": {
+    "total": 700184,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 69.66,
+      "votes": 487750
+     },
+     {
+      "short": "No",
+      "pct": 30.34,
+      "votes": 212434
+     }
+    ]
+   },
+   "RU-KIR": {
+    "total": 572949,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 71.51,
+      "votes": 409702
+     },
+     {
+      "short": "No",
+      "pct": 28.49,
+      "votes": 163247
+     }
+    ]
+   },
+   "RU-KO": {
+    "total": 336435,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 65.72,
+      "votes": 221113
+     },
+     {
+      "short": "No",
+      "pct": 34.28,
+      "votes": 115322
+     }
+    ]
+   },
+   "RU-KOS": {
+    "total": 263890,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 68.53,
+      "votes": 180846
+     },
+     {
+      "short": "No",
+      "pct": 31.47,
+      "votes": 83044
+     }
+    ]
+   },
+   "RU-KDA": {
+    "total": 3601865,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 89.37,
+      "votes": 3219153
+     },
+     {
+      "short": "No",
+      "pct": 10.63,
+      "votes": 382712
+     }
+    ]
+   },
+   "RU-KYA": {
+    "total": 1199325,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 70.76,
+      "votes": 848638
+     },
+     {
+      "short": "No",
+      "pct": 29.24,
+      "votes": 350687
+     }
+    ]
+   },
+   "RU-KGN": {
+    "total": 393672,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 70.21,
+      "votes": 276378
+     },
+     {
+      "short": "No",
+      "pct": 29.79,
+      "votes": 117294
+     }
+    ]
+   },
+   "RU-KRS": {
+    "total": 522771,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 74.47,
+      "votes": 389300
+     },
+     {
+      "short": "No",
+      "pct": 25.53,
+      "votes": 133471
+     }
+    ]
+   },
+   "RU-LEN": {
+    "total": 1021001,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 80.04,
+      "votes": 817168
+     },
+     {
+      "short": "No",
+      "pct": 19.96,
+      "votes": 203833
+     }
+    ]
+   },
+   "RU-LIP": {
+    "total": 604179,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 79.39,
+      "votes": 479670
+     },
+     {
+      "short": "No",
+      "pct": 20.61,
+      "votes": 124509
+     }
+    ]
+   },
+   "RU-MAG": {
+    "total": 54125,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 62.88,
+      "votes": 34035
+     },
+     {
+      "short": "No",
+      "pct": 37.12,
+      "votes": 20090
+     }
+    ]
+   },
+   "RU-ME": {
+    "total": 329715,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 76.38,
+      "votes": 251831
+     },
+     {
+      "short": "No",
+      "pct": 23.62,
+      "votes": 77884
+     }
+    ]
+   },
+   "RU-MO": {
+    "total": 474311,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 86.1,
+      "votes": 408380
+     },
+     {
+      "short": "No",
+      "pct": 13.9,
+      "votes": 65931
+     }
+    ]
+   },
+   "RU-MOS": {
+    "total": 4341510,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 65.77,
+      "votes": 2855547
+     },
+     {
+      "short": "No",
+      "pct": 34.23,
+      "votes": 1485963
+     }
+    ]
+   },
+   "RU-MOW": {
+    "total": 4376991,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 79.69,
+      "votes": 3488197
+     },
+     {
+      "short": "No",
+      "pct": 20.31,
+      "votes": 888794
+     }
+    ]
+   },
+   "RU-MUR": {
+    "total": 258830,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 63.26,
+      "votes": 163735
+     },
+     {
+      "short": "No",
+      "pct": 36.74,
+      "votes": 95095
+     }
+    ]
+   },
+   "RU-NEN": {
+    "total": 21641,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 44.21,
+      "votes": 9567
+     },
+     {
+      "short": "No",
+      "pct": 55.79,
+      "votes": 12074
+     }
+    ]
+   },
+   "RU-NIZ": {
+    "total": 1888421,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 79.73,
+      "votes": 1505620
+     },
+     {
+      "short": "No",
+      "pct": 20.27,
+      "votes": 382801
+     }
+    ]
+   },
+   "RU-SE": {
+    "total": 424170,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 83.06,
+      "votes": 352314
+     },
+     {
+      "short": "No",
+      "pct": 16.94,
+      "votes": 71856
+     }
+    ]
+   },
+   "RU-NGR": {
+    "total": 239613,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 72.2,
+      "votes": 172997
+     },
+     {
+      "short": "No",
+      "pct": 27.8,
+      "votes": 66616
+     }
+    ]
+   },
+   "RU-NVS": {
+    "total": 1022531,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 68.35,
+      "votes": 698857
+     },
+     {
+      "short": "No",
+      "pct": 31.65,
+      "votes": 323674
+     }
+    ]
+   },
+   "RU-OMS": {
+    "total": 970626,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 62.87,
+      "votes": 610278
+     },
+     {
+      "short": "No",
+      "pct": 37.13,
+      "votes": 360348
+     }
+    ]
+   },
+   "RU-ORE": {
+    "total": 1121126,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 74.43,
+      "votes": 834406
+     },
+     {
+      "short": "No",
+      "pct": 25.57,
+      "votes": 286720
+     }
+    ]
+   },
+   "RU-ORL": {
+    "total": 461381,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 80.72,
+      "votes": 372411
+     },
+     {
+      "short": "No",
+      "pct": 19.28,
+      "votes": 88970
+     }
+    ]
+   },
+   "RU-PNZ": {
+    "total": 797832,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 85.64,
+      "votes": 683244
+     },
+     {
+      "short": "No",
+      "pct": 14.36,
+      "votes": 114588
+     }
+    ]
+   },
+   "RU-PER": {
+    "total": 1028445,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 71.45,
+      "votes": 734802
+     },
+     {
+      "short": "No",
+      "pct": 28.55,
+      "votes": 293643
+     }
+    ]
+   },
+   "RU-PRI": {
+    "total": 908718,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 79.57,
+      "votes": 723089
+     },
+     {
+      "short": "No",
+      "pct": 20.43,
+      "votes": 185629
+     }
+    ]
+   },
+   "RU-PSK": {
+    "total": 292310,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 79.26,
+      "votes": 231684
+     },
+     {
+      "short": "No",
+      "pct": 20.74,
+      "votes": 60626
+     }
+    ]
+   },
+   "RU-ROS": {
+    "total": 2499656,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 83.98,
+      "votes": 2099202
+     },
+     {
+      "short": "No",
+      "pct": 16.02,
+      "votes": 400454
+     }
+    ]
+   },
+   "RU-RYA": {
+    "total": 628820,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 79.47,
+      "votes": 499716
+     },
+     {
+      "short": "No",
+      "pct": 20.53,
+      "votes": 129104
+     }
+    ]
+   },
+   "RU-SPE": {
+    "total": 2866480,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 78.21,
+      "votes": 2241963
+     },
+     {
+      "short": "No",
+      "pct": 21.79,
+      "votes": 624517
+     }
+    ]
+   },
+   "RU-SA": {
+    "total": 346899,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 58.93,
+      "votes": 204435
+     },
+     {
+      "short": "No",
+      "pct": 41.07,
+      "votes": 142464
+     }
+    ]
+   },
+   "RU-SAK": {
+    "total": 250319,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 75.69,
+      "votes": 189466
+     },
+     {
+      "short": "No",
+      "pct": 24.31,
+      "votes": 60853
+     }
+    ]
+   },
+   "RU-SAM": {
+    "total": 1658506,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 81.17,
+      "votes": 1346254
+     },
+     {
+      "short": "No",
+      "pct": 18.83,
+      "votes": 312252
+     }
+    ]
+   },
+   "RU-SAR": {
+    "total": 1432686,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 82.9,
+      "votes": 1187697
+     },
+     {
+      "short": "No",
+      "pct": 17.1,
+      "votes": 244989
+     }
+    ]
+   },
+   "RU-SMO": {
+    "total": 408039,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 72.74,
+      "votes": 296792
+     },
+     {
+      "short": "No",
+      "pct": 27.26,
+      "votes": 111247
+     }
+    ]
+   },
+   "RU-STA": {
+    "total": 1518105,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 85.94,
+      "votes": 1304638
+     },
+     {
+      "short": "No",
+      "pct": 14.06,
+      "votes": 213467
+     }
+    ]
+   },
+   "RU-SVE": {
+    "total": 1697424,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 66.7,
+      "votes": 1132182
+     },
+     {
+      "short": "No",
+      "pct": 33.3,
+      "votes": 565242
+     }
+    ]
+   },
+   "RU-TAM": {
+    "total": 664110,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 87.93,
+      "votes": 583972
+     },
+     {
+      "short": "No",
+      "pct": 12.07,
+      "votes": 80138
+     }
+    ]
+   },
+   "RU-TA": {
+    "total": 2333450,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 83.3,
+      "votes": 1943685
+     },
+     {
+      "short": "No",
+      "pct": 16.7,
+      "votes": 389765
+     }
+    ]
+   },
+   "RU-TOM": {
+    "total": 340278,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 65.55,
+      "votes": 223046
+     },
+     {
+      "short": "No",
+      "pct": 34.45,
+      "votes": 117232
+     }
+    ]
+   },
+   "RU-TUL": {
+    "total": 849417,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 83.68,
+      "votes": 710765
+     },
+     {
+      "short": "No",
+      "pct": 16.32,
+      "votes": 138652
+     }
+    ]
+   },
+   "RU-TY": {
+    "total": 181124,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 97.0,
+      "votes": 175698
+     },
+     {
+      "short": "No",
+      "pct": 3.0,
+      "votes": 5426
+     }
+    ]
+   },
+   "RU-TVE": {
+    "total": 565830,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 72.53,
+      "votes": 410421
+     },
+     {
+      "short": "No",
+      "pct": 27.47,
+      "votes": 155409
+     }
+    ]
+   },
+   "RU-TYU": {
+    "total": 871049,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 85.91,
+      "votes": 748290
+     },
+     {
+      "short": "No",
+      "pct": 14.09,
+      "votes": 122759
+     }
+    ]
+   },
+   "RU-UD": {
+    "total": 655029,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 69.6,
+      "votes": 455908
+     },
+     {
+      "short": "No",
+      "pct": 30.4,
+      "votes": 199121
+     }
+    ]
+   },
+   "RU-ULY": {
+    "total": 527402,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 71.87,
+      "votes": 379056
+     },
+     {
+      "short": "No",
+      "pct": 28.13,
+      "votes": 148346
+     }
+    ]
+   },
+   "RU-VLA": {
+    "total": 583631,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 71.9,
+      "votes": 419606
+     },
+     {
+      "short": "No",
+      "pct": 28.1,
+      "votes": 164025
+     }
+    ]
+   },
+   "RU-VGG": {
+    "total": 1455427,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 84.02,
+      "votes": 1222903
+     },
+     {
+      "short": "No",
+      "pct": 15.98,
+      "votes": 232524
+     }
+    ]
+   },
+   "RU-VLG": {
+    "total": 541598,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 71.75,
+      "votes": 388615
+     },
+     {
+      "short": "No",
+      "pct": 28.25,
+      "votes": 152983
+     }
+    ]
+   },
+   "RU-VOR": {
+    "total": 1326351,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 80.68,
+      "votes": 1070045
+     },
+     {
+      "short": "No",
+      "pct": 19.32,
+      "votes": 256306
+     }
+    ]
+   },
+   "RU-YAN": {
+    "total": 295842,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 89.65,
+      "votes": 265237
+     },
+     {
+      "short": "No",
+      "pct": 10.35,
+      "votes": 30605
+     }
+    ]
+   },
+   "RU-YAR": {
+    "total": 542983,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 68.89,
+      "votes": 374053
+     },
+     {
+      "short": "No",
+      "pct": 31.11,
+      "votes": 168930
+     }
+    ]
+   },
+   "RU-ZAB": {
+    "total": 466680,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 75.57,
+      "votes": 352670
+     },
+     {
+      "short": "No",
+      "pct": 24.43,
+      "votes": 114010
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/2020_Russian_constitutional_referendum",
+   "https://legalacts.ru/doc/postanovlenie-tsik-rossii-ot-03072020-n-2561888-7-o-rezultatakh/"
+  ],
+  "notes": "Voting ran 25 June to 1 July 2020; legally an 'all-Russian vote', not a referendum under the referendum law. The CEC decision (read as reproduced on legalacts.ru, not an official site; cikrf.ru and izbirkom.ru did not respond) gives 74,114,217 participants and 57,747,288 Yes (77.92% of participants). No (15,761,978), invalid (604,951, 0.8%) and electorate (109,190,337) are from Wikipedia citing the CEC. Percentages here are of Yes + No. Turnout computed from participants and electorate; no minimum. Regions from the Wikipedia table (CEC), valid-vote shares computed from the vote counts. Table checks: Yes adds to the national total exactly; No is 300 short, explained by Baikonur (its printed 37.00% implies 2,548, not 2,248; not mapped); Penza Oblast prints 13.30% No where its votes give 14.30% (votes used). Baikonur and voters abroad are not mapped; RU-X01~ is a small Arctic-coast polygon with no result. Crimea (UA-43) and Sevastopol (UA-40) are not mapped: occupied Ukrainian territory (UN GA 68/262; owner decision 2026-12-22). The published national totals include votes held there."
+ },
+ "referendum_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

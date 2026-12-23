@@ -1,0 +1,82 @@
+# Elections redo: owner decisions (MrPTowers, 2026-12-21)
+
+- Scope: verify + refresh the existing legislative and presidential results (re-read sources, pick up newly certified elections, mark gaps), not a from-scratch redo.
+- Sources: official first (commission, court, gazette); Wikipedia in any language as a marked fallback (`sourceType`).
+- National-only results: helpers try again for regional figures.
+- Mismatches: the source wins (official first); every changed figure goes into the output's `changes` log, reviewed before the build.
+- Models: Haiku for national-only countries (no map regions), Sonnet for countries with map regions.
+- New election types: directly elected upper houses (partial renewals: the latest round only, labelled) and the latest national referendum since 2016 (multi-question days: the highest-turnout question, others in notes).
+- Map: Results map buttons Legislative / Presidential / Senate / Referendum, each shown only when the country has that result. Referendum colours: Yes #4caf7d, No #9b6fd1.
+- Order: 1) verify/refresh legislative + presidential, 2) upper houses, 3) referendums, 4) the new map buttons; each step reviewed and tested before the next.
+- Vietnam (and other seat-only results): no legislative result, with the reason.
+- Mostly-independent island legislatures (Isle of Man, Jersey, Guernsey): shown, votes by party with "Independents" as one entry where vote totals exist.
+- Åland: partial regional map (11 of 16 municipalities have shapes).
+- Provisional counts (incl. Wikipedia citing a provisional count) are not certified: Aruba stays out.
+- Partial regional maps: shown only when the filled regions hold at least half the votes; otherwise the country is coloured by the national result (regions {}). Antigua and Barbuda: national only.
+- Jersey: votes summed over all contests (senators, deputies, constables), labelled as such in `vote`.
+- Egypt: no legislative result (unopposed single list; no party vote totals).
+- Gabon: no legislative result (certified seats only; vote figures are provisional CNOCER counts).
+- Guinea: no legislative result (GMD did not stand on the national list; constituency votes are provisional only).
+- Chile: party-labelled independents ("Independiente <party>") count for the party in the official Tricel label (Demócratas, not EVO).
+- Kyrgyzstan: show the certified 2025 election as one Independent bloc vs against all (national only).
+- St Kitts and Nevis: national only (no published island breakdown; no inferred split).
+- Luxembourg: keep the 3 regions from the complete election-night count (matches certified national totals within 1 vote), with a note.
+- Northern Mariana Islands: national only (District 4 mixes Saipan and the Northern Islands; no inferred split).
+- Montenegro: newer municipalities (Tuzi, Zeta, Petnjica, Gusinje) are counted inside the pre-2013 parent municipality they were split from.
+- Madagascar: no legislative result (certified seats; party votes provisional only).
+- Mozambique: no legislative result (seats only certified; party votes from the preliminary count).
+- Lesotho: national only (constituency PDFs are a different count from the national figures).
+- Palau: keep the 2024 presidential from the commission's complete count headed "unofficial", labelled (no certified report found; winner took office).
+- Papua New Guinea: keep 2022 from the ANU PNG Elections Database, labelled non-official, missing electorates named.
+- Saint-Pierre-and-Miquelon: legislative = 2022 Territorial Council (second round), like the other French territories.
+- Thailand: percentages include none-of-the-above votes in the base (Wikipedia's headline convention).
+- Turks and Caicos: fill the 2 regions that can be filled (73% of district ballots), with a note.
+- Seychelles: Ile Perseverance (its own area, no shape on the map) counts only in the national total; Outer Islands stays empty.
+- US House: votes on fusion or joint lines are credited to the candidate's main party, as in the presidential figures; the Clerk's party-line totals go in the notes.
+- US Virgin Islands: fill all three islands; Saint John and Saint Thomas without absentee votes (reported only as one district figure), with a note.
+- Venezuela: show the May 2025 National Assembly list vote, national only, labelled as a questioned near-complete bulletin (exception to the certified-only rule); 2024 presidential stays empty.
+- Tanzania: keep the 2020 legislative result, noted (no party vote totals published for October 2025).
+- Zambia: keep the 2021 legislative result, noted (no party vote totals obtained for 13 August 2026; the commission's results site blocks plain downloads).
+- Yemen: presidential = 21 February 2012 (single candidate), with a visible warning; replaces 2006.
+- Results legend: one amber warning line for any result with a caveat (`caveat`), and a last line naming the source type with a link (`src`), for every result.
+- Slovenia: correct the region shapes (municipalities moved to their official statistical region) so the map matches the official sums.
+
+## Step 2: upper houses (MrPTowers, 2026-12-22)
+
+- No separate ballot (e.g. Uruguay, Bolivia, Zimbabwe): no Senate result where the votes only repeat another election; the reason stays in the file.
+- Two-round systems (Czechia, Swiss cantons): the first round, with a warning that seats were often decided in a second round.
+- Several votes per voter (Spain, Philippines, ...): a party's candidate votes are summed, with a warning that each voter counts several times.
+- Partial renewals: the latest certified round only, labelled (step 1 decision).
+- Regional leaders (all elections, lower house included): any party or candidate that comes first in a region is listed by name in `national`, even under 1% nationally; it is never hidden inside Others.
+- Egypt Senate: no result, like the lower house (unopposed single list; no comparable party votes).
+- Australia Senate: one Coalition entry (joint tickets, LP, NP, LNP, CLP), since the NSW and Victorian joint tickets can't be split.
+- Czech Senate 2026: 26 districts, without district 51 (annulled, repeat ordered), with a warning; votes grouped by nominating party.
+- Philippine Senate 2025: the two withdrawn Aksyon Demokratiko candidates' votes stay in, as published, noted.
+- Romania Senate 2024: county figures from the GitHub copy of the electoral authority's data, with a warning.
+- Nigeria Senate 2023: no result (the only full vote set, a civic mirror, has copied and incomplete district counts).
+- Myanmar 2025-26 (both houses): factual warning about the military-run vote.
+- Map colour: a region takes the colour of its largest named party; the Others pool never counts as a leader (follows from the regional-leaders rule). Regions whose leader the source hides (`leaderUnknown`) stay grey.
+- Colombia Chamber 2026: local lists stay separate as in the official file (Pacto Histórico Alianza Verde in Caldas, Pacto Verde Putumayo; Pacto Verde por el Tolima goes to Others).
+
+## Step 3: referendums (MrPTowers, 2026-12-22)
+
+- Turnout rule not met: shown as Yes/No with a warning ("Not valid: turnout 21%, 50% needed").
+- Votes with options other than Yes/No (e.g. Puerto Rico 2024): each option named with its own colour; Yes/No stay #4caf7d / #9b6fd1.
+- Boycotted or unfree votes: official figures plus a short factual warning, only where a source supports it.
+- Territories count (any place with its own page on ATLAS). Left out: votes under occupation, in breakaway areas, and regional or local votes.
+- Gibraltar (2021 abortion referendum): left out, it has no page or shape on ATLAS.
+- Third box on the ballot (Thailand 2026 "No opinion"; same rule for Mauritania 2017 "Neutre"): shown as its own option in neutral grey and counted in the shares.
+- Grenada: 2016 certified referendum; 2018 is noted, because only preliminary figures exist.
+- Russia: Crimea and Sevastopol are not mapped on any Russia results map (legislative, presidential, referendum); national totals stay as published.
+- Uruguay 2024: "Yes" against "Did not vote Yes", shares of all voters. Cook Islands 2022: used, with a warning (rounded official percentages). Maldives 2026: used, with a warning (certification not confirmed).
+- Bangladesh 2026: context line on the Awami League ban. Puerto Rico 2024: context line on the blank ballots.
+- Mauritania 2017: provisional commission counts used, with a warning (the validated result matches closely). Grenada 2016 kept although the per-question figures are Wikipedia's (their sum matches the certificates); parish tables hidden in the article source are not used.
+- Saint Helena 2021: counted, with a warning that only St Helena island voted; the other two islands stay grey.
+- Micronesia 2023: left out, no national figures published (state percentages only).
+- Kazakhstan 2026 referendum: context line on observers removed from polling stations.
+- Guernsey 2018 (ranked vote): first preferences for all five options, with a warning giving the final count. Bahamas 2016: used, with a warning (certification not confirmed).
+- Palau 2020: used, with a warning (unofficial figures, no certification found).
+- North Macedonia 2018: "not valid" under the turnout rule above, although formally consultative.
+- New Zealand 2020: the two questions tied on votes cast; the cannabis question is shown (more valid votes), euthanasia in the notes.
+- US Virgin Islands: the earlier rule applies to the referendum too (St John / St Thomas without absentee ballots, which are only counted together).
+- Cuba 2022: context line on state media. Mali 2023: context line attributed to observers. Qatar 2024: no warning (no source calls this vote unfree).

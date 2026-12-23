@@ -1,0 +1,375 @@
+{
+ "job": "R17",
+ "countries": [
+  {
+   "iso3": "MKD",
+   "country": "North Macedonia",
+   "regions": [
+    {
+     "id": "MKD-1",
+     "name": "Southwestern",
+     "also": [
+      "Opstina Struga",
+      "Struga"
+     ]
+    },
+    {
+     "id": "MKD-2",
+     "name": "Polog",
+     "also": [
+      "Mavrovo and Rostusa",
+      "Mavrovo and Rostuša",
+      "Opstina Mavrovo i Rostusa"
+     ]
+    },
+    {
+     "id": "MKD-3",
+     "name": "Southeastern",
+     "also": [
+      "Novo Selo",
+      "Opstina Novo Selo"
+     ]
+    },
+    {
+     "id": "MK-73",
+     "name": "Strumitsa",
+     "also": [
+      "Opstina Strumica",
+      "Southeastern",
+      "Strumica"
+     ]
+    },
+    {
+     "id": "MK-18",
+     "name": "Gevgelija",
+     "also": [
+      "Opstina Gevgelija",
+      "Southeastern"
+     ]
+    },
+    {
+     "id": "MKD-6",
+     "name": "Vardar",
+     "also": [
+      "Kavadarci",
+      "Kavadartsi",
+      "Opstina Kavadarci"
+     ]
+    },
+    {
+     "id": "MKD-7",
+     "name": "Pelagonia",
+     "also": [
+      "Novaci",
+      "Novatsi",
+      "Opstina Novaci"
+     ]
+    },
+    {
+     "id": "MKD-8",
+     "name": "Skopje",
+     "also": [
+      "Lipkovo",
+      "Opstina Lipkovo"
+     ]
+    },
+    {
+     "id": "MKD-9",
+     "name": "Greater Skopje",
+     "also": [
+      "Gjorce Petrov",
+      "Gjorče Petrov",
+      "Opstina Gjorce Petrov"
+     ]
+    },
+    {
+     "id": "MK-35",
+     "name": "Jegunovce",
+     "also": [
+      "Opstina Jegunovce"
+     ]
+    },
+    {
+     "id": "MK-75",
+     "name": "Tearce",
+     "also": [
+      "Opstina Tearce"
+     ]
+    },
+    {
+     "id": "MK-76",
+     "name": "Tetovo",
+     "also": [
+      "Opstina Tetovo"
+     ]
+    },
+    {
+     "id": "MK-16",
+     "name": "Vrapcište",
+     "also": [
+      "Opstina Vrapciste",
+      "Polog",
+      "Vrapčište"
+     ]
+    },
+    {
+     "id": "MKD-14",
+     "name": "Northeastern",
+     "also": [
+      "Kriva Palanka",
+      "Opstina Kriva Palanka"
+     ]
+    },
+    {
+     "id": "MK-71",
+     "name": "Staro Nagoričane",
+     "also": [
+      "Northeastern",
+      "Opstina Staro Nagoricane"
+     ]
+    },
+    {
+     "id": "MKD-16",
+     "name": "Eastern",
+     "also": [
+      "Delcevo",
+      "Delčevo",
+      "Opstina Delcevo"
+     ]
+    },
+    {
+     "id": "MK-57",
+     "name": "Oslomej",
+     "also": [
+      "Opstina Oslomej"
+     ]
+    },
+    {
+     "id": "MK-53",
+     "name": "Mogila",
+     "also": [
+      "Opstina Mogila",
+      "Pelagonia"
+     ]
+    },
+    {
+     "id": "MK-67",
+     "name": "Rosoman",
+     "also": [
+      "Opstina Rosoman",
+      "Vardar"
+     ]
+    },
+    {
+     "id": "MK-28",
+     "name": "Drugovo",
+     "also": [
+      "Opstina Drugovo"
+     ]
+    },
+    {
+     "id": "MK-61",
+     "name": "Plasnica",
+     "also": [
+      "Opstina Plasnica"
+     ]
+    },
+    {
+     "id": "MK-33",
+     "name": "Zrnovci",
+     "also": [
+      "Opstina Zrnovci"
+     ]
+    },
+    {
+     "id": "MK-07",
+     "name": "Bosilovo",
+     "also": [
+      "Opstina Bosilovo"
+     ]
+    }
+   ],
+   "lead": "2018 name"
+  },
+  {
+   "iso3": "SEN",
+   "country": "Senegal",
+   "regions": [
+    {
+     "id": "SN-KE",
+     "name": "Kédougou",
+     "also": [
+      "Region de Kedougou"
+     ]
+    },
+    {
+     "id": "SN-TC",
+     "name": "Tambacounda",
+     "also": [
+      "Sénégal Oriental"
+     ]
+    },
+    {
+     "id": "SN-KD",
+     "name": "Kolda",
+     "also": []
+    },
+    {
+     "id": "SN-SE",
+     "name": "Sédhiou",
+     "also": [
+      "Region de Sedhiou"
+     ]
+    },
+    {
+     "id": "SN-ZG",
+     "name": "Ziguinchor",
+     "also": []
+    },
+    {
+     "id": "SN-SL",
+     "name": "Saint-Louis",
+     "also": []
+    },
+    {
+     "id": "SN-MT",
+     "name": "Matam",
+     "also": []
+    },
+    {
+     "id": "SN-KA",
+     "name": "Kaffrine",
+     "also": [
+      "Region de Kaffrine"
+     ]
+    },
+    {
+     "id": "SN-KL",
+     "name": "Kaolack",
+     "also": []
+    },
+    {
+     "id": "SN-FK",
+     "name": "Fatick",
+     "also": []
+    },
+    {
+     "id": "SN-LG",
+     "name": "Louga",
+     "also": []
+    },
+    {
+     "id": "SN-TH",
+     "name": "Thiès",
+     "also": [
+      "Region de Thies"
+     ]
+    },
+    {
+     "id": "SN-DK",
+     "name": "Dakar",
+     "also": [
+      "Cap Vert",
+      "Dacar"
+     ]
+    },
+    {
+     "id": "SN-DB",
+     "name": "Diourbel",
+     "also": []
+    }
+   ],
+   "lead": "2016 constitutional"
+  },
+  {
+   "iso3": "KGZ",
+   "country": "Kyrgyzstan",
+   "regions": [
+    {
+     "id": "KG-Y",
+     "name": "Ysyk-Köl",
+     "also": [
+      "Issyk-Kul",
+      "Issyk-Kul'skaya Oblast'",
+      "Issyk-Kul, Issyk-Kul'skaya Oblast'"
+     ]
+    },
+    {
+     "id": "KG-N",
+     "name": "Naryn",
+     "also": [
+      "Naryn Oblasty",
+      "Tien-Shanskaya Oblast', Tyan'-Shan'"
+     ]
+    },
+    {
+     "id": "KG-O",
+     "name": "Osh",
+     "also": [
+      "Osh Oblasty"
+     ]
+    },
+    {
+     "id": "KG-C",
+     "name": "Chuy",
+     "also": [
+      "Chuy Oblasty"
+     ]
+    },
+    {
+     "id": "KG-T",
+     "name": "Talas",
+     "also": [
+      "Talas Oblasty"
+     ]
+    },
+    {
+     "id": "KG-J",
+     "name": "Jalal-Abad",
+     "also": [
+      "Djalal-Abad, Dzhalal-Abadskaya Oblast'",
+      "Jalal-Abad Oblasty",
+      "Žalal-Abad"
+     ]
+    },
+    {
+     "id": "KG-B",
+     "name": "Batken",
+     "also": [
+      "Batken Oblasty"
+     ]
+    },
+    {
+     "id": "KG-GB",
+     "name": "Bishkek",
+     "also": [
+      "Gorod Bishkek"
+     ]
+    }
+   ],
+   "lead": "2021 constitutional (April)"
+  },
+  {
+   "iso3": "MHL",
+   "country": "Marshall Islands",
+   "regions": [
+    {
+     "id": "MH-L",
+     "name": "Railik Chain",
+     "also": [
+      "Ralik Chain",
+      "Sunset Islands"
+     ]
+    },
+    {
+     "id": "MH-T",
+     "name": "Ratak Chain",
+     "also": [
+      "Sunrise Islands"
+     ]
+    }
+   ],
+   "lead": "2025 constitutional"
+  }
+ ]
+}

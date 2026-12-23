@@ -1,0 +1,75 @@
+{
+ "iso3": "FRO",
+ "country": "Faroe Islands",
+ "legislative": {
+  "name": "2026 Faroese general election",
+  "date": "2026-03-26",
+  "body": "Løgting",
+  "vote": "Single nationwide open-list proportional representation (33 seats); party list votes",
+  "certified": null,
+  "sourceType": "official",
+  "national": [
+   {
+    "party": "People's Party (Fólkaflokkurin)",
+    "short": "People's",
+    "pct": 26.75,
+    "votes": 9451,
+    "color": "#7BDFF2"
+   },
+   {
+    "party": "Union Party (Sambandsflokkurin)",
+    "short": "Union",
+    "pct": 21.51,
+    "votes": 7600,
+    "color": "#3D9970"
+   },
+   {
+    "party": "Social Democratic Party (Javnaðarflokkurin)",
+    "short": "Social Dem.",
+    "pct": 18.88,
+    "votes": 6672,
+    "color": "#C9ADA7"
+   },
+   {
+    "party": "Republic (Tjóðveldi)",
+    "short": "Republic",
+    "pct": 17.39,
+    "votes": 6143,
+    "color": "#BED630"
+   },
+   {
+    "party": "Progress (Framsókn)",
+    "short": "Progress",
+    "pct": 6.56,
+    "votes": 2319,
+    "color": "#F49B00"
+   },
+   {
+    "party": "Centre Party (Miðflokkurin)",
+    "short": "Centre",
+    "pct": 5.28,
+    "votes": 1866,
+    "color": "#2EC4B6"
+   },
+   {
+    "party": "Sjálvstýri",
+    "short": "Sjálvstýri",
+    "pct": 3.63,
+    "votes": 1284,
+    "color": "#E6327F"
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://www.logting.fo/um-logtingid/hvussu-arbeidir-tingid/logtingsval/ (Løgtingsval page, Valúrslit 2026 link)",
+   "https://www.logting.fo/media/qtifexfe/l%C3%B8gtingsval-26-mars-2026.pdf (official final count, Fínteljing, Løgtingið)",
+   "https://www.logting.fo/hvat-hendir-i-logtinginum/tidindi/tidindasavn/ (Løgtingið verður sett mánadagin 13. apríl; Løgtingið sett og nýggjur løgtingsformaður valdur)"
+  ],
+  "notes": "Official PDF from logting.fo read in full (10 pages, text extracted with pypdf). Party votes = the 'Føroyar tilsamans' column (final count incl. postal votes and corrections): 35,335 valid party votes; 202 blank/invalid excluded (35,537 total). Percentages computed from the 35,335 valid party votes (same base as the previous figures). Every party kept at >=1% so no Others row. Figures unchanged from the previous Wikipedia/KVF values. Certification: the official PDF is the final count, but it names no certification date or body; the Løgting news list reports that the Løgting was convened on Monday 13 April 2026 with new chair. Certified left null (no certification date found). KVF (kvf.fo, a broadcaster) and Wikipedia were not re-read in this pass; logting.fo is the official source. Regions: national-only entity, regions {}. Seats (9/7/12/... per the PDF seat allocation) are not stored in this file."
+ },
+ "presidential": null,
+ "legislative_reason": "",
+ "presidential_reason": "No directly elected head of state or head of government: the Løgmaður (prime minister) is chosen by the Løgting, and the monarch is hereditary. No presidential election.",
+ "changes": [],
+ "checked": "2026-12-21"
+}

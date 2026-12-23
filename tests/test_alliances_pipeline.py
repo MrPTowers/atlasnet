@@ -83,3 +83,23 @@ def test_merge_keeps_meta_colour():
 def test_year_month_dates_ok():
     d = ok(); row(d)['from'] = '2013-03'; row(d)['to'] = '2016-04'
     assert validate(d, CN) == []
+
+
+def test_former_states_count_once():
+    """rows with the same `as` (a former state) are one member, and unmapped members count"""
+    from pipelines.alliances.build import current_members
+    row = lambda **k: {'status': 'member', 'from': '1955', 'to': '1991', **k}
+    g = {'members': [row(n='Poland'), row(n='Russia', **{'as': 'Soviet Union'}), row(n='Ukraine', **{'as': 'Soviet Union'})], 'unmapped': [row(name='East Germany', to='1990')]}
+    assert current_members(g, 1980) == ['East Germany', 'Poland', 'Soviet Union']
+    assert current_members(g, 1990) == ['Poland', 'Soviet Union']
+
+
+def test_v2_files_valid():
+    """every researched group passes the v2 checks and has a groups.json entry"""
+    import importlib.util, json, pathlib
+    a = pathlib.Path(__file__).resolve().parents[1] / 'pipelines/alliances'
+    sp = importlib.util.spec_from_file_location('v2val', a / 'v2/validate.py'); v = importlib.util.module_from_spec(sp); sp.loader.exec_module(v)
+    names = set((a / 'country_names.txt').read_text(encoding='utf-8').split('\n')) - {''}
+    ids = {g['id'] for g in json.loads((a / 'groups.json').read_text(encoding='utf-8'))}
+    for p in (a / 'v2/out').glob('*.json'):
+        assert v.check(json.loads(p.read_text(encoding='utf-8')), p.name, names, ids)[0] == [], p.name

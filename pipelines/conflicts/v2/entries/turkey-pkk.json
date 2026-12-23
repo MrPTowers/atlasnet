@@ -1,0 +1,86 @@
+{
+ "id": "turkey-pkk",
+ "aliases": [],
+ "ucdp": [
+  354
+ ],
+ "name": "Turkey–PKK conflict",
+ "type": "intrastate",
+ "countries": [
+  "Turkey"
+ ],
+ "centre": [
+  41.0,
+  37.5
+ ],
+ "start": {
+  "date": "1983-05-01",
+  "label": "start recorded by the Uppsala conflict database",
+  "src": "https://ucdp.uu.se/conflict/354"
+ },
+ "roots": null,
+ "phase": {
+  "date": "2025-07-11",
+  "label": "PKK begins disarmament after 40 years of armed struggle; weapons burning in Iraq (July 2025)",
+  "src": "https://www.aljazeera.com/news/2025/7/11/pkk-begins-disarmament-process-after-40-years-of-armed-struggle-in-turkiye"
+ },
+ "summary": "The Turkish government and the Kurdistan Workers' Party (PKK) have fought since the 1980s. The PKK announced its dissolution in May 2025 and began disarming in July 2025, and by late 2025 it had withdrawn fighters from Turkey. In August 2026 parliament passed a framework law with conditional amnesty, and a monitoring body began working on verification of disarmament.",
+ "summarySrc": [
+  "https://al-monitor.com/originals/2026/08/turkeys-kurdish-peace-process-moves-implementation-what-know-and-whats-next",
+  "https://www.aljazeera.com/news/2025/7/11/pkk-begins-disarmament-process-after-40-years-of-armed-struggle-in-turkiye",
+  "https://www.thenationalnews.com/news/mena/2025/10/26/pkk-withdraws-all-forces-from-turkey-to-advance-peace-process-with-ankara"
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "role": "blue",
+   "basis": "The General Assembly accepted the credentials of Turkey's government for its 80th session (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "Government of Turkey",
+     "n": "Turkey",
+     "kind": "state",
+     "src": "https://ucdp.uu.se/conflict/354"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "role": "red",
+   "basis": "Armed group fighting the government that holds Turkey's UN seat (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "PKK",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://al-monitor.com/originals/2026/08/turkeys-kurdish-peace-process-moves-implementation-what-know-and-whats-next"
+    }
+   ]
+  }
+ ],
+ "backers": [],
+ "support": [],
+ "casualties": [],
+ "control": {
+  "method": "none",
+  "asOf": null,
+  "rest": null,
+  "restSrc": null,
+  "srcName": null,
+  "src": null,
+  "licence": null,
+  "areas": []
+ },
+ "sources": [
+  "https://ucdp.uu.se/conflict/354",
+  "https://al-monitor.com/originals/2026/08/turkeys-kurdish-peace-process-moves-implementation-what-know-and-whats-next",
+  "https://www.aljazeera.com/news/2025/7/11/pkk-begins-disarmament-process-after-40-years-of-armed-struggle-in-turkiye",
+  "https://www.thenationalnews.com/news/mena/2025/10/26/pkk-withdraws-all-forces-from-turkey-to-advance-peace-process-with-ankara",
+  "https://www.pbs.org/newshour/world/kurdish-rebel-group-pkk-says-it-is-withdrawing-its-fighters-from-turkey-as-part-of-peace-effort"
+ ],
+ "frozenBasis": null,
+ "checked": "2026-12-05",
+ "notes": null
+}

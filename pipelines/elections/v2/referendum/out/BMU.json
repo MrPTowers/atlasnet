@@ -1,0 +1,42 @@
+{
+ "iso3": "BMU",
+ "country": "Bermuda",
+ "referendum": {
+  "name": "2016 same-sex marriage and civil union referendum",
+  "date": "2016-06-23",
+  "question": "Are you in favour of same sex marriage in Bermuda?",
+  "turnout": 46.89,
+  "rule": "50% turnout needed",
+  "outcome": "not valid",
+  "others": [
+   "Same-sex civil unions: Yes 36.97%, No 63.03% (not valid, same turnout)"
+  ],
+  "context": "",
+  "contextSource": "",
+  "certified": "Official results of the Parliamentary Registry; certification date not found",
+  "sourceType": "official",
+  "national": [
+   {
+    "party": "Yes",
+    "short": "Yes",
+    "pct": 31.46,
+    "votes": 6514
+   },
+   {
+    "party": "No",
+    "short": "No",
+    "pct": 68.54,
+    "votes": 14192
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://web.archive.org/web/20160627133809/http://elections.gov.bm/election-results/?ReferendumId=1",
+   "https://en.wikipedia.org/wiki/2016_Bermudian_same-sex_union_and_marriage_referendum"
+  ],
+  "notes": "Both questions had 20,804 ballots cast of 44,367 registered, so the one listed first (marriage) is used. 56 unanswered and 42 rejected ballots left out (0.5%). Turnout below the 50% minimum, so the result was invalid (threshold from Wikipedia). Figures from an archived copy of the official results page (the current elections.gov.bm has no referendum results). Regions: the official page counts by 12 referendum 'regions', not parishes, so they cannot be added into the job's regions. No later referendum found."
+ },
+ "referendum_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

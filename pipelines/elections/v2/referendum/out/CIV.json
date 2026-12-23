@@ -1,0 +1,329 @@
+{
+ "iso3": "CIV",
+ "country": "Côte d'Ivoire",
+ "referendum": {
+  "name": "2016 constitutional referendum",
+  "date": "2016-10-30",
+  "question": "Do you approve the draft constitution proposed by the President of the Republic?",
+  "turnout": 42.42,
+  "rule": "",
+  "outcome": "approved",
+  "others": [],
+  "context": "Main opposition parties boycotted the vote",
+  "contextSource": "http://news.abidjan.net/h/603584.html",
+  "newerUncertified": "",
+  "certified": "2016-11-04, Conseil constitutionnel",
+  "sourceType": "official",
+  "national": [
+   {
+    "party": "Yes",
+    "short": "Yes",
+    "pct": 93.42,
+    "votes": 2480287
+   },
+   {
+    "party": "No",
+    "short": "No",
+    "pct": 6.58,
+    "votes": 174714
+   }
+  ],
+  "regions": {
+   "CI-01": {
+    "total": 926368,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 92.49,
+      "votes": 856772
+     },
+     {
+      "short": "No",
+      "pct": 7.51,
+      "votes": 69596
+     }
+    ]
+   },
+   "CI-02": {
+    "total": 94652,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 94.1,
+      "votes": 89070
+     },
+     {
+      "short": "No",
+      "pct": 5.9,
+      "votes": 5582
+     }
+    ]
+   },
+   "CI-03": {
+    "total": 328093,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 99.42,
+      "votes": 326184
+     },
+     {
+      "short": "No",
+      "pct": 0.58,
+      "votes": 1909
+     }
+    ]
+   },
+   "CI-04": {
+    "total": 171249,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 92.79,
+      "votes": 158896
+     },
+     {
+      "short": "No",
+      "pct": 7.21,
+      "votes": 12353
+     }
+    ]
+   },
+   "CI-05": {
+    "total": 34948,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 89.89,
+      "votes": 31416
+     },
+     {
+      "short": "No",
+      "pct": 10.11,
+      "votes": 3532
+     }
+    ]
+   },
+   "CI-06": {
+    "total": 110855,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 90.93,
+      "votes": 100798
+     },
+     {
+      "short": "No",
+      "pct": 9.07,
+      "votes": 10057
+     }
+    ]
+   },
+   "CI-07": {
+    "total": 69782,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 90.01,
+      "votes": 62811
+     },
+     {
+      "short": "No",
+      "pct": 9.99,
+      "votes": 6971
+     }
+    ]
+   },
+   "CI-08": {
+    "total": 117532,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 94.13,
+      "votes": 110631
+     },
+     {
+      "short": "No",
+      "pct": 5.87,
+      "votes": 6901
+     }
+    ]
+   },
+   "CI-09": {
+    "total": 98567,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 93.45,
+      "votes": 92106
+     },
+     {
+      "short": "No",
+      "pct": 6.55,
+      "votes": 6461
+     }
+    ]
+   },
+   "CI-10": {
+    "total": 76725,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 99.87,
+      "votes": 76626
+     },
+     {
+      "short": "No",
+      "pct": 0.13,
+      "votes": 99
+     }
+    ]
+   },
+   "CI-11": {
+    "total": 97816,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 91.2,
+      "votes": 89211
+     },
+     {
+      "short": "No",
+      "pct": 8.8,
+      "votes": 8605
+     }
+    ]
+   },
+   "CI-12": {
+    "total": 55201,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 92.68,
+      "votes": 51159
+     },
+     {
+      "short": "No",
+      "pct": 7.32,
+      "votes": 4042
+     }
+    ]
+   },
+   "CI-13": {
+    "total": 59005,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 91.87,
+      "votes": 54210
+     },
+     {
+      "short": "No",
+      "pct": 8.13,
+      "votes": 4795
+     }
+    ]
+   },
+   "CI-14": {
+    "total": 114535,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 99.49,
+      "votes": 113949
+     },
+     {
+      "short": "No",
+      "pct": 0.51,
+      "votes": 586
+     }
+    ]
+   },
+   "CI-15": {
+    "total": 52534,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 92.93,
+      "votes": 48819
+     },
+     {
+      "short": "No",
+      "pct": 7.07,
+      "votes": 3715
+     }
+    ]
+   },
+   "CI-16": {
+    "total": 114282,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 80.62,
+      "votes": 92131
+     },
+     {
+      "short": "No",
+      "pct": 19.38,
+      "votes": 22151
+     }
+    ]
+   },
+   "CI-17": {
+    "total": 39142,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 99.12,
+      "votes": 38798
+     },
+     {
+      "short": "No",
+      "pct": 0.88,
+      "votes": 344
+     }
+    ]
+   },
+   "CI-18": {
+    "total": 42889,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 94.12,
+      "votes": 40367
+     },
+     {
+      "short": "No",
+      "pct": 5.88,
+      "votes": 2522
+     }
+    ]
+   },
+   "CI-19": {
+    "total": 44889,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 90.99,
+      "votes": 40843
+     },
+     {
+      "short": "No",
+      "pct": 9.01,
+      "votes": 4046
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://web.archive.org/web/20161104000129/https://www.cei-ci.org/pdf/V3-REFERENDUM-RESULTAT-NATIONAL.PDF",
+   "http://news.abidjan.net/h/603584.html",
+   "https://en.wikipedia.org/wiki/2016_Ivorian_constitutional_referendum",
+   "https://statoids.com/uci.html"
+  ],
+  "notes": "CEI national results PDF (department table), read from the Internet Archive copy cited by Wikipedia (cei-ci.org is no longer the CEI's site). Results by 2016 regions, districts and departments were added into the 19 pre-2011 map regions with the same mapping as the 2025 presidential build (departments split for Agneby-Tiassa, La Me, Guemon and Gbokle). Regions plus diaspora (5,937 valid, in no region) equal the national totals. Blank and invalid 23,600 of 2,678,601 (0.9%). Turnout is of 6,313,758 registered. The Conseil constitutionnel upheld the CEI figures on 2016-11-04 (abidjan.net report). Single question. No later national referendum found."
+ },
+ "referendum_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

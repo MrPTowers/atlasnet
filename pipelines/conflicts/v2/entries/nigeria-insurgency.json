@@ -1,0 +1,160 @@
+{
+ "id": "nigeria-insurgency",
+ "aliases": [
+  "nigeria-is",
+  "nigeria-jas-boko-haram-in-the-lake-chad-basin"
+ ],
+ "ucdp": [
+  13641,
+  297
+ ],
+ "name": "Nigeria: Boko Haram and ISWAP insurgency",
+ "type": "internationalized",
+ "countries": [
+  "Nigeria",
+  "Chad",
+  "Niger"
+ ],
+ "centre": [
+  13.2,
+  11.8
+ ],
+ "start": {
+  "date": "2009-07",
+  "label": "Boko Haram uprising: five days of deadly violence in the northeast; its leader is killed in police custody",
+  "src": "https://www.hrw.org/report/2012/10/11/spiraling-violence/boko-haram-attacks-and-security-force-abuses-nigeria"
+ },
+ "roots": {
+  "date": "2002",
+  "label": "Mohammed Yusuf had established the group that became known as Boko Haram by this year",
+  "src": "https://www.aljazeera.com/news/2019/7/30/death-anguish-and-flickers-of-hope-10-years-of-boko-haram"
+ },
+ "phase": {
+  "date": "2025",
+  "label": "ISWAP and Boko Haram step up assaults on the military in the northeast",
+  "src": "https://www.aljazeera.com/news/2025/8/23/nigeria-says-it-killed-35-fighters-in-air-strikes-near-border-with-cameroon"
+ },
+ "summary": "Nigeria's government, with troops from neighbouring states and support from the United States, is fighting the Islamic State West Africa Province and the rival JAS (Boko Haram) in the northeast and around Lake Chad. ISWAP raided military bases in Borno in February, March and October 2026. In May 2026 an attack attributed to JAS killed at least 23 Chadian soldiers, and Chad declared a state of emergency.",
+ "summarySrc": [
+  "https://www.africanews.com/2026/10/18/nigerias-army-chief-of-staff-visits-troops-in-borno-after-deaths-of-15-soliders/",
+  "https://www.africanews.com/amp/2026/03/10/jihadist-attacks-hit-nigerian-military-bases-in-northeast/",
+  "https://www.africanews.com/amp/2026/02/18/iswap-raid-kills-eight-nigerian-soldiers-as-jihadist-attacks-intensify-in-northeast",
+  "https://aljazeera.com/news/2026/5/7/chad-declares-national-mourning-after-deadly-boko-haram-ambush",
+  "https://www.aljazeera.com/news/2026/5/5/boko-haram-attack-kills-23-soldiers-in-chads-lake-chad-region"
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "role": "blue",
+   "basis": "The General Assembly accepted the credentials of Nigeria's government for its 80th session (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "Government of Nigeria (Nigerian Armed Forces)",
+     "n": "Nigeria",
+     "kind": "state",
+     "src": "https://www.africanews.com/2026/10/18/nigerias-army-chief-of-staff-visits-troops-in-borno-after-deaths-of-15-soliders/"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "role": "red",
+   "basis": "Armed group fighting the government that holds Nigeria's UN seat (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "Islamic State West Africa Province",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://www.africanews.com/amp/2026/03/10/jihadist-attacks-hit-nigerian-military-bases-in-northeast/"
+    },
+    {
+     "name": "Jama'atu Ahlis Sunna (JAS, Boko Haram)",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://acleddata.com/update/africa-overview-april-2026"
+    }
+   ]
+  }
+ ],
+ "backers": [
+  {
+   "n": "Cameroon",
+   "side": "a",
+   "kind": "troops",
+   "from": null,
+   "to": null,
+   "src": "https://www.unicef.org/media/180106/file/2026-HAC-Nigeria.pdf"
+  },
+  {
+   "n": "Niger",
+   "side": "a",
+   "kind": "troops",
+   "from": null,
+   "to": null,
+   "src": "https://www.unicef.org/media/180106/file/2026-HAC-Nigeria.pdf"
+  },
+  {
+   "n": "Chad",
+   "side": "a",
+   "kind": "troops",
+   "from": "2026-05",
+   "to": null,
+   "src": "https://aljazeera.com/news/2026/5/7/chad-declares-national-mourning-after-deadly-boko-haram-ambush"
+  }
+ ],
+ "support": [],
+ "casualties": [
+  {
+   "type": "displaced_internal",
+   "value": 2300000,
+   "low": null,
+   "high": null,
+   "period": "Borno, Adamawa and Yobe states",
+   "asOf": "2026",
+   "srcName": "UNICEF 2026 Humanitarian Appraisal (based on 2026 HNRP and IOM July 2025 matrix)",
+   "src": "https://www.unicef.org/media/180106/file/2026-HAC-Nigeria.pdf"
+  }
+ ],
+ "control": {
+  "method": "admin1",
+  "asOf": "2026-01-31",
+  "rest": null,
+  "restSrc": null,
+  "srcName": "EUAA Nigeria: Security Situation, section 2.2.3 Borno (Jan 2026; data to Sep 2025)",
+  "src": "https://www.euaa.europa.eu/nigeria-security-situation/223-borno",
+  "licence": null,
+  "areas": [
+   {
+    "side": null,
+    "kind": "contested",
+    "sides": [
+     "a",
+     "b"
+    ],
+    "regions": [
+     "NG-BO"
+    ]
+   }
+  ]
+ },
+ "sources": [
+  "https://acleddata.com/methodology/acled-methodology-coding-boko-haram-and-iswap-factions",
+  "https://www.africanews.com/2026/10/18/nigerias-army-chief-of-staff-visits-troops-in-borno-after-deaths-of-15-soliders/",
+  "https://www.africanews.com/amp/2026/03/10/jihadist-attacks-hit-nigerian-military-bases-in-northeast/",
+  "https://www.africanews.com/amp/2026/02/18/iswap-raid-kills-eight-nigerian-soldiers-as-jihadist-attacks-intensify-in-northeast",
+  "https://www.unicef.org/media/180106/file/2026-HAC-Nigeria.pdf",
+  "https://www.arabnews.com/world/jihadists-kill-15-troops-five-militia-members-in-nigeria-3006408",
+  "https://ucdp.uu.se/conflict/297",
+  "https://www.aljazeera.com/news/2026/5/5/boko-haram-attack-kills-23-soldiers-in-chads-lake-chad-region",
+  "https://aljazeera.com/news/2026/5/7/chad-declares-national-mourning-after-deadly-boko-haram-ambush",
+  "https://acleddata.com/update/africa-overview-april-2026",
+  "https://www.hrw.org/report/2012/10/11/spiraling-violence/boko-haram-attacks-and-security-force-abuses-nigeria",
+  "https://www.aljazeera.com/news/2025/8/23/nigeria-says-it-killed-35-fighters-in-air-strikes-near-border-with-cameroon",
+  "https://www.aljazeera.com/news/2019/7/30/death-anguish-and-flickers-of-hope-10-years-of-boko-haram"
+ ],
+ "frozenBasis": null,
+ "checked": "2026-12-05",
+ "notes": null
+}

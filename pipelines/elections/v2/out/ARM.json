@@ -1,0 +1,766 @@
+{
+ "iso3": "ARM",
+ "country": "Armenia",
+ "legislative": {
+  "name": "2026 Armenian parliamentary election",
+  "date": "2026-06-07",
+  "body": "National Assembly",
+  "vote": "national party-list (proportional) vote; regional figures are the sums of the precinct results by marz (province)",
+  "certified": "2026-06-14, Central Electoral Commission of Armenia (CEC) final protocol (published on elections.am; results confirmed 2026-06-14/15)",
+  "national": [
+   {
+    "party": "Civil Contract",
+    "short": "CC",
+    "pct": 49.76,
+    "votes": 726819,
+    "color": "#5169B1"
+   },
+   {
+    "party": "Strong Armenia",
+    "short": "SA",
+    "pct": 23.28,
+    "votes": 340006,
+    "color": "#001489"
+   },
+   {
+    "party": "Armenia Alliance",
+    "short": "AA",
+    "pct": 9.93,
+    "votes": 144983,
+    "color": "#1D2E69"
+   },
+   {
+    "party": "Prosperous Armenia",
+    "short": "PA",
+    "pct": 3.99,
+    "votes": 58287,
+    "color": "#183883"
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 2.34,
+    "votes": 34168,
+    "color": "#5B636B"
+   },
+   {
+    "party": "Wings of Unity",
+    "short": "WoU",
+    "pct": 2.3,
+    "votes": 33537,
+    "color": "#0E2970"
+   },
+   {
+    "party": "Meritocratic Party of Armenia",
+    "short": "MPA",
+    "pct": 2.1,
+    "votes": 30642,
+    "color": "#690869"
+   },
+   {
+    "party": "Democracy Law Discipline Party",
+    "short": "DLD",
+    "pct": 1.76,
+    "votes": 25758,
+    "color": "#C01807"
+   },
+   {
+    "party": "New Power",
+    "short": "NP",
+    "pct": 1.75,
+    "votes": 25551,
+    "color": "#193050"
+   },
+   {
+    "party": "\"Against All\" Democratic Party",
+    "short": "AAD",
+    "pct": 1.45,
+    "votes": 21181,
+    "color": "#F2CC8F",
+    "colorGuess": true
+   },
+   {
+    "party": "Hanrapetutyun Party",
+    "short": "HP",
+    "pct": 1.08,
+    "votes": 15808,
+    "color": "#F8B202"
+   }
+  ],
+  "regions": {
+   "AM-ER": {
+    "total": 491733,
+    "results": [
+     {
+      "short": "CC",
+      "pct": 41.37,
+      "votes": 203411
+     },
+     {
+      "short": "SA",
+      "pct": 24.62,
+      "votes": 121078
+     },
+     {
+      "short": "AA",
+      "pct": 12.72,
+      "votes": 62571
+     },
+     {
+      "short": "PA",
+      "pct": 2.1,
+      "votes": 10342
+     },
+     {
+      "short": "Others",
+      "pct": 3.1,
+      "votes": 15251
+     },
+     {
+      "short": "WoU",
+      "pct": 2.87,
+      "votes": 14096
+     },
+     {
+      "short": "MPA",
+      "pct": 3.36,
+      "votes": 16540
+     },
+     {
+      "short": "DLD",
+      "pct": 2.33,
+      "votes": 11481
+     },
+     {
+      "short": "NP",
+      "pct": 3.32,
+      "votes": 16305
+     },
+     {
+      "short": "AAD",
+      "pct": 2.3,
+      "votes": 11313
+     },
+     {
+      "short": "HP",
+      "pct": 1.58,
+      "votes": 7779
+     }
+    ]
+   },
+   "AM-AR": {
+    "total": 130294,
+    "results": [
+     {
+      "short": "CC",
+      "pct": 55.75,
+      "votes": 72636
+     },
+     {
+      "short": "SA",
+      "pct": 19.29,
+      "votes": 25138
+     },
+     {
+      "short": "AA",
+      "pct": 8.77,
+      "votes": 11426
+     },
+     {
+      "short": "PA",
+      "pct": 6.51,
+      "votes": 8477
+     },
+     {
+      "short": "Others",
+      "pct": 1.59,
+      "votes": 2075
+     },
+     {
+      "short": "WoU",
+      "pct": 1.23,
+      "votes": 1601
+     },
+     {
+      "short": "MPA",
+      "pct": 1.44,
+      "votes": 1870
+     },
+     {
+      "short": "DLD",
+      "pct": 1.7,
+      "votes": 2210
+     },
+     {
+      "short": "NP",
+      "pct": 1.13,
+      "votes": 1474
+     },
+     {
+      "short": "AAD",
+      "pct": 0.9,
+      "votes": 1177
+     },
+     {
+      "short": "HP",
+      "pct": 1.07,
+      "votes": 1389
+     }
+    ]
+   },
+   "AM-AV": {
+    "total": 125025,
+    "results": [
+     {
+      "short": "CC",
+      "pct": 55.65,
+      "votes": 69581
+     },
+     {
+      "short": "SA",
+      "pct": 23.09,
+      "votes": 28870
+     },
+     {
+      "short": "AA",
+      "pct": 9.04,
+      "votes": 11308
+     },
+     {
+      "short": "PA",
+      "pct": 3.28,
+      "votes": 4095
+     },
+     {
+      "short": "Others",
+      "pct": 1.71,
+      "votes": 2140
+     },
+     {
+      "short": "WoU",
+      "pct": 1.36,
+      "votes": 1701
+     },
+     {
+      "short": "MPA",
+      "pct": 1.34,
+      "votes": 1671
+     },
+     {
+      "short": "DLD",
+      "pct": 1.92,
+      "votes": 2402
+     },
+     {
+      "short": "NP",
+      "pct": 1.04,
+      "votes": 1303
+     },
+     {
+      "short": "AAD",
+      "pct": 0.95,
+      "votes": 1182
+     },
+     {
+      "short": "HP",
+      "pct": 0.6,
+      "votes": 745
+     }
+    ]
+   },
+   "AM-AG": {
+    "total": 69261,
+    "results": [
+     {
+      "short": "CC",
+      "pct": 58.87,
+      "votes": 40774
+     },
+     {
+      "short": "SA",
+      "pct": 19.65,
+      "votes": 13608
+     },
+     {
+      "short": "AA",
+      "pct": 9.05,
+      "votes": 6268
+     },
+     {
+      "short": "PA",
+      "pct": 4.47,
+      "votes": 3099
+     },
+     {
+      "short": "Others",
+      "pct": 1.52,
+      "votes": 1053
+     },
+     {
+      "short": "WoU",
+      "pct": 1.05,
+      "votes": 727
+     },
+     {
+      "short": "MPA",
+      "pct": 1.33,
+      "votes": 918
+     },
+     {
+      "short": "DLD",
+      "pct": 1.27,
+      "votes": 879
+     },
+     {
+      "short": "NP",
+      "pct": 0.8,
+      "votes": 552
+     },
+     {
+      "short": "AAD",
+      "pct": 0.94,
+      "votes": 648
+     },
+     {
+      "short": "HP",
+      "pct": 1.08,
+      "votes": 751
+     }
+    ]
+   },
+   "AM-GR": {
+    "total": 96061,
+    "results": [
+     {
+      "short": "CC",
+      "pct": 56.55,
+      "votes": 54320
+     },
+     {
+      "short": "SA",
+      "pct": 19.29,
+      "votes": 18528
+     },
+     {
+      "short": "AA",
+      "pct": 9.23,
+      "votes": 8868
+     },
+     {
+      "short": "PA",
+      "pct": 5.96,
+      "votes": 5723
+     },
+     {
+      "short": "Others",
+      "pct": 1.57,
+      "votes": 1510
+     },
+     {
+      "short": "WoU",
+      "pct": 2.74,
+      "votes": 2629
+     },
+     {
+      "short": "MPA",
+      "pct": 1.18,
+      "votes": 1131
+     },
+     {
+      "short": "DLD",
+      "pct": 1.14,
+      "votes": 1093
+     },
+     {
+      "short": "NP",
+      "pct": 0.72,
+      "votes": 696
+     },
+     {
+      "short": "AAD",
+      "pct": 0.75,
+      "votes": 719
+     },
+     {
+      "short": "HP",
+      "pct": 0.87,
+      "votes": 831
+     }
+    ]
+   },
+   "AM-LO": {
+    "total": 123402,
+    "results": [
+     {
+      "short": "CC",
+      "pct": 49.33,
+      "votes": 60873
+     },
+     {
+      "short": "SA",
+      "pct": 33.35,
+      "votes": 41153
+     },
+     {
+      "short": "AA",
+      "pct": 4.97,
+      "votes": 6137
+     },
+     {
+      "short": "PA",
+      "pct": 3.16,
+      "votes": 3904
+     },
+     {
+      "short": "Others",
+      "pct": 2.29,
+      "votes": 2823
+     },
+     {
+      "short": "WoU",
+      "pct": 1.56,
+      "votes": 1919
+     },
+     {
+      "short": "MPA",
+      "pct": 1.44,
+      "votes": 1774
+     },
+     {
+      "short": "DLD",
+      "pct": 1.33,
+      "votes": 1640
+     },
+     {
+      "short": "NP",
+      "pct": 0.86,
+      "votes": 1059
+     },
+     {
+      "short": "AAD",
+      "pct": 0.97,
+      "votes": 1203
+     },
+     {
+      "short": "HP",
+      "pct": 0.72,
+      "votes": 890
+     }
+    ]
+   },
+   "AM-KT": {
+    "total": 146256,
+    "results": [
+     {
+      "short": "CC",
+      "pct": 47.55,
+      "votes": 69539
+     },
+     {
+      "short": "SA",
+      "pct": 21.6,
+      "votes": 31597
+     },
+     {
+      "short": "AA",
+      "pct": 11.1,
+      "votes": 16236
+     },
+     {
+      "short": "PA",
+      "pct": 8.76,
+      "votes": 12805
+     },
+     {
+      "short": "Others",
+      "pct": 2.01,
+      "votes": 2939
+     },
+     {
+      "short": "WoU",
+      "pct": 1.84,
+      "votes": 2686
+     },
+     {
+      "short": "MPA",
+      "pct": 1.97,
+      "votes": 2879
+     },
+     {
+      "short": "DLD",
+      "pct": 1.63,
+      "votes": 2386
+     },
+     {
+      "short": "NP",
+      "pct": 1.41,
+      "votes": 2057
+     },
+     {
+      "short": "AAD",
+      "pct": 1.31,
+      "votes": 1912
+     },
+     {
+      "short": "HP",
+      "pct": 0.81,
+      "votes": 1190
+     }
+    ]
+   },
+   "AM-SH": {
+    "total": 113667,
+    "results": [
+     {
+      "short": "CC",
+      "pct": 56.17,
+      "votes": 63851
+     },
+     {
+      "short": "SA",
+      "pct": 23.46,
+      "votes": 26665
+     },
+     {
+      "short": "AA",
+      "pct": 7.19,
+      "votes": 8178
+     },
+     {
+      "short": "PA",
+      "pct": 3.82,
+      "votes": 4340
+     },
+     {
+      "short": "Others",
+      "pct": 2.64,
+      "votes": 2996
+     },
+     {
+      "short": "WoU",
+      "pct": 1.28,
+      "votes": 1451
+     },
+     {
+      "short": "MPA",
+      "pct": 1.36,
+      "votes": 1549
+     },
+     {
+      "short": "DLD",
+      "pct": 1.43,
+      "votes": 1624
+     },
+     {
+      "short": "NP",
+      "pct": 0.72,
+      "votes": 821
+     },
+     {
+      "short": "AAD",
+      "pct": 1.14,
+      "votes": 1295
+     },
+     {
+      "short": "HP",
+      "pct": 0.78,
+      "votes": 886
+     }
+    ]
+   },
+   "AM-SU": {
+    "total": 70664,
+    "results": [
+     {
+      "short": "CC",
+      "pct": 50.21,
+      "votes": 35482
+     },
+     {
+      "short": "SA",
+      "pct": 20.2,
+      "votes": 14273
+     },
+     {
+      "short": "AA",
+      "pct": 10.19,
+      "votes": 7200
+     },
+     {
+      "short": "PA",
+      "pct": 2.84,
+      "votes": 2006
+     },
+     {
+      "short": "Others",
+      "pct": 2.35,
+      "votes": 1662
+     },
+     {
+      "short": "WoU",
+      "pct": 7.0,
+      "votes": 4948
+     },
+     {
+      "short": "MPA",
+      "pct": 1.44,
+      "votes": 1020
+     },
+     {
+      "short": "DLD",
+      "pct": 1.17,
+      "votes": 828
+     },
+     {
+      "short": "NP",
+      "pct": 0.82,
+      "votes": 576
+     },
+     {
+      "short": "AAD",
+      "pct": 1.1,
+      "votes": 774
+     },
+     {
+      "short": "HP",
+      "pct": 0.81,
+      "votes": 575
+     }
+    ]
+   },
+   "AM-VD": {
+    "total": 28934,
+    "results": [
+     {
+      "short": "CC",
+      "pct": 59.67,
+      "votes": 17266
+     },
+     {
+      "short": "SA",
+      "pct": 19.46,
+      "votes": 5632
+     },
+     {
+      "short": "AA",
+      "pct": 7.58,
+      "votes": 2194
+     },
+     {
+      "short": "PA",
+      "pct": 4.39,
+      "votes": 1269
+     },
+     {
+      "short": "Others",
+      "pct": 1.99,
+      "votes": 577
+     },
+     {
+      "short": "WoU",
+      "pct": 1.18,
+      "votes": 342
+     },
+     {
+      "short": "MPA",
+      "pct": 1.44,
+      "votes": 418
+     },
+     {
+      "short": "DLD",
+      "pct": 1.46,
+      "votes": 422
+     },
+     {
+      "short": "NP",
+      "pct": 0.82,
+      "votes": 237
+     },
+     {
+      "short": "AAD",
+      "pct": 1.16,
+      "votes": 337
+     },
+     {
+      "short": "HP",
+      "pct": 0.79,
+      "votes": 230
+     }
+    ]
+   },
+   "AM-TV": {
+    "total": 64874,
+    "results": [
+     {
+      "short": "CC",
+      "pct": 59.74,
+      "votes": 38756
+     },
+     {
+      "short": "SA",
+      "pct": 20.73,
+      "votes": 13451
+     },
+     {
+      "short": "AA",
+      "pct": 7.07,
+      "votes": 4589
+     },
+     {
+      "short": "PA",
+      "pct": 3.43,
+      "votes": 2222
+     },
+     {
+      "short": "Others",
+      "pct": 1.76,
+      "votes": 1140
+     },
+     {
+      "short": "WoU",
+      "pct": 2.2,
+      "votes": 1424
+     },
+     {
+      "short": "MPA",
+      "pct": 1.34,
+      "votes": 867
+     },
+     {
+      "short": "DLD",
+      "pct": 1.22,
+      "votes": 792
+     },
+     {
+      "short": "NP",
+      "pct": 0.72,
+      "votes": 468
+     },
+     {
+      "short": "AAD",
+      "pct": 0.95,
+      "votes": 616
+     },
+     {
+      "short": "HP",
+      "pct": 0.83,
+      "votes": 538
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://www.elections.am/News/Item/2023",
+   "https://res.elections.am/images/forGenerals/NA2026/resultsarm07.06.26v_14-06-2026.xlsx",
+   "https://res.elections.am/images/forGenerals/NA2026/resultsByMarzes_15-06-2026.pdf",
+   "https://en.wikipedia.org/wiki/2026_Armenian_parliamentary_election"
+  ],
+  "notes": "Re-read 2026-12-21. Newer election: none (7 Jun 2026 is the latest). Official CEC page elections.am/News/Item/2023 (opened and read, 14 Jun 2026: CEC drew up the protocol of voting results on day 7 after the vote; ballots 1,476,769, invalid 16,210, party votes listed) and the CEC precinct xlsx (2,005 precinct rows incl. 1 row with a mistyped precinct id '47908' in commission 3, plus e-voting row and totals row) were opened: every national party figure and pct matches the file. Regions: precinct rows summed by territorial election commission (TEC) and TECs grouped into marzes (Yerevan 1-10, Ararat 11-13, Armavir 14-16, Aragatsotn 17-18, Gegharkunik 19-21, Lori 22-25, Kotayk 26-29, Shirak 30-33, Syunik 34-35, Vayots Dzor 36, Tavush 37-38; grouping inferred by matching the Civil Contract sums to the file's marz figures and the earlier CEC-site mapping, not read from a CEC list this run). All 11 marz totals (valid ballots = participants minus invalid) and every party vote count match the file; only pct changed from 1 to 2 decimals (rounding, not logged). The resultsByMarzes PDF was downloaded but could not be text-extracted here (no PDF tool), so the by-marz check rests on the xlsx. Others = all lists other than the ten named parties (xlsx columns P, W, X, Y, AA, AB, AF, AG), 34,168 votes nationally. Percentages are of valid ballots; party votes sum 3,819 below valid ballots nationally (CEC inaccuracy margin), unassigned. E-voting votes (389) are in the national totals but not in any marz. Seats not included. Prosperous Armenia (3.99%) is below the 4% threshold.",
+  "sourceType": "official"
+ },
+ "legislative_reason": "",
+ "presidential": null,
+ "presidential_reason": "Armenia's president is elected by the National Assembly (not by direct popular vote), so there is no presidential election result to map.",
+ "changes": [],
+ "checked": "2026-12-21"
+}

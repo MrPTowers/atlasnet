@@ -1,0 +1,630 @@
+{
+ "job": "U04",
+ "countries": [
+  {
+   "iso3": "MEX",
+   "country": "Mexico",
+   "regions": [
+    {
+     "id": "MX-SON",
+     "name": "Sonora",
+     "also": [
+      "Estado de Sonora"
+     ]
+    },
+    {
+     "id": "MX-BCN",
+     "name": "Baja California",
+     "also": [
+      "Estado de Baja California"
+     ]
+    },
+    {
+     "id": "MX-CHH",
+     "name": "Chihuahua",
+     "also": [
+      "Estado de Chihuahua"
+     ]
+    },
+    {
+     "id": "MX-COA",
+     "name": "Coahuila",
+     "also": [
+      "Estado de Coahuila de Zaragoza"
+     ]
+    },
+    {
+     "id": "MX-TAM",
+     "name": "Tamaulipas",
+     "also": [
+      "Estado de Tamaulipas"
+     ]
+    },
+    {
+     "id": "MX-NLE",
+     "name": "Nuevo León",
+     "also": [
+      "Estado de Nuevo Leon"
+     ]
+    },
+    {
+     "id": "MX-ROO",
+     "name": "Quintana Roo",
+     "also": [
+      "Estado de Quintana Roo"
+     ]
+    },
+    {
+     "id": "MX-CAM",
+     "name": "Campeche",
+     "also": [
+      "Estado de Campeche"
+     ]
+    },
+    {
+     "id": "MX-TAB",
+     "name": "Tabasco",
+     "also": [
+      "Estado de Tabasco"
+     ]
+    },
+    {
+     "id": "MX-CHP",
+     "name": "Chiapas",
+     "also": [
+      "Estado de Chiapas"
+     ]
+    },
+    {
+     "id": "MX-COL",
+     "name": "Colima",
+     "also": [
+      "Estado de Colima"
+     ]
+    },
+    {
+     "id": "MX-NAY",
+     "name": "Nayarit",
+     "also": [
+      "Estado de Nayarit"
+     ]
+    },
+    {
+     "id": "MX-BCS",
+     "name": "Baja California Sur",
+     "also": [
+      "Estado de Baja California Sur"
+     ]
+    },
+    {
+     "id": "MX-SIN",
+     "name": "Sinaloa",
+     "also": [
+      "Estado de Sinaloa"
+     ]
+    },
+    {
+     "id": "MX-YUC",
+     "name": "Yucatán",
+     "also": [
+      "Estado de Yucatan"
+     ]
+    },
+    {
+     "id": "MX-VER",
+     "name": "Veracruz",
+     "also": [
+      "Estado de Veracruz-Llave"
+     ]
+    },
+    {
+     "id": "MX-JAL",
+     "name": "Jalisco",
+     "also": [
+      "Estado de Jalisco"
+     ]
+    },
+    {
+     "id": "MX-MIC",
+     "name": "Michoacán",
+     "also": [
+      "Estado de Michoacan de Ocampo"
+     ]
+    },
+    {
+     "id": "MX-GRO",
+     "name": "Guerrero",
+     "also": [
+      "Estado de Guerrero"
+     ]
+    },
+    {
+     "id": "MX-OAX",
+     "name": "Oaxaca",
+     "also": [
+      "Estado de Oaxaca"
+     ]
+    },
+    {
+     "id": "MX-X01~",
+     "name": null,
+     "also": []
+    },
+    {
+     "id": "MX-MEX",
+     "name": "México",
+     "also": [
+      "Estado de Mexico",
+      "State of Mexico"
+     ]
+    },
+    {
+     "id": "MX-PUE",
+     "name": "Puebla",
+     "also": [
+      "Estado de Puebla"
+     ]
+    },
+    {
+     "id": "MX-MOR",
+     "name": "Morelos",
+     "also": [
+      "Estado de Morelos"
+     ]
+    },
+    {
+     "id": "MX-QUE",
+     "name": "Querétaro",
+     "also": [
+      "Estado de Queretaro de Arteaga"
+     ]
+    },
+    {
+     "id": "MX-HID",
+     "name": "Hidalgo",
+     "also": [
+      "Estado de Hidalgo"
+     ]
+    },
+    {
+     "id": "MX-GUA",
+     "name": "Guanajuato",
+     "also": [
+      "Estado de Guanajuato"
+     ]
+    },
+    {
+     "id": "MX-SLP",
+     "name": "San Luis Potosí",
+     "also": [
+      "Estado de San Luis Potosi"
+     ]
+    },
+    {
+     "id": "MX-ZAC",
+     "name": "Zacatecas",
+     "also": [
+      "Estado de Zacatecas"
+     ]
+    },
+    {
+     "id": "MX-AGU",
+     "name": "Aguascalientes",
+     "also": [
+      "Estado de Aguascalientes"
+     ]
+    },
+    {
+     "id": "MX-DUR",
+     "name": "Durango",
+     "also": [
+      "Estado de Durango"
+     ]
+    },
+    {
+     "id": "MX-TLA",
+     "name": "Tlaxcala",
+     "also": [
+      "Estado de Tlaxcala"
+     ]
+    },
+    {
+     "id": "MX-DIF",
+     "name": "Distrito Federal",
+     "also": [
+      "Mexico"
+     ]
+    }
+   ],
+   "calendar": [
+    {
+     "type": "upper house",
+     "body": "Senate of the Republic",
+     "direct": true,
+     "term_years": 6,
+     "fixed_term": true,
+     "system_note": "Mixed: 96 seats by state (majority and first-minority seats, three per state), plus 32 proportional seats.",
+     "last": {
+      "date": "2024-06-02",
+      "name": "2024 Mexican general election (Senate)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2030 Mexican general election (president and Senate; Wikipedia list: Jun 2030)"
+     },
+     "cert_lag_days": 10,
+     "results_url": "https://www.ine.mx"
+    }
+   ],
+   "lowerHouseParties": [
+    {
+     "party": "National Regeneration Movement",
+     "short": "MORENA",
+     "color": null
+    },
+    {
+     "party": "National Action Party",
+     "short": "PAN",
+     "color": null
+    },
+    {
+     "party": "Institutional Revolutionary Party",
+     "short": "PRI",
+     "color": null
+    },
+    {
+     "party": "Citizens' Movement",
+     "short": "MC",
+     "color": "#FF8C00"
+    },
+    {
+     "party": "Ecologist Green Party of Mexico",
+     "short": "PVEM",
+     "color": null
+    },
+    {
+     "party": "Labor Party",
+     "short": "PT",
+     "color": null
+    },
+    {
+     "party": "Party of the Democratic Revolution",
+     "short": "PRD",
+     "color": null
+    },
+    {
+     "party": "Others",
+     "short": "Others",
+     "color": "#5B636B"
+    }
+   ]
+  },
+  {
+   "iso3": "PER",
+   "country": "Peru",
+   "regions": [
+    {
+     "id": "PE-TAC",
+     "name": "Tacna",
+     "also": [
+      "Region de Tacna"
+     ]
+    },
+    {
+     "id": "PE-MDD",
+     "name": "Madre de Dios",
+     "also": [
+      "Region de Madre de Dios"
+     ]
+    },
+    {
+     "id": "PE-LOR",
+     "name": "Loreto",
+     "also": [
+      "Region de Loreto"
+     ]
+    },
+    {
+     "id": "PE-AMA",
+     "name": "Amazonas",
+     "also": [
+      "Region de Amazonas"
+     ]
+    },
+    {
+     "id": "PE-CAJ",
+     "name": "Cajamarca",
+     "also": [
+      "Caxamarca",
+      "Region de Cajamarca"
+     ]
+    },
+    {
+     "id": "PE-TUM",
+     "name": "Tumbes",
+     "also": [
+      "Region de Tumbes",
+      "Tumbez"
+     ]
+    },
+    {
+     "id": "PE-PIU",
+     "name": "Piura",
+     "also": [
+      "Region de Piura"
+     ]
+    },
+    {
+     "id": "PE-UCA",
+     "name": "Ucayali",
+     "also": [
+      "Region de Ucayali"
+     ]
+    },
+    {
+     "id": "PE-PUN",
+     "name": "Puno",
+     "also": [
+      "El Callao",
+      "Region de Puno"
+     ]
+    },
+    {
+     "id": "PE-MOQ",
+     "name": "Moquegua",
+     "also": [
+      "Departamento de Moquegua"
+     ]
+    },
+    {
+     "id": "PE-ARE",
+     "name": "Arequipa",
+     "also": [
+      "Region de Arequipa"
+     ]
+    },
+    {
+     "id": "PE-ICA",
+     "name": "Ica",
+     "also": [
+      "Region de Ica"
+     ]
+    },
+    {
+     "id": "PE-LIM",
+     "name": "Lima",
+     "also": [
+      "Lima province",
+      "Region de Lima"
+     ]
+    },
+    {
+     "id": "PE-LMA",
+     "name": "Lima Province",
+     "also": [
+      "Federal capital",
+      "Lima",
+      "Provincia de Lima"
+     ]
+    },
+    {
+     "id": "PE-CAL",
+     "name": "Callao",
+     "also": [
+      "Region",
+      "Region de Callao"
+     ]
+    },
+    {
+     "id": "PE-ANC",
+     "name": "Áncash",
+     "also": [
+      "Ancachs",
+      "Region de Ancash"
+     ]
+    },
+    {
+     "id": "PE-LAL",
+     "name": "La Libertad",
+     "also": [
+      "Libertad",
+      "Region de La Libertad"
+     ]
+    },
+    {
+     "id": "PE-LAM",
+     "name": "Lambayeque",
+     "also": [
+      "Region de Lambayeque"
+     ]
+    },
+    {
+     "id": "PE-CUS",
+     "name": "Cusco",
+     "also": [
+      "Cusco Departament",
+      "Cuzco",
+      "Qosqo",
+      "Region de Cusco"
+     ]
+    },
+    {
+     "id": "PE-AYA",
+     "name": "Ayacucho",
+     "also": [
+      "Region de Ayacucho"
+     ]
+    },
+    {
+     "id": "PE-APU",
+     "name": "Apurímac",
+     "also": [
+      "Apuromac",
+      "Region de Apurimac"
+     ]
+    },
+    {
+     "id": "PE-HUV",
+     "name": "Huancavelica",
+     "also": [
+      "Region de Huancavelica"
+     ]
+    },
+    {
+     "id": "PE-SAM",
+     "name": "San Martín",
+     "also": [
+      "Region de San Martin",
+      "San Mart"
+     ]
+    },
+    {
+     "id": "PE-HUC",
+     "name": "Huánuco",
+     "also": [
+      "Huanuco",
+      "Huknuco",
+      "Region de Huanuco"
+     ]
+    },
+    {
+     "id": "PE-PAS",
+     "name": "Pasco",
+     "also": [
+      "Region de Pasco"
+     ]
+    },
+    {
+     "id": "PE-JUN",
+     "name": "Junín",
+     "also": [
+      "Junnn",
+      "Region de Junin"
+     ]
+    }
+   ],
+   "calendar": [
+    {
+     "type": "upper house",
+     "body": "Senate",
+     "direct": true,
+     "term_years": 5,
+     "fixed_term": true,
+     "system_note": "Elected nationally on a single list alongside the Chamber of Deputies.",
+     "last": {
+      "date": "2026-04-12",
+      "name": "2026 Peruvian general election (Senate)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2031 Peruvian general election (Wikipedia list: Apr 2031)"
+     },
+     "cert_lag_days": 40,
+     "results_url": "https://www.onpe.gob.pe"
+    }
+   ],
+   "lowerHouseParties": [
+    {
+     "party": "Popular Force",
+     "short": "FP",
+     "color": "#E9511B"
+    },
+    {
+     "party": "Popular Renewal",
+     "short": "RP",
+     "color": null
+    },
+    {
+     "party": "Together for Peru",
+     "short": "JP",
+     "color": "#60BC0F"
+    },
+    {
+     "party": "Party of Good Government",
+     "short": "PBG",
+     "color": null
+    },
+    {
+     "party": "Ahora Nación",
+     "short": "AN",
+     "color": null
+    },
+    {
+     "party": "Civic Party OBRAS",
+     "short": "OBRAS",
+     "color": null
+    },
+    {
+     "party": "Country for All",
+     "short": "PPT",
+     "color": null
+    },
+    {
+     "party": "First the People",
+     "short": "PLG",
+     "color": null
+    },
+    {
+     "party": "Alliance for Progress",
+     "short": "APP",
+     "color": null
+    },
+    {
+     "party": "Podemos Perú",
+     "short": "Podemos",
+     "color": null
+    },
+    {
+     "party": "We Are Peru",
+     "short": "Somos Perú",
+     "color": null
+    },
+    {
+     "party": "Agricultural People's Front of Peru",
+     "short": "FREPAP",
+     "color": null
+    },
+    {
+     "party": "Peruvian Aprista Party",
+     "short": "APRA",
+     "color": null
+    },
+    {
+     "party": "SíCreo Party",
+     "short": "SíCreo",
+     "color": null
+    },
+    {
+     "party": "Front of Hope 2021",
+     "short": "Esperanza",
+     "color": null
+    },
+    {
+     "party": "Peru First",
+     "short": "Perú Primero",
+     "color": null
+    },
+    {
+     "party": "Popular Cooperation",
+     "short": "Coop. Popular",
+     "color": null
+    },
+    {
+     "party": "Others",
+     "short": "Others",
+     "color": null
+    }
+   ]
+  }
+ ]
+}

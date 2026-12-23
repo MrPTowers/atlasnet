@@ -1,0 +1,917 @@
+{
+ "iso3": "KHM",
+ "country": "Cambodia",
+ "legislative": {
+  "name": "2023 Cambodian general election (National Assembly)",
+  "date": "2023-07-23",
+  "body": "National Assembly",
+  "vote": "closed-list proportional vote (25 multi-member constituencies = provinces and Phnom Penh; Tboung Khmum added into Kampong Cham for the map)",
+  "certified": "2023-08-04, National Election Committee (official results table signed and dated Phnom Penh, 4 August 2023)",
+  "national": [
+   {
+    "party": "Cambodian People's Party",
+    "short": "CPP",
+    "pct": 82.3,
+    "votes": 6398311,
+    "color": "#1E90FF"
+   },
+   {
+    "party": "FUNCINPEC",
+    "short": "FUNCINPEC",
+    "pct": 9.22,
+    "votes": 716490,
+    "color": "#FDD017"
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 4.42,
+    "votes": 343748,
+    "color": "#5B636B"
+   },
+   {
+    "party": "Khmer National United Party",
+    "short": "KNUP",
+    "pct": 1.73,
+    "votes": 134285,
+    "color": "#253285"
+   },
+   {
+    "party": "Cambodian Youth Party",
+    "short": "CYP",
+    "pct": 1.25,
+    "votes": 97412,
+    "color": "#0045BC"
+   },
+   {
+    "party": "Dharmacracy Party",
+    "short": "Dharmacracy",
+    "pct": 1.08,
+    "votes": 84030,
+    "color": "#F46A26"
+   }
+  ],
+  "regions": {
+   "KH-1": {
+    "total": 299623,
+    "results": [
+     {
+      "short": "CPP",
+      "pct": 82.36,
+      "votes": 246774
+     },
+     {
+      "short": "FUNCINPEC",
+      "pct": 8.28,
+      "votes": 24795
+     },
+     {
+      "short": "KNUP",
+      "pct": 3.88,
+      "votes": 11617
+     },
+     {
+      "short": "CYP",
+      "pct": 1.28,
+      "votes": 3822
+     },
+     {
+      "short": "Dharmacracy",
+      "pct": 0.64,
+      "votes": 1903
+     },
+     {
+      "short": "Others",
+      "pct": 3.58,
+      "votes": 10712
+     }
+    ]
+   },
+   "KH-2": {
+    "total": 492530,
+    "results": [
+     {
+      "short": "CPP",
+      "pct": 82.61,
+      "votes": 406901
+     },
+     {
+      "short": "FUNCINPEC",
+      "pct": 9.19,
+      "votes": 45278
+     },
+     {
+      "short": "KNUP",
+      "pct": 1.67,
+      "votes": 8223
+     },
+     {
+      "short": "CYP",
+      "pct": 1.23,
+      "votes": 6064
+     },
+     {
+      "short": "Dharmacracy",
+      "pct": 1.18,
+      "votes": 5802
+     },
+     {
+      "short": "Others",
+      "pct": 4.11,
+      "votes": 20262
+     }
+    ]
+   },
+   "KH-3": {
+    "total": 913032,
+    "results": [
+     {
+      "short": "CPP",
+      "pct": 82.23,
+      "votes": 750805
+     },
+     {
+      "short": "FUNCINPEC",
+      "pct": 8.97,
+      "votes": 81882
+     },
+     {
+      "short": "KNUP",
+      "pct": 2.02,
+      "votes": 18410
+     },
+     {
+      "short": "CYP",
+      "pct": 1.48,
+      "votes": 13480
+     },
+     {
+      "short": "Dharmacracy",
+      "pct": 1.07,
+      "votes": 9799
+     },
+     {
+      "short": "Others",
+      "pct": 4.23,
+      "votes": 38656
+     }
+    ]
+   },
+   "KH-4": {
+    "total": 300171,
+    "results": [
+     {
+      "short": "CPP",
+      "pct": 80.62,
+      "votes": 241990
+     },
+     {
+      "short": "FUNCINPEC",
+      "pct": 10.08,
+      "votes": 30260
+     },
+     {
+      "short": "KNUP",
+      "pct": 1.81,
+      "votes": 5426
+     },
+     {
+      "short": "CYP",
+      "pct": 1.26,
+      "votes": 3775
+     },
+     {
+      "short": "Dharmacracy",
+      "pct": 1.02,
+      "votes": 3062
+     },
+     {
+      "short": "Others",
+      "pct": 5.22,
+      "votes": 15658
+     }
+    ]
+   },
+   "KH-5": {
+    "total": 519260,
+    "results": [
+     {
+      "short": "CPP",
+      "pct": 84.49,
+      "votes": 438743
+     },
+     {
+      "short": "FUNCINPEC",
+      "pct": 7.94,
+      "votes": 41244
+     },
+     {
+      "short": "KNUP",
+      "pct": 0.96,
+      "votes": 5010
+     },
+     {
+      "short": "CYP",
+      "pct": 0.94,
+      "votes": 4892
+     },
+     {
+      "short": "Dharmacracy",
+      "pct": 1.25,
+      "votes": 6466
+     },
+     {
+      "short": "Others",
+      "pct": 4.41,
+      "votes": 22905
+     }
+    ]
+   },
+   "KH-6": {
+    "total": 357671,
+    "results": [
+     {
+      "short": "CPP",
+      "pct": 74.11,
+      "votes": 265060
+     },
+     {
+      "short": "FUNCINPEC",
+      "pct": 13.46,
+      "votes": 48144
+     },
+     {
+      "short": "KNUP",
+      "pct": 1.93,
+      "votes": 6920
+     },
+     {
+      "short": "CYP",
+      "pct": 1.38,
+      "votes": 4952
+     },
+     {
+      "short": "Dharmacracy",
+      "pct": 1.75,
+      "votes": 6255
+     },
+     {
+      "short": "Others",
+      "pct": 7.36,
+      "votes": 26340
+     }
+    ]
+   },
+   "KH-7": {
+    "total": 342559,
+    "results": [
+     {
+      "short": "CPP",
+      "pct": 80.32,
+      "votes": 275153
+     },
+     {
+      "short": "FUNCINPEC",
+      "pct": 9.12,
+      "votes": 31243
+     },
+     {
+      "short": "KNUP",
+      "pct": 1.57,
+      "votes": 5395
+     },
+     {
+      "short": "CYP",
+      "pct": 1.66,
+      "votes": 5694
+     },
+     {
+      "short": "Dharmacracy",
+      "pct": 1.63,
+      "votes": 5586
+     },
+     {
+      "short": "Others",
+      "pct": 5.69,
+      "votes": 19488
+     }
+    ]
+   },
+   "KH-8": {
+    "total": 679692,
+    "results": [
+     {
+      "short": "CPP",
+      "pct": 83.55,
+      "votes": 567907
+     },
+     {
+      "short": "FUNCINPEC",
+      "pct": 9.91,
+      "votes": 67346
+     },
+     {
+      "short": "KNUP",
+      "pct": 1.18,
+      "votes": 8042
+     },
+     {
+      "short": "CYP",
+      "pct": 1.24,
+      "votes": 8400
+     },
+     {
+      "short": "Dharmacracy",
+      "pct": 1.0,
+      "votes": 6770
+     },
+     {
+      "short": "Others",
+      "pct": 3.12,
+      "votes": 21227
+     }
+    ]
+   },
+   "KH-9": {
+    "total": 62471,
+    "results": [
+     {
+      "short": "CPP",
+      "pct": 85.72,
+      "votes": 53550
+     },
+     {
+      "short": "FUNCINPEC",
+      "pct": 6.42,
+      "votes": 4008
+     },
+     {
+      "short": "KNUP",
+      "pct": 1.23,
+      "votes": 770
+     },
+     {
+      "short": "CYP",
+      "pct": 1.52,
+      "votes": 950
+     },
+     {
+      "short": "Dharmacracy",
+      "pct": 1.01,
+      "votes": 631
+     },
+     {
+      "short": "Others",
+      "pct": 4.1,
+      "votes": 2562
+     }
+    ]
+   },
+   "KH-10": {
+    "total": 181111,
+    "results": [
+     {
+      "short": "CPP",
+      "pct": 79.19,
+      "votes": 143418
+     },
+     {
+      "short": "FUNCINPEC",
+      "pct": 10.77,
+      "votes": 19512
+     },
+     {
+      "short": "KNUP",
+      "pct": 2.52,
+      "votes": 4563
+     },
+     {
+      "short": "CYP",
+      "pct": 1.26,
+      "votes": 2278
+     },
+     {
+      "short": "Dharmacracy",
+      "pct": 0.67,
+      "votes": 1221
+     },
+     {
+      "short": "Others",
+      "pct": 5.59,
+      "votes": 10119
+     }
+    ]
+   },
+   "KH-11": {
+    "total": 40011,
+    "results": [
+     {
+      "short": "CPP",
+      "pct": 84.79,
+      "votes": 33925
+     },
+     {
+      "short": "FUNCINPEC",
+      "pct": 5.0,
+      "votes": 2000
+     },
+     {
+      "short": "KNUP",
+      "pct": 1.17,
+      "votes": 469
+     },
+     {
+      "short": "CYP",
+      "pct": 1.11,
+      "votes": 445
+     },
+     {
+      "short": "Dharmacracy",
+      "pct": 1.55,
+      "votes": 620
+     },
+     {
+      "short": "Others",
+      "pct": 6.38,
+      "votes": 2552
+     }
+    ]
+   },
+   "KH-12": {
+    "total": 762771,
+    "results": [
+     {
+      "short": "CPP",
+      "pct": 82.26,
+      "votes": 627436
+     },
+     {
+      "short": "FUNCINPEC",
+      "pct": 11.93,
+      "votes": 90996
+     },
+     {
+      "short": "KNUP",
+      "pct": 0.83,
+      "votes": 6319
+     },
+     {
+      "short": "CYP",
+      "pct": 0.71,
+      "votes": 5417
+     },
+     {
+      "short": "Dharmacracy",
+      "pct": 0.61,
+      "votes": 4652
+     },
+     {
+      "short": "Others",
+      "pct": 3.66,
+      "votes": 27951
+     }
+    ]
+   },
+   "KH-13": {
+    "total": 121298,
+    "results": [
+     {
+      "short": "CPP",
+      "pct": 81.59,
+      "votes": 98964
+     },
+     {
+      "short": "FUNCINPEC",
+      "pct": 6.11,
+      "votes": 7411
+     },
+     {
+      "short": "KNUP",
+      "pct": 2.47,
+      "votes": 2999
+     },
+     {
+      "short": "CYP",
+      "pct": 1.91,
+      "votes": 2320
+     },
+     {
+      "short": "Dharmacracy",
+      "pct": 1.58,
+      "votes": 1913
+     },
+     {
+      "short": "Others",
+      "pct": 6.34,
+      "votes": 7691
+     }
+    ]
+   },
+   "KH-14": {
+    "total": 589839,
+    "results": [
+     {
+      "short": "CPP",
+      "pct": 80.75,
+      "votes": 476299
+     },
+     {
+      "short": "FUNCINPEC",
+      "pct": 8.83,
+      "votes": 52106
+     },
+     {
+      "short": "KNUP",
+      "pct": 2.11,
+      "votes": 12440
+     },
+     {
+      "short": "CYP",
+      "pct": 1.83,
+      "votes": 10768
+     },
+     {
+      "short": "Dharmacracy",
+      "pct": 1.64,
+      "votes": 9652
+     },
+     {
+      "short": "Others",
+      "pct": 4.84,
+      "votes": 28574
+     }
+    ]
+   },
+   "KH-15": {
+    "total": 254936,
+    "results": [
+     {
+      "short": "CPP",
+      "pct": 90.88,
+      "votes": 231682
+     },
+     {
+      "short": "FUNCINPEC",
+      "pct": 4.64,
+      "votes": 11834
+     },
+     {
+      "short": "KNUP",
+      "pct": 1.04,
+      "votes": 2649
+     },
+     {
+      "short": "CYP",
+      "pct": 0.74,
+      "votes": 1886
+     },
+     {
+      "short": "Dharmacracy",
+      "pct": 0.47,
+      "votes": 1203
+     },
+     {
+      "short": "Others",
+      "pct": 2.23,
+      "votes": 5682
+     }
+    ]
+   },
+   "KH-16": {
+    "total": 93466,
+    "results": [
+     {
+      "short": "CPP",
+      "pct": 85.77,
+      "votes": 80162
+     },
+     {
+      "short": "FUNCINPEC",
+      "pct": 4.77,
+      "votes": 4460
+     },
+     {
+      "short": "KNUP",
+      "pct": 1.2,
+      "votes": 1123
+     },
+     {
+      "short": "CYP",
+      "pct": 1.36,
+      "votes": 1275
+     },
+     {
+      "short": "Dharmacracy",
+      "pct": 1.99,
+      "votes": 1858
+     },
+     {
+      "short": "Others",
+      "pct": 4.91,
+      "votes": 4588
+     }
+    ]
+   },
+   "KH-17": {
+    "total": 466499,
+    "results": [
+     {
+      "short": "CPP",
+      "pct": 75.29,
+      "votes": 351242
+     },
+     {
+      "short": "FUNCINPEC",
+      "pct": 11.91,
+      "votes": 55581
+     },
+     {
+      "short": "KNUP",
+      "pct": 3.91,
+      "votes": 18253
+     },
+     {
+      "short": "CYP",
+      "pct": 1.31,
+      "votes": 6089
+     },
+     {
+      "short": "Dharmacracy",
+      "pct": 1.21,
+      "votes": 5662
+     },
+     {
+      "short": "Others",
+      "pct": 6.36,
+      "votes": 29672
+     }
+    ]
+   },
+   "KH-18": {
+    "total": 124813,
+    "results": [
+     {
+      "short": "CPP",
+      "pct": 86.15,
+      "votes": 107523
+     },
+     {
+      "short": "FUNCINPEC",
+      "pct": 8.02,
+      "votes": 10013
+     },
+     {
+      "short": "KNUP",
+      "pct": 1.09,
+      "votes": 1361
+     },
+     {
+      "short": "CYP",
+      "pct": 1.18,
+      "votes": 1471
+     },
+     {
+      "short": "Dharmacracy",
+      "pct": 0.51,
+      "votes": 633
+     },
+     {
+      "short": "Others",
+      "pct": 3.05,
+      "votes": 3812
+     }
+    ]
+   },
+   "KH-19": {
+    "total": 78630,
+    "results": [
+     {
+      "short": "CPP",
+      "pct": 86.69,
+      "votes": 68165
+     },
+     {
+      "short": "FUNCINPEC",
+      "pct": 5.66,
+      "votes": 4449
+     },
+     {
+      "short": "KNUP",
+      "pct": 1.26,
+      "votes": 987
+     },
+     {
+      "short": "CYP",
+      "pct": 1.68,
+      "votes": 1324
+     },
+     {
+      "short": "Dharmacracy",
+      "pct": 1.1,
+      "votes": 862
+     },
+     {
+      "short": "Others",
+      "pct": 3.62,
+      "votes": 2843
+     }
+    ]
+   },
+   "KH-20": {
+    "total": 349144,
+    "results": [
+     {
+      "short": "CPP",
+      "pct": 82.32,
+      "votes": 287401
+     },
+     {
+      "short": "FUNCINPEC",
+      "pct": 8.95,
+      "votes": 31250
+     },
+     {
+      "short": "KNUP",
+      "pct": 1.52,
+      "votes": 5302
+     },
+     {
+      "short": "CYP",
+      "pct": 1.6,
+      "votes": 5574
+     },
+     {
+      "short": "Dharmacracy",
+      "pct": 1.09,
+      "votes": 3789
+     },
+     {
+      "short": "Others",
+      "pct": 4.53,
+      "votes": 15828
+     }
+    ]
+   },
+   "KH-21": {
+    "total": 573223,
+    "results": [
+     {
+      "short": "CPP",
+      "pct": 86.62,
+      "votes": 496503
+     },
+     {
+      "short": "FUNCINPEC",
+      "pct": 7.28,
+      "votes": 41731
+     },
+     {
+      "short": "KNUP",
+      "pct": 0.95,
+      "votes": 5425
+     },
+     {
+      "short": "CYP",
+      "pct": 0.75,
+      "votes": 4289
+     },
+     {
+      "short": "Dharmacracy",
+      "pct": 0.77,
+      "votes": 4442
+     },
+     {
+      "short": "Others",
+      "pct": 3.63,
+      "votes": 20833
+     }
+    ]
+   },
+   "KH-23": {
+    "total": 25068,
+    "results": [
+     {
+      "short": "CPP",
+      "pct": 87.23,
+      "votes": 21868
+     },
+     {
+      "short": "FUNCINPEC",
+      "pct": 6.73,
+      "votes": 1687
+     },
+     {
+      "short": "KNUP",
+      "pct": 1.14,
+      "votes": 286
+     },
+     {
+      "short": "CYP",
+      "pct": 1.37,
+      "votes": 343
+     },
+     {
+      "short": "Dharmacracy",
+      "pct": 0.78,
+      "votes": 195
+     },
+     {
+      "short": "Others",
+      "pct": 2.75,
+      "votes": 689
+     }
+    ]
+   },
+   "KH-24": {
+    "total": 35261,
+    "results": [
+     {
+      "short": "CPP",
+      "pct": 87.88,
+      "votes": 30987
+     },
+     {
+      "short": "FUNCINPEC",
+      "pct": 7.07,
+      "votes": 2492
+     },
+     {
+      "short": "KNUP",
+      "pct": 1.23,
+      "votes": 435
+     },
+     {
+      "short": "CYP",
+      "pct": 1.05,
+      "votes": 370
+     },
+     {
+      "short": "Dharmacracy",
+      "pct": 0.52,
+      "votes": 182
+     },
+     {
+      "short": "Others",
+      "pct": 2.25,
+      "votes": 795
+     }
+    ]
+   },
+   "KH-22": {
+    "total": 111197,
+    "results": [
+     {
+      "short": "CPP",
+      "pct": 86.2,
+      "votes": 95853
+     },
+     {
+      "short": "FUNCINPEC",
+      "pct": 6.09,
+      "votes": 6768
+     },
+     {
+      "short": "KNUP",
+      "pct": 1.67,
+      "votes": 1861
+     },
+     {
+      "short": "CYP",
+      "pct": 1.38,
+      "votes": 1534
+     },
+     {
+      "short": "Dharmacracy",
+      "pct": 0.78,
+      "votes": 872
+     },
+     {
+      "short": "Others",
+      "pct": 3.88,
+      "votes": 4309
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://www.nec.gov.kh/khmer/content/7257",
+   "https://www.nec.gov.kh/khmer/sites/default/files/2023-08-05-table-result.pdf",
+   "https://en.wikipedia.org/wiki/2023_Cambodian_general_election"
+  ],
+  "notes": "Official NEC results table (scanned PDF linked from the NEC page, read as an image) gives votes per province for every party; I transcribed the provinces for CPP, FUNCINPEC, KNUP, CYP, Dharmacracy and valid votes, and every column total matches the official national row (CPP 6,398,311; FUNCINPEC 716,490; KNUP 134,285; CYP 97,412; Dharmacracy 84,030; valid 7,774,276; invalid 440,154; total 8,214,430), which also matches the figures in current and the Wikipedia box. Others per region = valid minus the five listed parties. Percentages are of valid votes. The table has 25 constituencies; the map has 24 regions (no Tboung Khmum), so Tboung Khmum (25) was added into Kampong Cham (KH-3, the pre-2013 boundary); Kep, Pailin, Oddar Meanchey and Preah Sihanouk mapped by name. All 24 map regions filled (100% of votes). No newer National Assembly election: the next is due July 2028 (Elections in Cambodia article lists only 2023 and the 2024 indirect Senate election). Presidential: none, Cambodia is a monarchy.",
+  "sourceType": "official"
+ },
+ "presidential": null,
+ "legislative_reason": "",
+ "presidential_reason": "Cambodia is a monarchy; the head of state (king) is chosen by the Royal Council of the Throne, not by popular vote.",
+ "changes": [
+  {
+   "election": "legislative",
+   "what": "regions added (24 of 24 map regions, from the 25 official provinces)",
+   "old": null,
+   "new": null,
+   "source": "https://www.nec.gov.kh/khmer/sites/default/files/2023-08-05-table-result.pdf"
+  }
+ ],
+ "checked": "2026-12-22"
+}

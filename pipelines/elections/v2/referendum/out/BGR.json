@@ -1,0 +1,45 @@
+{
+ "iso3": "BGR",
+ "country": "Bulgaria",
+ "referendum": {
+  "name": "2016 Bulgarian referendum",
+  "date": "2016-11-06",
+  "question": "Should MPs be elected by a majoritarian system with an absolute majority in two rounds?",
+  "turnout": 50.81,
+  "rule": "Binding only if turnout reaches that of the 2014 parliamentary election",
+  "outcome": "not valid",
+  "others": [
+   "Compulsory voting in elections and referendums: Yes 70.45%, No 29.55%",
+   "Party subsidy cut to 1 lev per vote received: Yes 82.77%, No 17.23%"
+  ],
+  "context": "",
+  "contextSource": "",
+  "newerUncertified": "",
+  "certified": "2016-11-11, Central Election Commission (decision 4000-NR, as cited by Wikipedia)",
+  "sourceType": "wikipedia",
+  "national": [
+   {
+    "party": "Yes",
+    "short": "Yes",
+    "pct": 81.76,
+    "votes": 2509864
+   },
+   {
+    "party": "No",
+    "short": "No",
+    "pct": 18.24,
+    "votes": 560024
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2016_Bulgarian_referendum",
+   "https://bg.wikipedia.org/wiki/Референдум_в_България_(2016)",
+   "https://en.wikipedia.org/wiki/Elections_in_Bulgaria"
+  ],
+  "notes": "Official pages tried: cik.bg/bg/decisions/4000/2016-11-11 and results.cik.bg/pvrnr2016/ both return a Cloudflare 403 to plain curl (BTA copies of CIK messages also 403), so figures come from Wikipedia. Question 1 has the most votes cast (en.wiki 3,488,484; bg.wiki gives 3,488,558 for all three, a tie in which question 1 is listed first). Shares are of Yes+No only: en.wiki also lists 'Neither' 330,928 (9.73%) and 87,668 invalid/blank for question 1 (the ballot asked Yes or No, per bg.wiki), so en.wiki shows Yes 73.80 / No 16.47 of all votes cast. Turnout 50.81 is en.wiki's (registered 6,865,086; bg.wiki's vote total differs by 74). Over 20% of electors voted Yes, so Parliament had to debate the proposals (it rejected them). Elections_in_Bulgaria lists no later national referendum. regions: {}: district results are only on the blocked CIK site; neither Wikipedia has a regional table."
+ },
+ "referendum_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

@@ -1,0 +1,105 @@
+{
+ "iso3": "IRL",
+ "country": "Ireland",
+ "referendum": {
+  "name": "2024 Thirty-ninth Amendment (Family) referendum",
+  "date": "2024-03-08",
+  "question": "Widen the constitutional family to include durable relationships as well as marriage?",
+  "turnout": 44.36,
+  "rule": "",
+  "outcome": "rejected",
+  "others": [
+   "40th Amendment (Care), same day: Yes 26.07%, No 73.93% (rejected)"
+  ],
+  "context": "",
+  "contextSource": "",
+  "newerUncertified": "",
+  "certified": "2024-03-09, Referendum Returning Officer declaration (certificate itself not opened)",
+  "sourceType": "official",
+  "national": [
+   {
+    "party": "Yes",
+    "short": "Yes",
+    "pct": 32.31,
+    "votes": 487564
+   },
+   {
+    "party": "No",
+    "short": "No",
+    "pct": 67.69,
+    "votes": 1021546
+   }
+  ],
+  "regions": {
+   "IRL-1": {
+    "total": 97068,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 20.85,
+      "votes": 20238
+     },
+     {
+      "short": "No",
+      "pct": 79.15,
+      "votes": 76830
+     }
+    ]
+   },
+   "IRL-2": {
+    "total": 179384,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 28.2,
+      "votes": 50585
+     },
+     {
+      "short": "No",
+      "pct": 71.8,
+      "votes": 128799
+     }
+    ]
+   },
+   "IRL-4": {
+    "total": 413070,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 31.72,
+      "votes": 131042
+     },
+     {
+      "short": "No",
+      "pct": 68.28,
+      "votes": 282028
+     }
+    ]
+   },
+   "IRL-3": {
+    "total": 819588,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 34.86,
+      "votes": 285699
+     },
+     {
+      "short": "No",
+      "pct": 65.14,
+      "votes": 533889
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://www.referendum.ie/thirty-ninth-amendment-of-the-constitution-the-family-bill-2023/",
+   "https://www.referendum.ie/wp-content/plugins/fso-data-tables-publish/out/thirty_ninth_en_output.json",
+   "https://www.electoralcommission.ie/app/uploads/2024/07/12004754/Report-on-the-Referendums-on-Family-and-Care.pdf"
+  ],
+  "notes": "Two questions on 8 March 2024. Family has the most votes cast in official figures: 1,525,215 v 1,525,005 for Care (Electoral Commission report and Returning Officer data). Wikipedia and news give Care 1,114,620 No (1,525,221 cast), which would make Care the headline; the official Waterford Care No is 26,537 (Wikipedia 26,753), probably a transposed figure on the official side, unconfirmed. Official used. Invalid ballots 16,105 (1.1%). Regions: 39 constituencies (official data) summed into 4 provinces; official Kerry valid-poll field is 9 below its Yes+No, Yes and No used. No later referendum found (Wikipedia, Elections in the Republic of Ireland)."
+ },
+ "referendum_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

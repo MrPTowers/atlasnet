@@ -1,0 +1,2429 @@
+{
+ "iso3": "COL",
+ "country": "Colombia",
+ "senate": {
+  "name": "2026 Colombian Senate election",
+  "date": "2026-03-08",
+  "body": "Senate",
+  "vote": "national constituency list vote",
+  "scope": "all 100 national-constituency seats",
+  "notUp": [],
+  "flags": [],
+  "newerUncertified": "",
+  "certified": "2026-07-13, Consejo Nacional Electoral (Resolución E-3328)",
+  "sourceType": "official",
+  "national": [
+   {
+    "party": "Pacto Histórico",
+    "short": "PH",
+    "pct": 22.96,
+    "votes": 4472061,
+    "color": "#d7263d"
+   },
+   {
+    "party": "Partido Centro Democrático",
+    "short": "CD",
+    "pct": 15.77,
+    "votes": 3072388,
+    "color": "#63B9E9"
+   },
+   {
+    "party": "Partido Liberal Colombiano",
+    "short": "PL",
+    "pct": 11.69,
+    "votes": 2276614,
+    "color": "#42A46B"
+   },
+   {
+    "party": "Alianza por Colombia",
+    "short": "APC",
+    "pct": 9.78,
+    "votes": 1905039
+   },
+   {
+    "party": "Partido Conservador Colombiano",
+    "short": "PC",
+    "pct": 9.51,
+    "votes": 1852354,
+    "color": "#0087DC"
+   },
+   {
+    "party": "Partido de la Unión por la Gente",
+    "short": "PU",
+    "pct": 7.98,
+    "votes": 1553639,
+    "color": "#FF9F1C"
+   },
+   {
+    "party": "Coalición Cambio Radical - ALMA",
+    "short": "CR",
+    "pct": 6.37,
+    "votes": 1241082,
+    "color": "#86b6e8"
+   },
+   {
+    "party": "Ahora Colombia (MIRA-NL-D&C)",
+    "short": "AhCol",
+    "pct": 4.58,
+    "votes": 891755,
+    "color": "#C9ADA7"
+   },
+   {
+    "party": "Salvación Nacional",
+    "short": "SN",
+    "pct": 3.63,
+    "votes": 707685,
+    "color": "#81B29A"
+   },
+   {
+    "party": "Blank votes",
+    "short": "Blank",
+    "pct": 3.19,
+    "votes": 622149,
+    "color": "#C9CED3"
+   },
+   {
+    "party": "Frente Amplio Unitario",
+    "short": "FAU",
+    "pct": 2.01,
+    "votes": 391541
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 1.37,
+    "votes": 266052,
+    "color": "#5B636B"
+   },
+   {
+    "party": "Creemos",
+    "short": "Creemos",
+    "pct": 1.16,
+    "votes": 226380,
+    "color": "#D02D69"
+   }
+  ],
+  "regions": {
+   "CO-ANT": {
+    "total": 2333206,
+    "results": [
+     {
+      "short": "CD",
+      "pct": 32.15,
+      "votes": 750184
+     },
+     {
+      "short": "PH",
+      "pct": 16.89,
+      "votes": 394174
+     },
+     {
+      "short": "PC",
+      "pct": 9.99,
+      "votes": 233130
+     },
+     {
+      "short": "PL",
+      "pct": 9.88,
+      "votes": 230594
+     },
+     {
+      "short": "Creemos",
+      "pct": 8.0,
+      "votes": 186643
+     },
+     {
+      "short": "APC",
+      "pct": 5.59,
+      "votes": 130344
+     },
+     {
+      "short": "Blank",
+      "pct": 4.03,
+      "votes": 94042
+     },
+     {
+      "short": "PU",
+      "pct": 3.36,
+      "votes": 78476
+     },
+     {
+      "short": "AhCol",
+      "pct": 3.28,
+      "votes": 76543
+     },
+     {
+      "short": "SN",
+      "pct": 2.77,
+      "votes": 64666
+     },
+     {
+      "short": "CR",
+      "pct": 2.21,
+      "votes": 51622
+     },
+     {
+      "short": "FAU",
+      "pct": 0.98,
+      "votes": 22850
+     },
+     {
+      "short": "Others",
+      "pct": 0.85,
+      "votes": 19938
+     }
+    ]
+   },
+   "CO-ATL": {
+    "total": 1163988,
+    "results": [
+     {
+      "short": "PH",
+      "pct": 25.35,
+      "votes": 295073
+     },
+     {
+      "short": "PL",
+      "pct": 20.88,
+      "votes": 243039
+     },
+     {
+      "short": "CR",
+      "pct": 20.39,
+      "votes": 237366
+     },
+     {
+      "short": "PC",
+      "pct": 7.66,
+      "votes": 89108
+     },
+     {
+      "short": "APC",
+      "pct": 5.28,
+      "votes": 61437
+     },
+     {
+      "short": "CD",
+      "pct": 4.85,
+      "votes": 56505
+     },
+     {
+      "short": "PU",
+      "pct": 4.47,
+      "votes": 52080
+     },
+     {
+      "short": "AhCol",
+      "pct": 3.62,
+      "votes": 42100
+     },
+     {
+      "short": "Blank",
+      "pct": 2.65,
+      "votes": 30819
+     },
+     {
+      "short": "SN",
+      "pct": 2.45,
+      "votes": 28469
+     },
+     {
+      "short": "Others",
+      "pct": 1.18,
+      "votes": 13787
+     },
+     {
+      "short": "FAU",
+      "pct": 1.05,
+      "votes": 12264
+     },
+     {
+      "short": "Creemos",
+      "pct": 0.17,
+      "votes": 1941
+     }
+    ]
+   },
+   "CO-BOL": {
+    "total": 930583,
+    "results": [
+     {
+      "short": "PC",
+      "pct": 23.6,
+      "votes": 219661
+     },
+     {
+      "short": "PH",
+      "pct": 20.54,
+      "votes": 191108
+     },
+     {
+      "short": "PL",
+      "pct": 18.79,
+      "votes": 174876
+     },
+     {
+      "short": "CR",
+      "pct": 11.24,
+      "votes": 104626
+     },
+     {
+      "short": "PU",
+      "pct": 7.13,
+      "votes": 66335
+     },
+     {
+      "short": "APC",
+      "pct": 5.8,
+      "votes": 53982
+     },
+     {
+      "short": "CD",
+      "pct": 4.75,
+      "votes": 44171
+     },
+     {
+      "short": "AhCol",
+      "pct": 2.14,
+      "votes": 19912
+     },
+     {
+      "short": "Blank",
+      "pct": 2.01,
+      "votes": 18699
+     },
+     {
+      "short": "FAU",
+      "pct": 1.65,
+      "votes": 15335
+     },
+     {
+      "short": "SN",
+      "pct": 1.61,
+      "votes": 14991
+     },
+     {
+      "short": "Others",
+      "pct": 0.55,
+      "votes": 5156
+     },
+     {
+      "short": "Creemos",
+      "pct": 0.19,
+      "votes": 1731
+     }
+    ]
+   },
+   "CO-BOY": {
+    "total": 504082,
+    "results": [
+     {
+      "short": "APC",
+      "pct": 23.79,
+      "votes": 119923
+     },
+     {
+      "short": "PH",
+      "pct": 19.42,
+      "votes": 97893
+     },
+     {
+      "short": "CD",
+      "pct": 17.75,
+      "votes": 89470
+     },
+     {
+      "short": "PC",
+      "pct": 7.98,
+      "votes": 40204
+     },
+     {
+      "short": "PL",
+      "pct": 7.88,
+      "votes": 39720
+     },
+     {
+      "short": "SN",
+      "pct": 5.32,
+      "votes": 26824
+     },
+     {
+      "short": "CR",
+      "pct": 5.21,
+      "votes": 26268
+     },
+     {
+      "short": "AhCol",
+      "pct": 4.1,
+      "votes": 20653
+     },
+     {
+      "short": "Blank",
+      "pct": 4.04,
+      "votes": 20356
+     },
+     {
+      "short": "PU",
+      "pct": 2.24,
+      "votes": 11294
+     },
+     {
+      "short": "FAU",
+      "pct": 1.09,
+      "votes": 5517
+     },
+     {
+      "short": "Others",
+      "pct": 1.05,
+      "votes": 5268
+     },
+     {
+      "short": "Creemos",
+      "pct": 0.14,
+      "votes": 692
+     }
+    ]
+   },
+   "CO-CAL": {
+    "total": 390664,
+    "results": [
+     {
+      "short": "APC",
+      "pct": 19.44,
+      "votes": 75932
+     },
+     {
+      "short": "CD",
+      "pct": 18.71,
+      "votes": 73100
+     },
+     {
+      "short": "PH",
+      "pct": 14.85,
+      "votes": 58021
+     },
+     {
+      "short": "PL",
+      "pct": 12.48,
+      "votes": 48764
+     },
+     {
+      "short": "AhCol",
+      "pct": 8.6,
+      "votes": 33612
+     },
+     {
+      "short": "PC",
+      "pct": 8.36,
+      "votes": 32659
+     },
+     {
+      "short": "PU",
+      "pct": 5.63,
+      "votes": 21979
+     },
+     {
+      "short": "Blank",
+      "pct": 4.54,
+      "votes": 17748
+     },
+     {
+      "short": "SN",
+      "pct": 3.74,
+      "votes": 14627
+     },
+     {
+      "short": "CR",
+      "pct": 1.94,
+      "votes": 7571
+     },
+     {
+      "short": "Others",
+      "pct": 0.77,
+      "votes": 2991
+     },
+     {
+      "short": "FAU",
+      "pct": 0.67,
+      "votes": 2621
+     },
+     {
+      "short": "Creemos",
+      "pct": 0.27,
+      "votes": 1039
+     }
+    ]
+   },
+   "CO-CAU": {
+    "total": 431275,
+    "results": [
+     {
+      "short": "PH",
+      "pct": 44.97,
+      "votes": 193958
+     },
+     {
+      "short": "PL",
+      "pct": 15.91,
+      "votes": 68617
+     },
+     {
+      "short": "CD",
+      "pct": 7.79,
+      "votes": 33610
+     },
+     {
+      "short": "APC",
+      "pct": 6.93,
+      "votes": 29886
+     },
+     {
+      "short": "AhCol",
+      "pct": 4.67,
+      "votes": 20160
+     },
+     {
+      "short": "PC",
+      "pct": 4.35,
+      "votes": 18756
+     },
+     {
+      "short": "PU",
+      "pct": 3.74,
+      "votes": 16138
+     },
+     {
+      "short": "FAU",
+      "pct": 3.57,
+      "votes": 15409
+     },
+     {
+      "short": "Blank",
+      "pct": 3.01,
+      "votes": 12972
+     },
+     {
+      "short": "CR",
+      "pct": 2.46,
+      "votes": 10630
+     },
+     {
+      "short": "SN",
+      "pct": 1.66,
+      "votes": 7171
+     },
+     {
+      "short": "Others",
+      "pct": 0.8,
+      "votes": 3464
+     },
+     {
+      "short": "Creemos",
+      "pct": 0.12,
+      "votes": 504
+     }
+    ]
+   },
+   "CO-CES": {
+    "total": 461693,
+    "results": [
+     {
+      "short": "PU",
+      "pct": 20.71,
+      "votes": 95625
+     },
+     {
+      "short": "PH",
+      "pct": 20.12,
+      "votes": 92892
+     },
+     {
+      "short": "CR",
+      "pct": 13.96,
+      "votes": 64464
+     },
+     {
+      "short": "PC",
+      "pct": 11.41,
+      "votes": 52675
+     },
+     {
+      "short": "PL",
+      "pct": 9.39,
+      "votes": 43343
+     },
+     {
+      "short": "CD",
+      "pct": 9.19,
+      "votes": 42440
+     },
+     {
+      "short": "APC",
+      "pct": 5.78,
+      "votes": 26702
+     },
+     {
+      "short": "AhCol",
+      "pct": 3.05,
+      "votes": 14077
+     },
+     {
+      "short": "FAU",
+      "pct": 2.26,
+      "votes": 10452
+     },
+     {
+      "short": "Blank",
+      "pct": 2.04,
+      "votes": 9397
+     },
+     {
+      "short": "SN",
+      "pct": 1.31,
+      "votes": 6031
+     },
+     {
+      "short": "Others",
+      "pct": 0.62,
+      "votes": 2842
+     },
+     {
+      "short": "Creemos",
+      "pct": 0.16,
+      "votes": 753
+     }
+    ]
+   },
+   "CO-COR": {
+    "total": 878896,
+    "results": [
+     {
+      "short": "PU",
+      "pct": 29.01,
+      "votes": 254974
+     },
+     {
+      "short": "PC",
+      "pct": 19.08,
+      "votes": 167728
+     },
+     {
+      "short": "PH",
+      "pct": 14.01,
+      "votes": 123173
+     },
+     {
+      "short": "PL",
+      "pct": 10.96,
+      "votes": 96364
+     },
+     {
+      "short": "CR",
+      "pct": 10.12,
+      "votes": 88961
+     },
+     {
+      "short": "FAU",
+      "pct": 5.24,
+      "votes": 46041
+     },
+     {
+      "short": "APC",
+      "pct": 4.65,
+      "votes": 40828
+     },
+     {
+      "short": "CD",
+      "pct": 2.9,
+      "votes": 25521
+     },
+     {
+      "short": "Blank",
+      "pct": 1.25,
+      "votes": 10986
+     },
+     {
+      "short": "AhCol",
+      "pct": 1.17,
+      "votes": 10260
+     },
+     {
+      "short": "SN",
+      "pct": 0.77,
+      "votes": 6767
+     },
+     {
+      "short": "Others",
+      "pct": 0.5,
+      "votes": 4435
+     },
+     {
+      "short": "Creemos",
+      "pct": 0.33,
+      "votes": 2858
+     }
+    ]
+   },
+   "CO-CUN": {
+    "total": 1141726,
+    "results": [
+     {
+      "short": "PH",
+      "pct": 25.71,
+      "votes": 293593
+     },
+     {
+      "short": "CD",
+      "pct": 17.93,
+      "votes": 204684
+     },
+     {
+      "short": "PL",
+      "pct": 10.4,
+      "votes": 118702
+     },
+     {
+      "short": "APC",
+      "pct": 9.94,
+      "votes": 113472
+     },
+     {
+      "short": "CR",
+      "pct": 7.61,
+      "votes": 86877
+     },
+     {
+      "short": "PC",
+      "pct": 7.19,
+      "votes": 82105
+     },
+     {
+      "short": "Blank",
+      "pct": 4.89,
+      "votes": 55880
+     },
+     {
+      "short": "PU",
+      "pct": 4.66,
+      "votes": 53161
+     },
+     {
+      "short": "SN",
+      "pct": 4.64,
+      "votes": 52961
+     },
+     {
+      "short": "AhCol",
+      "pct": 4.4,
+      "votes": 50284
+     },
+     {
+      "short": "Others",
+      "pct": 1.38,
+      "votes": 15744
+     },
+     {
+      "short": "FAU",
+      "pct": 1.01,
+      "votes": 11530
+     },
+     {
+      "short": "Creemos",
+      "pct": 0.24,
+      "votes": 2733
+     }
+    ]
+   },
+   "CO-DC": {
+    "total": 3004695,
+    "results": [
+     {
+      "short": "PH",
+      "pct": 31.24,
+      "votes": 938526
+     },
+     {
+      "short": "CD",
+      "pct": 21.6,
+      "votes": 648898
+     },
+     {
+      "short": "APC",
+      "pct": 11.99,
+      "votes": 360200
+     },
+     {
+      "short": "SN",
+      "pct": 6.61,
+      "votes": 198737
+     },
+     {
+      "short": "AhCol",
+      "pct": 6.5,
+      "votes": 195439
+     },
+     {
+      "short": "PL",
+      "pct": 6.16,
+      "votes": 185159
+     },
+     {
+      "short": "Blank",
+      "pct": 3.68,
+      "votes": 110681
+     },
+     {
+      "short": "PC",
+      "pct": 3.21,
+      "votes": 96572
+     },
+     {
+      "short": "Others",
+      "pct": 2.86,
+      "votes": 85846
+     },
+     {
+      "short": "CR",
+      "pct": 2.8,
+      "votes": 84049
+     },
+     {
+      "short": "PU",
+      "pct": 1.71,
+      "votes": 51323
+     },
+     {
+      "short": "FAU",
+      "pct": 1.43,
+      "votes": 43093
+     },
+     {
+      "short": "Creemos",
+      "pct": 0.21,
+      "votes": 6172
+     }
+    ]
+   },
+   "CO-CHO": {
+    "total": 173933,
+    "results": [
+     {
+      "short": "PL",
+      "pct": 25.25,
+      "votes": 43914
+     },
+     {
+      "short": "APC",
+      "pct": 24.38,
+      "votes": 42401
+     },
+     {
+      "short": "PU",
+      "pct": 14.51,
+      "votes": 25234
+     },
+     {
+      "short": "PC",
+      "pct": 11.46,
+      "votes": 19936
+     },
+     {
+      "short": "PH",
+      "pct": 9.63,
+      "votes": 16752
+     },
+     {
+      "short": "FAU",
+      "pct": 3.29,
+      "votes": 5716
+     },
+     {
+      "short": "AhCol",
+      "pct": 3.15,
+      "votes": 5484
+     },
+     {
+      "short": "CR",
+      "pct": 2.89,
+      "votes": 5035
+     },
+     {
+      "short": "CD",
+      "pct": 1.9,
+      "votes": 3300
+     },
+     {
+      "short": "Blank",
+      "pct": 1.65,
+      "votes": 2877
+     },
+     {
+      "short": "Others",
+      "pct": 1.02,
+      "votes": 1771
+     },
+     {
+      "short": "SN",
+      "pct": 0.47,
+      "votes": 813
+     },
+     {
+      "short": "Creemos",
+      "pct": 0.4,
+      "votes": 700
+     }
+    ]
+   },
+   "CO-HUI": {
+    "total": 399248,
+    "results": [
+     {
+      "short": "PH",
+      "pct": 21.65,
+      "votes": 86456
+     },
+     {
+      "short": "CD",
+      "pct": 18.64,
+      "votes": 74425
+     },
+     {
+      "short": "AhCol",
+      "pct": 14.76,
+      "votes": 58931
+     },
+     {
+      "short": "PC",
+      "pct": 8.63,
+      "votes": 34458
+     },
+     {
+      "short": "APC",
+      "pct": 7.79,
+      "votes": 31085
+     },
+     {
+      "short": "PL",
+      "pct": 7.62,
+      "votes": 30405
+     },
+     {
+      "short": "CR",
+      "pct": 5.09,
+      "votes": 20318
+     },
+     {
+      "short": "PU",
+      "pct": 4.87,
+      "votes": 19457
+     },
+     {
+      "short": "SN",
+      "pct": 4.04,
+      "votes": 16139
+     },
+     {
+      "short": "Blank",
+      "pct": 3.8,
+      "votes": 15188
+     },
+     {
+      "short": "FAU",
+      "pct": 2.0,
+      "votes": 7997
+     },
+     {
+      "short": "Others",
+      "pct": 0.79,
+      "votes": 3154
+     },
+     {
+      "short": "Creemos",
+      "pct": 0.31,
+      "votes": 1235
+     }
+    ]
+   },
+   "CO-MAG": {
+    "total": 568306,
+    "results": [
+     {
+      "short": "PL",
+      "pct": 18.1,
+      "votes": 102885
+     },
+     {
+      "short": "PH",
+      "pct": 16.91,
+      "votes": 96094
+     },
+     {
+      "short": "CR",
+      "pct": 11.92,
+      "votes": 67736
+     },
+     {
+      "short": "PU",
+      "pct": 9.77,
+      "votes": 55504
+     },
+     {
+      "short": "PC",
+      "pct": 8.98,
+      "votes": 51022
+     },
+     {
+      "short": "CD",
+      "pct": 8.76,
+      "votes": 49805
+     },
+     {
+      "short": "Others",
+      "pct": 7.04,
+      "votes": 39999
+     },
+     {
+      "short": "APC",
+      "pct": 7.01,
+      "votes": 39832
+     },
+     {
+      "short": "AhCol",
+      "pct": 5.84,
+      "votes": 33198
+     },
+     {
+      "short": "FAU",
+      "pct": 2.27,
+      "votes": 12876
+     },
+     {
+      "short": "Blank",
+      "pct": 1.79,
+      "votes": 10190
+     },
+     {
+      "short": "SN",
+      "pct": 1.4,
+      "votes": 7972
+     },
+     {
+      "short": "Creemos",
+      "pct": 0.21,
+      "votes": 1193
+     }
+    ]
+   },
+   "CO-NAR": {
+    "total": 562974,
+    "results": [
+     {
+      "short": "PH",
+      "pct": 30.43,
+      "votes": 171334
+     },
+     {
+      "short": "PC",
+      "pct": 15.14,
+      "votes": 85256
+     },
+     {
+      "short": "APC",
+      "pct": 14.19,
+      "votes": 79888
+     },
+     {
+      "short": "FAU",
+      "pct": 13.01,
+      "votes": 73236
+     },
+     {
+      "short": "PL",
+      "pct": 6.93,
+      "votes": 39019
+     },
+     {
+      "short": "CD",
+      "pct": 5.36,
+      "votes": 30163
+     },
+     {
+      "short": "PU",
+      "pct": 4.17,
+      "votes": 23499
+     },
+     {
+      "short": "CR",
+      "pct": 3.46,
+      "votes": 19503
+     },
+     {
+      "short": "AhCol",
+      "pct": 2.65,
+      "votes": 14923
+     },
+     {
+      "short": "Blank",
+      "pct": 2.49,
+      "votes": 14011
+     },
+     {
+      "short": "SN",
+      "pct": 1.11,
+      "votes": 6262
+     },
+     {
+      "short": "Others",
+      "pct": 0.88,
+      "votes": 4977
+     },
+     {
+      "short": "Creemos",
+      "pct": 0.16,
+      "votes": 903
+     }
+    ]
+   },
+   "CO-RIS": {
+    "total": 388771,
+    "results": [
+     {
+      "short": "PH",
+      "pct": 20.82,
+      "votes": 80961
+     },
+     {
+      "short": "CD",
+      "pct": 15.87,
+      "votes": 61687
+     },
+     {
+      "short": "PL",
+      "pct": 15.3,
+      "votes": 59494
+     },
+     {
+      "short": "PU",
+      "pct": 14.61,
+      "votes": 56817
+     },
+     {
+      "short": "APC",
+      "pct": 9.6,
+      "votes": 37323
+     },
+     {
+      "short": "AhCol",
+      "pct": 6.27,
+      "votes": 24376
+     },
+     {
+      "short": "SN",
+      "pct": 5.38,
+      "votes": 20921
+     },
+     {
+      "short": "Blank",
+      "pct": 4.39,
+      "votes": 17072
+     },
+     {
+      "short": "PC",
+      "pct": 3.54,
+      "votes": 13746
+     },
+     {
+      "short": "CR",
+      "pct": 2.38,
+      "votes": 9265
+     },
+     {
+      "short": "FAU",
+      "pct": 0.82,
+      "votes": 3178
+     },
+     {
+      "short": "Others",
+      "pct": 0.7,
+      "votes": 2729
+     },
+     {
+      "short": "Creemos",
+      "pct": 0.31,
+      "votes": 1202
+     }
+    ]
+   },
+   "CO-NSA": {
+    "total": 690747,
+    "results": [
+     {
+      "short": "PL",
+      "pct": 24.21,
+      "votes": 167264
+     },
+     {
+      "short": "APC",
+      "pct": 20.0,
+      "votes": 138150
+     },
+     {
+      "short": "PU",
+      "pct": 13.91,
+      "votes": 96098
+     },
+     {
+      "short": "PC",
+      "pct": 13.01,
+      "votes": 89840
+     },
+     {
+      "short": "CD",
+      "pct": 10.57,
+      "votes": 73032
+     },
+     {
+      "short": "PH",
+      "pct": 6.29,
+      "votes": 43440
+     },
+     {
+      "short": "CR",
+      "pct": 3.17,
+      "votes": 21922
+     },
+     {
+      "short": "AhCol",
+      "pct": 2.77,
+      "votes": 19159
+     },
+     {
+      "short": "SN",
+      "pct": 2.66,
+      "votes": 18355
+     },
+     {
+      "short": "Blank",
+      "pct": 2.1,
+      "votes": 14484
+     },
+     {
+      "short": "FAU",
+      "pct": 0.72,
+      "votes": 4968
+     },
+     {
+      "short": "Others",
+      "pct": 0.47,
+      "votes": 3213
+     },
+     {
+      "short": "Creemos",
+      "pct": 0.12,
+      "votes": 822
+     }
+    ]
+   },
+   "CO-QUI": {
+    "total": 231974,
+    "results": [
+     {
+      "short": "PH",
+      "pct": 19.69,
+      "votes": 45676
+     },
+     {
+      "short": "CD",
+      "pct": 19.2,
+      "votes": 44536
+     },
+     {
+      "short": "PL",
+      "pct": 11.93,
+      "votes": 27667
+     },
+     {
+      "short": "CR",
+      "pct": 9.42,
+      "votes": 21848
+     },
+     {
+      "short": "AhCol",
+      "pct": 8.3,
+      "votes": 19256
+     },
+     {
+      "short": "PU",
+      "pct": 8.25,
+      "votes": 19141
+     },
+     {
+      "short": "APC",
+      "pct": 6.97,
+      "votes": 16178
+     },
+     {
+      "short": "PC",
+      "pct": 4.62,
+      "votes": 10708
+     },
+     {
+      "short": "SN",
+      "pct": 4.55,
+      "votes": 10545
+     },
+     {
+      "short": "Blank",
+      "pct": 4.4,
+      "votes": 10200
+     },
+     {
+      "short": "FAU",
+      "pct": 1.01,
+      "votes": 2337
+     },
+     {
+      "short": "Creemos",
+      "pct": 0.84,
+      "votes": 1942
+     },
+     {
+      "short": "Others",
+      "pct": 0.84,
+      "votes": 1940
+     }
+    ]
+   },
+   "CO-SAN": {
+    "total": 934794,
+    "results": [
+     {
+      "short": "CD",
+      "pct": 18.34,
+      "votes": 171451
+     },
+     {
+      "short": "PH",
+      "pct": 16.8,
+      "votes": 157017
+     },
+     {
+      "short": "APC",
+      "pct": 13.11,
+      "votes": 122574
+     },
+     {
+      "short": "PL",
+      "pct": 12.7,
+      "votes": 118699
+     },
+     {
+      "short": "PC",
+      "pct": 10.91,
+      "votes": 101982
+     },
+     {
+      "short": "CR",
+      "pct": 7.88,
+      "votes": 73691
+     },
+     {
+      "short": "PU",
+      "pct": 5.48,
+      "votes": 51182
+     },
+     {
+      "short": "SN",
+      "pct": 5.03,
+      "votes": 46975
+     },
+     {
+      "short": "AhCol",
+      "pct": 3.65,
+      "votes": 34147
+     },
+     {
+      "short": "Blank",
+      "pct": 3.52,
+      "votes": 32950
+     },
+     {
+      "short": "FAU",
+      "pct": 1.32,
+      "votes": 12329
+     },
+     {
+      "short": "Others",
+      "pct": 0.89,
+      "votes": 8362
+     },
+     {
+      "short": "Creemos",
+      "pct": 0.37,
+      "votes": 3435
+     }
+    ]
+   },
+   "CO-SUC": {
+    "total": 484562,
+    "results": [
+     {
+      "short": "PL",
+      "pct": 24.72,
+      "votes": 119770
+     },
+     {
+      "short": "APC",
+      "pct": 17.61,
+      "votes": 85325
+     },
+     {
+      "short": "PH",
+      "pct": 15.57,
+      "votes": 75452
+     },
+     {
+      "short": "PU",
+      "pct": 13.67,
+      "votes": 66225
+     },
+     {
+      "short": "PC",
+      "pct": 10.69,
+      "votes": 51787
+     },
+     {
+      "short": "CD",
+      "pct": 5.8,
+      "votes": 28085
+     },
+     {
+      "short": "CR",
+      "pct": 4.51,
+      "votes": 21859
+     },
+     {
+      "short": "FAU",
+      "pct": 2.61,
+      "votes": 12646
+     },
+     {
+      "short": "AhCol",
+      "pct": 1.82,
+      "votes": 8828
+     },
+     {
+      "short": "Blank",
+      "pct": 1.31,
+      "votes": 6359
+     },
+     {
+      "short": "SN",
+      "pct": 0.8,
+      "votes": 3884
+     },
+     {
+      "short": "Others",
+      "pct": 0.69,
+      "votes": 3335
+     },
+     {
+      "short": "Creemos",
+      "pct": 0.21,
+      "votes": 1007
+     }
+    ]
+   },
+   "CO-TOL": {
+    "total": 526544,
+    "results": [
+     {
+      "short": "PC",
+      "pct": 29.12,
+      "votes": 153339
+     },
+     {
+      "short": "PH",
+      "pct": 19.54,
+      "votes": 102903
+     },
+     {
+      "short": "CD",
+      "pct": 18.22,
+      "votes": 95956
+     },
+     {
+      "short": "PL",
+      "pct": 7.35,
+      "votes": 38727
+     },
+     {
+      "short": "APC",
+      "pct": 5.5,
+      "votes": 28984
+     },
+     {
+      "short": "AhCol",
+      "pct": 4.24,
+      "votes": 22319
+     },
+     {
+      "short": "SN",
+      "pct": 3.69,
+      "votes": 19439
+     },
+     {
+      "short": "CR",
+      "pct": 3.62,
+      "votes": 19071
+     },
+     {
+      "short": "Blank",
+      "pct": 3.43,
+      "votes": 18063
+     },
+     {
+      "short": "PU",
+      "pct": 3.19,
+      "votes": 16820
+     },
+     {
+      "short": "FAU",
+      "pct": 1.03,
+      "votes": 5415
+     },
+     {
+      "short": "Others",
+      "pct": 0.87,
+      "votes": 4594
+     },
+     {
+      "short": "Creemos",
+      "pct": 0.17,
+      "votes": 914
+     }
+    ]
+   },
+   "CO-VAC": {
+    "total": 1720135,
+    "results": [
+     {
+      "short": "PH",
+      "pct": 36.3,
+      "votes": 624376
+     },
+     {
+      "short": "PU",
+      "pct": 14.14,
+      "votes": 243214
+     },
+     {
+      "short": "CD",
+      "pct": 11.16,
+      "votes": 191937
+     },
+     {
+      "short": "PL",
+      "pct": 7.74,
+      "votes": 133075
+     },
+     {
+      "short": "APC",
+      "pct": 6.29,
+      "votes": 108202
+     },
+     {
+      "short": "CR",
+      "pct": 5.89,
+      "votes": 101352
+     },
+     {
+      "short": "AhCol",
+      "pct": 5.05,
+      "votes": 86863
+     },
+     {
+      "short": "PC",
+      "pct": 4.08,
+      "votes": 70181
+     },
+     {
+      "short": "SN",
+      "pct": 4.01,
+      "votes": 68990
+     },
+     {
+      "short": "Blank",
+      "pct": 2.6,
+      "votes": 44681
+     },
+     {
+      "short": "FAU",
+      "pct": 1.83,
+      "votes": 31421
+     },
+     {
+      "short": "Others",
+      "pct": 0.75,
+      "votes": 12907
+     },
+     {
+      "short": "Creemos",
+      "pct": 0.17,
+      "votes": 2936
+     }
+    ]
+   },
+   "CO-ARA": {
+    "total": 88775,
+    "results": [
+     {
+      "short": "PL",
+      "pct": 21.33,
+      "votes": 18939
+     },
+     {
+      "short": "CD",
+      "pct": 18.85,
+      "votes": 16734
+     },
+     {
+      "short": "APC",
+      "pct": 14.73,
+      "votes": 13075
+     },
+     {
+      "short": "PH",
+      "pct": 12.08,
+      "votes": 10723
+     },
+     {
+      "short": "CR",
+      "pct": 8.77,
+      "votes": 7789
+     },
+     {
+      "short": "PC",
+      "pct": 5.99,
+      "votes": 5314
+     },
+     {
+      "short": "Blank",
+      "pct": 4.66,
+      "votes": 4134
+     },
+     {
+      "short": "AhCol",
+      "pct": 3.53,
+      "votes": 3131
+     },
+     {
+      "short": "PU",
+      "pct": 3.47,
+      "votes": 3081
+     },
+     {
+      "short": "FAU",
+      "pct": 2.95,
+      "votes": 2615
+     },
+     {
+      "short": "SN",
+      "pct": 1.72,
+      "votes": 1525
+     },
+     {
+      "short": "Others",
+      "pct": 1.51,
+      "votes": 1339
+     },
+     {
+      "short": "Creemos",
+      "pct": 0.42,
+      "votes": 376
+     }
+    ]
+   },
+   "CO-CAQ": {
+    "total": 127659,
+    "results": [
+     {
+      "short": "PH",
+      "pct": 19.21,
+      "votes": 24519
+     },
+     {
+      "short": "CD",
+      "pct": 16.91,
+      "votes": 21583
+     },
+     {
+      "short": "PL",
+      "pct": 11.99,
+      "votes": 15311
+     },
+     {
+      "short": "CR",
+      "pct": 11.65,
+      "votes": 14868
+     },
+     {
+      "short": "PC",
+      "pct": 11.44,
+      "votes": 14602
+     },
+     {
+      "short": "AhCol",
+      "pct": 7.72,
+      "votes": 9855
+     },
+     {
+      "short": "APC",
+      "pct": 7.14,
+      "votes": 9118
+     },
+     {
+      "short": "Blank",
+      "pct": 5.03,
+      "votes": 6423
+     },
+     {
+      "short": "PU",
+      "pct": 3.52,
+      "votes": 4490
+     },
+     {
+      "short": "SN",
+      "pct": 2.36,
+      "votes": 3008
+     },
+     {
+      "short": "FAU",
+      "pct": 1.67,
+      "votes": 2135
+     },
+     {
+      "short": "Others",
+      "pct": 1.25,
+      "votes": 1596
+     },
+     {
+      "short": "Creemos",
+      "pct": 0.12,
+      "votes": 151
+     }
+    ]
+   },
+   "CO-CAS": {
+    "total": 162945,
+    "results": [
+     {
+      "short": "CD",
+      "pct": 33.12,
+      "votes": 53974
+     },
+     {
+      "short": "PH",
+      "pct": 14.61,
+      "votes": 23804
+     },
+     {
+      "short": "APC",
+      "pct": 11.14,
+      "votes": 18152
+     },
+     {
+      "short": "PL",
+      "pct": 10.78,
+      "votes": 17565
+     },
+     {
+      "short": "PC",
+      "pct": 7.09,
+      "votes": 11557
+     },
+     {
+      "short": "CR",
+      "pct": 4.6,
+      "votes": 7498
+     },
+     {
+      "short": "Blank",
+      "pct": 4.39,
+      "votes": 7147
+     },
+     {
+      "short": "PU",
+      "pct": 4.04,
+      "votes": 6579
+     },
+     {
+      "short": "SN",
+      "pct": 3.04,
+      "votes": 4959
+     },
+     {
+      "short": "AhCol",
+      "pct": 3.02,
+      "votes": 4928
+     },
+     {
+      "short": "FAU",
+      "pct": 2.36,
+      "votes": 3853
+     },
+     {
+      "short": "Others",
+      "pct": 1.14,
+      "votes": 1856
+     },
+     {
+      "short": "Creemos",
+      "pct": 0.66,
+      "votes": 1073
+     }
+    ]
+   },
+   "CO-LAG": {
+    "total": 273960,
+    "results": [
+     {
+      "short": "PU",
+      "pct": 36.17,
+      "votes": 99095
+     },
+     {
+      "short": "PC",
+      "pct": 20.14,
+      "votes": 55169
+     },
+     {
+      "short": "PH",
+      "pct": 13.88,
+      "votes": 38024
+     },
+     {
+      "short": "PL",
+      "pct": 7.67,
+      "votes": 21025
+     },
+     {
+      "short": "CR",
+      "pct": 5.52,
+      "votes": 15118
+     },
+     {
+      "short": "APC",
+      "pct": 4.16,
+      "votes": 11394
+     },
+     {
+      "short": "AhCol",
+      "pct": 3.55,
+      "votes": 9735
+     },
+     {
+      "short": "CD",
+      "pct": 3.09,
+      "votes": 8465
+     },
+     {
+      "short": "FAU",
+      "pct": 2.24,
+      "votes": 6144
+     },
+     {
+      "short": "Blank",
+      "pct": 1.72,
+      "votes": 4714
+     },
+     {
+      "short": "Others",
+      "pct": 1.03,
+      "votes": 2822
+     },
+     {
+      "short": "SN",
+      "pct": 0.72,
+      "votes": 1967
+     },
+     {
+      "short": "Creemos",
+      "pct": 0.11,
+      "votes": 288
+     }
+    ]
+   },
+   "CO-GUA": {
+    "total": 14919,
+    "results": [
+     {
+      "short": "CR",
+      "pct": 17.24,
+      "votes": 2572
+     },
+     {
+      "short": "PU",
+      "pct": 15.38,
+      "votes": 2295
+     },
+     {
+      "short": "PL",
+      "pct": 14.3,
+      "votes": 2134
+     },
+     {
+      "short": "APC",
+      "pct": 14.18,
+      "votes": 2115
+     },
+     {
+      "short": "PH",
+      "pct": 14.02,
+      "votes": 2091
+     },
+     {
+      "short": "PC",
+      "pct": 6.5,
+      "votes": 969
+     },
+     {
+      "short": "CD",
+      "pct": 5.13,
+      "votes": 766
+     },
+     {
+      "short": "FAU",
+      "pct": 4.4,
+      "votes": 656
+     },
+     {
+      "short": "Blank",
+      "pct": 4.28,
+      "votes": 638
+     },
+     {
+      "short": "AhCol",
+      "pct": 2.41,
+      "votes": 359
+     },
+     {
+      "short": "Others",
+      "pct": 1.49,
+      "votes": 223
+     },
+     {
+      "short": "SN",
+      "pct": 0.58,
+      "votes": 87
+     },
+     {
+      "short": "Creemos",
+      "pct": 0.09,
+      "votes": 14
+     }
+    ]
+   },
+   "CO-MET": {
+    "total": 422752,
+    "results": [
+     {
+      "short": "CD",
+      "pct": 21.88,
+      "votes": 92493
+     },
+     {
+      "short": "PH",
+      "pct": 17.98,
+      "votes": 76014
+     },
+     {
+      "short": "APC",
+      "pct": 16.49,
+      "votes": 69691
+     },
+     {
+      "short": "PU",
+      "pct": 10.14,
+      "votes": 42879
+     },
+     {
+      "short": "CR",
+      "pct": 8.09,
+      "votes": 34209
+     },
+     {
+      "short": "PL",
+      "pct": 6.79,
+      "votes": 28689
+     },
+     {
+      "short": "PC",
+      "pct": 4.56,
+      "votes": 19290
+     },
+     {
+      "short": "AhCol",
+      "pct": 4.03,
+      "votes": 17036
+     },
+     {
+      "short": "Blank",
+      "pct": 3.98,
+      "votes": 16808
+     },
+     {
+      "short": "SN",
+      "pct": 3.43,
+      "votes": 14484
+     },
+     {
+      "short": "FAU",
+      "pct": 1.64,
+      "votes": 6943
+     },
+     {
+      "short": "Others",
+      "pct": 0.85,
+      "votes": 3578
+     },
+     {
+      "short": "Creemos",
+      "pct": 0.15,
+      "votes": 638
+     }
+    ]
+   },
+   "CO-GUV": {
+    "total": 33114,
+    "results": [
+     {
+      "short": "PC",
+      "pct": 24.42,
+      "votes": 8088
+     },
+     {
+      "short": "PL",
+      "pct": 13.02,
+      "votes": 4313
+     },
+     {
+      "short": "PH",
+      "pct": 12.91,
+      "votes": 4275
+     },
+     {
+      "short": "APC",
+      "pct": 10.48,
+      "votes": 3469
+     },
+     {
+      "short": "CR",
+      "pct": 9.61,
+      "votes": 3181
+     },
+     {
+      "short": "CD",
+      "pct": 9.54,
+      "votes": 3160
+     },
+     {
+      "short": "PU",
+      "pct": 6.65,
+      "votes": 2203
+     },
+     {
+      "short": "Blank",
+      "pct": 5.39,
+      "votes": 1786
+     },
+     {
+      "short": "AhCol",
+      "pct": 4.44,
+      "votes": 1469
+     },
+     {
+      "short": "SN",
+      "pct": 1.36,
+      "votes": 452
+     },
+     {
+      "short": "FAU",
+      "pct": 1.15,
+      "votes": 380
+     },
+     {
+      "short": "Others",
+      "pct": 0.93,
+      "votes": 308
+     },
+     {
+      "short": "Creemos",
+      "pct": 0.09,
+      "votes": 30
+     }
+    ]
+   },
+   "CO-SAP": {
+    "total": 21970,
+    "results": [
+     {
+      "short": "PL",
+      "pct": 28.75,
+      "votes": 6317
+     },
+     {
+      "short": "PH",
+      "pct": 17.66,
+      "votes": 3879
+     },
+     {
+      "short": "PC",
+      "pct": 8.89,
+      "votes": 1953
+     },
+     {
+      "short": "CD",
+      "pct": 8.72,
+      "votes": 1916
+     },
+     {
+      "short": "CR",
+      "pct": 8.59,
+      "votes": 1887
+     },
+     {
+      "short": "Blank",
+      "pct": 6.34,
+      "votes": 1392
+     },
+     {
+      "short": "PU",
+      "pct": 5.38,
+      "votes": 1183
+     },
+     {
+      "short": "AhCol",
+      "pct": 4.76,
+      "votes": 1046
+     },
+     {
+      "short": "APC",
+      "pct": 4.38,
+      "votes": 963
+     },
+     {
+      "short": "SN",
+      "pct": 2.49,
+      "votes": 546
+     },
+     {
+      "short": "FAU",
+      "pct": 2.13,
+      "votes": 468
+     },
+     {
+      "short": "Others",
+      "pct": 1.58,
+      "votes": 348
+     },
+     {
+      "short": "Creemos",
+      "pct": 0.33,
+      "votes": 72
+     }
+    ]
+   },
+   "CO-AMA": {
+    "total": 25240,
+    "results": [
+     {
+      "short": "PL",
+      "pct": 30.95,
+      "votes": 7811
+     },
+     {
+      "short": "PH",
+      "pct": 12.95,
+      "votes": 3269
+     },
+     {
+      "short": "APC",
+      "pct": 10.82,
+      "votes": 2731
+     },
+     {
+      "short": "PU",
+      "pct": 10.38,
+      "votes": 2620
+     },
+     {
+      "short": "CD",
+      "pct": 9.57,
+      "votes": 2415
+     },
+     {
+      "short": "PC",
+      "pct": 7.72,
+      "votes": 1948
+     },
+     {
+      "short": "Blank",
+      "pct": 5.86,
+      "votes": 1480
+     },
+     {
+      "short": "FAU",
+      "pct": 3.4,
+      "votes": 858
+     },
+     {
+      "short": "CR",
+      "pct": 3.34,
+      "votes": 844
+     },
+     {
+      "short": "AhCol",
+      "pct": 2.47,
+      "votes": 624
+     },
+     {
+      "short": "SN",
+      "pct": 1.36,
+      "votes": 343
+     },
+     {
+      "short": "Others",
+      "pct": 1.13,
+      "votes": 284
+     },
+     {
+      "short": "Creemos",
+      "pct": 0.05,
+      "votes": 13
+     }
+    ]
+   },
+   "CO-PUT": {
+    "total": 100501,
+    "results": [
+     {
+      "short": "PH",
+      "pct": 43.15,
+      "votes": 43362
+     },
+     {
+      "short": "PL",
+      "pct": 10.51,
+      "votes": 10564
+     },
+     {
+      "short": "PC",
+      "pct": 10.1,
+      "votes": 10150
+     },
+     {
+      "short": "APC",
+      "pct": 8.72,
+      "votes": 8766
+     },
+     {
+      "short": "CD",
+      "pct": 6.47,
+      "votes": 6501
+     },
+     {
+      "short": "PU",
+      "pct": 5.01,
+      "votes": 5039
+     },
+     {
+      "short": "Blank",
+      "pct": 4.63,
+      "votes": 4651
+     },
+     {
+      "short": "FAU",
+      "pct": 4.34,
+      "votes": 4361
+     },
+     {
+      "short": "AhCol",
+      "pct": 2.61,
+      "votes": 2626
+     },
+     {
+      "short": "CR",
+      "pct": 1.64,
+      "votes": 1644
+     },
+     {
+      "short": "SN",
+      "pct": 1.5,
+      "votes": 1510
+     },
+     {
+      "short": "Others",
+      "pct": 1.23,
+      "votes": 1233
+     },
+     {
+      "short": "Creemos",
+      "pct": 0.09,
+      "votes": 94
+     }
+    ]
+   },
+   "CO-VAU": {
+    "total": 10037,
+    "results": [
+     {
+      "short": "PH",
+      "pct": 23.09,
+      "votes": 2318
+     },
+     {
+      "short": "PL",
+      "pct": 20.53,
+      "votes": 2061
+     },
+     {
+      "short": "APC",
+      "pct": 15.8,
+      "votes": 1586
+     },
+     {
+      "short": "PU",
+      "pct": 13.88,
+      "votes": 1393
+     },
+     {
+      "short": "PC",
+      "pct": 6.66,
+      "votes": 668
+     },
+     {
+      "short": "Blank",
+      "pct": 4.52,
+      "votes": 454
+     },
+     {
+      "short": "CR",
+      "pct": 4.45,
+      "votes": 447
+     },
+     {
+      "short": "CD",
+      "pct": 4.15,
+      "votes": 417
+     },
+     {
+      "short": "FAU",
+      "pct": 2.26,
+      "votes": 227
+     },
+     {
+      "short": "AhCol",
+      "pct": 2.09,
+      "votes": 210
+     },
+     {
+      "short": "Others",
+      "pct": 1.25,
+      "votes": 125
+     },
+     {
+      "short": "SN",
+      "pct": 1.09,
+      "votes": 109
+     },
+     {
+      "short": "Creemos",
+      "pct": 0.22,
+      "votes": 22
+     }
+    ]
+   },
+   "CO-VID": {
+    "total": 23616,
+    "results": [
+     {
+      "short": "PL",
+      "pct": 17.92,
+      "votes": 4233
+     },
+     {
+      "short": "APC",
+      "pct": 15.29,
+      "votes": 3611
+     },
+     {
+      "short": "PU",
+      "pct": 14.46,
+      "votes": 3416
+     },
+     {
+      "short": "CD",
+      "pct": 11.67,
+      "votes": 2756
+     },
+     {
+      "short": "PH",
+      "pct": 11.64,
+      "votes": 2750
+     },
+     {
+      "short": "CR",
+      "pct": 7.0,
+      "votes": 1652
+     },
+     {
+      "short": "FAU",
+      "pct": 4.74,
+      "votes": 1119
+     },
+     {
+      "short": "PC",
+      "pct": 4.73,
+      "votes": 1117
+     },
+     {
+      "short": "AhCol",
+      "pct": 3.82,
+      "votes": 902
+     },
+     {
+      "short": "Blank",
+      "pct": 3.24,
+      "votes": 764
+     },
+     {
+      "short": "Others",
+      "pct": 2.74,
+      "votes": 646
+     },
+     {
+      "short": "Creemos",
+      "pct": 1.53,
+      "votes": 361
+     },
+     {
+      "short": "SN",
+      "pct": 1.22,
+      "votes": 289
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://observatorio.registraduria.gov.co/anexos/MMV_CONGRESO_2026.zip",
+   "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+   "https://panoramapolitico.co/wp-content/uploads/2026/07/E-26-SEN-2.pdf",
+   "https://panoramapolitico.co/wp-content/uploads/2026/07/Resolucion-E-3328.pdf"
+  ],
+  "notes": "Official figures: Registraduría Observatorio Electoral, escrutinio mesa-by-mesa file (mmvESCRUTINIOCongreso2026, inside MMV_CONGRESO_2026.zip), corporation 001 Senado, circunscripción 0 (national), summed by script by department and list. The national sums equal the CNE's E-26 SEN acta of 13 July 2026 exactly for all 16 lists, blank votes (622,149) and valid votes (19,478,739); the E-26 and Resolución E-3328 are scans of the official documents hosted by panoramapolitico.co (cne.gov.co did not connect, www.registraduria.gov.co returned 403). In the file, candidate code 996 is blank, 997 null and 998 unmarked (checked against the E-26 totals). Spanish Wikipedia's Senate tables are preconteo (e.g. PH 4,471,238) and were not used. Percentages are of valid votes including blank votes, as in the lower-house result; 'Blank' is its own entry. The special indigenous constituency (2 seats, separate ballot choice) and the runner-up's seat are excluded. 33 regions = 32 departments + Bogotá, 19,228,284 votes; consulate votes (250,455) are in the national figures only. CO-X01~ has no name in the job file and has no results. 'CR' is the coalition Cambio Radical - ALMA and uses the lower-house short and colour of Cambio Radical; 'APC' (Alianza por Colombia: Alianza Verde, ASI and others) is a different alliance from the lower-house 'AV', so it has no colour. Others = Fuerza Ciudadana, Con Toda por Colombia (Oviedo list), Oxígeno, Colombia Segura y Próspera, Patriotas. The one validator warning is CO-X01~ having no figures."
+ },
+ "senate_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

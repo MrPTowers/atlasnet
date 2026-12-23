@@ -1,0 +1,103 @@
+{
+ "id": "afghanistan-pakistan-border-conflict",
+ "aliases": [],
+ "ucdp": [
+  11639
+ ],
+ "name": "Afghanistan–Pakistan border conflict",
+ "type": "interstate",
+ "countries": [
+  "Afghanistan",
+  "Pakistan"
+ ],
+ "centre": [
+  69.2,
+  34.5
+ ],
+ "start": {
+  "date": "2025-10-11",
+  "label": "Heavy cross-border clashes between Afghan and Pakistani forces",
+  "src": "https://www.aljazeera.com/news/2025/10/15/dozens-killed-injured-in-new-pakistan-afghanistan-border-clashes"
+ },
+ "roots": {
+  "date": "2025-10",
+  "label": "earlier clashes and an October 2025 ceasefire welcomed by the UN",
+  "src": "https://news.un.org/en/story/2025/10/1166118"
+ },
+ "phase": {
+  "date": "2026-02-26",
+  "label": "Afghan cross-border attack and Pakistani air strikes on Kabul; Pakistan's defence minister declares 'open war'",
+  "src": "https://www.pbs.org/newshour/world/pakistan-defense-minister-says-country-is-in-open-war-with-afghanistan-after-latest-strikes"
+ },
+ "summary": "Afghan and Pakistani forces have fought across their border since October 2025, with ceasefires that did not last. Pakistan says it targets militants sheltering in Afghanistan. Both sides carried out air strikes on 7 and 8 December 2026, and the UN counts over 500 civilians killed from October 2025 to September 2026.",
+ "summarySrc": [
+  "https://www.france24.com/en/middle-east/20261209-afghanistan-launches-retaliatory-strikes-on-pakistan-as-conflict-intensifies"
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "role": "grey1",
+   "basis": null,
+   "basisSrc": null,
+   "parties": [
+    {
+     "name": "Afghanistan (Taliban de facto authorities)",
+     "n": "Afghanistan",
+     "kind": "state",
+     "src": "https://news.un.org/en/story/2026/02/1167040"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "role": "grey2",
+   "basis": null,
+   "basisSrc": null,
+   "parties": [
+    {
+     "name": "Pakistan (military)",
+     "n": "Pakistan",
+     "kind": "state",
+     "src": "https://news.un.org/en/story/2026/02/1167040"
+    }
+   ]
+  }
+ ],
+ "backers": [],
+ "support": [],
+ "casualties": [
+  {
+   "type": "civilians_killed",
+   "value": 372,
+   "low": null,
+   "high": null,
+   "period": "2026-01 to 2026-03",
+   "asOf": "2026-03-31",
+   "srcName": "UNAMA (as reported by Al Jazeera, 12 May 2026)",
+   "src": "https://www.aljazeera.com/news/2026/5/12/over-370-afghans-killed-in-pakistan-conflict-in-first-3-months-of-2026-un"
+  }
+ ],
+ "control": {
+  "method": "none",
+  "asOf": null,
+  "rest": null,
+  "restSrc": null,
+  "srcName": null,
+  "src": null,
+  "licence": null,
+  "areas": []
+ },
+ "sources": [
+  "https://news.un.org/en/story/2026/02/1167040",
+  "https://www.aljazeera.com/news/2026/5/12/over-370-afghans-killed-in-pakistan-conflict-in-first-3-months-of-2026-un",
+  "https://www.aljazeera.com/news/2026/2/24/fresh-afghan-pakistani-border-clashes-follow-deadly-strikes",
+  "https://news.un.org/en/story/2025/10/1166118",
+  "https://news.un.org/en/story/2026/03/1167080",
+  "https://www.aljazeera.com/news/2025/10/15/dozens-killed-injured-in-new-pakistan-afghanistan-border-clashes",
+  "https://www.pbs.org/newshour/world/pakistan-defense-minister-says-country-is-in-open-war-with-afghanistan-after-latest-strikes",
+  "https://www.france24.com/en/middle-east/20261209-afghanistan-launches-retaliatory-strikes-on-pakistan-as-conflict-intensifies"
+ ],
+ "frozenBasis": null,
+ "checked": "2026-12-05",
+ "notes": "The source dates the first round only as 'Saturday'; 11 October is inferred. Ceasefires interrupted the fighting (October 2025 onwards). Still active: both sides carried out air strikes on 7-8 December 2026 (https://www.france24.com/en/middle-east/20261209-afghanistan-launches-retaliatory-strikes-on-pakistan-as-conflict-intensifies), with UN figures of over 500 civilians killed from October 2025 to September 2026; the current summary could use this."
+}

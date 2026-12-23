@@ -1,0 +1,278 @@
+{
+ "iso3": "FJI",
+ "country": "Fiji",
+ "legislative": {
+  "name": "2022 Fijian general election",
+  "date": "2022-12-14",
+  "body": "House of Representatives",
+  "vote": "party-list-style national vote as published by the Fijian Elections Office (multi-member divisional constituencies; party votes summed nationally)",
+  "certified": "2022-12-18 final results released, Fijian Elections Office",
+  "national": [
+   {
+    "party": "FijiFirst",
+    "short": "FijiFirst",
+    "pct": 42.55,
+    "votes": 200246,
+    "color": "#00BFFF"
+   },
+   {
+    "party": "People's Alliance",
+    "short": "People's Alliance",
+    "pct": 35.82,
+    "votes": 168581,
+    "color": "#A30001"
+   },
+   {
+    "party": "National Federation Party",
+    "short": "NFP",
+    "pct": 8.89,
+    "votes": 41830,
+    "color": "#145935"
+   },
+   {
+    "party": "Social Democratic Liberal Party",
+    "short": "SODELPA",
+    "pct": 5.14,
+    "votes": 24172,
+    "color": "#00529F"
+   },
+   {
+    "party": "Unity Fiji",
+    "short": "Unity Fiji",
+    "pct": 2.78,
+    "votes": 13100,
+    "color": "#20B2AA"
+   },
+   {
+    "party": "Fiji Labour Party",
+    "short": "FLP",
+    "pct": 2.7,
+    "votes": 12704,
+    "color": "#FF0000"
+   },
+   {
+    "party": "We Unite Fiji Party",
+    "short": "We Unite",
+    "pct": 1.29,
+    "votes": 6070,
+    "color": "#7E277C"
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 0.82,
+    "votes": 3881,
+    "color": "#5B636B"
+   }
+  ],
+  "regions": {
+   "FJ-C": {
+    "total": 196302,
+    "results": [
+     {
+      "short": "FijiFirst",
+      "pct": 38.71,
+      "votes": 75995
+     },
+     {
+      "short": "People's Alliance",
+      "pct": 39.07,
+      "votes": 76697
+     },
+     {
+      "short": "NFP",
+      "pct": 9.13,
+      "votes": 17916
+     },
+     {
+      "short": "SODELPA",
+      "pct": 6.62,
+      "votes": 12998
+     },
+     {
+      "short": "Unity Fiji",
+      "pct": 3.23,
+      "votes": 6336
+     },
+     {
+      "short": "FLP",
+      "pct": 1.92,
+      "votes": 3778
+     },
+     {
+      "short": "We Unite",
+      "pct": 0.76,
+      "votes": 1501
+     },
+     {
+      "short": "Others",
+      "pct": 0.55,
+      "votes": 1081
+     }
+    ]
+   },
+   "FJ-W": {
+    "total": 176146,
+    "results": [
+     {
+      "short": "FijiFirst",
+      "pct": 51.75,
+      "votes": 91163
+     },
+     {
+      "short": "People's Alliance",
+      "pct": 24.14,
+      "votes": 42518
+     },
+     {
+      "short": "NFP",
+      "pct": 9.09,
+      "votes": 16013
+     },
+     {
+      "short": "SODELPA",
+      "pct": 4.4,
+      "votes": 7742
+     },
+     {
+      "short": "Unity Fiji",
+      "pct": 2.87,
+      "votes": 5050
+     },
+     {
+      "short": "FLP",
+      "pct": 4.13,
+      "votes": 7279
+     },
+     {
+      "short": "We Unite",
+      "pct": 2.29,
+      "votes": 4041
+     },
+     {
+      "short": "Others",
+      "pct": 1.33,
+      "votes": 2340
+     }
+    ]
+   },
+   "FJ-N": {
+    "total": 72496,
+    "results": [
+     {
+      "short": "FijiFirst",
+      "pct": 36.44,
+      "votes": 26419
+     },
+     {
+      "short": "People's Alliance",
+      "pct": 49.15,
+      "votes": 35630
+     },
+     {
+      "short": "NFP",
+      "pct": 8.48,
+      "votes": 6145
+     },
+     {
+      "short": "SODELPA",
+      "pct": 1.76,
+      "votes": 1277
+     },
+     {
+      "short": "Unity Fiji",
+      "pct": 1.47,
+      "votes": 1063
+     },
+     {
+      "short": "FLP",
+      "pct": 1.82,
+      "votes": 1321
+     },
+     {
+      "short": "We Unite",
+      "pct": 0.42,
+      "votes": 306
+     },
+     {
+      "short": "Others",
+      "pct": 0.46,
+      "votes": 335
+     }
+    ]
+   },
+   "FJ-E": {
+    "total": 18143,
+    "results": [
+     {
+      "short": "FijiFirst",
+      "pct": 19.01,
+      "votes": 3449
+     },
+     {
+      "short": "People's Alliance",
+      "pct": 60.19,
+      "votes": 10920
+     },
+     {
+      "short": "NFP",
+      "pct": 5.32,
+      "votes": 965
+     },
+     {
+      "short": "SODELPA",
+      "pct": 10.35,
+      "votes": 1878
+     },
+     {
+      "short": "Unity Fiji",
+      "pct": 2.76,
+      "votes": 500
+     },
+     {
+      "short": "FLP",
+      "pct": 1.05,
+      "votes": 191
+     },
+     {
+      "short": "We Unite",
+      "pct": 0.84,
+      "votes": 153
+     },
+     {
+      "short": "Others",
+      "pct": 0.48,
+      "votes": 87
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://web.archive.org/web/20230319025308/https://2022results.feo.org.fj/",
+   "https://web.archive.org/web/20230122013753/https://2022results.feo.org.fj/Home/PartyResults/2?Year=2022%20Official&percent=42.55 (and PartyResults/3,5,6,7,11,12,13,15,16,17)",
+   "https://en.wikipedia.org/wiki/2022_Fijian_general_election"
+  ],
+  "notes": "Archived copy of the Fijian Elections Office results site (2022 Official, as of 22/01/2023) re-read: national party votes and percentages match the figures held (FijiFirst 200,246 / 42.55%, PA 168,581 / 35.82% ...). feo.org.fj and the live results site (404) give no results; the archive's per-party pages give votes by division (Central, Western, Northern, Eastern, Overseas), parsed by script: all parties' division votes add up to 470,584 valid votes. Regions: Central, Western, Northern, Eastern filled (463,087 votes = 98.4% of valid); the Overseas votes (7,497, 1.6%) have no region; Rotuma is not reported separately (its voters are in Eastern), so FJ-R is left out. Region 'Others' = All Peoples Party, New Generation Party and independents. No newer election: the next general election is scheduled for 3 February 2027 (en.wikipedia '2027 Fijian general election', not yet held). Certification date from the held record (final results released 2022-12-18); not re-verified here.",
+  "sourceType": "official"
+ },
+ "presidential": null,
+ "legislative_reason": "",
+ "presidential_reason": "President is elected by Parliament (no direct election).",
+ "changes": [
+  {
+   "election": "legislative",
+   "what": "regions added (4 of 5: Central, Western, Northern, Eastern; Rotuma not reported separately, Overseas has no region)",
+   "old": null,
+   "new": null,
+   "source": "https://web.archive.org/web/20230122013753/https://2022results.feo.org.fj/Home/PartyResults/2?Year=2022%20Official&percent=42.55"
+  },
+  {
+   "election": "legislative",
+   "what": "sourceType set to official (archived FEO results site)",
+   "old": null,
+   "new": null,
+   "source": "https://web.archive.org/web/20230319025308/https://2022results.feo.org.fj/"
+  }
+ ],
+ "checked": "2026-12-22"
+}

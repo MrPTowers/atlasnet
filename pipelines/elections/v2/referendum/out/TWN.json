@@ -1,0 +1,358 @@
+{
+ "iso3": "TWN",
+ "country": "Taiwan",
+ "referendum": {
+  "name": "2026 Taiwanese referendum (Proposal No. 22, nuclear power)",
+  "date": "2026-11-28",
+  "question": "Do you support using nuclear power to revitalise the economy, ending the \"nuclear-free homeland\" policy?",
+  "turnout": 62.79,
+  "rule": "Yes must beat No and reach 25% of registered voters",
+  "outcome": "approved",
+  "others": [],
+  "context": "",
+  "contextSource": "",
+  "newerUncertified": "",
+  "certified": "2026-12-04, Central Election Commission",
+  "sourceType": "official",
+  "national": [
+   {
+    "party": "Yes",
+    "short": "Yes",
+    "pct": 61.99,
+    "votes": 7434677
+   },
+   {
+    "party": "No",
+    "short": "No",
+    "pct": 38.01,
+    "votes": 4557768
+   }
+  ],
+  "regions": {
+   "TW-TPE": {
+    "total": 1409827,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 61.69,
+      "votes": 869730
+     },
+     {
+      "short": "No",
+      "pct": 38.31,
+      "votes": 540097
+     }
+    ]
+   },
+   "TW-TPQ": {
+    "total": 2113156,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 61.36,
+      "votes": 1296610
+     },
+     {
+      "short": "No",
+      "pct": 38.64,
+      "votes": 816546
+     }
+    ]
+   },
+   "TW-TAO": {
+    "total": 1130897,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 64.49,
+      "votes": 729291
+     },
+     {
+      "short": "No",
+      "pct": 35.51,
+      "votes": 401606
+     }
+    ]
+   },
+   "TW-TXG": {
+    "total": 1475457,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 62.78,
+      "votes": 926319
+     },
+     {
+      "short": "No",
+      "pct": 37.22,
+      "votes": 549138
+     }
+    ]
+   },
+   "TW-TNN": {
+    "total": 941340,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 57.33,
+      "votes": 539682
+     },
+     {
+      "short": "No",
+      "pct": 42.67,
+      "votes": 401658
+     }
+    ]
+   },
+   "TW-KHH": {
+    "total": 1399429,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 57.07,
+      "votes": 798719
+     },
+     {
+      "short": "No",
+      "pct": 42.93,
+      "votes": 600710
+     }
+    ]
+   },
+   "TW-HSQ": {
+    "total": 294055,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 69.42,
+      "votes": 204145
+     },
+     {
+      "short": "No",
+      "pct": 30.58,
+      "votes": 89910
+     }
+    ]
+   },
+   "TW-MIA": {
+    "total": 271743,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 70.68,
+      "votes": 192079
+     },
+     {
+      "short": "No",
+      "pct": 29.32,
+      "votes": 79664
+     }
+    ]
+   },
+   "TW-CHA": {
+    "total": 610763,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 65.18,
+      "votes": 398118
+     },
+     {
+      "short": "No",
+      "pct": 34.82,
+      "votes": 212645
+     }
+    ]
+   },
+   "TW-NAN": {
+    "total": 254882,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 67.05,
+      "votes": 170906
+     },
+     {
+      "short": "No",
+      "pct": 32.95,
+      "votes": 83976
+     }
+    ]
+   },
+   "TW-YUN": {
+    "total": 328550,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 61.77,
+      "votes": 202954
+     },
+     {
+      "short": "No",
+      "pct": 38.23,
+      "votes": 125596
+     }
+    ]
+   },
+   "TW-CYQ": {
+    "total": 235781,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 61.11,
+      "votes": 144081
+     },
+     {
+      "short": "No",
+      "pct": 38.89,
+      "votes": 91700
+     }
+    ]
+   },
+   "TW-PIF": {
+    "total": 408930,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 59.44,
+      "votes": 243082
+     },
+     {
+      "short": "No",
+      "pct": 40.56,
+      "votes": 165848
+     }
+    ]
+   },
+   "TW-ILA": {
+    "total": 230611,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 56.19,
+      "votes": 129589
+     },
+     {
+      "short": "No",
+      "pct": 43.81,
+      "votes": 101022
+     }
+    ]
+   },
+   "TW-HUA": {
+    "total": 158787,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 69.99,
+      "votes": 111140
+     },
+     {
+      "short": "No",
+      "pct": 30.01,
+      "votes": 47647
+     }
+    ]
+   },
+   "TW-TTT": {
+    "total": 105009,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 68.05,
+      "votes": 71460
+     },
+     {
+      "short": "No",
+      "pct": 31.95,
+      "votes": 33549
+     }
+    ]
+   },
+   "TW-PEN": {
+    "total": 43896,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 63.34,
+      "votes": 27805
+     },
+     {
+      "short": "No",
+      "pct": 36.66,
+      "votes": 16091
+     }
+    ]
+   },
+   "TW-KEE": {
+    "total": 184529,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 64.97,
+      "votes": 119890
+     },
+     {
+      "short": "No",
+      "pct": 35.03,
+      "votes": 64639
+     }
+    ]
+   },
+   "TW-HSZ": {
+    "total": 219355,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 65.4,
+      "votes": 143456
+     },
+     {
+      "short": "No",
+      "pct": 34.6,
+      "votes": 75899
+     }
+    ]
+   },
+   "TW-CYI": {
+    "total": 125132,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 59.91,
+      "votes": 74970
+     },
+     {
+      "short": "No",
+      "pct": 40.09,
+      "votes": 50162
+     }
+    ]
+   },
+   "TW-KIN": {
+    "total": 43199,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 80.36,
+      "votes": 34716
+     },
+     {
+      "short": "No",
+      "pct": 19.64,
+      "votes": 8483
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://web.cec.gov.tw/referendum/article/66576",
+   "https://web.cec.gov.tw/api/file/41138574-0e8b-4ada-ad32-d16b4d2c6a8f.pdf",
+   "https://web.cec.gov.tw/api/file/965083a8-6a96-4fdd-8e63-143d8f9ddaab.pdf"
+  ],
+  "notes": "Official CEC announcement of 2026-12-04 and its county table (中表2). Only one proposal on the ballot. Invalid ballots 567,352 (4.5% of 12,559,797 votes cast), left out of percentages. Lienchiang (5,935 Yes, 1,182 No) has no region on the map. English question is our translation of the official Chinese text."
+ },
+ "referendum_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

@@ -1,0 +1,532 @@
+{
+ "iso3": "GTM",
+ "country": "Guatemala",
+ "legislative": {
+  "name": "2023 Guatemalan legislative election",
+  "date": "2023-06-25",
+  "body": "Congress of the Republic",
+  "vote": "national-list ballot (32 of 160 seats); voters also cast a separate departmental-list ballot for the other 128 seats",
+  "certified": null,
+  "sourceType": "wikipedia",
+  "national": [
+   {
+    "party": "Vamos por una Guatemala Diferente",
+    "short": "Vamos",
+    "pct": 15.02,
+    "votes": 626586
+   },
+   {
+    "party": "Unidad Nacional de la Esperanza",
+    "short": "UNE",
+    "pct": 12.84,
+    "votes": 535613
+   },
+   {
+    "party": "Movimiento Semilla",
+    "short": "Semilla",
+    "pct": 11.7,
+    "votes": 488323
+   },
+   {
+    "party": "Cabal",
+    "short": "Cabal",
+    "pct": 8.92,
+    "votes": 372230
+   },
+   {
+    "party": "Visión con Valores",
+    "short": "VIVA",
+    "pct": 6.88,
+    "votes": 287058
+   },
+   {
+    "party": "Valor–Unionista",
+    "short": "Valor-Unionista",
+    "pct": 5.52,
+    "votes": 230371
+   },
+   {
+    "party": "Voluntad, Oportunidad y Solidaridad",
+    "short": "VOS",
+    "pct": 4.46,
+    "votes": 185933
+   },
+   {
+    "party": "Todos",
+    "short": "Todos",
+    "pct": 4.05,
+    "votes": 168763
+   },
+   {
+    "party": "URNG-MAIZ–Winaq",
+    "short": "URNG-Winaq",
+    "pct": 3.21,
+    "votes": 134118
+   },
+   {
+    "party": "Nosotros",
+    "short": "Nosotros",
+    "pct": 3.15,
+    "votes": 131217
+   },
+   {
+    "party": "Victoria",
+    "short": "Victoria",
+    "pct": 3.02,
+    "votes": 125995
+   },
+   {
+    "party": "Bienestar Nacional",
+    "short": "Bienestar",
+    "pct": 2.71,
+    "votes": 112913
+   },
+   {
+    "party": "Partido Azul",
+    "short": "Azul",
+    "pct": 2.36,
+    "votes": 98603
+   },
+   {
+    "party": "Comunidad Elefante",
+    "short": "Elefante",
+    "pct": 2.29,
+    "votes": 95560
+   },
+   {
+    "party": "Podemos",
+    "short": "Podemos",
+    "pct": 2.08,
+    "votes": 86885
+   },
+   {
+    "party": "Compromiso, Renovación y Orden",
+    "short": "CREO",
+    "pct": 2.03,
+    "votes": 84970
+   },
+   {
+    "party": "Movimiento para la Liberación de los Pueblos",
+    "short": "MLP",
+    "pct": 1.82,
+    "votes": 75777
+   },
+   {
+    "party": "Partido Humanista de Guatemala",
+    "short": "Humanista",
+    "pct": 1.41,
+    "votes": 58971
+   },
+   {
+    "party": "Cambio",
+    "short": "Cambio",
+    "pct": 1.24,
+    "votes": 51757
+   },
+   {
+    "party": "Partido de Avanzada Nacional",
+    "short": "PAN",
+    "pct": 1.1,
+    "votes": 45940
+   },
+   {
+    "party": "Mi Familia",
+    "short": "Mi Familia",
+    "pct": 1.09,
+    "votes": 45402
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 3.09,
+    "votes": 129085
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://es.wikipedia.org/wiki/Elecciones_legislativas_de_Guatemala_de_2023"
+  ],
+  "notes": "Spanish Wikipedia results table (cites Prensa Libre's report of the official TSE results); national-list valid votes 4,172,070 (74.46% of 5,603,403 ballots); percentages are of valid votes as the table gives them. The TSE's own result pages (trep.gt, tse.org.gt) were not read for the legislative vote, and no certification date was found, so certified is null and sourceType is wikipedia. Regions {}: Wikipedia gives departmental-list votes only for a few parties and no per-department party votes, so no regional breakdown could be built. The departmental-list (128 seats) national totals differ slightly (e.g. Vamos 696,325 vs 626,586 on the national list). Others = Union Republicana, FCN-Nacion, Partido Popular Guatemalteco, Partido Republicano, Partido de Integracion Nacional (each under 1%). New election since current: none (current had no legislative entry; added). Colours not supplied. Note: the Wikipedia party rows add up to 4,167,166, 4,904 fewer than its stated total of 4,172,070; Others is computed against the stated total (129,085), so it includes that 4,904 gap. Regions: the validator warning (22 of 22 missing) is expected."
+ },
+ "presidential": {
+  "name": "2023 Guatemalan presidential election",
+  "date": "2023-08-20",
+  "round": "second round",
+  "certified": "2023-08-28, Tribunal Supremo Electoral (Acuerdo 1659-2023)",
+  "national": [
+   {
+    "party": "Movimiento Semilla",
+    "short": "Semilla",
+    "candidate": "Bernardo Arévalo",
+    "pct": 60.91,
+    "votes": 2442718,
+    "color": "#f08a6c"
+   },
+   {
+    "party": "Unidad Nacional de la Esperanza",
+    "short": "UNE",
+    "candidate": "Sandra Torres",
+    "pct": 39.09,
+    "votes": 1567664,
+    "color": "#50A700"
+   }
+  ],
+  "regions": {
+   "GT-JU": {
+    "total": 123753,
+    "results": [
+     {
+      "short": "Semilla",
+      "pct": 53.2,
+      "votes": 65833
+     },
+     {
+      "short": "UNE",
+      "pct": 46.8,
+      "votes": 57920
+     }
+    ]
+   },
+   "GT-CQ": {
+    "total": 98271,
+    "results": [
+     {
+      "short": "Semilla",
+      "pct": 50.65,
+      "votes": 49778
+     },
+     {
+      "short": "UNE",
+      "pct": 49.35,
+      "votes": 48493
+     }
+    ]
+   },
+   "GT-PE": {
+    "total": 100863,
+    "results": [
+     {
+      "short": "Semilla",
+      "pct": 47.11,
+      "votes": 47516
+     },
+     {
+      "short": "UNE",
+      "pct": 52.89,
+      "votes": 53347
+     }
+    ]
+   },
+   "GT-SM": {
+    "total": 205515,
+    "results": [
+     {
+      "short": "Semilla",
+      "pct": 50.75,
+      "votes": 104304
+     },
+     {
+      "short": "UNE",
+      "pct": 49.25,
+      "votes": 101211
+     }
+    ]
+   },
+   "GT-HU": {
+    "total": 206195,
+    "results": [
+     {
+      "short": "Semilla",
+      "pct": 51.22,
+      "votes": 105605
+     },
+     {
+      "short": "UNE",
+      "pct": 48.78,
+      "votes": 100590
+     }
+    ]
+   },
+   "GT-QC": {
+    "total": 203472,
+    "results": [
+     {
+      "short": "Semilla",
+      "pct": 42.44,
+      "votes": 86345
+     },
+     {
+      "short": "UNE",
+      "pct": 57.56,
+      "votes": 117127
+     }
+    ]
+   },
+   "GT-AV": {
+    "total": 303679,
+    "results": [
+     {
+      "short": "Semilla",
+      "pct": 33.7,
+      "votes": 102336
+     },
+     {
+      "short": "UNE",
+      "pct": 66.3,
+      "votes": 201343
+     }
+    ]
+   },
+   "GT-IZ": {
+    "total": 105391,
+    "results": [
+     {
+      "short": "Semilla",
+      "pct": 43.14,
+      "votes": 45465
+     },
+     {
+      "short": "UNE",
+      "pct": 56.86,
+      "votes": 59926
+     }
+    ]
+   },
+   "GT-ZA": {
+    "total": 83659,
+    "results": [
+     {
+      "short": "Semilla",
+      "pct": 39.79,
+      "votes": 33291
+     },
+     {
+      "short": "UNE",
+      "pct": 60.21,
+      "votes": 50368
+     }
+    ]
+   },
+   "GT-RE": {
+    "total": 85714,
+    "results": [
+     {
+      "short": "Semilla",
+      "pct": 56.16,
+      "votes": 48140
+     },
+     {
+      "short": "UNE",
+      "pct": 43.84,
+      "votes": 37574
+     }
+    ]
+   },
+   "GT-SU": {
+    "total": 152473,
+    "results": [
+     {
+      "short": "Semilla",
+      "pct": 51.17,
+      "votes": 78014
+     },
+     {
+      "short": "UNE",
+      "pct": 48.83,
+      "votes": 74459
+     }
+    ]
+   },
+   "GT-ES": {
+    "total": 209635,
+    "results": [
+     {
+      "short": "Semilla",
+      "pct": 50.14,
+      "votes": 105117
+     },
+     {
+      "short": "UNE",
+      "pct": 49.86,
+      "votes": 104518
+     }
+    ]
+   },
+   "GT-SR": {
+    "total": 105087,
+    "results": [
+     {
+      "short": "Semilla",
+      "pct": 54.85,
+      "votes": 57642
+     },
+     {
+      "short": "UNE",
+      "pct": 45.15,
+      "votes": 47445
+     }
+    ]
+   },
+   "GT-CM": {
+    "total": 160808,
+    "results": [
+     {
+      "short": "Semilla",
+      "pct": 71.9,
+      "votes": 115615
+     },
+     {
+      "short": "UNE",
+      "pct": 28.1,
+      "votes": 45193
+     }
+    ]
+   },
+   "GT-SA": {
+    "total": 108571,
+    "results": [
+     {
+      "short": "Semilla",
+      "pct": 85.08,
+      "votes": 92369
+     },
+     {
+      "short": "UNE",
+      "pct": 14.92,
+      "votes": 16202
+     }
+    ]
+   },
+   "GT-GU": {
+    "total": 1124368,
+    "results": [
+     {
+      "short": "Semilla",
+      "pct": 80.59,
+      "votes": 906178
+     },
+     {
+      "short": "UNE",
+      "pct": 19.41,
+      "votes": 218190
+     }
+    ]
+   },
+   "GT-JA": {
+    "total": 71594,
+    "results": [
+     {
+      "short": "Semilla",
+      "pct": 50.78,
+      "votes": 36358
+     },
+     {
+      "short": "UNE",
+      "pct": 49.22,
+      "votes": 35236
+     }
+    ]
+   },
+   "GT-PR": {
+    "total": 56030,
+    "results": [
+     {
+      "short": "Semilla",
+      "pct": 57.79,
+      "votes": 32380
+     },
+     {
+      "short": "UNE",
+      "pct": 42.21,
+      "votes": 23650
+     }
+    ]
+   },
+   "GT-SO": {
+    "total": 131338,
+    "results": [
+     {
+      "short": "Semilla",
+      "pct": 54.65,
+      "votes": 71775
+     },
+     {
+      "short": "UNE",
+      "pct": 45.35,
+      "votes": 59563
+     }
+    ]
+   },
+   "GT-QZ": {
+    "total": 216697,
+    "results": [
+     {
+      "short": "Semilla",
+      "pct": 71.63,
+      "votes": 155226
+     },
+     {
+      "short": "UNE",
+      "pct": 28.37,
+      "votes": 61471
+     }
+    ]
+   },
+   "GT-BV": {
+    "total": 66952,
+    "results": [
+     {
+      "short": "Semilla",
+      "pct": 57.05,
+      "votes": 38198
+     },
+     {
+      "short": "UNE",
+      "pct": 42.95,
+      "votes": 28754
+     }
+    ]
+   },
+   "GT-TO": {
+    "total": 87706,
+    "results": [
+     {
+      "short": "Semilla",
+      "pct": 71.8,
+      "votes": 62975
+     },
+     {
+      "short": "UNE",
+      "pct": 28.2,
+      "votes": 24731
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://www.tse.org.gt/images/Acuerdos2023/1659-2023.pdf",
+   "https://es.wikipedia.org/wiki/Elecciones_generales_de_Guatemala_de_2023"
+  ],
+  "notes": "Second round, 20 Aug 2023. National figures read from TSE Acuerdo 1659-2023 (scanned PDF, read as images): 4,010,382 valid votes, Arevalo 2,442,718 (60.91%), Torres 1,567,664 (official text says 39.09%). Department figures from the Spanish Wikipedia runoff tables (TSE data; the official per-department tables were not reachable by plain curl): 22 departments, Guatemala department = 'Guatemala' table + 'Distrito Central' (Guatemala City) added together; Wikipedia gives each as separate columns. Regions cover 4,007,771 of 4,010,382 valid votes (99.93%); the rest is the 1,362 valid votes cast abroad (Guatemaltecos en USA; no map region) plus a 1,249 vote difference between Wikipedia's department tables and the TSE national total. Region total = Semilla + UNE votes (Quiche valid-vote row in Wikipedia is 3 votes higher than the two candidates' sum); pct are of those two.",
+  "sourceType": "official"
+ },
+ "legislative_reason": "",
+ "presidential_reason": "",
+ "changes": [
+  {
+   "election": "legislative",
+   "what": "added 2023 legislative election (national list), none was in current",
+   "old": null,
+   "new": null,
+   "source": "https://es.wikipedia.org/wiki/Elecciones_legislativas_de_Guatemala_de_2023"
+  },
+  {
+   "election": "presidential",
+   "what": "regions added (22 of 22 departments, 99.93% of valid votes)",
+   "old": null,
+   "new": null,
+   "source": "https://es.wikipedia.org/wiki/Elecciones_generales_de_Guatemala_de_2023"
+  }
+ ],
+ "checked": "2026-12-22"
+}

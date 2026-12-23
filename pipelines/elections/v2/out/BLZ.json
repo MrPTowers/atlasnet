@@ -1,0 +1,221 @@
+{
+ "iso3": "BLZ",
+ "country": "Belize",
+ "legislative": {
+  "name": "2025 Belizean general election",
+  "date": "2025-03-12",
+  "body": "House of Representatives",
+  "vote": "first-past-the-post constituency votes, summed (29 contested divisions; 2 uncontested divisions, Pickstock and Fort George, have no votes and are excluded from the sums)",
+  "certified": "Official results sheet 'General Election Official Results' dated 12 March 2025, Elections and Boundaries Commission/Department, published on its General Election Results page; no later separate certification date found",
+  "national": [
+   {
+    "party": "People's United Party",
+    "short": "PUP",
+    "pct": 67.91,
+    "votes": 85096,
+    "color": "#003F87"
+   },
+   {
+    "party": "United Democratic Party (Shyne Barrow faction)",
+    "short": "UDP (S)",
+    "pct": 18.95,
+    "votes": 23739,
+    "color": "#FF9F1C",
+    "colorGuess": true
+   },
+   {
+    "party": "United Democratic Party (Tracy Panton faction)",
+    "short": "UDP (T)",
+    "pct": 10.56,
+    "votes": 13237,
+    "color": "#E71D36",
+    "colorGuess": true
+   },
+   {
+    "party": "Independents",
+    "short": "IND",
+    "pct": 1.48,
+    "votes": 1849,
+    "color": "#9AA3AB"
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 1.1,
+    "votes": 1378,
+    "color": "#5B636B"
+   }
+  ],
+  "regions": {
+   "BZ-BZ": {
+    "total": 33505,
+    "results": [
+     {
+      "short": "PUP",
+      "pct": 69.4,
+      "votes": 23258
+     },
+     {
+      "short": "UDP (S)",
+      "pct": 4.3,
+      "votes": 1449
+     },
+     {
+      "short": "UDP (T)",
+      "pct": 24.1,
+      "votes": 8082
+     },
+     {
+      "short": "Others",
+      "pct": 2.1,
+      "votes": 716
+     }
+    ]
+   },
+   "BZ-CZL": {
+    "total": 21019,
+    "results": [
+     {
+      "short": "PUP",
+      "pct": 57.2,
+      "votes": 12020
+     },
+     {
+      "short": "UDP (S)",
+      "pct": 35.2,
+      "votes": 7401
+     },
+     {
+      "short": "UDP (T)",
+      "pct": 1.9,
+      "votes": 394
+     },
+     {
+      "short": "IND",
+      "pct": 5.5,
+      "votes": 1160
+     },
+     {
+      "short": "Others",
+      "pct": 0.2,
+      "votes": 44
+     }
+    ]
+   },
+   "BZ-OW": {
+    "total": 20148,
+    "results": [
+     {
+      "short": "PUP",
+      "pct": 73.0,
+      "votes": 14700
+     },
+     {
+      "short": "UDP (S)",
+      "pct": 20.6,
+      "votes": 4145
+     },
+     {
+      "short": "UDP (T)",
+      "pct": 6.5,
+      "votes": 1303
+     }
+    ]
+   },
+   "BZ-CY": {
+    "total": 31670,
+    "results": [
+     {
+      "short": "PUP",
+      "pct": 63.6,
+      "votes": 20133
+     },
+     {
+      "short": "UDP (S)",
+      "pct": 28.6,
+      "votes": 9050
+     },
+     {
+      "short": "UDP (T)",
+      "pct": 7.3,
+      "votes": 2299
+     },
+     {
+      "short": "Others",
+      "pct": 0.6,
+      "votes": 188
+     }
+    ]
+   },
+   "BZ-SC": {
+    "total": 8172,
+    "results": [
+     {
+      "short": "PUP",
+      "pct": 75.2,
+      "votes": 6144
+     },
+     {
+      "short": "UDP (S)",
+      "pct": 2.1,
+      "votes": 171
+     },
+     {
+      "short": "UDP (T)",
+      "pct": 14.2,
+      "votes": 1159
+     },
+     {
+      "short": "IND",
+      "pct": 8.0,
+      "votes": 652
+     },
+     {
+      "short": "Others",
+      "pct": 0.6,
+      "votes": 46
+     }
+    ]
+   },
+   "BZ-TOL": {
+    "total": 10785,
+    "results": [
+     {
+      "short": "PUP",
+      "pct": 82.0,
+      "votes": 8841
+     },
+     {
+      "short": "UDP (S)",
+      "pct": 14.1,
+      "votes": 1523
+     },
+     {
+      "short": "IND",
+      "pct": 0.3,
+      "votes": 37
+     },
+     {
+      "short": "Others",
+      "pct": 3.6,
+      "votes": 384
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://elections.gov.bz/wp-content/uploads/2025/03/Official-Results-Final.pdf",
+   "https://elections.gov.bz/wp-content/uploads/2025/03/GENERAL-ELECTION-12TH-MARCH-2025.pdf",
+   "https://elections.gov.bz/general-election-results/",
+   "https://en.wikipedia.org/wiki/2025_Belizean_general_election",
+   "https://en.wikipedia.org/wiki/House_of_Representatives_(Belize)"
+  ],
+  "notes": "Percentages are of valid votes (total ballots cast 128,002 minus 2,703 rejected = 125,299). Regions are the six districts: each division's votes were added to its district (Belmopan is in Cayo District). Division-to-district membership and division-to-candidate matching were checked against Wikipedia division articles. UDP is split into the Shyne Barrow faction (UDP (S)) and the Tracy Panton faction (UDP (T)) as labelled on the official sheet; one further UDP label ('UDP (Boots)', Anthony Martinez, 352 votes) and BJM, PNP, PDM and GODP are grouped as Others. Uncontested: Pickstock (Anthony Mahler, PUP) and Fort George (Henry Usher, PUP). Government: PUP won 26 seats; UDP 5 (Barrow faction 2, Panton faction 3) per Wikipedia. Re-read 2026-12-22: the official PDF was opened and parsed with python (31 divisions; 29 contested, candidate lines summed to valid votes in every division). Every division was assigned to its district via the winner's name against the Wikipedia district list of House members; all six district totals and shares and all national counts match the current file exactly (no figure changed). The elections.gov.bz General Election Results page also links GENERAL-ELECTION-12TH-MARCH-2025.pdf, which is byte-identical to Official-Results-Final.pdf. Wikipedia's national table (read) gives the same counts for PUP, both UDP factions and independents, and the Others entries sum to 1,378. Next election due 2030; no newer election. The sheet is the commission's final tally dated election day; no later certification notice was found.",
+  "sourceType": "official"
+ },
+ "presidential": null,
+ "legislative_reason": "",
+ "presidential_reason": "Belize is a parliamentary constitutional monarchy: the head of state is the King (represented by the Governor-General) and the Prime Minister is the leader of the House majority; there is no direct election of a head of state or government.",
+ "changes": [],
+ "checked": "2026-12-22"
+}

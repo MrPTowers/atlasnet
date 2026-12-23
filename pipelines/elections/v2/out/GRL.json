@@ -1,0 +1,67 @@
+{
+ "iso3": "GRL",
+ "country": "Greenland",
+ "legislative": {
+  "name": "2025 Greenlandic general election",
+  "date": "2025-03-11",
+  "body": "Inatsisartut",
+  "vote": "party-list votes, single nationwide constituency (31 seats)",
+  "certified": null,
+  "national": [
+   {
+    "party": "Democrats (Greenland)",
+    "short": "Democrats",
+    "pct": 30.26,
+    "votes": 8563,
+    "color": "#152D49"
+   },
+   {
+    "party": "Naleraq",
+    "short": "Naleraq",
+    "pct": 24.77,
+    "votes": 7009,
+    "color": "#FF6900"
+   },
+   {
+    "party": "Inuit Ataqatigiit",
+    "short": "IA",
+    "pct": 21.62,
+    "votes": 6119,
+    "color": "#AB2328"
+   },
+   {
+    "party": "Siumut",
+    "short": "Siumut",
+    "pct": 14.88,
+    "votes": 4210,
+    "color": "#C08F00"
+   },
+   {
+    "party": "Atassut",
+    "short": "Atassut",
+    "pct": 7.39,
+    "votes": 2092,
+    "color": "#2E2C7B"
+   },
+   {
+    "party": "Qulleq",
+    "short": "Qulleq",
+    "pct": 1.08,
+    "votes": 305,
+    "color": "#F7F17F"
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_Greenlandic_general_election",
+   "https://qinersineq.gl/resultater"
+  ],
+  "notes": "Re-read 2026-12-22. National party votes (28,298 valid; invalid 322; electorate 40,369) match the English Wikipedia results table, which cites the official Qinersineq.gl tracker; percentages are the same. The official site (qinersineq.gl/resultater) is a Blazor server app whose page body loads only the latest election (the 2026 Danish Folketing vote) and cannot be queried by plain curl for the 2025 Inatsisartut election, so the figures could not be read officially: sourceType is wikipedia. No newer Inatsisartut election exists (next due 2029); the 2026 Folketing election is Denmark's parliament, not Greenland's. Certification date not found, certified stays null. Regions {}: only Wikipedia's 'By municipality' table exists (percentages, no vote counts) for Avannaata, Kujalleq, Qeqertalik, Sermersooq, Qeqqata. It could fill GL-SM, GL-QE and GL-KU, but GL-QA (Qaasuitsup = Avannaata + Qeqertalik) cannot be combined without municipal vote counts, and GL-UO and GRL-4 have no results. Without municipal vote counts the share of valid votes held by the fillable regions cannot be shown, and estimating totals from the percentages is not allowed, so the map stays national only. IA = Inuit Ataqatigiit.",
+  "sourceType": "wikipedia"
+ },
+ "presidential": null,
+ "legislative_reason": "",
+ "presidential_reason": "Greenland has no directly elected head of state or governor: the Danish monarch is head of state and the Premier is chosen by the Inatsisartut.",
+ "changes": [],
+ "checked": "2026-12-22"
+}

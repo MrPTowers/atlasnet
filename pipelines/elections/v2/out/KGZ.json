@@ -1,0 +1,126 @@
+{
+ "iso3": "KGZ",
+ "country": "Kyrgyzstan",
+ "legislative": {
+  "name": "2025 Kyrgyz parliamentary election",
+  "date": "2025-11-30",
+  "body": "Supreme Council (Jogorku Kenesh)",
+  "vote": "30 multi-member districts (3 seats each, 90 seats), candidate votes, no party lists; district 13 annulled (3 seats cancelled, repeat election held 1 March 2026). Sum of the 29 valid districts' candidate votes plus 'against all'.",
+  "certified": "2025-12-08 onward, Central Election Commission approved each district's results (district 1 on 2025-12-08)",
+  "sourceType": "official",
+  "national": [
+   {
+    "party": "Independent (candidates, multi-member districts)",
+    "short": "Independent",
+    "pct": 97.84,
+    "votes": 1408785,
+    "color": "#9AA3AB"
+   },
+   {
+    "party": "Others (against all)",
+    "short": "Others",
+    "pct": 2.16,
+    "votes": 31097,
+    "color": "#5B636B"
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://shailoo.gov.kg/ru/news/8385/",
+   "https://talapker.shailoo.gov.kg/ky/okrgn/46",
+   "https://en.wikipedia.org/wiki/2025_Kyrgyz_parliamentary_election"
+  ],
+  "notes": "Replaced the 2021 party-list election: the 30 Nov 2025 early election used 30 multi-member districts and no party lists. CEC page https://shailoo.gov.kg/ru/news/8385/ (district 1) was opened and states the CEC approved the district results on 8 Dec 2025 (candidate figures match Wikipedia's district table); the CEC portal lists all 30 districts. Per-district figures for the other 28 valid districts were taken from the English Wikipedia 'By constituency' tables (each cites a shailoo.gov.kg news item) and summed with python: independents 1,408,785, against all 31,097 (matches Wikipedia's national total row). Candidates are listed as Independent in the district tables, so no party split is possible; Wikipedia's national row also shows Yntymak 40,260 votes / 3 seats, which does not appear in any of the 29 district tables (likely the annulled district 13) and could not be verified, so it is not used. Shares are of valid votes (candidate votes + against all). District 13 (annulled) is excluded; its repeat election of 1 March 2026 is not included. Regions left empty: districts do not nest in ATLAS regions (CEC groups Osh Region with Osh city, Chuy Region with Bishkek, Issyk-Kul with Naryn), only Bishkek's four districts (21-24) are separable, well under half of the votes."
+ },
+ "presidential": {
+  "name": "2021 Kyrgyz presidential election",
+  "date": "2021-01-10",
+  "round": "single round",
+  "certified": "Central Election Commission (CEC); certification date not stated in the sources",
+  "national": [
+   {
+    "party": "Mekenchil",
+    "short": "Japarov",
+    "candidate": "Sadyr Japarov",
+    "pct": 79.83,
+    "votes": 1105248,
+    "color": "#1F4B99"
+   },
+   {
+    "party": "United Kyrgyzstan",
+    "short": "Madumarov",
+    "candidate": "Adakhan Madumarov",
+    "pct": 6.84,
+    "votes": 94741,
+    "color": "#DF2D13"
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 5.58,
+    "votes": 77192,
+    "color": "#5B636B"
+   },
+   {
+    "party": "Independent",
+    "short": "Tolbayev",
+    "candidate": "Babur Tolbayev",
+    "pct": 2.38,
+    "votes": 32979,
+    "color": "#9AA3AB"
+   },
+   {
+    "party": "Bir Bol",
+    "short": "Arstanbek",
+    "candidate": "Myktybek Arstanbek",
+    "pct": 1.7,
+    "votes": 23583,
+    "color": "#F28D1C"
+   },
+   {
+    "party": "Independent",
+    "short": "Segizbaev",
+    "candidate": "Abdil Segizbaev",
+    "pct": 1.47,
+    "votes": 20335,
+    "color": "#9AA3AB"
+   },
+   {
+    "party": "Independent",
+    "short": "Tashov",
+    "candidate": "Imamidin Tashov",
+    "pct": 1.18,
+    "votes": 16383,
+    "color": "#9AA3AB"
+   },
+   {
+    "party": "Reform",
+    "short": "Sooronkulova",
+    "candidate": "Klara Sooronkulova",
+    "pct": 1.01,
+    "votes": 14005,
+    "color": "#FFE200"
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2021_Kyrgyz_presidential_election",
+   "https://newess.shailoo.gov.kg/en/election/11099/ballot-count?type=NW_ROOT",
+   "https://shailoo.gov.kg/ru/vybory-prezidenta-kr-2027/"
+  ],
+  "notes": "Candidate votes from the Wikipedia results table. Percentages = votes / (all candidate votes + 'against all' 18,673), which reproduces the published 79.83% for Japarov. 'Others' = candidates under 1% plus 'against all' votes. Wikipedia gives regional results only as a map ('Results by district'); no regional table was found, so regions is empty. Re-check 2026-12-22: no newer presidential election held (the next regular one is being prepared for 2027 per the CEC page https://shailoo.gov.kg/ru/vybory-prezidenta-kr-2027/). The CEC ballot-count page newess.shailoo.gov.kg did not respond (connection failed), so national figures were not re-read officially; regional results not found (no regional table in Wikipedia en or ru).",
+  "sourceType": "wikipedia"
+ },
+ "legislative_reason": "",
+ "presidential_reason": "",
+ "changes": [
+  {
+   "election": "legislative",
+   "what": "replaced 2021 party-list election with 2025 early election (multi-member districts; certified by CEC from 2025-12-08)",
+   "old": null,
+   "new": null,
+   "source": "https://shailoo.gov.kg/ru/news/8385/"
+  }
+ ],
+ "checked": "2026-12-22"
+}

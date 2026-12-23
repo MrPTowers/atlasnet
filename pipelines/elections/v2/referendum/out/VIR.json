@@ -1,0 +1,92 @@
+{
+ "iso3": "VIR",
+ "country": "U.S. Virgin Islands",
+ "referendum": {
+  "name": "2020 constitutional convention referendum",
+  "date": "2020-11-03",
+  "question": "Should the Legislature pass a law convening a convention to adopt the Organic Act as a constitution?",
+  "turnout": 33.99,
+  "rule": "Half of general-election voters had to answer it, with a majority in favour",
+  "outcome": "advisory",
+  "others": [],
+  "context": "",
+  "contextSource": "",
+  "newerUncertified": "",
+  "certified": "2020-11-16, Board of Elections",
+  "sourceType": "official",
+  "national": [
+   {
+    "party": "Yes",
+    "short": "Yes",
+    "pct": 71.92,
+    "votes": 7275
+   },
+   {
+    "party": "No",
+    "short": "No",
+    "pct": 28.08,
+    "votes": 2840
+   }
+  ],
+  "regions": {
+   "VIR-1": {
+    "total": 5289,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 74.31,
+      "votes": 3930
+     },
+     {
+      "short": "No",
+      "pct": 25.69,
+      "votes": 1359
+     }
+    ]
+   },
+   "VIR-2": {
+    "total": 406,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 72.91,
+      "votes": 296
+     },
+     {
+      "short": "No",
+      "pct": 27.09,
+      "votes": 110
+     }
+    ]
+   },
+   "VIR-3": {
+    "total": 3777,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 69.53,
+      "votes": 2626
+     },
+     {
+      "short": "No",
+      "pct": 30.47,
+      "votes": 1151
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://www.vivote.gov/sites/default/files/officialresults/Official%20Territorial%20Election%20Summary.pdf",
+   "https://www.vivote.gov/sites/default/files/officialresults/2020%20General%20Election%20Certification.pdf",
+   "https://www.vivote.gov/sites/default/files/officialresults/Official%20STX%20District%20Election%20Summary%20Report.pdf",
+   "https://www.vivote.gov/sites/default/files/officialresults/Official%20STT-J%20District%20Election%20Summary%20Report.pdf",
+   "https://www.vivote.gov/sites/default/files/officialresults/Official%20Precinct%20Report.pdf",
+   "https://en.wikipedia.org/wiki/2020_United_States_Virgin_Islands_constitutional_convention_referendum",
+   "https://vivote.gov/wp-content/uploads/2026/11/2026-General-Election-Certification-11.03.2026.pdf"
+  ],
+  "notes": "Advisory (non-binding) referendum: Yes won; 10,115 of 18,130 voters (55.8%) answered, so the 50% condition was met (Wikipedia). Percentages are of Yes+No. The other 8,015 ballots cast had no answer. Turnout is ballots cast for the general election (33.99% of 53,341). VIR-1 is the official St. Croix district report. As in the owner's decision for the VIR election maps, VIR-2 (Saint John: Julius E. Sprauve and Guy Benjamin precincts) and VIR-3 (Saint Thomas: the other precincts of the district) come from the Official Precinct Report without absentee and provisional ballots, which are only counted for the two islands together (423 yes, 220 no). Draft constitution vote not yet held: the 2026 general election certification lists no referendum."
+ },
+ "referendum_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

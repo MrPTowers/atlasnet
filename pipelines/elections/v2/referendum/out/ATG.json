@@ -1,0 +1,41 @@
+{
+ "iso3": "ATG",
+ "country": "Antigua and Barbuda",
+ "referendum": {
+  "name": "2018 Caribbean Court of Justice constitutional referendum",
+  "date": "2018-11-06",
+  "question": "Replace the Privy Council with the Caribbean Court of Justice as the final court of appeal?",
+  "turnout": 33.55,
+  "rule": "Two-thirds of valid votes in favour needed",
+  "outcome": "rejected",
+  "others": [],
+  "context": "",
+  "contextSource": "",
+  "newerUncertified": "",
+  "certified": "date not published on the results page, Antigua and Barbuda Electoral Commission",
+  "sourceType": "official",
+  "national": [
+   {
+    "party": "Yes",
+    "short": "Yes",
+    "pct": 47.96,
+    "votes": 8509
+   },
+   {
+    "party": "No",
+    "short": "No",
+    "pct": 52.04,
+    "votes": 9234
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://abec.gov.ag/referendum_2018/results.php",
+   "https://en.wikipedia.org/wiki/2018_Antiguan_constitutional_referendum"
+  ],
+  "notes": "National figures and turnout (17,782 of 52,999 voters; 39 rejected) from the official ABEC results page; its 17 constituencies add up to them. Question and two-thirds rule from Wikipedia. The constituencies do not nest in the parishes; only Barbuda (one constituency, 106 Yes, 336 No, about 2% of votes) could be filled, below the half-of-votes rule. No later referendum found (Wikipedia search)."
+ },
+ "referendum_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

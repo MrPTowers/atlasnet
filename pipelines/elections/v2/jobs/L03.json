@@ -1,0 +1,43 @@
+{
+ "job": "L03",
+ "election": "legislative",
+ "countries": [
+  {
+   "iso3": "ARG",
+   "file": "pipelines/elections/v2/out/ARG.json",
+   "regions": {
+    "AR-Q": 48.98,
+    "AR-J": 36.22
+   }
+  },
+  {
+   "iso3": "BEL",
+   "file": "pipelines/elections/v2/out/BEL.json",
+   "regions": {
+    "BE-BRU": 24.96
+   }
+  },
+  {
+   "iso3": "CHE",
+   "file": "pipelines/elections/v2/out/CHE.json",
+   "regions": {
+    "CH-TI": 23.02,
+    "CH-GE": 20.05
+   }
+  },
+  {
+   "iso3": "CHL",
+   "file": "pipelines/elections/v2/out/CHL.json",
+   "regions": {
+    "CL-MA": 30.37
+   }
+  },
+  {
+   "iso3": "ITA",
+   "file": "pipelines/elections/v2/out/ITA.json",
+   "regions": {
+    "ITA-4": 29.37
+   }
+  }
+ ]
+}

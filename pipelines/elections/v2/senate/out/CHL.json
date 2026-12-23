@@ -1,0 +1,620 @@
+{
+ "iso3": "CHL",
+ "country": "Chile",
+ "senate": {
+  "name": "2025 Chilean Senate election",
+  "date": "2025-11-16",
+  "body": "Senate",
+  "vote": "open-list candidate votes summed by party",
+  "scope": "23 of 50 seats: 7 of 16 regions",
+  "notUp": [
+   "CL-AN",
+   "CL-CO",
+   "CL-RM",
+   "CL-LI",
+   "CL-NB",
+   "CL-BI",
+   "CL-LR",
+   "CL-LL",
+   "CL-MA"
+  ],
+  "flags": [],
+  "newerUncertified": "",
+  "certified": "2026-02-04, Tribunal Calificador de Elecciones (Rol 2211-2025)",
+  "sourceType": "official",
+  "national": [
+   {
+    "party": "Partido Republicano de Chile",
+    "short": "PRCh",
+    "pct": 17.27,
+    "votes": 534981,
+    "color": "#22446D"
+   },
+   {
+    "party": "Renovación Nacional",
+    "short": "RN",
+    "pct": 13.93,
+    "votes": 431539,
+    "color": "#0054D6"
+   },
+   {
+    "party": "Partido de la Gente",
+    "short": "PDG",
+    "pct": 10.51,
+    "votes": 325676,
+    "color": "#181644"
+   },
+   {
+    "party": "Partido Comunista de Chile",
+    "short": "PCCh",
+    "pct": 8.34,
+    "votes": 258229,
+    "color": "#B388EB"
+   },
+   {
+    "party": "Unión Demócrata Independiente",
+    "short": "UDI",
+    "pct": 7.46,
+    "votes": 231239,
+    "color": "#29398A"
+   },
+   {
+    "party": "Partido Socialista de Chile",
+    "short": "PS",
+    "pct": 7.19,
+    "votes": 222833,
+    "color": "#DC241F"
+   },
+   {
+    "party": "Partido Nacional Libertario",
+    "short": "PNL",
+    "pct": 5.54,
+    "votes": 171602,
+    "color": "#FBA211"
+   },
+   {
+    "party": "Frente Amplio",
+    "short": "FA",
+    "pct": 5.0,
+    "votes": 155053,
+    "color": "#d7263d"
+   },
+   {
+    "party": "Partido por la Democracia",
+    "short": "PPD",
+    "pct": 4.75,
+    "votes": 147244,
+    "color": "#f08a6c"
+   },
+   {
+    "party": "Partido Demócrata Cristiano",
+    "short": "PDC",
+    "pct": 3.02,
+    "votes": 93550,
+    "color": "#1E90FF"
+   },
+   {
+    "party": "Partido Social Cristiano",
+    "short": "PSC",
+    "pct": 2.6,
+    "votes": 80426,
+    "color": "#2B2E83"
+   },
+   {
+    "party": "Federación Regionalista Verde Social",
+    "short": "FRVS",
+    "pct": 2.59,
+    "votes": 80295,
+    "color": "#83B926"
+   },
+   {
+    "party": "Demócratas",
+    "short": "DEM",
+    "pct": 2.52,
+    "votes": 77986,
+    "color": "#F2CC8F"
+   },
+   {
+    "party": "Partido Liberal de Chile",
+    "short": "PL",
+    "pct": 2.42,
+    "votes": 75036,
+    "color": "#42A46B"
+   },
+   {
+    "party": "Independent",
+    "short": "IND",
+    "pct": 2.1,
+    "votes": 65019
+   },
+   {
+    "party": "Partido Radical",
+    "short": "PR",
+    "pct": 1.47,
+    "votes": 45485,
+    "color": "#7BDFF2"
+   },
+   {
+    "party": "Acción Humanista",
+    "short": "AH",
+    "pct": 1.39,
+    "votes": 42923,
+    "color": "#2EC4B6"
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 1.9,
+    "votes": 58958,
+    "color": "#5B636B"
+   }
+  ],
+  "regions": {
+   "CL-AP": {
+    "total": 137519,
+    "results": [
+     {
+      "short": "DEM",
+      "pct": 25.97,
+      "votes": 35718
+     },
+     {
+      "short": "PL",
+      "pct": 24.81,
+      "votes": 34119
+     },
+     {
+      "short": "UDI",
+      "pct": 13.45,
+      "votes": 18497
+     },
+     {
+      "short": "PS",
+      "pct": 10.1,
+      "votes": 13894
+     },
+     {
+      "short": "PDG",
+      "pct": 7.72,
+      "votes": 10619
+     },
+     {
+      "short": "PNL",
+      "pct": 6.95,
+      "votes": 9559
+     },
+     {
+      "short": "Others",
+      "pct": 4.57,
+      "votes": 6279
+     },
+     {
+      "short": "PCCh",
+      "pct": 2.54,
+      "votes": 3492
+     },
+     {
+      "short": "RN",
+      "pct": 2.07,
+      "votes": 2845
+     },
+     {
+      "short": "FRVS",
+      "pct": 1.82,
+      "votes": 2497
+     }
+    ]
+   },
+   "CL-TA": {
+    "total": 183348,
+    "results": [
+     {
+      "short": "PRCh",
+      "pct": 31.64,
+      "votes": 58005
+     },
+     {
+      "short": "PS",
+      "pct": 17.73,
+      "votes": 32514
+     },
+     {
+      "short": "PDG",
+      "pct": 15.1,
+      "votes": 27677
+     },
+     {
+      "short": "PCCh",
+      "pct": 10.33,
+      "votes": 18933
+     },
+     {
+      "short": "UDI",
+      "pct": 8.65,
+      "votes": 15863
+     },
+     {
+      "short": "PPD",
+      "pct": 4.08,
+      "votes": 7488
+     },
+     {
+      "short": "DEM",
+      "pct": 3.36,
+      "votes": 6159
+     },
+     {
+      "short": "Others",
+      "pct": 3.04,
+      "votes": 5567
+     },
+     {
+      "short": "AH",
+      "pct": 2.55,
+      "votes": 4678
+     },
+     {
+      "short": "RN",
+      "pct": 2.02,
+      "votes": 3711
+     },
+     {
+      "short": "PSC",
+      "pct": 1.5,
+      "votes": 2753
+     }
+    ]
+   },
+   "CL-AT": {
+    "total": 183280,
+    "results": [
+     {
+      "short": "PS",
+      "pct": 36.17,
+      "votes": 66300
+     },
+     {
+      "short": "PDC",
+      "pct": 16.8,
+      "votes": 30785
+     },
+     {
+      "short": "PRCh",
+      "pct": 13.97,
+      "votes": 25602
+     },
+     {
+      "short": "PDG",
+      "pct": 11.89,
+      "votes": 21790
+     },
+     {
+      "short": "Others",
+      "pct": 8.76,
+      "votes": 16048
+     },
+     {
+      "short": "UDI",
+      "pct": 7.44,
+      "votes": 13642
+     },
+     {
+      "short": "RN",
+      "pct": 3.37,
+      "votes": 6172
+     },
+     {
+      "short": "PSC",
+      "pct": 1.6,
+      "votes": 2941
+     }
+    ]
+   },
+   "CL-VS": {
+    "total": 1173215,
+    "results": [
+     {
+      "short": "RN",
+      "pct": 21.88,
+      "votes": 256673
+     },
+     {
+      "short": "PCCh",
+      "pct": 14.64,
+      "votes": 171730
+     },
+     {
+      "short": "PRCh",
+      "pct": 14.41,
+      "votes": 169030
+     },
+     {
+      "short": "PDG",
+      "pct": 11.49,
+      "votes": 134792
+     },
+     {
+      "short": "FA",
+      "pct": 9.62,
+      "votes": 112886
+     },
+     {
+      "short": "PPD",
+      "pct": 7.19,
+      "votes": 84389
+     },
+     {
+      "short": "PNL",
+      "pct": 5.57,
+      "votes": 65363
+     },
+     {
+      "short": "UDI",
+      "pct": 4.32,
+      "votes": 50696
+     },
+     {
+      "short": "PS",
+      "pct": 3.31,
+      "votes": 38778
+     },
+     {
+      "short": "AH",
+      "pct": 2.25,
+      "votes": 26415
+     },
+     {
+      "short": "DEM",
+      "pct": 1.82,
+      "votes": 21356
+     },
+     {
+      "short": "FRVS",
+      "pct": 1.5,
+      "votes": 17626
+     },
+     {
+      "short": "PSC",
+      "pct": 0.78,
+      "votes": 9129
+     },
+     {
+      "short": "PL",
+      "pct": 0.71,
+      "votes": 8338
+     },
+     {
+      "short": "PR",
+      "pct": 0.51,
+      "votes": 6014
+     }
+    ]
+   },
+   "CL-ML": {
+    "total": 703071,
+    "results": [
+     {
+      "short": "PRCh",
+      "pct": 24.17,
+      "votes": 169934
+     },
+     {
+      "short": "PDG",
+      "pct": 10.31,
+      "votes": 72513
+     },
+     {
+      "short": "RN",
+      "pct": 9.55,
+      "votes": 67173
+     },
+     {
+      "short": "UDI",
+      "pct": 8.22,
+      "votes": 57787
+     },
+     {
+      "short": "PS",
+      "pct": 8.08,
+      "votes": 56824
+     },
+     {
+      "short": "PSC",
+      "pct": 7.22,
+      "votes": 50732
+     },
+     {
+      "short": "IND",
+      "pct": 5.61,
+      "votes": 39426
+     },
+     {
+      "short": "FA",
+      "pct": 5.42,
+      "votes": 38118
+     },
+     {
+      "short": "FRVS",
+      "pct": 5.42,
+      "votes": 38088
+     },
+     {
+      "short": "PR",
+      "pct": 4.63,
+      "votes": 32566
+     },
+     {
+      "short": "PCCh",
+      "pct": 3.53,
+      "votes": 24813
+     },
+     {
+      "short": "PNL",
+      "pct": 2.29,
+      "votes": 16131
+     },
+     {
+      "short": "AH",
+      "pct": 1.68,
+      "votes": 11830
+     },
+     {
+      "short": "Others",
+      "pct": 1.39,
+      "votes": 9738
+     },
+     {
+      "short": "PDC",
+      "pct": 0.92,
+      "votes": 6468
+     },
+     {
+      "short": "DEM",
+      "pct": 0.78,
+      "votes": 5499
+     },
+     {
+      "short": "PPD",
+      "pct": 0.77,
+      "votes": 5431
+     }
+    ]
+   },
+   "CL-AR": {
+    "total": 654800,
+    "results": [
+     {
+      "short": "PRCh",
+      "pct": 16.71,
+      "votes": 109417
+     },
+     {
+      "short": "RN",
+      "pct": 14.5,
+      "votes": 94965
+     },
+     {
+      "short": "UDI",
+      "pct": 11.42,
+      "votes": 74754
+     },
+     {
+      "short": "PNL",
+      "pct": 10.03,
+      "votes": 65650
+     },
+     {
+      "short": "PDG",
+      "pct": 8.9,
+      "votes": 58285
+     },
+     {
+      "short": "PDC",
+      "pct": 8.6,
+      "votes": 56297
+     },
+     {
+      "short": "PPD",
+      "pct": 6.14,
+      "votes": 40230
+     },
+     {
+      "short": "PCCh",
+      "pct": 6.0,
+      "votes": 39261
+     },
+     {
+      "short": "PL",
+      "pct": 4.98,
+      "votes": 32579
+     },
+     {
+      "short": "IND",
+      "pct": 3.91,
+      "votes": 25593
+     },
+     {
+      "short": "Others",
+      "pct": 3.26,
+      "votes": 21326
+     },
+     {
+      "short": "PSC",
+      "pct": 2.01,
+      "votes": 13179
+     },
+     {
+      "short": "DEM",
+      "pct": 1.41,
+      "votes": 9254
+     },
+     {
+      "short": "PS",
+      "pct": 1.09,
+      "votes": 7105
+     },
+     {
+      "short": "PR",
+      "pct": 1.05,
+      "votes": 6905
+     }
+    ]
+   },
+   "CL-AI": {
+    "total": 62841,
+    "results": [
+     {
+      "short": "FRVS",
+      "pct": 35.14,
+      "votes": 22084
+     },
+     {
+      "short": "PNL",
+      "pct": 23.71,
+      "votes": 14899
+     },
+     {
+      "short": "PPD",
+      "pct": 15.45,
+      "votes": 9706
+     },
+     {
+      "short": "PS",
+      "pct": 11.8,
+      "votes": 7418
+     },
+     {
+      "short": "FA",
+      "pct": 6.44,
+      "votes": 4049
+     },
+     {
+      "short": "PRCh",
+      "pct": 4.76,
+      "votes": 2993
+     },
+     {
+      "short": "PSC",
+      "pct": 2.69,
+      "votes": 1692
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://tribunalcalificador.cl/wp-content/uploads/2026/02/1a-Circunscripcion-Senatorial.xlsx",
+   "https://tribunalcalificador.cl/wp-content/uploads/2026/02/2a-Circunscripcion-Senatorial.xlsx",
+   "https://tribunalcalificador.cl/wp-content/uploads/2026/02/4a-Circunscripcion-Senatorial.xlsx",
+   "https://tribunalcalificador.cl/wp-content/uploads/2026/02/6a-Circunscripcion-Senatorial.xlsx",
+   "https://tribunalcalificador.cl/wp-content/uploads/2026/02/9a-Circunscripcion-Senatorial.xlsx",
+   "https://tribunalcalificador.cl/wp-content/uploads/2026/02/11a-Circunscripcion-Senatorial.xlsx",
+   "https://tribunalcalificador.cl/wp-content/uploads/2026/02/14a-Circunscripcion-Senatorial.xlsx",
+   "https://tribunalcalificador.cl/resultados_de_elecciones/",
+   "https://tribunalcalificador.cl/el-tribunal-calificador-de-elecciones-dicta-sentencia-de-calificacion-y-proclamacion-de-la-eleccion-de-senadores-y-diputados-2025/"
+  ],
+  "notes": "Official Tricel workbooks for senatorial circumscriptions 1, 2, 4, 6, 9, 11 and 14 (candidate totals sheet), summed by python; each region's sum equals the workbook's valid votes (3,098,074 in total; blank and null excluded). 'Independiente <party>' candidates count for the party in the Tricel label (owner decision), so e.g. 'Independiente Demócratas Chile' counts for DEM. Candidates with no party label are Independent (IND). Others: parties under 1% (Partido Ecologista Verde, Evolución Política, Partido Humanista, Alianza Verde Popular, Igualdad, Popular). Senators are voted on their own ballot (separate Tricel escrutinio and totals). The 9 regions in notUp elected no senators in 2025. Certification date and Rol number from the Tricel news page of 4 Feb 2026; the sentence PDF itself was not read."
+ },
+ "senate_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

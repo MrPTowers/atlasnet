@@ -1,0 +1,46 @@
+{
+ "iso3": "VUT",
+ "country": "Vanuatu",
+ "referendum": {
+  "name": "2024 constitutional referendum",
+  "date": "2024-05-29",
+  "question": "Should MPs lose their seat if they leave, or are expelled from, their political party (new Article 17A)?",
+  "turnout": 45.05,
+  "rule": "",
+  "outcome": "approved",
+  "others": [
+   "Article 17B, independents and lone party members must join a party: Yes 57.98%, No 42.02%"
+  ],
+  "context": "",
+  "contextSource": "",
+  "newerUncertified": "",
+  "certified": "2024-06-13, result announced by the Electoral Commission (ANU report)",
+  "sourceType": "wikipedia",
+  "national": [
+   {
+    "party": "Yes",
+    "short": "Yes",
+    "pct": 59.28,
+    "votes": 53809
+   },
+   {
+    "party": "No",
+    "short": "No",
+    "pct": 40.72,
+    "votes": 36968
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Vanuatuan_constitutional_referendum",
+   "https://www.rnz.co.nz/international/pacific-news/519436/vanuatu-votes-in-favour-of-constitutional-change",
+   "https://www.electionguide.org/elections/id/4404/",
+   "https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/ce757a8b-d19c-413b-bc70-852dae038778/content",
+   "https://electoral.gov.vu/elections/2024-elections/2024-national-referendum"
+  ],
+  "notes": "The Electoral Office's site (two pages read) carries no results; Wikipedia cites an Electoral Office Facebook post that was not opened. Voting ran 29 May to 2 June 2024. 17A has the most ballots (94,493 against 93,892 for 17B). Turnout = 94,493 / 209,745 eligible voters estimated by the Electoral Commission (ANU report, which says 45%). Blank and invalid 3,716 (3.9%). The referendum was one national constituency and no page read gives results by province, so regions are empty. Constitutional challenges to Articles 17A/17B were filed (2024, and by opposition MPs heard from 7 November 2025); no ruling was found. A later amendment passed by Parliament in 2025 still awaits its referendum."
+ },
+ "referendum_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

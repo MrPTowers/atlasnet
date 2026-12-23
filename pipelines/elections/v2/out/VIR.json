@@ -1,0 +1,350 @@
+{
+ "iso3": "VIR",
+ "country": "U.S. Virgin Islands",
+ "legislative": {
+  "name": "2026 United States Virgin Islands legislative election",
+  "date": "2026-11-03",
+  "body": "Legislature of the Virgin Islands (unicameral, 15 seats)",
+  "vote": "Block/multi-member: candidate votes summed across the at-large senator seat, the St. Thomas/St. John district and the St. Croix district, by the party label in the official summary",
+  "certified": "2026-11-13, Elections System of the Virgin Islands (Supervisor of Elections certification; summary headed OFFICIAL RESULTS generated 13 Nov 2026)",
+  "sourceType": "official",
+  "national": [
+   {
+    "party": "Democratic Party",
+    "short": "D",
+    "pct": 48.99,
+    "votes": 61463,
+    "color": "#f08a6c"
+   },
+   {
+    "party": "Independent (non-party candidates)",
+    "short": "Ind",
+    "pct": 47.17,
+    "votes": 59188,
+    "color": "#9AA3AB"
+   },
+   {
+    "party": "Republican Party",
+    "short": "R",
+    "pct": 2.92,
+    "votes": 3660,
+    "color": "#E71D36"
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 0.92,
+    "votes": 1154
+   }
+  ],
+  "regions": {
+   "VIR-1": {
+    "total": 63523,
+    "results": [
+     {
+      "short": "D",
+      "pct": 53.87,
+      "votes": 34217
+     },
+     {
+      "short": "Ind",
+      "pct": 44.6,
+      "votes": 28333
+     },
+     {
+      "short": "R",
+      "pct": 1.29,
+      "votes": 820
+     },
+     {
+      "short": "Others",
+      "pct": 0.24,
+      "votes": 153
+     }
+    ]
+   },
+   "VIR-2": {
+    "total": 4835,
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 56.73,
+      "votes": 2743
+     },
+     {
+      "short": "D",
+      "pct": 36.73,
+      "votes": 1776
+     },
+     {
+      "short": "R",
+      "pct": 5.05,
+      "votes": 244
+     },
+     {
+      "short": "Others",
+      "pct": 1.49,
+      "votes": 72
+     }
+    ]
+   },
+   "VIR-3": {
+    "total": 54443,
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 49.3,
+      "votes": 26839
+     },
+     {
+      "short": "D",
+      "pct": 44.58,
+      "votes": 24271
+     },
+     {
+      "short": "R",
+      "pct": 4.52,
+      "votes": 2459
+     },
+     {
+      "short": "Others",
+      "pct": 1.61,
+      "votes": 874
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://vivote.gov/wp-content/uploads/2026/11/Detailed-Territorial-.pdf",
+   "https://vivote.gov/wp-content/uploads/2026/11/2026-General-Election-Certification-11.03.2026.pdf",
+   "https://vivote.gov/?elections=2026-general-election",
+   "https://vivote.gov/wp-content/uploads/2026/11/STX-ELECTION-DAY.pdf",
+   "https://vivote.gov/wp-content/uploads/2026/11/STX-Early-Voting.pdf",
+   "https://vivote.gov/wp-content/uploads/2026/11/STX-Absentee-3.pdf",
+   "https://vivote.gov/wp-content/uploads/2026/11/Precinct-Report.pdf",
+   "https://vivote.gov/wp-content/uploads/2026/11/STT-STJ-Absentee-3.pdf"
+  ],
+  "notes": "Official Territorial Election Summary and certification on vivote.gov. Shares are of all candidate votes including write-ins (125465), not of ballots, because voters cast several votes each. Others = write-ins plus the Independent Citizens Movement (737 votes, under 1%). The certification PDF prints 22 for St. Thomas/St. John write-ins; the official summary (229) matches the column figures and is used. VIR-1 (Saint Croix) = the St. Croix district election-day + early + absentee reports (50.6% of national valid votes). These three reports are headed UNOFFICIAL, but St. Croix + St. Thomas/St. John add up exactly to the official early, election-day and absentee columns (only the 2 provisional ballots are in no district report). Owner decision: VIR-2 (Saint John: Cruz Bay and Coral Bay precincts) and VIR-3 (Saint Thomas: the other 8 precincts of the St. Thomas/St. John district) are filled from the Precinct Report with election-day and early votes only (headed UNOFFICIAL; the 10 precincts add up exactly to the district election-day + early reports). They LEAVE OUT the absentee and provisional ballots, which are reported only for the combined district: 2658 absentee votes and 6 provisional votes (2664 in all). So region sums (122801) fall short of the national total (125465) by that amount. Saint John 4835 + Saint Thomas 54443 + absentee 2658 + provisional 6 = 61942, the official district figure."
+ },
+ "presidential": {
+  "name": "2026 United States Virgin Islands gubernatorial election",
+  "date": "2026-11-03",
+  "round": "single round",
+  "certified": "2026-11-13, Elections System of the Virgin Islands (Supervisor of Elections certification; summary headed OFFICIAL RESULTS generated 13 Nov 2026)",
+  "sourceType": "official",
+  "national": [
+   {
+    "party": "Democratic Party",
+    "short": "Plaskett (D)",
+    "candidate": "Stacey Plaskett",
+    "pct": 62.97,
+    "votes": 12427,
+    "color": "#f08a6c"
+   },
+   {
+    "party": "Independent",
+    "short": "Donastorg (I)",
+    "candidate": "Adlah Donastorg",
+    "pct": 13.04,
+    "votes": 2574,
+    "color": "#9AA3AB"
+   },
+   {
+    "party": "Independent",
+    "short": "Benta (I)",
+    "candidate": "Oakland Benta",
+    "pct": 12.0,
+    "votes": 2368,
+    "color": "#9AA3AB"
+   },
+   {
+    "party": "Independent",
+    "short": "Mosler (I)",
+    "candidate": "Warren Mosler",
+    "pct": 6.86,
+    "votes": 1354,
+    "color": "#9AA3AB"
+   },
+   {
+    "party": "Independent",
+    "short": "James (I)",
+    "candidate": "Gustav James",
+    "pct": 3.43,
+    "votes": 677,
+    "color": "#9AA3AB"
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "candidate": "Write-ins",
+    "pct": 1.7,
+    "votes": 335
+   }
+  ],
+  "regions": {
+   "VIR-1": {
+    "total": 10043,
+    "results": [
+     {
+      "short": "Plaskett (D)",
+      "pct": 68.0,
+      "votes": 6829
+     },
+     {
+      "short": "Benta (I)",
+      "pct": 11.24,
+      "votes": 1129
+     },
+     {
+      "short": "Mosler (I)",
+      "pct": 10.28,
+      "votes": 1032
+     },
+     {
+      "short": "Donastorg (I)",
+      "pct": 6.11,
+      "votes": 614
+     },
+     {
+      "short": "James (I)",
+      "pct": 3.73,
+      "votes": 375
+     },
+     {
+      "short": "Others",
+      "pct": 0.64,
+      "votes": 64
+     }
+    ]
+   },
+   "VIR-2": {
+    "total": 797,
+    "results": [
+     {
+      "short": "Plaskett (D)",
+      "pct": 62.74,
+      "votes": 500
+     },
+     {
+      "short": "Donastorg (I)",
+      "pct": 17.19,
+      "votes": 137
+     },
+     {
+      "short": "Benta (I)",
+      "pct": 9.91,
+      "votes": 79
+     },
+     {
+      "short": "Mosler (I)",
+      "pct": 6.4,
+      "votes": 51
+     },
+     {
+      "short": "James (I)",
+      "pct": 2.38,
+      "votes": 19
+     },
+     {
+      "short": "Others",
+      "pct": 1.38,
+      "votes": 11
+     }
+    ]
+   },
+   "VIR-3": {
+    "total": 8473,
+    "results": [
+     {
+      "short": "Plaskett (D)",
+      "pct": 57.05,
+      "votes": 4834
+     },
+     {
+      "short": "Donastorg (I)",
+      "pct": 20.9,
+      "votes": 1771
+     },
+     {
+      "short": "Benta (I)",
+      "pct": 13.1,
+      "votes": 1110
+     },
+     {
+      "short": "James (I)",
+      "pct": 3.06,
+      "votes": 259
+     },
+     {
+      "short": "Mosler (I)",
+      "pct": 3.0,
+      "votes": 254
+     },
+     {
+      "short": "Others",
+      "pct": 2.89,
+      "votes": 245
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://vivote.gov/wp-content/uploads/2026/11/Detailed-Territorial-.pdf",
+   "https://vivote.gov/wp-content/uploads/2026/11/2026-General-Election-Certification-11.03.2026.pdf",
+   "https://vivote.gov/?elections=2026-general-election",
+   "https://vivote.gov/wp-content/uploads/2026/11/STX-ELECTION-DAY.pdf",
+   "https://vivote.gov/wp-content/uploads/2026/11/STX-Early-Voting.pdf",
+   "https://vivote.gov/wp-content/uploads/2026/11/STX-Absentee-3.pdf",
+   "https://vivote.gov/wp-content/uploads/2026/11/Precinct-Report.pdf",
+   "https://vivote.gov/wp-content/uploads/2026/11/STT-STJ-Absentee-3.pdf"
+  ],
+  "notes": "Plaskett/Potter won with a majority. Shares are of candidate votes plus write-ins (19735). Wikipedia still shows 11,865 / 2,507 etc. (election-day + early only) on one page; the official figures are used. VIR-1 (Saint Croix) = the St. Croix district election-day + early + absentee reports (50.9% of national valid votes). These three reports are headed UNOFFICIAL, but St. Croix + St. Thomas/St. John add up exactly to the official early, election-day and absentee columns (only the 2 provisional ballots are in no district report). Owner decision: VIR-2 (Saint John: Cruz Bay and Coral Bay precincts) and VIR-3 (Saint Thomas: the other 8 precincts of the St. Thomas/St. John district) are filled from the Precinct Report with election-day and early votes only (headed UNOFFICIAL; the 10 precincts add up exactly to the district election-day + early reports). They LEAVE OUT the absentee and provisional ballots, which are reported only for the combined district: 420 absentee votes and 2 provisional votes (422 in all). So region sums (19313) fall short of the national total (19735) by that amount. Saint John 797 + Saint Thomas 8473 + absentee 420 + provisional 2 = 9692, the official district figure."
+ },
+ "legislative_reason": "",
+ "presidential_reason": "",
+ "changes": [
+  {
+   "election": "legislative",
+   "what": "replaced 2024 election with 2026 election (certified 2026-11)",
+   "old": null,
+   "new": null,
+   "source": "https://vivote.gov/wp-content/uploads/2026/11/Detailed-Territorial-.pdf"
+  },
+  {
+   "election": "presidential",
+   "what": "replaced 2022 gubernatorial election with 2026 election (certified 2026-11)",
+   "old": null,
+   "new": null,
+   "source": "https://vivote.gov/wp-content/uploads/2026/11/Detailed-Territorial-.pdf"
+  },
+  {
+   "election": "legislative",
+   "what": "regions added (1 of 3)",
+   "old": null,
+   "new": null,
+   "source": "https://vivote.gov/wp-content/uploads/2026/11/STX-ELECTION-DAY.pdf"
+  },
+  {
+   "election": "presidential",
+   "what": "regions added (1 of 3)",
+   "old": null,
+   "new": null,
+   "source": "https://vivote.gov/wp-content/uploads/2026/11/STX-ELECTION-DAY.pdf"
+  },
+  {
+   "election": "legislative",
+   "what": "regions added: Saint John and Saint Thomas (election-day + early votes only, 2664 absentee/provisional votes left out); now 3 of 3",
+   "old": null,
+   "new": null,
+   "source": "https://vivote.gov/wp-content/uploads/2026/11/Precinct-Report.pdf"
+  },
+  {
+   "election": "presidential",
+   "what": "regions added: Saint John and Saint Thomas (election-day + early votes only, 422 absentee/provisional votes left out); now 3 of 3",
+   "old": null,
+   "new": null,
+   "source": "https://vivote.gov/wp-content/uploads/2026/11/Precinct-Report.pdf"
+  }
+ ],
+ "checked": "2026-12-22"
+}

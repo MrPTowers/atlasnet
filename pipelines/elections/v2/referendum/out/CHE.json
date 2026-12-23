@@ -1,0 +1,435 @@
+{
+ "iso3": "CHE",
+ "country": "Switzerland",
+ "referendum": {
+  "name": "2026 Swiss neutrality initiative referendum",
+  "date": "2026-09-27",
+  "question": "Popular initiative to safeguard Swiss neutrality (Neutrality Initiative)",
+  "turnout": 47.07,
+  "rule": "Needs a majority of voters and of cantons",
+  "outcome": "rejected",
+  "others": [
+   "Food Initiative: Yes 27.47%, No 72.53%"
+  ],
+  "context": "",
+  "contextSource": "",
+  "newerUncertified": "2026-11-29, four federal votes; Federal Council validation decree not yet published",
+  "certified": "2026-11-06, Federal Council (validation decree, BBl 2026 2971)",
+  "sourceType": "official",
+  "national": [
+   {
+    "party": "Yes",
+    "short": "Yes",
+    "pct": 29.84,
+    "votes": 789082
+   },
+   {
+    "party": "No",
+    "short": "No",
+    "pct": 70.16,
+    "votes": 1854861
+   }
+  ],
+  "regions": {
+   "CH-ZH": {
+    "total": 473442,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 25.53,
+      "votes": 120885
+     },
+     {
+      "short": "No",
+      "pct": 74.47,
+      "votes": 352557
+     }
+    ]
+   },
+   "CH-BE": {
+    "total": 350434,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 26.65,
+      "votes": 93377
+     },
+     {
+      "short": "No",
+      "pct": 73.35,
+      "votes": 257057
+     }
+    ]
+   },
+   "CH-LU": {
+    "total": 142601,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 28.17,
+      "votes": 40173
+     },
+     {
+      "short": "No",
+      "pct": 71.83,
+      "votes": 102428
+     }
+    ]
+   },
+   "CH-UR": {
+    "total": 11733,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 37.04,
+      "votes": 4346
+     },
+     {
+      "short": "No",
+      "pct": 62.96,
+      "votes": 7387
+     }
+    ]
+   },
+   "CH-SZ": {
+    "total": 57560,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 42.14,
+      "votes": 24253
+     },
+     {
+      "short": "No",
+      "pct": 57.86,
+      "votes": 33307
+     }
+    ]
+   },
+   "CH-OW": {
+    "total": 14361,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 35.92,
+      "votes": 5158
+     },
+     {
+      "short": "No",
+      "pct": 64.08,
+      "votes": 9203
+     }
+    ]
+   },
+   "CH-NW": {
+    "total": 16742,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 33.04,
+      "votes": 5531
+     },
+     {
+      "short": "No",
+      "pct": 66.96,
+      "votes": 11211
+     }
+    ]
+   },
+   "CH-GL": {
+    "total": 11331,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 37.6,
+      "votes": 4261
+     },
+     {
+      "short": "No",
+      "pct": 62.4,
+      "votes": 7070
+     }
+    ]
+   },
+   "CH-ZG": {
+    "total": 44395,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 28.59,
+      "votes": 12694
+     },
+     {
+      "short": "No",
+      "pct": 71.41,
+      "votes": 31701
+     }
+    ]
+   },
+   "CH-FR": {
+    "total": 92205,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 28.89,
+      "votes": 26642
+     },
+     {
+      "short": "No",
+      "pct": 71.11,
+      "votes": 65563
+     }
+    ]
+   },
+   "CH-SO": {
+    "total": 82233,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 27.48,
+      "votes": 22597
+     },
+     {
+      "short": "No",
+      "pct": 72.52,
+      "votes": 59636
+     }
+    ]
+   },
+   "CH-BS": {
+    "total": 56702,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 20.09,
+      "votes": 11390
+     },
+     {
+      "short": "No",
+      "pct": 79.91,
+      "votes": 45312
+     }
+    ]
+   },
+   "CH-BL": {
+    "total": 82412,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 26.05,
+      "votes": 21470
+     },
+     {
+      "short": "No",
+      "pct": 73.95,
+      "votes": 60942
+     }
+    ]
+   },
+   "CH-SH": {
+    "total": 35504,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 36.35,
+      "votes": 12904
+     },
+     {
+      "short": "No",
+      "pct": 63.65,
+      "votes": 22600
+     }
+    ]
+   },
+   "CH-AR": {
+    "total": 20911,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 34.65,
+      "votes": 7246
+     },
+     {
+      "short": "No",
+      "pct": 65.35,
+      "votes": 13665
+     }
+    ]
+   },
+   "CH-AI": {
+    "total": 5793,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 40.34,
+      "votes": 2337
+     },
+     {
+      "short": "No",
+      "pct": 59.66,
+      "votes": 3456
+     }
+    ]
+   },
+   "CH-SG": {
+    "total": 160243,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 34.99,
+      "votes": 56071
+     },
+     {
+      "short": "No",
+      "pct": 65.01,
+      "votes": 104172
+     }
+    ]
+   },
+   "CH-GR": {
+    "total": 65544,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 33.41,
+      "votes": 21901
+     },
+     {
+      "short": "No",
+      "pct": 66.59,
+      "votes": 43643
+     }
+    ]
+   },
+   "CH-AG": {
+    "total": 204562,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 29.57,
+      "votes": 60499
+     },
+     {
+      "short": "No",
+      "pct": 70.43,
+      "votes": 144063
+     }
+    ]
+   },
+   "CH-TG": {
+    "total": 86419,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 35.61,
+      "votes": 30777
+     },
+     {
+      "short": "No",
+      "pct": 64.39,
+      "votes": 55642
+     }
+    ]
+   },
+   "CH-TI": {
+    "total": 102867,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 48.25,
+      "votes": 49636
+     },
+     {
+      "short": "No",
+      "pct": 51.75,
+      "votes": 53231
+     }
+    ]
+   },
+   "CH-VD": {
+    "total": 233661,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 26.98,
+      "votes": 63052
+     },
+     {
+      "short": "No",
+      "pct": 73.02,
+      "votes": 170609
+     }
+    ]
+   },
+   "CH-VS": {
+    "total": 98806,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 32.91,
+      "votes": 32514
+     },
+     {
+      "short": "No",
+      "pct": 67.09,
+      "votes": 66292
+     }
+    ]
+   },
+   "CH-NE": {
+    "total": 45340,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 24.42,
+      "votes": 11073
+     },
+     {
+      "short": "No",
+      "pct": 75.58,
+      "votes": 34267
+     }
+    ]
+   },
+   "CH-GE": {
+    "total": 124924,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 33.42,
+      "votes": 41747
+     },
+     {
+      "short": "No",
+      "pct": 66.58,
+      "votes": 83177
+     }
+    ]
+   },
+   "CH-JU": {
+    "total": 23218,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 28.2,
+      "votes": 6548
+     },
+     {
+      "short": "No",
+      "pct": 71.8,
+      "votes": 16670
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://fedlex.data.admin.ch/eli/fga/2026/2971",
+   "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2026/2971/de/html/fedlex-data-admin-ch-eli-fga-2026-2971-de-html-1.html",
+   "https://ogd-static.voteinfo-app.ch/v1/ogd/sd-t-17-02-20261129-eidgAbstimmung.json"
+  ],
+  "notes": "Figures and canton table from the validation decree published in the Federal Gazette (11 Nov 2026). Two questions on 27 Sep; the neutrality initiative had the most ballots (2672538 v 2670642). Initiative was rejected by all cantons. Blank and invalid ballots 28595 (about 1.1%). Validation decrees checked via the Fedlex SPARQL endpoint: none yet for 29 Nov 2026. Wikipedia not needed."
+ },
+ "referendum_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

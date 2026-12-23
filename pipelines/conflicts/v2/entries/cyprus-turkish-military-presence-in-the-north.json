@@ -1,0 +1,81 @@
+{
+ "id": "cyprus-turkish-military-presence-in-the-north",
+ "aliases": [],
+ "ucdp": [],
+ "name": "Cyprus: Turkish-held north",
+ "type": "occupation",
+ "countries": [
+  "Cyprus"
+ ],
+ "centre": [
+  33.4,
+  35.2
+ ],
+ "start": {
+  "date": "1974-07-20",
+  "label": "Turkey launches a military operation in Cyprus; about 36% of the island comes under Turkish control",
+  "src": "https://www.euronews.com/2025/07/20/cyprus-marks-51-years-since-turkish-invasion-that-led-to-island-nations-partition"
+ },
+ "roots": null,
+ "phase": null,
+ "summary": "Turkish forces have occupied the north of Cyprus since the 1974 military operation, and the island has remained divided along a UN-monitored buffer zone. UNFICYP's mandate was renewed to 31 January 2027 in January 2026, and the UN has renewed efforts to restart peace talks.",
+ "summarySrc": [
+  "https://cyprus-mail.com/2026/01/31/un-security-council-renews-unficyps-mandate",
+  "https://www.euronews.com/2025/07/20/cyprus-marks-51-years-since-turkish-invasion-that-led-to-island-nations-partition"
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "role": "blue",
+   "basis": "The territory resolution 37/253 says is occupied is Cypriot",
+   "basisSrc": "https://documents.un.org/api/symbol/access?l=en&s=A/RES/37/253",
+   "parties": [
+    {
+     "name": "Republic of Cyprus (government)",
+     "n": "Cyprus",
+     "kind": "state",
+     "src": "https://www.euronews.com/2025/07/20/cyprus-marks-51-years-since-turkish-invasion-that-led-to-island-nations-partition"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "role": "red",
+   "basis": "General Assembly resolution 37/253 (1983) demands the withdrawal of all occupation forces from Cyprus, and Security Council resolution 550 (1984) speaks of its occupied part. Neither names Turkey, whose forces hold the north",
+   "basisSrc": "https://documents.un.org/api/symbol/access?l=en&s=A/RES/37/253",
+   "parties": [
+    {
+     "name": "Turkish armed forces in northern Cyprus",
+     "n": "Turkey",
+     "kind": "state",
+     "src": "https://www.euronews.com/2025/07/20/cyprus-marks-51-years-since-turkish-invasion-that-led-to-island-nations-partition"
+    }
+   ]
+  }
+ ],
+ "backers": [],
+ "support": [],
+ "casualties": [],
+ "control": {
+  "method": "none",
+  "asOf": null,
+  "rest": null,
+  "restSrc": null,
+  "srcName": null,
+  "src": null,
+  "licence": null,
+  "areas": []
+ },
+ "sources": [
+  "https://cyprus-mail.com/2026/01/31/un-security-council-renews-unficyps-mandate",
+  "https://www.euronews.com/2025/07/20/cyprus-marks-51-years-since-turkish-invasion-that-led-to-island-nations-partition",
+  "https://unficyp.unmissions.org/en/node/73113",
+  "https://documents.un.org/api/symbol/access?l=en&s=A/RES/37/253"
+ ],
+ "frozenBasis": {
+  "text": "UN Peacekeeping Force in Cyprus (UNFICYP) is a current UN peacekeeping mission. The Security Council extended its mandate until 31 January 2027, condemned violations of the military status quo along the ceasefire lines and called for de-escalation in and around the buffer zone.",
+  "src": "https://cyprus-mail.com/2026/01/31/un-security-council-renews-unficyps-mandate"
+ },
+ "checked": "2026-12-05",
+ "notes": "OWNER DECISION: found is false on a strict reading because no text read names Turkey as occupier or demands that Turkey by name withdraw; the occupation wording is unambiguous and could only refer to the forces on side b. SC 353 (1974) and GA 3212 (1974) speak only of foreign forces. The scan's OCR spells 'all' as 'ali'. Not every later GA/SC text was checked."
+}

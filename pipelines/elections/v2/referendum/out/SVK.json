@@ -1,0 +1,165 @@
+{
+ "iso3": "SVK",
+ "country": "Slovakia",
+ "referendum": {
+  "name": "2026 Slovak referendum",
+  "date": "2026-07-04",
+  "question": "Should the lifetime pension for certain top officials (for example Robert Fico) be abolished?",
+  "turnout": 16.13,
+  "rule": "50% turnout needed",
+  "outcome": "not valid",
+  "others": [
+   "Restore the Special Prosecutor's Office and the National Criminal Agency: Yes 93.82%, No 6.18%"
+  ],
+  "context": "",
+  "contextSource": "",
+  "newerUncertified": "",
+  "certified": "2026-07-05, State Commission for Elections and Control of Political Party Funding",
+  "sourceType": "official",
+  "national": [
+   {
+    "party": "Yes",
+    "short": "Yes",
+    "pct": 94.61,
+    "votes": 658937
+   },
+   {
+    "party": "No",
+    "short": "No",
+    "pct": 5.39,
+    "votes": 37553
+   }
+  ],
+  "regions": {
+   "SK-BL": {
+    "total": 126722,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 96.56,
+      "votes": 122363
+     },
+     {
+      "short": "No",
+      "pct": 3.44,
+      "votes": 4359
+     }
+    ]
+   },
+   "SK-TA": {
+    "total": 76359,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 94.87,
+      "votes": 72440
+     },
+     {
+      "short": "No",
+      "pct": 5.13,
+      "votes": 3919
+     }
+    ]
+   },
+   "SK-TC": {
+    "total": 78875,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 94.78,
+      "votes": 74761
+     },
+     {
+      "short": "No",
+      "pct": 5.22,
+      "votes": 4114
+     }
+    ]
+   },
+   "SK-NI": {
+    "total": 73290,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 93.49,
+      "votes": 68519
+     },
+     {
+      "short": "No",
+      "pct": 6.51,
+      "votes": 4771
+     }
+    ]
+   },
+   "SK-ZI": {
+    "total": 96263,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 95.11,
+      "votes": 91552
+     },
+     {
+      "short": "No",
+      "pct": 4.89,
+      "votes": 4711
+     }
+    ]
+   },
+   "SK-BC": {
+    "total": 68498,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 92.52,
+      "votes": 63377
+     },
+     {
+      "short": "No",
+      "pct": 7.48,
+      "votes": 5121
+     }
+    ]
+   },
+   "SK-PV": {
+    "total": 89702,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 93.96,
+      "votes": 84287
+     },
+     {
+      "short": "No",
+      "pct": 6.04,
+      "votes": 5415
+     }
+    ]
+   },
+   "SK-KI": {
+    "total": 81806,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 93.78,
+      "votes": 76714
+     },
+     {
+      "short": "No",
+      "pct": 6.22,
+      "votes": 5092
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://web.archive.org/web/20260916003137/https://volbysr.sk/files/xlsx/REF2026_EN_tab03c.xlsx",
+   "https://www.minv.sk/?informacie-komisia-pre-volby&sprava=desiate-referendum-v-historii-sr-je-neplatne-vysledky-potvrdila-statna-volebna-komisia",
+   "https://en.wikipedia.org/wiki/2026_Slovak_referendum"
+  ],
+  "notes": "Question 1 used: both questions drew the same number of voters (705,227), and it is listed first (and has more valid Yes/No votes). Yes/No counts per region are summed from the Statistical Office (SU SR) file of results by electoral district (REF2026_EN_tab03c.xlsx, Internet Archive copy of 16 September 2026, since volbysr.sk now shows the local elections and volby.statistics.sk timed out). The district sums give the national counts 658,937 Yes and 37,553 No, the same as Wikipedia cites from volbysr.sk. Shares are of Yes + No; 8,737 invalid answers (1.2%) left out. Turnout 16.13% (705,227 of 4,369,989) as confirmed by the State Commission on the Interior Ministry page. Votes from abroad (4,924 Yes, 51 No) are in the national figures but in no region."
+ },
+ "referendum_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

@@ -1,0 +1,90 @@
+{
+ "id": "rwanda-vs-fdlr-foca-democratic-forces-for-the-liberation-of-rwanda",
+ "aliases": [],
+ "ucdp": [
+  374
+ ],
+ "name": "Rwanda–FDLR conflict",
+ "type": "intrastate",
+ "countries": [
+  "Rwanda",
+  "DR Congo"
+ ],
+ "centre": [
+  28.9,
+  -1.7
+ ],
+ "start": {
+  "date": "1990-10-01",
+  "label": "start recorded by the Uppsala conflict database",
+  "src": "https://ucdp.uu.se/conflict/374"
+ },
+ "roots": null,
+ "phase": null,
+ "summary": "The Rwandan government and the FDLR, an armed group of former Rwandan forces and Hutu militants based in eastern DR Congo, are in conflict. In 2026 Rwanda's president said the FDLR's presence is Rwanda's main concern, while Kinshasa says Kigali backs M23; Congo has announced a demobilisation plan for the FDLR that is contested by Rwanda.",
+ "summarySrc": [
+  "https://www.aljazeera.com/amp/news/2026/8/25/rwanda-accuses-dr-congo-of-supporting-an-armed-group-on-its-soil",
+  "https://www.criticalthreats.org/briefs/congo-war-security-review/july-31-2026"
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "role": "blue",
+   "basis": "Rwanda's UN seat is held by the Rwandan government, whose representative addresses the General Assembly (UNGA 80, 2025)",
+   "basisSrc": "https://gadebate.un.org/sites/default/files/gastatements/80/rw_en.pdf",
+   "parties": [
+    {
+     "name": "Government of Rwanda",
+     "n": "Rwanda",
+     "kind": "state",
+     "src": "https://ucdp.uu.se/conflict/374"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "role": "red",
+   "basis": "Armed group fighting the government that holds the UN seat",
+   "basisSrc": "https://gadebate.un.org/sites/default/files/gastatements/80/rw_en.pdf",
+   "parties": [
+    {
+     "name": "FDLR (Democratic Forces for the Liberation of Rwanda)",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://www.criticalthreats.org/briefs/congo-war-security-review/december-2-2026"
+    }
+   ]
+  }
+ ],
+ "backers": [],
+ "support": [
+  {
+   "n": "DR Congo",
+   "side": "b",
+   "kind": "alleged support to the FDLR (denied by Kinshasa's counterpart)",
+   "alleged": true,
+   "src": "https://www.aljazeera.com/amp/news/2026/8/25/rwanda-accuses-dr-congo-of-supporting-an-armed-group-on-its-soil"
+  }
+ ],
+ "casualties": [],
+ "control": {
+  "method": "none",
+  "asOf": null,
+  "rest": null,
+  "restSrc": null,
+  "srcName": null,
+  "src": null,
+  "licence": null,
+  "areas": []
+ },
+ "sources": [
+  "https://ucdp.uu.se/conflict/374",
+  "https://gadebate.un.org/sites/default/files/gastatements/80/rw_en.pdf",
+  "https://www.aljazeera.com/amp/news/2026/8/25/rwanda-accuses-dr-congo-of-supporting-an-armed-group-on-its-soil",
+  "https://www.criticalthreats.org/briefs/congo-war-security-review/july-31-2026",
+  "https://www.criticalthreats.org/briefs/congo-war-security-review/december-2-2026"
+ ],
+ "frozenBasis": null,
+ "checked": "2026-12-05",
+ "notes": null
+}

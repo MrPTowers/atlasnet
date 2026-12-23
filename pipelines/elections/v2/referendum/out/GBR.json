@@ -1,0 +1,223 @@
+{
+ "iso3": "GBR",
+ "country": "United Kingdom",
+ "referendum": {
+  "name": "2016 European Union membership referendum",
+  "date": "2016-06-23",
+  "question": "Should the United Kingdom remain a member of the European Union or leave the European Union?",
+  "turnout": 72.21,
+  "rule": "",
+  "outcome": "advisory",
+  "others": [],
+  "context": "",
+  "contextSource": "",
+  "newerUncertified": "",
+  "certified": "2016-06-24, result declared by the Chief Counting Officer (Electoral Commission chair)",
+  "sourceType": "official",
+  "national": [
+   {
+    "party": "Leave",
+    "short": "Leave",
+    "pct": 51.89,
+    "votes": 17410742
+   },
+   {
+    "party": "Remain",
+    "short": "Remain",
+    "pct": 48.11,
+    "votes": 16141241
+   }
+  ],
+  "regions": {
+   "GBR-10": {
+    "total": 3328983,
+    "results": [
+     {
+      "short": "Leave",
+      "pct": 56.48,
+      "votes": 1880367
+     },
+     {
+      "short": "Remain",
+      "pct": 43.52,
+      "votes": 1448616
+     }
+    ]
+   },
+   "GBR-9": {
+    "total": 2508515,
+    "results": [
+     {
+      "short": "Leave",
+      "pct": 58.82,
+      "votes": 1475479
+     },
+     {
+      "short": "Remain",
+      "pct": 41.18,
+      "votes": 1033036
+     }
+    ]
+   },
+   "GBR-12": {
+    "total": 3776751,
+    "results": [
+     {
+      "short": "Leave",
+      "pct": 40.07,
+      "votes": 1513232
+     },
+     {
+      "short": "Remain",
+      "pct": 59.93,
+      "votes": 2263519
+     }
+    ]
+   },
+   "GBR-7": {
+    "total": 1340698,
+    "results": [
+     {
+      "short": "Leave",
+      "pct": 58.04,
+      "votes": 778103
+     },
+     {
+      "short": "Remain",
+      "pct": 41.96,
+      "votes": 562595
+     }
+    ]
+   },
+   "GBR-3": {
+    "total": 3665945,
+    "results": [
+     {
+      "short": "Leave",
+      "pct": 53.65,
+      "votes": 1966925
+     },
+     {
+      "short": "Remain",
+      "pct": 46.35,
+      "votes": 1699020
+     }
+    ]
+   },
+   "GBR-1": {
+    "total": 790149,
+    "results": [
+     {
+      "short": "Leave",
+      "pct": 44.22,
+      "votes": 349442
+     },
+     {
+      "short": "Remain",
+      "pct": 55.78,
+      "votes": 440707
+     }
+    ]
+   },
+   "GBR-6": {
+    "total": 2679513,
+    "results": [
+     {
+      "short": "Leave",
+      "pct": 38.0,
+      "votes": 1018322
+     },
+     {
+      "short": "Remain",
+      "pct": 62.0,
+      "votes": 1661191
+     }
+    ]
+   },
+   "GBR-11": {
+    "total": 4959683,
+    "results": [
+     {
+      "short": "Leave",
+      "pct": 51.78,
+      "votes": 2567965
+     },
+     {
+      "short": "Remain",
+      "pct": 48.22,
+      "votes": 2391718
+     }
+    ]
+   },
+   "GBR-5": {
+    "total": 3152585,
+    "results": [
+     {
+      "short": "Leave",
+      "pct": 52.94,
+      "votes": 1668888
+     },
+     {
+      "short": "Remain",
+      "pct": 47.06,
+      "votes": 1483697
+     }
+    ]
+   },
+   "GBR-2": {
+    "total": 1626919,
+    "results": [
+     {
+      "short": "Leave",
+      "pct": 52.53,
+      "votes": 854572
+     },
+     {
+      "short": "Remain",
+      "pct": 47.47,
+      "votes": 772347
+     }
+    ]
+   },
+   "GBR-4": {
+    "total": 2962862,
+    "results": [
+     {
+      "short": "Leave",
+      "pct": 59.26,
+      "votes": 1755687
+     },
+     {
+      "short": "Remain",
+      "pct": 40.74,
+      "votes": 1207175
+     }
+    ]
+   },
+   "GBR-8": {
+    "total": 2739235,
+    "results": [
+     {
+      "short": "Leave",
+      "pct": 57.71,
+      "votes": 1580937
+     },
+     {
+      "short": "Remain",
+      "pct": 42.29,
+      "votes": 1158298
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://data.london.gov.uk/dataset/eu-referendum-results-2y548",
+   "https://data.london.gov.uk/download/2y548/52dccf67-a2ab-4f43-a6ba-894aaeef169e/EU-referendum-result-data.csv",
+   "https://en.wikipedia.org/wiki/2016_United_Kingdom_European_Union_membership_referendum"
+  ],
+  "notes": "Legally non-binding; Leave won. Figures: the Electoral Commission's results by counting area as published by the Greater London Authority (London Datastore); the Commission's own site and the Commons Library answered 403. National figures include Gibraltar; the official South West count also included it (Remain 19,322, Leave 823), but it is left out of the South West region here. Rejected ballots 25,359 (under 0.1%). Declaration date and legal status from Wikipedia."
+ },
+ "referendum_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

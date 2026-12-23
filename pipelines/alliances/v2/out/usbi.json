@@ -1,0 +1,211 @@
+{
+ "id": "usbi",
+ "founded": "1951-08-30",
+ "ended": null,
+ "hq": null,
+ "purpose": "A set of separate US defence treaties and the three-party ANZUS pact covering Asia and the Pacific; each has its parties respond to an armed attack as set out in its own text, through their constitutional processes.",
+ "purposeSrc": "https://avalon.law.yale.edu/20th_century/usmu002.asp",
+ "predecessor": null,
+ "predecessorSrc": null,
+ "statusDefs": {
+  "suspended": {
+   "text": "Used for New Zealand: the United States suspended its ANZUS treaty obligations to it on 17 September 1986, while the treaty itself has not been formally abrogated.",
+   "src": "https://history.state.gov/milestones/1945-1952/anzus"
+  }
+ },
+ "members": [
+  {
+   "n": "United States",
+   "status": "member",
+   "from": "1952-04-28",
+   "to": null,
+   "note": "Party to every treaty in the set; the date is the first entry into force (1951 treaty with Japan).",
+   "src": "https://avalon.law.yale.edu/20th_century/japan001.asp",
+   "wiki": false
+  },
+  {
+   "n": "Japan",
+   "status": "member",
+   "from": "1952-04-28",
+   "to": null,
+   "note": "1951 Security Treaty in force 28 April 1952, replaced without a break by the 1960 treaty on 23 June 1960.",
+   "src": "https://avalon.law.yale.edu/20th_century/japan001.asp",
+   "wiki": false
+  },
+  {
+   "n": "Australia",
+   "status": "member",
+   "from": "1952-04-29",
+   "to": null,
+   "note": "ANZUS, in force 29 April 1952.",
+   "src": "https://avalon.law.yale.edu/20th_century/usmu002.asp",
+   "wiki": false
+  },
+  {
+   "n": "New Zealand",
+   "status": "member",
+   "from": "1952-04-29",
+   "to": "1986-09-17",
+   "note": "ANZUS in force 29 April 1952; the US suspended its obligations to New Zealand in 1986 after the dispute over nuclear ship visits.",
+   "src": "https://avalon.law.yale.edu/20th_century/usmu002.asp",
+   "wiki": false
+  },
+  {
+   "n": "New Zealand",
+   "status": "suspended",
+   "from": "1986-09-17",
+   "to": null,
+   "note": "US obligations to New Zealand suspended 17 September 1986; the treaty has not been formally abrogated.",
+   "src": "https://history.state.gov/milestones/1945-1952/anzus",
+   "wiki": false
+  },
+  {
+   "n": "Philippines",
+   "status": "member",
+   "from": "1952-08-27",
+   "to": null,
+   "note": "Mutual Defense Treaty signed 30 August 1951, in force 27 August 1952.",
+   "src": "https://avalon.law.yale.edu/20th_century/phil001.asp",
+   "wiki": false
+  },
+  {
+   "n": "South Korea",
+   "status": "member",
+   "from": "1954-11-17",
+   "to": null,
+   "note": "Mutual Defense Treaty signed 1 October 1953, in force 17 November 1954.",
+   "src": "https://avalon.law.yale.edu/20th_century/kor001.asp",
+   "wiki": false
+  },
+  {
+   "n": "Thailand",
+   "status": "member",
+   "from": "1955-02-19",
+   "to": null,
+   "note": "Manila Pact, in force 19 February 1955. The treaty outlived SEATO (dissolved 1977); the 1962 Thanat–Rusk communiqué affirmed that its obligations apply individually as well as collectively.",
+   "src": "https://avalon.law.yale.edu/20th_century/usmu003.asp",
+   "wiki": false
+  },
+  {
+   "n": "Taiwan",
+   "status": "member",
+   "from": "1955-03-03",
+   "to": "1980-01-01",
+   "note": "Treaty with the Republic of China, in force 3 March 1955; the US gave notice when it recognised the People's Republic, and the treaty ended on 1 January 1980.",
+   "src": "https://avalon.law.yale.edu/20th_century/chin001.asp",
+   "wiki": false
+  }
+ ],
+ "unmapped": [],
+ "treaties": [
+  {
+   "name": "Mutual Defense Treaty (US–Philippines)",
+   "signed": "1951-08-30",
+   "inForce": "1952-08-27",
+   "ended": null,
+   "partners": [
+    "Philippines"
+   ],
+   "note": null,
+   "src": "https://avalon.law.yale.edu/20th_century/phil001.asp"
+  },
+  {
+   "name": "ANZUS Treaty",
+   "signed": "1951-09-01",
+   "inForce": "1952-04-29",
+   "ended": null,
+   "partners": [
+    "Australia",
+    "New Zealand"
+   ],
+   "note": "US obligations to New Zealand suspended since 17 September 1986.",
+   "src": "https://avalon.law.yale.edu/20th_century/usmu002.asp"
+  },
+  {
+   "name": "Security Treaty (US–Japan, 1951)",
+   "signed": "1951-09-08",
+   "inForce": "1952-04-28",
+   "ended": "1960-06-23",
+   "partners": [
+    "Japan"
+   ],
+   "note": "Replaced by the 1960 treaty.",
+   "src": "https://avalon.law.yale.edu/20th_century/japan001.asp"
+  },
+  {
+   "name": "Mutual Defense Treaty (US–South Korea)",
+   "signed": "1953-10-01",
+   "inForce": "1954-11-17",
+   "ended": null,
+   "partners": [
+    "South Korea"
+   ],
+   "note": null,
+   "src": "https://avalon.law.yale.edu/20th_century/kor001.asp"
+  },
+  {
+   "name": "Southeast Asia Collective Defense Treaty (Manila Pact)",
+   "signed": "1954-09-08",
+   "inForce": "1955-02-19",
+   "ended": null,
+   "partners": [
+    "Thailand"
+   ],
+   "note": "Also signed by Australia, France, New Zealand, Pakistan, the Philippines and the United Kingdom; only the Thai link is drawn here. SEATO, set up under it, was dissolved in 1977, but the treaty remained in force.",
+   "src": "https://avalon.law.yale.edu/20th_century/usmu003.asp"
+  },
+  {
+   "name": "Mutual Defense Treaty (US–Republic of China)",
+   "signed": "1954-12-02",
+   "inForce": "1955-03-03",
+   "ended": "1980-01-01",
+   "partners": [
+    "Taiwan"
+   ],
+   "note": "Terminated by the United States.",
+   "src": "https://avalon.law.yale.edu/20th_century/chin001.asp"
+  },
+  {
+   "name": "Treaty of Mutual Cooperation and Security (US–Japan, 1960)",
+   "signed": "1960-01-19",
+   "inForce": "1960-06-23",
+   "ended": null,
+   "partners": [
+    "Japan"
+   ],
+   "note": "Entry-into-force date from Wikipedia; the signed text is at worldjpn.net.",
+   "src": "https://en.wikipedia.org/wiki/Treaty_of_Mutual_Cooperation_and_Security_Between_the_United_States_and_Japan"
+  }
+ ],
+ "psc": [],
+ "officialCount": null,
+ "officialCountSrc": null,
+ "sources": [
+  "https://avalon.law.yale.edu/20th_century/japan001.asp",
+  "https://avalon.law.yale.edu/20th_century/usmu002.asp",
+  "https://avalon.law.yale.edu/20th_century/phil001.asp",
+  "https://avalon.law.yale.edu/20th_century/kor001.asp",
+  "https://avalon.law.yale.edu/20th_century/usmu003.asp",
+  "https://avalon.law.yale.edu/20th_century/chin001.asp",
+  "https://history.state.gov/milestones/1945-1952/anzus",
+  "https://en.wikipedia.org/wiki/Treaty_of_Mutual_Cooperation_and_Security_Between_the_United_States_and_Japan",
+  "https://worldjpn.net/documents/texts/docs/19600119.T1E.html",
+  "https://www.congress.gov/crs_external_products/IF/PDF/IF12503/IF12503.6.pdf",
+  "https://www.congress.gov/crs_external_products/RL/PDF/RL32593/RL32593.54.pdf",
+  "https://www.congress.gov/crs_external_products/IF/PDF/IF10253/IF10253.21.pdf",
+  "https://history.state.gov/historicaldocuments/frus1961-63v23/d26",
+  "https://www.globalsecurity.org/military/facility/thailand.htm"
+ ],
+ "changes": [
+  "Row dates changed from signature to entry into force (Australia, New Zealand, Philippines, South Korea, Thailand), as the v2 rules require.",
+  "United States now starts 1952-04-28 (first treaty in force) instead of the 1951 ANZUS signature.",
+  "Japan now starts 1952-04-28 with the 1951 treaty instead of 1960-01-19; the job asks for both treaties.",
+  "New Zealand suspension dated to the day, 1986-09-17 (history.state.gov).",
+  "Added Taiwan 1955-03-03 to 1980-01-01 and its treaty.",
+  "Thailand start moved from 1954-09-08 to 1955-02-19; its current standing is now sourced (CRS, FRUS).",
+  "Added the 1951 US–Japan treaty and in-force and end dates to treaties; Manila Pact arcs limited to Thailand.",
+  "Wikipedia sources for ANZUS and the Manila Pact replaced with Avalon and history.state.gov."
+ ],
+ "gaps": "No group-wide official count exists for this set of treaties (officialCount null); the state.gov list of US collective defence arrangements refused the request (403). Thailand's standing: the clearest statement that the Manila Pact remains in force is a 2015 Congressional Research Service report; a January 2026 CRS brief still calls Thailand a treaty ally but the text read did not name the pact. A 2022 US–Thai communiqué reported to name the Manila Pact and the 1962 communiqué was not opened: the US embassy refused (403) and the Thai foreign ministry rate-limited (429). The 1962 communiqué's own text was not opened; a State Department paper in FRUS describing it was. Japan's foreign ministry refused (403), so the 1960 entry-into-force date rests on Wikipedia. New Zealand's suspension is about US obligations only; New Zealand and Australia remain ANZUS parties to each other, which the single status cannot show.",
+ "checked": "2026-12-22"
+}

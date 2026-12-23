@@ -1,0 +1,41 @@
+{
+ "iso3": "SVN",
+ "country": "Slovenia",
+ "referendum": {
+  "name": "2026 Slovenian referendum on the Intervention Measures for Development Act",
+  "date": "2026-12-06",
+  "question": "Should the Act on Intervention Measures for the Development of Slovenia take effect?",
+  "turnout": 49.4,
+  "rule": "Rejected only if No wins and is at least 20% of all registered voters",
+  "outcome": "rejected",
+  "others": [],
+  "context": "",
+  "contextSource": "",
+  "newerUncertified": "",
+  "certified": "2026-12-22, State Election Commission (DVK)",
+  "sourceType": "official",
+  "national": [
+   {
+    "party": "Yes",
+    "short": "Yes",
+    "pct": 41.24,
+    "votes": 344995
+   },
+   {
+    "party": "No",
+    "short": "No",
+    "pct": 58.76,
+    "votes": 491553
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://www.dvk-rs.si/novica/ugotovitev-koncnega-referenduma-o-ziurs-in-sklep-o-pravici-opravljanja-funkcije-poslanca/",
+   "https://www.dvk-rs.si/volitve-in-referendumi/referendumi/volitve-referenduma/zakonodajni-referendum-o-ziurs/"
+  ],
+  "notes": "Later than the lead: this 6 December vote replaces the four 11 October 2026 referendums. Final result adopted by the DVK on 22 December 2026. Invalid ballots 2,115 (0.25%). Regions left empty: the DVK result files are on volitve.dvk-rs.si, which refuses automated requests (403), and no static copy for this vote was found on www.dvk-rs.si; municipal or polling-station figures are needed for the 12 statistical regions."
+ },
+ "referendum_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

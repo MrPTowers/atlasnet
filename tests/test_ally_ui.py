@@ -433,6 +433,7 @@ def test_click_survives_year_step(apage):
 
 def test_tab_click_survives_year_step(apage):
     tab(apage, 'Turkey', 1960)
+    apage.wait_for_timeout(800)  # the side panel may still be sliding in
     b = apage.locator('#card [data-tab="news"]').bounding_box()
     apage.mouse.move(b['x'] + b['width'] / 2, b['y'] + b['height'] / 2)
     apage.mouse.down()
@@ -502,3 +503,41 @@ def test_country_label_white_unless_news_overlay(browser):
     assert bg() == 'rgb(255, 255, 255)'
     assert pg.errors == [], pg.errors
     pg.context.close()
+
+
+HIST = {**FIX, 'groups': FIX['groups'] + [
+    {'id': 'wpact', 'set': 'historic', 'name': 'Warsaw Pact', 'full': 'Treaty of Friendship', 'colour': '#d9622b', 'hub': None, 'founded': '1955-05-14',
+     'ended': '1991-07-01', 'purposeSrc': 'https://a', 'members': [
+         {'n': 'Poland', 'status': 'member', 'from': '1955', 'to': '1991', 'src': 'https://a'},
+         {'n': 'Russia', 'as': 'Soviet Union', 'status': 'member', 'from': '1955', 'to': '1991', 'src': 'https://a'},
+         {'n': 'Ukraine', 'as': 'Soviet Union', 'status': 'member', 'from': '1955', 'to': '1991', 'src': 'https://a'}],
+     'unmapped': [{'name': 'East Germany', 'status': 'member', 'from': '1956', 'to': '1990', 'src': 'https://a'}]}]}
+
+
+def test_historic_group_and_former_states(apage):
+    """a former state counts once, an undrawable one counts too, and a dissolved group offers its last full year"""
+    fix(apage, HIST)
+    apage.evaluate('()=>__atlas.ally.openGroup?__atlas.ally.openGroup("wpact"):document.querySelector("[data-ally-g=wpact]").click()')
+    assert apage.inner_text('#agMem') == '0' and 'Dissolved in 1991' in apage.inner_text('#agEnd')
+    assert 'COMBINED' not in card(apage)
+    apage.click('#agEnd [data-ally-y]')
+    assert apage.evaluate('()=>__atlas.S.ally.year') == 1990
+    assert apage.inner_text('#agMem') == '2'  # Poland + the Soviet Union; East Germany left in 1990
+    t = card(apage)
+    assert 'Not drawn on the map: East Germany (1956–1990)' in t and 'counted once: Soviet Union' in t
+    assert 'Group dissolved' in t and t.count('Soviet Union') < 5
+    assert 'HISTORIC' in apage.inner_text('#list')
+    assert 'as part of Soviet Union' in tab(apage, 'Ukraine', 1980)
+    fix(apage)
+
+
+def test_commentary_slot(browser):
+    ctx = browser.new_context(viewport={'width': 1440, 'height': 900})
+    ctx.route('**/data/commentary/alliances.json', lambda r: r.fulfill(content_type='application/json', body=json.dumps(
+        {'items': {'nato': {'text': 'A cited claim [1].', 'sources': [{'name': 'S', 'url': 'https://s'}], 'date': '2026-12-23'}}})))
+    pg = boot(browser, ctx=ctx)
+    ally_mode(pg)
+    pg.evaluate('()=>document.querySelector("[data-ally-g=nato]").click()')
+    pg.wait_for_selector('#card .cmt', timeout=10000)
+    assert 'opinion' in pg.inner_text('#card .cmt').lower()
+    ctx.close()

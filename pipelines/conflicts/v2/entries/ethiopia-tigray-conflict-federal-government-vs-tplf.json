@@ -1,0 +1,109 @@
+{
+ "id": "ethiopia-tigray-conflict-federal-government-vs-tplf",
+ "aliases": [],
+ "ucdp": [
+  267
+ ],
+ "name": "Ethiopia: Tigray war",
+ "type": "intrastate",
+ "countries": [
+  "Ethiopia",
+  "Eritrea",
+  "Sudan"
+ ],
+ "centre": [
+  39.5,
+  13.5
+ ],
+ "start": {
+  "date": "2026-08-01",
+  "label": "heavy fighting erupts between federal and Tigrayan forces near the Sudanese border",
+  "src": "https://www.hrw.org/news/2026/09/25/ethiopia-indiscriminate-airstrike-in-tigray"
+ },
+ "roots": {
+  "date": "2020-11-03",
+  "label": "war between the federal government and the TPLF begins; a truce ends active fighting in November 2022",
+  "src": "https://documents.un.org/api/symbol/access?s=A/HRC/51/46&l=en&t=pdf"
+ },
+ "phase": {
+  "date": "2026-09-23",
+  "label": "Tigrayan and allied forces seize three airports and heavy fighting spreads to Afar and Amhara",
+  "src": "https://www.hrw.org/news/2026/12/11/ethiopia-unlawful-shelling-kills-civilians-in-southern-tigray"
+ },
+ "summary": "Ethiopia's federal forces and allied Tigray Peace Force are fighting the TPLF and Tigray Defence Forces in Tigray. Federal forces recaptured Mekelle in October 2026 according to the UK government bulletin, but control in parts of Tigray remains fluid and contested. A government airstrike on a residential compound in Mekelle on 20 August 2026 wounded 13 civilians, according to Human Rights Watch.",
+ "summarySrc": [
+  "https://www.gov.uk/government/publications/ethiopia-country-policy-and-information-notes/country-bulletin-ethiopia-security-situation-in-tigray-october-2026-accessible",
+  "https://www.hrw.org/news/2026/09/25/ethiopia-indiscriminate-airstrike-in-tigray"
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "role": "blue",
+   "basis": "The General Assembly accepted the credentials of Ethiopia's government for its 80th session (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "Ethiopia",
+     "n": "Ethiopia",
+     "kind": "state",
+     "src": "https://www.gov.uk/government/publications/ethiopia-country-policy-and-information-notes/country-bulletin-ethiopia-security-situation-in-tigray-october-2026-accessible"
+    },
+    {
+     "name": "Tigray Peace Force",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://www.gov.uk/government/publications/ethiopia-country-policy-and-information-notes/country-bulletin-ethiopia-security-situation-in-tigray-october-2026-accessible"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "role": "red",
+   "basis": "Armed group fighting the government that holds Ethiopia's UN seat (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "Tigray People's Liberation Front (TPLF) / Tigray Defence Forces",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://www.gov.uk/government/publications/ethiopia-country-policy-and-information-notes/country-bulletin-ethiopia-security-situation-in-tigray-october-2026-accessible"
+    }
+   ]
+  }
+ ],
+ "backers": [],
+ "support": [],
+ "casualties": [],
+ "control": {
+  "method": "admin1",
+  "asOf": "2026-10-04",
+  "rest": null,
+  "restSrc": null,
+  "srcName": "Al Jazeera (citing Reuters/AFP), 4 Oct 2026; Al Jazeera 'What to know', 3 Oct 2026",
+  "src": "https://www.aljazeera.com/news/2026/10/4/government-forces-seize-capital-of-ethiopias-tigray-region-from-rebels",
+  "licence": null,
+  "areas": [
+   {
+    "side": null,
+    "kind": "contested",
+    "sides": [
+     "a",
+     "b"
+    ],
+    "regions": [
+     "ET-TI"
+    ]
+   }
+  ]
+ },
+ "sources": [
+  "https://www.gov.uk/government/publications/ethiopia-country-policy-and-information-notes/country-bulletin-ethiopia-security-situation-in-tigray-october-2026-accessible",
+  "https://www.hrw.org/news/2026/09/25/ethiopia-indiscriminate-airstrike-in-tigray",
+  "https://www.hrw.org/news/2026/12/11/ethiopia-unlawful-shelling-kills-civilians-in-southern-tigray",
+  "https://documents.un.org/api/symbol/access?s=A/HRC/51/46&l=en&t=pdf",
+  "https://undocs.org/A/80/547"
+ ],
+ "frozenBasis": null,
+ "checked": "2026-12-05",
+ "notes": null
+}

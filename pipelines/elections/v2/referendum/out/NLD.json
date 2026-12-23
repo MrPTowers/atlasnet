@@ -1,0 +1,222 @@
+{
+ "iso3": "NLD",
+ "country": "Netherlands",
+ "referendum": {
+  "name": "2018 Intelligence and Security Services Act referendum",
+  "date": "2018-03-21",
+  "question": "Are you for or against the Intelligence and Security Services Act 2017?",
+  "turnout": 51.54,
+  "rule": "30% turnout needed",
+  "outcome": "advisory",
+  "others": [],
+  "context": "",
+  "contextSource": "",
+  "newerUncertified": "",
+  "certified": "2018-03-29, Kiesraad (central electoral committee)",
+  "sourceType": "official",
+  "national": [
+   {
+    "party": "Yes",
+    "short": "Yes",
+    "pct": 48.49,
+    "votes": 3122628
+   },
+   {
+    "party": "No",
+    "short": "No",
+    "pct": 51.51,
+    "votes": 3317496
+   }
+  ],
+  "regions": {
+   "NL-GR": {
+    "total": 166209,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 36.82,
+      "votes": 61200
+     },
+     {
+      "short": "No",
+      "pct": 63.18,
+      "votes": 105009
+     }
+    ]
+   },
+   "NL-FR": {
+    "total": 208643,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 46.78,
+      "votes": 97594
+     },
+     {
+      "short": "No",
+      "pct": 53.22,
+      "votes": 111049
+     }
+    ]
+   },
+   "NL-DR": {
+    "total": 200637,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 49.74,
+      "votes": 99787
+     },
+     {
+      "short": "No",
+      "pct": 50.26,
+      "votes": 100850
+     }
+    ]
+   },
+   "NL-OV": {
+    "total": 478239,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 51.71,
+      "votes": 247309
+     },
+     {
+      "short": "No",
+      "pct": 48.29,
+      "votes": 230930
+     }
+    ]
+   },
+   "NL-FL": {
+    "total": 144545,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 46.61,
+      "votes": 67377
+     },
+     {
+      "short": "No",
+      "pct": 53.39,
+      "votes": 77168
+     }
+    ]
+   },
+   "NL-GE": {
+    "total": 827131,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 50.2,
+      "votes": 415207
+     },
+     {
+      "short": "No",
+      "pct": 49.8,
+      "votes": 411924
+     }
+    ]
+   },
+   "NL-UT": {
+    "total": 532143,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 47.58,
+      "votes": 253208
+     },
+     {
+      "short": "No",
+      "pct": 52.42,
+      "votes": 278935
+     }
+    ]
+   },
+   "NL-NH": {
+    "total": 1052446,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 43.12,
+      "votes": 453840
+     },
+     {
+      "short": "No",
+      "pct": 56.88,
+      "votes": 598606
+     }
+    ]
+   },
+   "NL-ZH": {
+    "total": 1354265,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 48.87,
+      "votes": 661822
+     },
+     {
+      "short": "No",
+      "pct": 51.13,
+      "votes": 692443
+     }
+    ]
+   },
+   "NL-ZE": {
+    "total": 158124,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 56.25,
+      "votes": 88950
+     },
+     {
+      "short": "No",
+      "pct": 43.75,
+      "votes": 69174
+     }
+    ]
+   },
+   "NL-NB": {
+    "total": 900047,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 52.12,
+      "votes": 469115
+     },
+     {
+      "short": "No",
+      "pct": 47.88,
+      "votes": 430932
+     }
+    ]
+   },
+   "NL-LI": {
+    "total": 416792,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 49.64,
+      "votes": 206901
+     },
+     {
+      "short": "No",
+      "pct": 50.36,
+      "votes": 209891
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://www.kiesraad.nl/actueel/nieuws/2018/03/29/uitslag-referendum-over-wiv-meerderheid-tegen",
+   "https://data.overheid.nl/sites/default/files/dataset/b74f7374-d038-46cf-8932-ffe329a542fb/resources/emlbestandennr20180321.zip"
+  ],
+  "notes": "Advisory referendum: No (against the Act) won. Percentages are of Yes+No; blank votes (270,288, 4.03% of valid ballots incl. blanks) are left out, invalid 23,813 (0.35%). Kiesraad's own percentages include blanks (No 49.44, Yes 46.53). Provinces are summed from the Kiesraad EML counts per electoral district (kieskring); the 12 sums plus kieskring Bonaire equal the national totals. Kieskring Bonaire (318 yes, 585 no) covers the three Caribbean islands together (electorate 15,159), so Bonaire, St. Eustatius and Saba are left without figures. No later national referendum: the Advisory Referendum Act was repealed in 2018 (Wikipedia, Referendums in the Netherlands)."
+ },
+ "referendum_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

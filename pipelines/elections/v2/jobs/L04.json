@@ -1,0 +1,65 @@
+{
+ "job": "L04",
+ "election": "legislative",
+ "countries": [
+  {
+   "iso3": "LBN",
+   "file": "pipelines/elections/v2/out/LBN.json",
+   "regions": {
+    "LB-BA": 38.26
+   }
+  },
+  {
+   "iso3": "LKA",
+   "file": "pipelines/elections/v2/out/LKA.json",
+   "regions": {
+    "LKA-2": 49.61
+   }
+  },
+  {
+   "iso3": "MMR",
+   "file": "pipelines/elections/v2/out/MMR.json",
+   "regions": {
+    "MM-13": 54.51,
+    "MM-16": 53.21
+   }
+  },
+  {
+   "iso3": "MYS",
+   "file": "pipelines/elections/v2/out/MYS.json",
+   "regions": {
+    "MY-12": 24.47
+   }
+  },
+  {
+   "iso3": "NLD",
+   "file": "pipelines/elections/v2/out/NLD.json",
+   "regions": {
+    "NL-BQ3": 33.98
+   }
+  },
+  {
+   "iso3": "PER",
+   "file": "pipelines/elections/v2/out/PER.json",
+   "regions": {
+    "PE-LAL": 17.73
+   }
+  },
+  {
+   "iso3": "PRY",
+   "file": "pipelines/elections/v2/out/PRY.json",
+   "regions": {
+    "PY-13": 53.28,
+    "PY-19": 58.99
+   }
+  },
+  {
+   "iso3": "THA",
+   "file": "pipelines/elections/v2/out/THA.json",
+   "regions": {
+    "TH-34": 32.61,
+    "TH-27": 33.61
+   }
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "id": "dr-congo-adf-islamic-state-insurgency",
+ "aliases": [],
+ "ucdp": [
+  14692
+ ],
+ "name": "DR Congo: ADF insurgency",
+ "type": "internationalized",
+ "countries": [
+  "DR Congo"
+ ],
+ "centre": [
+  29.5,
+  1.5
+ ],
+ "start": {
+  "date": "2017-11-22",
+  "label": "start recorded by the Uppsala conflict database",
+  "src": "https://ucdp.uu.se/conflict/14692"
+ },
+ "roots": null,
+ "phase": null,
+ "summary": "The Allied Democratic Forces (ADF), which has pledged allegiance to the Islamic State, continued massacres of civilians in Ituri and North Kivu through 2026. Human Rights Watch documented many ADF massacres in 2025 and early 2026, and the Congolese army attributed a 1 April 2026 attack in Bafwakoa, Mambasa territory, to the ADF.",
+ "summarySrc": [
+  "https://www.aljazeera.com/news/2026/4/2/at-least-43-people-killed-in-adf-attack-in-northeast-dr-congo-army-says",
+  "https://www.hrw.org/fr/news/2026/12/02/rd-congo-vague-de-meurtres-perpetres-par-un-groupe-arme-islamiste"
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "role": "blue",
+   "basis": "The General Assembly accepted the credentials of DR Congo's government for its 80th session (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "Armed Forces of the DR Congo (FARDC)",
+     "n": "DR Congo",
+     "kind": "state",
+     "src": "https://www.aljazeera.com/news/2026/4/2/at-least-43-people-killed-in-adf-attack-in-northeast-dr-congo-army-says"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "role": "red",
+   "basis": "Armed group fighting the government that holds DR Congo's UN seat (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "Allied Democratic Forces (ADF)",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://www.aljazeera.com/news/2026/4/2/at-least-43-people-killed-in-adf-attack-in-northeast-dr-congo-army-says"
+    }
+   ]
+  }
+ ],
+ "backers": [],
+ "support": [],
+ "casualties": [
+  {
+   "type": "civilians_killed",
+   "value": 61,
+   "low": null,
+   "high": null,
+   "period": "2026-05-30 to 2026-07-15",
+   "asOf": "2026-07-15",
+   "srcName": "Human Rights Watch",
+   "src": "https://www.hrw.org/fr/news/2026/12/02/rd-congo-vague-de-meurtres-perpetres-par-un-groupe-arme-islamiste"
+  },
+  {
+   "type": "civilians_killed",
+   "value": 66,
+   "low": null,
+   "high": null,
+   "period": "2026-11-05",
+   "asOf": "2026-11-05",
+   "srcName": "World Health Organization (cited by Human Rights Watch)",
+   "src": "https://www.hrw.org/fr/news/2026/12/02/rd-congo-vague-de-meurtres-perpetres-par-un-groupe-arme-islamiste"
+  },
+  {
+   "type": "killed_total",
+   "value": 43,
+   "low": null,
+   "high": null,
+   "period": "2026-04-01 (Bafwakoa attack)",
+   "asOf": "2026-04-02",
+   "srcName": "Congolese army spokesperson (via Al Jazeera)",
+   "src": "https://www.aljazeera.com/news/2026/4/2/at-least-43-people-killed-in-adf-attack-in-northeast-dr-congo-army-says"
+  }
+ ],
+ "control": {
+  "method": "none",
+  "asOf": null,
+  "rest": null,
+  "restSrc": null,
+  "srcName": null,
+  "src": null,
+  "licence": null,
+  "areas": []
+ },
+ "sources": [
+  "https://www.aljazeera.com/news/2026/4/2/at-least-43-people-killed-in-adf-attack-in-northeast-dr-congo-army-says",
+  "https://www.hrw.org/fr/news/2026/12/02/rd-congo-vague-de-meurtres-perpetres-par-un-groupe-arme-islamiste",
+  "https://www.africanews.com/amp/2026/11/14/dr-congo-at-least-44-dead-in-attack-by-islamic-state-linked-gunmen/",
+  "https://ucdp.uu.se/conflict/14692"
+ ],
+ "frozenBasis": null,
+ "checked": "2026-12-05",
+ "notes": null
+}

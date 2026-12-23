@@ -1,0 +1,209 @@
+{
+ "job": "A4",
+ "groups": [
+  {
+   "id": "csto",
+   "name": "Collective Security Treaty Organization",
+   "ask": "Treaty of 1992-05-15 with each state's entry and exit (Azerbaijan, Georgia, Uzbekistan twice) and Armenia's freeze and anything later up to December 2026. Primary treaty texts or depositary pages where possible.",
+   "current": {
+    "founded": "1992-05-15",
+    "hq": null,
+    "purpose": "A collective security treaty under which members consult on and respond to threats, including military assistance in the event of aggression against a member.",
+    "purposeSrc": "https://en.wikipedia.org/wiki/Collective_Security_Treaty_Organization",
+    "statusDefs": {
+     "suspended": {
+      "text": "Armenia's participation is frozen: it has stopped taking part in the treaty while remaining listed as a party, and has said it will withdraw at a later date.",
+      "src": "https://en.wikipedia.org/wiki/Collective_Security_Treaty_Organization"
+     }
+    },
+    "members": [
+     {
+      "n": "Armenia",
+      "status": "member",
+      "from": "1992-05-15",
+      "to": "2024-02-23",
+      "note": "Signed the treaty 15 May 1992. Frozen participation 23 Feb 2024 (Pashinyan).",
+      "src": "https://en.wikipedia.org/wiki/Collective_Security_Treaty_Organization"
+     },
+     {
+      "n": "Armenia",
+      "status": "suspended",
+      "from": "2024-02-23",
+      "to": null,
+      "note": "Participation frozen 23 Feb 2024; Armenia announced 12 June 2024 it would withdraw at an unspecified later date. The source also mentions voting rights suspended 11 Nov 2026, which is not independently verified.",
+      "src": "https://en.wikipedia.org/wiki/Collective_Security_Treaty_Organization"
+     },
+     {
+      "n": "Kazakhstan",
+      "status": "member",
+      "from": "1992-05-15",
+      "to": null,
+      "note": null,
+      "src": "https://en.wikipedia.org/wiki/Collective_Security_Treaty_Organization"
+     },
+     {
+      "n": "Kyrgyzstan",
+      "status": "member",
+      "from": "1992-05-15",
+      "to": null,
+      "note": "Signature date from article text; ratification date not given.",
+      "src": "https://en.wikipedia.org/wiki/Collective_Security_Treaty_Organization"
+     },
+     {
+      "n": "Russia",
+      "status": "member",
+      "from": "1992-05-15",
+      "to": null,
+      "note": "Signature date from article text; ratification date not given.",
+      "src": "https://en.wikipedia.org/wiki/Collective_Security_Treaty_Organization"
+     },
+     {
+      "n": "Tajikistan",
+      "status": "member",
+      "from": "1992-05-15",
+      "to": null,
+      "note": "Signature date from article text; ratification date not given.",
+      "src": "https://en.wikipedia.org/wiki/Collective_Security_Treaty_Organization"
+     },
+     {
+      "n": "Uzbekistan",
+      "status": "member",
+      "from": "1992-05-15",
+      "to": "1999-04-02",
+      "note": "Did not join the 1999 renewal of the treaty.",
+      "src": "https://en.wikipedia.org/wiki/Collective_Security_Treaty_Organization"
+     },
+     {
+      "n": "Uzbekistan",
+      "status": "member",
+      "from": "2006-08-16",
+      "to": "2012-12-19",
+      "note": "Rejoined as a full member 2006 (ratification 16 Aug 2006 per table; ratified 28 Mar 2008 per article). Notified suspension 28 June 2012; CSTO suspended it 19 Dec 2012 (table date).",
+      "src": "https://en.wikipedia.org/wiki/Collective_Security_Treaty_Organization"
+     },
+     {
+      "n": "Azerbaijan",
+      "status": "member",
+      "from": "1993-09-24",
+      "to": "1999-04-02",
+      "note": "Acceded 1993 (ratification 24 Sept 1993 per table). Did not agree to the 1999 renewal.",
+      "src": "https://en.wikipedia.org/wiki/Collective_Security_Treaty_Organization"
+     },
+     {
+      "n": "Georgia",
+      "status": "member",
+      "from": "1993-09-09",
+      "to": "1999-04-02",
+      "note": "Acceded 1993 (ratification 9 Sept 1993 per table). Did not agree to the 1999 renewal; exact exit date not separately given.",
+      "src": "https://en.wikipedia.org/wiki/Collective_Security_Treaty_Organization"
+     },
+     {
+      "n": "Belarus",
+      "status": "member",
+      "from": "1993-12-31",
+      "to": null,
+      "note": "Ratification 31 Dec 1993 per table.",
+      "src": "https://en.wikipedia.org/wiki/Collective_Security_Treaty_Organization"
+     }
+    ],
+    "psc": [],
+    "treaties": [],
+    "gaps": "Current active members: 5 (Belarus, Kazakhstan, Kyrgyzstan, Russia, Tajikistan), plus Armenia in suspended/frozen status. Official CSTO sites (odkb-csto.org) were not reachable. Only Wikipedia was read, which cites the primary texts; the 1992 signing dates for Kyrgyzstan, Russia and Tajikistan come from article text and ratification dates are unsourced. The exact Georgia exit date and the Uzbekistan 2006 date discrepancy (join vs ratification) are not resolved. Armenia's 11 Nov 2026 voting-rights suspension figure is unverified."
+   }
+  },
+  {
+   "id": "ruch",
+   "name": "Treaty of Good-Neighbourliness and Friendly Cooperation",
+   "ask": "2001-07-16 treaty; entry into force; the 2021 extension. Fill treaties. Describe the actual commitment precisely (consultation, not mutual defence, if that is what the text says).",
+   "current": {
+    "founded": "2001-07-16",
+    "hq": null,
+    "purpose": "A treaty of good-neighbourliness and friendly cooperation between Russia and China that sets out principles for relations and cooperation, with automatic five-year extensions.",
+    "purposeSrc": "https://www.pbs.org/newshour/world/russia-china-declare-friendship-treaty-extension-hail-ties",
+    "statusDefs": {},
+    "members": [
+     {
+      "n": "Russia",
+      "status": "member",
+      "from": "2002",
+      "to": null,
+      "note": "Entry into force early 2002; one Wikipedia citation gives 28 Feb 2002, not confirmed against a primary source.",
+      "src": "https://en.wikipedia.org/wiki/2001_Sino-Russian_Treaty_of_Friendship"
+     },
+     {
+      "n": "China",
+      "status": "member",
+      "from": "2002",
+      "to": null,
+      "note": "Entry into force early 2002; one Wikipedia citation gives 28 Feb 2002, not confirmed against a primary source.",
+      "src": "https://en.wikipedia.org/wiki/2001_Sino-Russian_Treaty_of_Friendship"
+     }
+    ],
+    "psc": [],
+    "treaties": [
+     {
+      "name": "Treaty of Good-Neighbourliness and Friendly Cooperation",
+      "signed": "2001-07-16",
+      "partners": [
+       "Russia",
+       "China"
+      ],
+      "note": "Signed in Moscow by Jiang Zemin and Vladimir Putin. Ratified by the NPC Standing Committee 27 Oct 2001. Automatically extended in 2021 for five years from Feb 2022 (announced 28 June 2021); next expiry around Feb 2027.",
+      "src": "https://www.pbs.org/newshour/world/russia-china-declare-friendship-treaty-extension-hail-ties"
+     }
+    ],
+    "gaps": "Current members: 2. The Kremlin and fmprc.gov.cn pages failed (timeout/404), so the signing date and 2021 extension rest on search results and the PBS page, not the primary texts. The Wikipedia page was not opened directly; the entry-into-force date is from a search summary. A reference to a May 2026 extension was found only on Wikipedia and is unverified, so it is not included. Shanghai Five predecessor dates are from the Wikipedia link only."
+   }
+  },
+  {
+   "id": "runk",
+   "name": "Comprehensive Strategic Partnership Treaty",
+   "ask": "Treaty of June 2024; signing, ratifications, entry into force, the mutual-assistance article. Fill treaties.",
+   "current": {
+    "founded": "2024-06-19",
+    "hq": null,
+    "purpose": "A comprehensive strategic partnership treaty between Russia and North Korea that includes a commitment to provide military and other assistance if either party faces armed aggression, under Article 51 of the UN Charter.",
+    "purposeSrc": "https://www.themoscowtimes.com/2024/12/05/russia-north-korea-defense-pact-enters-force-a87233/pdf",
+    "statusDefs": {},
+    "members": [
+     {
+      "n": "Russia",
+      "status": "member",
+      "from": "2024-12-04",
+      "to": null,
+      "note": "Treaty in force 4 Dec 2024 after ratification documents exchanged in Moscow (KCNA).",
+      "src": "https://www.themoscowtimes.com/2024/12/05/russia-north-korea-defense-pact-enters-force-a87233/pdf"
+     },
+     {
+      "n": "North Korea",
+      "status": "member",
+      "from": "2024-12-04",
+      "to": null,
+      "note": "Treaty in force 4 Dec 2024 after ratification documents exchanged in Moscow (KCNA).",
+      "src": "https://www.themoscowtimes.com/2024/12/05/russia-north-korea-defense-pact-enters-force-a87233/pdf"
+     }
+    ],
+    "psc": [],
+    "treaties": [
+     {
+      "name": "Comprehensive Strategic Partnership Treaty",
+      "signed": "2024-06-19",
+      "partners": [
+       "Russia",
+       "North Korea"
+      ],
+      "note": "Signed in Pyongyang 19 June 2024; entered into force 4 Dec 2024 (ratification exchange).",
+      "src": "https://www.themoscowtimes.com/2024/12/05/russia-north-korea-defense-pact-enters-force-a87233/pdf"
+     }
+    ],
+    "gaps": "Current members: 2. The Kremlin page failed (404) and the Wikipedia page was not reachable, so the dates come from a news-agency report and a search summary of KCNA reporting. The Moscow Times search results with 2026 URLs were duplicates or misdated and were not used."
+   }
+  },
+  {
+   "id": "wpact",
+   "name": "Warsaw Pact",
+   "ask": "Signed 1955-05-14, dissolved 1991. Members: Albania (exit 1968, inactive from 1961), Bulgaria, Czechoslovakia (Czechia and Slovakia with `as`), East Germany (`unmapped`, to 1990), Hungary, Poland, Romania, Soviet Union (15 present-day countries with `as`; end each row when the pact ended, or earlier if that country's independence was recognised by the USSR first).",
+   "current": null
+  }
+ ]
+}

@@ -1,0 +1,417 @@
+{
+ "iso3": "ISL",
+ "country": "Iceland",
+ "legislative": {
+  "name": "2024 Icelandic parliamentary election",
+  "date": "2024-11-30",
+  "body": "Althing",
+  "vote": "open-list proportional representation; party-list votes by constituency (Statistics Iceland table KOS02018, which sums the six constituencies)",
+  "certified": "2024-12-10, National Electoral Commission (Landskjörstjórn): seat allocation and main results presented at its meeting of 10 December 2024",
+  "national": [
+   {
+    "party": "Social Democratic Alliance",
+    "short": "SDA",
+    "pct": 20.75,
+    "votes": 44091,
+    "color": "#ED1400"
+   },
+   {
+    "party": "Independence Party",
+    "short": "IP",
+    "pct": 19.36,
+    "votes": 41143,
+    "color": "#9AA3AB"
+   },
+   {
+    "party": "Viðreisn",
+    "short": "Viðreisn",
+    "pct": 15.82,
+    "votes": 33606,
+    "color": "#e6d27c"
+   },
+   {
+    "party": "People's Party",
+    "short": "PP",
+    "pct": 13.78,
+    "votes": 29288,
+    "color": "#FFCA3E"
+   },
+   {
+    "party": "Centre Party",
+    "short": "CP",
+    "pct": 12.1,
+    "votes": 25699,
+    "color": "#114838"
+   },
+   {
+    "party": "Progressive Party",
+    "short": "PrP",
+    "pct": 7.8,
+    "votes": 16579,
+    "color": "#9ACD66"
+   },
+   {
+    "party": "Socialist Party of Iceland",
+    "short": "SP",
+    "pct": 3.96,
+    "votes": 8422,
+    "color": "#EF4839"
+   },
+   {
+    "party": "Pirate Party",
+    "short": "PirP",
+    "pct": 3.02,
+    "votes": 6411,
+    "color": "#512483"
+   },
+   {
+    "party": "Left-Green Movement",
+    "short": "LGM",
+    "pct": 2.34,
+    "votes": 4974,
+    "color": "#00B878"
+   },
+   {
+    "party": "Democratic Party",
+    "short": "DP",
+    "pct": 1.04,
+    "votes": 2215,
+    "color": "#04437F"
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 0.02,
+    "votes": 42,
+    "color": "#5B636B"
+   }
+  ],
+  "regions": {
+   "IS-0": {
+    "total": 74276,
+    "results": [
+     {
+      "short": "SDA",
+      "pct": 24.5,
+      "votes": 18194
+     },
+     {
+      "short": "IP",
+      "pct": 17.52,
+      "votes": 13012
+     },
+     {
+      "short": "Viðreisn",
+      "pct": 17.0,
+      "votes": 12624
+     },
+     {
+      "short": "PP",
+      "pct": 12.69,
+      "votes": 9422
+     },
+     {
+      "short": "CP",
+      "pct": 9.69,
+      "votes": 7201
+     },
+     {
+      "short": "SP",
+      "pct": 5.77,
+      "votes": 4285
+     },
+     {
+      "short": "PirP",
+      "pct": 4.65,
+      "votes": 3451
+     },
+     {
+      "short": "PrP",
+      "pct": 4.21,
+      "votes": 3130
+     },
+     {
+      "short": "LGM",
+      "pct": 2.91,
+      "votes": 2160
+     },
+     {
+      "short": "DP",
+      "pct": 1.02,
+      "votes": 755
+     },
+     {
+      "short": "Others",
+      "pct": 0.06,
+      "votes": 42
+     }
+    ]
+   },
+   "IS-1": {
+    "total": 63958,
+    "results": [
+     {
+      "short": "IP",
+      "pct": 23.45,
+      "votes": 14997
+     },
+     {
+      "short": "Viðreisn",
+      "pct": 20.06,
+      "votes": 12829
+     },
+     {
+      "short": "SDA",
+      "pct": 19.27,
+      "votes": 12324
+     },
+     {
+      "short": "CP",
+      "pct": 12.02,
+      "votes": 7689
+     },
+     {
+      "short": "PP",
+      "pct": 10.97,
+      "votes": 7014
+     },
+     {
+      "short": "PrP",
+      "pct": 5.93,
+      "votes": 3792
+     },
+     {
+      "short": "SP",
+      "pct": 2.85,
+      "votes": 1820
+     },
+     {
+      "short": "PirP",
+      "pct": 2.78,
+      "votes": 1778
+     },
+     {
+      "short": "LGM",
+      "pct": 1.54,
+      "votes": 987
+     },
+     {
+      "short": "DP",
+      "pct": 1.14,
+      "votes": 728
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://px.hagstofa.is/pxweb/en/Ibuar/Ibuar__kosningar__althingi__althurslit/KOS02018.px",
+   "https://px.hagstofa.is/pxen/api/v1/en/Ibuar/kosningar/althingi/althurslit/KOS02121.px",
+   "https://island.is/s/landskjorstjorn/althingiskosningar-fra-2024",
+   "https://en.wikipedia.org/wiki/2024_Icelandic_parliamentary_election",
+   "https://en.wikipedia.org/wiki/Southwest_(Althing_constituency)",
+   "https://en.wikipedia.org/wiki/Reykjavík_North_(Althing_constituency)",
+   "https://en.wikipedia.org/wiki/Reykjavík_South_(Althing_constituency)"
+  ],
+  "notes": "Official figures read from Statistics Iceland (Hagstofa) PxWeb API, table KOS02018 (results by constituency 2024, valid votes 212,470 incl. Responsible Future 42; its national table KOS02121 shows 212,428 because it leaves Responsible Future out of the total). island.is/landskjorstjorn page opened: it confirms the seat allocation meeting of 10 Dec 2024 and links the commission's PDF reports (not parsed). Two national figures differ from the old Wikipedia-box figures: Centre Party 25,699 (was 25,700) and Progressive Party 16,579 (was 16,578); the official tables agree with each other. Percentages are of valid votes (212,470); Responsible Future (42) is Others. No newer Althing election (next due 2028). Regions: Iceland's 6 Althing constituencies do not match the 9 map regions. Filled: IS-0 Reykjavík = Reykjavík North + Reykjavík South; IS-1 Höfuðborgarsvæði = Southwest constituency (Garðabær, Hafnarfjörður, Kjósarhreppur, Kópavogur, Mosfellsbær, Seltjarnarnes = the Capital Region without Reykjavík per Wikipedia's constituency article; Álftanes is part of Garðabær since 2013, one assumption). Together 138,234 of 212,470 valid votes = 65.1%, so by the owner's half-of-votes rule the partial map is used. Not fillable (constituencies cross region borders and Statistics Iceland has no party figures by municipality): IS-2 Suðurnes (inside South), IS-8 Suðurland (South), IS-3 Vesturland, IS-4 Vestfirðir, IS-5 Norðurland vestra (all Northwest), IS-6 Norðurland eystra and IS-7 Austurland (Northeast).",
+  "sourceType": "official"
+ },
+ "presidential": {
+  "name": "2024 Icelandic presidential election",
+  "date": "2024-06-01",
+  "round": "single round (plurality, no runoff)",
+  "certified": "2024-06-25, National Electoral Commission (Landskjörstjórn) confirmation of the result (island.is page, read)",
+  "national": [
+   {
+    "party": "Halla Tómasdóttir",
+    "short": "Tómasdóttir",
+    "candidate": "Halla Tómasdóttir",
+    "pct": 34.15,
+    "votes": 73184,
+    "color": "#FF9F1C",
+    "colorGuess": true
+   },
+   {
+    "party": "Katrín Jakobsdóttir",
+    "short": "Jakobsdóttir",
+    "candidate": "Katrín Jakobsdóttir",
+    "pct": 25.19,
+    "votes": 53980,
+    "color": "#7BDFF2",
+    "colorGuess": true
+   },
+   {
+    "party": "Halla Hrund Logadóttir",
+    "short": "Logadóttir",
+    "candidate": "Halla Hrund Logadóttir",
+    "pct": 15.68,
+    "votes": 33601,
+    "color": "#E71D36",
+    "colorGuess": true
+   },
+   {
+    "party": "Jón Gnarr",
+    "short": "Gnarr",
+    "candidate": "Jón Gnarr",
+    "pct": 10.09,
+    "votes": 21634,
+    "color": "#F2CC8F",
+    "colorGuess": true
+   },
+   {
+    "party": "Baldur Þórhallsson",
+    "short": "Þórhallsson",
+    "candidate": "Baldur Þórhallsson",
+    "pct": 8.41,
+    "votes": 18030,
+    "color": "#B388EB",
+    "colorGuess": true
+   },
+   {
+    "party": "Arnar Þór Jónsson",
+    "short": "Jónsson",
+    "candidate": "Arnar Þór Jónsson",
+    "pct": 5.08,
+    "votes": 10881,
+    "color": "#2EC4B6",
+    "colorGuess": true
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 1.4,
+    "votes": 3010,
+    "color": "#5B636B"
+   }
+  ],
+  "regions": {
+   "IS-0": {
+    "total": 74119,
+    "results": [
+     {
+      "short": "Tómasdóttir",
+      "pct": 31.25,
+      "votes": 23160
+     },
+     {
+      "short": "Jakobsdóttir",
+      "pct": 27.39,
+      "votes": 20298
+     },
+     {
+      "short": "Logadóttir",
+      "pct": 13.39,
+      "votes": 9926
+     },
+     {
+      "short": "Gnarr",
+      "pct": 11.69,
+      "votes": 8664
+     },
+     {
+      "short": "Þórhallsson",
+      "pct": 9.16,
+      "votes": 6792
+     },
+     {
+      "short": "Jónsson",
+      "pct": 5.4,
+      "votes": 4005
+     },
+     {
+      "short": "Others",
+      "pct": 1.72,
+      "votes": 1274
+     }
+    ]
+   },
+   "IS-1": {
+    "total": 63852,
+    "results": [
+     {
+      "short": "Tómasdóttir",
+      "pct": 37.83,
+      "votes": 24157
+     },
+     {
+      "short": "Jakobsdóttir",
+      "pct": 27.31,
+      "votes": 17439
+     },
+     {
+      "short": "Logadóttir",
+      "pct": 12.35,
+      "votes": 7886
+     },
+     {
+      "short": "Gnarr",
+      "pct": 9.16,
+      "votes": 5848
+     },
+     {
+      "short": "Þórhallsson",
+      "pct": 7.1,
+      "votes": 4536
+     },
+     {
+      "short": "Jónsson",
+      "pct": 5.2,
+      "votes": 3318
+     },
+     {
+      "short": "Others",
+      "pct": 1.05,
+      "votes": 668
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://px.hagstofa.is/pxweb/en/Ibuar/Ibuar__kosningar__forsetakosningar/KOS07110.px",
+   "https://px.hagstofa.is/pxen/api/v1/en/Ibuar/kosningar/forsetakosningar/KOS07100.px",
+   "https://island.is/s/landskjorstjorn/frett/kjoeri-forseta-islands-lyst",
+   "https://en.wikipedia.org/wiki/2024_Icelandic_presidential_election"
+  ],
+  "notes": "Official figures from Statistics Iceland PxWeb tables KOS07110 (by candidate and constituency) and KOS07100 (valid votes 214,320, blank 803, void 512 of 215,635 cast). Every national candidate figure equals the file ATLAS had (0 changes). The island.is Landskjörstjórn page was opened and quotes the 25 June 2024 signed declaration that Halla Tómasdóttir was lawfully elected. No newer presidential election (next due 2028). Percentages are of valid votes; candidates under 1% are Others. Regions: same two as the legislative map: IS-0 Reykjavík = Reykjavík South + North, IS-1 Höfuðborgarsvæði = Southwest constituency (same assumption about Álftanes); together 137,971 of 214,320 valid votes = 64.4%, so partial regions are filled. The other seven regions cannot be built from the six constituencies (no municipality-level candidate figures in the sources).",
+  "sourceType": "official"
+ },
+ "legislative_reason": "",
+ "presidential_reason": "",
+ "changes": [
+  {
+   "election": "legislative",
+   "what": "national Centre Party votes (official KOS02018)",
+   "old": 25700,
+   "new": 25699,
+   "source": "https://px.hagstofa.is/pxweb/en/Ibuar/Ibuar__kosningar__althingi__althurslit/KOS02018.px"
+  },
+  {
+   "election": "legislative",
+   "what": "national Progressive Party votes (official KOS02018)",
+   "old": 16578,
+   "new": 16579,
+   "source": "https://px.hagstofa.is/pxweb/en/Ibuar/Ibuar__kosningar__althingi__althurslit/KOS02018.px"
+  },
+  {
+   "election": "legislative",
+   "what": "sourceType wikipedia->official; certification date set (2024-12-10 commission meeting)",
+   "old": null,
+   "new": null,
+   "source": "https://island.is/s/landskjorstjorn/althingiskosningar-fra-2024"
+  },
+  {
+   "election": "legislative",
+   "what": "regions added (2 of 9: IS-0, IS-1; 65.1% of valid votes)",
+   "old": null,
+   "new": null,
+   "source": "https://px.hagstofa.is/pxweb/en/Ibuar/Ibuar__kosningar__althingi__althurslit/KOS02018.px"
+  },
+  {
+   "election": "presidential",
+   "what": "regions added (2 of 9: IS-0, IS-1; 64.4% of valid votes); sourceType official",
+   "old": null,
+   "new": null,
+   "source": "https://px.hagstofa.is/pxweb/en/Ibuar/Ibuar__kosningar__forsetakosningar/KOS07110.px"
+  }
+ ],
+ "checked": "2026-12-22"
+}

@@ -1,0 +1,160 @@
+{
+ "iso3": "BOL",
+ "country": "Bolivia",
+ "referendum": {
+  "name": "2016 Bolivian constitutional referendum",
+  "date": "2016-02-21",
+  "question": "Amend Article 168 so the president and vice-president can be re-elected twice in a row?",
+  "turnout": 84.45,
+  "rule": "",
+  "outcome": "rejected",
+  "others": [],
+  "context": "",
+  "contextSource": "",
+  "newerUncertified": "",
+  "certified": "2016-03-09, Tribunal Supremo Electoral (consolidated count presented)",
+  "sourceType": "wikipedia",
+  "national": [
+   {
+    "party": "Yes",
+    "short": "Yes",
+    "pct": 48.7,
+    "votes": 2546135
+   },
+   {
+    "party": "No",
+    "short": "No",
+    "pct": 51.3,
+    "votes": 2682517
+   }
+  ],
+  "regions": {
+   "BO-H": {
+    "total": 270040,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 44.8
+     },
+     {
+      "short": "No",
+      "pct": 55.2
+     }
+    ]
+   },
+   "BO-L": {
+    "total": 1499634,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 55.8
+     },
+     {
+      "short": "No",
+      "pct": 44.1
+     }
+    ]
+   },
+   "BO-C": {
+    "total": 990160,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 54.9
+     },
+     {
+      "short": "No",
+      "pct": 45.1
+     }
+    ]
+   },
+   "BO-S": {
+    "total": 1318255,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 39.6
+     },
+     {
+      "short": "No",
+      "pct": 60.4
+     }
+    ]
+   },
+   "BO-T": {
+    "total": 264728,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 39.9
+     },
+     {
+      "short": "No",
+      "pct": 60.1
+     }
+    ]
+   },
+   "BO-P": {
+    "total": 329454,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 46.8
+     },
+     {
+      "short": "No",
+      "pct": 53.2
+     }
+    ]
+   },
+   "BO-O": {
+    "total": 253877,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 52.0
+     },
+     {
+      "short": "No",
+      "pct": 48.0
+     }
+    ]
+   },
+   "BO-B": {
+    "total": 178308,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 39.3
+     },
+     {
+      "short": "No",
+      "pct": 60.7
+     }
+    ]
+   },
+   "BO-N": {
+    "total": 47154,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 46.0
+     },
+     {
+      "short": "No",
+      "pct": 54.0
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://es.wikipedia.org/wiki/Refer%C3%A9ndum_constitucional_de_Bolivia_de_2016",
+   "https://en.wikipedia.org/wiki/2016_Bolivian_constitutional_referendum",
+   "https://correodelsur.com/politica/20160309_tse-presenta-computo-consolidado-del-referendum-2016.html"
+  ],
+  "notes": "Official pages tried: web.oep.org.bo results PDF and www.oep.org.bo/resultados (both HTTP 403), fuentedirecta.oep.org.bo (connection failed), atlaselectoral.oep.org.bo (empty reply); an archived 2016 OEP results page only links PDFs and was not used further. National Yes/No from Wikipedia, percentages matched by Correo del Sur's report of the TSE final count. Turnout 84.45% includes voters abroad. Blank 68,845 and null 193,422 (4.8%) left out. Regions: department shares (one decimal) from Wikipedia citing the OEP; department valid-vote totals from Correo del Sur; no department vote counts, so none given. Department totals plus 77,042 valid votes abroad equal the national valid total; abroad is not in any region. No later national referendum found."
+ },
+ "referendum_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

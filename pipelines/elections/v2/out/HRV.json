@@ -1,0 +1,394 @@
+{
+ "iso3": "HRV",
+ "country": "Croatia",
+ "legislative": {
+  "name": "2024 Croatian parliamentary election",
+  "date": "2024-04-17",
+  "body": "Croatian Parliament (Sabor)",
+  "vote": "closed-list proportional vote in 10 electoral districts plus diaspora/minority seats; list votes summed nationally (minority lists excluded)",
+  "certified": "2024-04-29, State Electoral Commission (DIP) final results",
+  "national": [
+   {
+    "party": "Croatian Democratic Union coalition",
+    "short": "HDZ",
+    "pct": 34.42,
+    "votes": 729949,
+    "color": "#005BAA"
+   },
+   {
+    "party": "Rivers of Justice coalition",
+    "short": "Rivers of Justice",
+    "pct": 25.4,
+    "votes": 538748,
+    "color": "#2EC4B6",
+    "colorGuess": true
+   },
+   {
+    "party": "Homeland Movement coalition",
+    "short": "Homeland Movement",
+    "pct": 9.56,
+    "votes": 202714,
+    "color": "#A5A5A5"
+   },
+   {
+    "party": "We can!",
+    "short": "Možemo",
+    "pct": 9.1,
+    "votes": 193051,
+    "color": "#C3D746"
+   },
+   {
+    "party": "The Bridge – Croatian Sovereignists",
+    "short": "Most",
+    "pct": 8.02,
+    "votes": 169988,
+    "color": "#E85726"
+   },
+   {
+    "party": "Others (14 lists, each under 1%)",
+    "short": "Others",
+    "pct": 3.63,
+    "votes": 76942,
+    "color": "#5B636B"
+   },
+   {
+    "party": "Focus – Republic",
+    "short": "Focus-Republic",
+    "pct": 2.25,
+    "votes": 47715,
+    "color": "#7BDFF2",
+    "colorGuess": true
+   },
+   {
+    "party": "Istrian Democratic Assembly",
+    "short": "IDS",
+    "pct": 2.25,
+    "votes": 47655,
+    "color": "#0CB14B"
+   },
+   {
+    "party": "Pensioners Together – Party of Pensioners – Pensioners Together Bloc – Democratic Party of Pensioners",
+    "short": "Pensioners",
+    "pct": 1.92,
+    "votes": 40755,
+    "color": "#F2CC8F",
+    "colorGuess": true
+   },
+   {
+    "party": "Determination and Justice",
+    "short": "Determination and Justice",
+    "pct": 1.24,
+    "votes": 26198,
+    "color": "#262757"
+   },
+   {
+    "party": "Independent Platform of the North",
+    "short": "Independent Platform of the North",
+    "pct": 1.22,
+    "votes": 25830,
+    "color": "#9AA3AB"
+   },
+   {
+    "party": "Independents",
+    "short": "Independents",
+    "pct": 1.0,
+    "votes": 21234,
+    "color": "#9AA3AB"
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://web.archive.org/web/20240429130034/https://www.izbori.hr/site/UserDocsImages/2024/Izbori_za_zastupnike_u_Hrvatski_sabor/Rezultati/Sabor%202024.%20Kona%C4%8Dni%20rezultati%20izbora.pdf",
+   "https://en.wikipedia.org/wiki/2024_Croatian_parliamentary_election"
+  ],
+  "notes": "National figures verified against the official DIP final-results document of 29 April 2024 (izbori.hr PDF 'Sabor 2024. Konacni rezultati izbora'; the live URL now returns 404, so the Internet Archive copy of the official file was read and parsed). Summing the list votes of electoral units I-XI gives 2,120,779 valid list votes, equal to the base used here; HDZ coalition 729,949, SDP-led Rivers of Justice 538,748, DP 202,714, Mozemo 193,051, Most 169,988, Fokus 47,715, Determination and Justice 26,198 and Independent Platform of the North 25,830 match exactly; Pensioners Together 40,755 matches; IDS 47,655 equals the IDS-led lists (32,728 + 13,017 + 1,910) as aggregated by Wikipedia (list names in the official file are partly lost in text extraction, so the small lists were checked by total only). No figure changed. Regions stay empty: the official results are per electoral unit (11 domestic units plus diaspora and minority units), and these units cross county lines (e.g. Zagreb city/county, Split-Dalmatia, Osijek-Baranja), so they cannot be added into the 20 county regions; izbori.hr's result pages are a JavaScript app that returns no data to plain curl, so no county table could be read. Minority-seat lists are not in the national shares. No newer parliamentary election has been held (the only 2026 DIP items are local early elections). Percentages are of 2,120,779 list votes.",
+  "sourceType": "official"
+ },
+ "presidential": {
+  "name": "2024–25 Croatian presidential election",
+  "date": "2025-01-12",
+  "round": "second round",
+  "certified": "Not stated in the sources; results as published by the State Election Commission (izbori.hr)",
+  "national": [
+   {
+    "party": "Independent (supported by the Social Democratic Party of Croatia)",
+    "short": "Milanović",
+    "candidate": "Zoran Milanović",
+    "pct": 74.68,
+    "votes": 1122859,
+    "color": "#9AA3AB"
+   },
+   {
+    "party": "Independent (supported by the Croatian Democratic Union)",
+    "short": "Primorac",
+    "candidate": "Dragan Primorac",
+    "pct": 25.32,
+    "votes": 380752,
+    "color": "#9AA3AB"
+   }
+  ],
+  "regions": {
+   "HR-01": {
+    "results": [
+     {
+      "short": "Milanović",
+      "pct": 78.18
+     },
+     {
+      "short": "Primorac",
+      "pct": 21.82
+     }
+    ]
+   },
+   "HR-02": {
+    "results": [
+     {
+      "short": "Milanović",
+      "pct": 81.78
+     },
+     {
+      "short": "Primorac",
+      "pct": 18.22
+     }
+    ]
+   },
+   "HR-03": {
+    "results": [
+     {
+      "short": "Milanović",
+      "pct": 69.66
+     },
+     {
+      "short": "Primorac",
+      "pct": 30.34
+     }
+    ]
+   },
+   "HR-04": {
+    "results": [
+     {
+      "short": "Milanović",
+      "pct": 69.57
+     },
+     {
+      "short": "Primorac",
+      "pct": 30.43
+     }
+    ]
+   },
+   "HR-05": {
+    "results": [
+     {
+      "short": "Milanović",
+      "pct": 83.5
+     },
+     {
+      "short": "Primorac",
+      "pct": 16.5
+     }
+    ]
+   },
+   "HR-06": {
+    "results": [
+     {
+      "short": "Milanović",
+      "pct": 79.27
+     },
+     {
+      "short": "Primorac",
+      "pct": 20.73
+     }
+    ]
+   },
+   "HR-07": {
+    "results": [
+     {
+      "short": "Milanović",
+      "pct": 74.37
+     },
+     {
+      "short": "Primorac",
+      "pct": 25.63
+     }
+    ]
+   },
+   "HR-08": {
+    "results": [
+     {
+      "short": "Milanović",
+      "pct": 82.26
+     },
+     {
+      "short": "Primorac",
+      "pct": 17.74
+     }
+    ]
+   },
+   "HR-09": {
+    "results": [
+     {
+      "short": "Milanović",
+      "pct": 58.1
+     },
+     {
+      "short": "Primorac",
+      "pct": 41.9
+     }
+    ]
+   },
+   "HR-10": {
+    "results": [
+     {
+      "short": "Milanović",
+      "pct": 66.99
+     },
+     {
+      "short": "Primorac",
+      "pct": 33.01
+     }
+    ]
+   },
+   "HR-13": {
+    "results": [
+     {
+      "short": "Milanović",
+      "pct": 66.76
+     },
+     {
+      "short": "Primorac",
+      "pct": 33.24
+     }
+    ]
+   },
+   "HR-14": {
+    "results": [
+     {
+      "short": "Milanović",
+      "pct": 70.1
+     },
+     {
+      "short": "Primorac",
+      "pct": 29.9
+     }
+    ]
+   },
+   "HR-15": {
+    "results": [
+     {
+      "short": "Milanović",
+      "pct": 66.52
+     },
+     {
+      "short": "Primorac",
+      "pct": 33.48
+     }
+    ]
+   },
+   "HR-16": {
+    "results": [
+     {
+      "short": "Milanović",
+      "pct": 65.28
+     },
+     {
+      "short": "Primorac",
+      "pct": 34.72
+     }
+    ]
+   },
+   "HR-17": {
+    "results": [
+     {
+      "short": "Milanović",
+      "pct": 66.91
+     },
+     {
+      "short": "Primorac",
+      "pct": 33.09
+     }
+    ]
+   },
+   "HR-18": {
+    "results": [
+     {
+      "short": "Milanović",
+      "pct": 90.23
+     },
+     {
+      "short": "Primorac",
+      "pct": 9.77
+     }
+    ]
+   },
+   "HR-19": {
+    "results": [
+     {
+      "short": "Milanović",
+      "pct": 65.1
+     },
+     {
+      "short": "Primorac",
+      "pct": 34.9
+     }
+    ]
+   },
+   "HR-20": {
+    "results": [
+     {
+      "short": "Milanović",
+      "pct": 87.17
+     },
+     {
+      "short": "Primorac",
+      "pct": 12.83
+     }
+    ]
+   },
+   "HR-21": {
+    "results": [
+     {
+      "short": "Milanović",
+      "pct": 79.5
+     },
+     {
+      "short": "Primorac",
+      "pct": 20.5
+     }
+    ]
+   },
+   "HR-12": {
+    "results": [
+     {
+      "short": "Milanović",
+      "pct": 64.92
+     },
+     {
+      "short": "Primorac",
+      "pct": 35.08
+     }
+    ]
+   },
+   "HR-11": {
+    "results": [
+     {
+      "short": "Milanović",
+      "pct": 65.65
+     },
+     {
+      "short": "Primorac",
+      "pct": 34.35
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024%E2%80%9325_Croatian_presidential_election"
+  ],
+  "notes": "Final round only: runoff on 12 January 2025 between Milanović and Primorac (first round of 29 Dec 2024 not used). National figures are votes in the runoff (1,503,611 valid). Regional figures are the county percentages of the second-round table (Wikipedia, citing izbori.hr), 20 of 21 units; no county vote counts were published in the table, so no 'votes' are given. Požega-Slavonia (Požeško-slavonska županija, HR-11 in the standard code) is in the table (Milanović 65.65%, Primorac 34.35%) and was added in review after the map's Požega-Slavonia shape was fixed. The job list has 20 units (19 counties plus Grad Zagreb); Croatia has 21 units (20 counties plus Grad Zagreb). 2026-12-22 re-check: izbori.hr pages (pre2024/rezultati, arhiva-izbora) are a JavaScript app that returns only the site front page to plain curl, so no official figures could be read; English Wikipedia (citing the DIP archive) was re-read: national votes 1,122,859 / 380,752 (74.68% / 25.32%) and all 21 county percentages match the data ATLAS had. No newer presidential election; next due Dec 2029.",
+  "sourceType": "wikipedia"
+ },
+ "legislative_reason": "",
+ "presidential_reason": "",
+ "changes": [],
+ "checked": "2026-12-22"
+}

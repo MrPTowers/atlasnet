@@ -1,0 +1,87 @@
+{
+ "id": "western-sahara",
+ "aliases": [],
+ "ucdp": [],
+ "name": "Western Sahara",
+ "type": "occupation",
+ "countries": [
+  "Western Sahara"
+ ],
+ "centre": [
+  -12.0,
+  24.5
+ ],
+ "start": {
+  "date": "1975",
+  "label": "Spain withdraws, Morocco stages the Green March and fighting with the Frente POLISARIO follows, until a 1991 ceasefire",
+  "src": "https://allafrica.com/stories/202612080140.html"
+ },
+ "roots": null,
+ "phase": {
+  "date": "2020-11",
+  "label": "Ceasefire collapses after a Moroccan operation at Guerguerat and the Frente POLISARIO resumes armed struggle",
+  "src": "https://issafrica.org/iss-today/without-un-observers-western-sahara-risks-military-escalation"
+ },
+ "summary": "Morocco controls most of Western Sahara; the Frente POLISARIO contests this and resumed armed struggle in November 2020. On 30 October 2026 the Security Council failed to agree on the future of MINURSO, whose mandate expired on 31 October. A liquidation period began on 1 November, and military observers have since left the team sites east of the berm. The UN Secretary-General's Personal Envoy continues to work on a political solution.",
+ "summarySrc": [
+  "https://news.un.org/en/story/2026/11/1168717",
+  "https://allafrica.com/stories/202612080140.html"
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "role": "red",
+   "basis": "General Assembly resolutions 34/37 (1979) and 35/19 (1980) urge Morocco to end its occupation of Western Sahara. Later UN texts do not use the word",
+   "basisSrc": "https://documents.un.org/api/symbol/access?l=en&s=A/RES/34/37",
+   "parties": [
+    {
+     "name": "Morocco",
+     "n": "Morocco",
+     "kind": "state",
+     "src": "https://press.un.org/en/2026/sc16498.doc.htm"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "role": "blue",
+   "basis": "The territory resolution 34/37 says is occupied is Western Sahara",
+   "basisSrc": "https://documents.un.org/api/symbol/access?l=en&s=A/RES/34/37",
+   "parties": [
+    {
+     "name": "Frente POLISARIO",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://press.un.org/en/2026/sc16498.doc.htm"
+    }
+   ]
+  }
+ ],
+ "backers": [],
+ "support": [],
+ "casualties": [],
+ "control": {
+  "method": "none",
+  "asOf": null,
+  "rest": null,
+  "restSrc": null,
+  "srcName": null,
+  "src": null,
+  "licence": null,
+  "areas": []
+ },
+ "sources": [
+  "https://press.un.org/en/2026/sc16498.doc.htm",
+  "https://digitallibrary.un.org/record/4093660",
+  "https://issafrica.org/iss-today/without-un-observers-western-sahara-risks-military-escalation",
+  "https://allafrica.com/stories/202612080140.html",
+  "https://documents.un.org/api/symbol/access?l=en&s=A/RES/34/37",
+  "https://news.un.org/en/story/2026/11/1168717"
+ ],
+ "frozenBasis": {
+  "text": "UN Security Council resolution 2797 (2025), adopted 31 October 2025 by 11-0-3, on the Western Sahara situation (MINURSO renewal). It is the latest Council resolution on the dispute: the draft to renew MINURSO failed on 30 October 2026, so no later text was adopted. The MINURSO mandate was set to expire on 31 October 2026, so the mission is not clearly current; the basis is the resolution, not the mission.",
+  "src": "https://digitallibrary.un.org/record/4093660"
+ },
+ "checked": "2026-12-05",
+ "notes": "The observers' departure east of the berm is from the DW report at https://allafrica.com/stories/202612080140.html (not from summarySrc). Other 2026 GA texts checked: 81/89 (https://documents.un.org/api/symbol/access?s=A/RES/81/89&l=en) has no occupation wording; of 36/46, 38/40 and 40/50 none either. The start date follows the 'no long break' rule; if the owner counts the war from 1975, swap start and roots."
+}

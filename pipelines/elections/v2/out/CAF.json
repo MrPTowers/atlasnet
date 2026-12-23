@@ -1,0 +1,91 @@
+{
+ "iso3": "CAF",
+ "country": "Central African Republic",
+ "legislative": null,
+ "legislative_reason": "General election of 28 Dec 2025 (second round 26 Apr 2026): only ANE provisional results were found (first round published 8 Jan 2026; second-round results delayed by an ANE staff strike in May 2026, final proclamation by the Constitutional Court not confirmed in any page read). Provisional counts are not certified, so no result is shown.",
+ "presidential": {
+  "name": "2025 Central African presidential election",
+  "date": "2025-12-28",
+  "round": "first round (outright win, no runoff)",
+  "certified": "2026-01-19, Constitutional Court (decision proclaiming final first-round results; provisional ANE results 5-6 Jan 2026)",
+  "sourceType": "other",
+  "national": [
+   {
+    "party": "United Hearts Movement",
+    "short": "Touadéra",
+    "candidate": "Faustin-Archange Touadéra",
+    "pct": 77.9,
+    "votes": 1005451,
+    "color": "#0B72C6"
+   },
+   {
+    "party": "Union for Central African Renewal",
+    "short": "Dologuélé",
+    "candidate": "Anicet-Georges Dologuélé",
+    "pct": 13.5,
+    "color": "#013157"
+   },
+   {
+    "party": "Republican Unity (UNIR)",
+    "short": "Dondra",
+    "candidate": "Henri-Marie Dondra",
+    "pct": 2.97,
+    "color": "#FF9F1C",
+    "colorGuess": true
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 5.63,
+    "color": "#5B636B"
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://afrique.le360.ma/politique/centrafrique-presidentielle-la-cour-constitutionnelle-officialise-la-reelection-de-touadera_P4CNVMH7EJE4LEBRV2Q3TJVWCE/",
+   "https://africa24tv.com/?p=183461",
+   "https://www.afrik.com/centrafrique-la-cour-constitutionnelle-scelle-le-triomphe-de-touadera-pour-un-troisieme-mandat",
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_Central_African_general_election"
+  ],
+  "notes": "The Constitutional Court's final first-round figures differ from the provisional ANE figures in the previous file (Touadéra 76.15%, Dologuélé 14.66%, Dondra 3.19%). The court's decision text could not be opened (conseilcf.org is an empty WordPress site; the Wikipedia articles still show the provisional table). Final percentages for Touadéra (77.90%, 1,005,451 votes), Dologuélé (13.50%) and Dondra (2.97%) are from news reports (Le360 citing AFP, Africa24, Afrik.com) of the court's proclamation of 19 Jan 2026; no report read gave the other candidates' final figures or the other vote counts. Others = 100 minus the three sourced shares (5.63%): it covers Yalemendé, Djorie, Kparekouti and Reboas, whose individual final figures are unknown (provisional shares were 2.13, 1.87, 1.04 and 0.95). Votes are therefore omitted except Touadéra's. Percentages are of valid votes. Regions {}: ANE publishes only provisional results by polling station as PDF images; no certified regional breakdown found. OPEN: replace with the court's full table (Decision n°001 of 19 Jan 2026) if the owner can obtain it."
+ },
+ "presidential_reason": "",
+ "changes": [
+  {
+   "election": "presidential",
+   "what": "national Touadéra pct (provisional -> final)",
+   "old": 76.15,
+   "new": 77.9,
+   "source": "https://afrique.le360.ma/politique/centrafrique-presidentielle-la-cour-constitutionnelle-officialise-la-reelection-de-touadera_P4CNVMH7EJE4LEBRV2Q3TJVWCE/"
+  },
+  {
+   "election": "presidential",
+   "what": "national Touadéra votes (provisional -> final)",
+   "old": 894556,
+   "new": 1005451,
+   "source": "https://africa24tv.com/?p=183461"
+  },
+  {
+   "election": "presidential",
+   "what": "national Dologuélé pct (provisional -> final); votes removed (final count not found)",
+   "old": 14.66,
+   "new": 13.5,
+   "source": "https://www.afrik.com/centrafrique-la-cour-constitutionnelle-scelle-le-triomphe-de-touadera-pour-un-troisieme-mandat"
+  },
+  {
+   "election": "presidential",
+   "what": "national Dondra pct (provisional -> final); votes removed",
+   "old": 3.19,
+   "new": 2.97,
+   "source": "https://afrique.le360.ma/politique/centrafrique-presidentielle-la-cour-constitutionnelle-officialise-la-reelection-de-touadera_P4CNVMH7EJE4LEBRV2Q3TJVWCE/"
+  },
+  {
+   "election": "presidential",
+   "what": "Yalemendé, Djorie, Kparekouti merged into Others (5.63%) because their final figures were not found; they were 2.13, 1.87, 1.04 (+0.95 Others) provisional",
+   "old": null,
+   "new": null,
+   "source": "https://afrique.le360.ma/politique/centrafrique-presidentielle-la-cour-constitutionnelle-officialise-la-reelection-de-touadera_P4CNVMH7EJE4LEBRV2Q3TJVWCE/"
+  }
+ ],
+ "checked": "2026-12-22"
+}

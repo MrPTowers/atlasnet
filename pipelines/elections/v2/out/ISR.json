@@ -1,0 +1,593 @@
+{
+ "iso3": "ISR",
+ "country": "Israel",
+ "legislative": {
+  "name": "2026 Israeli legislative election",
+  "date": "2026-10-27",
+  "body": "Knesset",
+  "vote": "closed-list party vote in a single nationwide constituency (valid votes; the 120 seats are allocated from this vote)",
+  "certified": "2026-11-04, Central Elections Committee (final results published in the Official Records on 4 November 2026)",
+  "national": [
+   {
+    "party": "Likud",
+    "short": "Likud",
+    "pct": 20.51,
+    "votes": 1167591,
+    "color": "#1F5AA5"
+   },
+   {
+    "party": "Yashar",
+    "short": "Yashar",
+    "pct": 16.05,
+    "votes": 913629,
+    "color": "#62B9F2"
+   },
+   {
+    "party": "Together",
+    "short": "Together",
+    "pct": 9.35,
+    "votes": 532018,
+    "color": "#2A2A78"
+   },
+   {
+    "party": "Joint List",
+    "short": "Joint List",
+    "pct": 8.8,
+    "votes": 500755,
+    "color": "#01B2AC"
+   },
+   {
+    "party": "The Democrats",
+    "short": "Democrats",
+    "pct": 6.44,
+    "votes": 366278,
+    "color": "#2A38D7"
+   },
+   {
+    "party": "Ra'am",
+    "short": "Ra'am",
+    "pct": 5.93,
+    "votes": 337720,
+    "color": "#15793D"
+   },
+   {
+    "party": "Yisrael Beiteinu",
+    "short": "Yisrael Beiteinu",
+    "pct": 5.93,
+    "votes": 337450,
+    "color": "#23C2EB"
+   },
+   {
+    "party": "Otzma Yehudit",
+    "short": "Otzma Yehudit",
+    "pct": 5.74,
+    "votes": 326793,
+    "color": "#FF4500"
+   },
+   {
+    "party": "United Torah Judaism",
+    "short": "UTJ",
+    "pct": 5.49,
+    "votes": 312632,
+    "color": "#003366"
+   },
+   {
+    "party": "Shas",
+    "short": "Shas",
+    "pct": 5.26,
+    "votes": 299533,
+    "color": "#000000"
+   },
+   {
+    "party": "Religious Zionism – Zehut",
+    "short": "RZP-Zehut",
+    "pct": 5.11,
+    "votes": 290549,
+    "color": "#F2CC8F",
+    "colorGuess": true
+   },
+   {
+    "party": "The Reservists – New Economic",
+    "short": "Reservists",
+    "pct": 2.73,
+    "votes": 155199,
+    "color": "#E07A5F",
+    "colorGuess": true
+   },
+   {
+    "party": "Amcha Yisrael",
+    "short": "Amcha Yisrael",
+    "pct": 1.68,
+    "votes": 95764,
+    "color": "#8F36BF"
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 0.98,
+    "votes": 55515,
+    "color": "#5B636B"
+   }
+  ],
+  "regions": {
+   "IL-D": {
+    "total": 770309,
+    "results": [
+     {
+      "short": "Likud",
+      "pct": 27.81,
+      "votes": 214256
+     },
+     {
+      "short": "Yashar",
+      "pct": 10.46,
+      "votes": 80597
+     },
+     {
+      "short": "Together",
+      "pct": 5.65,
+      "votes": 43558
+     },
+     {
+      "short": "Joint List",
+      "pct": 2.24,
+      "votes": 17268
+     },
+     {
+      "short": "Democrats",
+      "pct": 2.66,
+      "votes": 20485
+     },
+     {
+      "short": "Ra'am",
+      "pct": 15.86,
+      "votes": 122144
+     },
+     {
+      "short": "Yisrael Beiteinu",
+      "pct": 6.86,
+      "votes": 52879
+     },
+     {
+      "short": "Otzma Yehudit",
+      "pct": 8.84,
+      "votes": 68077
+     },
+     {
+      "short": "UTJ",
+      "pct": 4.22,
+      "votes": 32501
+     },
+     {
+      "short": "Shas",
+      "pct": 6.23,
+      "votes": 47973
+     },
+     {
+      "short": "RZP-Zehut",
+      "pct": 4.12,
+      "votes": 31714
+     },
+     {
+      "short": "Reservists",
+      "pct": 2.64,
+      "votes": 20352
+     },
+     {
+      "short": "Amcha Yisrael",
+      "pct": 1.45,
+      "votes": 11200
+     },
+     {
+      "short": "Others",
+      "pct": 0.95,
+      "votes": 7305
+     }
+    ]
+   },
+   "IL-JM": {
+    "total": 421071,
+    "results": [
+     {
+      "short": "Likud",
+      "pct": 17.13,
+      "votes": 72127
+     },
+     {
+      "short": "Yashar",
+      "pct": 8.6,
+      "votes": 36201
+     },
+     {
+      "short": "Together",
+      "pct": 4.76,
+      "votes": 20040
+     },
+     {
+      "short": "Joint List",
+      "pct": 3.72,
+      "votes": 15656
+     },
+     {
+      "short": "Democrats",
+      "pct": 5.44,
+      "votes": 22905
+     },
+     {
+      "short": "Ra'am",
+      "pct": 0.99,
+      "votes": 4183
+     },
+     {
+      "short": "Yisrael Beiteinu",
+      "pct": 2.45,
+      "votes": 10322
+     },
+     {
+      "short": "Otzma Yehudit",
+      "pct": 6.7,
+      "votes": 28212
+     },
+     {
+      "short": "UTJ",
+      "pct": 23.43,
+      "votes": 98643
+     },
+     {
+      "short": "Shas",
+      "pct": 12.88,
+      "votes": 54221
+     },
+     {
+      "short": "RZP-Zehut",
+      "pct": 7.38,
+      "votes": 31091
+     },
+     {
+      "short": "Reservists",
+      "pct": 1.97,
+      "votes": 8309
+     },
+     {
+      "short": "Amcha Yisrael",
+      "pct": 1.82,
+      "votes": 7678
+     },
+     {
+      "short": "Others",
+      "pct": 2.73,
+      "votes": 11483
+     }
+    ]
+   },
+   "IL-Z": {
+    "total": 883947,
+    "results": [
+     {
+      "short": "Likud",
+      "pct": 15.45,
+      "votes": 136564
+     },
+     {
+      "short": "Yashar",
+      "pct": 11.03,
+      "votes": 97483
+     },
+     {
+      "short": "Together",
+      "pct": 4.41,
+      "votes": 38988
+     },
+     {
+      "short": "Joint List",
+      "pct": 29.9,
+      "votes": 264287
+     },
+     {
+      "short": "Democrats",
+      "pct": 5.36,
+      "votes": 47377
+     },
+     {
+      "short": "Ra'am",
+      "pct": 14.71,
+      "votes": 130072
+     },
+     {
+      "short": "Yisrael Beiteinu",
+      "pct": 6.11,
+      "votes": 54045
+     },
+     {
+      "short": "Otzma Yehudit",
+      "pct": 3.46,
+      "votes": 30542
+     },
+     {
+      "short": "UTJ",
+      "pct": 1.28,
+      "votes": 11287
+     },
+     {
+      "short": "Shas",
+      "pct": 2.5,
+      "votes": 22135
+     },
+     {
+      "short": "RZP-Zehut",
+      "pct": 2.4,
+      "votes": 21241
+     },
+     {
+      "short": "Reservists",
+      "pct": 1.55,
+      "votes": 13719
+     },
+     {
+      "short": "Amcha Yisrael",
+      "pct": 1.19,
+      "votes": 10518
+     },
+     {
+      "short": "Others",
+      "pct": 0.64,
+      "votes": 5689
+     }
+    ]
+   },
+   "IL-HA": {
+    "total": 650368,
+    "results": [
+     {
+      "short": "Likud",
+      "pct": 20.67,
+      "votes": 134426
+     },
+     {
+      "short": "Yashar",
+      "pct": 18.65,
+      "votes": 121316
+     },
+     {
+      "short": "Together",
+      "pct": 9.14,
+      "votes": 59431
+     },
+     {
+      "short": "Joint List",
+      "pct": 16.79,
+      "votes": 109218
+     },
+     {
+      "short": "Democrats",
+      "pct": 6.98,
+      "votes": 45389
+     },
+     {
+      "short": "Ra'am",
+      "pct": 4.34,
+      "votes": 28214
+     },
+     {
+      "short": "Yisrael Beiteinu",
+      "pct": 7.27,
+      "votes": 47262
+     },
+     {
+      "short": "Otzma Yehudit",
+      "pct": 3.97,
+      "votes": 25840
+     },
+     {
+      "short": "UTJ",
+      "pct": 1.77,
+      "votes": 11520
+     },
+     {
+      "short": "Shas",
+      "pct": 3.08,
+      "votes": 20024
+     },
+     {
+      "short": "RZP-Zehut",
+      "pct": 2.72,
+      "votes": 17692
+     },
+     {
+      "short": "Reservists",
+      "pct": 2.62,
+      "votes": 17072
+     },
+     {
+      "short": "Amcha Yisrael",
+      "pct": 1.31,
+      "votes": 8490
+     },
+     {
+      "short": "Others",
+      "pct": 0.69,
+      "votes": 4474
+     }
+    ]
+   },
+   "IL-M": {
+    "total": 1384615,
+    "results": [
+     {
+      "short": "Likud",
+      "pct": 23.3,
+      "votes": 322605
+     },
+     {
+      "short": "Yashar",
+      "pct": 20.51,
+      "votes": 284014
+     },
+     {
+      "short": "Together",
+      "pct": 12.64,
+      "votes": 175064
+     },
+     {
+      "short": "Joint List",
+      "pct": 5.01,
+      "votes": 69341
+     },
+     {
+      "short": "Democrats",
+      "pct": 6.4,
+      "votes": 88570
+     },
+     {
+      "short": "Ra'am",
+      "pct": 2.68,
+      "votes": 37107
+     },
+     {
+      "short": "Yisrael Beiteinu",
+      "pct": 6.3,
+      "votes": 87284
+     },
+     {
+      "short": "Otzma Yehudit",
+      "pct": 6.0,
+      "votes": 83013
+     },
+     {
+      "short": "UTJ",
+      "pct": 1.99,
+      "votes": 27598
+     },
+     {
+      "short": "Shas",
+      "pct": 4.36,
+      "votes": 60361
+     },
+     {
+      "short": "RZP-Zehut",
+      "pct": 4.68,
+      "votes": 64740
+     },
+     {
+      "short": "Reservists",
+      "pct": 3.52,
+      "votes": 48802
+     },
+     {
+      "short": "Amcha Yisrael",
+      "pct": 1.99,
+      "votes": 27519
+     },
+     {
+      "short": "Others",
+      "pct": 0.62,
+      "votes": 8597
+     }
+    ]
+   },
+   "IL-TA": {
+    "total": 893906,
+    "results": [
+     {
+      "short": "Likud",
+      "pct": 18.48,
+      "votes": 165192
+     },
+     {
+      "short": "Yashar",
+      "pct": 23.87,
+      "votes": 213415
+     },
+     {
+      "short": "Together",
+      "pct": 13.83,
+      "votes": 123661
+     },
+     {
+      "short": "Joint List",
+      "pct": 1.21,
+      "votes": 10796
+     },
+     {
+      "short": "Democrats",
+      "pct": 12.51,
+      "votes": 111858
+     },
+     {
+      "short": "Ra'am",
+      "pct": 0.41,
+      "votes": 3682
+     },
+     {
+      "short": "Yisrael Beiteinu",
+      "pct": 5.95,
+      "votes": 53180
+     },
+     {
+      "short": "Otzma Yehudit",
+      "pct": 3.6,
+      "votes": 32198
+     },
+     {
+      "short": "UTJ",
+      "pct": 7.05,
+      "votes": 63060
+     },
+     {
+      "short": "Shas",
+      "pct": 5.91,
+      "votes": 52842
+     },
+     {
+      "short": "RZP-Zehut",
+      "pct": 2.45,
+      "votes": 21943
+     },
+     {
+      "short": "Reservists",
+      "pct": 2.71,
+      "votes": 24236
+     },
+     {
+      "short": "Amcha Yisrael",
+      "pct": 1.24,
+      "votes": 11124
+     },
+     {
+      "short": "Others",
+      "pct": 0.75,
+      "votes": 6719
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://votes26.bechirot.gov.il/nationalresults?lang=en",
+   "https://media26.bechirot.gov.il/files/expc.csv",
+   "https://data.gov.il/dataset/localities-in-israel",
+   "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
+  ],
+  "notes": "National figures re-read from the Central Elections Committee page 'National Results - Official Final Results' (valid 5,691,426; invalid 25,971; electorate 7,331,981): all 13 listed parties and Others match current to the vote, so no change. Newer election: none (the 26th Knesset election of 27 Oct 2026 is the latest). Regions: summed from the CEC per-locality file expc.csv (votes by locality), assigning each locality to a district through the CBS 2023 localities file (data.gov.il, 'localities-in-israel', district code). Check: the six district totals of valid votes equal the district totals the Wikipedia article gives from the CEC (Central 1,384,615; Haifa 650,368; Jerusalem 421,071; Northern 883,947; Southern 770,309; Tel Aviv 893,906), and with Judea and Samaria (237,136) and double-envelope votes (450,074) they add to the national 5,691,426. Four localities not in the CBS file (Avigayil, Beit Hoglah, Hebron, Asael; 645 votes) are in Judea and Samaria. Left out of regions: Judea and Samaria Area (237,136 votes; no ATLAS region) and double-envelope votes by soldiers/others outside their precinct (450,074; not tied to a district). The six regions hold 5,004,216 votes = 87.9% of national valid votes. Region percentages are of each district's valid votes. Hebrew party letters mapped to parties from the national page; all other lists are Others.",
+  "sourceType": "official"
+ },
+ "presidential": null,
+ "legislative_reason": "",
+ "presidential_reason": "Prime minister is chosen by the Knesset; the president is elected by the Knesset, not by direct popular vote.",
+ "changes": [
+  {
+   "election": "legislative",
+   "what": "regions added (6 of 6 ATLAS regions; 87.9% of national valid votes)",
+   "old": null,
+   "new": null,
+   "source": "https://media26.bechirot.gov.il/files/expc.csv"
+  },
+  {
+   "election": "legislative",
+   "what": "sourceType set to official (CEC page read)",
+   "old": null,
+   "new": "official",
+   "source": "https://votes26.bechirot.gov.il/nationalresults?lang=en"
+  }
+ ],
+ "checked": "2026-12-22"
+}

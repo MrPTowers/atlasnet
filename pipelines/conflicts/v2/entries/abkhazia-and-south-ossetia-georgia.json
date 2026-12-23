@@ -1,0 +1,90 @@
+{
+ "id": "abkhazia-and-south-ossetia-georgia",
+ "aliases": [],
+ "ucdp": [],
+ "name": "Georgia: Abkhazia and South Ossetia",
+ "type": "occupation",
+ "countries": [
+  "Georgia"
+ ],
+ "centre": [
+  41.0,
+  42.8
+ ],
+ "start": {
+  "date": "1990-12",
+  "label": "Armed conflict between Georgia and South Ossetia begins; war in Abkhazia follows in 1992",
+  "src": "https://www.rferl.org/a/Conflict_Between_Georgia_And_South_Ossetia/1189587.html"
+ },
+ "roots": {
+  "date": "1989-11",
+  "label": "South Ossetia declares autonomy from Soviet Georgia, triggering months of fighting",
+  "src": "https://www.rferl.org/a/Conflict_Between_Georgia_And_South_Ossetia/1189587.html"
+ },
+ "phase": {
+  "date": "2008-08",
+  "label": "Five-day war between Russia and Georgia; Russia then recognises Abkhazia and South Ossetia",
+  "src": "https://www.bbc.com/news/world-europe-18269210"
+ },
+ "summary": "Abkhazia and the Tskhinvali region (South Ossetia) have been outside Georgian government control since the early 1990s and the 2008 war. The General Assembly resolution adopted on 4 June 2026 concerns the status and return of internally displaced persons and refugees from these regions; Georgia registered nearly 300,000 IDPs in Georgia, per the debate record.",
+ "summarySrc": [
+  "https://transcripts.un.org/en/ga/80/88.txt",
+  "https://press.un.org/en/2026/ga12763.doc.htm"
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "role": "grey1",
+   "basis": null,
+   "basisSrc": null,
+   "parties": [
+    {
+     "name": "Georgia",
+     "n": "Georgia",
+     "kind": "state",
+     "src": "https://transcripts.un.org/en/ga/80/88.txt"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "role": "grey2",
+   "basis": null,
+   "basisSrc": null,
+   "parties": [
+    {
+     "name": "De facto authorities of Abkhazia and the Tskhinvali region/South Ossetia",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://press.un.org/en/2026/ga12763.doc.htm"
+    }
+   ]
+  }
+ ],
+ "backers": [],
+ "support": [],
+ "casualties": [],
+ "control": {
+  "method": "none",
+  "asOf": null,
+  "rest": null,
+  "restSrc": null,
+  "srcName": null,
+  "src": null,
+  "licence": null,
+  "areas": []
+ },
+ "sources": [
+  "https://transcripts.un.org/en/ga/80/88.txt",
+  "https://press.un.org/en/2026/ga12763.doc.htm",
+  "https://digitallibrary.un.org/record/4084086",
+  "https://www.rferl.org/a/Conflict_Between_Georgia_And_South_Ossetia/1189587.html",
+  "https://www.bbc.com/news/world-europe-18269210"
+ ],
+ "frozenBasis": {
+  "text": "UN General Assembly resolution on the status of internally displaced persons and refugees from Abkhazia, Georgia, and the Tskhinvali region/South Ossetia, Georgia (draft A/80/L.73, introduced by Georgia), adopted 4 June 2026 by a recorded vote of 107 in favour, 8 against and 55 abstentions. It calls for the return of IDPs and refugees regardless of ethnicity. It supersedes the 3 June 2025 resolution 79/292, and no later text was found. Resolution symbol not confirmed.",
+  "src": "https://transcripts.un.org/en/ga/80/88.txt"
+ },
+ "checked": "2026-12-05",
+ "notes": null
+}

@@ -1,0 +1,62 @@
+{
+ "job": "F5",
+ "items": [
+  {
+   "id": "central-african-republic-cpc-coalition-of-patriots-for-change",
+   "start": {
+    "date": "2012-12-10",
+    "label": "Séléka rebel offensive begins, taking towns in the north-east",
+    "src": "https://documents.un.org/api/symbol/access?s=S/2013/261&l=en&t=pdf"
+   },
+   "phase": {
+    "date": "2020-12-15",
+    "label": "six armed groups form the Coalition of Patriots for Change (CPC) with François Bozizé and threaten to take power by force",
+    "src": "https://www.ecoi.net/en/file/local/2054767/S_2021_569_E.pdf"
+   },
+   "roots": {
+    "date": "2003-03-15",
+    "label": "General François Bozizé overthrows President Patassé in a coup",
+    "src": "https://documents.un.org/api/symbol/access?s=S/2003/661&l=en&t=pdf"
+   },
+   "notes": "Start is the outbreak of the continuous civil war (UN Secretary-General report S/2013/261), not the CPC rebellion. If the owner treats this entry strictly as the CPC rebellion, start would be 2020-12-15 and phase null. Replaces UCDP 2001 start and the Wikipedia-cited CPC date (the UN Panel of Experts report S/2021/569 confirms 15 December 2020)."
+  },
+  {
+   "id": "ethiopia-benishangul-gumuz",
+   "start": {
+    "date": "2018-09",
+    "label": "violence between Gumuz and non-Gumuz breaks out in Kemashi and Metekel zones",
+    "src": "https://acleddata.com/update/ethiopia-situation-update-11-june-2025"
+   },
+   "phase": {
+    "date": "2022",
+    "label": "conflict escalates to a level of near warfare, with most rural parts of Metekel under Gumuz militia or OLA control in April and May",
+    "src": "https://www.ecoi.net/en/file/local/2087734/PRF+Conflict+Trends+Analysis_Benishangul+Gumuz+.pdf"
+   },
+   "roots": {
+    "date": "1991",
+    "label": "Metekel, until then part of Gojjam province, is placed outside what became the Amhara region, leaving a disputed claim",
+    "src": "https://www.ecoi.net/en/file/local/2087734/PRF+Conflict+Trends+Analysis_Benishangul+Gumuz+.pdf"
+   },
+   "notes": "The Rift Valley Institute report of January 2025 (https://riftvalley.net/wp-content/uploads/2025/01/Conflict-Trends-in-BGRS_final.pdf) dates the Kemashi violence to a 2018 ambush and serious Metekel violence to April 2019; the PRF report has unrest first in Assosa town in 2018 (June). De-escalation from late 2022 was not a full break: lower-intensity violence continued. Phase: renewed violence in Metekel from May 2025 is reported by Addis Standard/AllAfrica, but those pages returned 403 and were not used, so the 2022 escalation is the latest one sourced; the owner may prefer null. The November 2026 Assosa attack is a single incident and was not treated as a phase."
+  },
+  {
+   "id": "ethiopia-tigray-conflict-federal-government-vs-tplf",
+   "start": {
+    "date": "2026-08-01",
+    "label": "heavy fighting erupts between federal and Tigrayan forces near the Sudanese border",
+    "src": "https://www.hrw.org/news/2026/09/25/ethiopia-indiscriminate-airstrike-in-tigray"
+   },
+   "phase": {
+    "date": "2026-09-23",
+    "label": "Tigrayan and allied forces seize three airports and heavy fighting spreads to Afar and Amhara",
+    "src": "https://www.hrw.org/news/2026/12/11/ethiopia-unlawful-shelling-kills-civilians-in-southern-tigray"
+   },
+   "roots": {
+    "date": "2020-11-03",
+    "label": "war between the federal government and the TPLF begins; a truce ends active fighting in November 2022",
+    "src": "https://documents.un.org/api/symbol/access?s=A/HRC/51/46&l=en&t=pdf"
+   },
+   "notes": "Treated as two wars: the November 2022 truce stopped active fighting until 2026, a break of more than three years, so the 2020-2022 war is given as roots. HRW also reports clashes in January 2026, followed by a lull until 1 August; if the owner counts those, start would be 2026-01. The 3 November 2020 date is the start of the period the UN commission of experts was mandated to investigate (A/HRC/51/46); the November 2022 truce is from the HRW article of 11 December 2026."
+  }
+ ]
+}

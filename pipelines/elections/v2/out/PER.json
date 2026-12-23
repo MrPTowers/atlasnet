@@ -1,0 +1,2838 @@
+{
+ "iso3": "PER",
+ "country": "Peru",
+ "legislative": {
+  "name": "2026 Peruvian general election (Chamber of Deputies)",
+  "date": "2026-04-12",
+  "body": "Chamber of Deputies",
+  "vote": "multi-member department lists (27 circumscriptions): party votes summed nationally; valid votes only (blank and null excluded)",
+  "certified": "2026-06-19, Jurado Nacional de Elecciones (Resolución 1411-2026-JNE, Acta General de Proclamación)",
+  "sourceType": "official",
+  "national": [
+   {
+    "party": "Popular Force",
+    "short": "FP",
+    "pct": 14.66,
+    "votes": 2114421,
+    "color": "#E9511B"
+   },
+   {
+    "party": "Popular Renewal",
+    "short": "RP",
+    "pct": 11.04,
+    "votes": 1593063
+   },
+   {
+    "party": "Together for Peru",
+    "short": "JP",
+    "pct": 10.77,
+    "votes": 1553161,
+    "color": "#60BC0F"
+   },
+   {
+    "party": "Party of Good Government",
+    "short": "PBG",
+    "pct": 10.47,
+    "votes": 1510020
+   },
+   {
+    "party": "Ahora Nación",
+    "short": "AN",
+    "pct": 8.49,
+    "votes": 1224582
+   },
+   {
+    "party": "Civic Party OBRAS",
+    "short": "OBRAS",
+    "pct": 8.32,
+    "votes": 1199906
+   },
+   {
+    "party": "Country for All",
+    "short": "PPT",
+    "pct": 5.82,
+    "votes": 838920
+   },
+   {
+    "party": "First the People",
+    "short": "PLG",
+    "pct": 3.01,
+    "votes": 434750
+   },
+   {
+    "party": "Alliance for Progress",
+    "short": "APP",
+    "pct": 2.78,
+    "votes": 401470
+   },
+   {
+    "party": "Podemos Perú",
+    "short": "Podemos",
+    "pct": 2.63,
+    "votes": 379818
+   },
+   {
+    "party": "We Are Peru",
+    "short": "Somos Perú",
+    "pct": 2.14,
+    "votes": 308221
+   },
+   {
+    "party": "Agricultural People's Front of Peru",
+    "short": "FREPAP",
+    "pct": 1.89,
+    "votes": 272762
+   },
+   {
+    "party": "Peruvian Aprista Party",
+    "short": "APRA",
+    "pct": 1.86,
+    "votes": 268804
+   },
+   {
+    "party": "SíCreo Party",
+    "short": "SíCreo",
+    "pct": 1.7,
+    "votes": 244784
+   },
+   {
+    "party": "Front of Hope 2021",
+    "short": "Esperanza",
+    "pct": 1.67,
+    "votes": 241277
+   },
+   {
+    "party": "Peru First",
+    "short": "Perú Primero",
+    "pct": 1.37,
+    "votes": 197520
+   },
+   {
+    "party": "Popular Cooperation",
+    "short": "Coop. Popular",
+    "pct": 1.13,
+    "votes": 163734
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 10.25,
+    "votes": 1479452
+   }
+  ],
+  "regions": {
+   "PE-AMA": {
+    "total": 91590,
+    "results": [
+     {
+      "short": "FP",
+      "pct": 24.42,
+      "votes": 22368
+     },
+     {
+      "short": "Others",
+      "pct": 16.28,
+      "votes": 14911
+     },
+     {
+      "short": "AN",
+      "pct": 10.93,
+      "votes": 10008
+     },
+     {
+      "short": "Podemos",
+      "pct": 9.31,
+      "votes": 8531
+     },
+     {
+      "short": "Somos Perú",
+      "pct": 7.0,
+      "votes": 6415
+     },
+     {
+      "short": "RP",
+      "pct": 6.45,
+      "votes": 5909
+     },
+     {
+      "short": "APP",
+      "pct": 6.26,
+      "votes": 5731
+     },
+     {
+      "short": "PBG",
+      "pct": 5.05,
+      "votes": 4628
+     },
+     {
+      "short": "PPT",
+      "pct": 2.66,
+      "votes": 2438
+     },
+     {
+      "short": "PLG",
+      "pct": 2.59,
+      "votes": 2373
+     },
+     {
+      "short": "FREPAP",
+      "pct": 2.39,
+      "votes": 2191
+     },
+     {
+      "short": "Coop. Popular",
+      "pct": 2.15,
+      "votes": 1965
+     },
+     {
+      "short": "Perú Primero",
+      "pct": 1.72,
+      "votes": 1574
+     },
+     {
+      "short": "APRA",
+      "pct": 1.59,
+      "votes": 1460
+     },
+     {
+      "short": "Esperanza",
+      "pct": 1.19,
+      "votes": 1088
+     }
+    ]
+   },
+   "PE-ANC": {
+    "total": 474182,
+    "results": [
+     {
+      "short": "FP",
+      "pct": 15.02,
+      "votes": 71220
+     },
+     {
+      "short": "JP",
+      "pct": 13.66,
+      "votes": 64770
+     },
+     {
+      "short": "Others",
+      "pct": 10.14,
+      "votes": 48065
+     },
+     {
+      "short": "PPT",
+      "pct": 9.7,
+      "votes": 46012
+     },
+     {
+      "short": "AN",
+      "pct": 8.13,
+      "votes": 38546
+     },
+     {
+      "short": "OBRAS",
+      "pct": 7.97,
+      "votes": 37796
+     },
+     {
+      "short": "PBG",
+      "pct": 6.49,
+      "votes": 30764
+     },
+     {
+      "short": "RP",
+      "pct": 6.16,
+      "votes": 29227
+     },
+     {
+      "short": "APP",
+      "pct": 5.31,
+      "votes": 25177
+     },
+     {
+      "short": "Podemos",
+      "pct": 4.52,
+      "votes": 21446
+     },
+     {
+      "short": "Somos Perú",
+      "pct": 3.16,
+      "votes": 15006
+     },
+     {
+      "short": "PLG",
+      "pct": 2.41,
+      "votes": 11412
+     },
+     {
+      "short": "APRA",
+      "pct": 1.79,
+      "votes": 8487
+     },
+     {
+      "short": "Esperanza",
+      "pct": 1.76,
+      "votes": 8361
+     },
+     {
+      "short": "FREPAP",
+      "pct": 1.67,
+      "votes": 7937
+     },
+     {
+      "short": "Perú Primero",
+      "pct": 1.5,
+      "votes": 7105
+     },
+     {
+      "short": "Coop. Popular",
+      "pct": 0.6,
+      "votes": 2851
+     }
+    ]
+   },
+   "PE-APU": {
+    "total": 173875,
+    "results": [
+     {
+      "short": "JP",
+      "pct": 39.91,
+      "votes": 69390
+     },
+     {
+      "short": "AN",
+      "pct": 11.95,
+      "votes": 20770
+     },
+     {
+      "short": "OBRAS",
+      "pct": 11.64,
+      "votes": 20245
+     },
+     {
+      "short": "Others",
+      "pct": 11.43,
+      "votes": 19875
+     },
+     {
+      "short": "FP",
+      "pct": 5.73,
+      "votes": 9958
+     },
+     {
+      "short": "FREPAP",
+      "pct": 4.07,
+      "votes": 7080
+     },
+     {
+      "short": "PBG",
+      "pct": 3.61,
+      "votes": 6271
+     },
+     {
+      "short": "RP",
+      "pct": 2.6,
+      "votes": 4528
+     },
+     {
+      "short": "Podemos",
+      "pct": 2.51,
+      "votes": 4372
+     },
+     {
+      "short": "APP",
+      "pct": 1.88,
+      "votes": 3269
+     },
+     {
+      "short": "Perú Primero",
+      "pct": 1.16,
+      "votes": 2013
+     },
+     {
+      "short": "PPT",
+      "pct": 1.04,
+      "votes": 1814
+     },
+     {
+      "short": "Somos Perú",
+      "pct": 0.98,
+      "votes": 1710
+     },
+     {
+      "short": "Coop. Popular",
+      "pct": 0.77,
+      "votes": 1345
+     },
+     {
+      "short": "APRA",
+      "pct": 0.71,
+      "votes": 1235
+     }
+    ]
+   },
+   "PE-ARE": {
+    "total": 796542,
+    "results": [
+     {
+      "short": "PBG",
+      "pct": 17.65,
+      "votes": 140608
+     },
+     {
+      "short": "JP",
+      "pct": 10.12,
+      "votes": 80591
+     },
+     {
+      "short": "AN",
+      "pct": 9.63,
+      "votes": 76735
+     },
+     {
+      "short": "RP",
+      "pct": 9.37,
+      "votes": 74658
+     },
+     {
+      "short": "OBRAS",
+      "pct": 9.3,
+      "votes": 74057
+     },
+     {
+      "short": "Others",
+      "pct": 8.6,
+      "votes": 68522
+     },
+     {
+      "short": "PPT",
+      "pct": 7.57,
+      "votes": 60278
+     },
+     {
+      "short": "FP",
+      "pct": 5.46,
+      "votes": 43507
+     },
+     {
+      "short": "PLG",
+      "pct": 4.51,
+      "votes": 35957
+     },
+     {
+      "short": "SíCreo",
+      "pct": 3.39,
+      "votes": 26970
+     },
+     {
+      "short": "Esperanza",
+      "pct": 2.78,
+      "votes": 22179
+     },
+     {
+      "short": "Podemos",
+      "pct": 2.62,
+      "votes": 20857
+     },
+     {
+      "short": "FREPAP",
+      "pct": 1.91,
+      "votes": 15238
+     },
+     {
+      "short": "Coop. Popular",
+      "pct": 1.79,
+      "votes": 14264
+     },
+     {
+      "short": "APP",
+      "pct": 1.74,
+      "votes": 13893
+     },
+     {
+      "short": "Perú Primero",
+      "pct": 1.57,
+      "votes": 12509
+     },
+     {
+      "short": "APRA",
+      "pct": 1.39,
+      "votes": 11050
+     },
+     {
+      "short": "Somos Perú",
+      "pct": 0.59,
+      "votes": 4669
+     }
+    ]
+   },
+   "PE-AYA": {
+    "total": 253212,
+    "results": [
+     {
+      "short": "JP",
+      "pct": 28.92,
+      "votes": 73223
+     },
+     {
+      "short": "AN",
+      "pct": 16.18,
+      "votes": 40959
+     },
+     {
+      "short": "OBRAS",
+      "pct": 11.02,
+      "votes": 27904
+     },
+     {
+      "short": "Others",
+      "pct": 10.9,
+      "votes": 27605
+     },
+     {
+      "short": "FP",
+      "pct": 6.55,
+      "votes": 16585
+     },
+     {
+      "short": "PBG",
+      "pct": 5.27,
+      "votes": 13352
+     },
+     {
+      "short": "FREPAP",
+      "pct": 3.41,
+      "votes": 8644
+     },
+     {
+      "short": "Podemos",
+      "pct": 3.25,
+      "votes": 8242
+     },
+     {
+      "short": "Perú Primero",
+      "pct": 2.63,
+      "votes": 6654
+     },
+     {
+      "short": "Esperanza",
+      "pct": 2.51,
+      "votes": 6353
+     },
+     {
+      "short": "RP",
+      "pct": 2.45,
+      "votes": 6195
+     },
+     {
+      "short": "APP",
+      "pct": 1.84,
+      "votes": 4663
+     },
+     {
+      "short": "PPT",
+      "pct": 1.76,
+      "votes": 4467
+     },
+     {
+      "short": "Somos Perú",
+      "pct": 1.42,
+      "votes": 3604
+     },
+     {
+      "short": "Coop. Popular",
+      "pct": 1.35,
+      "votes": 3427
+     },
+     {
+      "short": "APRA",
+      "pct": 0.53,
+      "votes": 1335
+     }
+    ]
+   },
+   "PE-CAJ": {
+    "total": 558420,
+    "results": [
+     {
+      "short": "JP",
+      "pct": 39.62,
+      "votes": 221263
+     },
+     {
+      "short": "FP",
+      "pct": 11.55,
+      "votes": 64498
+     },
+     {
+      "short": "Others",
+      "pct": 8.91,
+      "votes": 49734
+     },
+     {
+      "short": "OBRAS",
+      "pct": 7.9,
+      "votes": 44103
+     },
+     {
+      "short": "AN",
+      "pct": 4.41,
+      "votes": 24640
+     },
+     {
+      "short": "PBG",
+      "pct": 4.13,
+      "votes": 23035
+     },
+     {
+      "short": "APP",
+      "pct": 4.01,
+      "votes": 22385
+     },
+     {
+      "short": "Podemos",
+      "pct": 3.26,
+      "votes": 18197
+     },
+     {
+      "short": "Somos Perú",
+      "pct": 3.15,
+      "votes": 17573
+     },
+     {
+      "short": "RP",
+      "pct": 2.99,
+      "votes": 16682
+     },
+     {
+      "short": "PPT",
+      "pct": 2.28,
+      "votes": 12725
+     },
+     {
+      "short": "Perú Primero",
+      "pct": 2.28,
+      "votes": 12705
+     },
+     {
+      "short": "PLG",
+      "pct": 2.17,
+      "votes": 12117
+     },
+     {
+      "short": "FREPAP",
+      "pct": 0.98,
+      "votes": 5498
+     },
+     {
+      "short": "Esperanza",
+      "pct": 0.96,
+      "votes": 5377
+     },
+     {
+      "short": "APRA",
+      "pct": 0.76,
+      "votes": 4256
+     },
+     {
+      "short": "Coop. Popular",
+      "pct": 0.65,
+      "votes": 3632
+     }
+    ]
+   },
+   "PE-CAL": {
+    "total": 479523,
+    "results": [
+     {
+      "short": "FP",
+      "pct": 18.31,
+      "votes": 87806
+     },
+     {
+      "short": "PBG",
+      "pct": 15.42,
+      "votes": 73936
+     },
+     {
+      "short": "RP",
+      "pct": 14.98,
+      "votes": 71854
+     },
+     {
+      "short": "PPT",
+      "pct": 9.3,
+      "votes": 44593
+     },
+     {
+      "short": "Others",
+      "pct": 8.91,
+      "votes": 42727
+     },
+     {
+      "short": "OBRAS",
+      "pct": 7.73,
+      "votes": 37052
+     },
+     {
+      "short": "AN",
+      "pct": 7.44,
+      "votes": 35664
+     },
+     {
+      "short": "PLG",
+      "pct": 4.58,
+      "votes": 21962
+     },
+     {
+      "short": "JP",
+      "pct": 3.26,
+      "votes": 15653
+     },
+     {
+      "short": "APRA",
+      "pct": 2.05,
+      "votes": 9845
+     },
+     {
+      "short": "Somos Perú",
+      "pct": 1.53,
+      "votes": 7320
+     },
+     {
+      "short": "Podemos",
+      "pct": 1.37,
+      "votes": 6548
+     },
+     {
+      "short": "Esperanza",
+      "pct": 1.35,
+      "votes": 6462
+     },
+     {
+      "short": "APP",
+      "pct": 1.26,
+      "votes": 6061
+     },
+     {
+      "short": "FREPAP",
+      "pct": 1.26,
+      "votes": 6024
+     },
+     {
+      "short": "Perú Primero",
+      "pct": 0.73,
+      "votes": 3519
+     },
+     {
+      "short": "Coop. Popular",
+      "pct": 0.52,
+      "votes": 2497
+     }
+    ]
+   },
+   "PE-CUS": {
+    "total": 612370,
+    "results": [
+     {
+      "short": "JP",
+      "pct": 22.15,
+      "votes": 135670
+     },
+     {
+      "short": "AN",
+      "pct": 15.63,
+      "votes": 95710
+     },
+     {
+      "short": "OBRAS",
+      "pct": 12.25,
+      "votes": 74989
+     },
+     {
+      "short": "Others",
+      "pct": 11.58,
+      "votes": 70893
+     },
+     {
+      "short": "PBG",
+      "pct": 8.6,
+      "votes": 52674
+     },
+     {
+      "short": "FP",
+      "pct": 4.35,
+      "votes": 26653
+     },
+     {
+      "short": "RP",
+      "pct": 4.07,
+      "votes": 24895
+     },
+     {
+      "short": "FREPAP",
+      "pct": 2.85,
+      "votes": 17466
+     },
+     {
+      "short": "Esperanza",
+      "pct": 2.77,
+      "votes": 16941
+     },
+     {
+      "short": "PLG",
+      "pct": 2.59,
+      "votes": 15834
+     },
+     {
+      "short": "Podemos",
+      "pct": 2.45,
+      "votes": 15009
+     },
+     {
+      "short": "Coop. Popular",
+      "pct": 2.0,
+      "votes": 12258
+     },
+     {
+      "short": "PPT",
+      "pct": 1.91,
+      "votes": 11722
+     },
+     {
+      "short": "APRA",
+      "pct": 1.83,
+      "votes": 11206
+     },
+     {
+      "short": "Somos Perú",
+      "pct": 1.75,
+      "votes": 10699
+     },
+     {
+      "short": "APP",
+      "pct": 1.74,
+      "votes": 10673
+     },
+     {
+      "short": "Perú Primero",
+      "pct": 1.48,
+      "votes": 9078
+     }
+    ]
+   },
+   "PE-HUV": {
+    "total": 144682,
+    "results": [
+     {
+      "short": "JP",
+      "pct": 43.9,
+      "votes": 63512
+     },
+     {
+      "short": "AN",
+      "pct": 12.25,
+      "votes": 17717
+     },
+     {
+      "short": "Others",
+      "pct": 8.17,
+      "votes": 11816
+     },
+     {
+      "short": "Podemos",
+      "pct": 6.62,
+      "votes": 9579
+     },
+     {
+      "short": "FP",
+      "pct": 6.32,
+      "votes": 9140
+     },
+     {
+      "short": "APP",
+      "pct": 5.39,
+      "votes": 7797
+     },
+     {
+      "short": "RP",
+      "pct": 3.42,
+      "votes": 4943
+     },
+     {
+      "short": "PBG",
+      "pct": 3.27,
+      "votes": 4737
+     },
+     {
+      "short": "FREPAP",
+      "pct": 3.14,
+      "votes": 4544
+     },
+     {
+      "short": "Coop. Popular",
+      "pct": 2.26,
+      "votes": 3263
+     },
+     {
+      "short": "PPT",
+      "pct": 1.68,
+      "votes": 2431
+     },
+     {
+      "short": "Perú Primero",
+      "pct": 1.6,
+      "votes": 2315
+     },
+     {
+      "short": "PLG",
+      "pct": 1.09,
+      "votes": 1571
+     },
+     {
+      "short": "Somos Perú",
+      "pct": 0.61,
+      "votes": 882
+     },
+     {
+      "short": "APRA",
+      "pct": 0.3,
+      "votes": 435
+     }
+    ]
+   },
+   "PE-HUC": {
+    "total": 301995,
+    "results": [
+     {
+      "short": "JP",
+      "pct": 27.93,
+      "votes": 84361
+     },
+     {
+      "short": "FP",
+      "pct": 13.2,
+      "votes": 39852
+     },
+     {
+      "short": "OBRAS",
+      "pct": 11.95,
+      "votes": 36077
+     },
+     {
+      "short": "Others",
+      "pct": 7.88,
+      "votes": 23802
+     },
+     {
+      "short": "RP",
+      "pct": 7.32,
+      "votes": 22105
+     },
+     {
+      "short": "PPT",
+      "pct": 5.98,
+      "votes": 18050
+     },
+     {
+      "short": "AN",
+      "pct": 5.86,
+      "votes": 17693
+     },
+     {
+      "short": "PBG",
+      "pct": 4.15,
+      "votes": 12535
+     },
+     {
+      "short": "FREPAP",
+      "pct": 2.74,
+      "votes": 8262
+     },
+     {
+      "short": "Podemos",
+      "pct": 2.71,
+      "votes": 8171
+     },
+     {
+      "short": "Somos Perú",
+      "pct": 2.27,
+      "votes": 6870
+     },
+     {
+      "short": "Perú Primero",
+      "pct": 2.09,
+      "votes": 6297
+     },
+     {
+      "short": "APP",
+      "pct": 1.66,
+      "votes": 5013
+     },
+     {
+      "short": "Esperanza",
+      "pct": 1.47,
+      "votes": 4450
+     },
+     {
+      "short": "SíCreo",
+      "pct": 1.44,
+      "votes": 4361
+     },
+     {
+      "short": "APRA",
+      "pct": 0.86,
+      "votes": 2599
+     },
+     {
+      "short": "Coop. Popular",
+      "pct": 0.5,
+      "votes": 1497
+     }
+    ]
+   },
+   "PE-ICA": {
+    "total": 418262,
+    "results": [
+     {
+      "short": "FP",
+      "pct": 16.46,
+      "votes": 68837
+     },
+     {
+      "short": "Others",
+      "pct": 9.91,
+      "votes": 41429
+     },
+     {
+      "short": "PBG",
+      "pct": 9.29,
+      "votes": 38839
+     },
+     {
+      "short": "OBRAS",
+      "pct": 9.28,
+      "votes": 38822
+     },
+     {
+      "short": "RP",
+      "pct": 8.9,
+      "votes": 37226
+     },
+     {
+      "short": "JP",
+      "pct": 7.9,
+      "votes": 33028
+     },
+     {
+      "short": "PPT",
+      "pct": 7.59,
+      "votes": 31762
+     },
+     {
+      "short": "AN",
+      "pct": 7.31,
+      "votes": 30592
+     },
+     {
+      "short": "Somos Perú",
+      "pct": 3.71,
+      "votes": 15497
+     },
+     {
+      "short": "APP",
+      "pct": 3.58,
+      "votes": 14984
+     },
+     {
+      "short": "Podemos",
+      "pct": 3.2,
+      "votes": 13372
+     },
+     {
+      "short": "PLG",
+      "pct": 3.19,
+      "votes": 13324
+     },
+     {
+      "short": "SíCreo",
+      "pct": 2.76,
+      "votes": 11536
+     },
+     {
+      "short": "APRA",
+      "pct": 2.12,
+      "votes": 8850
+     },
+     {
+      "short": "Esperanza",
+      "pct": 1.67,
+      "votes": 6999
+     },
+     {
+      "short": "FREPAP",
+      "pct": 1.5,
+      "votes": 6269
+     },
+     {
+      "short": "Perú Primero",
+      "pct": 0.89,
+      "votes": 3734
+     },
+     {
+      "short": "Coop. Popular",
+      "pct": 0.76,
+      "votes": 3162
+     }
+    ]
+   },
+   "PE-JUN": {
+    "total": 554940,
+    "results": [
+     {
+      "short": "FP",
+      "pct": 13.96,
+      "votes": 77453
+     },
+     {
+      "short": "Others",
+      "pct": 13.83,
+      "votes": 76746
+     },
+     {
+      "short": "AN",
+      "pct": 12.36,
+      "votes": 68616
+     },
+     {
+      "short": "JP",
+      "pct": 12.09,
+      "votes": 67102
+     },
+     {
+      "short": "OBRAS",
+      "pct": 9.5,
+      "votes": 52715
+     },
+     {
+      "short": "PBG",
+      "pct": 8.23,
+      "votes": 45670
+     },
+     {
+      "short": "RP",
+      "pct": 6.95,
+      "votes": 38553
+     },
+     {
+      "short": "PPT",
+      "pct": 5.41,
+      "votes": 30018
+     },
+     {
+      "short": "Podemos",
+      "pct": 5.34,
+      "votes": 29644
+     },
+     {
+      "short": "FREPAP",
+      "pct": 3.37,
+      "votes": 18707
+     },
+     {
+      "short": "APP",
+      "pct": 2.71,
+      "votes": 15049
+     },
+     {
+      "short": "Esperanza",
+      "pct": 2.23,
+      "votes": 12352
+     },
+     {
+      "short": "Perú Primero",
+      "pct": 1.2,
+      "votes": 6680
+     },
+     {
+      "short": "Coop. Popular",
+      "pct": 1.17,
+      "votes": 6496
+     },
+     {
+      "short": "APRA",
+      "pct": 0.91,
+      "votes": 5062
+     },
+     {
+      "short": "Somos Perú",
+      "pct": 0.73,
+      "votes": 4077
+     }
+    ]
+   },
+   "PE-LAL": {
+    "total": 840029,
+    "results": [
+     {
+      "short": "Others",
+      "pct": 17.73,
+      "votes": 148914
+     },
+     {
+      "short": "FP",
+      "pct": 17.08,
+      "votes": 143437
+     },
+     {
+      "short": "JP",
+      "pct": 9.14,
+      "votes": 76799
+     },
+     {
+      "short": "PBG",
+      "pct": 8.91,
+      "votes": 74842
+     },
+     {
+      "short": "RP",
+      "pct": 7.39,
+      "votes": 62041
+     },
+     {
+      "short": "OBRAS",
+      "pct": 5.98,
+      "votes": 50252
+     },
+     {
+      "short": "PPT",
+      "pct": 5.72,
+      "votes": 48031
+     },
+     {
+      "short": "APP",
+      "pct": 4.82,
+      "votes": 40510
+     },
+     {
+      "short": "APRA",
+      "pct": 4.5,
+      "votes": 37798
+     },
+     {
+      "short": "AN",
+      "pct": 4.33,
+      "votes": 36374
+     },
+     {
+      "short": "SíCreo",
+      "pct": 2.98,
+      "votes": 25072
+     },
+     {
+      "short": "Podemos",
+      "pct": 2.84,
+      "votes": 23817
+     },
+     {
+      "short": "PLG",
+      "pct": 2.76,
+      "votes": 23184
+     },
+     {
+      "short": "FREPAP",
+      "pct": 1.7,
+      "votes": 14283
+     },
+     {
+      "short": "Somos Perú",
+      "pct": 1.45,
+      "votes": 12189
+     },
+     {
+      "short": "Esperanza",
+      "pct": 1.25,
+      "votes": 10508
+     },
+     {
+      "short": "Perú Primero",
+      "pct": 1.04,
+      "votes": 8732
+     },
+     {
+      "short": "Coop. Popular",
+      "pct": 0.39,
+      "votes": 3246
+     }
+    ]
+   },
+   "PE-LAM": {
+    "total": 573418,
+    "results": [
+     {
+      "short": "FP",
+      "pct": 23.68,
+      "votes": 135760
+     },
+     {
+      "short": "JP",
+      "pct": 10.6,
+      "votes": 60783
+     },
+     {
+      "short": "PBG",
+      "pct": 9.99,
+      "votes": 57264
+     },
+     {
+      "short": "RP",
+      "pct": 7.81,
+      "votes": 44781
+     },
+     {
+      "short": "Others",
+      "pct": 7.77,
+      "votes": 44531
+     },
+     {
+      "short": "PPT",
+      "pct": 6.4,
+      "votes": 36688
+     },
+     {
+      "short": "OBRAS",
+      "pct": 6.35,
+      "votes": 36435
+     },
+     {
+      "short": "APP",
+      "pct": 5.7,
+      "votes": 32665
+     },
+     {
+      "short": "AN",
+      "pct": 4.45,
+      "votes": 25509
+     },
+     {
+      "short": "APRA",
+      "pct": 3.85,
+      "votes": 22077
+     },
+     {
+      "short": "Somos Perú",
+      "pct": 3.15,
+      "votes": 18068
+     },
+     {
+      "short": "PLG",
+      "pct": 2.74,
+      "votes": 15740
+     },
+     {
+      "short": "Podemos",
+      "pct": 2.63,
+      "votes": 15108
+     },
+     {
+      "short": "Perú Primero",
+      "pct": 2.09,
+      "votes": 11971
+     },
+     {
+      "short": "Esperanza",
+      "pct": 1.43,
+      "votes": 8193
+     },
+     {
+      "short": "FREPAP",
+      "pct": 0.85,
+      "votes": 4879
+     },
+     {
+      "short": "Coop. Popular",
+      "pct": 0.52,
+      "votes": 2966
+     }
+    ]
+   },
+   "PE-LMA": {
+    "total": 4888087,
+    "results": [
+     {
+      "short": "RP",
+      "pct": 18.42,
+      "votes": 900584
+     },
+     {
+      "short": "PBG",
+      "pct": 14.63,
+      "votes": 714935
+     },
+     {
+      "short": "FP",
+      "pct": 14.44,
+      "votes": 705962
+     },
+     {
+      "short": "AN",
+      "pct": 9.11,
+      "votes": 445124
+     },
+     {
+      "short": "Others",
+      "pct": 9.0,
+      "votes": 440151
+     },
+     {
+      "short": "OBRAS",
+      "pct": 7.74,
+      "votes": 378366
+     },
+     {
+      "short": "PPT",
+      "pct": 6.28,
+      "votes": 307028
+     },
+     {
+      "short": "PLG",
+      "pct": 4.19,
+      "votes": 204769
+     },
+     {
+      "short": "JP",
+      "pct": 2.97,
+      "votes": 144971
+     },
+     {
+      "short": "SíCreo",
+      "pct": 2.83,
+      "votes": 138544
+     },
+     {
+      "short": "APRA",
+      "pct": 2.02,
+      "votes": 98856
+     },
+     {
+      "short": "Somos Perú",
+      "pct": 1.77,
+      "votes": 86393
+     },
+     {
+      "short": "FREPAP",
+      "pct": 1.5,
+      "votes": 73398
+     },
+     {
+      "short": "Podemos",
+      "pct": 1.43,
+      "votes": 69854
+     },
+     {
+      "short": "Esperanza",
+      "pct": 1.27,
+      "votes": 62042
+     },
+     {
+      "short": "APP",
+      "pct": 1.25,
+      "votes": 61019
+     },
+     {
+      "short": "Perú Primero",
+      "pct": 0.64,
+      "votes": 31492
+     },
+     {
+      "short": "Coop. Popular",
+      "pct": 0.5,
+      "votes": 24599
+     }
+    ]
+   },
+   "PE-LIM": {
+    "total": 455023,
+    "results": [
+     {
+      "short": "FP",
+      "pct": 21.31,
+      "votes": 96965
+     },
+     {
+      "short": "OBRAS",
+      "pct": 10.08,
+      "votes": 45858
+     },
+     {
+      "short": "Others",
+      "pct": 8.96,
+      "votes": 40778
+     },
+     {
+      "short": "PBG",
+      "pct": 8.91,
+      "votes": 40552
+     },
+     {
+      "short": "JP",
+      "pct": 8.63,
+      "votes": 39251
+     },
+     {
+      "short": "RP",
+      "pct": 8.24,
+      "votes": 37477
+     },
+     {
+      "short": "AN",
+      "pct": 7.06,
+      "votes": 32129
+     },
+     {
+      "short": "PPT",
+      "pct": 6.92,
+      "votes": 31479
+     },
+     {
+      "short": "SíCreo",
+      "pct": 2.98,
+      "votes": 13570
+     },
+     {
+      "short": "FREPAP",
+      "pct": 2.67,
+      "votes": 12139
+     },
+     {
+      "short": "Podemos",
+      "pct": 2.61,
+      "votes": 11867
+     },
+     {
+      "short": "APP",
+      "pct": 2.58,
+      "votes": 11748
+     },
+     {
+      "short": "PLG",
+      "pct": 2.57,
+      "votes": 11674
+     },
+     {
+      "short": "Esperanza",
+      "pct": 1.76,
+      "votes": 8019
+     },
+     {
+      "short": "Somos Perú",
+      "pct": 1.5,
+      "votes": 6806
+     },
+     {
+      "short": "Perú Primero",
+      "pct": 1.35,
+      "votes": 6148
+     },
+     {
+      "short": "APRA",
+      "pct": 1.29,
+      "votes": 5886
+     },
+     {
+      "short": "Coop. Popular",
+      "pct": 0.59,
+      "votes": 2677
+     }
+    ]
+   },
+   "PE-LOR": {
+    "total": 285773,
+    "results": [
+     {
+      "short": "FP",
+      "pct": 24.54,
+      "votes": 70136
+     },
+     {
+      "short": "APP",
+      "pct": 11.69,
+      "votes": 33404
+     },
+     {
+      "short": "Somos Perú",
+      "pct": 10.45,
+      "votes": 29869
+     },
+     {
+      "short": "JP",
+      "pct": 8.25,
+      "votes": 23562
+     },
+     {
+      "short": "Others",
+      "pct": 8.14,
+      "votes": 23274
+     },
+     {
+      "short": "RP",
+      "pct": 7.28,
+      "votes": 20806
+     },
+     {
+      "short": "PPT",
+      "pct": 6.75,
+      "votes": 19299
+     },
+     {
+      "short": "AN",
+      "pct": 4.03,
+      "votes": 11520
+     },
+     {
+      "short": "FREPAP",
+      "pct": 3.97,
+      "votes": 11340
+     },
+     {
+      "short": "Perú Primero",
+      "pct": 3.01,
+      "votes": 8608
+     },
+     {
+      "short": "OBRAS",
+      "pct": 2.91,
+      "votes": 8313
+     },
+     {
+      "short": "PBG",
+      "pct": 2.72,
+      "votes": 7771
+     },
+     {
+      "short": "Podemos",
+      "pct": 2.57,
+      "votes": 7333
+     },
+     {
+      "short": "APRA",
+      "pct": 1.32,
+      "votes": 3765
+     },
+     {
+      "short": "PLG",
+      "pct": 1.1,
+      "votes": 3148
+     },
+     {
+      "short": "Esperanza",
+      "pct": 0.65,
+      "votes": 1857
+     },
+     {
+      "short": "Coop. Popular",
+      "pct": 0.62,
+      "votes": 1768
+     }
+    ]
+   },
+   "PE-MDD": {
+    "total": 68996,
+    "results": [
+     {
+      "short": "JP",
+      "pct": 23.67,
+      "votes": 16333
+     },
+     {
+      "short": "Others",
+      "pct": 13.72,
+      "votes": 9467
+     },
+     {
+      "short": "OBRAS",
+      "pct": 10.05,
+      "votes": 6932
+     },
+     {
+      "short": "FP",
+      "pct": 9.67,
+      "votes": 6673
+     },
+     {
+      "short": "AN",
+      "pct": 8.24,
+      "votes": 5686
+     },
+     {
+      "short": "PBG",
+      "pct": 5.84,
+      "votes": 4031
+     },
+     {
+      "short": "APP",
+      "pct": 4.81,
+      "votes": 3319
+     },
+     {
+      "short": "FREPAP",
+      "pct": 4.46,
+      "votes": 3074
+     },
+     {
+      "short": "Esperanza",
+      "pct": 3.31,
+      "votes": 2283
+     },
+     {
+      "short": "PPT",
+      "pct": 3.28,
+      "votes": 2266
+     },
+     {
+      "short": "Perú Primero",
+      "pct": 2.41,
+      "votes": 1661
+     },
+     {
+      "short": "RP",
+      "pct": 2.38,
+      "votes": 1642
+     },
+     {
+      "short": "Podemos",
+      "pct": 2.12,
+      "votes": 1466
+     },
+     {
+      "short": "Somos Perú",
+      "pct": 1.94,
+      "votes": 1336
+     },
+     {
+      "short": "PLG",
+      "pct": 1.43,
+      "votes": 989
+     },
+     {
+      "short": "Coop. Popular",
+      "pct": 1.33,
+      "votes": 920
+     },
+     {
+      "short": "APRA",
+      "pct": 1.33,
+      "votes": 918
+     }
+    ]
+   },
+   "PE-MOQ": {
+    "total": 92788,
+    "results": [
+     {
+      "short": "JP",
+      "pct": 15.3,
+      "votes": 14195
+     },
+     {
+      "short": "Others",
+      "pct": 13.25,
+      "votes": 12291
+     },
+     {
+      "short": "PBG",
+      "pct": 11.29,
+      "votes": 10477
+     },
+     {
+      "short": "AN",
+      "pct": 10.97,
+      "votes": 10175
+     },
+     {
+      "short": "Perú Primero",
+      "pct": 9.26,
+      "votes": 8593
+     },
+     {
+      "short": "RP",
+      "pct": 6.2,
+      "votes": 5752
+     },
+     {
+      "short": "Esperanza",
+      "pct": 5.83,
+      "votes": 5405
+     },
+     {
+      "short": "FP",
+      "pct": 5.43,
+      "votes": 5036
+     },
+     {
+      "short": "PLG",
+      "pct": 4.99,
+      "votes": 4629
+     },
+     {
+      "short": "Coop. Popular",
+      "pct": 4.16,
+      "votes": 3856
+     },
+     {
+      "short": "PPT",
+      "pct": 3.46,
+      "votes": 3209
+     },
+     {
+      "short": "Podemos",
+      "pct": 3.2,
+      "votes": 2971
+     },
+     {
+      "short": "Somos Perú",
+      "pct": 1.88,
+      "votes": 1748
+     },
+     {
+      "short": "APP",
+      "pct": 1.87,
+      "votes": 1732
+     },
+     {
+      "short": "FREPAP",
+      "pct": 1.74,
+      "votes": 1616
+     },
+     {
+      "short": "APRA",
+      "pct": 1.19,
+      "votes": 1103
+     }
+    ]
+   },
+   "PE-PAS": {
+    "total": 85258,
+    "results": [
+     {
+      "short": "FP",
+      "pct": 19.05,
+      "votes": 16244
+     },
+     {
+      "short": "Podemos",
+      "pct": 11.83,
+      "votes": 10089
+     },
+     {
+      "short": "AN",
+      "pct": 9.04,
+      "votes": 7710
+     },
+     {
+      "short": "APP",
+      "pct": 9.03,
+      "votes": 7702
+     },
+     {
+      "short": "Somos Perú",
+      "pct": 8.7,
+      "votes": 7418
+     },
+     {
+      "short": "RP",
+      "pct": 8.64,
+      "votes": 7367
+     },
+     {
+      "short": "OBRAS",
+      "pct": 8.44,
+      "votes": 7196
+     },
+     {
+      "short": "Others",
+      "pct": 6.45,
+      "votes": 5501
+     },
+     {
+      "short": "Esperanza",
+      "pct": 6.1,
+      "votes": 5201
+     },
+     {
+      "short": "FREPAP",
+      "pct": 4.48,
+      "votes": 3819
+     },
+     {
+      "short": "PPT",
+      "pct": 2.39,
+      "votes": 2039
+     },
+     {
+      "short": "PLG",
+      "pct": 1.99,
+      "votes": 1694
+     },
+     {
+      "short": "Coop. Popular",
+      "pct": 1.56,
+      "votes": 1330
+     },
+     {
+      "short": "Perú Primero",
+      "pct": 1.53,
+      "votes": 1301
+     },
+     {
+      "short": "APRA",
+      "pct": 0.76,
+      "votes": 647
+     }
+    ]
+   },
+   "PE-PIU": {
+    "total": 679503,
+    "results": [
+     {
+      "short": "FP",
+      "pct": 28.5,
+      "votes": 193649
+     },
+     {
+      "short": "Others",
+      "pct": 10.09,
+      "votes": 68575
+     },
+     {
+      "short": "PBG",
+      "pct": 8.47,
+      "votes": 57531
+     },
+     {
+      "short": "PPT",
+      "pct": 7.98,
+      "votes": 54219
+     },
+     {
+      "short": "RP",
+      "pct": 7.37,
+      "votes": 50076
+     },
+     {
+      "short": "OBRAS",
+      "pct": 6.59,
+      "votes": 44771
+     },
+     {
+      "short": "AN",
+      "pct": 5.33,
+      "votes": 36190
+     },
+     {
+      "short": "Podemos",
+      "pct": 5.17,
+      "votes": 35104
+     },
+     {
+      "short": "APP",
+      "pct": 4.51,
+      "votes": 30669
+     },
+     {
+      "short": "PLG",
+      "pct": 3.48,
+      "votes": 23614
+     },
+     {
+      "short": "Perú Primero",
+      "pct": 3.04,
+      "votes": 20686
+     },
+     {
+      "short": "Somos Perú",
+      "pct": 2.39,
+      "votes": 16238
+     },
+     {
+      "short": "SíCreo",
+      "pct": 2.21,
+      "votes": 15041
+     },
+     {
+      "short": "APRA",
+      "pct": 2.13,
+      "votes": 14469
+     },
+     {
+      "short": "Esperanza",
+      "pct": 1.34,
+      "votes": 9123
+     },
+     {
+      "short": "FREPAP",
+      "pct": 0.87,
+      "votes": 5926
+     },
+     {
+      "short": "Coop. Popular",
+      "pct": 0.53,
+      "votes": 3622
+     }
+    ]
+   },
+   "PE-PUN": {
+    "total": 572533,
+    "results": [
+     {
+      "short": "JP",
+      "pct": 25.56,
+      "votes": 146360
+     },
+     {
+      "short": "OBRAS",
+      "pct": 14.81,
+      "votes": 84766
+     },
+     {
+      "short": "Others",
+      "pct": 14.68,
+      "votes": 84063
+     },
+     {
+      "short": "AN",
+      "pct": 12.18,
+      "votes": 69756
+     },
+     {
+      "short": "Coop. Popular",
+      "pct": 8.73,
+      "votes": 50003
+     },
+     {
+      "short": "PBG",
+      "pct": 3.72,
+      "votes": 21313
+     },
+     {
+      "short": "Esperanza",
+      "pct": 3.67,
+      "votes": 21007
+     },
+     {
+      "short": "FP",
+      "pct": 2.81,
+      "votes": 16099
+     },
+     {
+      "short": "FREPAP",
+      "pct": 2.55,
+      "votes": 14573
+     },
+     {
+      "short": "RP",
+      "pct": 1.84,
+      "votes": 10516
+     },
+     {
+      "short": "APP",
+      "pct": 1.79,
+      "votes": 10268
+     },
+     {
+      "short": "PPT",
+      "pct": 1.6,
+      "votes": 9140
+     },
+     {
+      "short": "PLG",
+      "pct": 1.49,
+      "votes": 8535
+     },
+     {
+      "short": "Perú Primero",
+      "pct": 1.44,
+      "votes": 8231
+     },
+     {
+      "short": "Somos Perú",
+      "pct": 1.43,
+      "votes": 8207
+     },
+     {
+      "short": "Podemos",
+      "pct": 1.4,
+      "votes": 8026
+     },
+     {
+      "short": "APRA",
+      "pct": 0.29,
+      "votes": 1670
+     }
+    ]
+   },
+   "PE-SAM": {
+    "total": 316517,
+    "results": [
+     {
+      "short": "JP",
+      "pct": 22.23,
+      "votes": 70377
+     },
+     {
+      "short": "FP",
+      "pct": 20.27,
+      "votes": 64153
+     },
+     {
+      "short": "Others",
+      "pct": 13.16,
+      "votes": 41652
+     },
+     {
+      "short": "OBRAS",
+      "pct": 9.89,
+      "votes": 31298
+     },
+     {
+      "short": "RP",
+      "pct": 7.5,
+      "votes": 23736
+     },
+     {
+      "short": "APP",
+      "pct": 5.4,
+      "votes": 17083
+     },
+     {
+      "short": "PBG",
+      "pct": 4.19,
+      "votes": 13275
+     },
+     {
+      "short": "AN",
+      "pct": 4.19,
+      "votes": 13259
+     },
+     {
+      "short": "PPT",
+      "pct": 2.76,
+      "votes": 8731
+     },
+     {
+      "short": "Podemos",
+      "pct": 2.56,
+      "votes": 8098
+     },
+     {
+      "short": "Somos Perú",
+      "pct": 2.42,
+      "votes": 7670
+     },
+     {
+      "short": "APRA",
+      "pct": 1.45,
+      "votes": 4594
+     },
+     {
+      "short": "Perú Primero",
+      "pct": 1.4,
+      "votes": 4438
+     },
+     {
+      "short": "FREPAP",
+      "pct": 1.16,
+      "votes": 3662
+     },
+     {
+      "short": "Esperanza",
+      "pct": 0.81,
+      "votes": 2579
+     },
+     {
+      "short": "Coop. Popular",
+      "pct": 0.6,
+      "votes": 1912
+     }
+    ]
+   },
+   "PE-TAC": {
+    "total": 195333,
+    "results": [
+     {
+      "short": "JP",
+      "pct": 12.51,
+      "votes": 24438
+     },
+     {
+      "short": "OBRAS",
+      "pct": 12.37,
+      "votes": 24171
+     },
+     {
+      "short": "PBG",
+      "pct": 11.33,
+      "votes": 22137
+     },
+     {
+      "short": "AN",
+      "pct": 11.03,
+      "votes": 21547
+     },
+     {
+      "short": "Others",
+      "pct": 8.08,
+      "votes": 15775
+     },
+     {
+      "short": "RP",
+      "pct": 5.8,
+      "votes": 11333
+     },
+     {
+      "short": "PLG",
+      "pct": 5.8,
+      "votes": 11323
+     },
+     {
+      "short": "FP",
+      "pct": 5.24,
+      "votes": 10236
+     },
+     {
+      "short": "PPT",
+      "pct": 4.79,
+      "votes": 9354
+     },
+     {
+      "short": "Esperanza",
+      "pct": 4.34,
+      "votes": 8476
+     },
+     {
+      "short": "Podemos",
+      "pct": 3.85,
+      "votes": 7511
+     },
+     {
+      "short": "Coop. Popular",
+      "pct": 3.5,
+      "votes": 6844
+     },
+     {
+      "short": "SíCreo",
+      "pct": 3.35,
+      "votes": 6547
+     },
+     {
+      "short": "Perú Primero",
+      "pct": 2.19,
+      "votes": 4275
+     },
+     {
+      "short": "FREPAP",
+      "pct": 1.97,
+      "votes": 3847
+     },
+     {
+      "short": "APP",
+      "pct": 1.9,
+      "votes": 3709
+     },
+     {
+      "short": "APRA",
+      "pct": 1.13,
+      "votes": 2208
+     },
+     {
+      "short": "Somos Perú",
+      "pct": 0.82,
+      "votes": 1602
+     }
+    ]
+   },
+   "PE-TUM": {
+    "total": 84469,
+    "results": [
+     {
+      "short": "FP",
+      "pct": 25.0,
+      "votes": 21114
+     },
+     {
+      "short": "Others",
+      "pct": 11.53,
+      "votes": 9741
+     },
+     {
+      "short": "RP",
+      "pct": 10.35,
+      "votes": 8742
+     },
+     {
+      "short": "APP",
+      "pct": 9.13,
+      "votes": 7712
+     },
+     {
+      "short": "PPT",
+      "pct": 8.27,
+      "votes": 6987
+     },
+     {
+      "short": "JP",
+      "pct": 7.54,
+      "votes": 6369
+     },
+     {
+      "short": "Podemos",
+      "pct": 5.46,
+      "votes": 4611
+     },
+     {
+      "short": "AN",
+      "pct": 5.06,
+      "votes": 4274
+     },
+     {
+      "short": "PBG",
+      "pct": 5.03,
+      "votes": 4245
+     },
+     {
+      "short": "Somos Perú",
+      "pct": 4.96,
+      "votes": 4186
+     },
+     {
+      "short": "APRA",
+      "pct": 2.49,
+      "votes": 2104
+     },
+     {
+      "short": "PLG",
+      "pct": 2.26,
+      "votes": 1908
+     },
+     {
+      "short": "FREPAP",
+      "pct": 1.46,
+      "votes": 1235
+     },
+     {
+      "short": "Perú Primero",
+      "pct": 1.05,
+      "votes": 888
+     },
+     {
+      "short": "Coop. Popular",
+      "pct": 0.42,
+      "votes": 353
+     }
+    ]
+   },
+   "PE-UCA": {
+    "total": 187722,
+    "results": [
+     {
+      "short": "FP",
+      "pct": 27.64,
+      "votes": 51879
+     },
+     {
+      "short": "JP",
+      "pct": 11.27,
+      "votes": 21153
+     },
+     {
+      "short": "Others",
+      "pct": 10.11,
+      "votes": 18978
+     },
+     {
+      "short": "OBRAS",
+      "pct": 7.05,
+      "votes": 13228
+     },
+     {
+      "short": "PPT",
+      "pct": 6.38,
+      "votes": 11975
+     },
+     {
+      "short": "RP",
+      "pct": 6.09,
+      "votes": 11432
+     },
+     {
+      "short": "Somos Perú",
+      "pct": 5.39,
+      "votes": 10122
+     },
+     {
+      "short": "FREPAP",
+      "pct": 4.78,
+      "votes": 8973
+     },
+     {
+      "short": "Podemos",
+      "pct": 4.44,
+      "votes": 8338
+     },
+     {
+      "short": "PBG",
+      "pct": 4.28,
+      "votes": 8032
+     },
+     {
+      "short": "AN",
+      "pct": 4.12,
+      "votes": 7743
+     },
+     {
+      "short": "Perú Primero",
+      "pct": 2.92,
+      "votes": 5485
+     },
+     {
+      "short": "APP",
+      "pct": 2.0,
+      "votes": 3761
+     },
+     {
+      "short": "Esperanza",
+      "pct": 1.55,
+      "votes": 2912
+     },
+     {
+      "short": "APRA",
+      "pct": 1.11,
+      "votes": 2086
+     },
+     {
+      "short": "Coop. Popular",
+      "pct": 0.87,
+      "votes": 1625
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://busquedas.elperuano.pe/dispositivo/NL/2528729-1",
+   "https://es.wikipedia.org/wiki/Anexo:Resultados_de_las_elecciones_parlamentarias_de_Per%C3%BA_de_2026_(C%C3%A1mara_de_Diputados)"
+  ],
+  "notes": "New election: ATLAS had no legislative for Peru. Congress is bicameral again from 2026; the lower house (Chamber of Deputies, 130 seats) is used. National figures are from the JNE proclamation (Res. 1411-2026-JNE, published in El Peruano 24 Jun 2026), table of votes by party over valid votes 14,426,665; the official ONPE results site (resultadoelectoral.onpe.gob.pe) returned HTTP 403. Parties with at least 1% listed; 20 smaller lists grouped in Others. Regions come from es.wikipedia's annex of the ONPE results by electoral district (27 districts, 26 of them used = 14,185,042 valid votes, 98.3% of national valid votes); Peruvians abroad (241,416 valid votes) have no ATLAS region and are excluded. Lima Metropolitana is mapped to PE-LMA (Lima Province) and Lima Provincias to PE-LIM (rest of the Lima department); Callao is PE-CAL. Wikipedia's district sums are 207 votes below the official national total (14,426,458 vs 14,426,665; JNE final counts slightly higher), so regional figures may differ from the final count by a few votes per party. Presidential run-off votes are not related. Colour kept from the presidential file for FP and JP; other parties have no colour. Regional leader check: in PE-LAL (La Libertad) Others is a pool; the largest single party is Un Camino Diferente (85,998), below FP (143,437)."
+ },
+ "presidential": {
+  "name": "2026 Peruvian presidential election (runoff)",
+  "date": "2026-06-07",
+  "round": "second round",
+  "certified": "2026-07-03, Jurado Nacional de Elecciones (Resolución 1625-2026-JNE)",
+  "national": [
+   {
+    "party": "Popular Force",
+    "short": "FP",
+    "candidate": "Keiko Fujimori",
+    "pct": 50.135,
+    "votes": 9223396,
+    "color": "#E9511B"
+   },
+   {
+    "party": "Together for Peru",
+    "short": "JP",
+    "candidate": "Roberto Sánchez",
+    "pct": 49.865,
+    "votes": 9173755,
+    "color": "#60BC0F"
+   }
+  ],
+  "regions": {
+   "PE-AMA": {
+    "total": 194775,
+    "results": [
+     {
+      "short": "FP",
+      "pct": 35.54,
+      "votes": 69220
+     },
+     {
+      "short": "JP",
+      "pct": 64.46,
+      "votes": 125555
+     }
+    ]
+   },
+   "PE-ANC": {
+    "total": 624382,
+    "results": [
+     {
+      "short": "FP",
+      "pct": 43.37,
+      "votes": 270818
+     },
+     {
+      "short": "JP",
+      "pct": 56.63,
+      "votes": 353564
+     }
+    ]
+   },
+   "PE-APU": {
+    "total": 230698,
+    "results": [
+     {
+      "short": "FP",
+      "pct": 18.82,
+      "votes": 43413
+     },
+     {
+      "short": "JP",
+      "pct": 81.18,
+      "votes": 187285
+     }
+    ]
+   },
+   "PE-ARE": {
+    "total": 918264,
+    "results": [
+     {
+      "short": "FP",
+      "pct": 36.4,
+      "votes": 334264
+     },
+     {
+      "short": "JP",
+      "pct": 63.6,
+      "votes": 584000
+     }
+    ]
+   },
+   "PE-AYA": {
+    "total": 326007,
+    "results": [
+     {
+      "short": "FP",
+      "pct": 20.71,
+      "votes": 67502
+     },
+     {
+      "short": "JP",
+      "pct": 79.29,
+      "votes": 258505
+     }
+    ]
+   },
+   "PE-CAJ": {
+    "total": 740136,
+    "results": [
+     {
+      "short": "FP",
+      "pct": 33.24,
+      "votes": 246039
+     },
+     {
+      "short": "JP",
+      "pct": 66.76,
+      "votes": 494097
+     }
+    ]
+   },
+   "PE-CAL": {
+    "total": 615648,
+    "results": [
+     {
+      "short": "FP",
+      "pct": 65.6,
+      "votes": 403845
+     },
+     {
+      "short": "JP",
+      "pct": 34.4,
+      "votes": 211803
+     }
+    ]
+   },
+   "PE-CUS": {
+    "total": 763839,
+    "results": [
+     {
+      "short": "FP",
+      "pct": 21.89,
+      "votes": 167218
+     },
+     {
+      "short": "JP",
+      "pct": 78.11,
+      "votes": 596621
+     }
+    ]
+   },
+   "PE-HUC": {
+    "total": 393129,
+    "results": [
+     {
+      "short": "FP",
+      "pct": 35.84,
+      "votes": 140904
+     },
+     {
+      "short": "JP",
+      "pct": 64.16,
+      "votes": 252225
+     }
+    ]
+   },
+   "PE-HUV": {
+    "total": 198995,
+    "results": [
+     {
+      "short": "FP",
+      "pct": 18.6,
+      "votes": 37004
+     },
+     {
+      "short": "JP",
+      "pct": 81.4,
+      "votes": 161991
+     }
+    ]
+   },
+   "PE-ICA": {
+    "total": 543851,
+    "results": [
+     {
+      "short": "FP",
+      "pct": 51.94,
+      "votes": 282464
+     },
+     {
+      "short": "JP",
+      "pct": 48.06,
+      "votes": 261387
+     }
+    ]
+   },
+   "PE-JUN": {
+    "total": 718542,
+    "results": [
+     {
+      "short": "FP",
+      "pct": 45.07,
+      "votes": 323824
+     },
+     {
+      "short": "JP",
+      "pct": 54.93,
+      "votes": 394718
+     }
+    ]
+   },
+   "PE-LAL": {
+    "total": 1050005,
+    "results": [
+     {
+      "short": "FP",
+      "pct": 57.57,
+      "votes": 604436
+     },
+     {
+      "short": "JP",
+      "pct": 42.43,
+      "votes": 445569
+     }
+    ]
+   },
+   "PE-LAM": {
+    "total": 743221,
+    "results": [
+     {
+      "short": "FP",
+      "pct": 58.85,
+      "votes": 437358
+     },
+     {
+      "short": "JP",
+      "pct": 41.15,
+      "votes": 305863
+     }
+    ]
+   },
+   "PE-LOR": {
+    "total": 404158,
+    "results": [
+     {
+      "short": "FP",
+      "pct": 53.0,
+      "votes": 214215
+     },
+     {
+      "short": "JP",
+      "pct": 47.0,
+      "votes": 189943
+     }
+    ]
+   },
+   "PE-MDD": {
+    "total": 95459,
+    "results": [
+     {
+      "short": "FP",
+      "pct": 30.8,
+      "votes": 29401
+     },
+     {
+      "short": "JP",
+      "pct": 69.2,
+      "votes": 66058
+     }
+    ]
+   },
+   "PE-MOQ": {
+    "total": 122053,
+    "results": [
+     {
+      "short": "FP",
+      "pct": 27.44,
+      "votes": 33495
+     },
+     {
+      "short": "JP",
+      "pct": 72.56,
+      "votes": 88558
+     }
+    ]
+   },
+   "PE-PAS": {
+    "total": 131677,
+    "results": [
+     {
+      "short": "FP",
+      "pct": 39.3,
+      "votes": 51747
+     },
+     {
+      "short": "JP",
+      "pct": 60.7,
+      "votes": 79930
+     }
+    ]
+   },
+   "PE-PIU": {
+    "total": 1035589,
+    "results": [
+     {
+      "short": "FP",
+      "pct": 57.02,
+      "votes": 590489
+     },
+     {
+      "short": "JP",
+      "pct": 42.98,
+      "votes": 445100
+     }
+    ]
+   },
+   "PE-PUN": {
+    "total": 709767,
+    "results": [
+     {
+      "short": "FP",
+      "pct": 13.59,
+      "votes": 96486
+     },
+     {
+      "short": "JP",
+      "pct": 86.41,
+      "votes": 613281
+     }
+    ]
+   },
+   "PE-SAM": {
+    "total": 483420,
+    "results": [
+     {
+      "short": "FP",
+      "pct": 45.36,
+      "votes": 219293
+     },
+     {
+      "short": "JP",
+      "pct": 54.64,
+      "votes": 264127
+     }
+    ]
+   },
+   "PE-TAC": {
+    "total": 231398,
+    "results": [
+     {
+      "short": "FP",
+      "pct": 28.67,
+      "votes": 66335
+     },
+     {
+      "short": "JP",
+      "pct": 71.33,
+      "votes": 165063
+     }
+    ]
+   },
+   "PE-TUM": {
+    "total": 127810,
+    "results": [
+     {
+      "short": "FP",
+      "pct": 64.38,
+      "votes": 82280
+     },
+     {
+      "short": "JP",
+      "pct": 35.62,
+      "votes": 45530
+     }
+    ]
+   },
+   "PE-UCA": {
+    "total": 272303,
+    "results": [
+     {
+      "short": "FP",
+      "pct": 52.56,
+      "votes": 143122
+     },
+     {
+      "short": "JP",
+      "pct": 47.44,
+      "votes": 129181
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Peruvian_general_election",
+   "https://www.gob.pe/institucion/jne/noticias/1414770-jne-proclama-a-keiko-fujimori-higuchi-como-presidenta-electa-de-la-republica",
+   "https://elperuano.pe/noticia/299509-elecciones-2026-jne-oficializa-proclamacion-de-keiko-fujimori-como-presidenta-electa"
+  ],
+  "notes": "Department results from the second-round table (ONPE figures as reproduced on en.wikipedia). Region totals and percentages use the two candidates only; the Peruvians-abroad row is excluded. Callao is its own unit (PE-CAL). Proclamation by the JNE on 3 July 2026 reported 50.135 percent for Fujimori (9,223,396 votes). Re-checked 2026-12-22: national votes (9,223,396 vs 9,173,755) are official, from the JNE proclamation press note of 3 Jul 2026 (gob.pe); sourceType is set to wikipedia because the department figures come from en.wikipedia's by-department table (ONPE figures, all agree with the old file) and the ONPE site returned HTTP 403 (the enum has no mixed value). PE-LIM and PE-LMA are left out: the department table has a single Lima row and no final-count page found splits Lima Metropolitana from Lima Provincias (a Caretas article gives only a near-complete Metropolitana count, not final), so filling both would double-count the department. The remaining 24 regions hold 11,675,126 of 18,397,151 valid votes (63.5%), above the half threshold; Lima department (6,412,904) and Peruvians abroad are unfilled.",
+  "sourceType": "wikipedia"
+ },
+ "legislative_reason": "",
+ "presidential_reason": "",
+ "changes": [
+  {
+   "election": "legislative",
+   "what": "added 2026 Chamber of Deputies election (certified 2026-06-19, JNE Res. 1411-2026-JNE) with 26 of 26 regions (Lima Metropolitana to PE-LMA, Lima Provincias to PE-LIM)",
+   "old": null,
+   "new": null,
+   "source": "https://busquedas.elperuano.pe/dispositivo/NL/2528729-1"
+  },
+  {
+   "election": "presidential",
+   "what": "removed PE-LIM and PE-LMA (both carried the whole Lima department, double-counting it; no Metropolitana/Provincias split found); sourceType official -> wikipedia (only national figures are official)",
+   "old": "PE-LIM and PE-LMA = Lima department",
+   "new": null,
+   "source": "https://en.wikipedia.org/wiki/2026_Peruvian_general_election"
+  }
+ ],
+ "checked": "2026-12-22"
+}

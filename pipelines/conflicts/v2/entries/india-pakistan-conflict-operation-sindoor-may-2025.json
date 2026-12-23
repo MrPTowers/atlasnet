@@ -1,0 +1,90 @@
+{
+ "id": "india-pakistan-conflict-operation-sindoor-may-2025",
+ "aliases": [],
+ "ucdp": [
+  218
+ ],
+ "name": "India–Pakistan (Kashmir)",
+ "type": "interstate",
+ "countries": [
+  "India",
+  "Pakistan"
+ ],
+ "centre": [
+  74.8,
+  34.1
+ ],
+ "start": {
+  "date": "2025-05-07",
+  "label": "India launches Operation Sindoor strikes on Pakistan; a ceasefire follows on 10 May",
+  "src": "https://aljazeera.com/news/2025/5/10/india-and-pakistan-agree-ceasefire-what-does-it-mean"
+ },
+ "roots": {
+  "date": "1947-10",
+  "label": "Fighters from Pakistan's tribal areas enter Jammu and Kashmir and the first India-Pakistan war follows",
+  "src": "https://theconversation.com/why-kashmir-is-still-ensnared-in-conflict-after-70-years-85202"
+ },
+ "phase": null,
+ "summary": "India and Pakistan exchanged strikes, shelling and drone attacks from 7 to 10 May 2025 after an attack in Pahalgam that India blamed on Pakistan, which Pakistan denies. A ceasefire took effect on 10 May 2025 after US mediation, and the two governments describe the outcome differently.",
+ "summarySrc": [
+  "https://aljazeera.com/news/2025/5/10/india-and-pakistan-agree-ceasefire-what-does-it-mean",
+  "https://www.tribuneindia.com/news/india/operation-sindoor-a-timeline-of-india-pak-tensions-from-pahalgam-attack-to-modi-trump-call"
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "role": "grey1",
+   "basis": null,
+   "basisSrc": null,
+   "parties": [
+    {
+     "name": "India",
+     "n": "India",
+     "kind": "state",
+     "src": "https://ucdp.uu.se/conflict/218"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "role": "grey2",
+   "basis": null,
+   "basisSrc": null,
+   "parties": [
+    {
+     "name": "Pakistan",
+     "n": "Pakistan",
+     "kind": "state",
+     "src": "https://ucdp.uu.se/conflict/218"
+    }
+   ]
+  }
+ ],
+ "backers": [],
+ "support": [],
+ "casualties": [],
+ "control": {
+  "method": "none",
+  "asOf": null,
+  "rest": null,
+  "restSrc": null,
+  "srcName": null,
+  "src": null,
+  "licence": null,
+  "areas": []
+ },
+ "sources": [
+  "https://ucdp.uu.se/conflict/218",
+  "https://aljazeera.com/news/2025/5/10/india-and-pakistan-agree-ceasefire-what-does-it-mean",
+  "https://www.tribuneindia.com/news/india/operation-sindoor-a-timeline-of-india-pak-tensions-from-pahalgam-attack-to-modi-trump-call",
+  "https://theconversation.com/why-kashmir-is-still-ensnared-in-conflict-after-70-years-85202"
+ ],
+ "frozenBasis": null,
+ "checked": "2026-12-05",
+ "notes": "Fighting is not continuing since 10 May 2025, so no start satisfies the rule literally; the May 2025 episode named by the entry is used. Owner may want to move it to frozen or ended.",
+ "stopped": {
+  "date": "2025-05-10",
+  "text": "ceasefire between India and Pakistan",
+  "src": "https://aljazeera.com/news/2025/5/10/india-and-pakistan-agree-ceasefire-what-does-it-mean"
+ }
+}

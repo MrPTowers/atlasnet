@@ -1,0 +1,558 @@
+{
+ "job": "U12",
+ "countries": [
+  {
+   "iso3": "DOM",
+   "country": "Dominican Republic",
+   "regions": [
+    {
+     "id": "DO-15",
+     "name": "Monte Cristi",
+     "also": [
+      "Provincia de Monte Cristi"
+     ]
+    },
+    {
+     "id": "DO-05",
+     "name": "Dajabón",
+     "also": [
+      "Libertador",
+      "Provincia de Dajabon"
+     ]
+    },
+    {
+     "id": "DO-07",
+     "name": "La Estrelleta",
+     "also": [
+      "Elías Piña",
+      "Provincia de Elias Pina",
+      "San Rafael"
+     ]
+    },
+    {
+     "id": "DO-10",
+     "name": "Independencia",
+     "also": [
+      "Provincia de Independencia"
+     ]
+    },
+    {
+     "id": "DO-16",
+     "name": "Pedernales",
+     "also": [
+      "Provincia de Pedernales"
+     ]
+    },
+    {
+     "id": "DO-11",
+     "name": "La Altagracia",
+     "also": [
+      "Provincia de La Altagracia"
+     ]
+    },
+    {
+     "id": "DO-08",
+     "name": "El Seybo",
+     "also": [
+      "El Seibo",
+      "Provincia de El Seibo"
+     ]
+    },
+    {
+     "id": "DO-30",
+     "name": "Hato Mayor",
+     "also": [
+      "Hato Major",
+      "Provincia de Hato Mayor"
+     ]
+    },
+    {
+     "id": "DO-20",
+     "name": "Samaná",
+     "also": [
+      "Provincia de Samana"
+     ]
+    },
+    {
+     "id": "DO-14",
+     "name": "María Trinidad Sánchez",
+     "also": [
+      "Maria Trinidad S",
+      "Provincia Maria Trinidad Sanchez",
+      "Trinidad S nchez Nagua"
+     ]
+    },
+    {
+     "id": "DO-09",
+     "name": "Espaillat",
+     "also": [
+      "Provincia Espaillat"
+     ]
+    },
+    {
+     "id": "DO-18",
+     "name": "Puerto Plata",
+     "also": [
+      "Provincia de Puerto Plata"
+     ]
+    },
+    {
+     "id": "DO-04",
+     "name": "Barahona",
+     "also": [
+      "Provincia de Barahona"
+     ]
+    },
+    {
+     "id": "DO-02",
+     "name": "Azua",
+     "also": [
+      "Provincia de Azua"
+     ]
+    },
+    {
+     "id": "DO-17",
+     "name": "Peravia",
+     "also": [
+      "José Trujillo Valdez",
+      "Provincia de Peravia"
+     ]
+    },
+    {
+     "id": "DO-21",
+     "name": "San Cristóbal",
+     "also": [
+      "Provincia de San Cristobal",
+      "Trujillo"
+     ]
+    },
+    {
+     "id": "DO-32",
+     "name": "Santo Domingo",
+     "also": [
+      "Provincia de Santo Domingo"
+     ]
+    },
+    {
+     "id": "DO-01",
+     "name": "Distrito Nacional",
+     "also": [
+      "Nacional"
+     ]
+    },
+    {
+     "id": "DO-23",
+     "name": "San Pedro de Macorís",
+     "also": [
+      "Provincia de San Pedro de Macoris"
+     ]
+    },
+    {
+     "id": "DO-12",
+     "name": "La Romana",
+     "also": [
+      "Provincia de La Romana"
+     ]
+    },
+    {
+     "id": "DO-27",
+     "name": "Valverde",
+     "also": [
+      "Provincia de Valverde"
+     ]
+    },
+    {
+     "id": "DO-26",
+     "name": "Santiago Rodríguez",
+     "also": [
+      "Provincia de Santiago Rodriguez",
+      "Santiago Rodrigu"
+     ]
+    },
+    {
+     "id": "DO-13",
+     "name": "La Vega",
+     "also": [
+      "Provincia de La Vega"
+     ]
+    },
+    {
+     "id": "DO-19",
+     "name": "Hermanas",
+     "also": [
+      "Hermanas Mirabal",
+      "Provincia de Hermanas Mirabal"
+     ]
+    },
+    {
+     "id": "DO-06",
+     "name": "Duarte",
+     "also": [
+      "Provincia Duarte"
+     ]
+    },
+    {
+     "id": "DO-25",
+     "name": "Santiago",
+     "also": [
+      "Provincia de Santiago"
+     ]
+    },
+    {
+     "id": "DO-03",
+     "name": "Bahoruco",
+     "also": [
+      "Baoruco",
+      "Provincia de Baoruco"
+     ]
+    },
+    {
+     "id": "DO-22",
+     "name": "San Juan",
+     "also": [
+      "Benefactor",
+      "Provincia de San Juan",
+      "San Juan de la Maguana"
+     ]
+    },
+    {
+     "id": "DO-28",
+     "name": "Monseñor Nouel",
+     "also": [
+      "Monsenor Novel",
+      "Provincia de Monsenor Nouel"
+     ]
+    },
+    {
+     "id": "DO-24",
+     "name": "Sánchez Ramírez",
+     "also": [
+      "Provincia Sanchez Ramirez"
+     ]
+    },
+    {
+     "id": "DO-31",
+     "name": "San José de Ocoa",
+     "also": [
+      "José Trujillo Valdez",
+      "Provincia de San Jose de Ocoa"
+     ]
+    },
+    {
+     "id": "DO-29",
+     "name": "Monte Plata",
+     "also": [
+      "Provincia de Monte Plata"
+     ]
+    }
+   ],
+   "calendar": [
+    {
+     "type": "upper house",
+     "body": "Senate",
+     "direct": true,
+     "term_years": 4,
+     "fixed_term": true,
+     "system_note": "one senator per province, plurality",
+     "last": {
+      "date": "2024-05-19",
+      "name": "2024 Dominican Republic general election",
+      "certified": null,
+      "certified_by": "Central Electoral Board (JCE)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2028 Dominican general election (expected May 2028)"
+     },
+     "cert_lag_days": 30,
+     "results_url": "https://www.jce.gob.do/"
+    }
+   ],
+   "lowerHouseParties": [
+    {
+     "party": "Modern Revolutionary Party",
+     "short": "PRM",
+     "color": "#005BAA"
+    },
+    {
+     "party": "People's Force",
+     "short": "FP",
+     "color": "#00AC5B"
+    },
+    {
+     "party": "Dominican Liberation Party",
+     "short": "PLD",
+     "color": "#870B9C"
+    },
+    {
+     "party": "Others",
+     "short": "Others",
+     "color": "#5B636B"
+    },
+    {
+     "party": "Dominican Revolutionary Party",
+     "short": "PRD",
+     "color": "#009EFF"
+    },
+    {
+     "party": "Social Christian Reformist Party",
+     "short": "PRSC",
+     "color": "#DC143C"
+    },
+    {
+     "party": "Dominicans for Change",
+     "short": "Dominicans for Change",
+     "color": "#12E3FF"
+    },
+    {
+     "party": "Social Justice",
+     "short": "Social Justice",
+     "color": "#B73622"
+    },
+    {
+     "party": "National Unity Party",
+     "short": "PUN",
+     "color": "#50C878"
+    }
+   ]
+  },
+  {
+   "iso3": "LBR",
+   "country": "Liberia",
+   "regions": [
+    {
+     "id": "LR-CM",
+     "name": "Grand Cape Mount",
+     "also": [
+      "Grand Cape Mount County"
+     ]
+    },
+    {
+     "id": "LBR-2",
+     "name": "Gbapolu",
+     "also": [
+      "Gbarpolu",
+      "Gbarpolu County"
+     ]
+    },
+    {
+     "id": "LR-LO",
+     "name": "Lofa",
+     "also": [
+      "Lofa County"
+     ]
+    },
+    {
+     "id": "LR-NI",
+     "name": "Nimba",
+     "also": [
+      "Nimba County"
+     ]
+    },
+    {
+     "id": "LR-GG",
+     "name": "Grand Gedeh",
+     "also": [
+      "Grand Gedeh County"
+     ]
+    },
+    {
+     "id": "LBR-6",
+     "name": "River Gee",
+     "also": [
+      "River Gee County"
+     ]
+    },
+    {
+     "id": "LR-MY",
+     "name": "Maryland",
+     "also": [
+      "Maryland County"
+     ]
+    },
+    {
+     "id": "LR-BG",
+     "name": "Bong",
+     "also": [
+      "Bong County"
+     ]
+    },
+    {
+     "id": "LR-BM",
+     "name": "Bomi",
+     "also": [
+      "Bomi County"
+     ]
+    },
+    {
+     "id": "LR-MO",
+     "name": "Montserrado",
+     "also": [
+      "Montserrado County"
+     ]
+    },
+    {
+     "id": "LR-MG",
+     "name": "Margibi",
+     "also": [
+      "Margibi County"
+     ]
+    },
+    {
+     "id": "LR-GB",
+     "name": "Grand Bassa",
+     "also": [
+      "Grand Bassa County"
+     ]
+    },
+    {
+     "id": "LR-RI",
+     "name": "River Cess",
+     "also": [
+      "River Cess County",
+      "Rivercess"
+     ]
+    },
+    {
+     "id": "LR-SI",
+     "name": "Sinoe",
+     "also": [
+      "Sinoe County"
+     ]
+    },
+    {
+     "id": "LR-GK",
+     "name": "Grand Kru",
+     "also": [
+      "Grand Kru County"
+     ]
+    }
+   ],
+   "calendar": [
+    {
+     "type": "upper house",
+     "body": "Senate",
+     "direct": true,
+     "term_years": 9,
+     "fixed_term": true,
+     "system_note": "one senator per county (term length to verify)",
+     "last": {
+      "date": "2023-10-10",
+      "name": "2023 Liberian general election",
+      "certified": null,
+      "certified_by": "National Elections Commission (NEC)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2029 Liberian general election (October 2029)"
+     },
+     "cert_lag_days": 30,
+     "results_url": "https://www.nec.gov.lr/"
+    }
+   ],
+   "lowerHouseParties": [
+    {
+     "party": "Independent candidates",
+     "short": "IND",
+     "color": "#9AA3AB"
+    },
+    {
+     "party": "Coalition for Democratic Change",
+     "short": "CDC",
+     "color": "#183883"
+    },
+    {
+     "party": "Unity Party",
+     "short": "UP",
+     "color": "#026536"
+    },
+    {
+     "party": "Collaborating Political Parties (Alternative National Congress–Liberty Party)",
+     "short": "ANC-LP",
+     "color": "#F2CC8F"
+    },
+    {
+     "party": "Others",
+     "short": "Others",
+     "color": "#5B636B"
+    },
+    {
+     "party": "People's Unification Party",
+     "short": "PUP",
+     "color": "#EE7543"
+    },
+    {
+     "party": "Movement for Democracy and Reconstruction",
+     "short": "MDR",
+     "color": "#003399"
+    },
+    {
+     "party": "All Liberian Party",
+     "short": "ALP",
+     "color": "#FD0F0D"
+    },
+    {
+     "party": "Liberia National Union",
+     "short": "LNU",
+     "color": "#2E7286"
+    },
+    {
+     "party": "Movement for One Liberia",
+     "short": "MOL",
+     "color": "#7BDFF2"
+    },
+    {
+     "party": "Liberian People's Party",
+     "short": "LPP",
+     "color": "#DC143C"
+    },
+    {
+     "party": "National Development Party",
+     "short": "NDP",
+     "color": "#2EC4B6"
+    },
+    {
+     "party": "Economic Freedom Fighters of Liberia",
+     "short": "EFFL",
+     "color": "#B388EB"
+    },
+    {
+     "party": "All Liberia Coalition Party",
+     "short": "ALCP",
+     "color": "#000000"
+    },
+    {
+     "party": "African Liberation League",
+     "short": "ALL",
+     "color": "#C9ADA7"
+    },
+    {
+     "party": "Liberia Transformation Party",
+     "short": "LTP",
+     "color": "#330104"
+    },
+    {
+     "party": "Democratic National Allegiance",
+     "short": "DNA",
+     "color": "#3D9970"
+    },
+    {
+     "party": "Movement for Progressive Change",
+     "short": "MPC",
+     "color": "#008000"
+    },
+    {
+     "party": "National Democratic Coalition",
+     "short": "NDC",
+     "color": "#D29B24"
+    }
+   ]
+  }
+ ]
+}

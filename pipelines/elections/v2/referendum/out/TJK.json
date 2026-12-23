@@ -1,0 +1,41 @@
+{
+ "iso3": "TJK",
+ "country": "Tajikistan",
+ "referendum": {
+  "name": "2016 Tajik constitutional referendum",
+  "date": "2016-05-22",
+  "question": "Do you approve the amendments and additions to the Constitution of Tajikistan?",
+  "turnout": 92,
+  "rule": "Approval by more than half of voters needed",
+  "outcome": "approved",
+  "others": [],
+  "context": "Main opposition party was banned in 2015; independent media faced intimidation",
+  "contextSource": "https://en.wikipedia.org/wiki/2016_Tajik_constitutional_referendum",
+  "newerUncertified": "",
+  "certified": "2016-06-02 (date reported), Central Commission for Elections and Referenda (CCER), final results published in Jumhuriyat",
+  "sourceType": "other",
+  "national": [
+   {
+    "party": "Yes",
+    "short": "Yes",
+    "pct": 96.6,
+    "votes": 3834862
+   },
+   {
+    "party": "No",
+    "short": "No",
+    "pct": 3.4,
+    "votes": 134877
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://asiaplus.news/en/2016/06/02/ccer-announces-the-final-results-of-tajikistans-constitutional-referendum/",
+   "https://en.wikipedia.org/wiki/2016_Tajik_constitutional_referendum"
+  ],
+  "notes": "Figures: Asia-Plus report of the CCER final results (Yes 3,834,862, No 134,877, invalid 89,683, 2.2% of ballots). Its total of 4,095,422 voters does not match the sum of the three figures (4,059,422) and looks like a transposed digit; turnout is given as the published 92%. Asia-Plus's 94.5% includes invalid ballots; ours are of valid votes. Official pages tried: kmir.tj (election commission, its search gave no 2016 results), khovar.tj (state agency, 410 Gone), president.tj. No regional results found, so regions are empty (all 5 missing). No later referendum found (web search)."
+ },
+ "referendum_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

@@ -1,0 +1,135 @@
+{
+ "job": "F2",
+ "items": [
+  {
+   "id": "cyprus-turkish-military-presence-in-the-north",
+   "finding": {
+    "found": false,
+    "side": "b",
+    "text": "General Assembly resolution 37/253 (13 May 1983) deplores that part of Cyprus is still occupied by foreign forces and demands withdrawal of all occupation forces, but does not name Turkey.",
+    "quote": "Demands the immediate withdrawal of all occupation forces from the Republic of Cyprus",
+    "src": "https://documents.un.org/api/symbol/access?l=en&s=A/RES/37/253",
+    "latest": "Security Council resolution 550 (11 May 1984) condemns secessionist acts in 'the occupied part of the Republic of Cyprus', including an exchange of ambassadors between Turkey and the Turkish Cypriot leadership, without calling Turkey the occupier.",
+    "latestSrc": "https://documents.un.org/api/symbol/access?l=en&s=S/RES/550(1984)"
+   },
+   "start": {
+    "date": "1974-07-20",
+    "label": "Turkey launches a military operation in Cyprus; about 36% of the island comes under Turkish control",
+    "src": "https://www.euronews.com/2025/07/20/cyprus-marks-51-years-since-turkish-invasion-that-led-to-island-nations-partition"
+   },
+   "notes": "OWNER DECISION: found is false on a strict reading because no text read names Turkey as occupier or demands that Turkey by name withdraw; the occupation wording is unambiguous and could only refer to the forces on side b. SC 353 (1974) and GA 3212 (1974) speak only of foreign forces. The scan's OCR spells 'all' as 'ali'. Not every later GA/SC text was checked."
+  },
+  {
+   "id": "western-sahara",
+   "finding": {
+    "found": true,
+    "side": "a",
+    "text": "General Assembly resolution 34/37 (21 November 1979) deplores the continued occupation of Western Sahara by Morocco and urges Morocco to end it.",
+    "quote": "Urges Morocco to join in the peace process and to terminate the occupation of the Territory of Western Sahara",
+    "src": "https://documents.un.org/api/symbol/access?l=en&s=A/RES/34/37",
+    "latest": "GA 35/19 (11 November 1980) repeats the appeal. Later texts read do not use the word occupation, up to GA 81/89 (7 December 2026); SC 2797 (31 October 2025) takes Morocco's autonomy proposal as the basis for negotiations.",
+    "latestSrc": "https://documents.un.org/api/symbol/access?l=en&s=A/RES/35/19"
+   },
+   "start": {
+    "date": "2020-11",
+    "label": "Ceasefire collapses after a Moroccan operation at Guerguerat and the Frente POLISARIO resumes armed struggle",
+    "src": "https://issafrica.org/iss-today/without-un-observers-western-sahara-risks-military-escalation"
+   },
+   "phase": null,
+   "roots": {
+    "date": "1975",
+    "label": "Spain withdraws, Morocco stages the Green March and fighting with the Frente POLISARIO follows, until a 1991 ceasefire",
+    "src": "https://allafrica.com/stories/202612080140.html"
+   },
+   "summary": "Morocco controls most of Western Sahara; the Frente POLISARIO contests this and resumed armed struggle in November 2020. On 30 October 2026 the Security Council failed to agree on the future of MINURSO, whose mandate expired on 31 October. A liquidation period began on 1 November, and military observers have since left the team sites east of the berm. The UN Secretary-General's Personal Envoy continues to work on a political solution.",
+   "summarySrc": "https://news.un.org/en/story/2026/11/1168717",
+   "notes": "The observers' departure east of the berm is from the DW report at https://allafrica.com/stories/202612080140.html (not from summarySrc). Other 2026 GA texts checked: 81/89 (https://documents.un.org/api/symbol/access?s=A/RES/81/89&l=en) has no occupation wording; of 36/46, 38/40 and 40/50 none either. The start date follows the 'no long break' rule; if the owner counts the war from 1975, swap start and roots."
+  },
+  {
+   "id": "abkhazia-and-south-ossetia-georgia",
+   "finding": {
+    "found": false,
+    "side": null,
+    "text": "No General Assembly or Security Council resolution or ICJ ruling read names Russia or another side as aggressor or occupier; the displaced-persons draft adopted on 4 June 2026 has no such wording, and the ICJ dismissed Georgia v. Russia for lack of jurisdiction on 1 April 2011.",
+    "quote": null,
+    "src": "https://documents.un.org/api/symbol/access?l=en&s=A/80/L.73",
+    "latest": "Resolution on IDPs and refugees from Abkhazia and South Ossetia, adopted 4 June 2026 (draft A/80/L.73)",
+    "latestSrc": "https://mfa.gov.ge/en/news/050938-gaeros-generalurma-asambleam-aphkhazetidan-saqartvelo-da-tskhinvalis-regionidan-samkhret-osetidan-sa"
+   },
+   "start": {
+    "date": "1990-12",
+    "label": "Armed conflict between Georgia and South Ossetia begins; war in Abkhazia follows in 1992",
+    "src": "https://www.rferl.org/a/Conflict_Between_Georgia_And_South_Ossetia/1189587.html"
+   },
+   "phase": {
+    "date": "2008-08",
+    "label": "Five-day war between Russia and Georgia; Russia then recognises Abkhazia and South Ossetia",
+    "src": "https://www.bbc.com/news/world-europe-18269210"
+   },
+   "roots": {
+    "date": "1989-11",
+    "label": "South Ossetia declares autonomy from Soviet Georgia, triggering months of fighting",
+    "src": "https://www.rferl.org/a/Conflict_Between_Georgia_And_South_Ossetia/1189587.html"
+   },
+   "notes": "ICJ: https://www.icj-cij.org/case/140. Georgia's foreign ministry calls the regions Russian-occupied (a government statement, not the resolution text). The final adopted text and its number were not obtained. OWNER DECISION: fighting was not continuous (ceasefires 1992-94 until 2008), so start could instead be 2008-08. RFE/RL itself gives fighting from November 1989 and a new conflict from December 1990."
+  },
+  {
+   "id": "transnistria-moldova",
+   "finding": {
+    "found": true,
+    "side": "b",
+    "text": "General Assembly resolution 72/282 (22 June 2018) says stationing the Operational Group of Russian Forces without Moldova's consent is a matter of deep concern and urges Russia to withdraw it.",
+    "quote": "Urges the Russian Federation to complete, unconditionally and without further delay, the orderly withdrawal of the Operational Group of Russian Forces",
+    "src": "https://documents.un.org/api/symbol/access?l=en&s=A/RES/72/282",
+    "latest": "A/RES/72/282 (22 June 2018); no later resolution on the withdrawal was found",
+    "latestSrc": "https://documents.un.org/api/symbol/access?l=en&s=A/RES/72/282"
+   },
+   "start": {
+    "date": "1992-03-02",
+    "label": "War between Moldovan forces and Transnistrian separatists breaks out around Dubasari; ceasefire on 21 July 1992",
+    "src": "https://www.veridica.ro/en/analyses/30-years-since-the-war-in-transnistria-a-chronology-of-fighting-and-truce"
+   },
+   "phase": null,
+   "roots": {
+    "date": "1990-09-02",
+    "label": "A Transnistrian Moldovan Republic is proclaimed in Tiraspol",
+    "src": "https://www.osce.org/files/f/documents/4/3/42308.pdf"
+   },
+   "notes": "The wording is 'urges', not 'demands', and does not use 'occupation' or 'aggression'; it is a demand that a named state withdraw in substance. First armed clashes were on 2 November 1990 (OSCE factsheet)."
+  },
+  {
+   "id": "dr-congo-afc-m23-conflict",
+   "finding": {
+    "found": true,
+    "side": "b",
+    "text": "Security Council resolution 2808 (December 2025) demands that the Rwanda Defence Forces stop supporting M23 and withdraw from DR Congo.",
+    "quote": "further demands their withdrawal from the DRC territory",
+    "src": "https://documents.un.org/api/symbol/access?l=en&s=S/RES/2808(2025)",
+    "latest": "SC 2845 (18 December 2026) extends MONUSCO and again calls on Rwanda to withdraw its troops (press report; text not yet online)",
+    "latestSrc": "https://aljazeera.com/news/2026/12/19/un-extends-peacekeeping-mission-in-dr-congo-for-a-year"
+   },
+   "rwanda": {
+    "named": true,
+    "quote": "Calls on the Rwanda Defence Forces to cease support to the M23 and immediately withdraw from DRC territory without preconditions",
+    "src": "https://documents.un.org/api/symbol/access?l=en&s=S/RES/2773(2025)",
+    "date": "2025-02-21"
+   },
+   "start": {
+    "date": "2021-11",
+    "label": "M23 ends years of dormancy with attacks on Congolese army and park ranger positions",
+    "src": "https://documents.un.org/api/symbol/access?s=S/2022/479&l=en"
+   },
+   "phase": {
+    "date": "2025-01",
+    "label": "M23, with Rwandan forces, takes Goma, followed by Bukavu in February",
+    "src": "https://documents.un.org/api/symbol/access?s=S/RES/2773(2025)&l=en"
+   },
+   "roots": {
+    "date": "2013",
+    "label": "The earlier M23 rebellion is defeated and the group dissolved by agreement; it begins rebuilding in 2017",
+    "src": "https://documents.un.org/api/symbol/access?s=S/2022/479&l=en"
+   },
+   "notes": "The resolutions name Rwanda, which supports side b; they do not use 'aggression' or 'occupation' about it. OWNER DECISION: whether a demand aimed at a backer counts for side b (currently red). Roots could be dated earlier (2012 rebellion or the 1990s), not sourced here."
+  }
+ ]
+}

@@ -1,0 +1,368 @@
+{
+ "job": "F3",
+ "items": [
+  {
+   "id": "us-intervention-in-venezuela",
+   "ask": "finding",
+   "current": [
+    {
+     "name": "US intervention in Venezuela",
+     "countries": [
+      "Venezuela"
+     ],
+     "start": {
+      "date": "2026-01-03",
+      "label": "US forces strike Caracas and capture Nicolas Maduro (Operation Absolute Resolve)",
+      "src": "https://www.wlrn.org/americas/2026-01-03/a-timeline-of-the-us-militarys-buildup-and-strikes-against-venezuela-leading-to-maduros-capture"
+     },
+     "roots": {
+      "date": "2025-09-02",
+      "label": "first US strike on an alleged drug boat, the start of the US military campaign against Venezuela-linked targets",
+      "src": "https://www.wlrn.org/americas/2026-01-03/a-timeline-of-the-us-militarys-buildup-and-strikes-against-venezuela-leading-to-maduros-capture"
+     },
+     "phase": {
+      "date": "2026-03-05",
+      "label": "US and Venezuela re-establish diplomatic relations; interim president Delcy Rodriguez recognised by the US on 2026-03-08",
+      "src": "https://www.euaa.europa.eu/venezuela-country-focus/18-aftermath-us-intervention"
+     },
+     "summary": "The United States carried out a military operation in Caracas on 3 January 2026 that captured President Nicolas Maduro and his wife, who were flown to New York. Delcy Rodriguez was sworn in as interim president, and the US and Venezuela restored diplomatic relations in March 2026. Elections have not been scheduled; an interim government figure said in April 2026 they would be held when the time is right.",
+     "sides": [
+      {
+       "id": "a",
+       "role": "grey1",
+       "parties": [
+        "United States armed forces"
+       ]
+      },
+      {
+       "id": "b",
+       "role": "grey2",
+       "parties": [
+        "Venezuelan armed forces and government"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "iran-israel-united-states-war",
+   "ask": "finding; also the state of hostilities in December 2026: `summary` with summarySrc",
+   "current": [
+    {
+     "name": "Iran–Israel–United States war",
+     "countries": [
+      "Iran",
+      "United Arab Emirates",
+      "Israel",
+      "Kuwait",
+      "Iraq",
+      "Lebanon",
+      "Bahrain",
+      "Saudi Arabia",
+      "Jordan",
+      "Oman",
+      "Sri Lanka",
+      "Syria"
+     ],
+     "start": {
+      "date": "2026-02-28",
+      "label": "US and Israeli strikes on Iran begin (UN experts: unlawful operations from 28 February to early April 2026)",
+      "src": "https://www.globalsecurity.org/wmd/library/news/iran/2026/07/iran-260724-ohchr01.htm"
+     },
+     "roots": null,
+     "phase": {
+      "date": "2026-04-07",
+      "label": "two-week US–Israel–Iran ceasefire agreed; Israel says it does not cover Lebanon",
+      "src": "https://www.clickondetroit.com/news/world/2026/04/08/the-latest-trump-pulls-back-on-threats-as-us-israel-and-iran-reach-a-2-week-ceasefire-deal/"
+     },
+     "summary": "The United States and Israel fought Iran from late February 2026, and a two-week ceasefire was agreed in early April 2026. A later memorandum of understanding between the United States and Iran was reported, but the search did not establish its implementation or the state of hostilities in December 2026. A UN fact-finding mission on Iran (September 2026) found reasonable grounds to believe the United States committed war crimes in 2026 airstrikes that killed at least 178 civilians.",
+     "sides": [
+      {
+       "id": "a",
+       "role": "grey1",
+       "parties": [
+        "Government of Iran"
+       ]
+      },
+      {
+       "id": "b",
+       "role": "grey2",
+       "parties": [
+        "Government of Israel",
+        "Government of United States of America"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "united-kingdom-and-united-states-vs-houthi-run-government-of-yemen-north-yemen",
+   "ask": "finding, start, phase",
+   "current": [
+    {
+     "name": "United Kingdom and United States vs Houthi-run Government of Yemen (North Yemen)",
+     "countries": [
+      "Yemen"
+     ],
+     "start": {
+      "date": "2023-12-31",
+      "label": "UCDP conflict start: US and UK strikes on Houthi targets",
+      "src": "https://ucdp.uu.se/conflict/16099"
+     },
+     "roots": null,
+     "phase": null,
+     "summary": "UCDP records a 2025 interstate conflict between the United Kingdom and the United States, with allies listed as second-party supporters, and the Houthi-run Government of Yemen (North Yemen). Houthi attacks on Saudi Arabia and shipping resumed in 2026, and government forces and a Saudi-led coalition have struck Houthi-held areas since autumn 2026. These 2026 events are not confirmed as part of this UCDP entry.",
+     "sides": [
+      {
+       "id": "a",
+       "role": "grey1",
+       "parties": [
+        "United Kingdom",
+        "United States"
+       ]
+      },
+      {
+       "id": "b",
+       "role": "grey2",
+       "parties": [
+        "Houthis (Ansar Allah)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "israel-and-yemen-houthi-controlled-yemen-strikes-and-missile-attacks",
+   "ask": "finding, start",
+   "current": [
+    {
+     "name": "Israel and Yemen (Houthi-controlled Yemen) strikes and missile attacks",
+     "countries": [
+      "Israel",
+      "Yemen"
+     ],
+     "start": {
+      "date": "2024-12-26",
+      "label": "UCDP record start for this interstate conflict; the wider Houthi-Israel exchange predates it",
+      "src": "https://ucdp.uu.se/conflict/16470"
+     },
+     "roots": null,
+     "phase": null,
+     "summary": "Israel and the Houthi-run authorities in Yemen have exchanged missile and air strikes. In September 2026 Al Jazeera, citing Yemen's state-run Saba agency, reported a Houthi missile strike on a road south of Taiz that killed at least four civilians, and Times of Israel reported Houthi strikes on the besieged city of Taiz in the same period.",
+     "sides": [
+      {
+       "id": "a",
+       "role": "grey1",
+       "parties": [
+        "Israel"
+       ]
+      },
+      {
+       "id": "b",
+       "role": "grey2",
+       "parties": [
+        "Houthi authorities (Ansar Allah), recorded by UCDP as Government of Yemen (North Yemen)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cambodia-thailand-border-conflict",
+   "ask": "finding, start, phase",
+   "current": [
+    {
+     "name": "Cambodia–Thailand border conflict",
+     "countries": [
+      "Thailand",
+      "Cambodia"
+     ],
+     "start": {
+      "date": "2025-07-24",
+      "label": "clashes near the Ta Moan Thom temple area on the disputed border",
+      "src": "https://www.aljazeera.com/news/2025/7/24/thai-military-reports-clash-with-cambodian-troops-at-disputed-border-area"
+     },
+     "roots": {
+      "date": "1975-12-15",
+      "label": "UCDP-recorded start of the dispute",
+      "src": "https://ucdp.uu.se/conflict/294"
+     },
+     "phase": {
+      "date": "2025-12-08",
+      "label": "fighting resumes; Thailand launches air strikes along the border",
+      "src": "https://www.aljazeera.com/news/2025/12/8/thailand-launches-air-raids-along-border-with-cambodia-after-deadly-clashes"
+     },
+     "summary": "Thailand and Cambodia fight over undemarcated sections of their 817 km land border, with clashes and Thai air strikes in 2025. A ceasefire was agreed on 27 December 2025 under which both sides keep current troop positions. Military officials held talks in late November 2026, and the ceasefire was reported to be holding, though ASEAN has warned it is fragile.",
+     "sides": [
+      {
+       "id": "a",
+       "role": "grey1",
+       "parties": [
+        "Cambodia"
+       ]
+      },
+      {
+       "id": "b",
+       "role": "grey2",
+       "parties": [
+        "Thailand"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "india-pakistan-conflict-operation-sindoor-may-2025",
+   "ask": "finding, start, phase, roots",
+   "current": [
+    {
+     "name": "India-Pakistan conflict (Operation Sindoor, May 2025)",
+     "countries": [
+      "India",
+      "Pakistan"
+     ],
+     "start": {
+      "date": "1948-12-31",
+      "label": "UCDP dates the conflict from 1948 (India-Pakistan dispute over Kashmir)",
+      "src": "https://ucdp.uu.se/conflict/218"
+     },
+     "roots": null,
+     "phase": {
+      "date": "2025-05-07",
+      "label": "India launches Operation Sindoor strikes on Pakistan; fighting lasts until a ceasefire on 2025-05-10",
+      "src": "https://aljazeera.com/news/2025/5/10/india-and-pakistan-agree-ceasefire-what-does-it-mean"
+     },
+     "summary": "India and Pakistan exchanged strikes, shelling and drone attacks from 7 to 10 May 2025 after an attack in Pahalgam that India blamed on Pakistan, which Pakistan denies. A ceasefire took effect on 10 May 2025 after US mediation, and the two governments describe the outcome differently.",
+     "sides": [
+      {
+       "id": "a",
+       "role": "grey1",
+       "parties": [
+        "India"
+       ]
+      },
+      {
+       "id": "b",
+       "role": "grey2",
+       "parties": [
+        "Pakistan"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "afghanistan-pakistan-border-conflict",
+   "ask": "finding, start, phase",
+   "current": [
+    {
+     "name": "Afghanistan-Pakistan border conflict",
+     "countries": [
+      "Afghanistan",
+      "Pakistan"
+     ],
+     "start": {
+      "date": "2026-02",
+      "label": "cross-border clashes and Pakistani airstrikes escalate in late February 2026; Pakistan's defence minister calls it 'open war'",
+      "src": "https://www.aljazeera.com/news/2026/2/24/fresh-afghan-pakistani-border-clashes-follow-deadly-strikes"
+     },
+     "roots": {
+      "date": "2025-10",
+      "label": "earlier clashes and an October 2025 ceasefire welcomed by the UN",
+      "src": "https://news.un.org/en/story/2025/10/1166118"
+     },
+     "phase": null,
+     "summary": "Afghan and Pakistani forces have fought cross-border clashes and airstrikes since late February 2026; Pakistan describes its strikes as targeting militants sheltering in Afghanistan. UNAMA reported at least 372 Afghan civilians killed in January to March 2026. Ceasefire talks in China in early April 2026 reportedly led both sides to avoid escalation.",
+     "sides": [
+      {
+       "id": "a",
+       "role": "grey1",
+       "parties": [
+        "Afghanistan (Taliban de facto authorities)"
+       ]
+      },
+      {
+       "id": "b",
+       "role": "grey2",
+       "parties": [
+        "Pakistan (military)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "iran-kurdistan",
+   "ask": "start, phase, roots",
+   "current": [
+    {
+     "name": "Iran: Kurdistan",
+     "countries": [
+      "Iraq",
+      "Iran"
+     ],
+     "start": null,
+     "roots": null,
+     "phase": null,
+     "summary": "Iranian Kurdish opposition groups have clashed with Iran's Islamic Revolutionary Guard Corps in western Iran since mid-2026, including an ambush near Piranshahr in which KDPI fighters were reported killed. Drone strikes on KDPI positions in Iraq's Kurdistan Region (Erbil province) have been reported. Casualty figures are disputed and unverified.",
+     "sides": [
+      {
+       "id": "a",
+       "role": "grey1",
+       "parties": [
+        "Government of Iran (IRGC)"
+       ]
+      },
+      {
+       "id": "b",
+       "role": "grey2",
+       "parties": [
+        "Kurdistan Democratic Party of Iran (KDPI)",
+        "Party for a Free Life in Kurdistan (PJAK), armed wing YRK"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "katanga-mai-mai-insurgency-dr-congo",
+   "ask": "start, phase, roots",
+   "current": [
+    {
+     "name": "Katanga Mai-Mai insurgency (DR Congo)",
+     "countries": [
+      "DR Congo"
+     ],
+     "start": null,
+     "roots": null,
+     "phase": null,
+     "summary": "Government forces of the DR Congo fight Mai-Mai militias in Katanga, a loose network of militias that UCDP describes as advocating an independent Katanga. In 2026 militia attacks were reported in Haut-Katanga and Haut-Lomami, including an attack on the Upemba National Park headquarters at Lusinga (Mitwaba) in March, and the government reported a resurgence of Mai-Mai attacks in September 2026.",
+     "sides": [
+      {
+       "id": "a",
+       "role": "blue",
+       "parties": [
+        "Government of DR Congo (FARDC)"
+       ]
+      },
+      {
+       "id": "b",
+       "role": "red",
+       "parties": [
+        "Mai Mai Kata Katanga"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,282 @@
+{
+ "iso3": "CHL",
+ "country": "Chile",
+ "referendum": {
+  "name": "2023 Chilean constitutional referendum",
+  "date": "2023-12-17",
+  "question": "Are you for or against the text of the New Constitution?",
+  "turnout": 84.57,
+  "rule": "",
+  "outcome": "rejected",
+  "others": [],
+  "context": "",
+  "contextSource": "",
+  "newerUncertified": "",
+  "certified": "2024-01-10, Electoral Qualification Tribunal (TRICEL)",
+  "sourceType": "official",
+  "national": [
+   {
+    "party": "Yes",
+    "short": "Yes",
+    "pct": 44.21,
+    "votes": 5472375
+   },
+   {
+    "party": "No",
+    "short": "No",
+    "pct": 55.79,
+    "votes": 6905483
+   }
+  ],
+  "regions": {
+   "CL-TA": {
+    "total": 193721,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 46.65,
+      "votes": 90366
+     },
+     {
+      "short": "No",
+      "pct": 53.35,
+      "votes": 103355
+     }
+    ]
+   },
+   "CL-AN": {
+    "total": 373988,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 40.8,
+      "votes": 152590
+     },
+     {
+      "short": "No",
+      "pct": 59.2,
+      "votes": 221398
+     }
+    ]
+   },
+   "CL-AT": {
+    "total": 193014,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 38.6,
+      "votes": 74496
+     },
+     {
+      "short": "No",
+      "pct": 61.4,
+      "votes": 118518
+     }
+    ]
+   },
+   "CL-CO": {
+    "total": 530516,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 40.05,
+      "votes": 212467
+     },
+     {
+      "short": "No",
+      "pct": 59.95,
+      "votes": 318049
+     }
+    ]
+   },
+   "CL-VS": {
+    "total": 1342071,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 40.9,
+      "votes": 548873
+     },
+     {
+      "short": "No",
+      "pct": 59.1,
+      "votes": 793198
+     }
+    ]
+   },
+   "CL-LI": {
+    "total": 694287,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 44.28,
+      "votes": 307444
+     },
+     {
+      "short": "No",
+      "pct": 55.72,
+      "votes": 386843
+     }
+    ]
+   },
+   "CL-ML": {
+    "total": 788562,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 50.6,
+      "votes": 398999
+     },
+     {
+      "short": "No",
+      "pct": 49.4,
+      "votes": 389563
+     }
+    ]
+   },
+   "CL-BI": {
+    "total": 1125360,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 48.37,
+      "votes": 544300
+     },
+     {
+      "short": "No",
+      "pct": 51.63,
+      "votes": 581060
+     }
+    ]
+   },
+   "CL-AR": {
+    "total": 707423,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 53.46,
+      "votes": 378173
+     },
+     {
+      "short": "No",
+      "pct": 46.54,
+      "votes": 329250
+     }
+    ]
+   },
+   "CL-LL": {
+    "total": 606860,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 48.26,
+      "votes": 292898
+     },
+     {
+      "short": "No",
+      "pct": 51.74,
+      "votes": 313962
+     }
+    ]
+   },
+   "CL-AI": {
+    "total": 65920,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 45.29,
+      "votes": 29857
+     },
+     {
+      "short": "No",
+      "pct": 54.71,
+      "votes": 36063
+     }
+    ]
+   },
+   "CL-MA": {
+    "total": 110504,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 40.12,
+      "votes": 44332
+     },
+     {
+      "short": "No",
+      "pct": 59.88,
+      "votes": 66172
+     }
+    ]
+   },
+   "CL-RM": {
+    "total": 4807857,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 41.13,
+      "votes": 1977452
+     },
+     {
+      "short": "No",
+      "pct": 58.87,
+      "votes": 2830405
+     }
+    ]
+   },
+   "CL-LR": {
+    "total": 285647,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 46.42,
+      "votes": 132611
+     },
+     {
+      "short": "No",
+      "pct": 53.58,
+      "votes": 153036
+     }
+    ]
+   },
+   "CL-AP": {
+    "total": 143248,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 45.72,
+      "votes": 65493
+     },
+     {
+      "short": "No",
+      "pct": 54.28,
+      "votes": 77755
+     }
+    ]
+   },
+   "CL-NB": {
+    "total": 371898,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 56.11,
+      "votes": 208672
+     },
+     {
+      "short": "No",
+      "pct": 43.89,
+      "votes": 163226
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://tribunalcalificador.cl/wp-content/uploads/2024/01/Resultados-definitivos-Plebiscito-Constitucional-2023.xlsx",
+   "https://tribunalcalificador.cl/wp-content/uploads/2024/01/Acta_de_proclamacion_Plebiscito_2023.pdf"
+  ],
+  "notes": "Yes = 'A favor', No = 'En contra'. Final results workbook and proclamation act of the TRICEL. National totals include votes abroad (36982 valid), which are in no region. Turnout = 13028652 votes of 15406352 registered; voting was compulsory. Blank and null ballots 650794 (5.0% of ballots). No later national plebiscite found."
+ },
+ "referendum_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

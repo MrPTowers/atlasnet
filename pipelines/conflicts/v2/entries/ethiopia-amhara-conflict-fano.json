@@ -1,0 +1,91 @@
+{
+ "id": "ethiopia-amhara-conflict-fano",
+ "aliases": [],
+ "ucdp": [
+  16069
+ ],
+ "name": "Ethiopia: Amhara war (Fano)",
+ "type": "intrastate",
+ "countries": [
+  "Ethiopia"
+ ],
+ "centre": [
+  38.0,
+  11.5
+ ],
+ "start": {
+  "date": "2023-05-25",
+  "label": "fighting between federal forces and Fano in Amhara begins (UCDP start date)",
+  "src": "https://ucdp.uu.se/conflict/16069"
+ },
+ "roots": null,
+ "phase": null,
+ "summary": "Federal Ethiopian forces and Fano, a loose network of Amhara militias, have fought in the Amhara region since 2023, and the UK guidance says the fighting spread across the region. Late 2025 saw Fano seize areas of North Wollo, and drone strikes on displaced people's camps in Amhara killed civilians in October 2026, according to press reports. WHO warned in November 2026 that attacks in northern Ethiopia were pushing the health system toward collapse.",
+ "summarySrc": [
+  "https://ucdp.uu.se/conflict/16069",
+  "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/11/02/ethiopia-attacks-kill-civilians-as-health-system-nears-collapse-who-chief-says/"
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "role": "blue",
+   "basis": "The General Assembly accepted the credentials of Ethiopia's government for its 80th session (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "Government of Ethiopia",
+     "n": "Ethiopia",
+     "kind": "state",
+     "src": "https://ucdp.uu.se/conflict/16069"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "role": "red",
+   "basis": "Armed group fighting the government that holds Ethiopia's UN seat (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "Fano",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://ucdp.uu.se/conflict/16069"
+    }
+   ]
+  }
+ ],
+ "backers": [],
+ "support": [],
+ "casualties": [],
+ "control": {
+  "method": "admin1",
+  "asOf": "2026-11-25",
+  "rest": null,
+  "restSrc": null,
+  "srcName": "ACCORD (Austrian Red Cross) COI report: Ethiopia - Amhara, Nov 2026, section 2.3 Territorial Control",
+  "src": "https://www.ecoi.net/en/file/local/2147615/ACCORD_Amhara_November2026.pdf",
+  "licence": null,
+  "areas": [
+   {
+    "side": null,
+    "kind": "contested",
+    "sides": [
+     "a",
+     "b"
+    ],
+    "regions": [
+     "ET-AM"
+    ]
+   }
+  ]
+ },
+ "sources": [
+  "https://ucdp.uu.se/conflict/16069",
+  "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/11/02/ethiopia-attacks-kill-civilians-as-health-system-nears-collapse-who-chief-says/",
+  "https://allafrica.com/stories/202610300088.html"
+ ],
+ "frozenBasis": null,
+ "checked": "2026-12-05",
+ "notes": null
+}

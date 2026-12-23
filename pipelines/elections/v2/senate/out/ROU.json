@@ -1,0 +1,2931 @@
+{
+ "iso3": "ROU",
+ "country": "Romania",
+ "senate": {
+  "name": "2024 Romanian Senate election",
+  "date": "2024-12-01",
+  "body": "Senate",
+  "vote": "Party-list vote (separate Senate ballot)",
+  "scope": "all 136 seats (134 filled)",
+  "notUp": [],
+  "flags": [],
+  "newerUncertified": "",
+  "certified": "2024-12-07, Central Electoral Bureau (BEC) final results",
+  "sourceType": "wikipedia",
+  "national": [
+   {
+    "party": "Social Democratic Party",
+    "short": "PSD",
+    "pct": 22.3,
+    "votes": 2065087,
+    "color": "#FF3300"
+   },
+   {
+    "party": "Alliance for the Union of Romanians",
+    "short": "AUR",
+    "pct": 18.3,
+    "votes": 1694705,
+    "color": "#FCB21F"
+   },
+   {
+    "party": "National Liberal Party",
+    "short": "PNL",
+    "pct": 14.28,
+    "votes": 1322468,
+    "color": "#FDE000"
+   },
+   {
+    "party": "Save Romania Union",
+    "short": "USR",
+    "pct": 12.26,
+    "votes": 1134831,
+    "color": "#00AAE7"
+   },
+   {
+    "party": "S.O.S. Romania",
+    "short": "SOS",
+    "pct": 7.76,
+    "votes": 718409,
+    "color": "#4DA9DA"
+   },
+   {
+    "party": "Party of Young People",
+    "short": "POT",
+    "pct": 6.39,
+    "votes": 591927,
+    "color": "#330099"
+   },
+   {
+    "party": "Democratic Union of Hungarians in Romania",
+    "short": "UDMR",
+    "pct": 6.38,
+    "votes": 590783,
+    "color": "#00833E"
+   },
+   {
+    "party": "Health Education Nature Sustainability Party",
+    "short": "Health Education Nature Sustainability Party",
+    "pct": 2.84,
+    "votes": 263173,
+    "color": "#A2DA5A"
+   },
+   {
+    "party": "Force of the Right",
+    "short": "Force of the Right",
+    "pct": 1.88,
+    "votes": 173703,
+    "color": "#08510A"
+   },
+   {
+    "party": "United Social Democratic Party",
+    "short": "United Social Democratic Party",
+    "pct": 1.78,
+    "votes": 164659,
+    "color": "#008000"
+   },
+   {
+    "party": "Renewing Romania's European Project",
+    "short": "Renewing Romania's European Project",
+    "pct": 1.37,
+    "votes": 126408,
+    "color": "#C40075"
+   },
+   {
+    "party": "Justice and Respect in Europe for All Party",
+    "short": "Justice and Respect in Europe for All Party",
+    "pct": 1.24,
+    "votes": 114500,
+    "color": "#1BBFFF"
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 3.23,
+    "votes": 299304,
+    "color": "#5B636B"
+   }
+  ],
+  "regions": {
+   "RO-SM": {
+    "total": 137786,
+    "results": [
+     {
+      "short": "PSD",
+      "pct": 14.42,
+      "votes": 19863
+     },
+     {
+      "short": "AUR",
+      "pct": 10.18,
+      "votes": 14023
+     },
+     {
+      "short": "PNL",
+      "pct": 12.66,
+      "votes": 17442
+     },
+     {
+      "short": "USR",
+      "pct": 5.65,
+      "votes": 7791
+     },
+     {
+      "short": "SOS",
+      "pct": 3.69,
+      "votes": 5087
+     },
+     {
+      "short": "POT",
+      "pct": 3.85,
+      "votes": 5311
+     },
+     {
+      "short": "UDMR",
+      "pct": 42.01,
+      "votes": 57884
+     },
+     {
+      "short": "Health Education Nature Sustainability Party",
+      "pct": 1.33,
+      "votes": 1826
+     },
+     {
+      "short": "Force of the Right",
+      "pct": 1.26,
+      "votes": 1740
+     },
+     {
+      "short": "United Social Democratic Party",
+      "pct": 1.49,
+      "votes": 2054
+     },
+     {
+      "short": "Renewing Romania's European Project",
+      "pct": 0.47,
+      "votes": 643
+     },
+     {
+      "short": "Justice and Respect in Europe for All Party",
+      "pct": 0.69,
+      "votes": 948
+     },
+     {
+      "short": "Others",
+      "pct": 2.3,
+      "votes": 3174
+     }
+    ]
+   },
+   "RO-AR": {
+    "total": 180703,
+    "results": [
+     {
+      "short": "PSD",
+      "pct": 15.79,
+      "votes": 28540
+     },
+     {
+      "short": "AUR",
+      "pct": 23.68,
+      "votes": 42784
+     },
+     {
+      "short": "PNL",
+      "pct": 20.2,
+      "votes": 36494
+     },
+     {
+      "short": "USR",
+      "pct": 8.72,
+      "votes": 15751
+     },
+     {
+      "short": "SOS",
+      "pct": 7.67,
+      "votes": 13853
+     },
+     {
+      "short": "POT",
+      "pct": 7.14,
+      "votes": 12900
+     },
+     {
+      "short": "UDMR",
+      "pct": 7.15,
+      "votes": 12928
+     },
+     {
+      "short": "Health Education Nature Sustainability Party",
+      "pct": 2.65,
+      "votes": 4781
+     },
+     {
+      "short": "Force of the Right",
+      "pct": 1.14,
+      "votes": 2056
+     },
+     {
+      "short": "United Social Democratic Party",
+      "pct": 0.84,
+      "votes": 1516
+     },
+     {
+      "short": "Renewing Romania's European Project",
+      "pct": 0.67,
+      "votes": 1216
+     },
+     {
+      "short": "Justice and Respect in Europe for All Party",
+      "pct": 0.81,
+      "votes": 1459
+     },
+     {
+      "short": "Others",
+      "pct": 3.56,
+      "votes": 6425
+     }
+    ]
+   },
+   "RO-BH": {
+    "total": 276538,
+    "results": [
+     {
+      "short": "PSD",
+      "pct": 13.29,
+      "votes": 36751
+     },
+     {
+      "short": "AUR",
+      "pct": 10.9,
+      "votes": 30137
+     },
+     {
+      "short": "PNL",
+      "pct": 36.88,
+      "votes": 101994
+     },
+     {
+      "short": "USR",
+      "pct": 2.41,
+      "votes": 6673
+     },
+     {
+      "short": "SOS",
+      "pct": 3.61,
+      "votes": 9987
+     },
+     {
+      "short": "POT",
+      "pct": 3.9,
+      "votes": 10781
+     },
+     {
+      "short": "UDMR",
+      "pct": 22.73,
+      "votes": 62857
+     },
+     {
+      "short": "Health Education Nature Sustainability Party",
+      "pct": 0.99,
+      "votes": 2726
+     },
+     {
+      "short": "Force of the Right",
+      "pct": 0.67,
+      "votes": 1862
+     },
+     {
+      "short": "United Social Democratic Party",
+      "pct": 1.81,
+      "votes": 4997
+     },
+     {
+      "short": "Renewing Romania's European Project",
+      "pct": 0.21,
+      "votes": 570
+     },
+     {
+      "short": "Justice and Respect in Europe for All Party",
+      "pct": 0.25,
+      "votes": 692
+     },
+     {
+      "short": "Others",
+      "pct": 2.35,
+      "votes": 6511
+     }
+    ]
+   },
+   "RO-TM": {
+    "total": 303799,
+    "results": [
+     {
+      "short": "PSD",
+      "pct": 18.42,
+      "votes": 55961
+     },
+     {
+      "short": "AUR",
+      "pct": 18.93,
+      "votes": 57496
+     },
+     {
+      "short": "PNL",
+      "pct": 12.97,
+      "votes": 39398
+     },
+     {
+      "short": "USR",
+      "pct": 20.08,
+      "votes": 60995
+     },
+     {
+      "short": "SOS",
+      "pct": 7.22,
+      "votes": 21947
+     },
+     {
+      "short": "POT",
+      "pct": 6.77,
+      "votes": 20580
+     },
+     {
+      "short": "UDMR",
+      "pct": 3.11,
+      "votes": 9458
+     },
+     {
+      "short": "Health Education Nature Sustainability Party",
+      "pct": 2.99,
+      "votes": 9091
+     },
+     {
+      "short": "Force of the Right",
+      "pct": 2.06,
+      "votes": 6252
+     },
+     {
+      "short": "United Social Democratic Party",
+      "pct": 1.74,
+      "votes": 5298
+     },
+     {
+      "short": "Renewing Romania's European Project",
+      "pct": 1.29,
+      "votes": 3914
+     },
+     {
+      "short": "Justice and Respect in Europe for All Party",
+      "pct": 1.03,
+      "votes": 3117
+     },
+     {
+      "short": "Others",
+      "pct": 3.39,
+      "votes": 10292
+     }
+    ]
+   },
+   "RO-MH": {
+    "total": 112723,
+    "results": [
+     {
+      "short": "PSD",
+      "pct": 40.68,
+      "votes": 45855
+     },
+     {
+      "short": "AUR",
+      "pct": 20.41,
+      "votes": 23012
+     },
+     {
+      "short": "PNL",
+      "pct": 16.75,
+      "votes": 18886
+     },
+     {
+      "short": "USR",
+      "pct": 5.11,
+      "votes": 5761
+     },
+     {
+      "short": "SOS",
+      "pct": 5.58,
+      "votes": 6288
+     },
+     {
+      "short": "POT",
+      "pct": 5.3,
+      "votes": 5977
+     },
+     {
+      "short": "UDMR",
+      "pct": 0.27,
+      "votes": 302
+     },
+     {
+      "short": "Force of the Right",
+      "pct": 0.95,
+      "votes": 1075
+     },
+     {
+      "short": "United Social Democratic Party",
+      "pct": 1.24,
+      "votes": 1393
+     },
+     {
+      "short": "Renewing Romania's European Project",
+      "pct": 0.72,
+      "votes": 808
+     },
+     {
+      "short": "Justice and Respect in Europe for All Party",
+      "pct": 0.51,
+      "votes": 579
+     },
+     {
+      "short": "Others",
+      "pct": 2.47,
+      "votes": 2787
+     }
+    ]
+   },
+   "RO-DJ": {
+    "total": 276486,
+    "results": [
+     {
+      "short": "PSD",
+      "pct": 41.45,
+      "votes": 114596
+     },
+     {
+      "short": "AUR",
+      "pct": 17.94,
+      "votes": 49607
+     },
+     {
+      "short": "PNL",
+      "pct": 11.87,
+      "votes": 32830
+     },
+     {
+      "short": "USR",
+      "pct": 9.19,
+      "votes": 25418
+     },
+     {
+      "short": "SOS",
+      "pct": 4.58,
+      "votes": 12676
+     },
+     {
+      "short": "POT",
+      "pct": 6.29,
+      "votes": 17404
+     },
+     {
+      "short": "UDMR",
+      "pct": 0.43,
+      "votes": 1194
+     },
+     {
+      "short": "Health Education Nature Sustainability Party",
+      "pct": 2.42,
+      "votes": 6687
+     },
+     {
+      "short": "Force of the Right",
+      "pct": 1.43,
+      "votes": 3952
+     },
+     {
+      "short": "Renewing Romania's European Project",
+      "pct": 0.87,
+      "votes": 2402
+     },
+     {
+      "short": "Justice and Respect in Europe for All Party",
+      "pct": 0.74,
+      "votes": 2051
+     },
+     {
+      "short": "Others",
+      "pct": 2.77,
+      "votes": 7669
+     }
+    ]
+   },
+   "RO-CL": {
+    "total": 108461,
+    "results": [
+     {
+      "short": "PSD",
+      "pct": 30.87,
+      "votes": 33480
+     },
+     {
+      "short": "AUR",
+      "pct": 20.81,
+      "votes": 22571
+     },
+     {
+      "short": "PNL",
+      "pct": 17.33,
+      "votes": 18792
+     },
+     {
+      "short": "USR",
+      "pct": 6.99,
+      "votes": 7582
+     },
+     {
+      "short": "SOS",
+      "pct": 8.22,
+      "votes": 8911
+     },
+     {
+      "short": "POT",
+      "pct": 5.96,
+      "votes": 6463
+     },
+     {
+      "short": "UDMR",
+      "pct": 0.29,
+      "votes": 313
+     },
+     {
+      "short": "Force of the Right",
+      "pct": 1.28,
+      "votes": 1385
+     },
+     {
+      "short": "United Social Democratic Party",
+      "pct": 2.51,
+      "votes": 2726
+     },
+     {
+      "short": "Renewing Romania's European Project",
+      "pct": 1.03,
+      "votes": 1119
+     },
+     {
+      "short": "Justice and Respect in Europe for All Party",
+      "pct": 1.23,
+      "votes": 1336
+     },
+     {
+      "short": "Others",
+      "pct": 3.49,
+      "votes": 3783
+     }
+    ]
+   },
+   "RO-TR": {
+    "total": 132912,
+    "results": [
+     {
+      "short": "PSD",
+      "pct": 41.6,
+      "votes": 55294
+     },
+     {
+      "short": "AUR",
+      "pct": 19.1,
+      "votes": 25382
+     },
+     {
+      "short": "PNL",
+      "pct": 14.61,
+      "votes": 19421
+     },
+     {
+      "short": "USR",
+      "pct": 5.42,
+      "votes": 7200
+     },
+     {
+      "short": "SOS",
+      "pct": 6.71,
+      "votes": 8925
+     },
+     {
+      "short": "UDMR",
+      "pct": 0.17,
+      "votes": 231
+     },
+     {
+      "short": "Health Education Nature Sustainability Party",
+      "pct": 1.74,
+      "votes": 2312
+     },
+     {
+      "short": "Force of the Right",
+      "pct": 2.04,
+      "votes": 2713
+     },
+     {
+      "short": "United Social Democratic Party",
+      "pct": 3.62,
+      "votes": 4805
+     },
+     {
+      "short": "Renewing Romania's European Project",
+      "pct": 0.41,
+      "votes": 541
+     },
+     {
+      "short": "Justice and Respect in Europe for All Party",
+      "pct": 0.72,
+      "votes": 954
+     },
+     {
+      "short": "Others",
+      "pct": 3.86,
+      "votes": 5134
+     }
+    ]
+   },
+   "RO-GR": {
+    "total": 104763,
+    "results": [
+     {
+      "short": "PSD",
+      "pct": 20.49,
+      "votes": 21466
+     },
+     {
+      "short": "AUR",
+      "pct": 20.12,
+      "votes": 21081
+     },
+     {
+      "short": "PNL",
+      "pct": 35.33,
+      "votes": 37010
+     },
+     {
+      "short": "USR",
+      "pct": 5.97,
+      "votes": 6254
+     },
+     {
+      "short": "SOS",
+      "pct": 8.3,
+      "votes": 8699
+     },
+     {
+      "short": "UDMR",
+      "pct": 0.27,
+      "votes": 282
+     },
+     {
+      "short": "Force of the Right",
+      "pct": 1.18,
+      "votes": 1241
+     },
+     {
+      "short": "United Social Democratic Party",
+      "pct": 1.86,
+      "votes": 1950
+     },
+     {
+      "short": "Renewing Romania's European Project",
+      "pct": 1.15,
+      "votes": 1200
+     },
+     {
+      "short": "Justice and Respect in Europe for All Party",
+      "pct": 1.18,
+      "votes": 1236
+     },
+     {
+      "short": "Others",
+      "pct": 4.15,
+      "votes": 4344
+     }
+    ]
+   },
+   "RO-CT": {
+    "total": 287878,
+    "results": [
+     {
+      "short": "PSD",
+      "pct": 19.63,
+      "votes": 56497
+     },
+     {
+      "short": "AUR",
+      "pct": 20.82,
+      "votes": 59942
+     },
+     {
+      "short": "PNL",
+      "pct": 13.83,
+      "votes": 39806
+     },
+     {
+      "short": "USR",
+      "pct": 13.39,
+      "votes": 38550
+     },
+     {
+      "short": "SOS",
+      "pct": 10.35,
+      "votes": 29807
+     },
+     {
+      "short": "POT",
+      "pct": 7.94,
+      "votes": 22845
+     },
+     {
+      "short": "UDMR",
+      "pct": 0.36,
+      "votes": 1024
+     },
+     {
+      "short": "Health Education Nature Sustainability Party",
+      "pct": 4.15,
+      "votes": 11952
+     },
+     {
+      "short": "Force of the Right",
+      "pct": 2.79,
+      "votes": 8043
+     },
+     {
+      "short": "Renewing Romania's European Project",
+      "pct": 1.31,
+      "votes": 3772
+     },
+     {
+      "short": "Justice and Respect in Europe for All Party",
+      "pct": 2.0,
+      "votes": 5761
+     },
+     {
+      "short": "Others",
+      "pct": 3.43,
+      "votes": 9879
+     }
+    ]
+   },
+   "RO-OT": {
+    "total": 176648,
+    "results": [
+     {
+      "short": "PSD",
+      "pct": 41.58,
+      "votes": 73451
+     },
+     {
+      "short": "AUR",
+      "pct": 18.4,
+      "votes": 32499
+     },
+     {
+      "short": "PNL",
+      "pct": 10.89,
+      "votes": 19243
+     },
+     {
+      "short": "USR",
+      "pct": 5.96,
+      "votes": 10528
+     },
+     {
+      "short": "SOS",
+      "pct": 5.85,
+      "votes": 10331
+     },
+     {
+      "short": "POT",
+      "pct": 6.4,
+      "votes": 11302
+     },
+     {
+      "short": "UDMR",
+      "pct": 0.2,
+      "votes": 359
+     },
+     {
+      "short": "Health Education Nature Sustainability Party",
+      "pct": 1.79,
+      "votes": 3165
+     },
+     {
+      "short": "Force of the Right",
+      "pct": 1.1,
+      "votes": 1938
+     },
+     {
+      "short": "United Social Democratic Party",
+      "pct": 3.75,
+      "votes": 6623
+     },
+     {
+      "short": "Renewing Romania's European Project",
+      "pct": 0.47,
+      "votes": 834
+     },
+     {
+      "short": "Justice and Respect in Europe for All Party",
+      "pct": 0.88,
+      "votes": 1561
+     },
+     {
+      "short": "Others",
+      "pct": 2.73,
+      "votes": 4814
+     }
+    ]
+   },
+   "RO-CS": {
+    "total": 106081,
+    "results": [
+     {
+      "short": "PSD",
+      "pct": 31.39,
+      "votes": 33299
+     },
+     {
+      "short": "AUR",
+      "pct": 21.55,
+      "votes": 22858
+     },
+     {
+      "short": "PNL",
+      "pct": 12.13,
+      "votes": 12870
+     },
+     {
+      "short": "USR",
+      "pct": 8.12,
+      "votes": 8619
+     },
+     {
+      "short": "SOS",
+      "pct": 6.7,
+      "votes": 7108
+     },
+     {
+      "short": "POT",
+      "pct": 7.27,
+      "votes": 7714
+     },
+     {
+      "short": "UDMR",
+      "pct": 0.98,
+      "votes": 1040
+     },
+     {
+      "short": "Force of the Right",
+      "pct": 3.89,
+      "votes": 4123
+     },
+     {
+      "short": "United Social Democratic Party",
+      "pct": 2.67,
+      "votes": 2831
+     },
+     {
+      "short": "Renewing Romania's European Project",
+      "pct": 0.89,
+      "votes": 940
+     },
+     {
+      "short": "Justice and Respect in Europe for All Party",
+      "pct": 1.17,
+      "votes": 1238
+     },
+     {
+      "short": "Others",
+      "pct": 3.24,
+      "votes": 3441
+     }
+    ]
+   },
+   "RO-BT": {
+    "total": 148742,
+    "results": [
+     {
+      "short": "PSD",
+      "pct": 30.63,
+      "votes": 45565
+     },
+     {
+      "short": "AUR",
+      "pct": 18.63,
+      "votes": 27709
+     },
+     {
+      "short": "PNL",
+      "pct": 19.3,
+      "votes": 28712
+     },
+     {
+      "short": "USR",
+      "pct": 5.58,
+      "votes": 8296
+     },
+     {
+      "short": "SOS",
+      "pct": 8.3,
+      "votes": 12344
+     },
+     {
+      "short": "POT",
+      "pct": 6.57,
+      "votes": 9771
+     },
+     {
+      "short": "UDMR",
+      "pct": 0.58,
+      "votes": 868
+     },
+     {
+      "short": "Force of the Right",
+      "pct": 1.62,
+      "votes": 2413
+     },
+     {
+      "short": "United Social Democratic Party",
+      "pct": 2.24,
+      "votes": 3328
+     },
+     {
+      "short": "Renewing Romania's European Project",
+      "pct": 1.12,
+      "votes": 1661
+     },
+     {
+      "short": "Justice and Respect in Europe for All Party",
+      "pct": 0.95,
+      "votes": 1406
+     },
+     {
+      "short": "Others",
+      "pct": 4.48,
+      "votes": 6669
+     }
+    ]
+   },
+   "RO-IS": {
+    "total": 323454,
+    "results": [
+     {
+      "short": "PSD",
+      "pct": 22.57,
+      "votes": 73002
+     },
+     {
+      "short": "AUR",
+      "pct": 17.34,
+      "votes": 56087
+     },
+     {
+      "short": "PNL",
+      "pct": 14.72,
+      "votes": 47616
+     },
+     {
+      "short": "USR",
+      "pct": 15.0,
+      "votes": 48525
+     },
+     {
+      "short": "SOS",
+      "pct": 7.9,
+      "votes": 25555
+     },
+     {
+      "short": "POT",
+      "pct": 6.09,
+      "votes": 19704
+     },
+     {
+      "short": "UDMR",
+      "pct": 0.36,
+      "votes": 1150
+     },
+     {
+      "short": "Health Education Nature Sustainability Party",
+      "pct": 4.66,
+      "votes": 15072
+     },
+     {
+      "short": "Force of the Right",
+      "pct": 2.43,
+      "votes": 7873
+     },
+     {
+      "short": "United Social Democratic Party",
+      "pct": 1.84,
+      "votes": 5958
+     },
+     {
+      "short": "Renewing Romania's European Project",
+      "pct": 2.09,
+      "votes": 6770
+     },
+     {
+      "short": "Justice and Respect in Europe for All Party",
+      "pct": 1.7,
+      "votes": 5495
+     },
+     {
+      "short": "Others",
+      "pct": 3.29,
+      "votes": 10647
+     }
+    ]
+   },
+   "RO-VS": {
+    "total": 136358,
+    "results": [
+     {
+      "short": "PSD",
+      "pct": 33.16,
+      "votes": 45217
+     },
+     {
+      "short": "AUR",
+      "pct": 18.95,
+      "votes": 25844
+     },
+     {
+      "short": "PNL",
+      "pct": 8.39,
+      "votes": 11447
+     },
+     {
+      "short": "USR",
+      "pct": 10.95,
+      "votes": 14934
+     },
+     {
+      "short": "SOS",
+      "pct": 8.51,
+      "votes": 11606
+     },
+     {
+      "short": "POT",
+      "pct": 6.83,
+      "votes": 9316
+     },
+     {
+      "short": "UDMR",
+      "pct": 0.49,
+      "votes": 669
+     },
+     {
+      "short": "Force of the Right",
+      "pct": 3.97,
+      "votes": 5418
+     },
+     {
+      "short": "United Social Democratic Party",
+      "pct": 2.72,
+      "votes": 3705
+     },
+     {
+      "short": "Renewing Romania's European Project",
+      "pct": 1.21,
+      "votes": 1651
+     },
+     {
+      "short": "Justice and Respect in Europe for All Party",
+      "pct": 1.19,
+      "votes": 1623
+     },
+     {
+      "short": "Others",
+      "pct": 3.61,
+      "votes": 4928
+     }
+    ]
+   },
+   "RO-GL": {
+    "total": 216008,
+    "results": [
+     {
+      "short": "PSD",
+      "pct": 30.1,
+      "votes": 65029
+     },
+     {
+      "short": "AUR",
+      "pct": 19.84,
+      "votes": 42849
+     },
+     {
+      "short": "PNL",
+      "pct": 10.35,
+      "votes": 22365
+     },
+     {
+      "short": "USR",
+      "pct": 10.78,
+      "votes": 23275
+     },
+     {
+      "short": "SOS",
+      "pct": 7.91,
+      "votes": 17091
+     },
+     {
+      "short": "POT",
+      "pct": 5.53,
+      "votes": 11955
+     },
+     {
+      "short": "UDMR",
+      "pct": 0.39,
+      "votes": 840
+     },
+     {
+      "short": "Health Education Nature Sustainability Party",
+      "pct": 3.36,
+      "votes": 7252
+     },
+     {
+      "short": "Force of the Right",
+      "pct": 1.93,
+      "votes": 4175
+     },
+     {
+      "short": "United Social Democratic Party",
+      "pct": 3.84,
+      "votes": 8303
+     },
+     {
+      "short": "Renewing Romania's European Project",
+      "pct": 1.11,
+      "votes": 2399
+     },
+     {
+      "short": "Justice and Respect in Europe for All Party",
+      "pct": 1.28,
+      "votes": 2770
+     },
+     {
+      "short": "Others",
+      "pct": 3.57,
+      "votes": 7705
+     }
+    ]
+   },
+   "RO-SV": {
+    "total": 264439,
+    "results": [
+     {
+      "short": "PSD",
+      "pct": 21.53,
+      "votes": 56933
+     },
+     {
+      "short": "AUR",
+      "pct": 26.05,
+      "votes": 68888
+     },
+     {
+      "short": "PNL",
+      "pct": 13.94,
+      "votes": 36863
+     },
+     {
+      "short": "USR",
+      "pct": 6.52,
+      "votes": 17238
+     },
+     {
+      "short": "SOS",
+      "pct": 9.52,
+      "votes": 25175
+     },
+     {
+      "short": "POT",
+      "pct": 7.1,
+      "votes": 18773
+     },
+     {
+      "short": "UDMR",
+      "pct": 0.43,
+      "votes": 1149
+     },
+     {
+      "short": "Health Education Nature Sustainability Party",
+      "pct": 2.73,
+      "votes": 7213
+     },
+     {
+      "short": "Force of the Right",
+      "pct": 1.72,
+      "votes": 4558
+     },
+     {
+      "short": "United Social Democratic Party",
+      "pct": 4.23,
+      "votes": 11194
+     },
+     {
+      "short": "Renewing Romania's European Project",
+      "pct": 0.81,
+      "votes": 2148
+     },
+     {
+      "short": "Justice and Respect in Europe for All Party",
+      "pct": 1.3,
+      "votes": 3425
+     },
+     {
+      "short": "Others",
+      "pct": 4.12,
+      "votes": 10882
+     }
+    ]
+   },
+   "RO-MM": {
+    "total": 182296,
+    "results": [
+     {
+      "short": "PSD",
+      "pct": 22.48,
+      "votes": 40986
+     },
+     {
+      "short": "AUR",
+      "pct": 20.04,
+      "votes": 36537
+     },
+     {
+      "short": "PNL",
+      "pct": 14.84,
+      "votes": 27046
+     },
+     {
+      "short": "USR",
+      "pct": 9.6,
+      "votes": 17495
+     },
+     {
+      "short": "SOS",
+      "pct": 6.16,
+      "votes": 11221
+     },
+     {
+      "short": "POT",
+      "pct": 6.77,
+      "votes": 12337
+     },
+     {
+      "short": "UDMR",
+      "pct": 6.4,
+      "votes": 11674
+     },
+     {
+      "short": "Health Education Nature Sustainability Party",
+      "pct": 2.76,
+      "votes": 5038
+     },
+     {
+      "short": "Force of the Right",
+      "pct": 2.54,
+      "votes": 4633
+     },
+     {
+      "short": "United Social Democratic Party",
+      "pct": 1.57,
+      "votes": 2868
+     },
+     {
+      "short": "Renewing Romania's European Project",
+      "pct": 0.79,
+      "votes": 1446
+     },
+     {
+      "short": "Justice and Respect in Europe for All Party",
+      "pct": 1.12,
+      "votes": 2037
+     },
+     {
+      "short": "Others",
+      "pct": 4.92,
+      "votes": 8978
+     }
+    ]
+   },
+   "RO-TL": {
+    "total": 78605,
+    "results": [
+     {
+      "short": "PSD",
+      "pct": 25.26,
+      "votes": 19856
+     },
+     {
+      "short": "AUR",
+      "pct": 23.1,
+      "votes": 18160
+     },
+     {
+      "short": "PNL",
+      "pct": 10.44,
+      "votes": 8205
+     },
+     {
+      "short": "USR",
+      "pct": 9.31,
+      "votes": 7322
+     },
+     {
+      "short": "SOS",
+      "pct": 11.36,
+      "votes": 8930
+     },
+     {
+      "short": "POT",
+      "pct": 8.9,
+      "votes": 6993
+     },
+     {
+      "short": "UDMR",
+      "pct": 0.4,
+      "votes": 316
+     },
+     {
+      "short": "Force of the Right",
+      "pct": 2.49,
+      "votes": 1956
+     },
+     {
+      "short": "Renewing Romania's European Project",
+      "pct": 2.3,
+      "votes": 1806
+     },
+     {
+      "short": "Justice and Respect in Europe for All Party",
+      "pct": 1.2,
+      "votes": 942
+     },
+     {
+      "short": "Others",
+      "pct": 5.24,
+      "votes": 4119
+     }
+    ]
+   },
+   "RO-CJ": {
+    "total": 335352,
+    "results": [
+     {
+      "short": "PSD",
+      "pct": 13.31,
+      "votes": 44624
+     },
+     {
+      "short": "AUR",
+      "pct": 14.36,
+      "votes": 48165
+     },
+     {
+      "short": "PNL",
+      "pct": 21.4,
+      "votes": 71769
+     },
+     {
+      "short": "USR",
+      "pct": 15.29,
+      "votes": 51270
+     },
+     {
+      "short": "SOS",
+      "pct": 4.49,
+      "votes": 15058
+     },
+     {
+      "short": "POT",
+      "pct": 5.46,
+      "votes": 18319
+     },
+     {
+      "short": "UDMR",
+      "pct": 13.06,
+      "votes": 43791
+     },
+     {
+      "short": "Health Education Nature Sustainability Party",
+      "pct": 3.93,
+      "votes": 13192
+     },
+     {
+      "short": "Force of the Right",
+      "pct": 1.62,
+      "votes": 5446
+     },
+     {
+      "short": "United Social Democratic Party",
+      "pct": 0.5,
+      "votes": 1676
+     },
+     {
+      "short": "Renewing Romania's European Project",
+      "pct": 2.59,
+      "votes": 8672
+     },
+     {
+      "short": "Justice and Respect in Europe for All Party",
+      "pct": 1.17,
+      "votes": 3910
+     },
+     {
+      "short": "Others",
+      "pct": 2.82,
+      "votes": 9460
+     }
+    ]
+   },
+   "RO-BN": {
+    "total": 122390,
+    "results": [
+     {
+      "short": "PSD",
+      "pct": 31.29,
+      "votes": 38290
+     },
+     {
+      "short": "AUR",
+      "pct": 16.75,
+      "votes": 20500
+     },
+     {
+      "short": "PNL",
+      "pct": 15.67,
+      "votes": 19183
+     },
+     {
+      "short": "USR",
+      "pct": 6.65,
+      "votes": 8133
+     },
+     {
+      "short": "SOS",
+      "pct": 5.99,
+      "votes": 7335
+     },
+     {
+      "short": "POT",
+      "pct": 8.63,
+      "votes": 10565
+     },
+     {
+      "short": "UDMR",
+      "pct": 4.59,
+      "votes": 5619
+     },
+     {
+      "short": "Health Education Nature Sustainability Party",
+      "pct": 2.31,
+      "votes": 2832
+     },
+     {
+      "short": "Force of the Right",
+      "pct": 2.32,
+      "votes": 2841
+     },
+     {
+      "short": "Renewing Romania's European Project",
+      "pct": 0.95,
+      "votes": 1165
+     },
+     {
+      "short": "Justice and Respect in Europe for All Party",
+      "pct": 1.08,
+      "votes": 1322
+     },
+     {
+      "short": "Others",
+      "pct": 3.76,
+      "votes": 4605
+     }
+    ]
+   },
+   "RO-SJ": {
+    "total": 102164,
+    "results": [
+     {
+      "short": "PSD",
+      "pct": 20.11,
+      "votes": 20542
+     },
+     {
+      "short": "AUR",
+      "pct": 13.26,
+      "votes": 13542
+     },
+     {
+      "short": "PNL",
+      "pct": 19.07,
+      "votes": 19479
+     },
+     {
+      "short": "USR",
+      "pct": 7.07,
+      "votes": 7226
+     },
+     {
+      "short": "SOS",
+      "pct": 3.78,
+      "votes": 3858
+     },
+     {
+      "short": "POT",
+      "pct": 4.88,
+      "votes": 4985
+     },
+     {
+      "short": "UDMR",
+      "pct": 24.65,
+      "votes": 25185
+     },
+     {
+      "short": "Force of the Right",
+      "pct": 1.17,
+      "votes": 1199
+     },
+     {
+      "short": "Renewing Romania's European Project",
+      "pct": 1.73,
+      "votes": 1764
+     },
+     {
+      "short": "Justice and Respect in Europe for All Party",
+      "pct": 0.95,
+      "votes": 970
+     },
+     {
+      "short": "Others",
+      "pct": 3.34,
+      "votes": 3414
+     }
+    ]
+   },
+   "RO-DB": {
+    "total": 198440,
+    "results": [
+     {
+      "short": "PSD",
+      "pct": 32.41,
+      "votes": 64306
+     },
+     {
+      "short": "AUR",
+      "pct": 19.0,
+      "votes": 37701
+     },
+     {
+      "short": "PNL",
+      "pct": 12.13,
+      "votes": 24061
+     },
+     {
+      "short": "USR",
+      "pct": 8.62,
+      "votes": 17110
+     },
+     {
+      "short": "SOS",
+      "pct": 7.75,
+      "votes": 15384
+     },
+     {
+      "short": "POT",
+      "pct": 8.35,
+      "votes": 16576
+     },
+     {
+      "short": "UDMR",
+      "pct": 0.17,
+      "votes": 336
+     },
+     {
+      "short": "Health Education Nature Sustainability Party",
+      "pct": 2.79,
+      "votes": 5536
+     },
+     {
+      "short": "Force of the Right",
+      "pct": 2.2,
+      "votes": 4357
+     },
+     {
+      "short": "United Social Democratic Party",
+      "pct": 2.39,
+      "votes": 4752
+     },
+     {
+      "short": "Renewing Romania's European Project",
+      "pct": 0.74,
+      "votes": 1469
+     },
+     {
+      "short": "Justice and Respect in Europe for All Party",
+      "pct": 0.76,
+      "votes": 1502
+     },
+     {
+      "short": "Others",
+      "pct": 2.7,
+      "votes": 5350
+     }
+    ]
+   },
+   "RO-IF": {
+    "total": 227616,
+    "results": [
+     {
+      "short": "PSD",
+      "pct": 14.55,
+      "votes": 33113
+     },
+     {
+      "short": "AUR",
+      "pct": 17.96,
+      "votes": 40883
+     },
+     {
+      "short": "PNL",
+      "pct": 20.77,
+      "votes": 47270
+     },
+     {
+      "short": "USR",
+      "pct": 17.78,
+      "votes": 40463
+     },
+     {
+      "short": "SOS",
+      "pct": 6.94,
+      "votes": 15807
+     },
+     {
+      "short": "POT",
+      "pct": 7.88,
+      "votes": 17943
+     },
+     {
+      "short": "UDMR",
+      "pct": 0.23,
+      "votes": 521
+     },
+     {
+      "short": "Health Education Nature Sustainability Party",
+      "pct": 3.96,
+      "votes": 9010
+     },
+     {
+      "short": "Force of the Right",
+      "pct": 1.89,
+      "votes": 4299
+     },
+     {
+      "short": "United Social Democratic Party",
+      "pct": 2.16,
+      "votes": 4926
+     },
+     {
+      "short": "Renewing Romania's European Project",
+      "pct": 1.79,
+      "votes": 4076
+     },
+     {
+      "short": "Justice and Respect in Europe for All Party",
+      "pct": 1.33,
+      "votes": 3025
+     },
+     {
+      "short": "Others",
+      "pct": 2.76,
+      "votes": 6280
+     }
+    ]
+   },
+   "RO-AG": {
+    "total": 266049,
+    "results": [
+     {
+      "short": "PSD",
+      "pct": 26.85,
+      "votes": 71425
+     },
+     {
+      "short": "AUR",
+      "pct": 20.84,
+      "votes": 55447
+     },
+     {
+      "short": "PNL",
+      "pct": 11.39,
+      "votes": 30311
+     },
+     {
+      "short": "USR",
+      "pct": 11.34,
+      "votes": 30171
+     },
+     {
+      "short": "SOS",
+      "pct": 6.72,
+      "votes": 17876
+     },
+     {
+      "short": "POT",
+      "pct": 8.05,
+      "votes": 21420
+     },
+     {
+      "short": "UDMR",
+      "pct": 0.17,
+      "votes": 442
+     },
+     {
+      "short": "Health Education Nature Sustainability Party",
+      "pct": 3.0,
+      "votes": 7979
+     },
+     {
+      "short": "Force of the Right",
+      "pct": 1.42,
+      "votes": 3782
+     },
+     {
+      "short": "United Social Democratic Party",
+      "pct": 5.19,
+      "votes": 13814
+     },
+     {
+      "short": "Renewing Romania's European Project",
+      "pct": 0.66,
+      "votes": 1748
+     },
+     {
+      "short": "Justice and Respect in Europe for All Party",
+      "pct": 0.91,
+      "votes": 2409
+     },
+     {
+      "short": "Others",
+      "pct": 3.47,
+      "votes": 9225
+     }
+    ]
+   },
+   "RO-GJ": {
+    "total": 146453,
+    "results": [
+     {
+      "short": "PSD",
+      "pct": 32.08,
+      "votes": 46984
+     },
+     {
+      "short": "AUR",
+      "pct": 27.15,
+      "votes": 39758
+     },
+     {
+      "short": "PNL",
+      "pct": 10.89,
+      "votes": 15954
+     },
+     {
+      "short": "USR",
+      "pct": 7.27,
+      "votes": 10644
+     },
+     {
+      "short": "SOS",
+      "pct": 5.38,
+      "votes": 7873
+     },
+     {
+      "short": "POT",
+      "pct": 7.18,
+      "votes": 10509
+     },
+     {
+      "short": "UDMR",
+      "pct": 0.52,
+      "votes": 759
+     },
+     {
+      "short": "Health Education Nature Sustainability Party",
+      "pct": 2.11,
+      "votes": 3084
+     },
+     {
+      "short": "Force of the Right",
+      "pct": 1.65,
+      "votes": 2411
+     },
+     {
+      "short": "United Social Democratic Party",
+      "pct": 2.35,
+      "votes": 3442
+     },
+     {
+      "short": "Renewing Romania's European Project",
+      "pct": 0.43,
+      "votes": 635
+     },
+     {
+      "short": "Justice and Respect in Europe for All Party",
+      "pct": 0.54,
+      "votes": 792
+     },
+     {
+      "short": "Others",
+      "pct": 2.46,
+      "votes": 3608
+     }
+    ]
+   },
+   "RO-HD": {
+    "total": 175438,
+    "results": [
+     {
+      "short": "PSD",
+      "pct": 27.82,
+      "votes": 48799
+     },
+     {
+      "short": "AUR",
+      "pct": 20.31,
+      "votes": 35632
+     },
+     {
+      "short": "PNL",
+      "pct": 13.8,
+      "votes": 24219
+     },
+     {
+      "short": "USR",
+      "pct": 8.58,
+      "votes": 15049
+     },
+     {
+      "short": "SOS",
+      "pct": 6.86,
+      "votes": 12027
+     },
+     {
+      "short": "POT",
+      "pct": 8.79,
+      "votes": 15414
+     },
+     {
+      "short": "UDMR",
+      "pct": 2.98,
+      "votes": 5234
+     },
+     {
+      "short": "Health Education Nature Sustainability Party",
+      "pct": 3.11,
+      "votes": 5448
+     },
+     {
+      "short": "Force of the Right",
+      "pct": 1.68,
+      "votes": 2941
+     },
+     {
+      "short": "United Social Democratic Party",
+      "pct": 1.93,
+      "votes": 3390
+     },
+     {
+      "short": "Renewing Romania's European Project",
+      "pct": 0.68,
+      "votes": 1187
+     },
+     {
+      "short": "Justice and Respect in Europe for All Party",
+      "pct": 1.0,
+      "votes": 1755
+     },
+     {
+      "short": "Others",
+      "pct": 2.48,
+      "votes": 4343
+     }
+    ]
+   },
+   "RO-VL": {
+    "total": 154819,
+    "results": [
+     {
+      "short": "PSD",
+      "pct": 31.42,
+      "votes": 48648
+     },
+     {
+      "short": "AUR",
+      "pct": 22.15,
+      "votes": 34292
+     },
+     {
+      "short": "PNL",
+      "pct": 13.01,
+      "votes": 20135
+     },
+     {
+      "short": "USR",
+      "pct": 8.1,
+      "votes": 12539
+     },
+     {
+      "short": "SOS",
+      "pct": 6.26,
+      "votes": 9692
+     },
+     {
+      "short": "POT",
+      "pct": 6.96,
+      "votes": 10779
+     },
+     {
+      "short": "UDMR",
+      "pct": 0.29,
+      "votes": 448
+     },
+     {
+      "short": "Force of the Right",
+      "pct": 2.28,
+      "votes": 3528
+     },
+     {
+      "short": "United Social Democratic Party",
+      "pct": 3.24,
+      "votes": 5012
+     },
+     {
+      "short": "Renewing Romania's European Project",
+      "pct": 1.31,
+      "votes": 2024
+     },
+     {
+      "short": "Justice and Respect in Europe for All Party",
+      "pct": 0.95,
+      "votes": 1475
+     },
+     {
+      "short": "Others",
+      "pct": 4.04,
+      "votes": 6247
+     }
+    ]
+   },
+   "RO-PH": {
+    "total": 309764,
+    "results": [
+     {
+      "short": "PSD",
+      "pct": 23.33,
+      "votes": 72253
+     },
+     {
+      "short": "AUR",
+      "pct": 17.53,
+      "votes": 54311
+     },
+     {
+      "short": "PNL",
+      "pct": 13.78,
+      "votes": 42685
+     },
+     {
+      "short": "USR",
+      "pct": 10.86,
+      "votes": 33635
+     },
+     {
+      "short": "SOS",
+      "pct": 8.41,
+      "votes": 26038
+     },
+     {
+      "short": "POT",
+      "pct": 9.02,
+      "votes": 27942
+     },
+     {
+      "short": "UDMR",
+      "pct": 0.25,
+      "votes": 770
+     },
+     {
+      "short": "Health Education Nature Sustainability Party",
+      "pct": 3.89,
+      "votes": 12061
+     },
+     {
+      "short": "Force of the Right",
+      "pct": 2.8,
+      "votes": 8667
+     },
+     {
+      "short": "United Social Democratic Party",
+      "pct": 1.59,
+      "votes": 4924
+     },
+     {
+      "short": "Renewing Romania's European Project",
+      "pct": 2.12,
+      "votes": 6553
+     },
+     {
+      "short": "Justice and Respect in Europe for All Party",
+      "pct": 1.75,
+      "votes": 5426
+     },
+     {
+      "short": "Others",
+      "pct": 4.68,
+      "votes": 14499
+     }
+    ]
+   },
+   "RO-CV": {
+    "total": 94213,
+    "results": [
+     {
+      "short": "PSD",
+      "pct": 5.52,
+      "votes": 5198
+     },
+     {
+      "short": "AUR",
+      "pct": 4.96,
+      "votes": 4675
+     },
+     {
+      "short": "PNL",
+      "pct": 3.3,
+      "votes": 3111
+     },
+     {
+      "short": "USR",
+      "pct": 3.02,
+      "votes": 2848
+     },
+     {
+      "short": "SOS",
+      "pct": 2.08,
+      "votes": 1959
+     },
+     {
+      "short": "UDMR",
+      "pct": 77.32,
+      "votes": 72843
+     },
+     {
+      "short": "Force of the Right",
+      "pct": 0.7,
+      "votes": 662
+     },
+     {
+      "short": "United Social Democratic Party",
+      "pct": 0.43,
+      "votes": 409
+     },
+     {
+      "short": "Renewing Romania's European Project",
+      "pct": 0.51,
+      "votes": 483
+     },
+     {
+      "short": "Justice and Respect in Europe for All Party",
+      "pct": 0.46,
+      "votes": 433
+     },
+     {
+      "short": "Others",
+      "pct": 1.69,
+      "votes": 1592
+     }
+    ]
+   },
+   "RO-VN": {
+    "total": 134212,
+    "results": [
+     {
+      "short": "PSD",
+      "pct": 27.86,
+      "votes": 37386
+     },
+     {
+      "short": "AUR",
+      "pct": 21.2,
+      "votes": 28449
+     },
+     {
+      "short": "PNL",
+      "pct": 16.59,
+      "votes": 22265
+     },
+     {
+      "short": "USR",
+      "pct": 7.66,
+      "votes": 10280
+     },
+     {
+      "short": "SOS",
+      "pct": 6.53,
+      "votes": 8762
+     },
+     {
+      "short": "POT",
+      "pct": 5.54,
+      "votes": 7433
+     },
+     {
+      "short": "UDMR",
+      "pct": 0.25,
+      "votes": 331
+     },
+     {
+      "short": "Health Education Nature Sustainability Party",
+      "pct": 2.92,
+      "votes": 3914
+     },
+     {
+      "short": "Force of the Right",
+      "pct": 4.17,
+      "votes": 5590
+     },
+     {
+      "short": "United Social Democratic Party",
+      "pct": 3.05,
+      "votes": 4094
+     },
+     {
+      "short": "Renewing Romania's European Project",
+      "pct": 0.74,
+      "votes": 987
+     },
+     {
+      "short": "Justice and Respect in Europe for All Party",
+      "pct": 0.78,
+      "votes": 1045
+     },
+     {
+      "short": "Others",
+      "pct": 2.74,
+      "votes": 3676
+     }
+    ]
+   },
+   "RO-BZ": {
+    "total": 184040,
+    "results": [
+     {
+      "short": "PSD",
+      "pct": 46.86,
+      "votes": 86234
+     },
+     {
+      "short": "AUR",
+      "pct": 17.27,
+      "votes": 31787
+     },
+     {
+      "short": "PNL",
+      "pct": 8.21,
+      "votes": 15101
+     },
+     {
+      "short": "USR",
+      "pct": 7.65,
+      "votes": 14074
+     },
+     {
+      "short": "SOS",
+      "pct": 7.92,
+      "votes": 14572
+     },
+     {
+      "short": "UDMR",
+      "pct": 0.24,
+      "votes": 445
+     },
+     {
+      "short": "Health Education Nature Sustainability Party",
+      "pct": 2.65,
+      "votes": 4878
+     },
+     {
+      "short": "Force of the Right",
+      "pct": 2.44,
+      "votes": 4482
+     },
+     {
+      "short": "Renewing Romania's European Project",
+      "pct": 1.14,
+      "votes": 2097
+     },
+     {
+      "short": "Justice and Respect in Europe for All Party",
+      "pct": 1.23,
+      "votes": 2256
+     },
+     {
+      "short": "Others",
+      "pct": 4.41,
+      "votes": 8114
+     }
+    ]
+   },
+   "RO-BV": {
+    "total": 258641,
+    "results": [
+     {
+      "short": "PSD",
+      "pct": 17.14,
+      "votes": 44319
+     },
+     {
+      "short": "AUR",
+      "pct": 15.41,
+      "votes": 39845
+     },
+     {
+      "short": "PNL",
+      "pct": 16.92,
+      "votes": 43771
+     },
+     {
+      "short": "USR",
+      "pct": 18.33,
+      "votes": 47414
+     },
+     {
+      "short": "SOS",
+      "pct": 6.64,
+      "votes": 17171
+     },
+     {
+      "short": "POT",
+      "pct": 6.21,
+      "votes": 16074
+     },
+     {
+      "short": "UDMR",
+      "pct": 5.69,
+      "votes": 14728
+     },
+     {
+      "short": "Health Education Nature Sustainability Party",
+      "pct": 3.26,
+      "votes": 8423
+     },
+     {
+      "short": "Force of the Right",
+      "pct": 1.9,
+      "votes": 4903
+     },
+     {
+      "short": "United Social Democratic Party",
+      "pct": 2.11,
+      "votes": 5459
+     },
+     {
+      "short": "Renewing Romania's European Project",
+      "pct": 1.2,
+      "votes": 3111
+     },
+     {
+      "short": "Justice and Respect in Europe for All Party",
+      "pct": 1.23,
+      "votes": 3192
+     },
+     {
+      "short": "Others",
+      "pct": 3.96,
+      "votes": 10231
+     }
+    ]
+   },
+   "RO-SB": {
+    "total": 179880,
+    "results": [
+     {
+      "short": "PSD",
+      "pct": 14.08,
+      "votes": 25323
+     },
+     {
+      "short": "AUR",
+      "pct": 16.97,
+      "votes": 30528
+     },
+     {
+      "short": "PNL",
+      "pct": 18.86,
+      "votes": 33923
+     },
+     {
+      "short": "USR",
+      "pct": 16.74,
+      "votes": 30109
+     },
+     {
+      "short": "SOS",
+      "pct": 7.85,
+      "votes": 14129
+     },
+     {
+      "short": "POT",
+      "pct": 8.54,
+      "votes": 15367
+     },
+     {
+      "short": "UDMR",
+      "pct": 1.92,
+      "votes": 3459
+     },
+     {
+      "short": "Health Education Nature Sustainability Party",
+      "pct": 3.79,
+      "votes": 6816
+     },
+     {
+      "short": "Force of the Right",
+      "pct": 2.5,
+      "votes": 4499
+     },
+     {
+      "short": "United Social Democratic Party",
+      "pct": 1.25,
+      "votes": 2254
+     },
+     {
+      "short": "Renewing Romania's European Project",
+      "pct": 1.12,
+      "votes": 2013
+     },
+     {
+      "short": "Justice and Respect in Europe for All Party",
+      "pct": 1.84,
+      "votes": 3311
+     },
+     {
+      "short": "Others",
+      "pct": 4.53,
+      "votes": 8149
+     }
+    ]
+   },
+   "RO-MS": {
+    "total": 233742,
+    "results": [
+     {
+      "short": "PSD",
+      "pct": 13.11,
+      "votes": 30652
+     },
+     {
+      "short": "AUR",
+      "pct": 14.12,
+      "votes": 33009
+     },
+     {
+      "short": "PNL",
+      "pct": 10.56,
+      "votes": 24687
+     },
+     {
+      "short": "USR",
+      "pct": 7.47,
+      "votes": 17454
+     },
+     {
+      "short": "SOS",
+      "pct": 5.12,
+      "votes": 11975
+     },
+     {
+      "short": "UDMR",
+      "pct": 39.15,
+      "votes": 91500
+     },
+     {
+      "short": "Health Education Nature Sustainability Party",
+      "pct": 2.31,
+      "votes": 5405
+     },
+     {
+      "short": "Force of the Right",
+      "pct": 2.36,
+      "votes": 5522
+     },
+     {
+      "short": "United Social Democratic Party",
+      "pct": 1.4,
+      "votes": 3265
+     },
+     {
+      "short": "Renewing Romania's European Project",
+      "pct": 0.67,
+      "votes": 1559
+     },
+     {
+      "short": "Justice and Respect in Europe for All Party",
+      "pct": 0.84,
+      "votes": 1957
+     },
+     {
+      "short": "Others",
+      "pct": 2.89,
+      "votes": 6757
+     }
+    ]
+   },
+   "RO-HR": {
+    "total": 152417,
+    "results": [
+     {
+      "short": "PSD",
+      "pct": 3.02,
+      "votes": 4601
+     },
+     {
+      "short": "AUR",
+      "pct": 2.25,
+      "votes": 3427
+     },
+     {
+      "short": "PNL",
+      "pct": 1.51,
+      "votes": 2294
+     },
+     {
+      "short": "USR",
+      "pct": 1.25,
+      "votes": 1899
+     },
+     {
+      "short": "SOS",
+      "pct": 1.14,
+      "votes": 1744
+     },
+     {
+      "short": "POT",
+      "pct": 0.88,
+      "votes": 1347
+     },
+     {
+      "short": "UDMR",
+      "pct": 88.01,
+      "votes": 134143
+     },
+     {
+      "short": "Force of the Right",
+      "pct": 0.37,
+      "votes": 564
+     },
+     {
+      "short": "Renewing Romania's European Project",
+      "pct": 0.26,
+      "votes": 397
+     },
+     {
+      "short": "Justice and Respect in Europe for All Party",
+      "pct": 0.2,
+      "votes": 308
+     },
+     {
+      "short": "Others",
+      "pct": 1.11,
+      "votes": 1693
+     }
+    ]
+   },
+   "RO-NT": {
+    "total": 190475,
+    "results": [
+     {
+      "short": "PSD",
+      "pct": 24.83,
+      "votes": 47292
+     },
+     {
+      "short": "AUR",
+      "pct": 23.38,
+      "votes": 44540
+     },
+     {
+      "short": "PNL",
+      "pct": 12.48,
+      "votes": 23764
+     },
+     {
+      "short": "USR",
+      "pct": 9.92,
+      "votes": 18889
+     },
+     {
+      "short": "SOS",
+      "pct": 11.68,
+      "votes": 22253
+     },
+     {
+      "short": "UDMR",
+      "pct": 0.61,
+      "votes": 1162
+     },
+     {
+      "short": "Health Education Nature Sustainability Party",
+      "pct": 3.26,
+      "votes": 6202
+     },
+     {
+      "short": "Force of the Right",
+      "pct": 3.51,
+      "votes": 6691
+     },
+     {
+      "short": "United Social Democratic Party",
+      "pct": 2.41,
+      "votes": 4599
+     },
+     {
+      "short": "Renewing Romania's European Project",
+      "pct": 1.33,
+      "votes": 2531
+     },
+     {
+      "short": "Justice and Respect in Europe for All Party",
+      "pct": 1.54,
+      "votes": 2934
+     },
+     {
+      "short": "Others",
+      "pct": 5.05,
+      "votes": 9618
+     }
+    ]
+   },
+   "RO-BC": {
+    "total": 238139,
+    "results": [
+     {
+      "short": "PSD",
+      "pct": 26.9,
+      "votes": 64057
+     },
+     {
+      "short": "AUR",
+      "pct": 17.76,
+      "votes": 42292
+     },
+     {
+      "short": "PNL",
+      "pct": 10.8,
+      "votes": 25708
+     },
+     {
+      "short": "USR",
+      "pct": 11.03,
+      "votes": 26266
+     },
+     {
+      "short": "SOS",
+      "pct": 10.54,
+      "votes": 25089
+     },
+     {
+      "short": "POT",
+      "pct": 6.71,
+      "votes": 15981
+     },
+     {
+      "short": "UDMR",
+      "pct": 1.48,
+      "votes": 3528
+     },
+     {
+      "short": "Health Education Nature Sustainability Party",
+      "pct": 3.31,
+      "votes": 7881
+     },
+     {
+      "short": "Force of the Right",
+      "pct": 1.85,
+      "votes": 4411
+     },
+     {
+      "short": "United Social Democratic Party",
+      "pct": 3.2,
+      "votes": 7626
+     },
+     {
+      "short": "Renewing Romania's European Project",
+      "pct": 0.98,
+      "votes": 2336
+     },
+     {
+      "short": "Justice and Respect in Europe for All Party",
+      "pct": 1.53,
+      "votes": 3644
+     },
+     {
+      "short": "Others",
+      "pct": 3.91,
+      "votes": 9320
+     }
+    ]
+   },
+   "RO-AB": {
+    "total": 157059,
+    "results": [
+     {
+      "short": "PSD",
+      "pct": 18.29,
+      "votes": 28722
+     },
+     {
+      "short": "AUR",
+      "pct": 19.48,
+      "votes": 30599
+     },
+     {
+      "short": "PNL",
+      "pct": 24.08,
+      "votes": 37821
+     },
+     {
+      "short": "USR",
+      "pct": 9.62,
+      "votes": 15108
+     },
+     {
+      "short": "SOS",
+      "pct": 5.47,
+      "votes": 8589
+     },
+     {
+      "short": "POT",
+      "pct": 10.02,
+      "votes": 15731
+     },
+     {
+      "short": "UDMR",
+      "pct": 3.78,
+      "votes": 5933
+     },
+     {
+      "short": "Force of the Right",
+      "pct": 1.35,
+      "votes": 2120
+     },
+     {
+      "short": "United Social Democratic Party",
+      "pct": 1.36,
+      "votes": 2136
+     },
+     {
+      "short": "Renewing Romania's European Project",
+      "pct": 1.53,
+      "votes": 2405
+     },
+     {
+      "short": "Justice and Respect in Europe for All Party",
+      "pct": 1.16,
+      "votes": 1829
+     },
+     {
+      "short": "Others",
+      "pct": 3.86,
+      "votes": 6066
+     }
+    ]
+   },
+   "RO-BR": {
+    "total": 124789,
+    "results": [
+     {
+      "short": "PSD",
+      "pct": 31.19,
+      "votes": 38922
+     },
+     {
+      "short": "AUR",
+      "pct": 18.54,
+      "votes": 23141
+     },
+     {
+      "short": "PNL",
+      "pct": 13.68,
+      "votes": 17071
+     },
+     {
+      "short": "USR",
+      "pct": 7.49,
+      "votes": 9345
+     },
+     {
+      "short": "SOS",
+      "pct": 10.23,
+      "votes": 12769
+     },
+     {
+      "short": "POT",
+      "pct": 6.11,
+      "votes": 7627
+     },
+     {
+      "short": "UDMR",
+      "pct": 0.34,
+      "votes": 423
+     },
+     {
+      "short": "Health Education Nature Sustainability Party",
+      "pct": 2.4,
+      "votes": 2996
+     },
+     {
+      "short": "Force of the Right",
+      "pct": 2.13,
+      "votes": 2655
+     },
+     {
+      "short": "United Social Democratic Party",
+      "pct": 2.19,
+      "votes": 2736
+     },
+     {
+      "short": "Renewing Romania's European Project",
+      "pct": 0.68,
+      "votes": 844
+     },
+     {
+      "short": "Justice and Respect in Europe for All Party",
+      "pct": 1.03,
+      "votes": 1285
+     },
+     {
+      "short": "Others",
+      "pct": 3.99,
+      "votes": 4975
+     }
+    ]
+   },
+   "RO-IL": {
+    "total": 89910,
+    "results": [
+     {
+      "short": "PSD",
+      "pct": 33.44,
+      "votes": 30063
+     },
+     {
+      "short": "AUR",
+      "pct": 24.62,
+      "votes": 22140
+     },
+     {
+      "short": "PNL",
+      "pct": 8.33,
+      "votes": 7492
+     },
+     {
+      "short": "USR",
+      "pct": 8.23,
+      "votes": 7398
+     },
+     {
+      "short": "SOS",
+      "pct": 11.03,
+      "votes": 9918
+     },
+     {
+      "short": "UDMR",
+      "pct": 0.35,
+      "votes": 317
+     },
+     {
+      "short": "Health Education Nature Sustainability Party",
+      "pct": 3.32,
+      "votes": 2983
+     },
+     {
+      "short": "Force of the Right",
+      "pct": 2.19,
+      "votes": 1970
+     },
+     {
+      "short": "United Social Democratic Party",
+      "pct": 2.83,
+      "votes": 2547
+     },
+     {
+      "short": "Renewing Romania's European Project",
+      "pct": 1.31,
+      "votes": 1178
+     },
+     {
+      "short": "Justice and Respect in Europe for All Party",
+      "pct": 1.07,
+      "votes": 959
+     },
+     {
+      "short": "Others",
+      "pct": 3.28,
+      "votes": 2945
+     }
+    ]
+   },
+   "RO-B": {
+    "total": 860031,
+    "results": [
+     {
+      "short": "PSD",
+      "pct": 21.9,
+      "votes": 188336
+     },
+     {
+      "short": "AUR",
+      "pct": 12.18,
+      "votes": 104709
+     },
+     {
+      "short": "PNL",
+      "pct": 13.52,
+      "votes": 116257
+     },
+     {
+      "short": "USR",
+      "pct": 23.25,
+      "votes": 199951
+     },
+     {
+      "short": "SOS",
+      "pct": 6.81,
+      "votes": 58608
+     },
+     {
+      "short": "POT",
+      "pct": 5.02,
+      "votes": 43143
+     },
+     {
+      "short": "UDMR",
+      "pct": 0.36,
+      "votes": 3121
+     },
+     {
+      "short": "Health Education Nature Sustainability Party",
+      "pct": 5.64,
+      "votes": 48506
+     },
+     {
+      "short": "Force of the Right",
+      "pct": 2.65,
+      "votes": 22757
+     },
+     {
+      "short": "United Social Democratic Party",
+      "pct": 1.76,
+      "votes": 15124
+     },
+     {
+      "short": "Renewing Romania's European Project",
+      "pct": 3.07,
+      "votes": 26381
+     },
+     {
+      "short": "Justice and Respect in Europe for All Party",
+      "pct": 1.48,
+      "votes": 12730
+     },
+     {
+      "short": "Others",
+      "pct": 2.37,
+      "votes": 20408
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Romanian_parliamentary_election",
+   "https://raw.githubusercontent.com/Far-Se/alegeri/HEAD/data/alegeri/rezultate_parlamentare01122024.json",
+   "https://www.g4media.ro/bec-a-publicat-rezultatele-finale-ale-alegerilor-parlamentare-senat-psd-2230-aur-1830-pnl-1428-usr-1226-sos-776-pot-639-udmr.html",
+   "https://electionguide.org/elections/id/4348"
+  ],
+  "notes": "Senate has its own ballot, with vote totals different from the Chamber's. National figures: English Wikipedia Senate table (cites AEP); 9,259,957 valid votes, the same total as IFES ElectionGuide, which cites the BEC final Senate protocol; g4media reports the same BEC shares. County figures are from a third-party GitHub copy (Far-Se/alegeri, per-locality data taken from AEP's prezenta.roaep.ro), NOT an official page: its sum over all localities, abroad and postal votes is exactly 9,259,957 and each of the 12 named parties matches the Wikipedia national figure to the vote, which identifies it as the Senate vote. Regions = 41 counties + Bucharest, 8,490,713 votes (91.7%); polling abroad and postal votes count only nationally. POT had no list in Giurgiu and Ialomița (2 seats left unfilled). Official pages tried and blocked: prezenta.roaep.ro (browser check, including the pv.json data file), roaep.ro (reCAPTCHA, including the signed Senate protocol RF_2.pdf), parlamentare2024.bec.ro and legislatie.just.ro (403); not worked around."
+ },
+ "senate_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

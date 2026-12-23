@@ -1,0 +1,112 @@
+{
+ "iso3": "UZB",
+ "country": "Uzbekistan",
+ "legislative": {
+  "name": "2024 Uzbekistani parliamentary election",
+  "date": "2024-10-27",
+  "body": "Legislative Chamber",
+  "vote": "closed-list proportional vote in the single nationwide constituency (the 75 list seats); the 75 single-member constituency votes are not included",
+  "certified": "2024-10-29, Central Election Commission of Uzbekistan (session declared the election valid and allocated the list seats)",
+  "national": [
+   {
+    "party": "Uzbekistan Liberal Democratic Party",
+    "short": "LDP",
+    "votes": 5194041,
+    "pct": 34.75,
+    "color": "#07678F"
+   },
+   {
+    "party": "Milliy Tiklanish Democratic Party",
+    "short": "Milliy Tiklanish",
+    "votes": 2812493,
+    "pct": 18.82,
+    "color": "#7BDFF2",
+    "colorGuess": true
+   },
+   {
+    "party": "People's Democratic Party of Uzbekistan",
+    "short": "PDP",
+    "votes": 2558016,
+    "pct": 17.11,
+    "color": "#8D3589"
+   },
+   {
+    "party": "Justice Social Democratic Party (Adolat)",
+    "short": "Adolat",
+    "votes": 2420857,
+    "pct": 16.2,
+    "color": "#f08a6c"
+   },
+   {
+    "party": "Ecological Party of Uzbekistan",
+    "short": "Ecological",
+    "votes": 1960764,
+    "pct": 13.12,
+    "color": "#318153"
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Uzbek_parliamentary_election",
+   "https://ru.wikipedia.org/wiki/Парламентские_выборы_в_Узбекистане_(2024)",
+   "https://saylov.uz/oz/press_service_in/yagona-saylov-okrugi-bo-yicha-saylov-natijalari-rasman-tasdiqlandi-va-deputatlik-mandatlari-siyosiy-partiyalar-o-rtasida-taqsimlandi"
+  ],
+  "notes": "National list results only: the CEC's 'rasman tasdiqlandi' (officially approved) list results, 14,946,171 valid list votes; percentages as in the CEC/Wikipedia tables. Regions are empty because no regional breakdown of the list vote was found in the sources (the Wikipedia article gives national totals only, and the CEC page is a national summary). The 75 single-member constituency results are not in the sources used, so they are not summed. The five list parties are all the parties registered; each took more than 7%. Re-checked 2026-12-22: the CEC page of 2024-10-29 (saylov.uz) confirms all five list vote counts and the 14,946,171 total. No newer election found.",
+  "sourceType": "official"
+ },
+ "presidential": {
+  "name": "2023 Uzbek presidential election",
+  "date": "2023-07-09",
+  "round": "single round",
+  "certified": "2023-07-11, Central Election Commission of Uzbekistan (resolution approving the results, as reported by Interfax and UzDaily)",
+  "national": [
+   {
+    "party": "Independent",
+    "short": "Mirziyoyev",
+    "candidate": "Shavkat Mirziyoyev",
+    "votes": 13625055,
+    "pct": 87.71,
+    "color": "#9AA3AB"
+   },
+   {
+    "party": "Justice Social Democratic Party (Adolat)",
+    "short": "Adolat",
+    "candidate": "Robaxon Mahmudova",
+    "votes": 693634,
+    "pct": 4.47,
+    "color": "#f08a6c"
+   },
+   {
+    "party": "People's Democratic Party of Uzbekistan",
+    "short": "PDP",
+    "candidate": "Ulugbek Inoyatov",
+    "votes": 629116,
+    "pct": 4.05,
+    "color": "#8D3589"
+   },
+   {
+    "party": "Ecological Party of Uzbekistan",
+    "short": "Ecological",
+    "candidate": "Abdushukur Xamzayev",
+    "votes": 585711,
+    "pct": 3.77,
+    "color": "#318153"
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2023_Uzbek_presidential_election",
+   "https://ru.wikipedia.org/wiki/Президентские_выборы_в_Узбекистане_(2023)",
+   "https://www.interfax.ru/world/911098",
+   "https://www.uzdaily.uz/ru/tsik-uzbekistana-utverdil-itogi-dosrochnykh-vyborov-prezidenta/"
+  ],
+  "notes": "Single round. Vote counts are from the English and Russian Wikipedia tables, which cite the CEC's 2023-07-10 preliminary briefing; percentages are of the four candidates' valid votes (15,533,516). The CEC's final resolution (Interfax, UzDaily, anhor.uz) gives 87.05 / 4.43 / 4.02 / 3.74% of all voters who took part, which equal these counts divided by 15,651,405 (valid plus 117,889 invalid), so the counts agree with the certified result. No final official page with counts could be opened (saylov.uz news pages returned 404). No regional breakdown found, so regions are empty.",
+  "sourceType": "wikipedia",
+  "body": "President",
+  "vote": "popular vote"
+ },
+ "legislative_reason": "",
+ "presidential_reason": "",
+ "changes": [],
+ "checked": "2026-12-22"
+}

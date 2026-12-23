@@ -1,0 +1,61 @@
+{
+ "iso3": "VGB",
+ "country": "British Virgin Islands",
+ "legislative": {
+  "name": "2023 British Virgin Islands general election",
+  "date": "2023-04-24",
+  "body": "House of Assembly",
+  "vote": "first-past-the-post district votes, summed across the 9 single-member districts",
+  "certified": "date not stated; Office of the Supervisor of Elections (BVI) statistics, cited on Wikipedia",
+  "sourceType": "wikipedia",
+  "national": [
+   {
+    "party": "Virgin Islands Party",
+    "short": "VIP",
+    "pct": 39.6,
+    "votes": 3632,
+    "color": "#008000"
+   },
+   {
+    "party": "National Democratic Party",
+    "short": "NDP",
+    "pct": 29.09,
+    "votes": 2668,
+    "color": "#FF8C00"
+   },
+   {
+    "party": "Progressive Virgin Islands Movement",
+    "short": "PVIM",
+    "pct": 15.69,
+    "votes": 1439,
+    "color": "#2F3186"
+   },
+   {
+    "party": "Independents",
+    "short": "Independents",
+    "pct": 10.61,
+    "votes": 973,
+    "color": "#9AA3AB"
+   },
+   {
+    "party": "Progressives United",
+    "short": "Progressives United",
+    "pct": 5.0,
+    "votes": 459,
+    "color": "#FFA500"
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2023_British_Virgin_Islands_general_election",
+   "https://bvi.gov.vg/sites/default/files/resources/electoral_district_statistics.pdf (404 when checked; not readable)",
+   "https://bvi.gov.vg/topics/elections-and-voters-information (read; no results published)"
+  ],
+  "notes": "Tried: (1) official Office of the Supervisor of Elections district statistics PDF, the link on Wikipedia: HTTP 404 page (not a results file); (2) bvi.gov.vg elections and voters information page, read: lists voter-list and legislation pages, no 2023 results. Fell back to the English Wikipedia article 2023 British Virgin Islands general election (read via the normal /wiki/ page, because action=raw returned HTTP 429 to plain curl), which cites the Government of the BVI district statistics. Checked against the Wikipedia table: district votes 3,632 / 2,668 / 1,439 / 973 / 459 total 9,171; shares recomputed match (39.60, 29.09, 15.69, 10.61, 5.00). No change. Regions: none in the job (national only). Only the 9 district votes are summed; the 4 at-large seats (block vote, 36,289 votes) are not added, as before. Newer legislative election: none; the next is due 2027 (Wikipedia Politics of the BVI lists 2015, 2019, 2023). Certified date not found."
+ },
+ "presidential": null,
+ "presidential_reason": "No directly elected head of state or government: the Wikipedia politics page (read) lists a Governor (Daniel Pruce) and a Premier (Natalio Wheatley) with no presidential-type election; the official elections page read lists no presidential vote. No presidential result exists.",
+ "legislative_reason": "",
+ "changes": [],
+ "checked": "2026-12-21"
+}

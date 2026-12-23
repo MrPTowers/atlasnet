@@ -1,0 +1,107 @@
+{
+ "id": "central-african-republic-cpc-coalition-of-patriots-for-change",
+ "aliases": [],
+ "ucdp": [
+  416
+ ],
+ "name": "Central African Republic civil war",
+ "type": "internationalized",
+ "countries": [
+  "Central African Republic"
+ ],
+ "centre": [
+  17.45,
+  6.5
+ ],
+ "start": {
+  "date": "2012-12-10",
+  "label": "Séléka rebel offensive begins, taking towns in the north-east",
+  "src": "https://documents.un.org/api/symbol/access?s=S/2013/261&l=en&t=pdf"
+ },
+ "roots": {
+  "date": "2003-03-15",
+  "label": "General François Bozizé overthrows President Patassé in a coup",
+  "src": "https://documents.un.org/api/symbol/access?s=S/2003/661&l=en&t=pdf"
+ },
+ "phase": {
+  "date": "2020-12-15",
+  "label": "six armed groups form the Coalition of Patriots for Change (CPC) with François Bozizé and threaten to take power by force",
+  "src": "https://www.ecoi.net/en/file/local/2054767/S_2021_569_E.pdf"
+ },
+ "summary": "Rebel coalitions have fought the government of the Central African Republic since the Séléka offensive of December 2012. In December 2020 the most powerful armed groups formed the Coalition of Patriots for Change (CPC), with former president François Bozizé, and tried to take the capital; the army pushed them back with Russian support. Fighting slowed in 2025 after ceasefire deals with some groups, but sporadic attacks on civilians continued.",
+ "summarySrc": [
+  "https://www.hrw.org/world-report/2026/country-chapters/central-african-republic",
+  "https://www.ecoi.net/en/file/local/2054767/S_2021_569_E.pdf",
+  "https://documents.un.org/api/symbol/access?s=S/2013/261&l=en&t=pdf"
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "role": "grey1",
+   "basis": null,
+   "basisSrc": null,
+   "parties": [
+    {
+     "name": "Government of the Central African Republic",
+     "n": "Central African Republic",
+     "kind": "state",
+     "src": "https://www.hrw.org/world-report/2026/country-chapters/central-african-republic"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "role": "grey2",
+   "basis": null,
+   "basisSrc": null,
+   "parties": [
+    {
+     "name": "Coalition of Patriots for Change (CPC)",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://www.ecoi.net/en/file/local/2054767/S_2021_569_E.pdf"
+    },
+    {
+     "name": "CPC-F (Coalition of Patriots for Change - Fundamental)",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://ucdp.uu.se/conflict/416"
+    }
+   ]
+  }
+ ],
+ "backers": [
+  {
+   "n": "Russia",
+   "side": "a",
+   "kind": "troops",
+   "from": null,
+   "to": null,
+   "src": "https://africanarguments.org/?p=48110"
+  }
+ ],
+ "support": [],
+ "casualties": [],
+ "control": {
+  "method": "none",
+  "asOf": null,
+  "rest": null,
+  "restSrc": null,
+  "srcName": null,
+  "src": null,
+  "licence": null,
+  "areas": []
+ },
+ "sources": [
+  "https://www.hrw.org/world-report/2026/country-chapters/central-african-republic",
+  "https://unsco.unmissions.org/sites/default/files/2026-03/HRD%20-%20Monthly%20Report%20-%20January%202026.pdf",
+  "https://africanarguments.org/?p=48110",
+  "https://documents.un.org/api/symbol/access?s=S/2013/261&l=en&t=pdf",
+  "https://www.ecoi.net/en/file/local/2054767/S_2021_569_E.pdf",
+  "https://documents.un.org/api/symbol/access?s=S/2003/661&l=en&t=pdf",
+  "https://unsco.unmissions.org/sites/default/files/2026-06/HRD%20-%20Monthly%20Report%20-%20March%202026.pdf"
+ ],
+ "frozenBasis": null,
+ "checked": "2026-12-05",
+ "notes": null
+}

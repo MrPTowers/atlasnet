@@ -1,0 +1,1197 @@
+{
+ "iso3": "BRA",
+ "country": "Brazil",
+ "senate": {
+  "name": "2026 Brazilian Federal Senate election",
+  "date": "2026-10-04",
+  "body": "Federal Senate",
+  "vote": "two votes per voter, summed by party",
+  "scope": "54 of 81 seats: two in each state and the DF",
+  "notUp": [],
+  "flags": [
+   "multi-vote"
+  ],
+  "newerUncertified": "",
+  "certified": "2026-12-18, Regional Electoral Courts (diplomation of the elected senators)",
+  "sourceType": "official",
+  "national": [
+   {
+    "party": "Partido Liberal",
+    "short": "PL",
+    "pct": 28.22,
+    "votes": 58307861,
+    "color": "#42A46B"
+   },
+   {
+    "party": "Federation: União Brasil / Progressistas (União Progressista)",
+    "short": "UNIÃO/PP",
+    "pct": 14.47,
+    "votes": 29905578
+   },
+   {
+    "party": "Federation: PT / PCdoB / PV (Brasil da Esperança)",
+    "short": "PT/PCdoB/PV",
+    "pct": 13.22,
+    "votes": 27310200,
+    "color": "#B388EB"
+   },
+   {
+    "party": "Federation: PSOL / REDE",
+    "short": "PSOL/REDE",
+    "pct": 9.06,
+    "votes": 18728537,
+    "color": "#7BDFF2"
+   },
+   {
+    "party": "Partido Socialista Brasileiro",
+    "short": "PSB",
+    "pct": 7.15,
+    "votes": 14778809,
+    "color": "#FFCC00"
+   },
+   {
+    "party": "Movimento Democrático Brasileiro",
+    "short": "MDB",
+    "pct": 5.75,
+    "votes": 11881617,
+    "color": "#30914D"
+   },
+   {
+    "party": "Partido Novo",
+    "short": "NOVO",
+    "pct": 5.36,
+    "votes": 11067357,
+    "color": "#F3701B"
+   },
+   {
+    "party": "Partido Social Democrático",
+    "short": "PSD",
+    "pct": 5.09,
+    "votes": 10522601,
+    "color": "#FF3300"
+   },
+   {
+    "party": "Republicanos",
+    "short": "REPUBLICANOS",
+    "pct": 4.31,
+    "votes": 8911223,
+    "color": "#0070C5"
+   },
+   {
+    "party": "Partido Democrático Trabalhista",
+    "short": "PDT",
+    "pct": 2.61,
+    "votes": 5395434,
+    "color": "#FFFF34"
+   },
+   {
+    "party": "Podemos",
+    "short": "PODE",
+    "pct": 1.73,
+    "votes": 3565053,
+    "color": "#2DA933"
+   },
+   {
+    "party": "Federation: PSDB / Cidadania",
+    "short": "PSDB/Cidadania",
+    "pct": 1.45,
+    "votes": 2991669,
+    "color": "#F2CC8F"
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 1.59,
+    "votes": 3285833,
+    "color": "#5B636B"
+   }
+  ],
+  "regions": {
+   "BR-AC": {
+    "total": 730058,
+    "results": [
+     {
+      "short": "PL",
+      "pct": 30.68,
+      "votes": 223972
+     },
+     {
+      "short": "REPUBLICANOS",
+      "pct": 21.52,
+      "votes": 157104
+     },
+     {
+      "short": "PT/PCdoB/PV",
+      "pct": 16.99,
+      "votes": 124063
+     },
+     {
+      "short": "Others",
+      "pct": 15.67,
+      "votes": 114411
+     },
+     {
+      "short": "PSD",
+      "pct": 12.44,
+      "votes": 90849
+     },
+     {
+      "short": "PSOL/REDE",
+      "pct": 2.69,
+      "votes": 19659
+     }
+    ]
+   },
+   "BR-AL": {
+    "total": 3286601,
+    "results": [
+     {
+      "short": "MDB",
+      "pct": 33.15,
+      "votes": 1089523
+     },
+     {
+      "short": "UNIÃO/PP",
+      "pct": 28.87,
+      "votes": 948703
+     },
+     {
+      "short": "PSDB/Cidadania",
+      "pct": 28.2,
+      "votes": 926860
+     },
+     {
+      "short": "REPUBLICANOS",
+      "pct": 8.92,
+      "votes": 293008
+     },
+     {
+      "short": "Others",
+      "pct": 0.87,
+      "votes": 28507
+     }
+    ]
+   },
+   "BR-AM": {
+    "total": 3841845,
+    "results": [
+     {
+      "short": "MDB",
+      "pct": 32.29,
+      "votes": 1240471
+     },
+     {
+      "short": "PSDB/Cidadania",
+      "pct": 24.7,
+      "votes": 948793
+     },
+     {
+      "short": "PL",
+      "pct": 23.66,
+      "votes": 909155
+     },
+     {
+      "short": "UNIÃO/PP",
+      "pct": 11.89,
+      "votes": 456854
+     },
+     {
+      "short": "PSOL/REDE",
+      "pct": 5.75,
+      "votes": 220880
+     },
+     {
+      "short": "Others",
+      "pct": 1.71,
+      "votes": 65692
+     }
+    ]
+   },
+   "BR-AP": {
+    "total": 883225,
+    "results": [
+     {
+      "short": "PODE",
+      "pct": 29.98,
+      "votes": 264799
+     },
+     {
+      "short": "PSD",
+      "pct": 24.22,
+      "votes": 213948
+     },
+     {
+      "short": "PT/PCdoB/PV",
+      "pct": 18.55,
+      "votes": 163857
+     },
+     {
+      "short": "MDB",
+      "pct": 14.87,
+      "votes": 131321
+     },
+     {
+      "short": "UNIÃO/PP",
+      "pct": 9.68,
+      "votes": 85540
+     },
+     {
+      "short": "PSB",
+      "pct": 2.19,
+      "votes": 19380
+     },
+     {
+      "short": "Others",
+      "pct": 0.5,
+      "votes": 4380
+     }
+    ]
+   },
+   "BR-BA": {
+    "total": 14418409,
+    "results": [
+     {
+      "short": "PT/PCdoB/PV",
+      "pct": 57.72,
+      "votes": 8321886
+     },
+     {
+      "short": "REPUBLICANOS",
+      "pct": 20.11,
+      "votes": 2898885
+     },
+     {
+      "short": "PL",
+      "pct": 19.97,
+      "votes": 2879443
+     },
+     {
+      "short": "PSOL/REDE",
+      "pct": 1.85,
+      "votes": 266119
+     },
+     {
+      "short": "Others",
+      "pct": 0.36,
+      "votes": 52076
+     }
+    ]
+   },
+   "BR-CE": {
+    "total": 9715006,
+    "results": [
+     {
+      "short": "PSB",
+      "pct": 31.23,
+      "votes": 3033562
+     },
+     {
+      "short": "PSOL/REDE",
+      "pct": 29.06,
+      "votes": 2822806
+     },
+     {
+      "short": "UNIÃO/PP",
+      "pct": 20.7,
+      "votes": 2011388
+     },
+     {
+      "short": "PL",
+      "pct": 18.29,
+      "votes": 1776782
+     },
+     {
+      "short": "Others",
+      "pct": 0.48,
+      "votes": 46250
+     },
+     {
+      "short": "NOVO",
+      "pct": 0.25,
+      "votes": 24218
+     }
+    ]
+   },
+   "BR-DF": {
+    "total": 3226319,
+    "results": [
+     {
+      "short": "PL",
+      "pct": 56.57,
+      "votes": 1825112
+     },
+     {
+      "short": "PDT",
+      "pct": 21.27,
+      "votes": 686340
+     },
+     {
+      "short": "PT/PCdoB/PV",
+      "pct": 18.94,
+      "votes": 610950
+     },
+     {
+      "short": "NOVO",
+      "pct": 2.09,
+      "votes": 67396
+     },
+     {
+      "short": "Others",
+      "pct": 0.84,
+      "votes": 26987
+     },
+     {
+      "short": "PSDB/Cidadania",
+      "pct": 0.3,
+      "votes": 9534
+     }
+    ]
+   },
+   "BR-ES": {
+    "total": 4029927,
+    "results": [
+     {
+      "short": "PSB",
+      "pct": 24.7,
+      "votes": 995361
+     },
+     {
+      "short": "REPUBLICANOS",
+      "pct": 24.39,
+      "votes": 982978
+     },
+     {
+      "short": "PL",
+      "pct": 18.9,
+      "votes": 761722
+     },
+     {
+      "short": "PT/PCdoB/PV",
+      "pct": 12.94,
+      "votes": 521431
+     },
+     {
+      "short": "PSD",
+      "pct": 7.49,
+      "votes": 301897
+     },
+     {
+      "short": "Others",
+      "pct": 5.8,
+      "votes": 233748
+     },
+     {
+      "short": "MDB",
+      "pct": 4.08,
+      "votes": 164383
+     },
+     {
+      "short": "PSOL/REDE",
+      "pct": 1.06,
+      "votes": 42902
+     },
+     {
+      "short": "NOVO",
+      "pct": 0.63,
+      "votes": 25505
+     }
+    ]
+   },
+   "BR-GO": {
+    "total": 6681994,
+    "results": [
+     {
+      "short": "PL",
+      "pct": 34.66,
+      "votes": 2316177
+     },
+     {
+      "short": "UNIÃO/PP",
+      "pct": 21.83,
+      "votes": 1458522
+     },
+     {
+      "short": "MDB",
+      "pct": 14.94,
+      "votes": 998319
+     },
+     {
+      "short": "PSD",
+      "pct": 9.49,
+      "votes": 633843
+     },
+     {
+      "short": "Others",
+      "pct": 8.76,
+      "votes": 585565
+     },
+     {
+      "short": "PSB",
+      "pct": 5.21,
+      "votes": 348290
+     },
+     {
+      "short": "PSOL/REDE",
+      "pct": 4.32,
+      "votes": 288637
+     },
+     {
+      "short": "PSDB/Cidadania",
+      "pct": 0.79,
+      "votes": 52641
+     }
+    ]
+   },
+   "BR-MA": {
+    "total": 7117850,
+    "results": [
+     {
+      "short": "UNIÃO/PP",
+      "pct": 21.5,
+      "votes": 1530187
+     },
+     {
+      "short": "NOVO",
+      "pct": 20.68,
+      "votes": 1471859
+     },
+     {
+      "short": "MDB",
+      "pct": 16.46,
+      "votes": 1171634
+     },
+     {
+      "short": "PDT",
+      "pct": 15.26,
+      "votes": 1086318
+     },
+     {
+      "short": "PT/PCdoB/PV",
+      "pct": 9.78,
+      "votes": 696298
+     },
+     {
+      "short": "PL",
+      "pct": 8.47,
+      "votes": 602997
+     },
+     {
+      "short": "Others",
+      "pct": 6.67,
+      "votes": 474608
+     },
+     {
+      "short": "PSOL/REDE",
+      "pct": 1.18,
+      "votes": 83949
+     }
+    ]
+   },
+   "BR-MG": {
+    "total": 20522302,
+    "results": [
+     {
+      "short": "PL",
+      "pct": 24.21,
+      "votes": 4968829
+     },
+     {
+      "short": "PT/PCdoB/PV",
+      "pct": 19.45,
+      "votes": 3990864
+     },
+     {
+      "short": "PSD",
+      "pct": 17.46,
+      "votes": 3583487
+     },
+     {
+      "short": "PSOL/REDE",
+      "pct": 12.98,
+      "votes": 2664763
+     },
+     {
+      "short": "UNIÃO/PP",
+      "pct": 11.64,
+      "votes": 2387973
+     },
+     {
+      "short": "NOVO",
+      "pct": 9.24,
+      "votes": 1895603
+     },
+     {
+      "short": "PSDB/Cidadania",
+      "pct": 4.08,
+      "votes": 836595
+     },
+     {
+      "short": "Others",
+      "pct": 0.54,
+      "votes": 110247
+     },
+     {
+      "short": "MDB",
+      "pct": 0.41,
+      "votes": 83941
+     }
+    ]
+   },
+   "BR-MS": {
+    "total": 2608059,
+    "results": [
+     {
+      "short": "PL",
+      "pct": 67.47,
+      "votes": 1759599
+     },
+     {
+      "short": "PT/PCdoB/PV",
+      "pct": 13.88,
+      "votes": 361920
+     },
+     {
+      "short": "PSB",
+      "pct": 13.07,
+      "votes": 340788
+     },
+     {
+      "short": "NOVO",
+      "pct": 3.96,
+      "votes": 103184
+     },
+     {
+      "short": "Others",
+      "pct": 0.94,
+      "votes": 24540
+     },
+     {
+      "short": "PSOL/REDE",
+      "pct": 0.69,
+      "votes": 18028
+     }
+    ]
+   },
+   "BR-MT": {
+    "total": 3575264,
+    "results": [
+     {
+      "short": "UNIÃO/PP",
+      "pct": 35.04,
+      "votes": 1252911
+     },
+     {
+      "short": "PL",
+      "pct": 27.35,
+      "votes": 977777
+     },
+     {
+      "short": "MDB",
+      "pct": 14.53,
+      "votes": 519434
+     },
+     {
+      "short": "PSD",
+      "pct": 11.5,
+      "votes": 411020
+     },
+     {
+      "short": "PSB",
+      "pct": 6.28,
+      "votes": 224621
+     },
+     {
+      "short": "Others",
+      "pct": 5.3,
+      "votes": 189501
+     }
+    ]
+   },
+   "BR-PA": {
+    "total": 8957562,
+    "results": [
+     {
+      "short": "MDB",
+      "pct": 26.15,
+      "votes": 2342070
+     },
+     {
+      "short": "UNIÃO/PP",
+      "pct": 22.49,
+      "votes": 2014409
+     },
+     {
+      "short": "PL",
+      "pct": 22.3,
+      "votes": 1997768
+     },
+     {
+      "short": "PODE",
+      "pct": 21.1,
+      "votes": 1889653
+     },
+     {
+      "short": "PDT",
+      "pct": 5.88,
+      "votes": 526994
+     },
+     {
+      "short": "PSOL/REDE",
+      "pct": 1.35,
+      "votes": 120898
+     },
+     {
+      "short": "Others",
+      "pct": 0.73,
+      "votes": 65770
+     }
+    ]
+   },
+   "BR-PB": {
+    "total": 4282762,
+    "results": [
+     {
+      "short": "PSB",
+      "pct": 32.5,
+      "votes": 1391994
+     },
+     {
+      "short": "MDB",
+      "pct": 25.58,
+      "votes": 1095722
+     },
+     {
+      "short": "REPUBLICANOS",
+      "pct": 20.91,
+      "votes": 895398
+     },
+     {
+      "short": "PL",
+      "pct": 12.46,
+      "votes": 533723
+     },
+     {
+      "short": "NOVO",
+      "pct": 7.69,
+      "votes": 329160
+     },
+     {
+      "short": "Others",
+      "pct": 0.86,
+      "votes": 36765
+     }
+    ]
+   },
+   "BR-PE": {
+    "total": 9292778,
+    "results": [
+     {
+      "short": "PT/PCdoB/PV",
+      "pct": 27.24,
+      "votes": 2531389
+     },
+     {
+      "short": "PDT",
+      "pct": 25.02,
+      "votes": 2325127
+     },
+     {
+      "short": "PL",
+      "pct": 18.6,
+      "votes": 1728587
+     },
+     {
+      "short": "UNIÃO/PP",
+      "pct": 13.87,
+      "votes": 1289058
+     },
+     {
+      "short": "NOVO",
+      "pct": 7.51,
+      "votes": 698316
+     },
+     {
+      "short": "PSD",
+      "pct": 7.23,
+      "votes": 671975
+     },
+     {
+      "short": "PSOL/REDE",
+      "pct": 0.37,
+      "votes": 34062
+     },
+     {
+      "short": "Others",
+      "pct": 0.15,
+      "votes": 14264
+     }
+    ]
+   },
+   "BR-PI": {
+    "total": 3640949,
+    "results": [
+     {
+      "short": "MDB",
+      "pct": 35.92,
+      "votes": 1307833
+     },
+     {
+      "short": "PSD",
+      "pct": 27.17,
+      "votes": 989146
+     },
+     {
+      "short": "UNIÃO/PP",
+      "pct": 24.86,
+      "votes": 904961
+     },
+     {
+      "short": "PL",
+      "pct": 8.91,
+      "votes": 324530
+     },
+     {
+      "short": "NOVO",
+      "pct": 1.06,
+      "votes": 38544
+     },
+     {
+      "short": "PSOL/REDE",
+      "pct": 1.06,
+      "votes": 38444
+     },
+     {
+      "short": "Others",
+      "pct": 0.78,
+      "votes": 28317
+     },
+     {
+      "short": "PSDB/Cidadania",
+      "pct": 0.25,
+      "votes": 9174
+     }
+    ]
+   },
+   "BR-PR": {
+    "total": 11543639,
+    "results": [
+     {
+      "short": "PL",
+      "pct": 27.28,
+      "votes": 3148583
+     },
+     {
+      "short": "NOVO",
+      "pct": 25.16,
+      "votes": 2904594
+     },
+     {
+      "short": "PT/PCdoB/PV",
+      "pct": 23.36,
+      "votes": 2696779
+     },
+     {
+      "short": "REPUBLICANOS",
+      "pct": 16.87,
+      "votes": 1947135
+     },
+     {
+      "short": "PSD",
+      "pct": 6.39,
+      "votes": 737893
+     },
+     {
+      "short": "Others",
+      "pct": 0.94,
+      "votes": 108655
+     }
+    ]
+   },
+   "BR-RJ": {
+    "total": 15923657,
+    "results": [
+     {
+      "short": "PL",
+      "pct": 51.35,
+      "votes": 8177337
+     },
+     {
+      "short": "PT/PCdoB/PV",
+      "pct": 20.23,
+      "votes": 3220765
+     },
+     {
+      "short": "PSD",
+      "pct": 11.96,
+      "votes": 1904352
+     },
+     {
+      "short": "PSOL/REDE",
+      "pct": 9.66,
+      "votes": 1538444
+     },
+     {
+      "short": "REPUBLICANOS",
+      "pct": 4.12,
+      "votes": 656051
+     },
+     {
+      "short": "Others",
+      "pct": 1.46,
+      "votes": 232103
+     },
+     {
+      "short": "PODE",
+      "pct": 1.22,
+      "votes": 194605
+     }
+    ]
+   },
+   "BR-RN": {
+    "total": 3606806,
+    "results": [
+     {
+      "short": "PODE",
+      "pct": 29.25,
+      "votes": 1055000
+     },
+     {
+      "short": "PT/PCdoB/PV",
+      "pct": 17.63,
+      "votes": 635924
+     },
+     {
+      "short": "PSD",
+      "pct": 17.47,
+      "votes": 630159
+     },
+     {
+      "short": "PL",
+      "pct": 17.2,
+      "votes": 620354
+     },
+     {
+      "short": "PDT",
+      "pct": 14.16,
+      "votes": 510674
+     },
+     {
+      "short": "UNIÃO/PP",
+      "pct": 2.85,
+      "votes": 102834
+     },
+     {
+      "short": "PSOL/REDE",
+      "pct": 1.01,
+      "votes": 36575
+     },
+     {
+      "short": "Others",
+      "pct": 0.42,
+      "votes": 15286
+     }
+    ]
+   },
+   "BR-RO": {
+    "total": 1759898,
+    "results": [
+     {
+      "short": "PL",
+      "pct": 59.38,
+      "votes": 1045025
+     },
+     {
+      "short": "UNIÃO/PP",
+      "pct": 17.28,
+      "votes": 304061
+     },
+     {
+      "short": "REPUBLICANOS",
+      "pct": 11.78,
+      "votes": 207398
+     },
+     {
+      "short": "PT/PCdoB/PV",
+      "pct": 5.66,
+      "votes": 99593
+     },
+     {
+      "short": "PDT",
+      "pct": 4.12,
+      "votes": 72490
+     },
+     {
+      "short": "PSD",
+      "pct": 1.35,
+      "votes": 23737
+     },
+     {
+      "short": "Others",
+      "pct": 0.43,
+      "votes": 7594
+     }
+    ]
+   },
+   "BR-RR": {
+    "total": 603365,
+    "results": [
+     {
+      "short": "PL",
+      "pct": 36.02,
+      "votes": 217307
+     },
+     {
+      "short": "MDB",
+      "pct": 19.44,
+      "votes": 117270
+     },
+     {
+      "short": "PSD",
+      "pct": 17.68,
+      "votes": 106652
+     },
+     {
+      "short": "PSB",
+      "pct": 13.56,
+      "votes": 81845
+     },
+     {
+      "short": "NOVO",
+      "pct": 7.52,
+      "votes": 45367
+     },
+     {
+      "short": "UNIÃO/PP",
+      "pct": 2.99,
+      "votes": 18046
+     },
+     {
+      "short": "PSOL/REDE",
+      "pct": 1.87,
+      "votes": 11299
+     },
+     {
+      "short": "Others",
+      "pct": 0.92,
+      "votes": 5579
+     }
+    ]
+   },
+   "BR-RS": {
+    "total": 11465782,
+    "results": [
+     {
+      "short": "PL",
+      "pct": 30.12,
+      "votes": 3453316
+     },
+     {
+      "short": "NOVO",
+      "pct": 30.08,
+      "votes": 3449053
+     },
+     {
+      "short": "PSOL/REDE",
+      "pct": 17.07,
+      "votes": 1957697
+     },
+     {
+      "short": "PT/PCdoB/PV",
+      "pct": 16.31,
+      "votes": 1870301
+     },
+     {
+      "short": "MDB",
+      "pct": 3.67,
+      "votes": 420722
+     },
+     {
+      "short": "PSD",
+      "pct": 1.95,
+      "votes": 223643
+     },
+     {
+      "short": "Others",
+      "pct": 0.42,
+      "votes": 48685
+     },
+     {
+      "short": "PSDB/Cidadania",
+      "pct": 0.37,
+      "votes": 42365
+     }
+    ]
+   },
+   "BR-SC": {
+    "total": 8041100,
+    "results": [
+     {
+      "short": "PL",
+      "pct": 58.91,
+      "votes": 4736758
+     },
+     {
+      "short": "UNIÃO/PP",
+      "pct": 15.33,
+      "votes": 1233034
+     },
+     {
+      "short": "PT/PCdoB/PV",
+      "pct": 10.24,
+      "votes": 823200
+     },
+     {
+      "short": "PSOL/REDE",
+      "pct": 8.18,
+      "votes": 657451
+     },
+     {
+      "short": "MDB",
+      "pct": 6.0,
+      "votes": 482413
+     },
+     {
+      "short": "Others",
+      "pct": 1.35,
+      "votes": 108244
+     }
+    ]
+   },
+   "BR-SE": {
+    "total": 2254769,
+    "results": [
+     {
+      "short": "REPUBLICANOS",
+      "pct": 26.67,
+      "votes": 601437
+     },
+     {
+      "short": "PT/PCdoB/PV",
+      "pct": 22.67,
+      "votes": 511142
+     },
+     {
+      "short": "MDB",
+      "pct": 17.73,
+      "votes": 399775
+     },
+     {
+      "short": "UNIÃO/PP",
+      "pct": 16.75,
+      "votes": 377669
+     },
+     {
+      "short": "PDT",
+      "pct": 8.32,
+      "votes": 187491
+     },
+     {
+      "short": "PL",
+      "pct": 7.53,
+      "votes": 169728
+     },
+     {
+      "short": "Others",
+      "pct": 0.33,
+      "votes": 7527
+     }
+    ]
+   },
+   "BR-SP": {
+    "total": 42991435,
+    "results": [
+     {
+      "short": "UNIÃO/PP",
+      "pct": 30.88,
+      "votes": 13273880
+     },
+     {
+      "short": "PL",
+      "pct": 29.55,
+      "votes": 12703089
+     },
+     {
+      "short": "PSB",
+      "pct": 19.41,
+      "votes": 8342968
+     },
+     {
+      "short": "PSOL/REDE",
+      "pct": 18.29,
+      "votes": 7862400
+     },
+     {
+      "short": "Others",
+      "pct": 1.5,
+      "votes": 643391
+     },
+     {
+      "short": "PSDB/Cidadania",
+      "pct": 0.39,
+      "votes": 165707
+     }
+    ]
+   },
+   "BR-TO": {
+    "total": 1650411,
+    "results": [
+     {
+      "short": "PL",
+      "pct": 27.28,
+      "votes": 450191
+     },
+     {
+      "short": "MDB",
+      "pct": 19.19,
+      "votes": 316786
+     },
+     {
+      "short": "REPUBLICANOS",
+      "pct": 16.47,
+      "votes": 271829
+     },
+     {
+      "short": "UNIÃO/PP",
+      "pct": 15.48,
+      "votes": 255548
+     },
+     {
+      "short": "PODE",
+      "pct": 9.75,
+      "votes": 160996
+     },
+     {
+      "short": "PT/PCdoB/PV",
+      "pct": 7.87,
+      "votes": 129838
+     },
+     {
+      "short": "PSOL/REDE",
+      "pct": 2.64,
+      "votes": 43524
+     },
+     {
+      "short": "NOVO",
+      "pct": 0.88,
+      "votes": 14558
+     },
+     {
+      "short": "Others",
+      "pct": 0.43,
+      "votes": 7141
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://cdn.tse.jus.br/estatistica/sead/odsele/votacao_partido_munzona/votacao_partido_munzona_2026.zip",
+   "https://dadosabertos.tse.jus.br/dataset/resultados-2026",
+   "https://www.al.sp.gov.br/noticia/?id=515412",
+   "https://en.wikipedia.org/wiki/2026_Brazilian_general_election"
+  ],
+  "notes": "TSE open data votacao_partido_munzona_2026 (file generated 2026-12-22), cargo Senador, round 1, QT_VOTOS_NOMINAIS_VALIDOS summed per party, or per federation where the party belongs to one (PT/PCdoB/PV, UNIÃO/PP, PSOL/REDE, PSDB/Cidadania, PRD/Solidariedade), coalitions split to the candidate's own party. All 26 states and the DF. Each voter has two Senate votes, so votes (206,651,772 valid) exceed the number of voters. Percentages are of valid votes; 241,706 votes annulled sub judice and 512,885 annulled votes are excluded. Parties under 1% (incl. Missão 0.33% and PRD/Solidariedade 0.36%) are in Others. A separate Senate ballot choice exists (two of 54 seats per state, plurality; Wikipedia general election page). Certification: tse.jus.br refuses plain curl; the diplomation of senators by the 18 Dec deadline is evidenced by the TRE-SP ceremony reported by Alesp (São Paulo only; no national completion list was read)."
+ },
+ "senate_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

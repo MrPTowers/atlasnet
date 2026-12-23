@@ -1,0 +1,134 @@
+{
+ "id": "sudan-civil-war-saf-vs-rsf",
+ "aliases": [],
+ "ucdp": [
+  309
+ ],
+ "name": "Sudan civil war",
+ "type": "intrastate",
+ "countries": [
+  "Sudan"
+ ],
+ "centre": [
+  30.2,
+  15.5
+ ],
+ "start": {
+  "date": "2023-04",
+  "label": "fighting erupts between the army and the RSF over plans to merge their forces (day not confirmed)",
+  "src": "https://www.aljazeera.com/news/2025/10/27/concerns-for-civilians-high-after-rsf-claims-control-of-sudans-el-fasher"
+ },
+ "roots": null,
+ "phase": null,
+ "summary": "The army (SAF) and the Rapid Support Forces (RSF) remain at war. The SAF holds most of the north, east and centre, including Khartoum, while the RSF dominates much of Darfur after taking El Fasher in October 2025; Kordofan is the main contested zone, where the SAF gained ground in late 2026, and the RSF-linked Tasis coalition with SPLM-North holds parts of Blue Nile.",
+ "summarySrc": [
+  "https://www.aljazeera.com/news/2026/10/4/is-the-sudanese-army-gaining-momentum-against-the-rsf",
+  "https://www.aljazeera.com/news/2026/11/14/how-saf-successes-in-sudans-kordofan-could-turn-tide-against-the-rsf",
+  "https://sudanspost.com/territorial-control-map-sudan-conflict-as-of-june-21-2026"
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "role": "blue",
+   "basis": "The General Assembly accepted the credentials of Sudan's government for its 80th session (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "Sudanese Armed Forces",
+     "n": "Sudan",
+     "kind": "state",
+     "src": "https://www.aljazeera.com/news/2026/10/4/is-the-sudanese-army-gaining-momentum-against-the-rsf"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "role": "red",
+   "basis": "Armed group fighting the government that holds Sudan's UN seat (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "Rapid Support Forces",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://www.aljazeera.com/news/2026/10/4/is-the-sudanese-army-gaining-momentum-against-the-rsf"
+    },
+    {
+     "name": "Sudan Founding Alliance (Tasis)",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://sudanspost.com/territorial-control-map-sudan-conflict-as-of-june-21-2026"
+    },
+    {
+     "name": "SPLM/A-North",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://sudanspost.com/territorial-control-map-sudan-conflict-as-of-june-21-2026"
+    }
+   ]
+  }
+ ],
+ "backers": [],
+ "support": [],
+ "casualties": [],
+ "control": {
+  "method": "admin1",
+  "asOf": "2026-11-14",
+  "rest": null,
+  "restSrc": null,
+  "srcName": "Al Jazeera, 14 Nov 2026 (Kordofan/Darfur); Anadolu Agency, 30-31 Jul 2026 (state-by-state list)",
+  "src": "https://www.aljazeera.com/news/2026/11/14/how-saf-successes-in-sudans-kordofan-could-turn-tide-against-the-rsf",
+  "licence": null,
+  "areas": [
+   {
+    "side": "a",
+    "kind": "held",
+    "regions": [
+     "SD-NR",
+     "SD-RS",
+     "SD-KA",
+     "SD-GD",
+     "SD-NW",
+     "SD-SI",
+     "SD-GZ",
+     "SD-KH"
+    ]
+   },
+   {
+    "side": "b",
+    "kind": "held",
+    "regions": [
+     "SD-DE",
+     "SD-DS",
+     "SD-DW",
+     "SD-DN",
+     "SDN-14"
+    ]
+   },
+   {
+    "side": null,
+    "kind": "contested",
+    "sides": [
+     "a",
+     "b"
+    ],
+    "regions": [
+     "SD-KN",
+     "SD-KS",
+     "SD-NB"
+    ]
+   }
+  ]
+ },
+ "sources": [
+  "https://ucdp.uu.se/conflict/309",
+  "https://www.aljazeera.com/news/2026/10/4/is-the-sudanese-army-gaining-momentum-against-the-rsf",
+  "https://www.aljazeera.com/news/2026/11/14/how-saf-successes-in-sudans-kordofan-could-turn-tide-against-the-rsf",
+  "https://sudanspost.com/territorial-control-map-sudan-conflict-as-of-june-21-2026",
+  "https://www.aljazeera.com/news/2025/10/27/concerns-for-civilians-high-after-rsf-claims-control-of-sudans-el-fasher",
+  "https://data.unhcr.org/en/country/sdn"
+ ],
+ "frozenBasis": null,
+ "checked": "2026-12-05",
+ "notes": null
+}

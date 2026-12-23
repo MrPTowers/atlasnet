@@ -1,0 +1,428 @@
+{
+ "job": "U11",
+ "countries": [
+  {
+   "iso3": "NGA",
+   "country": "Nigeria",
+   "regions": [
+    {
+     "id": "NG-KE",
+     "name": "Kebbi",
+     "also": [
+      "Kebbi State"
+     ]
+    },
+    {
+     "id": "NG-NI",
+     "name": "Niger",
+     "also": [
+      "Niger State"
+     ]
+    },
+    {
+     "id": "NG-KW",
+     "name": "Kwara",
+     "also": [
+      "Kwara State"
+     ]
+    },
+    {
+     "id": "NG-OG",
+     "name": "Ogun",
+     "also": [
+      "Ogun State"
+     ]
+    },
+    {
+     "id": "NG-OY",
+     "name": "Oyo",
+     "also": [
+      "Oyo State"
+     ]
+    },
+    {
+     "id": "NG-LA",
+     "name": "Lagos",
+     "also": [
+      "Lagos State"
+     ]
+    },
+    {
+     "id": "NG-BO",
+     "name": "Borno",
+     "also": [
+      "Borno State"
+     ]
+    },
+    {
+     "id": "NG-AD",
+     "name": "Adamawa",
+     "also": [
+      "Adamawa State"
+     ]
+    },
+    {
+     "id": "NG-TA",
+     "name": "Taraba",
+     "also": [
+      "Taraba State"
+     ]
+    },
+    {
+     "id": "NG-BE",
+     "name": "Benue",
+     "also": [
+      "Benue State"
+     ]
+    },
+    {
+     "id": "NG-CR",
+     "name": "Cross River",
+     "also": [
+      "Cross River State"
+     ]
+    },
+    {
+     "id": "NG-SO",
+     "name": "Sokoto",
+     "also": [
+      "Sokoto State"
+     ]
+    },
+    {
+     "id": "NG-ZA",
+     "name": "Zamfara",
+     "also": [
+      "Zamfara State"
+     ]
+    },
+    {
+     "id": "NG-YO",
+     "name": "Yobe",
+     "also": [
+      "Yobe State"
+     ]
+    },
+    {
+     "id": "NG-KT",
+     "name": "Katsina",
+     "also": [
+      "Katsina State"
+     ]
+    },
+    {
+     "id": "NG-JI",
+     "name": "Jigawa",
+     "also": [
+      "Jigawa State"
+     ]
+    },
+    {
+     "id": "NG-ON",
+     "name": "Ondo",
+     "also": [
+      "Ondo State"
+     ]
+    },
+    {
+     "id": "NG-DE",
+     "name": "Delta",
+     "also": [
+      "Delta State"
+     ]
+    },
+    {
+     "id": "NG-BY",
+     "name": "Bayelsa",
+     "also": [
+      "Bayelsa State"
+     ]
+    },
+    {
+     "id": "NG-RI",
+     "name": "Rivers",
+     "also": [
+      "Rivers State"
+     ]
+    },
+    {
+     "id": "NG-AK",
+     "name": "Akwa Ibom",
+     "also": [
+      "Akwa Ibom State"
+     ]
+    },
+    {
+     "id": "NG-AB",
+     "name": "Abia",
+     "also": [
+      "Abia State"
+     ]
+    },
+    {
+     "id": "NG-EB",
+     "name": "Ebonyi",
+     "also": [
+      "Ebonyi State"
+     ]
+    },
+    {
+     "id": "NG-AN",
+     "name": "Anambra",
+     "also": [
+      "Anambra State"
+     ]
+    },
+    {
+     "id": "NG-ED",
+     "name": "Edo",
+     "also": [
+      "Edo State"
+     ]
+    },
+    {
+     "id": "NG-BA",
+     "name": "Bauchi",
+     "also": [
+      "Bauchi State"
+     ]
+    },
+    {
+     "id": "NG-PL",
+     "name": "Plateau",
+     "also": [
+      "Plateau State"
+     ]
+    },
+    {
+     "id": "NG-NA",
+     "name": "Nassarawa",
+     "also": [
+      "Nasarawa State",
+      "Nassarawa State"
+     ]
+    },
+    {
+     "id": "NG-GO",
+     "name": "Gombe",
+     "also": [
+      "Gombe State"
+     ]
+    },
+    {
+     "id": "NG-EN",
+     "name": "Enugu",
+     "also": [
+      "Enugu State"
+     ]
+    },
+    {
+     "id": "NG-KO",
+     "name": "Kogi",
+     "also": [
+      "Kogi State"
+     ]
+    },
+    {
+     "id": "NG-OS",
+     "name": "Osun",
+     "also": [
+      "Osun State"
+     ]
+    },
+    {
+     "id": "NG-IM",
+     "name": "Imo",
+     "also": [
+      "Imo State"
+     ]
+    },
+    {
+     "id": "NG-EK",
+     "name": "Ekiti",
+     "also": [
+      "Ekiti State"
+     ]
+    },
+    {
+     "id": "NG-KD",
+     "name": "Kaduna",
+     "also": [
+      "Kaduna State"
+     ]
+    },
+    {
+     "id": "NG-KN",
+     "name": "Kano",
+     "also": [
+      "Kano State"
+     ]
+    },
+    {
+     "id": "NG-FC",
+     "name": "Federal Capital Territory",
+     "also": [
+      "Abuja"
+     ]
+    }
+   ],
+   "calendar": [
+    {
+     "type": "upper house",
+     "body": "Senate",
+     "direct": true,
+     "term_years": 4,
+     "fixed_term": true,
+     "system_note": "First-past-the-post, three seats per state plus FCT",
+     "last": {
+      "date": "2023-02-25",
+      "name": "2023 Nigerian general election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": "2027-01-16",
+      "earliest": null,
+      "latest": null,
+      "status": "scheduled",
+      "name": "2027 Nigerian general election (Senate)"
+     },
+     "cert_lag_days": 7,
+     "results_url": "https://www.inecnigeria.org"
+    }
+   ],
+   "lowerHouseParties": [
+    {
+     "party": "All Progressives Congress",
+     "short": "APC",
+     "color": "#87BEEB"
+    },
+    {
+     "party": "Peoples Democratic Party",
+     "short": "PDP",
+     "color": "#006903"
+    },
+    {
+     "party": "Labour Party",
+     "short": "LP",
+     "color": "#FF0000"
+    },
+    {
+     "party": "New Nigeria Peoples Party",
+     "short": "NNPP",
+     "color": "#049603"
+    },
+    {
+     "party": "Others",
+     "short": "Others",
+     "color": "#5B636B"
+    },
+    {
+     "party": "Social Democratic Party",
+     "short": "SDP",
+     "color": "#FF3300"
+    },
+    {
+     "party": "All Progressives Grand Alliance",
+     "short": "APGA",
+     "color": "#00923F"
+    }
+   ]
+  },
+  {
+   "iso3": "KEN",
+   "country": "Kenya",
+   "regions": [
+    {
+     "id": "KE-700",
+     "name": "Rift Valley",
+     "also": [
+      "Rift Valley Province"
+     ]
+    },
+    {
+     "id": "KE-400",
+     "name": "Eastern",
+     "also": [
+      "Eastern Province",
+      "Federal Area",
+      "Masai District",
+      "Nairobi District"
+     ]
+    },
+    {
+     "id": "KE-500",
+     "name": "North-Eastern",
+     "also": [
+      "North Eastern",
+      "North Eastern Province"
+     ]
+    },
+    {
+     "id": "KE-300",
+     "name": "Coast",
+     "also": [
+      "Coast Province"
+     ]
+    },
+    {
+     "id": "KE-600",
+     "name": "Nyanza",
+     "also": [
+      "Nyanza Province"
+     ]
+    },
+    {
+     "id": "KE-800",
+     "name": "Western",
+     "also": [
+      "Western Province"
+     ]
+    },
+    {
+     "id": "KE-110",
+     "name": "Nairobi",
+     "also": [
+      "Federal Area",
+      "Masai District",
+      "Nairobi District",
+      "Nairobi Province"
+     ]
+    },
+    {
+     "id": "KE-200",
+     "name": "Central",
+     "also": [
+      "Central Province"
+     ]
+    }
+   ],
+   "calendar": [
+    {
+     "type": "upper house",
+     "body": "Senate",
+     "direct": true,
+     "term_years": 5,
+     "fixed_term": true,
+     "system_note": "County-based senators plus party-list seats; elected on the same day as the National Assembly.",
+     "last": {
+      "date": "2022-08-09",
+      "name": "2022 Kenyan general election (Senate)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": "2027-08-10",
+      "earliest": null,
+      "latest": null,
+      "status": "scheduled",
+      "name": "2027 Kenyan general election"
+     },
+     "cert_lag_days": 7,
+     "results_url": "https://www.iebc.or.ke"
+    }
+   ],
+   "lowerHouseParties": []
+  }
+ ]
+}

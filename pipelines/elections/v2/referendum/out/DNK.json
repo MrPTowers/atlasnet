@@ -1,0 +1,128 @@
+{
+ "iso3": "DNK",
+ "country": "Denmark",
+ "referendum": {
+  "name": "2022 Danish EU defence opt-out referendum",
+  "date": "2022-06-01",
+  "question": "Should Denmark take part in EU security and defence cooperation by abolishing the EU defence opt-out?",
+  "turnout": 65.77,
+  "rule": "Rejected only if a majority votes No and the No votes are at least 30% of the electorate",
+  "outcome": "approved",
+  "others": [],
+  "context": "",
+  "contextSource": "",
+  "newerUncertified": "",
+  "certified": "2022-06-03, final count published by Statistics Denmark (no separate certification date found)",
+  "sourceType": "official",
+  "national": [
+   {
+    "party": "Yes",
+    "short": "Yes",
+    "pct": 66.87,
+    "votes": 1848242
+   },
+   {
+    "party": "No",
+    "short": "No",
+    "pct": 33.13,
+    "votes": 915717
+   }
+  ],
+  "regions": {
+   "DK-84": {
+    "total": 836577,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 69.53,
+      "votes": 581703
+     },
+     {
+      "short": "No",
+      "pct": 30.47,
+      "votes": 254874
+     }
+    ]
+   },
+   "DK-85": {
+    "total": 415514,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 64.0,
+      "votes": 265947
+     },
+     {
+      "short": "No",
+      "pct": 36.0,
+      "votes": 149567
+     }
+    ]
+   },
+   "DK-83": {
+    "total": 585199,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 64.96,
+      "votes": 380155
+     },
+     {
+      "short": "No",
+      "pct": 35.04,
+      "votes": 205044
+     }
+    ]
+   },
+   "DK-82": {
+    "total": 648989,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 68.25,
+      "votes": 442952
+     },
+     {
+      "short": "No",
+      "pct": 31.75,
+      "votes": 206037
+     }
+    ]
+   },
+   "DK-81": {
+    "total": 277680,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 63.92,
+      "votes": 177485
+     },
+     {
+      "short": "No",
+      "pct": 36.08,
+      "votes": 100195
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://www.dst.dk/valg/Valg1962294/xml/fintal.xml",
+   "https://www.dst.dk/valg/Valg1962294/xml/fintal_0.xml",
+   "https://www.dst.dk/valg/Valg1962294/xml/fintal_10.xml",
+   "https://www.dst.dk/valg/Valg1962294/xml/fintal_11.xml",
+   "https://www.dst.dk/valg/Valg1962294/xml/fintal_12.xml",
+   "https://www.dst.dk/valg/Valg1962294/xml/fintal_13.xml",
+   "https://www.dst.dk/valg/Valg1962294/xml/fintal_14.xml",
+   "https://www.dst.dk/valg/Valg1962294/xml/fintal_15.xml",
+   "https://www.dst.dk/valg/Valg1962294/xml/fintal_16.xml",
+   "https://www.dst.dk/valg/Valg1962294/xml/fintal_17.xml",
+   "https://www.dst.dk/valg/Valg1962294/xml/fintal_18.xml",
+   "https://www.dst.dk/valg/Valg1962294/xml/fintal_19.xml",
+   "https://en.wikipedia.org/wiki/2022_Danish_European_Union_opt-out_referendum"
+  ],
+  "notes": "Official final count (fintaelling) of Statistics Denmark: 4,260,944 electors, 2,802,517 votes, 32,739 blank and 5,819 other invalid (1.4% together). Regions are sums of the multi-member constituencies (storkredse): 10-13 Hovedstaden incl. Bornholm, 14 Sjaelland, 15-16 Syddanmark, 17-18 Midtjylland, 19 Nordjylland; the five add up to the national total. The rejection rule is taken from English Wikipedia, which also says the parties behind the vote agreed to respect the result at any turnout. ft.dk answered 403 and was not used. Statistics Denmark's referendum tables (FAPCT, FABPCT) end in 2022."
+ },
+ "referendum_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

@@ -1,0 +1,284 @@
+{
+ "iso3": "KAZ",
+ "country": "Kazakhstan",
+ "referendum": {
+  "name": "2026 Kazakh constitutional referendum",
+  "date": "2026-03-15",
+  "question": "Do you accept the new Constitution of the Republic of Kazakhstan, the draft published on 12 February 2026?",
+  "turnout": 73.12,
+  "rule": "Over 50% turnout and a majority in two thirds of regions and main cities needed",
+  "outcome": "approved",
+  "others": [],
+  "context": "Some independent observers were removed from polling stations",
+  "contextSource": "https://en.wikipedia.org/wiki/2026_Kazakh_constitutional_referendum",
+  "newerUncertified": "",
+  "certified": "2026-03-17, Central Referendum Commission of Kazakhstan (resolution No. 12/24)",
+  "sourceType": "official",
+  "national": [
+   {
+    "party": "Yes",
+    "short": "Yes",
+    "pct": 89.86,
+    "votes": 7954667
+   },
+   {
+    "party": "No",
+    "short": "No",
+    "pct": 10.14,
+    "votes": 898099
+   }
+  ],
+  "regions": {
+   "KZ-VOS": {
+    "total": 700601,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 90.94,
+      "votes": 637097
+     },
+     {
+      "short": "No",
+      "pct": 9.06,
+      "votes": 63504
+     }
+    ]
+   },
+   "KZ-ALA": {
+    "total": 1047647,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 86.0,
+      "votes": 900984
+     },
+     {
+      "short": "No",
+      "pct": 14.0,
+      "votes": 146663
+     }
+    ]
+   },
+   "KZ-ZHA": {
+    "total": 598115,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 95.14,
+      "votes": 569074
+     },
+     {
+      "short": "No",
+      "pct": 4.86,
+      "votes": 29041
+     }
+    ]
+   },
+   "KZ-YUZ": {
+    "total": 1485639,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 92.71,
+      "votes": 1377265
+     },
+     {
+      "short": "No",
+      "pct": 7.29,
+      "votes": 108374
+     }
+    ]
+   },
+   "KZ-MAN": {
+    "total": 332035,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 97.2,
+      "votes": 322732
+     },
+     {
+      "short": "No",
+      "pct": 2.8,
+      "votes": 9303
+     }
+    ]
+   },
+   "KZ-KZY": {
+    "total": 448490,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 91.89,
+      "votes": 412126
+     },
+     {
+      "short": "No",
+      "pct": 8.11,
+      "votes": 36364
+     }
+    ]
+   },
+   "KZ-AKT": {
+    "total": 485320,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 97.19,
+      "votes": 471661
+     },
+     {
+      "short": "No",
+      "pct": 2.81,
+      "votes": 13659
+     }
+    ]
+   },
+   "KZ-SEV": {
+    "total": 248936,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 85.85,
+      "votes": 213722
+     },
+     {
+      "short": "No",
+      "pct": 14.15,
+      "votes": 35214
+     }
+    ]
+   },
+   "KZ-KUS": {
+    "total": 423129,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 92.44,
+      "votes": 391148
+     },
+     {
+      "short": "No",
+      "pct": 7.56,
+      "votes": 31981
+     }
+    ]
+   },
+   "KZ-PAV": {
+    "total": 365726,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 96.83,
+      "votes": 354138
+     },
+     {
+      "short": "No",
+      "pct": 3.17,
+      "votes": 11588
+     }
+    ]
+   },
+   "KZ-ZAP": {
+    "total": 298457,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 83.87,
+      "votes": 250311
+     },
+     {
+      "short": "No",
+      "pct": 16.13,
+      "votes": 48146
+     }
+    ]
+   },
+   "KZ-ATY": {
+    "total": 297590,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 81.64,
+      "votes": 242938
+     },
+     {
+      "short": "No",
+      "pct": 18.36,
+      "votes": 54652
+     }
+    ]
+   },
+   "KZ-AKM": {
+    "total": 398105,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 87.74,
+      "votes": 349283
+     },
+     {
+      "short": "No",
+      "pct": 12.26,
+      "votes": 48822
+     }
+    ]
+   },
+   "KZ-KAR": {
+    "total": 715057,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 86.51,
+      "votes": 618602
+     },
+     {
+      "short": "No",
+      "pct": 13.49,
+      "votes": 96455
+     }
+    ]
+   },
+   "KAZ-15": {
+    "total": 418194,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 74.71,
+      "votes": 312437
+     },
+     {
+      "short": "No",
+      "pct": 25.29,
+      "votes": 105757
+     }
+    ]
+   },
+   "KZ-AST": {
+    "total": 589725,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 90.07,
+      "votes": 531149
+     },
+     {
+      "short": "No",
+      "pct": 9.93,
+      "votes": 58576
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://www.election.gov.kz/kaz/news/acts/index.php?ID=10118",
+   "https://www.election.gov.kz/kaz/news/releases/index.php?ID=10120",
+   "https://www.election.gov.kz/upload/photo-pr/2026/refinfografkaz.jpeg",
+   "https://en.wikipedia.org/wiki/2026_Kazakh_constitutional_referendum"
+  ],
+  "notes": "National figures from CEC resolution No. 12/24: 12,482,613 eligible, 9,127,192 took part, Yes 7,954,667, No 898,099, invalid 146,558 (1.6%); the CEC release adds 127,868 valid ballots not counted because both answers were marked. Shares are of Yes+No (the CEC gives Yes as 87.15% of all who took part). Regions from the CEC's infographic on that release (read as an image; the 20 rows add up to the national Yes and No). Abai added into KZ-VOS, Jetisu into KZ-ALA, Ulytau into KZ-KAR, Shymkent city into KZ-YUZ (its location lies inside that map shape); KAZ-15 = Almaty city. Context line by owner decision. No main-opposition boycott and no observer mission or court statement that the vote was not free was found; local NGO observers reported removals and, in Oral, a lower turnout than official (Wikipedia article). odihr.osce.org returned HTTP 403."
+ },
+ "referendum_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

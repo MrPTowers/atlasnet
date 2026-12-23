@@ -1,0 +1,565 @@
+{
+ "job": "U03",
+ "countries": [
+  {
+   "iso3": "COL",
+   "country": "Colombia",
+   "regions": [
+    {
+     "id": "CO-NAR",
+     "name": "Nariño",
+     "also": [
+      "Departamento de Narino"
+     ]
+    },
+    {
+     "id": "CO-PUT",
+     "name": "Putumayo",
+     "also": [
+      "Departamento del Putumayo"
+     ]
+    },
+    {
+     "id": "CO-CHO",
+     "name": "Chocó",
+     "also": [
+      "Departamento del Choco"
+     ]
+    },
+    {
+     "id": "CO-GUA",
+     "name": "Guainía",
+     "also": [
+      "Departamento del Guainia",
+      "Guania"
+     ]
+    },
+    {
+     "id": "CO-VAU",
+     "name": "Vaupés",
+     "also": [
+      "Departamento del Vaupes"
+     ]
+    },
+    {
+     "id": "CO-AMA",
+     "name": "Amazonas",
+     "also": [
+      "Departamento del Amazonas"
+     ]
+    },
+    {
+     "id": "CO-LAG",
+     "name": "La Guajira",
+     "also": [
+      "Departamento de La Guajira",
+      "Goagira",
+      "Guajira",
+      "La Goajira"
+     ]
+    },
+    {
+     "id": "CO-CES",
+     "name": "Cesar",
+     "also": [
+      "Departamento del Cesar",
+      "El Cesar"
+     ]
+    },
+    {
+     "id": "CO-NSA",
+     "name": "Norte de Santander",
+     "also": [
+      "Departamento de Norte de Santander",
+      "Santander del Norte"
+     ]
+    },
+    {
+     "id": "CO-ARA",
+     "name": "Arauca",
+     "also": [
+      "Departamento de Arauca"
+     ]
+    },
+    {
+     "id": "CO-BOY",
+     "name": "Boyacá",
+     "also": [
+      "Departamento de Boyaca"
+     ]
+    },
+    {
+     "id": "CO-VID",
+     "name": "Vichada",
+     "also": [
+      "Departamento del Vichada"
+     ]
+    },
+    {
+     "id": "CO-CAU",
+     "name": "Cauca",
+     "also": [
+      "Departamento del Cauca"
+     ]
+    },
+    {
+     "id": "CO-VAC",
+     "name": "Valle del Cauca",
+     "also": [
+      "Departamento del Valle del Cauca",
+      "Valle"
+     ]
+    },
+    {
+     "id": "CO-ANT",
+     "name": "Antioquia",
+     "also": [
+      "Departamento de Antioquia"
+     ]
+    },
+    {
+     "id": "CO-COR",
+     "name": "Córdoba",
+     "also": [
+      "Departamento de Cordoba"
+     ]
+    },
+    {
+     "id": "CO-SUC",
+     "name": "Sucre",
+     "also": [
+      "Departamento de Sucre"
+     ]
+    },
+    {
+     "id": "CO-BOL",
+     "name": "Bolívar",
+     "also": [
+      "Departamento de Bolivar"
+     ]
+    },
+    {
+     "id": "CO-ATL",
+     "name": "Atlántico",
+     "also": [
+      "Departamento del Atlantico"
+     ]
+    },
+    {
+     "id": "CO-MAG",
+     "name": "Magdalena",
+     "also": [
+      "Departamento del Magdalena",
+      "La Magdalena"
+     ]
+    },
+    {
+     "id": "CO-SAP",
+     "name": "San Andrés y Providencia",
+     "also": [
+      "Archipelago of Saint Andréws",
+      "Providencia y Santa Catalina, Departamento de Archipielago de San Andres",
+      "Saint Andrew and Providence"
+     ]
+    },
+    {
+     "id": "CO-X01~",
+     "name": null,
+     "also": []
+    },
+    {
+     "id": "CO-CAQ",
+     "name": "Caquetá",
+     "also": [
+      "Departamento del Caqueta"
+     ]
+    },
+    {
+     "id": "CO-HUI",
+     "name": "Huila",
+     "also": [
+      "Departamento del Huila"
+     ]
+    },
+    {
+     "id": "CO-GUV",
+     "name": "Guaviare",
+     "also": [
+      "Departamento del Guaviare"
+     ]
+    },
+    {
+     "id": "CO-CAL",
+     "name": "Caldas",
+     "also": [
+      "Departamento de Caldas"
+     ]
+    },
+    {
+     "id": "CO-CAS",
+     "name": "Casanare",
+     "also": [
+      "Departamento de Casanare"
+     ]
+    },
+    {
+     "id": "CO-MET",
+     "name": "Meta",
+     "also": [
+      "Departamento del Meta"
+     ]
+    },
+    {
+     "id": "CO-DC",
+     "name": "Bogota",
+     "also": [
+      "Bogota Capital District",
+      "Bogotá",
+      "Distrito Capital de Bogota"
+     ]
+    },
+    {
+     "id": "CO-SAN",
+     "name": "Santander",
+     "also": [
+      "Departamento de Santander"
+     ]
+    },
+    {
+     "id": "CO-TOL",
+     "name": "Tolima",
+     "also": [
+      "Departamento de Tolima"
+     ]
+    },
+    {
+     "id": "CO-QUI",
+     "name": "Quindío",
+     "also": [
+      "Quindio Department"
+     ]
+    },
+    {
+     "id": "CO-CUN",
+     "name": "Cundinamarca",
+     "also": [
+      "Departamento de Cundinamarca"
+     ]
+    },
+    {
+     "id": "CO-RIS",
+     "name": "Risaralda",
+     "also": [
+      "Departamento de Risaralda"
+     ]
+    }
+   ],
+   "calendar": [
+    {
+     "type": "upper house",
+     "body": "Senate",
+     "direct": true,
+     "term_years": 4,
+     "fixed_term": true,
+     "system_note": "Nationwide party-list proportional representation plus special seats; elected together with the Chamber",
+     "last": {
+      "date": "2026-03-08",
+      "name": "2026 Colombian parliamentary election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Congressional election (Wikipedia: Mar 2030)"
+     },
+     "cert_lag_days": 30,
+     "results_url": "https://www.registraduria.gov.co"
+    }
+   ],
+   "lowerHouseParties": [
+    {
+     "party": "Pacto Histórico",
+     "short": "PH",
+     "color": "#d7263d"
+    },
+    {
+     "party": "Others",
+     "short": "Others",
+     "color": "#5B636B"
+    },
+    {
+     "party": "Partido Centro Democrático",
+     "short": "CD",
+     "color": "#63B9E9"
+    },
+    {
+     "party": "Partido Liberal Colombiano",
+     "short": "PL",
+     "color": "#42A46B"
+    },
+    {
+     "party": "Partido Conservador Colombiano",
+     "short": "PC",
+     "color": "#0087DC"
+    },
+    {
+     "party": "Partido de la Unión por la Gente",
+     "short": "PU",
+     "color": "#FF9F1C"
+    },
+    {
+     "party": "Partido Cambio Radical",
+     "short": "CR",
+     "color": "#86b6e8"
+    },
+    {
+     "party": "Blank votes",
+     "short": "Blank",
+     "color": "#C9CED3"
+    },
+    {
+     "party": "Alianza Verde",
+     "short": "AV",
+     "color": "#f08a6c"
+    },
+    {
+     "party": "Salvación Nacional",
+     "short": "SN",
+     "color": "#81B29A"
+    },
+    {
+     "party": "Centro Democrático-MIRA",
+     "short": "CD-MIRA",
+     "color": "#2EC4B6"
+    },
+    {
+     "party": "Pr1mero Córdoba (CoR-MIRA)",
+     "short": "CoR-MIRA",
+     "color": "#B388EB"
+    },
+    {
+     "party": "Creemos",
+     "short": "Creemos",
+     "color": "#D02D69"
+    },
+    {
+     "party": "Ahora Colombia (MIRA-NL-D&C)",
+     "short": "AhCol",
+     "color": "#C9ADA7"
+    },
+    {
+     "party": "Pacto Histórico-Alianza Verde",
+     "short": "PH-AV",
+     "color": "#F2CC8F"
+    }
+   ]
+  },
+  {
+   "iso3": "PRY",
+   "country": "Paraguay",
+   "regions": [
+    {
+     "id": "PY-19",
+     "name": "Boquerón",
+     "also": [
+      "Departamento de Boqueron"
+     ]
+    },
+    {
+     "id": "PY-15",
+     "name": "Presidente Hayes",
+     "also": [
+      "Departamento de Presidente Hayes"
+     ]
+    },
+    {
+     "id": "PY-11",
+     "name": "Central",
+     "also": [
+      "Departamento Central"
+     ]
+    },
+    {
+     "id": "PY-ASU",
+     "name": "Asunción",
+     "also": [
+      "Asuncion"
+     ]
+    },
+    {
+     "id": "PY-10",
+     "name": "Alto Paraná",
+     "also": [
+      "Departamento del Alto Parana"
+     ]
+    },
+    {
+     "id": "PY-7",
+     "name": "Itapúa",
+     "also": [
+      "Departamento de Itapua"
+     ]
+    },
+    {
+     "id": "PY-12",
+     "name": "Ñeembucú",
+     "also": [
+      "Departamento de Neembucu"
+     ]
+    },
+    {
+     "id": "PY-8",
+     "name": "Misiones",
+     "also": [
+      "Departamento de Misiones"
+     ]
+    },
+    {
+     "id": "PY-16",
+     "name": "Alto Paraguay",
+     "also": [
+      "Departamento de Alto Paraguay"
+     ]
+    },
+    {
+     "id": "PY-1",
+     "name": "Concepción",
+     "also": [
+      "Departamento de Concepcion"
+     ]
+    },
+    {
+     "id": "PY-13",
+     "name": "Amambay",
+     "also": [
+      "Departamento del Amambay"
+     ]
+    },
+    {
+     "id": "PY-14",
+     "name": "Canindeyú",
+     "also": [
+      "Departamento de Canindeyu"
+     ]
+    },
+    {
+     "id": "PY-2",
+     "name": "San Pedro",
+     "also": [
+      "Departamento de San Pedro"
+     ]
+    },
+    {
+     "id": "PY-5",
+     "name": "Caaguazú",
+     "also": [
+      "Departamento de Caaguazu"
+     ]
+    },
+    {
+     "id": "PY-3",
+     "name": "Cordillera",
+     "also": [
+      "Departamento de la Cordillera"
+     ]
+    },
+    {
+     "id": "PY-6",
+     "name": "Caazapá",
+     "also": [
+      "Departamento de Caazapa"
+     ]
+    },
+    {
+     "id": "PY-9",
+     "name": "Paraguarí",
+     "also": [
+      "Departamento de Paraguari"
+     ]
+    },
+    {
+     "id": "PY-4",
+     "name": "Guairá",
+     "also": [
+      "Departamento del Guaira"
+     ]
+    }
+   ],
+   "calendar": [
+    {
+     "type": "upper house",
+     "body": "Senate",
+     "direct": true,
+     "term_years": 5,
+     "fixed_term": true,
+     "system_note": "National constituency, proportional representation; held at the same time as the general election",
+     "last": {
+      "date": "2023-04-30",
+      "name": "2023 Paraguayan general election",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2028 Paraguayan general election (April 2028, per ATLAS)"
+     },
+     "cert_lag_days": 14,
+     "results_url": null
+    }
+   ],
+   "lowerHouseParties": [
+    {
+     "party": "Colorado Party",
+     "short": "PC",
+     "color": "#EE1D23"
+    },
+    {
+     "party": "National Coalition for a New Paraguay (Concertación, incl. Alliance for Fatherland)",
+     "short": "Concertación",
+     "color": "#FF9F1C"
+    },
+    {
+     "party": "National Crusade Party",
+     "short": "PCN",
+     "color": "#080808"
+    },
+    {
+     "party": "Beloved Fatherland Party",
+     "short": "PPB",
+     "color": "#9BD5EB"
+    },
+    {
+     "party": "National Encounter Alliance",
+     "short": "ENC",
+     "color": "#F2CC8F"
+    },
+    {
+     "party": "I Believe (Yo Creo)",
+     "short": "Yo Creo",
+     "color": "#2EC4B6"
+    },
+    {
+     "party": "Guasú Ñemongeta Front",
+     "short": "Guasú",
+     "color": null
+    },
+    {
+     "party": "National Union of Ethical Citizens",
+     "short": "NUEC",
+     "color": null
+    },
+    {
+     "party": "Others",
+     "short": "Others",
+     "color": "#5B636B"
+    }
+   ]
+  }
+ ]
+}

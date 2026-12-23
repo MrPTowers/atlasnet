@@ -1,0 +1,109 @@
+{
+ "id": "cento",
+ "founded": "1955-02-24",
+ "ended": "1979",
+ "hq": "Ankara",
+ "purpose": "The 1955 Baghdad Pact committed its parties to cooperate for their security and defence, with the measures to be settled between their governments.",
+ "purposeSrc": "https://avalon.law.yale.edu/20th_century/baghdad.asp",
+ "predecessor": null,
+ "predecessorSrc": null,
+ "statusDefs": {
+  "observer": {
+   "text": "Used for the United States, which did not join the pact but attended its Council as an observer and took part in committees.",
+   "src": "https://history.state.gov/historicaldocuments/frus1955-57v12/d145"
+  }
+ },
+ "members": [
+  {
+   "n": "Turkey",
+   "status": "member",
+   "from": "1955-04-15",
+   "to": "1979",
+   "note": "Pact in force 15 April 1955; lapsed with the dissolution in 1979.",
+   "src": "https://avalon.law.yale.edu/20th_century/baghdad.asp",
+   "wiki": false
+  },
+  {
+   "n": "Iraq",
+   "status": "member",
+   "from": "1955-04-15",
+   "to": "1959-03-24",
+   "note": "Withdrew after the 1958 revolution.",
+   "src": "https://en.wikipedia.org/wiki/Central_Treaty_Organization",
+   "wiki": true
+  },
+  {
+   "n": "United Kingdom",
+   "status": "member",
+   "from": "1955-04-05",
+   "to": "1979",
+   "note": "Acceded 5 April 1955; lapsed with the dissolution in 1979.",
+   "src": "https://avalon.law.yale.edu/20th_century/baghdad.asp",
+   "wiki": false
+  },
+  {
+   "n": "Pakistan",
+   "status": "member",
+   "from": "1955-09-23",
+   "to": "1971-12-16",
+   "as": "Pakistan",
+   "note": "Membership then covered East Pakistan, today's Bangladesh.",
+   "src": "https://avalon.law.yale.edu/20th_century/baghdad.asp",
+   "wiki": false
+  },
+  {
+   "n": "Bangladesh",
+   "status": "member",
+   "from": "1955-09-23",
+   "to": "1971-12-16",
+   "as": "Pakistan",
+   "note": "Covered as East Pakistan until independence on 16 December 1971; did not join afterwards.",
+   "src": "https://avalon.law.yale.edu/20th_century/baghdad.asp",
+   "wiki": false
+  },
+  {
+   "n": "Pakistan",
+   "status": "member",
+   "from": "1971-12-16",
+   "to": "1979-03-12",
+   "note": "Withdrew in March 1979.",
+   "src": "https://en.wikipedia.org/wiki/Central_Treaty_Organization",
+   "wiki": true
+  },
+  {
+   "n": "Iran",
+   "status": "member",
+   "from": "1955-10-23",
+   "to": "1979-03-11",
+   "note": "Acceded in late 1955 (the Avalon Project gives 23 October); withdrawn by the government that took power in the 1979 revolution.",
+   "src": "https://en.wikipedia.org/wiki/Central_Treaty_Organization",
+   "wiki": true
+  },
+  {
+   "n": "United States",
+   "status": "observer",
+   "from": "1955-11-21",
+   "to": "1979",
+   "note": "Sent observers from the first Council meeting; joined the Economic and Counter-Subversion Committees in 1956 and later the Military Committee, but never joined the pact. The pact itself defined no observer status.",
+   "src": "https://history.state.gov/historicaldocuments/frus1955-57v12/d145",
+   "wiki": false
+  }
+ ],
+ "unmapped": [],
+ "treaties": [],
+ "psc": [],
+ "officialCount": 5,
+ "officialCountSrc": "https://webarchive.library.unt.edu/web/20130221102154/http://history.state.gov/milestones/1953-1960/CENTO",
+ "sources": [
+  "https://history.state.gov/historicaldocuments/frus1955-57v12/d145",
+  "https://avalon.law.yale.edu/20th_century/baghdad.asp",
+  "https://www.globalsecurity.org/military/world/int/cento.htm",
+  "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/central-treaty-organization-cento",
+  "https://en.wikipedia.org/wiki/Central_Treaty_Organization"
+ ],
+ "changes": [
+  "New group (nothing on the site yet)."
+ ],
+ "gaps": "officialCount 5 is the number at its largest, 1955 to 1959. The legal date of the dissolution in 1979 was not sourced: 16 March is when the Secretary General said he would call a meeting to dissolve it, so Turkey, the United Kingdom and the end of the group carry the year only. Exit dates for Iraq, Iran and Pakistan are from Wikipedia. Iran's accession date differs between sources (23 October or early November 1955). The US observer row ends with the group; no separate end date was found. Britannica and Encyclopaedia Iranica refused the requests (403). The renaming to CENTO in 1959 is the same treaty, so no predecessor is named. Bangladesh's independence date is from Wikipedia.",
+ "checked": "2026-12-22"
+}

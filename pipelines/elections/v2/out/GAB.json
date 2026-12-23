@@ -1,0 +1,50 @@
+{
+ "iso3": "GAB",
+ "country": "Gabon",
+ "legislative": null,
+ "presidential": {
+  "name": "2025 Gabonese presidential election",
+  "date": "2025-04-12",
+  "body": "President",
+  "round": "first round (decisive; absolute majority reached)",
+  "vote": "single-round, direct popular vote",
+  "certified": "2025-04-25, Constitutional Court of Gabon",
+  "national": [
+   {
+    "party": "Independent (Rally of Builders)",
+    "short": "Oligui Nguema",
+    "candidate": "Brice Clotaire Oligui Nguema",
+    "pct": 94.85,
+    "votes": 588074,
+    "color": "#9AA3AB"
+   },
+   {
+    "party": "Ensemble pour le Gabon",
+    "short": "Bilie By Nze",
+    "candidate": "Alain Claude Bilie By Nze",
+    "pct": 3.11,
+    "votes": 19265,
+    "color": "#3574B9"
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 2.04,
+    "votes": 12661,
+    "color": "#5B636B"
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://www.gabonreview.com/presidentielle-du-12-avril-la-cour-constitutionnelle-valide-les-resultats-sans-contestation/",
+   "https://en.wikipedia.org/wiki/2025_Gabonese_presidential_election",
+   "https://www.alwihdainfo.com/presidentielle-au-gabon-la-cour-constitutionnelle-proclame-les-resultats-definitifs-ce-vendredi-25-avril-a140524/"
+  ],
+  "notes": "National figures are the Constitutional Court final results as shown in the en.wikipedia results table (588,074 / 19,265 / 12,661 other valid votes, 620,000 valid in total; percentages computed from these and match the published 94.85% and 3.11%). Candidates with under 1% (Lapensee Essigone, Gninga Chaning Zenaba, Gombre, Iloko, Ibinga, N'Goma and others) are grouped as Others. Oligui ran as an independent endorsed by the Rally of Builders (UDB). Regions: {} because no provincial breakdown was found in the en/fr Wikipedia articles or in searches of the press; the Constitutional Court procès-verbaux would be the place to look. Re-read 2026-12-22: Gabonreview (news, reporting the Constitutional Court proclamation of 25 Apr 2025, figures confirmed) and en.wikipedia match the stored figures (588,074 / 19,265 / valid 620,000); no change. Official court/ministry sites were not reachable (cour-constitutionnelle.ga and similar do not resolve; interieur.gouv.ga PDFs return 404). Regions kept {}: a second search for provincial breakdowns found none (only an Ogooue-Lolo 97.40% remark).",
+  "sourceType": "other"
+ },
+ "legislative_reason": "The 2025 National Assembly election (27 Sep / 11 Oct, re-runs 18 Oct / 2 Nov 2025) has only provisional CNOCER counts available (en and fr Wikipedia cite provisional results, and they differ from each other; the interieur.gouv.ga PDFs are dead). The Constitutional Court announced its final decisions on 31 Oct 2025 (Gabonreview) but published no national party vote totals that could be read. Kept null until certified totals are found.",
+ "presidential_reason": "",
+ "changes": [],
+ "checked": "2026-12-22"
+}

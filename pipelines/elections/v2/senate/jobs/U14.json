@@ -1,0 +1,1409 @@
+{
+ "job": "U14",
+ "countries": [
+  {
+   "iso3": "URY",
+   "country": "Uruguay",
+   "regions": [
+    {
+     "id": "UY-PA",
+     "name": "Paysandú",
+     "also": [
+      "Departamento de Paysandu"
+     ]
+    },
+    {
+     "id": "UY-AR",
+     "name": "Artigas",
+     "also": [
+      "Departamento de Artigas"
+     ]
+    },
+    {
+     "id": "UY-SA",
+     "name": "Salto",
+     "also": [
+      "Departamento de Salto"
+     ]
+    },
+    {
+     "id": "UY-RV",
+     "name": "Rivera",
+     "also": [
+      "Departamento de Rivera"
+     ]
+    },
+    {
+     "id": "UY-RO",
+     "name": "Rocha",
+     "also": [
+      "Departamento de Rocha"
+     ]
+    },
+    {
+     "id": "UY-TT",
+     "name": "Treinta y Tres",
+     "also": [
+      "Departamento de Treinta y Tres"
+     ]
+    },
+    {
+     "id": "UY-CL",
+     "name": "Cerro Largo",
+     "also": [
+      "Departamento de Cerro Largo"
+     ]
+    },
+    {
+     "id": "UY-MA",
+     "name": "Maldonado",
+     "also": [
+      "Departamento de Maldonado"
+     ]
+    },
+    {
+     "id": "UY-CA",
+     "name": "Canelones",
+     "also": [
+      "Departamento de Canelones"
+     ]
+    },
+    {
+     "id": "UY-MO",
+     "name": "Montevideo",
+     "also": [
+      "Departamento de Montevideo",
+      "Montevidéu"
+     ]
+    },
+    {
+     "id": "UY-SJ",
+     "name": "San José",
+     "also": [
+      "Departamento de San Jose"
+     ]
+    },
+    {
+     "id": "UY-CO",
+     "name": "Colonia",
+     "also": [
+      "Departamento de Colonia"
+     ]
+    },
+    {
+     "id": "UY-SO",
+     "name": "Soriano",
+     "also": [
+      "Departamento de Soriano"
+     ]
+    },
+    {
+     "id": "UY-RN",
+     "name": "Río Negro",
+     "also": [
+      "Departamento de Rio Negro"
+     ]
+    },
+    {
+     "id": "UY-TA",
+     "name": "Tacuarembó",
+     "also": [
+      "Departamento de Tacuarembo"
+     ]
+    },
+    {
+     "id": "UY-DU",
+     "name": "Durazno",
+     "also": [
+      "Departamento de Durazno"
+     ]
+    },
+    {
+     "id": "UY-FS",
+     "name": "Flores",
+     "also": [
+      "Departamento de Flores"
+     ]
+    },
+    {
+     "id": "UY-FD",
+     "name": "Florida",
+     "also": [
+      "Departamento de Florida"
+     ]
+    },
+    {
+     "id": "UY-LA",
+     "name": "Lavalleja",
+     "also": [
+      "Departamento de Lavalleja"
+     ]
+    }
+   ],
+   "calendar": [
+    {
+     "type": "upper house",
+     "body": "Senate",
+     "direct": true,
+     "term_years": 5,
+     "fixed_term": true,
+     "system_note": "National list vote; electoral details not checked.",
+     "last": {
+      "date": "2024-10-27",
+      "name": "2024 Uruguayan general election (Senate)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2029 Uruguayan general election (Senate), expected October 2029 per ATLAS record"
+     },
+     "cert_lag_days": 14,
+     "results_url": "https://www.corteelectoral.gub.uy"
+    }
+   ],
+   "lowerHouseParties": [
+    {
+     "party": "Frente Amplio (Broad Front)",
+     "short": "FA",
+     "color": "#003F7F"
+    },
+    {
+     "party": "Partido Nacional (National Party)",
+     "short": "PN",
+     "color": "#80BFFF"
+    },
+    {
+     "party": "Partido Colorado (Colorado Party)",
+     "short": "PC",
+     "color": "#E30511"
+    },
+    {
+     "party": "Identidad Soberana (Sovereign Identity)",
+     "short": "IS",
+     "color": "#0030FE"
+    },
+    {
+     "party": "Cabildo Abierto (Open Cabildo)",
+     "short": "CA",
+     "color": "#FCBD33"
+    },
+    {
+     "party": "Partido Independiente (Independent Party)",
+     "short": "PI",
+     "color": "#6A59A7"
+    },
+    {
+     "party": "Others",
+     "short": "Others",
+     "color": "#5B636B"
+    }
+   ]
+  },
+  {
+   "iso3": "BOL",
+   "country": "Bolivia",
+   "regions": [
+    {
+     "id": "BO-L",
+     "name": "La Paz",
+     "also": [
+      "Departamento de La Paz"
+     ]
+    },
+    {
+     "id": "BO-O",
+     "name": "Oruro",
+     "also": [
+      "Departamento de Oruro"
+     ]
+    },
+    {
+     "id": "BO-P",
+     "name": "Potosí",
+     "also": [
+      "Departamento de Potosi"
+     ]
+    },
+    {
+     "id": "BO-T",
+     "name": "Tarija",
+     "also": [
+      "Departamento de Tarija"
+     ]
+    },
+    {
+     "id": "BO-S",
+     "name": "Santa Cruz",
+     "also": [
+      "Departamento de Santa Cruz"
+     ]
+    },
+    {
+     "id": "BO-H",
+     "name": "Chuquisaca",
+     "also": [
+      "Departamento de Chuquisaca"
+     ]
+    },
+    {
+     "id": "BO-N",
+     "name": "Pando",
+     "also": [
+      "Departamento de Pando",
+      "colonial territories",
+      "madre de dios",
+      "territorio nacional de colonias"
+     ]
+    },
+    {
+     "id": "BO-B",
+     "name": "El Beni",
+     "also": [
+      "Beni",
+      "Departamento del Beni"
+     ]
+    },
+    {
+     "id": "BO-C",
+     "name": "Cochabamba",
+     "also": [
+      "Departamento de Cochabamba"
+     ]
+    }
+   ],
+   "calendar": [
+    {
+     "type": "upper house",
+     "body": "Chamber of Senators",
+     "direct": true,
+     "term_years": 5,
+     "fixed_term": true,
+     "system_note": "Elected alongside the Chamber of Deputies on the same date.",
+     "last": {
+      "date": "2025-08-17",
+      "name": "2025 Bolivian general election (legislative)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2030 Bolivian general election (president and legislature)"
+     },
+     "cert_lag_days": 14,
+     "results_url": "https://www.oep.org.bo"
+    }
+   ],
+   "lowerHouseParties": []
+  },
+  {
+   "iso3": "ZWE",
+   "country": "Zimbabwe",
+   "regions": [
+    {
+     "id": "ZW-MN",
+     "name": "Matabeleland North",
+     "also": [
+      "Matabeleland North Province"
+     ]
+    },
+    {
+     "id": "ZW-MS",
+     "name": "Matabeleland South",
+     "also": [
+      "Matabeleland South Province"
+     ]
+    },
+    {
+     "id": "ZW-MV",
+     "name": "Masvingo",
+     "also": [
+      "Masvingo Province"
+     ]
+    },
+    {
+     "id": "ZW-MW",
+     "name": "Mashonaland West",
+     "also": [
+      "Mashonaland West Province"
+     ]
+    },
+    {
+     "id": "ZW-MC",
+     "name": "Mashonaland Central",
+     "also": [
+      "Mashonaland Central Province"
+     ]
+    },
+    {
+     "id": "ZW-ME",
+     "name": "Mashonaland East",
+     "also": [
+      "Mashonaland East Province"
+     ]
+    },
+    {
+     "id": "ZW-MA",
+     "name": "Manicaland",
+     "also": [
+      "Manicaland Province"
+     ]
+    },
+    {
+     "id": "ZW-MI",
+     "name": "Midlands",
+     "also": [
+      "Midlands Province"
+     ]
+    },
+    {
+     "id": "ZW-HA",
+     "name": "Harare",
+     "also": [
+      "Harare Province"
+     ]
+    },
+    {
+     "id": "ZW-BU",
+     "name": "Bulawayo",
+     "also": [
+      "Bulawayo Province"
+     ]
+    }
+   ],
+   "calendar": [
+    {
+     "type": "upper house",
+     "body": "Senate",
+     "direct": true,
+     "term_years": 7,
+     "fixed_term": true,
+     "system_note": "Partly directly elected by province (details not checked). Amendment No. 3 expands the Senate from 80 to 90 members.",
+     "last": {
+      "date": "2023-08-23",
+      "name": "2023 Zimbabwean general election (Senate)",
+      "certified": null,
+      "certified_by": "Zimbabwe Electoral Commission (ZEC)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "Harmonised elections (2030, postponed from 2028)"
+     },
+     "cert_lag_days": 7,
+     "results_url": "https://www.zec.org.zw"
+    }
+   ],
+   "lowerHouseParties": [
+    {
+     "party": "ZANU–PF",
+     "short": "ZANU-PF",
+     "color": "#008000"
+    },
+    {
+     "party": "Citizens Coalition for Change",
+     "short": "CCC",
+     "color": "#FAE64D"
+    },
+    {
+     "party": "Others",
+     "short": "Others",
+     "color": "#5B636B"
+    }
+   ]
+  },
+  {
+   "iso3": "PLW",
+   "country": "Palau",
+   "regions": [
+    {
+     "id": "PW-350",
+     "name": "Peleliu",
+     "also": [
+      "State of Peleliu"
+     ]
+    },
+    {
+     "id": "PW-150",
+     "name": "Koror",
+     "also": [
+      "State of Koror"
+     ]
+    },
+    {
+     "id": "PW-227",
+     "name": "Ngeremlengui",
+     "also": [
+      "State of Ngeremlengui"
+     ]
+    },
+    {
+     "id": "PW-224",
+     "name": "Ngatpang",
+     "also": [
+      "State of Ngatpang"
+     ]
+    },
+    {
+     "id": "PW-002",
+     "name": "Aimeliik",
+     "also": [
+      "State of Aimeliik"
+     ]
+    },
+    {
+     "id": "PW-004",
+     "name": "Airai",
+     "also": [
+      "State of Airai"
+     ]
+    },
+    {
+     "id": "PW-226",
+     "name": "Ngchesar",
+     "also": [
+      "State of Ngchesar"
+     ]
+    },
+    {
+     "id": "PW-212",
+     "name": "Melekeok",
+     "also": [
+      "State of Melekeok"
+     ]
+    },
+    {
+     "id": "PW-228",
+     "name": "Ngiwal",
+     "also": [
+      "State of Ngiwal"
+     ]
+    },
+    {
+     "id": "PW-214",
+     "name": "Ngaraard",
+     "also": [
+      "State of Ngaraard"
+     ]
+    },
+    {
+     "id": "PW-218",
+     "name": "Ngarchelong",
+     "also": [
+      "State of Ngarchelong"
+     ]
+    },
+    {
+     "id": "PW-222",
+     "name": "Ngardmau",
+     "also": [
+      "State of Ngardmau"
+     ]
+    },
+    {
+     "id": "PW-050",
+     "name": "Hatobohei",
+     "also": [
+      "Hatohobei",
+      "State of Hatohobei"
+     ]
+    },
+    {
+     "id": "PW-370",
+     "name": "Sonsorol",
+     "also": [
+      "State of Sonsorol"
+     ]
+    },
+    {
+     "id": "PW-010",
+     "name": "Angaur",
+     "also": [
+      "State of Angaur"
+     ]
+    },
+    {
+     "id": "PW-100",
+     "name": "Kayangel",
+     "also": [
+      "State of Kayangel"
+     ]
+    }
+   ],
+   "calendar": [
+    {
+     "type": "upper house",
+     "body": "Senate",
+     "direct": true,
+     "term_years": 4,
+     "fixed_term": true,
+     "system_note": "Electoral details not checked.",
+     "last": {
+      "date": "2024-11-05",
+      "name": "2024 Palauan general election (Senate)",
+      "certified": null,
+      "certified_by": null
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2028 Palauan general election, expected November 2028 per ATLAS record"
+     },
+     "cert_lag_days": 14,
+     "results_url": null
+    }
+   ],
+   "lowerHouseParties": []
+  },
+  {
+   "iso3": "IDN",
+   "country": "Indonesia",
+   "regions": [
+    {
+     "id": "ID-KI",
+     "name": "Kalimantan Timur",
+     "also": [
+      "East Kalimantan",
+      "Kaltim",
+      "Provinsi Kalimantan Timur"
+     ]
+    },
+    {
+     "id": "ID-NT",
+     "name": "Nusa Tenggara Timur",
+     "also": [
+      "East Nusa Tenggara",
+      "NTT",
+      "Provinsi Nusa Tenggara Timur"
+     ]
+    },
+    {
+     "id": "ID-KB",
+     "name": "Kalimantan Barat",
+     "also": [
+      "Kalbar",
+      "Provinsi Kalimantan Barat",
+      "West Kalimantan"
+     ]
+    },
+    {
+     "id": "ID-PA",
+     "name": "Papua",
+     "also": [
+      "Batanta",
+      "Misool",
+      "New Guinea",
+      "Provinsi Papua",
+      "Salawati",
+      "Supiori Biak"
+     ]
+    },
+    {
+     "id": "ID-JI",
+     "name": "Jawa Timur",
+     "also": [
+      "East Java",
+      "Jatim",
+      "Provinsi Jawa Timur"
+     ]
+    },
+    {
+     "id": "ID-MA",
+     "name": "Maluku",
+     "also": [
+      "Molucas",
+      "Moluccas",
+      "Molucche",
+      "Moluckerna",
+      "Moluqu",
+      "Provinsi Maluku"
+     ]
+    },
+    {
+     "id": "ID-NB",
+     "name": "Nusa Tenggara Barat",
+     "also": [
+      "NTB",
+      "Propinsi Nusa Tenggara Barat",
+      "West Nusa Tenggara"
+     ]
+    },
+    {
+     "id": "ID-SN",
+     "name": "Sulawesi Selatan",
+     "also": [
+      "Provinsi Sulawesi Selatan",
+      "South Sulawesi",
+      "Sulsel"
+     ]
+    },
+    {
+     "id": "ID-JT",
+     "name": "Jawa Tengah",
+     "also": [
+      "Central Java",
+      "Jateng",
+      "Provinsi Jawa Tengah"
+     ]
+    },
+    {
+     "id": "ID-JB",
+     "name": "Jawa Barat",
+     "also": [
+      "Jabar",
+      "Provinsi Jawa Barat",
+      "West Java"
+     ]
+    },
+    {
+     "id": "ID-JK",
+     "name": "Jakarta Raya",
+     "also": [
+      "Daerah Khusus Ibukota Jakarta",
+      "Djakarta",
+      "Jakarta",
+      "Jawa"
+     ]
+    },
+    {
+     "id": "ID-BT",
+     "name": "Banten",
+     "also": [
+      "Provinsi Banten"
+     ]
+    },
+    {
+     "id": "ID-YO",
+     "name": "Yogyakarta",
+     "also": [
+      "Daerah Istimewa Yogyakarta",
+      "Jawa"
+     ]
+    },
+    {
+     "id": "ID-SG",
+     "name": "Sulawesi Tenggara",
+     "also": [
+      "Provinsi Sulawesi Tenggara",
+      "Southeast Sulawesi",
+      "Sultra"
+     ]
+    },
+    {
+     "id": "ID-PB",
+     "name": "Papua Barat",
+     "also": [
+      "Batanta",
+      "Irian Jaya Barat",
+      "Misool",
+      "New Guinea",
+      "Provinsi Papua Barat",
+      "Salawati"
+     ]
+    },
+    {
+     "id": "ID-ST",
+     "name": "Sulawesi Tengah",
+     "also": [
+      "Central Sulawesi",
+      "Provinsi Sulawesi Tengah",
+      "Sulteng"
+     ]
+    },
+    {
+     "id": "ID-MU",
+     "name": "Maluku Utara",
+     "also": [
+      "Malut",
+      "North Maluku",
+      "Provinsi Maluku Utara"
+     ]
+    },
+    {
+     "id": "ID-KR",
+     "name": "Kepulauan Riau",
+     "also": [
+      "Provinsi Kepulauan Riau",
+      "Rhio",
+      "Riau Islands",
+      "Riou",
+      "Riouw"
+     ]
+    },
+    {
+     "id": "ID-RI",
+     "name": "Riau",
+     "also": [
+      "Provinsi Riau",
+      "Rhio",
+      "Riou",
+      "Riouw"
+     ]
+    },
+    {
+     "id": "ID-GO",
+     "name": "Gorontalo",
+     "also": [
+      "Propinsi Gorontalo"
+     ]
+    },
+    {
+     "id": "ID-SA",
+     "name": "Sulawesi Utara",
+     "also": [
+      "North Sulawesi",
+      "Provinsi Sulawesi Utara",
+      "Sulut"
+     ]
+    },
+    {
+     "id": "ID-SR",
+     "name": "Sulawesi Barat",
+     "also": [
+      "Provinsi Sulawesi Barat",
+      "Sulsel",
+      "West Sulawesi"
+     ]
+    },
+    {
+     "id": "ID-JA",
+     "name": "Jambi",
+     "also": [
+      "Djambi",
+      "Provinsi Jambi"
+     ]
+    },
+    {
+     "id": "ID-SS",
+     "name": "Sumatera Selatan",
+     "also": [
+      "Provinsi Sumatera Selatan",
+      "South Sumatra",
+      "Sumsel"
+     ]
+    },
+    {
+     "id": "ID-LA",
+     "name": "Lampung",
+     "also": [
+      "Provinsi Lampung"
+     ]
+    },
+    {
+     "id": "ID-BE",
+     "name": "Bengkulu",
+     "also": [
+      "Bencoolen",
+      "Benkoelen",
+      "Benkulen",
+      "Propinsi Bengkulu"
+     ]
+    },
+    {
+     "id": "ID-SB",
+     "name": "Sumatera Barat",
+     "also": [
+      "Provinsi Sumatera Barat",
+      "Sumbar",
+      "West Sumatra"
+     ]
+    },
+    {
+     "id": "ID-SU",
+     "name": "Sumatera Utara",
+     "also": [
+      "North Sumatra",
+      "Provinsi Sumatera Utara",
+      "Sumut"
+     ]
+    },
+    {
+     "id": "ID-AC",
+     "name": "Aceh",
+     "also": [
+      "Achin",
+      "Atjeh",
+      "Nanggroe Aceh Darussalam",
+      "Nanggroe Aceh Darussalam Province"
+     ]
+    },
+    {
+     "id": "ID-KT",
+     "name": "Kalimantan Tengah",
+     "also": [
+      "Central Kalimantan",
+      "Kalteng",
+      "Provinsi Kalimantan Tengah"
+     ]
+    },
+    {
+     "id": "ID-KS",
+     "name": "Kalimantan Selatan",
+     "also": [
+      "Kalsel",
+      "Provinsi Kalimantan Selatan",
+      "South Kalimantan"
+     ]
+    },
+    {
+     "id": "ID-BA",
+     "name": "Bali",
+     "also": [
+      "Ceningan",
+      "Lembongan",
+      "Menjangan",
+      "Penida",
+      "Provinsi Bali"
+     ]
+    },
+    {
+     "id": "ID-BB",
+     "name": "Bangka-Belitung",
+     "also": [
+      "Babel",
+      "Bangka Belitung Islands",
+      "Kepulauan Bangka Belitung",
+      "Provinsi Kepulauan Bangka Belitung"
+     ]
+    }
+   ],
+   "calendar": [
+    {
+     "type": "upper house",
+     "body": "Regional Representative Council (DPD)",
+     "direct": true,
+     "term_years": 5,
+     "fixed_term": true,
+     "system_note": "non-partisan, elected with the DPR on the same day",
+     "last": {
+      "date": "2024-02-14",
+      "name": "2024 Indonesian general election (DPD)",
+      "certified": null,
+      "certified_by": "General Election Commission (KPU)"
+     },
+     "next": {
+      "date": null,
+      "earliest": null,
+      "latest": null,
+      "status": "expected",
+      "name": "2029 Indonesian general election (DPD)"
+     },
+     "cert_lag_days": 35,
+     "results_url": "https://www.kpu.go.id/"
+    }
+   ],
+   "lowerHouseParties": [
+    {
+     "party": "Indonesian Democratic Party of Struggle",
+     "short": "PDI-P",
+     "color": "#DB2016"
+    },
+    {
+     "party": "Golkar",
+     "short": "Golkar",
+     "color": "#86b6e8"
+    },
+    {
+     "party": "Gerindra Party",
+     "short": "Gerindra",
+     "color": "#B79164"
+    },
+    {
+     "party": "National Awakening Party",
+     "short": "PKB",
+     "color": "#02754C"
+    },
+    {
+     "party": "NasDem Party",
+     "short": "NasDem",
+     "color": "#27408B"
+    },
+    {
+     "party": "Prosperous Justice Party",
+     "short": "PKS",
+     "color": "#000000"
+    },
+    {
+     "party": "Democratic Party",
+     "short": "Demokrat",
+     "color": "#2643A3"
+    },
+    {
+     "party": "National Mandate Party",
+     "short": "PAN",
+     "color": "#0054A3"
+    },
+    {
+     "party": "United Development Party",
+     "short": "PPP",
+     "color": "#00A100"
+    },
+    {
+     "party": "Others",
+     "short": "Others",
+     "color": "#5B636B"
+    },
+    {
+     "party": "Indonesian Solidarity Party",
+     "short": "PSI",
+     "color": "#E6212A"
+    },
+    {
+     "party": "Perindo Party",
+     "short": "Perindo",
+     "color": "#2F318B"
+    }
+   ]
+  },
+  {
+   "iso3": "GNQ",
+   "country": "Equatorial Guinea",
+   "regions": [
+    {
+     "id": "GQ-LI",
+     "name": "Litoral",
+     "also": [
+      "Provincia de Litoral"
+     ]
+    },
+    {
+     "id": "GQ-KN",
+     "name": "Kié-Ntem",
+     "also": [
+      "Provincia de Kie-Ntem"
+     ]
+    },
+    {
+     "id": "GQ-CS",
+     "name": "Centro Sur",
+     "also": [
+      "Provincia de Centro Sur"
+     ]
+    },
+    {
+     "id": "GQ-WN",
+     "name": "Wele-Nzás",
+     "also": [
+      "Provincia de Wele-Nzas",
+      "Wele-Nzas"
+     ]
+    },
+    {
+     "id": "GQ-AN",
+     "name": "Annobón",
+     "also": [
+      "Provincia de Annobon"
+     ]
+    },
+    {
+     "id": "GQ-BN",
+     "name": "Bioko Norte",
+     "also": [
+      "Provincia de Bioko Norte"
+     ]
+    },
+    {
+     "id": "GQ-BS",
+     "name": "Bioko Sur",
+     "also": [
+      "Provincia de Bioko Sur"
+     ]
+    }
+   ],
+   "calendar": [],
+   "lowerHouseParties": []
+  },
+  {
+   "iso3": "HTI",
+   "country": "Haiti",
+   "regions": [
+    {
+     "id": "HT-NE",
+     "name": "Nord-Est",
+     "also": [
+      "Departement du Nord-Est"
+     ]
+    },
+    {
+     "id": "HT-CE",
+     "name": "Centre",
+     "also": [
+      "Plateau Central"
+     ]
+    },
+    {
+     "id": "HT-OU",
+     "name": "Ouest",
+     "also": [
+      "Departement de l'Ouest"
+     ]
+    },
+    {
+     "id": "HT-SE",
+     "name": "Sud-Est",
+     "also": []
+    },
+    {
+     "id": "HT-SD",
+     "name": "Sud",
+     "also": []
+    },
+    {
+     "id": "HT-GA",
+     "name": "Grand'Anse",
+     "also": [
+      "Departement de la Grand'Anse",
+      "Grande Anse",
+      "Grande-Asne"
+     ]
+    },
+    {
+     "id": "HT-NO",
+     "name": "Nord-Ouest",
+     "also": []
+    },
+    {
+     "id": "HT-ND",
+     "name": "Nord",
+     "also": []
+    },
+    {
+     "id": "HT-AR",
+     "name": "L'Artibonite",
+     "also": [
+      "Artibonite",
+      "Departement de l'Artibonite"
+     ]
+    },
+    {
+     "id": "HT-NI",
+     "name": "Nippes",
+     "also": [
+      "Departement de Nippes"
+     ]
+    }
+   ],
+   "calendar": [],
+   "lowerHouseParties": []
+  },
+  {
+   "iso3": "EGY",
+   "country": "Egypt",
+   "regions": [
+    {
+     "id": "EG-SIN",
+     "name": "Shamal Sina'",
+     "also": [
+      "Muhafazat Shamal Sina'",
+      "Nord Sinaï",
+      "North Sinai",
+      "Shamal Sina",
+      "Sina ash-Shamālīyah",
+      "Sinai ash Shamālīya"
+     ]
+    },
+    {
+     "id": "EG-ASN",
+     "name": "Aswan",
+     "also": [
+      "Assouan",
+      "Assuán",
+      "Assuã",
+      "Muhafazat Aswan",
+      "Syene"
+     ]
+    },
+    {
+     "id": "EG-BA",
+     "name": "Al Bahr al Ahmar",
+     "also": [
+      "Mar Rojo",
+      "Mar Vermelho",
+      "Mer Rouge",
+      "Muhafazat al Bahr al Ahmar",
+      "Red Sea"
+     ]
+    },
+    {
+     "id": "EG-MT",
+     "name": "Matruh",
+     "also": [
+      "Marsā Matrūh",
+      "Matrouh",
+      "Mersa Matruh",
+      "Muhafazat Matruh",
+      "Western Desert"
+     ]
+    },
+    {
+     "id": "EG-WAD",
+     "name": "Al Wadi at Jadid",
+     "also": [
+      "Muhafazat al Wadi al Jadid",
+      "New Valley"
+     ]
+    },
+    {
+     "id": "EG-SUZ",
+     "name": "As Suways",
+     "also": [
+      "El Suweiz",
+      "Es Suweis",
+      "Muhafazat as Suways",
+      "Suez"
+     ]
+    },
+    {
+     "id": "EG-JS",
+     "name": "Janub Sina'",
+     "also": [
+      "Janub Sina",
+      "Muhafazat Janub Sina'",
+      "Sina al-Janubiyah",
+      "Sina' al-Janūbīyah",
+      "Sinai al Janūbīa",
+      "South Sinai"
+     ]
+    },
+    {
+     "id": "EG-PTS",
+     "name": "Bur Sa`id",
+     "also": [
+      "Bur Said",
+      "Canal",
+      "Muhafazat Bur Sa`id",
+      "Port Said",
+      "Port-Saïd"
+     ]
+    },
+    {
+     "id": "EG-DK",
+     "name": "Ad Daqahliyah",
+     "also": [
+      "Al Daqahliyah",
+      "Dacahlia",
+      "Dagahlia",
+      "Dakahlia",
+      "Dakahlieh",
+      "Dakahliya"
+     ]
+    },
+    {
+     "id": "EG-SHR",
+     "name": "Ash Sharqiyah",
+     "also": [
+      "Al Sharqia",
+      "Charkieh",
+      "Muhafazat ash Sharqiyah",
+      "Sharkia",
+      "Sharqia",
+      "Sharquia"
+     ]
+    },
+    {
+     "id": "EG-IS",
+     "name": "Al Isma`iliyah",
+     "also": [
+      "As Ismailiyah",
+      "Isma'iliya",
+      "Ismailia",
+      "Ismailia Governorate",
+      "Ismaïlia"
+     ]
+    },
+    {
+     "id": "EG-DT",
+     "name": "Dumyat",
+     "also": [
+      "Damietta",
+      "Damiette",
+      "Dumiāt",
+      "Muhafazat Dumyat"
+     ]
+    },
+    {
+     "id": "EG-KFS",
+     "name": "Kafr ash Shaykh",
+     "also": [
+      "Kafr ash Shaikh",
+      "Kafr ash-Shayk",
+      "Kafr el Sheik",
+      "Kafr el Sheikh",
+      "Kafr el-Sheikh",
+      "Kafr-El-Sheikh"
+     ]
+    },
+    {
+     "id": "EG-BH",
+     "name": "Al Buhayrah",
+     "also": [
+      "Beheira",
+      "Beheira Governorate",
+      "Behera",
+      "Béhéra",
+      "El Buhayra"
+     ]
+    },
+    {
+     "id": "EG-ALX",
+     "name": "Al Iskandariyah",
+     "also": [
+      "Alejandr¡a",
+      "Alexandria",
+      "Alexandrie",
+      "El Iskandariya",
+      "Muhafazat al Iskandariyah"
+     ]
+    },
+    {
+     "id": "EG-C",
+     "name": "Al Qahirah",
+     "also": [
+      "Cairo",
+      "El Cairo",
+      "El Qahira",
+      "Le Caire",
+      "Muhafazat al Qahirah"
+     ]
+    },
+    {
+     "id": "EG-GZ",
+     "name": "Al Jizah",
+     "also": [
+      "El Giza",
+      "El Gīzah",
+      "Giza",
+      "Gizeh",
+      "Guizèh",
+      "Muhafazat al Jizah"
+     ]
+    },
+    {
+     "id": "EG-MN",
+     "name": "Al Minya",
+     "also": [
+      "Menia",
+      "Minia",
+      "Minieh",
+      "Minya",
+      "Muhafazat al Minya"
+     ]
+    },
+    {
+     "id": "EG-FYM",
+     "name": "Al Fayyum",
+     "also": [
+      "El Faiyum",
+      "Faium",
+      "Faiyum",
+      "Faiyūm",
+      "Fayoum",
+      "Fayum"
+     ]
+    },
+    {
+     "id": "EG-BNS",
+     "name": "Bani Suwayf",
+     "also": [
+      "Beni Souef",
+      "Beni Suef",
+      "Beni Suwayf",
+      "Muhafazat Bani Suwayf"
+     ]
+    },
+    {
+     "id": "EG-MNF",
+     "name": "Al Minufiyah",
+     "also": [
+      "Menoufia",
+      "Menoufieh",
+      "Menufia",
+      "Menūfīya",
+      "Minufia",
+      "Minūfīya"
+     ]
+    },
+    {
+     "id": "EG-KB",
+     "name": "Al Qalyubiyah",
+     "also": [
+      "Caliubia",
+      "Kalioubieh",
+      "Kalioubiya",
+      "Kalyoubia",
+      "Kalyubia",
+      "Muhafazat al Qalyubiyah"
+     ]
+    },
+    {
+     "id": "EG-GH",
+     "name": "Al Gharbiyah",
+     "also": [
+      "El Gharbiya",
+      "Garbia",
+      "Gharbia",
+      "Gharbieh",
+      "Gharbīya",
+      "Muhafazat al Gharbiyah"
+     ]
+    },
+    {
+     "id": "EG-SHG",
+     "name": "Suhaj",
+     "also": [
+      "Girga",
+      "Girgeh",
+      "Muhafazat Suhaj",
+      "Sawhāj",
+      "Sohag",
+      "Suhag"
+     ]
+    },
+    {
+     "id": "EG-KN",
+     "name": "Qina",
+     "also": [
+      "Kena",
+      "Muhafazat Qina",
+      "Qena",
+      "Quena"
+     ]
+    },
+    {
+     "id": "EG-AST",
+     "name": "Asyut",
+     "also": [
+      "Assiout",
+      "Assiut",
+      "Assyut",
+      "Asyiut",
+      "Asyout",
+      "Muhafazat Asyut"
+     ]
+    },
+    {
+     "id": "EG-LX",
+     "name": "Luxor",
+     "also": [
+      "Aqsur",
+      "Muhafazat al Uqsur",
+      "Uqsur",
+      "al-Aqṣur"
+     ]
+    }
+   ],
+   "calendar": [],
+   "lowerHouseParties": []
+  }
+ ]
+}

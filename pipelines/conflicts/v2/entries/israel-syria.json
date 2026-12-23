@@ -1,0 +1,99 @@
+{
+ "id": "israel-syria",
+ "aliases": [
+  "israel-syria-government-of-syria",
+  "golan-heights"
+ ],
+ "ucdp": [
+  302
+ ],
+ "name": "Israel–Syria (Golan Heights)",
+ "type": "interstate",
+ "countries": [
+  "Syria",
+  "Israel"
+ ],
+ "centre": [
+  35.8,
+  33.0
+ ],
+ "start": {
+  "date": "1967-06",
+  "label": "Israel occupies the Syrian Golan in the 1967 war",
+  "src": "https://documents.un.org/api/symbol/access?s=A/RES/81/17&l=en&t=pdf"
+ },
+ "roots": null,
+ "phase": {
+  "date": "2024-12-08",
+  "label": "After the fall of the Assad government, Israeli forces move into parts of the UN area of separation and strike targets across Syria",
+  "src": "https://news.un.org/en/story/2024/12/1158131"
+ },
+ "summary": "Israel has occupied the Syrian Golan since 1967, and since December 2024 its forces have also held territory beyond it in southern Syria, including parts of the UN-monitored area of separation. The UN human rights office reported about 280 Israeli incursion incidents in southern Syria in September 2026, the most of any month that year.",
+ "summarySrc": [
+  "https://news.un.org/en/story/2026/10/1168567",
+  "https://documents.un.org/api/symbol/access?s=A/RES/81/17&l=en&t=pdf"
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "role": "red",
+   "basis": "Security Council resolution 497 (1981) calls Israel the occupying Power in the Syrian Golan and demands that it rescind the annexation; the General Assembly demanded withdrawal again on 1 December 2026 (81/17). No UN text was found on the land taken since December 2024",
+   "basisSrc": "https://documents.un.org/api/symbol/access?s=S/RES/497(1981)&l=en&t=pdf",
+   "parties": [
+    {
+     "name": "Israel",
+     "n": "Israel",
+     "kind": "state",
+     "src": "https://english.aawsat.com/arab-world/5279543-israel-imposes-undeclared-buffer-zone-southern-syria"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "role": "blue",
+   "basis": "The Golan is Syrian territory under resolution 497",
+   "basisSrc": "https://documents.un.org/api/symbol/access?s=S/RES/497(1981)&l=en&t=pdf",
+   "parties": [
+    {
+     "name": "Syria",
+     "n": "Syria",
+     "kind": "state",
+     "src": "https://www.euaa.europa.eu/syria-security-situation/2142-territorial-control-and-main-armed-actors"
+    }
+   ]
+  }
+ ],
+ "backers": [],
+ "support": [],
+ "casualties": [],
+ "control": {
+  "method": "none",
+  "asOf": null,
+  "rest": null,
+  "restSrc": null,
+  "srcName": null,
+  "src": null,
+  "licence": null,
+  "areas": []
+ },
+ "sources": [
+  "https://www.aa.com.tr/en/middle-east/un-security-council-extends-golan-heights-peacekeeping-mandate-for-6-months/3784332",
+  "https://www.jns.org/un-peacekeeping-force-along-israel-syria-border-renewed-for-six-months/",
+  "https://www.euaa.europa.eu/syria-security-situation/2142-territorial-control-and-main-armed-actors",
+  "https://english.aawsat.com/arab-world/5279543-israel-imposes-undeclared-buffer-zone-southern-syria",
+  "https://www.aljazeera.com/news/2026/2/26/israel-carries-out-military-incursion-into-syrias-quneitra-in-the-golan",
+  "https://ucdp.uu.se/conflict/302",
+  "https://news.un.org/en/story/2026/06/1167813",
+  "https://jns.org/un-peacekeeping-force-along-israel-syria-border-renewed-for-six-months/",
+  "https://documents.un.org/api/symbol/access?s=A/RES/81/17&l=en&t=pdf",
+  "https://news.un.org/en/story/2024/12/1158131",
+  "https://documents.un.org/api/symbol/access?s=S/RES/497(1981)&l=en&t=pdf",
+  "https://news.un.org/en/story/2026/10/1168567"
+ ],
+ "frozenBasis": {
+  "text": "The UN force on the Golan (UNDOF) was extended to 30 June 2027 by Security Council resolution 2842 on 17 December 2026.",
+  "src": "https://documents.un.org/api/symbol/access?s=S/RES/2842(2026)&l=en&t=pdf"
+ },
+ "checked": "2026-12-05",
+ "notes": "Start source gives the year 1967; the month rests on A/78/968 (territory occupied on 5 June 1967), and the Golan was taken in that war. A strict 'continuous fighting' reading would start in December 2024: owner to confirm. No GA or SC text found that demands Israeli withdrawal from the land taken since December 2024; S/RES/2842 only says there should be no military activity in the area of separation, addressed to both parties. Summary sources also: A/RES/81/17 (1967) and the December 2024 UN News article. On 16 December 2026 Israeli fire killed four UNDOF peacekeepers, which Israel called unintentional (https://news.un.org/en/story/2026/12/1169017). Current summary and the 'Golan Heights' entry give the mandate as 31 December 2026: outdated."
+}

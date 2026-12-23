@@ -1,0 +1,1315 @@
+{
+ "job": "R00",
+ "countries": [
+  {
+   "iso3": "RUS",
+   "country": "Russia",
+   "regions": [
+    {
+     "id": "RU-AL",
+     "name": "Gorno-Altay",
+     "also": [
+      "Altai Republic",
+      "Gorno-Altayskaya A.Obl.",
+      "Oirot",
+      "Republic of Altai",
+      "Respublika Altay",
+      "Республика Алтай"
+     ]
+    },
+    {
+     "id": "RU-PSK",
+     "name": "Pskov",
+     "also": [
+      "Pskovskaya Oblast",
+      "Pskovskaya Oblast'",
+      "Псковская область"
+     ]
+    },
+    {
+     "id": "RU-KDA",
+     "name": "Krasnodar",
+     "also": [
+      "Cossacks of the Black Sea",
+      "Krasnodar Krai",
+      "Krasnodarskiy Kray",
+      "Kuban",
+      "Kubanskaya",
+      "Yekaterinodar"
+     ]
+    },
+    {
+     "id": "RU-KC",
+     "name": "Karachay-Cherkess",
+     "also": [
+      "K",
+      "Karachay-Cherkess Republic",
+      "Karachay-Cherkessiya",
+      "Karachayevo-Cherkess Republic",
+      "Karachayevo-Cherkessiya",
+      "Karachayevo-Cherkesskaya Respublika"
+     ]
+    },
+    {
+     "id": "RU-KB",
+     "name": "Kabardin-Balkar",
+     "also": [
+      "Kabard",
+      "Kabardin A.S.S.R.",
+      "Kabardino-Balkaria",
+      "Kabardino-Balkariya",
+      "Kabardino-Balkarsk",
+      "Kabardino-Balkarskaya A.S.S.R."
+     ]
+    },
+    {
+     "id": "RU-SE",
+     "name": "North Ossetia",
+     "also": [
+      "Kuzey Osetya",
+      "North Ossetian A.S.S.R.",
+      "Republic of North Osetia-Alania",
+      "Republic of North Ossetia-Alania",
+      "Respublika Severnaya Osetiya",
+      "Severnaya Osetiya-Alaniya"
+     ]
+    },
+    {
+     "id": "RU-IN",
+     "name": "Ingush",
+     "also": [
+      "Ingouchie",
+      "Inguchétia",
+      "Inguschetien",
+      "Ingush Republic",
+      "Ingushetia",
+      "Ingushetiya"
+     ]
+    },
+    {
+     "id": "RU-CE",
+     "name": "Chechnya",
+     "also": [
+      "Cecenia",
+      "Chechen Republic",
+      "Chechen-Ingush A.S.S.R.",
+      "Chechenia",
+      "Checheno-Ingushetia",
+      "Chechenskaya Respublika"
+     ]
+    },
+    {
+     "id": "RU-DA",
+     "name": "Dagestan",
+     "also": [
+      "Dagestanskaya A.S.S.R.",
+      "Daghestan",
+      "Dagistan",
+      "Republic of Dagestan",
+      "Respublika Dagestan",
+      "Республика Дагестан"
+     ]
+    },
+    {
+     "id": "RU-MUR",
+     "name": "Murmansk",
+     "also": [
+      "Murmanskaya Oblast",
+      "Murmanskaya Oblast'",
+      "Мурманская область"
+     ]
+    },
+    {
+     "id": "RU-KR",
+     "name": "Karelia",
+     "also": [
+      "Karel'skaya A.S.S.R.",
+      "Karelian A.S.S.R.",
+      "Kareliya",
+      "Karelo-Finnish A.S.S.R.",
+      "Olonets",
+      "Olonetskaya G."
+     ]
+    },
+    {
+     "id": "RU-LEN",
+     "name": "Leningrad",
+     "also": [
+      "Leningradskaya Oblast",
+      "Leningradskaya Oblast'",
+      "Saint Petersburg",
+      "Sankt-Peterburgskaya G.",
+      "Ленинградская область"
+     ]
+    },
+    {
+     "id": "RU-KGD",
+     "name": "Kaliningrad",
+     "also": [
+      "Kaliningradskaya Oblast",
+      "Kaliningradskaya Oblast'",
+      "Калининградская область"
+     ]
+    },
+    {
+     "id": "RU-SMO",
+     "name": "Smolensk",
+     "also": [
+      "Smolenskaya Oblast",
+      "Smolenskaya Oblast'",
+      "Смоленская область"
+     ]
+    },
+    {
+     "id": "RU-BRY",
+     "name": "Bryansk",
+     "also": [
+      "Bryanskaya Oblast",
+      "Bryanskaya Oblast'",
+      "Брянская область"
+     ]
+    },
+    {
+     "id": "RU-KRS",
+     "name": "Kursk",
+     "also": [
+      "Kurskaya Oblast",
+      "Kurskaya Oblast'",
+      "Курская область"
+     ]
+    },
+    {
+     "id": "RU-BEL",
+     "name": "Belgorod",
+     "also": [
+      "Belgorodskaya Oblast",
+      "Belgorodskaya Oblast'",
+      "Белгородская область"
+     ]
+    },
+    {
+     "id": "RU-VOR",
+     "name": "Voronezh",
+     "also": [
+      "Voronezhskaya Oblast",
+      "Voronezhskaya Oblast'",
+      "Воронежская область"
+     ]
+    },
+    {
+     "id": "RU-ROS",
+     "name": "Rostov",
+     "also": [
+      "Province of the Don Cossacks",
+      "Provinz des Donischen Heeres",
+      "Rostovskaya Oblast",
+      "Rostovskaya Oblast'",
+      "Voyska Donskovo",
+      "Ростовская область"
+     ]
+    },
+    {
+     "id": "RU-BU",
+     "name": "Buryat",
+     "also": [
+      "Buryat-Mongol A.S.S.R.",
+      "Buryatiya",
+      "Buryatskaya A.S.S.R.",
+      "Republic of Buryatia",
+      "Respublika Buryatiya",
+      "Республика Бурятия"
+     ]
+    },
+    {
+     "id": "RU-TY",
+     "name": "Tuva",
+     "also": [
+      "Republic of Tuva",
+      "Republic of Tyva",
+      "Respublika Tyva",
+      "Tuva Republic",
+      "Tuvinskaya A.S.S.R.",
+      "Tyva"
+     ]
+    },
+    {
+     "id": "RU-ZAB",
+     "name": "Chita",
+     "also": [
+      "Chitinskaya Oblast",
+      "Transbaikalia",
+      "Transbaikalien",
+      "Zabaykal'skaya",
+      "Zabaykal'skiy Kray",
+      "Zabaykalsky Krai"
+     ]
+    },
+    {
+     "id": "RU-AMU",
+     "name": "Amur",
+     "also": [
+      "Amurskaya Oblast",
+      "Amurskaya Oblast'",
+      "Амурская область"
+     ]
+    },
+    {
+     "id": "RU-YEV",
+     "name": "Yevrey",
+     "also": [
+      "Den jødiske autonome oblasten",
+      "Evrey",
+      "Evreyskaya AOb",
+      "Eврейская АОб",
+      "Jewish",
+      "Jewish A.Obl."
+     ]
+    },
+    {
+     "id": "RU-KHA",
+     "name": "Khabarovsk",
+     "also": [
+      "Khabarovsk Krai",
+      "Khabarovskiy Kray",
+      "Хабаровский край"
+     ]
+    },
+    {
+     "id": "RU-PRI",
+     "name": "Primor'ye",
+     "also": [
+      "Küsten-Gebiet",
+      "Maritime Territory",
+      "Primorsk",
+      "Primorskiy Kray",
+      "Primorsky Krai",
+      "Приморский край"
+     ]
+    },
+    {
+     "id": "RU-TYU",
+     "name": "Tyumen'",
+     "also": [
+      "Tobol'sk",
+      "Tobol'skaya G.",
+      "Tyumen",
+      "Tyumenskaya Oblast",
+      "Tyumenskaya Oblast'",
+      "Тюменская область"
+     ]
+    },
+    {
+     "id": "RU-KGN",
+     "name": "Kurgan",
+     "also": [
+      "Kurganskaya Oblast",
+      "Kurganskaya Oblast'",
+      "Курганская область"
+     ]
+    },
+    {
+     "id": "RU-OMS",
+     "name": "Omsk",
+     "also": [
+      "Omskaya Oblast",
+      "Omskaya Oblast'",
+      "Омская область"
+     ]
+    },
+    {
+     "id": "RU-NVS",
+     "name": "Novosibirsk",
+     "also": [
+      "Novosibirskaya Oblast",
+      "Novosibirskaya Oblast'",
+      "Новосибирская область"
+     ]
+    },
+    {
+     "id": "RU-CHE",
+     "name": "Chelyabinsk",
+     "also": [
+      "Chelyabinskaya",
+      "Chelyabinskaya Oblast'",
+      "Челябинская область"
+     ]
+    },
+    {
+     "id": "RU-ALT",
+     "name": "Altay",
+     "also": [
+      "Altai Republic",
+      "Altayskiy Kray",
+      "Алтайский край"
+     ]
+    },
+    {
+     "id": "RU-ORE",
+     "name": "Orenburg",
+     "also": [
+      "Chkalov",
+      "Orenburgskaya",
+      "Orenburgskaya Oblast",
+      "Orenburgskaya Oblast'",
+      "Оренбургская область"
+     ]
+    },
+    {
+     "id": "RU-SAR",
+     "name": "Saratov",
+     "also": [
+      "Saratovskaya Oblast",
+      "Saratovskaya Oblast'",
+      "Саратовская область"
+     ]
+    },
+    {
+     "id": "RU-AST",
+     "name": "Astrakhan'",
+     "also": [
+      "Astrachan",
+      "Astrakhan",
+      "Astrakhanskaya Oblast",
+      "Astrakhanskaya Oblast'",
+      "Астраханская область"
+     ]
+    },
+    {
+     "id": "RU-VGG",
+     "name": "Volgograd",
+     "also": [
+      "Stalingrad",
+      "Volgogradskaya Oblast",
+      "Volgogradskaya Oblast'",
+      "Волгоградская область"
+     ]
+    },
+    {
+     "id": "UA-43",
+     "name": "Crimea",
+     "also": [
+      "Autonomous Republic of Crimea",
+      "Avtonomna Respublika Krym",
+      "Crimée",
+      "Criméia",
+      "Krim",
+      "Krymskaya Respublika"
+     ]
+    },
+    {
+     "id": "RU-MAG",
+     "name": "Maga Buryatdan",
+     "also": [
+      "Magadan",
+      "Magadanskaya Oblast",
+      "Magadanskaya Oblast'",
+      "Магаданская область"
+     ]
+    },
+    {
+     "id": "RU-SAK",
+     "name": "Sakhalin",
+     "also": [
+      "Sakhalinskaya Oblast",
+      "Sakhalinskaya Oblast'",
+      "Сахалинская область"
+     ]
+    },
+    {
+     "id": "UA-40",
+     "name": "Sevastopol",
+     "also": [
+      "Misto Sevastopol'"
+     ]
+    },
+    {
+     "id": "RU-CHU",
+     "name": "Chukchi Autonomous Okrug",
+     "also": [
+      "Chukotka Autonomous Okrug",
+      "Chukotskiy Avtonomnyy Okrug"
+     ]
+    },
+    {
+     "id": "RU-YAN",
+     "name": "Yamal-Nenets",
+     "also": [
+      "Yamalo-Nenets Autonomous Okrug",
+      "Yamalo-Nenetskiy A.Okr",
+      "Yamalo-Nenetskiy Avtonomnyy Okrug",
+      "Ямало-Ненецкий АОк"
+     ]
+    },
+    {
+     "id": "RU-NEN",
+     "name": "Nenets",
+     "also": [
+      "Nenets Autonomous Okrug",
+      "Nenetskiy A.Okr.",
+      "Nenetskiy AOk",
+      "Nenetskiy Avtonomnyy Okrug",
+      "Ненецкий АОк"
+     ]
+    },
+    {
+     "id": "RU-SA",
+     "name": "Sakha (Yakutia)",
+     "also": [
+      "Chukotka",
+      "Chukotskiy AOk",
+      "Respublika Sakha (Yakutiya)",
+      "Sakha Republic",
+      "Чукотский АОк"
+     ]
+    },
+    {
+     "id": "RU-SPE",
+     "name": "City of St. Petersburg",
+     "also": [
+      "Saint Petersburg",
+      "Sankt-Peterburg",
+      "Sankt-Peterburg gorsovet",
+      "Санкт-Петербург (горсовет)"
+     ]
+    },
+    {
+     "id": "RU-ARK",
+     "name": "Arkhangel'sk",
+     "also": [
+      "Arkhangel'skaya Oblast'",
+      "Arkhangelsk",
+      "Vologodskaya Oblast",
+      "Вологодская область"
+     ]
+    },
+    {
+     "id": "RU-KYA",
+     "name": "Krasnoyarsk",
+     "also": [
+      "Krasnoyarsk Krai",
+      "Krasnoyarskiy Kray",
+      "Yeniseisk",
+      "Yeniseyskaya G.",
+      "Красноярский край"
+     ]
+    },
+    {
+     "id": "RU-KL",
+     "name": "Kalmyk",
+     "also": [
+      "Kalmykiya",
+      "Kalmytskaya A.S.S.R.",
+      "Khalmg Tangch",
+      "Republic of Kalmykia",
+      "Respublika Kalmykiya",
+      "Республика Калмыкия"
+     ]
+    },
+    {
+     "id": "RU-KAM",
+     "name": "Kamchatka",
+     "also": [
+      "Kamchatka Krai",
+      "Kamchatskaya Oblast",
+      "Kamtchatski Kray",
+      "Kamçatka"
+     ]
+    },
+    {
+     "id": "RU-X01~",
+     "name": null,
+     "also": []
+    },
+    {
+     "id": "RU-BA",
+     "name": "Bashkortostan",
+     "also": [
+      "Bashkir",
+      "Bashkiriya",
+      "Bashkirskaya A.S.S.R.",
+      "Republic of Bashkortostan",
+      "Respublika Bashkortostan",
+      "Республика Башкортостан"
+     ]
+    },
+    {
+     "id": "RU-SVE",
+     "name": "Sverdlovsk",
+     "also": [
+      "Sverdlovskaya Oblast",
+      "Sverdlovskaya Oblast'",
+      "Yekaterinburg",
+      "Свердловская область"
+     ]
+    },
+    {
+     "id": "RU-KHM",
+     "name": "Khanty-Mansiy",
+     "also": [
+      "Khanty-Mansi Autonomous Okrug",
+      "Khanty-Mansiysk",
+      "Khanty-Mansiyskiy A.Okr.",
+      "Khanty-Mansiyskiy A.Okr.-Yugra",
+      "Khanty-Mansiyskiy AOk",
+      "Khanty-Mansiyskiy Avtonomnyy Okrug"
+     ]
+    },
+    {
+     "id": "RU-LIP",
+     "name": "Lipetsk",
+     "also": [
+      "Lipetskaya Oblast",
+      "Lipetskaya Oblast'",
+      "Липецкая область"
+     ]
+    },
+    {
+     "id": "RU-TAM",
+     "name": "Tambov",
+     "also": [
+      "Tambovskaya Oblast",
+      "Tambovskaya Oblast'",
+      "Тамбовская область"
+     ]
+    },
+    {
+     "id": "RU-TOM",
+     "name": "Tomsk",
+     "also": [
+      "Tomskaya",
+      "Tomskaya Oblast'",
+      "Томская область"
+     ]
+    },
+    {
+     "id": "RU-TA",
+     "name": "Tatarstan",
+     "also": [
+      "Kazan",
+      "Kazanskaya G.",
+      "Republic of Tatarstan",
+      "Respublika Tatars",
+      "Respublika Tatarstan",
+      "Tatar A.S.S.R."
+     ]
+    },
+    {
+     "id": "RU-ULY",
+     "name": "Ul'yanovsk",
+     "also": [
+      "Simbirsk",
+      "Simbirskaya G.",
+      "Ul'yanovskaya Oblast",
+      "Ul'yanovskaya Oblast'",
+      "Ulyanovsk",
+      "Ульяновская область"
+     ]
+    },
+    {
+     "id": "RU-PNZ",
+     "name": "Penza",
+     "also": [
+      "Penzenskaya Oblast",
+      "Penzenskaya Oblast'",
+      "Пензенская область"
+     ]
+    },
+    {
+     "id": "RU-KEM",
+     "name": "Kemerovo",
+     "also": [
+      "Kemerovskaya Oblast",
+      "Kemerovskaya Oblast'",
+      "Кемеровская область"
+     ]
+    },
+    {
+     "id": "RU-ORL",
+     "name": "Orel",
+     "also": [
+      "Or'ol",
+      "Orlovskaya",
+      "Orlovskaya Oblast",
+      "Orlovskaya Oblast'",
+      "Oryol",
+      "Орловская область"
+     ]
+    },
+    {
+     "id": "RU-IRK",
+     "name": "Irkutsk",
+     "also": [
+      "Irkutskaya Oblast",
+      "Irkutskaya Oblast'",
+      "Иркутская область"
+     ]
+    },
+    {
+     "id": "RU-KK",
+     "name": "Khakass",
+     "also": [
+      "Khakassiya",
+      "Khakasskaya A.Obl.",
+      "Republic of Khakasia",
+      "Republic of Khakassia",
+      "Respublika Khakasiya",
+      "Республика Хакасия"
+     ]
+    },
+    {
+     "id": "RU-MO",
+     "name": "Mordovia",
+     "also": [
+      "Mordov",
+      "Mordovian A.S.S.R.",
+      "Mordvian Autonomous Republic",
+      "Mordvinia",
+      "Republic of Mordovia",
+      "Respublika Mordoviya"
+     ]
+    },
+    {
+     "id": "RU-KLU",
+     "name": "Kaluga",
+     "also": [
+      "Kaluzhskaya Oblast",
+      "Kaluzhskaya Oblast'",
+      "Калужская область"
+     ]
+    },
+    {
+     "id": "RU-KOS",
+     "name": "Kostroma",
+     "also": [
+      "Kostromskaya",
+      "Kostromskaya Oblast'",
+      "Костромская область"
+     ]
+    },
+    {
+     "id": "RU-YAR",
+     "name": "Yaroslavl'",
+     "also": [
+      "Yaroslavl",
+      "Yaroslavskaya Oblast",
+      "Yaroslavskaya Oblast'",
+      "Ярославская область"
+     ]
+    },
+    {
+     "id": "RU-VLA",
+     "name": "Vladimir",
+     "also": [
+      "Vladimirskaya",
+      "Vladimirskaya Oblast'",
+      "Владимирская область"
+     ]
+    },
+    {
+     "id": "RU-RYA",
+     "name": "Ryazan'",
+     "also": [
+      "Ryazan",
+      "Ryazanskaya Oblast",
+      "Ryazanskaya Oblast'",
+      "Рязанская область"
+     ]
+    },
+    {
+     "id": "RU-IVA",
+     "name": "Ivanovo",
+     "also": [
+      "Ivanovskaya Oblast",
+      "Ivanovskaya Oblast'",
+      "Ивановская область"
+     ]
+    },
+    {
+     "id": "RU-NIZ",
+     "name": "Nizhegorod",
+     "also": [
+      "Gor'kiy",
+      "Gor'kovskaya",
+      "Gorky",
+      "Nizhegorodskaya",
+      "Nizhegorodskaya Oblast'",
+      "Nizhniy-Novgorod"
+     ]
+    },
+    {
+     "id": "RU-TUL",
+     "name": "Tula",
+     "also": [
+      "Tul'skaya",
+      "Tul'skaya Oblast'",
+      "Tulskaya Oblast",
+      "Тульская область"
+     ]
+    },
+    {
+     "id": "RU-CU",
+     "name": "Chuvash",
+     "also": [
+      "Chuvash Republic",
+      "Chuvashiya",
+      "Chuvashskaya A.S.S.R.",
+      "Chuvashskaya Respublika",
+      "Чувашская Республика"
+     ]
+    },
+    {
+     "id": "RU-VLG",
+     "name": "Vologda",
+     "also": [
+      "Vologodskaya Oblast",
+      "Vologodskaya Oblast'",
+      "Вологодская область"
+     ]
+    },
+    {
+     "id": "RU-NGR",
+     "name": "Novgorod",
+     "also": [
+      "Novgorodskaya Oblast",
+      "Novgorodskaya Oblast'",
+      "Новгородская область"
+     ]
+    },
+    {
+     "id": "RU-TVE",
+     "name": "Tver'",
+     "also": [
+      "Kalinin",
+      "Kalininskaya",
+      "Tver",
+      "Tverskaya Oblast",
+      "Tverskaya Oblast'",
+      "Тверская область"
+     ]
+    },
+    {
+     "id": "RU-MOW",
+     "name": "Moskovskaya",
+     "also": [
+      "Moscow",
+      "Moskovskaya Oblast",
+      "Moskovskaya Oblast'",
+      "Московская область"
+     ]
+    },
+    {
+     "id": "RU-MOS",
+     "name": "Moskva",
+     "also": [
+      "Mosca",
+      "Moscou",
+      "Moscow",
+      "Mosc£",
+      "Moskau",
+      "Moskova"
+     ]
+    },
+    {
+     "id": "RU-ME",
+     "name": "Mariy-El",
+     "also": [
+      "Mari",
+      "Mari El Republic",
+      "Mari-El",
+      "Mariyskaya A.S.S.R.",
+      "Republic of Mari El",
+      "Respublika Mariy El"
+     ]
+    },
+    {
+     "id": "RU-KIR",
+     "name": "Kirov",
+     "also": [
+      "Kirovskaya Oblast",
+      "Kirovskaya Oblast'",
+      "Vyatka",
+      "Vyatskaya G.",
+      "Кировская область"
+     ]
+    },
+    {
+     "id": "RU-UD",
+     "name": "Udmurt",
+     "also": [
+      "Udmurt Republic",
+      "Udmurtiya",
+      "Udmurtskaya A.S.S.R.",
+      "Udmurtskaya Respublika",
+      "Удмуртская Республика"
+     ]
+    },
+    {
+     "id": "RU-KO",
+     "name": "Komi",
+     "also": [
+      "Komi A.S.S.R.",
+      "Komi Republic",
+      "Republic of Komi",
+      "Respublika Komi",
+      "Республика Коми"
+     ]
+    },
+    {
+     "id": "RU-PER",
+     "name": "Perm'",
+     "also": [
+      "Molotov",
+      "Perm Krai",
+      "Permskaya Oblast",
+      "Пермская область"
+     ]
+    },
+    {
+     "id": "RU-SAM",
+     "name": "Samara",
+     "also": [
+      "Kuybyshev",
+      "Kuybyshevskaya",
+      "Samarskaya Oblast",
+      "Samarskaya Oblast'",
+      "Самарская область"
+     ]
+    },
+    {
+     "id": "RU-STA",
+     "name": "Stavropol'",
+     "also": [
+      "Stavropol Krai",
+      "Stavropol'skiy Kray",
+      "Stavropolskiy Kray",
+      "Ставропольский край"
+     ]
+    },
+    {
+     "id": "RU-AD",
+     "name": "Adygey",
+     "also": [
+      "Adygea",
+      "Adygeya",
+      "Adygeyskaya A.Obl.",
+      "Adygheya",
+      "Republic of Adygea",
+      "Republic of Adygeya"
+     ]
+    }
+   ],
+   "lead": "2020 constitutional"
+  },
+  {
+   "iso3": "TUN",
+   "country": "Tunisia",
+   "regions": [
+    {
+     "id": "TN-83",
+     "name": "Tataouine",
+     "also": [
+      "Foum Tataouine",
+      "Gouvernorat de Tataouine",
+      "Tatahouine",
+      "Tatuine",
+      "Taţāwīn"
+     ]
+    },
+    {
+     "id": "TN-82",
+     "name": "Médenine",
+     "also": [
+      "Gouvernorat de Medenine",
+      "Madanīn",
+      "Madanīyīn",
+      "Medenin",
+      "Medenine"
+     ]
+    },
+    {
+     "id": "TN-32",
+     "name": "Jendouba",
+     "also": [
+      "Dschunduba",
+      "Gouvernorat de Jendouba",
+      "Jendoûbah",
+      "Jenduba",
+      "Jondouba",
+      "Jundūbah"
+     ]
+    },
+    {
+     "id": "TN-73",
+     "name": "Kebili",
+     "also": [
+      "Gouvernorat de Kebili",
+      "Kebilli",
+      "Qbili",
+      "Qibilī"
+     ]
+    },
+    {
+     "id": "TN-72",
+     "name": "Tozeur",
+     "also": [
+      "Gouvernorat de Tozeur",
+      "Tawzar",
+      "Touzar",
+      "Tūzar"
+     ]
+    },
+    {
+     "id": "TN-71",
+     "name": "Gafsa",
+     "also": [
+      "Gafṣah",
+      "Gouvernorat de Gafsa",
+      "Qafṣah"
+     ]
+    },
+    {
+     "id": "TN-42",
+     "name": "Kassérine",
+     "also": [
+      "Al Gaṣrīn",
+      "Al Qasrin",
+      "Al Qaṣrayn",
+      "Gouvernorat de Kasserine",
+      "Kasserim",
+      "Kasserine"
+     ]
+    },
+    {
+     "id": "TN-33",
+     "name": "Le Kef",
+     "also": [
+      "Al Kāf",
+      "El Kef",
+      "Gouvernorat de Kef",
+      "Kaf",
+      "Kef"
+     ]
+    },
+    {
+     "id": "TN-81",
+     "name": "Gabès",
+     "also": [
+      "Gabās",
+      "Gouvernorat de Gabes",
+      "Qābis"
+     ]
+    },
+    {
+     "id": "TN-61",
+     "name": "Sfax",
+     "also": [
+      "Gouvernorat de Sfax",
+      "Safāqis",
+      "Ṣafāqis",
+      "Ṣfāqis"
+     ]
+    },
+    {
+     "id": "TN-53",
+     "name": "Mahdia",
+     "also": [
+      "Al Madīyah",
+      "Al Mahdiyya",
+      "Gouvernorat de Mahdia",
+      "Mahdiâh"
+     ]
+    },
+    {
+     "id": "TN-52",
+     "name": "Monastir",
+     "also": [
+      "Al Munastīr",
+      "Gouvernorat de Monastir"
+     ]
+    },
+    {
+     "id": "TN-51",
+     "name": "Sousse",
+     "also": [
+      "Gouvernorat de Sousse",
+      "Sousa",
+      "Susa",
+      "Sussa",
+      "Susse",
+      "Sūsah"
+     ]
+    },
+    {
+     "id": "TN-21",
+     "name": "Nabeul",
+     "also": [
+      "Cap Bon",
+      "Gouvernorat de Nabeul",
+      "Nabil",
+      "Nābol",
+      "Nābul"
+     ]
+    },
+    {
+     "id": "TN-13",
+     "name": "Ben Arous (Tunis Sud)",
+     "also": [
+      "Ben Arous",
+      "Bin `Arūs",
+      "Gouvernorat de Ben Arous",
+      "Tunis Ben Arous"
+     ]
+    },
+    {
+     "id": "TN-11",
+     "name": "Tunis",
+     "also": [
+      "Gouvernorat de Tunis",
+      "Tounis",
+      "Tunis City",
+      "Tunisi",
+      "Túnez",
+      "Túnis"
+     ]
+    },
+    {
+     "id": "TN-14",
+     "name": "Manubah",
+     "also": [
+      "Gouvernorat de la Manouba",
+      "Manouba"
+     ]
+    },
+    {
+     "id": "TN-23",
+     "name": "Bizerte",
+     "also": [
+      "BanzartBanzart",
+      "Bensert",
+      "Binzart",
+      "Biserta",
+      "Bizerta",
+      "Gouvernorat de Bizerte"
+     ]
+    },
+    {
+     "id": "TN-31",
+     "name": "Béja",
+     "also": [
+      "Beja",
+      "Bājah",
+      "Gouvernorat de Beja"
+     ]
+    },
+    {
+     "id": "TN-34",
+     "name": "Siliana",
+     "also": [
+      "Gouvernorat de Siliana",
+      "Siliānah",
+      "Silyānah"
+     ]
+    },
+    {
+     "id": "TN-43",
+     "name": "Sidi Bou Zid",
+     "also": [
+      "Gouvernorat de Sidi Bou Zid",
+      "Qamudah",
+      "Sidi Bouzid",
+      "Sidi Boû Sa`îd",
+      "Sidi Bu Said",
+      "Sidi Buzid"
+     ]
+    },
+    {
+     "id": "TN-41",
+     "name": "Kairouan",
+     "also": [
+      "Al Qayrawān",
+      "Al Qīrwān",
+      "Gouvernorat de Kairouan",
+      "Kairouwan",
+      "Kairuã",
+      "Qairouân"
+     ]
+    },
+    {
+     "id": "TN-22",
+     "name": "Zaghouan",
+     "also": [
+      "Gouvernorat de Zaghouan",
+      "Saghuan",
+      "Tunis South",
+      "Zachouan",
+      "Zaghwān",
+      "Zaguan"
+     ]
+    }
+   ],
+   "lead": "2022 constitutional"
+  },
+  {
+   "iso3": "NRU",
+   "country": "Nauru",
+   "regions": [
+    {
+     "id": "NR-03",
+     "name": "Anetan",
+     "also": [
+      "Anetan District"
+     ]
+    },
+    {
+     "id": "NR-09",
+     "name": "Ewa",
+     "also": [
+      "Ewa District"
+     ]
+    },
+    {
+     "id": "NR-05",
+     "name": "Baiti",
+     "also": [
+      "Baiti District"
+     ]
+    },
+    {
+     "id": "NR-13",
+     "name": "Uaboe",
+     "also": [
+      "Uaboe District"
+     ]
+    },
+    {
+     "id": "NR-12",
+     "name": "Nibok",
+     "also": [
+      "Uaboe District"
+     ]
+    },
+    {
+     "id": "NR-08",
+     "name": "Denigomodu",
+     "also": [
+      "Denigomodu District"
+     ]
+    },
+    {
+     "id": "NR-01",
+     "name": "Aiwo",
+     "also": [
+      "Aiwo District"
+     ]
+    },
+    {
+     "id": "NR-06",
+     "name": "Boe",
+     "also": [
+      "Boe District"
+     ]
+    },
+    {
+     "id": "NR-14",
+     "name": "Yaren",
+     "also": []
+    },
+    {
+     "id": "NR-11",
+     "name": "Meneng",
+     "also": [
+      "Anibare District"
+     ]
+    },
+    {
+     "id": "NR-04",
+     "name": "Anibare",
+     "also": [
+      "Anibare District"
+     ]
+    },
+    {
+     "id": "NR-10",
+     "name": "Ijuw",
+     "also": [
+      "Ijuw District"
+     ]
+    },
+    {
+     "id": "NR-02",
+     "name": "Anabar",
+     "also": [
+      "Anabar District"
+     ]
+    },
+    {
+     "id": "NR-07",
+     "name": "Buada",
+     "also": [
+      "Buada District"
+     ]
+    }
+   ],
+   "lead": "2025 constitutional"
+  },
+  {
+   "iso3": "ATG",
+   "country": "Antigua and Barbuda",
+   "regions": [
+    {
+     "id": "AG-06",
+     "name": "Saint Paul",
+     "also": [
+      "Parish of Saint Paul"
+     ]
+    },
+    {
+     "id": "AG-08",
+     "name": "Saint Philip",
+     "also": [
+      "Parish of Saint Philip"
+     ]
+    },
+    {
+     "id": "AG-07",
+     "name": "Saint Peter",
+     "also": [
+      "Parish of Saint Peter"
+     ]
+    },
+    {
+     "id": "AG-03",
+     "name": "Saint George",
+     "also": [
+      "Parish of Saint George"
+     ]
+    },
+    {
+     "id": "AG-04",
+     "name": "Saint John",
+     "also": [
+      "Parish of Saint John"
+     ]
+    },
+    {
+     "id": "AG-05",
+     "name": "Saint Mary",
+     "also": [
+      "Parish of Saint Mary"
+     ]
+    },
+    {
+     "id": "AG-10",
+     "name": "Barbuda",
+     "also": []
+    },
+    {
+     "id": "AG-11",
+     "name": "Redonda",
+     "also": []
+    }
+   ],
+   "lead": "2018 constitutional"
+  }
+ ]
+}

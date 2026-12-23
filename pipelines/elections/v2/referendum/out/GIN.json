@@ -1,0 +1,41 @@
+{
+ "iso3": "GIN",
+ "country": "Guinea",
+ "referendum": {
+  "name": "2025 Guinean constitutional referendum",
+  "date": "2025-09-21",
+  "question": "Do you approve the draft of the new constitution of the Republic of Guinea?",
+  "turnout": 86.42,
+  "rule": "",
+  "outcome": "approved",
+  "others": [],
+  "context": "Main opposition leaders called for a boycott of the vote",
+  "contextSource": "https://en.wikipedia.org/wiki/2025_Guinean_constitutional_referendum",
+  "newerUncertified": "",
+  "certified": "2025-09-26, Supreme Court",
+  "sourceType": "official",
+  "national": [
+   {
+    "party": "Yes",
+    "short": "Yes",
+    "pct": 89.38,
+    "votes": 5135951
+   },
+   {
+    "party": "No",
+    "short": "No",
+    "pct": 10.62,
+    "votes": 610376
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://matd.gov.gn/scrutin-referendaire-la-cour-supreme-proclame-les-resultats-definitifs/",
+   "https://guineematin.com/2025/09/26/referendum-constitutionnel-en-guinee-la-cour-supreme-proclame-la-victoire-du-oui-avec-8938-des-voix/"
+  ],
+  "notes": "Final figures of the Supreme Court as published by the Ministry of Territorial Administration (MATD). Turnout is the official 86.42%, although 5,951,807 ballots / 6,768,458 registered gives 87.93% (the French Wikipedia page points out the same error). Invalid ballots 205,480 (3.5%). No final regional breakdown found: the elections directorate published only provisional partial results by commune (MATD reported 4,825,292 voters on 19,454 of 23,662 stations), and Wikipedia has no regional table, so regions are empty. No later nationwide referendum found."
+ },
+ "referendum_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

@@ -1,0 +1,118 @@
+{
+ "iso3": "PHL",
+ "country": "Philippines",
+ "senate": {
+  "name": "2025 Philippine Senate election",
+  "date": "2025-05-12",
+  "body": "Senate",
+  "vote": "at-large vote, up to 12 names per voter",
+  "scope": "12 of 24 seats (the class elected in 2019)",
+  "notUp": [],
+  "flags": [
+   "multi-vote"
+  ],
+  "newerUncertified": "",
+  "certified": "2025-05-17, COMELEC as National Board of Canvassers (proclamation)",
+  "sourceType": "wikipedia",
+  "national": [
+   {
+    "party": "Independent",
+    "short": "IND",
+    "pct": 23.43,
+    "votes": 100379540,
+    "color": "#9AA3AB"
+   },
+   {
+    "party": "PDP–Laban",
+    "short": "PDP",
+    "pct": 19.75,
+    "votes": 84607405,
+    "color": "#FFD700"
+   },
+   {
+    "party": "Nacionalista Party",
+    "short": "NP",
+    "pct": 10.62,
+    "votes": 45513982,
+    "color": "#98FB98"
+   },
+   {
+    "party": "Nationalist People's Coalition",
+    "short": "NPC",
+    "pct": 9.34,
+    "votes": 40035743,
+    "color": "#4AA02C"
+   },
+   {
+    "party": "Partido Federal ng Pilipinas",
+    "short": "PFP",
+    "pct": 6.93,
+    "votes": 29680203,
+    "color": "#0F22BD"
+   },
+   {
+    "party": "Lakas–CMD",
+    "short": "Lakas",
+    "pct": 6.8,
+    "votes": 29146726,
+    "color": "#B0E0E6"
+   },
+   {
+    "party": "Makabayan",
+    "short": "MKB",
+    "pct": 6.53,
+    "votes": 28001064
+   },
+   {
+    "party": "Katipunan ng Nagkakaisang Pilipino",
+    "short": "KANP",
+    "pct": 4.89,
+    "votes": 20971899
+   },
+   {
+    "party": "Liberal Party",
+    "short": "LP",
+    "pct": 3.58,
+    "votes": 15343229,
+    "color": "#42A46B"
+   },
+   {
+    "party": "Partido Lakas ng Masa",
+    "short": "PLM",
+    "pct": 2.48,
+    "votes": 10618312
+   },
+   {
+    "party": "Aksyon Demokratiko",
+    "short": "AKSYON",
+    "pct": 1.86,
+    "votes": 7959042,
+    "color": "#9683EC"
+   },
+   {
+    "party": "Reform PH Party",
+    "short": "REFORM",
+    "pct": 1.56,
+    "votes": 6700772
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 2.22,
+    "votes": 9531698,
+    "color": "#5B636B"
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/Template:2025_Philippine_Senate_election_results",
+   "https://en.wikipedia.org/wiki/2025_Philippine_Senate_election",
+   "https://www.gmanetwork.com/news/topstories/nation/946317/bong-go-tops-eleksyon-2025-comelec-national-canvass/story/",
+   "https://www.eeas.europa.eu/sites/default/files/2025/documents/EUEOM%20PHIL25%20Final%20Report_0.pdf"
+  ],
+  "notes": "Official pages tried with plain curl: comelec.gov.ph, comelec.gov.ph/?r=2025NLE, 2025electionresults.comelec.gov.ph, web.senate.gov.ph and officialgazette.gov.ph all answered HTTP 403; so figures come from Wikipedia's results template, which cites COMELEC. Cross-checked: GMA's report of the national certificate of canvass (66 candidates, top vote counts) and the EU Election Observation Mission final report Annex III (the 12 winners' votes and shares). Shares are of the sum of all 66 candidate votes (428,489,615), not of voters (57,350,958); each voter could mark 12. Grouped by the candidate's party, not by ticket (Alyansa, DuterTen, KiBam); Makabayan is shown as one party as in Wikipedia's per-party table; all independents in one entry. Aksyon Demokratiko: both its candidates (Willie Ong, Wilbert Lee) withdrew but stayed on the ballot; the published tally still lists their 7,959,042 votes and they are included here, although COMELEC had said Lee's votes would count as stray (owner to confirm). Parties under 1% are in Others (Workers' and Peasants' Party is just under). Regions {}: no certified per-province or per-region Senate figures could be opened (COMELEC blocked; Wikipedia has only maps; GMA's results pages are partial and unofficial; Rappler's page is national and 170 of 175 certificates). No by-elections or special elections in this round."
+ },
+ "senate_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

@@ -1,0 +1,297 @@
+{
+ "job": "U10",
+ "countries": [
+  {
+   "iso3": "PHL",
+   "country": "Philippines",
+   "regions": [
+    {
+     "id": "PHL-1",
+     "name": "Autonomous Region in Muslim Mindanao (ARMM)",
+     "also": [
+      "Basilan",
+      "Cotabato",
+      "Cotabato City",
+      "Lanao del Sur",
+      "Maguindanao",
+      "Province of Basilan"
+     ]
+    },
+    {
+     "id": "PHL-2",
+     "name": "Davao (Region XI)",
+     "also": [
+      "Compostela",
+      "Compostela Valley",
+      "Davao",
+      "Davao City",
+      "Davao Oriental",
+      "Davao de Oro"
+     ]
+    },
+    {
+     "id": "PHL-3",
+     "name": "Zamboanga Peninsula (Region IX)",
+     "also": [
+      "Province of  Zamboanga del Sur",
+      "Province of Zamboanga Sibugay",
+      "Province of Zamboanga del Norte",
+      "Zamboanga",
+      "Zamboanga City",
+      "Zamboanga Peninsula"
+     ]
+    },
+    {
+     "id": "PHL-4",
+     "name": "MIMAROPA (Region IV-B)",
+     "also": [
+      "Marinduque",
+      "Mindoro Occidental",
+      "Mindoro Oriental",
+      "Occidental Mindoro",
+      "Oriental Mindoro",
+      "Palawan"
+     ]
+    },
+    {
+     "id": "PHL-5",
+     "name": "Dinagat Islands (Region XIII)",
+     "also": [
+      "Agusan del Norte",
+      "Agusan del Sur",
+      "Butuan",
+      "Butuan City",
+      "Dinagat Islands",
+      "Province of Agusan del Norte"
+     ]
+    },
+    {
+     "id": "PHL-6",
+     "name": "Northern Mindanao (Region X)",
+     "also": [
+      "Bukidnon",
+      "Cagayan de Oro",
+      "Camiguin",
+      "Chartered City of Cagayan de Oro",
+      "Iligan",
+      "Lanao del Norte"
+     ]
+    },
+    {
+     "id": "PHL-7",
+     "name": "SOCCSKSARGEN (Region XII)",
+     "also": [
+      "Cotabato",
+      "General Santos",
+      "General Santos City",
+      "North Cotabato",
+      "Province of North Cotabato",
+      "Province of Sarangani"
+     ]
+    },
+    {
+     "id": "PHL-8",
+     "name": "Eastern Visayas (Region VIII)",
+     "also": [
+      "Biliran",
+      "Eastern Samar",
+      "Leyte",
+      "Northern Samar",
+      "Ormoc",
+      "Ormoc City"
+     ]
+    },
+    {
+     "id": "PHL-9",
+     "name": "Central Luzon (Region III)",
+     "also": [
+      "Angeles",
+      "Aurora",
+      "Bataan",
+      "Bulacan",
+      "Nueva Ecija",
+      "Olongapo"
+     ]
+    },
+    {
+     "id": "PHL-10",
+     "name": "CALABARZON (Region IV-A)",
+     "also": [
+      "Batangas",
+      "Cavite",
+      "Laguna",
+      "Lucena",
+      "Province of Batangas",
+      "Province of Cavite"
+     ]
+    },
+    {
+     "id": "PHL-11",
+     "name": "Bicol (Region V)",
+     "also": [
+      "Albay",
+      "Camarines Norte",
+      "Camarines Sur",
+      "Catanduanes",
+      "Masbate",
+      "Naga"
+     ]
+    },
+    {
+     "id": "PHL-12",
+     "name": "National Capital Region",
+     "also": [
+      "Caloocan",
+      "Caloocan City",
+      "City of Manila",
+      "Las Pinas",
+      "Makati",
+      "Makati City"
+     ]
+    },
+    {
+     "id": "PHL-13",
+     "name": "Ilocos (Region I)",
+     "also": [
+      "Dagupan",
+      "Dagupan City",
+      "Ilocos Norte",
+      "Ilocos Sur",
+      "La Union",
+      "Pangasinan"
+     ]
+    },
+    {
+     "id": "PHL-14",
+     "name": "Cagayan Valley (Region II)",
+     "also": [
+      "Batanes",
+      "Cagayan",
+      "Isabela",
+      "Nueva Vizcaya",
+      "Province of Batanes",
+      "Province of Cagayan"
+     ]
+    },
+    {
+     "id": "PHL-15",
+     "name": "Central Visayas (Region VII)",
+     "also": [
+      "Bohol",
+      "Cebu",
+      "Cebu City",
+      "Lapu-Lapu",
+      "Lapu-Lapu City",
+      "Mandaue"
+     ]
+    },
+    {
+     "id": "PHL-16",
+     "name": "Western Visayas (Region VI)",
+     "also": [
+      "Aklan",
+      "Antique",
+      "Bacolod",
+      "Capiz",
+      "Guimaras",
+      "Iloilo"
+     ]
+    },
+    {
+     "id": "PHL-17",
+     "name": "Cordillera Administrative Region (CAR)",
+     "also": [
+      "Abra",
+      "Apayao",
+      "Baguio",
+      "Baguio City",
+      "Benguet",
+      "Ifugao"
+     ]
+    }
+   ],
+   "calendar": [
+    {
+     "type": "upper house",
+     "body": "Senate",
+     "direct": true,
+     "term_years": 6,
+     "fixed_term": true,
+     "system_note": "nationwide at-large; half the seats are elected every three years",
+     "last": {
+      "date": "2025-05-12",
+      "name": "2025 Philippine general election (midterm)",
+      "certified": null,
+      "certified_by": "Commission on Elections (COMELEC)"
+     },
+     "next": {
+      "date": "2028-05-08",
+      "earliest": null,
+      "latest": null,
+      "status": "scheduled",
+      "name": "2028 Philippine general election (half of the Senate)"
+     },
+     "cert_lag_days": 30,
+     "results_url": "https://www.comelec.gov.ph/"
+    }
+   ],
+   "lowerHouseParties": [
+    {
+     "party": "Lakas–CMD",
+     "short": "Lakas",
+     "color": "#B0E0E6"
+    },
+    {
+     "party": "National Unity Party",
+     "short": "NUP",
+     "color": "#104A21"
+    },
+    {
+     "party": "Nationalist People's Coalition",
+     "short": "NPC",
+     "color": "#4AA02C"
+    },
+    {
+     "party": "Partido Federal ng Pilipinas",
+     "short": "PFP",
+     "color": "#0F22BD"
+    },
+    {
+     "party": "Nacionalista Party",
+     "short": "NP",
+     "color": "#98FB98"
+    },
+    {
+     "party": "Independent",
+     "short": "IND",
+     "color": "#9AA3AB"
+    },
+    {
+     "party": "Others",
+     "short": "Others",
+     "color": "#5B636B"
+    },
+    {
+     "party": "Liberal Party",
+     "short": "LP",
+     "color": "#42A46B"
+    },
+    {
+     "party": "Aksyon Demokratiko",
+     "short": "AKSYON",
+     "color": "#9683EC"
+    },
+    {
+     "party": "PDP–Laban",
+     "short": "PDP",
+     "color": "#FFD700"
+    },
+    {
+     "party": "Hugpong sa Tawong Lungsod",
+     "short": "HTL",
+     "color": "#038D5A"
+    }
+   ]
+  }
+ ]
+}

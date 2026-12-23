@@ -1,0 +1,92 @@
+{
+ "iso3": "SPM",
+ "country": "St. Pierre and Miquelon",
+ "legislative": {
+  "name": "2022 Saint-Pierre and Miquelon territorial election (second round)",
+  "date": "2022-03-27",
+  "body": "Territorial Council (Conseil territorial)",
+  "vote": "closed-list vote, second round (first round 20 Mar 2022 had no majority); 19 seats in two sections (Saint-Pierre 15, Miquelon-Langlade 4) with majority bonus",
+  "certified": "2022-03-28, commission de recensement general des votes",
+  "sourceType": "official",
+  "national": [
+   {
+    "party": "Archipel demain",
+    "short": "AD",
+    "pct": 51.78,
+    "votes": 1991
+   },
+   {
+    "party": "Cap sur l'avenir",
+    "short": "CSA",
+    "pct": 38.13,
+    "votes": 1466
+   },
+   {
+    "party": "Ensemble pour construire",
+    "short": "EPC",
+    "pct": 10.09,
+    "votes": 388
+   }
+  ],
+  "regions": {
+   "SPM-1": {
+    "total": 3422,
+    "results": [
+     {
+      "short": "AD",
+      "pct": 53.59,
+      "votes": 1834
+     },
+     {
+      "short": "CSA",
+      "pct": 36.41,
+      "votes": 1246
+     },
+     {
+      "short": "EPC",
+      "pct": 9.99,
+      "votes": 342
+     }
+    ]
+   },
+   "SPM-2": {
+    "total": 423,
+    "results": [
+     {
+      "short": "AD",
+      "pct": 37.12,
+      "votes": 157
+     },
+     {
+      "short": "CSA",
+      "pct": 52.01,
+      "votes": 220
+     },
+     {
+      "short": "EPC",
+      "pct": 10.87,
+      "votes": 46
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://www.saint-pierre-et-miquelon.gouv.fr/Actions-de-l-Etat/Elections/Archives/Elections-territoriales-2022/Resultats-des-elections-territoriales-2022-a-Saint-Pierre-et-Miquelon",
+   "https://fr.wikipedia.org/wiki/%C3%89lections_territoriales_de_2022_%C3%A0_Saint-Pierre-et-Miquelon"
+  ],
+  "notes": "Source: official prefecture PDF 'Resultats 2nd tour elections territoriales de 2022' (opened and parsed with pdfplumber): 3,845 valid votes; shares 51.78 / 38.13 / 10.09 match the official page. Second (decisive) round used; first-round shares (AD 45.92, CSA 36.97, EPC 17.12) differ. Regions = the two electoral sections (Saint-Pierre, Miquelon-Langlade), 100% of valid votes. The Territorial Council is treated as the territory's legislature; the territory's French National Assembly seat is a separate election not used here. fr.wikipedia's first-round infobox shows AD 1528/EPC 569 while its table shows 1529/570 (not used). No colors given (new entry). Next election 2027."
+ },
+ "presidential": null,
+ "legislative_reason": "",
+ "presidential_reason": "No directly elected head of government: the President of the Territorial Council is chosen by the council; the head of state is the French president.",
+ "changes": [
+  {
+   "election": "legislative",
+   "what": "added 2022 territorial election (was null)",
+   "old": null,
+   "new": null,
+   "source": "https://www.saint-pierre-et-miquelon.gouv.fr/Actions-de-l-Etat/Elections/Archives/Elections-territoriales-2022/Resultats-des-elections-territoriales-2022-a-Saint-Pierre-et-Miquelon"
+  }
+ ],
+ "checked": "2026-12-22"
+}

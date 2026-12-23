@@ -1,0 +1,91 @@
+{
+ "id": "colombia-eln-embf-farc-emc",
+ "aliases": [],
+ "ucdp": [
+  289
+ ],
+ "name": "Colombia: ELN and FARC dissidents",
+ "type": "intrastate",
+ "countries": [
+  "Colombia"
+ ],
+ "centre": [
+  -73.0,
+  7.8
+ ],
+ "start": {
+  "date": "1964-12-31",
+  "label": "start recorded by the Uppsala conflict database",
+  "src": "https://ucdp.uu.se/conflict/289"
+ },
+ "roots": null,
+ "phase": null,
+ "summary": "The Colombian government is fighting the ELN and dissident FARC groups (EMBF, FARC-EMC). In 2026 the UN and EUAA report ELN fighting against a rival FARC dissident faction (Frente 33) in Catatumbo, with spread to urban areas such as Cúcuta since April 2026, and OCHA reports about 7 million people in need.",
+ "summarySrc": [
+  "https://www.euaa.europa.eu/colombia-country-focus/312-ejercito-de-liberacion-nacional-eln",
+  "https://reliefweb.int/report/colombia/acaps-briefing-note-colombia-humanitarian-concerns-vichada-anticipated-impacts-2026-05-february-2026"
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "role": "blue",
+   "basis": "The General Assembly accepted the credentials of Colombia's government for its 80th session (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "Government of Colombia",
+     "n": "Colombia",
+     "kind": "state",
+     "src": "https://ucdp.uu.se/conflict/289"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "role": "red",
+   "basis": "Armed group fighting the government that holds Colombia's UN seat (A/80/547)",
+   "basisSrc": "https://undocs.org/A/80/547",
+   "parties": [
+    {
+     "name": "Ejército de Liberación Nacional (ELN)",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://www.euaa.europa.eu/colombia-country-focus/312-ejercito-de-liberacion-nacional-eln"
+    },
+    {
+     "name": "EMBF (FARC dissident group, as named in UCDP)",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://ucdp.uu.se/conflict/289"
+    },
+    {
+     "name": "FARC-EMC (FARC dissident group, as named in UCDP)",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://ucdp.uu.se/conflict/289"
+    }
+   ]
+  }
+ ],
+ "backers": [],
+ "support": [],
+ "casualties": [],
+ "control": {
+  "method": "none",
+  "asOf": null,
+  "rest": null,
+  "restSrc": null,
+  "srcName": null,
+  "src": null,
+  "licence": null,
+  "areas": []
+ },
+ "sources": [
+  "https://www.euaa.europa.eu/colombia-country-focus/312-ejercito-de-liberacion-nacional-eln",
+  "https://reliefweb.int/report/colombia/acaps-briefing-note-colombia-humanitarian-concerns-vichada-anticipated-impacts-2026-05-february-2026",
+  "https://ucdp.uu.se/conflict/289"
+ ],
+ "frozenBasis": null,
+ "checked": "2026-12-05",
+ "notes": null
+}

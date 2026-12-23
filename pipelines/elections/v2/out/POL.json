@@ -1,0 +1,1075 @@
+{
+ "iso3": "POL",
+ "country": "Poland",
+ "legislative": {
+  "name": "2023 Polish parliamentary election (Sejm)",
+  "date": "2023-10-15",
+  "body": "Sejm",
+  "vote": "party-list vote (41 multi-member constituencies, summed to voivodeships)",
+  "certified": "2023-10-17, National Electoral Commission (PKW), Obwieszczenie (Dz.U. 2023 poz. 2234)",
+  "national": [
+   {
+    "party": "United Right (Law and Justice-led electoral committee)",
+    "short": "PiS",
+    "pct": 35.38,
+    "votes": 7640854,
+    "color": "#263778"
+   },
+   {
+    "party": "Civic Coalition",
+    "short": "KO",
+    "pct": 30.7,
+    "votes": 6629402,
+    "color": "#F68F2D"
+   },
+   {
+    "party": "Third Way",
+    "short": "TD",
+    "pct": 14.4,
+    "votes": 3110670,
+    "color": "#3DB53A"
+   },
+   {
+    "party": "The Left",
+    "short": "Lewica",
+    "pct": 8.61,
+    "votes": 1859018,
+    "color": "#BE3075"
+   },
+   {
+    "party": "Confederation Liberty and Independence",
+    "short": "KWiN",
+    "pct": 7.16,
+    "votes": 1547364,
+    "color": "#122746"
+   },
+   {
+    "party": "Nonpartisan Local Government Activists (Bezpartyjni Samorządowcy)",
+    "short": "BS",
+    "pct": 1.86,
+    "votes": 401054,
+    "color": "#7BDFF2",
+    "colorGuess": true
+   },
+   {
+    "party": "There is One Poland",
+    "short": "PJJ",
+    "pct": 1.63,
+    "votes": 351099,
+    "color": "#0054A5"
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 0.26,
+    "votes": 57213,
+    "color": "#5B636B"
+   }
+  ],
+  "regions": {
+   "PL-DS": {
+    "total": 1601284,
+    "results": [
+     {
+      "short": "PiS",
+      "pct": 30.56,
+      "votes": 489339
+     },
+     {
+      "short": "KO",
+      "pct": 36.0,
+      "votes": 576441
+     },
+     {
+      "short": "TD",
+      "pct": 12.48,
+      "votes": 199797
+     },
+     {
+      "short": "Lewica",
+      "pct": 10.09,
+      "votes": 161610
+     },
+     {
+      "short": "KWiN",
+      "pct": 6.58,
+      "votes": 105380
+     },
+     {
+      "short": "BS",
+      "pct": 2.81,
+      "votes": 44968
+     },
+     {
+      "short": "PJJ",
+      "pct": 1.48,
+      "votes": 23749
+     },
+     {
+      "short": "Others",
+      "pct": 0.0,
+      "votes": 0
+     }
+    ]
+   },
+   "PL-KP": {
+    "total": 1071516,
+    "results": [
+     {
+      "short": "PiS",
+      "pct": 32.27,
+      "votes": 345734
+     },
+     {
+      "short": "KO",
+      "pct": 32.26,
+      "votes": 345633
+     },
+     {
+      "short": "TD",
+      "pct": 15.37,
+      "votes": 164734
+     },
+     {
+      "short": "Lewica",
+      "pct": 10.59,
+      "votes": 113432
+     },
+     {
+      "short": "KWiN",
+      "pct": 6.39,
+      "votes": 68498
+     },
+     {
+      "short": "BS",
+      "pct": 1.56,
+      "votes": 16663
+     },
+     {
+      "short": "PJJ",
+      "pct": 1.36,
+      "votes": 14556
+     },
+     {
+      "short": "Others",
+      "pct": 0.21,
+      "votes": 2266
+     }
+    ]
+   },
+   "PL-LU": {
+    "total": 1105219,
+    "results": [
+     {
+      "short": "PiS",
+      "pct": 47.66,
+      "votes": 526729
+     },
+     {
+      "short": "KO",
+      "pct": 19.11,
+      "votes": 211213
+     },
+     {
+      "short": "TD",
+      "pct": 14.7,
+      "votes": 162471
+     },
+     {
+      "short": "Lewica",
+      "pct": 5.68,
+      "votes": 62774
+     },
+     {
+      "short": "KWiN",
+      "pct": 8.14,
+      "votes": 89919
+     },
+     {
+      "short": "BS",
+      "pct": 1.8,
+      "votes": 19866
+     },
+     {
+      "short": "PJJ",
+      "pct": 2.52,
+      "votes": 27822
+     },
+     {
+      "short": "Others",
+      "pct": 0.4,
+      "votes": 4425
+     }
+    ]
+   },
+   "PL-LB": {
+    "total": 517041,
+    "results": [
+     {
+      "short": "PiS",
+      "pct": 27.76,
+      "votes": 143530
+     },
+     {
+      "short": "KO",
+      "pct": 37.73,
+      "votes": 195091
+     },
+     {
+      "short": "TD",
+      "pct": 15.07,
+      "votes": 77933
+     },
+     {
+      "short": "Lewica",
+      "pct": 9.27,
+      "votes": 47911
+     },
+     {
+      "short": "KWiN",
+      "pct": 6.51,
+      "votes": 33672
+     },
+     {
+      "short": "BS",
+      "pct": 2.31,
+      "votes": 11954
+     },
+     {
+      "short": "PJJ",
+      "pct": 1.12,
+      "votes": 5794
+     },
+     {
+      "short": "Others",
+      "pct": 0.22,
+      "votes": 1156
+     }
+    ]
+   },
+   "PL-LD": {
+    "total": 1386499,
+    "results": [
+     {
+      "short": "PiS",
+      "pct": 38.11,
+      "votes": 528393
+     },
+     {
+      "short": "KO",
+      "pct": 29.69,
+      "votes": 411648
+     },
+     {
+      "short": "TD",
+      "pct": 13.42,
+      "votes": 186075
+     },
+     {
+      "short": "Lewica",
+      "pct": 8.82,
+      "votes": 122298
+     },
+     {
+      "short": "KWiN",
+      "pct": 6.64,
+      "votes": 92058
+     },
+     {
+      "short": "BS",
+      "pct": 1.65,
+      "votes": 22874
+     },
+     {
+      "short": "PJJ",
+      "pct": 1.35,
+      "votes": 18691
+     },
+     {
+      "short": "Others",
+      "pct": 0.32,
+      "votes": 4462
+     }
+    ]
+   },
+   "PL-MA": {
+    "total": 1953076,
+    "results": [
+     {
+      "short": "PiS",
+      "pct": 41.72,
+      "votes": 814758
+     },
+     {
+      "short": "KO",
+      "pct": 23.49,
+      "votes": 458701
+     },
+     {
+      "short": "TD",
+      "pct": 15.72,
+      "votes": 306994
+     },
+     {
+      "short": "Lewica",
+      "pct": 6.93,
+      "votes": 135415
+     },
+     {
+      "short": "KWiN",
+      "pct": 8.02,
+      "votes": 156731
+     },
+     {
+      "short": "BS",
+      "pct": 1.75,
+      "votes": 34112
+     },
+     {
+      "short": "PJJ",
+      "pct": 2.37,
+      "votes": 46365
+     },
+     {
+      "short": "Others",
+      "pct": 0.0,
+      "votes": 0
+     }
+    ]
+   },
+   "PL-MZ": {
+    "total": 3818640,
+    "results": [
+     {
+      "short": "PiS",
+      "pct": 32.08,
+      "votes": 1225157
+     },
+     {
+      "short": "KO",
+      "pct": 33.54,
+      "votes": 1280807
+     },
+     {
+      "short": "TD",
+      "pct": 14.43,
+      "votes": 551110
+     },
+     {
+      "short": "Lewica",
+      "pct": 9.38,
+      "votes": 358075
+     },
+     {
+      "short": "KWiN",
+      "pct": 7.27,
+      "votes": 277562
+     },
+     {
+      "short": "BS",
+      "pct": 1.72,
+      "votes": 65723
+     },
+     {
+      "short": "PJJ",
+      "pct": 1.48,
+      "votes": 56371
+     },
+     {
+      "short": "Others",
+      "pct": 0.1,
+      "votes": 3835
+     }
+    ]
+   },
+   "PL-OP": {
+    "total": 479968,
+    "results": [
+     {
+      "short": "PiS",
+      "pct": 31.26,
+      "votes": 150022
+     },
+     {
+      "short": "KO",
+      "pct": 33.59,
+      "votes": 161241
+     },
+     {
+      "short": "TD",
+      "pct": 12.74,
+      "votes": 61155
+     },
+     {
+      "short": "Lewica",
+      "pct": 7.24,
+      "votes": 34763
+     },
+     {
+      "short": "KWiN",
+      "pct": 6.49,
+      "votes": 31150
+     },
+     {
+      "short": "BS",
+      "pct": 1.57,
+      "votes": 7521
+     },
+     {
+      "short": "PJJ",
+      "pct": 1.74,
+      "votes": 8338
+     },
+     {
+      "short": "Others",
+      "pct": 5.37,
+      "votes": 25778
+     }
+    ]
+   },
+   "PL-PK": {
+    "total": 1115772,
+    "results": [
+     {
+      "short": "PiS",
+      "pct": 52.83,
+      "votes": 589478
+     },
+     {
+      "short": "KO",
+      "pct": 16.97,
+      "votes": 189313
+     },
+     {
+      "short": "TD",
+      "pct": 12.96,
+      "votes": 144614
+     },
+     {
+      "short": "Lewica",
+      "pct": 4.71,
+      "votes": 52578
+     },
+     {
+      "short": "KWiN",
+      "pct": 9.14,
+      "votes": 101934
+     },
+     {
+      "short": "BS",
+      "pct": 1.74,
+      "votes": 19467
+     },
+     {
+      "short": "PJJ",
+      "pct": 1.45,
+      "votes": 16169
+     },
+     {
+      "short": "Others",
+      "pct": 0.2,
+      "votes": 2219
+     }
+    ]
+   },
+   "PL-PD": {
+    "total": 609244,
+    "results": [
+     {
+      "short": "PiS",
+      "pct": 42.39,
+      "votes": 258277
+     },
+     {
+      "short": "KO",
+      "pct": 20.84,
+      "votes": 126971
+     },
+     {
+      "short": "TD",
+      "pct": 18.86,
+      "votes": 114898
+     },
+     {
+      "short": "Lewica",
+      "pct": 4.84,
+      "votes": 29478
+     },
+     {
+      "short": "KWiN",
+      "pct": 9.79,
+      "votes": 59648
+     },
+     {
+      "short": "BS",
+      "pct": 1.16,
+      "votes": 7081
+     },
+     {
+      "short": "PJJ",
+      "pct": 1.64,
+      "votes": 9998
+     },
+     {
+      "short": "Others",
+      "pct": 0.47,
+      "votes": 2893
+     }
+    ]
+   },
+   "PL-PM": {
+    "total": 1299186,
+    "results": [
+     {
+      "short": "PiS",
+      "pct": 27.33,
+      "votes": 355027
+     },
+     {
+      "short": "KO",
+      "pct": 39.71,
+      "votes": 515918
+     },
+     {
+      "short": "TD",
+      "pct": 14.12,
+      "votes": 183392
+     },
+     {
+      "short": "Lewica",
+      "pct": 8.84,
+      "votes": 114854
+     },
+     {
+      "short": "KWiN",
+      "pct": 6.74,
+      "votes": 87609
+     },
+     {
+      "short": "BS",
+      "pct": 1.54,
+      "votes": 19955
+     },
+     {
+      "short": "PJJ",
+      "pct": 1.73,
+      "votes": 22431
+     },
+     {
+      "short": "Others",
+      "pct": 0.0,
+      "votes": 0
+     }
+    ]
+   },
+   "PL-SL": {
+    "total": 2442419,
+    "results": [
+     {
+      "short": "PiS",
+      "pct": 33.5,
+      "votes": 818166
+     },
+     {
+      "short": "KO",
+      "pct": 32.11,
+      "votes": 784220
+     },
+     {
+      "short": "TD",
+      "pct": 13.05,
+      "votes": 318728
+     },
+     {
+      "short": "Lewica",
+      "pct": 10.36,
+      "votes": 253043
+     },
+     {
+      "short": "KWiN",
+      "pct": 6.98,
+      "votes": 170378
+     },
+     {
+      "short": "BS",
+      "pct": 1.86,
+      "votes": 45470
+     },
+     {
+      "short": "PJJ",
+      "pct": 2.1,
+      "votes": 51172
+     },
+     {
+      "short": "Others",
+      "pct": 0.05,
+      "votes": 1242
+     }
+    ]
+   },
+   "PL-SK": {
+    "total": 659132,
+    "results": [
+     {
+      "short": "PiS",
+      "pct": 47.07,
+      "votes": 310266
+     },
+     {
+      "short": "KO",
+      "pct": 20.93,
+      "votes": 137941
+     },
+     {
+      "short": "TD",
+      "pct": 13.8,
+      "votes": 90975
+     },
+     {
+      "short": "Lewica",
+      "pct": 6.83,
+      "votes": 45048
+     },
+     {
+      "short": "KWiN",
+      "pct": 6.55,
+      "votes": 43197
+     },
+     {
+      "short": "BS",
+      "pct": 2.88,
+      "votes": 18961
+     },
+     {
+      "short": "PJJ",
+      "pct": 1.38,
+      "votes": 9090
+     },
+     {
+      "short": "Others",
+      "pct": 0.55,
+      "votes": 3654
+     }
+    ]
+   },
+   "PL-WN": {
+    "total": 690438,
+    "results": [
+     {
+      "short": "PiS",
+      "pct": 33.57,
+      "votes": 231805
+     },
+     {
+      "short": "KO",
+      "pct": 32.55,
+      "votes": 224749
+     },
+     {
+      "short": "TD",
+      "pct": 15.8,
+      "votes": 109108
+     },
+     {
+      "short": "Lewica",
+      "pct": 8.1,
+      "votes": 55900
+     },
+     {
+      "short": "KWiN",
+      "pct": 6.77,
+      "votes": 46709
+     },
+     {
+      "short": "BS",
+      "pct": 1.75,
+      "votes": 12050
+     },
+     {
+      "short": "PJJ",
+      "pct": 1.32,
+      "votes": 9141
+     },
+     {
+      "short": "Others",
+      "pct": 0.14,
+      "votes": 976
+     }
+    ]
+   },
+   "PL-WP": {
+    "total": 1970783,
+    "results": [
+     {
+      "short": "PiS",
+      "pct": 30.12,
+      "votes": 593575
+     },
+     {
+      "short": "KO",
+      "pct": 33.61,
+      "votes": 662463
+     },
+     {
+      "short": "TD",
+      "pct": 16.69,
+      "votes": 328953
+     },
+     {
+      "short": "Lewica",
+      "pct": 9.73,
+      "votes": 191706
+     },
+     {
+      "short": "KWiN",
+      "pct": 6.63,
+      "votes": 130598
+     },
+     {
+      "short": "BS",
+      "pct": 2.04,
+      "votes": 40140
+     },
+     {
+      "short": "PJJ",
+      "pct": 1.08,
+      "votes": 21213
+     },
+     {
+      "short": "Others",
+      "pct": 0.11,
+      "votes": 2135
+     }
+    ]
+   },
+   "PL-ZP": {
+    "total": 876457,
+    "results": [
+     {
+      "short": "PiS",
+      "pct": 29.73,
+      "votes": 260598
+     },
+     {
+      "short": "KO",
+      "pct": 39.6,
+      "votes": 347052
+     },
+     {
+      "short": "TD",
+      "pct": 12.52,
+      "votes": 109733
+     },
+     {
+      "short": "Lewica",
+      "pct": 9.14,
+      "votes": 80133
+     },
+     {
+      "short": "KWiN",
+      "pct": 5.97,
+      "votes": 52321
+     },
+     {
+      "short": "BS",
+      "pct": 1.63,
+      "votes": 14249
+     },
+     {
+      "short": "PJJ",
+      "pct": 1.16,
+      "votes": 10199
+     },
+     {
+      "short": "Others",
+      "pct": 0.25,
+      "votes": 2172
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://sejmsenat2023.pkw.gov.pl/sejmsenat2023/data/csv/wyniki_gl_na_listy_po_okregach_sejm_csv.zip (PKW official results by constituency, CSV)",
+   "https://sejmsenat2023.pkw.gov.pl/sejmsenat2023/en/sejm/wynik/pl"
+  ],
+  "notes": "Newer election check: none; the Sejm was elected 15 Oct 2023 and the next regular election is due in 2027. Official figures re-read: PKW's constituency results CSV (41 constituencies, 'wyniki_gl_na_listy_po_okregach_sejm') was downloaded, summed into the 16 voivodeships (constituency-to-voivodeship mapping by constituency seat, 1-3 Dolnoslaskie, 4-5 Kujawsko-Pomorskie, 6-7 Lubelskie, 8 Lubuskie, 9-11 Lodzkie, 12-15 Malopolskie, 16-20 Mazowieckie, 21 Opolskie, 22-23 Podkarpackie, 24 Podlaskie, 25-26 Pomorskie, 27-32 Slaskie, 33 Swietokrzyskie, 34-35 Warminsko-Mazurskie, 36-39 Wielkopolskie, 40-41 Zachodniopomorskie). Every national and regional vote count matched the previous file exactly (no changes). The PKW totals (21,596,674 valid votes) are the national totals, so voters abroad are inside the constituency 19 (Warszawa) total and hence PL-MZ; the previous note saying they were excluded was inaccurate. Joint-list totals: PiS = United Right, KO = Civic Coalition, TD = Third Way, Lewica = The Left, KWiN = Confederation. Others = German Minority, Prosperity and Peace, Normal Country, Anti-party, Repair Poland Movement (balance of valid votes).",
+  "sourceType": "official"
+ },
+ "presidential": {
+  "name": "2025 Polish presidential election",
+  "date": "2025-06-01",
+  "round": "second round",
+  "certified": "2025-06-02, National Electoral Commission (PKW) announced final results; validity confirmed by the Supreme Court (Extraordinary Control and Public Affairs Chamber) on 2025-07-01",
+  "national": [
+   {
+    "party": "Independent (backed by Law and Justice)",
+    "short": "PiS",
+    "candidate": "Karol Nawrocki",
+    "pct": 50.89,
+    "votes": 10606877,
+    "color": "#9AA3AB"
+   },
+   {
+    "party": "Civic Coalition (Civic Platform)",
+    "short": "KO",
+    "candidate": "Rafał Trzaskowski",
+    "pct": 49.11,
+    "votes": 10237286,
+    "color": "#F68F2D"
+   }
+  ],
+  "regions": {
+   "PL-DS": {
+    "total": 1523523,
+    "results": [
+     {
+      "short": "PiS",
+      "pct": 44.19,
+      "votes": 673218
+     },
+     {
+      "short": "KO",
+      "pct": 55.81,
+      "votes": 850305
+     }
+    ]
+   },
+   "PL-KP": {
+    "total": 1010520,
+    "results": [
+     {
+      "short": "PiS",
+      "pct": 46.58,
+      "votes": 470660
+     },
+     {
+      "short": "KO",
+      "pct": 53.42,
+      "votes": 539860
+     }
+    ]
+   },
+   "PL-LU": {
+    "total": 1082172,
+    "results": [
+     {
+      "short": "PiS",
+      "pct": 66.54,
+      "votes": 720119
+     },
+     {
+      "short": "KO",
+      "pct": 33.46,
+      "votes": 362053
+     }
+    ]
+   },
+   "PL-LB": {
+    "total": 483459,
+    "results": [
+     {
+      "short": "PiS",
+      "pct": 41.78,
+      "votes": 201982
+     },
+     {
+      "short": "KO",
+      "pct": 58.22,
+      "votes": 281477
+     }
+    ]
+   },
+   "PL-LD": {
+    "total": 1319209,
+    "results": [
+     {
+      "short": "PiS",
+      "pct": 53.2,
+      "votes": 701859
+     },
+     {
+      "short": "KO",
+      "pct": 46.8,
+      "votes": 617350
+     }
+    ]
+   },
+   "PL-MA": {
+    "total": 1924227,
+    "results": [
+     {
+      "short": "PiS",
+      "pct": 58.87,
+      "votes": 1132733
+     },
+     {
+      "short": "KO",
+      "pct": 41.13,
+      "votes": 791494
+     }
+    ]
+   },
+   "PL-MZ": {
+    "total": 3188015,
+    "results": [
+     {
+      "short": "PiS",
+      "pct": 49.72,
+      "votes": 1585019
+     },
+     {
+      "short": "KO",
+      "pct": 50.28,
+      "votes": 1602996
+     }
+    ]
+   },
+   "PL-OP": {
+    "total": 447313,
+    "results": [
+     {
+      "short": "PiS",
+      "pct": 47.02,
+      "votes": 210321
+     },
+     {
+      "short": "KO",
+      "pct": 52.98,
+      "votes": 236992
+     }
+    ]
+   },
+   "PL-PK": {
+    "total": 1098914,
+    "results": [
+     {
+      "short": "PiS",
+      "pct": 71.02,
+      "votes": 780429
+     },
+     {
+      "short": "KO",
+      "pct": 28.98,
+      "votes": 318485
+     }
+    ]
+   },
+   "PL-PD": {
+    "total": 582909,
+    "results": [
+     {
+      "short": "PiS",
+      "pct": 61.39,
+      "votes": 357847
+     },
+     {
+      "short": "KO",
+      "pct": 38.61,
+      "votes": 225062
+     }
+    ]
+   },
+   "PL-PM": {
+    "total": 1276548,
+    "results": [
+     {
+      "short": "PiS",
+      "pct": 40.87,
+      "votes": 521725
+     },
+     {
+      "short": "KO",
+      "pct": 59.13,
+      "votes": 754823
+     }
+    ]
+   },
+   "PL-SL": {
+    "total": 2283548,
+    "results": [
+     {
+      "short": "PiS",
+      "pct": 48.66,
+      "votes": 1111205
+     },
+     {
+      "short": "KO",
+      "pct": 51.34,
+      "votes": 1172343
+     }
+    ]
+   },
+   "PL-SK": {
+    "total": 631758,
+    "results": [
+     {
+      "short": "PiS",
+      "pct": 63.61,
+      "votes": 401863
+     },
+     {
+      "short": "KO",
+      "pct": 36.39,
+      "votes": 229895
+     }
+    ]
+   },
+   "PL-WN": {
+    "total": 664280,
+    "results": [
+     {
+      "short": "PiS",
+      "pct": 48.29,
+      "votes": 320797
+     },
+     {
+      "short": "KO",
+      "pct": 51.71,
+      "votes": 343483
+     }
+    ]
+   },
+   "PL-WP": {
+    "total": 1867304,
+    "results": [
+     {
+      "short": "PiS",
+      "pct": 44.83,
+      "votes": 837129
+     },
+     {
+      "short": "KO",
+      "pct": 55.17,
+      "votes": 1030175
+     }
+    ]
+   },
+   "PL-ZP": {
+    "total": 855933,
+    "results": [
+     {
+      "short": "PiS",
+      "pct": 41.97,
+      "votes": 359267
+     },
+     {
+      "short": "KO",
+      "pct": 58.03,
+      "votes": 496666
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://prezydent2025.pkw.gov.pl/prezydent2025/data/csv/wyniki_gl_na_kandydatow_po_wojewodztwach_w_drugiej_turze_csv.1758650309.zip (PKW second-round results by voivodeship, CSV)",
+   "https://prezydent2025.pkw.gov.pl/prezydent2025/data/csv/wyniki_gl_na_kandydatow_po_gminach_w_drugiej_turze_csv.1758650309.zip (PKW second-round results by commune, CSV, incl. abroad and ships)",
+   "https://en.wikipedia.org/wiki/2025_Polish_presidential_election"
+  ],
+  "notes": "Newer election check: none; the next presidential election is due in 2030. Regional figures: PKW second-round results by voivodeship (official CSV) re-read; all 16 voivodeships match the previous file exactly (abroad and ships excluded from regions). National figures kept at 10,606,877 (50.89%) and 10,237,286 (49.11%) as published by the PKW result as reported on Wikipedia and the BBC; summing the PKW commune CSV (which includes abroad and ships) gives 10,606,593 and 10,237,108, i.e. 284 and 178 votes fewer (same 50.89% / 49.11%), so the commune file may predate small later corrections; the official announcement page itself is a script-driven page that could not be read here. Percentages are of valid votes in the second round. Validity confirmed by the Supreme Court on 2025-07-01.",
+  "sourceType": "official"
+ },
+ "legislative_reason": "",
+ "presidential_reason": "",
+ "changes": [],
+ "checked": "2026-12-22"
+}

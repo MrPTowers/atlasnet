@@ -1,0 +1,102 @@
+{
+ "iso3": "MKD",
+ "country": "North Macedonia",
+ "legislative": {
+  "name": "2024 North Macedonian parliamentary election",
+  "date": "2024-05-08",
+  "body": "Assembly of the Republic of North Macedonia (Sobranie)",
+  "vote": "closed-list proportional representation, national list votes summed across the six 20-seat constituencies (diaspora seats not included)",
+  "certified": "not stated in sources; State Election Commission (SEC) final results",
+  "national": [
+   {
+    "party": "Your Macedonia",
+    "short": "YM",
+    "pct": 44.58,
+    "votes": 436407,
+    "color": "#FFAB03"
+   },
+   {
+    "party": "For a European Future",
+    "short": "FEF",
+    "pct": 15.78,
+    "votes": 154447,
+    "color": "#CE2028"
+   },
+   {
+    "party": "European Front",
+    "short": "EFront",
+    "pct": 14.06,
+    "votes": 137690,
+    "color": "#172041"
+   },
+   {
+    "party": "VLEN Coalition",
+    "short": "VLEN",
+    "pct": 10.92,
+    "votes": 106937,
+    "color": "#A5021F"
+   },
+   {
+    "party": "The Left",
+    "short": "Left",
+    "pct": 7.01,
+    "votes": 68637,
+    "color": "#BE3075"
+   },
+   {
+    "party": "For Our Macedonia",
+    "short": "FOM",
+    "pct": 5.74,
+    "votes": 56232,
+    "color": "#416DB4"
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 1.9,
+    "votes": 18630,
+    "color": "#5B636B"
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_North_Macedonian_parliamentary_election",
+   "https://mk.wikipedia.org/wiki/Македонски_парламентарни_избори_(2024)"
+  ],
+  "notes": "No newer national legislative election (Elections in North Macedonia page lists 2024 as last; infobox next election 2028). Official SEC pages (rezultati.sec.mk, www.sec.mk) and web.archive.org copy all return a Cloudflare 'Just a moment' challenge/403, so not readable; not worked around. National figures re-read from the English Wikipedia results template (cites SEC): all six list vote counts match current. mk.wikipedia differs slightly (e.g. Left 68,663, ZNAM 56,277); English table kept, unresolved without the SEC page. Regions: national only; no readable regional source (SEC blocked, Wikipedia gives only a constituency map) and the six constituencies do not nest into the job's municipality-style regions. Certification date not stated in sources. Seats: 58 Your Macedonia, 18 For a European Future, 18 European Front, 14 VLEN, 6 The Left, 6 For Our Macedonia.",
+  "sourceType": "wikipedia"
+ },
+ "presidential": {
+  "name": "2024 North Macedonian presidential election",
+  "date": "2024-05-08",
+  "round": "second round",
+  "certified": "not stated in sources; State Election Commission (DIK/SEC) results",
+  "national": [
+   {
+    "party": "VMRO-DPMNE",
+    "short": "Siljanovska-Davkova",
+    "candidate": "Gordana Siljanovska-Davkova",
+    "pct": 69.01,
+    "color": "#E2001A"
+   },
+   {
+    "party": "Social Democratic Union of Macedonia",
+    "short": "Pendarovski",
+    "candidate": "Stevo Pendarovski",
+    "pct": 30.99,
+    "color": "#063A73"
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_North_Macedonian_presidential_election",
+   "https://mk.wikipedia.org/wiki/Македонски_претседателски_избори_(2024)"
+  ],
+  "notes": "No newer presidential election (next due 2029). Second round 8 May 2024 re-read in en and mk Wikipedia (infobox 69.01% / 30.99%; results template votes 561,000 and 251,899, the first looks rounded to the nearest thousand, so vote counts are left out and only percentages are kept). Official SEC pages blocked by Cloudflare challenge. Regions: {} because no regional numbers are readable (Wikipedia has only a municipality turnout map).",
+  "sourceType": "wikipedia"
+ },
+ "legislative_reason": "",
+ "presidential_reason": "",
+ "changes": [],
+ "checked": "2026-12-22"
+}

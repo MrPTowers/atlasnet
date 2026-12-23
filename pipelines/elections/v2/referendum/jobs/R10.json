@@ -1,0 +1,598 @@
+{
+ "job": "R10",
+ "countries": [
+  {
+   "iso3": "EGY",
+   "country": "Egypt",
+   "regions": [
+    {
+     "id": "EG-SIN",
+     "name": "Shamal Sina'",
+     "also": [
+      "Muhafazat Shamal Sina'",
+      "Nord Sinaï",
+      "North Sinai",
+      "Shamal Sina",
+      "Sina ash-Shamālīyah",
+      "Sinai ash Shamālīya"
+     ]
+    },
+    {
+     "id": "EG-ASN",
+     "name": "Aswan",
+     "also": [
+      "Assouan",
+      "Assuán",
+      "Assuã",
+      "Muhafazat Aswan",
+      "Syene"
+     ]
+    },
+    {
+     "id": "EG-BA",
+     "name": "Al Bahr al Ahmar",
+     "also": [
+      "Mar Rojo",
+      "Mar Vermelho",
+      "Mer Rouge",
+      "Muhafazat al Bahr al Ahmar",
+      "Red Sea"
+     ]
+    },
+    {
+     "id": "EG-MT",
+     "name": "Matruh",
+     "also": [
+      "Marsā Matrūh",
+      "Matrouh",
+      "Mersa Matruh",
+      "Muhafazat Matruh",
+      "Western Desert"
+     ]
+    },
+    {
+     "id": "EG-WAD",
+     "name": "Al Wadi at Jadid",
+     "also": [
+      "Muhafazat al Wadi al Jadid",
+      "New Valley"
+     ]
+    },
+    {
+     "id": "EG-SUZ",
+     "name": "As Suways",
+     "also": [
+      "El Suweiz",
+      "Es Suweis",
+      "Muhafazat as Suways",
+      "Suez"
+     ]
+    },
+    {
+     "id": "EG-JS",
+     "name": "Janub Sina'",
+     "also": [
+      "Janub Sina",
+      "Muhafazat Janub Sina'",
+      "Sina al-Janubiyah",
+      "Sina' al-Janūbīyah",
+      "Sinai al Janūbīa",
+      "South Sinai"
+     ]
+    },
+    {
+     "id": "EG-PTS",
+     "name": "Bur Sa`id",
+     "also": [
+      "Bur Said",
+      "Canal",
+      "Muhafazat Bur Sa`id",
+      "Port Said",
+      "Port-Saïd"
+     ]
+    },
+    {
+     "id": "EG-DK",
+     "name": "Ad Daqahliyah",
+     "also": [
+      "Al Daqahliyah",
+      "Dacahlia",
+      "Dagahlia",
+      "Dakahlia",
+      "Dakahlieh",
+      "Dakahliya"
+     ]
+    },
+    {
+     "id": "EG-SHR",
+     "name": "Ash Sharqiyah",
+     "also": [
+      "Al Sharqia",
+      "Charkieh",
+      "Muhafazat ash Sharqiyah",
+      "Sharkia",
+      "Sharqia",
+      "Sharquia"
+     ]
+    },
+    {
+     "id": "EG-IS",
+     "name": "Al Isma`iliyah",
+     "also": [
+      "As Ismailiyah",
+      "Isma'iliya",
+      "Ismailia",
+      "Ismailia Governorate",
+      "Ismaïlia"
+     ]
+    },
+    {
+     "id": "EG-DT",
+     "name": "Dumyat",
+     "also": [
+      "Damietta",
+      "Damiette",
+      "Dumiāt",
+      "Muhafazat Dumyat"
+     ]
+    },
+    {
+     "id": "EG-KFS",
+     "name": "Kafr ash Shaykh",
+     "also": [
+      "Kafr ash Shaikh",
+      "Kafr ash-Shayk",
+      "Kafr el Sheik",
+      "Kafr el Sheikh",
+      "Kafr el-Sheikh",
+      "Kafr-El-Sheikh"
+     ]
+    },
+    {
+     "id": "EG-BH",
+     "name": "Al Buhayrah",
+     "also": [
+      "Beheira",
+      "Beheira Governorate",
+      "Behera",
+      "Béhéra",
+      "El Buhayra"
+     ]
+    },
+    {
+     "id": "EG-ALX",
+     "name": "Al Iskandariyah",
+     "also": [
+      "Alejandr¡a",
+      "Alexandria",
+      "Alexandrie",
+      "El Iskandariya",
+      "Muhafazat al Iskandariyah"
+     ]
+    },
+    {
+     "id": "EG-C",
+     "name": "Al Qahirah",
+     "also": [
+      "Cairo",
+      "El Cairo",
+      "El Qahira",
+      "Le Caire",
+      "Muhafazat al Qahirah"
+     ]
+    },
+    {
+     "id": "EG-GZ",
+     "name": "Al Jizah",
+     "also": [
+      "El Giza",
+      "El Gīzah",
+      "Giza",
+      "Gizeh",
+      "Guizèh",
+      "Muhafazat al Jizah"
+     ]
+    },
+    {
+     "id": "EG-MN",
+     "name": "Al Minya",
+     "also": [
+      "Menia",
+      "Minia",
+      "Minieh",
+      "Minya",
+      "Muhafazat al Minya"
+     ]
+    },
+    {
+     "id": "EG-FYM",
+     "name": "Al Fayyum",
+     "also": [
+      "El Faiyum",
+      "Faium",
+      "Faiyum",
+      "Faiyūm",
+      "Fayoum",
+      "Fayum"
+     ]
+    },
+    {
+     "id": "EG-BNS",
+     "name": "Bani Suwayf",
+     "also": [
+      "Beni Souef",
+      "Beni Suef",
+      "Beni Suwayf",
+      "Muhafazat Bani Suwayf"
+     ]
+    },
+    {
+     "id": "EG-MNF",
+     "name": "Al Minufiyah",
+     "also": [
+      "Menoufia",
+      "Menoufieh",
+      "Menufia",
+      "Menūfīya",
+      "Minufia",
+      "Minūfīya"
+     ]
+    },
+    {
+     "id": "EG-KB",
+     "name": "Al Qalyubiyah",
+     "also": [
+      "Caliubia",
+      "Kalioubieh",
+      "Kalioubiya",
+      "Kalyoubia",
+      "Kalyubia",
+      "Muhafazat al Qalyubiyah"
+     ]
+    },
+    {
+     "id": "EG-GH",
+     "name": "Al Gharbiyah",
+     "also": [
+      "El Gharbiya",
+      "Garbia",
+      "Gharbia",
+      "Gharbieh",
+      "Gharbīya",
+      "Muhafazat al Gharbiyah"
+     ]
+    },
+    {
+     "id": "EG-SHG",
+     "name": "Suhaj",
+     "also": [
+      "Girga",
+      "Girgeh",
+      "Muhafazat Suhaj",
+      "Sawhāj",
+      "Sohag",
+      "Suhag"
+     ]
+    },
+    {
+     "id": "EG-KN",
+     "name": "Qina",
+     "also": [
+      "Kena",
+      "Muhafazat Qina",
+      "Qena",
+      "Quena"
+     ]
+    },
+    {
+     "id": "EG-AST",
+     "name": "Asyut",
+     "also": [
+      "Assiout",
+      "Assiut",
+      "Assyut",
+      "Asyiut",
+      "Asyout",
+      "Muhafazat Asyut"
+     ]
+    },
+    {
+     "id": "EG-LX",
+     "name": "Luxor",
+     "also": [
+      "Aqsur",
+      "Muhafazat al Uqsur",
+      "Uqsur",
+      "al-Aqṣur"
+     ]
+    }
+   ],
+   "lead": "2019 constitutional"
+  },
+  {
+   "iso3": "CAF",
+   "country": "Central African Republic",
+   "regions": [
+    {
+     "id": "CF-VK",
+     "name": "Vakaga",
+     "also": [
+      "Birao",
+      "Vakaga Prefecture"
+     ]
+    },
+    {
+     "id": "CF-HK",
+     "name": "Haute-Kotto",
+     "also": [
+      "Haute-Kotto Prefecture"
+     ]
+    },
+    {
+     "id": "CF-HM",
+     "name": "Haut-Mbomou",
+     "also": [
+      "Haut-M'bomou",
+      "Haut-Mbomou Prefecture",
+      "Obo-Zemio"
+     ]
+    },
+    {
+     "id": "CF-KG",
+     "name": "Kémo",
+     "also": [
+      "Kémo Prefecture",
+      "Kémo-Gribingui",
+      "Kémo-Ibingui",
+      "Prefecture de la Kemo"
+     ]
+    },
+    {
+     "id": "CF-UK",
+     "name": "Ouaka",
+     "also": [
+      "Ouaka Prefecture"
+     ]
+    },
+    {
+     "id": "CF-BK",
+     "name": "Basse-Kotto",
+     "also": [
+      "Basse-Kotto Prefecture"
+     ]
+    },
+    {
+     "id": "CF-MB",
+     "name": "Mbomou",
+     "also": [
+      "M'Bomou",
+      "Mbomou Prefecture"
+     ]
+    },
+    {
+     "id": "CF-MP",
+     "name": "Ombella-M'Poko",
+     "also": [
+      "Ombella-M'Poko Prefecture",
+      "Ombella-Mpoko"
+     ]
+    },
+    {
+     "id": "CF-BGF",
+     "name": "Bangui",
+     "also": [
+      "Commune de Bangui"
+     ]
+    },
+    {
+     "id": "CF-LB",
+     "name": "Lobaye",
+     "also": [
+      "Lobaye Prefecture"
+     ]
+    },
+    {
+     "id": "CF-BB",
+     "name": "Bamingui-Bangoran",
+     "also": [
+      "Bamingui-Bangora",
+      "Bamingui-Bangoran Prefecture",
+      "N'Délé",
+      "Ndélé"
+     ]
+    },
+    {
+     "id": "CF-AC",
+     "name": "Ouham",
+     "also": [
+      "Ouham Prefecture"
+     ]
+    },
+    {
+     "id": "CF-OP",
+     "name": "Ouham-Pendé",
+     "also": [
+      "Ouham-Pendé Prefecture",
+      "Prefecture de l' Ouham-Pende"
+     ]
+    },
+    {
+     "id": "CF-SE",
+     "name": "Sangha-Mbaéré",
+     "also": [
+      "Prefecture de la Sangha-Mbaere",
+      "Sangha",
+      "Sangha M'baéré",
+      "Sangha-Économique"
+     ]
+    },
+    {
+     "id": "CF-NM",
+     "name": "Nana-Mambéré",
+     "also": [
+      "Bouar-Baboua",
+      "Buar-Baboua",
+      "Nana Nambéré",
+      "Nana-Mambéré Prefecture",
+      "Prefecture de la Nana-Mambere"
+     ]
+    },
+    {
+     "id": "CF-HS",
+     "name": "Mambéré-Kadéï",
+     "also": [
+      "Haute-Sangha",
+      "Mambere-Kadei",
+      "Mambéré Kadéi"
+     ]
+    },
+    {
+     "id": "CF-KB",
+     "name": "Nana-Grébizi",
+     "also": [
+      "Gribingui",
+      "Gribingui-Économique",
+      "Ibingui",
+      "Nana Gribizi",
+      "Nana-Gribingui",
+      "Nana-Grébizi Economic Prefecture"
+     ]
+    }
+   ],
+   "lead": "2023 constitutional"
+  },
+  {
+   "iso3": "ZMB",
+   "country": "Zambia",
+   "regions": [
+    {
+     "id": "ZM-10",
+     "name": "Muchinga",
+     "also": []
+    },
+    {
+     "id": "ZM-03",
+     "name": "Eastern",
+     "also": [
+      "Eastern Province",
+      "Fort Jameson"
+     ]
+    },
+    {
+     "id": "ZM-05",
+     "name": "Northern",
+     "also": [
+      "Northern Province"
+     ]
+    },
+    {
+     "id": "ZM-09",
+     "name": "Lusaka",
+     "also": [
+      "Lusaka Province"
+     ]
+    },
+    {
+     "id": "ZM-07",
+     "name": "Southern",
+     "also": [
+      "Southern Province"
+     ]
+    },
+    {
+     "id": "ZM-01",
+     "name": "Western",
+     "also": [
+      "Barotseland",
+      "Western Province"
+     ]
+    },
+    {
+     "id": "ZM-06",
+     "name": "North-Western",
+     "also": [
+      "North-Western Province",
+      "Northwestern"
+     ]
+    },
+    {
+     "id": "ZM-04",
+     "name": "Luapula",
+     "also": [
+      "Fort Rosebery",
+      "Luapula Province"
+     ]
+    },
+    {
+     "id": "ZM-08",
+     "name": "Copperbelt",
+     "also": [
+      "Copperbelt Province",
+      "Western"
+     ]
+    },
+    {
+     "id": "ZM-02",
+     "name": "Central",
+     "also": [
+      "Broken Hill",
+      "Central Province"
+     ]
+    }
+   ],
+   "lead": "2016 constitutional"
+  },
+  {
+   "iso3": "DNK",
+   "country": "Denmark",
+   "regions": [
+    {
+     "id": "DK-83",
+     "name": "Syddanmark",
+     "also": [
+      "Region Syddanmark",
+      "Southern",
+      "Southern Denmark"
+     ]
+    },
+    {
+     "id": "DK-82",
+     "name": "Midtjylland",
+     "also": [
+      "Central",
+      "Central Denmark",
+      "Region Midtjylland"
+     ]
+    },
+    {
+     "id": "DK-81",
+     "name": "Nordjylland",
+     "also": [
+      "North",
+      "North Denmark",
+      "Region Nordjylland"
+     ]
+    },
+    {
+     "id": "DK-85",
+     "name": "Sjaælland",
+     "also": [
+      "Region Sjaelland",
+      "Sjaelland",
+      "Zealand"
+     ]
+    },
+    {
+     "id": "DK-84",
+     "name": "Hovedstaden",
+     "also": [
+      "Capital Region",
+      "Denmark",
+      "Region Hovedstaden"
+     ]
+    }
+   ],
+   "lead": "2022 EU defence opt-out"
+  }
+ ]
+}

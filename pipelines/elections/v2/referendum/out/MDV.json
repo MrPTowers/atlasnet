@@ -1,0 +1,42 @@
+{
+ "iso3": "MDV",
+ "country": "Maldives",
+ "referendum": {
+  "name": "2026 Maldivian constitutional referendum",
+  "date": "2026-04-04",
+  "question": "Should presidential and parliamentary elections be held together, changing the term of the Majlis?",
+  "turnout": 74.98,
+  "rule": "",
+  "outcome": "rejected",
+  "others": [],
+  "context": "",
+  "contextSource": "",
+  "newerUncertified": "",
+  "certified": "no certification date found; Elections Commission results reported as official on 2026-04-05 (AFP)",
+  "sourceType": "wikipedia",
+  "national": [
+   {
+    "party": "Yes",
+    "short": "Yes",
+    "pct": 31.26,
+    "votes": 67680
+   },
+   {
+    "party": "No",
+    "short": "No",
+    "pct": 68.74,
+    "votes": 148859
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Maldivian_constitutional_referendum",
+   "https://www.manilatimes.net/2026/04/06/world/asia-oceania/maldives-rejects-merging-key-elections-to-cut-costs/2314430",
+   "https://www.electionguide.org/elections/id/5154/"
+  ],
+  "notes": "Official pages tried: elections.gov.mv and results.elections.gov.mv (403, Cloudflare block), gazette.gov.mv (no matching notice found by search), presidency.gov.mv (404). Figures from Wikipedia, which cites the Elections Commission results page; IFES Election Guide gives the same counts. Turnout computed: 221,111 ballots of 294,876 registered. AFP (68.77% No, two thirds turnout) is an earlier count. Invalid ballots 4,572 (2.1%) left out. Regions left empty: the only atoll figures found are Mihaaru's incomplete count (575 of 588 boxes, https://elections.mihaaru.com/referendum-2026/results)."
+ },
+ "referendum_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}

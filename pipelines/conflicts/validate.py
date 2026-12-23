@@ -153,6 +153,10 @@ def validate(data, country_names, region_ids=None, prev_ids=None, news=None, con
                             w(f'unknown region id {r!r}')
     for e in data.get('ended') or []:
         ids.add(e.get('id'))
+    for old, new in (data.get('aliases') or {}).items():  # merged entries keep their old ids as aliases
+        if new not in ids:
+            E.append(f'alias {old}: points to unknown {new!r}')
+        ids.add(old)
     for p in prev_ids or ():
         if p not in ids:
             E.append(f'{p}: published id missing (neither active nor ended)')

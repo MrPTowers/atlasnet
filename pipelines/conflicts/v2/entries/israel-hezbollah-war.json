@@ -1,0 +1,149 @@
+{
+ "id": "israel-hezbollah-war",
+ "aliases": [
+  "iran-israel-conflict-lebanon-front"
+ ],
+ "ucdp": [
+  426,
+  14609
+ ],
+ "name": "Israel–Hezbollah war (Lebanon)",
+ "type": "intrastate",
+ "countries": [
+  "Lebanon",
+  "Israel"
+ ],
+ "centre": [
+  35.4,
+  33.2
+ ],
+ "start": {
+  "date": "2023-10-08",
+  "label": "Exchanges of fire between Hezbollah and Israel begin across the Blue Line; fighting and strikes have recurred since, despite the November 2024 cessation of hostilities",
+  "src": "https://news.un.org/en/story/2024/10/1155221"
+ },
+ "roots": {
+  "date": "1978-03",
+  "label": "Israeli military action in southern Lebanon; Security Council resolution 425 calls for Israel's withdrawal and creates UNIFIL",
+  "src": "https://documents.un.org/api/symbol/access?s=S/RES/425(1978)&l=en&t=pdf"
+ },
+ "phase": {
+  "date": "2026-03-02",
+  "label": "Major escalation of hostilities in Lebanon",
+  "src": "https://documents.un.org/api/symbol/access?s=S/RES/2844(2026)&l=en&t=pdf"
+ },
+ "summary": "Israel and Hezbollah have fought across Lebanon since the March 2026 escalation, within a wider conflict that involves Iran and the United States. In June 2026 the UN Security Council met after Israel's deepest advance into Lebanon in over 20 years; UN officials said Israeli forces north of the Blue Line violate Lebanon's sovereignty and resolution 1701, and called for Hezbollah to disarm. UNICEF reports a ceasefire framework from 26 June 2026; Israeli forces were still in southern Lebanon in October.",
+ "summarySrc": [
+  "https://press.un.org/en/2026/sc16376.doc.htm",
+  "https://www.unicef.org/media/184086/file/Lebanon-Humanitarian-Situation-Report-No.5,July-2026.pdf.pdf",
+  "https://www.aljazeera.com/news/2026/6/18/israeli-attacks-on-southern-lebanon-kill-three-despite-us-iran-deal",
+  "https://www.vaticannews.va/en/world/news/2026-05/lebanon-israel-war-attacks-displacement-humanitarian-iran-us.print.html"
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "role": "red",
+   "basis": "Security Council resolution 2790 (August 2025) calls on Israel by name to withdraw its forces north of the Blue Line. It came before the March 2026 escalation",
+   "basisSrc": "https://documents.un.org/api/symbol/access?s=S/RES/2790(2025)&l=en&t=pdf",
+   "parties": [
+    {
+     "name": "Israel",
+     "n": "Israel",
+     "kind": "state",
+     "src": "https://press.un.org/en/2026/sc16376.doc.htm"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "role": "blue",
+   "basis": "The territory Israel is told to leave is Lebanese. Resolution 1701, which it demands be carried out in full, also requires armed groups in Lebanon to disarm",
+   "basisSrc": "https://documents.un.org/api/symbol/access?s=S/RES/2790(2025)&l=en&t=pdf",
+   "parties": [
+    {
+     "name": "Hezbollah",
+     "n": null,
+     "kind": "armed group",
+     "src": "https://press.un.org/en/2026/sc16376.doc.htm"
+    },
+    {
+     "name": "Iran",
+     "n": "Iran",
+     "kind": "state",
+     "src": "https://ucdp.uu.se/conflict/14609"
+    }
+   ]
+  }
+ ],
+ "backers": [
+  {
+   "n": "United States",
+   "side": "a",
+   "kind": "strikes",
+   "from": null,
+   "to": null,
+   "src": "https://www.vaticannews.va/en/world/news/2026-05/lebanon-israel-war-attacks-displacement-humanitarian-iran-us.print.html"
+  }
+ ],
+ "support": [],
+ "casualties": [
+  {
+   "type": "killed_total",
+   "value": 4333,
+   "low": null,
+   "high": null,
+   "period": "since the March 2026 escalation",
+   "asOf": "2026-07-31",
+   "srcName": "Lebanon Ministry of Public Health, as cited by UNICEF",
+   "src": "https://www.unicef.org/media/184086/file/Lebanon-Humanitarian-Situation-Report-No.5,July-2026.pdf.pdf"
+  },
+  {
+   "type": "displaced_internal",
+   "value": 412700,
+   "low": null,
+   "high": null,
+   "period": "current displacement",
+   "asOf": "2026-07-17",
+   "srcName": "DRM, LRC and IOM, as cited by OCHA Flash Update No. 44 (note: the total is also quoted as 704,445 in Flash Update No. 38 from MOSA; the figures are not comparable)",
+   "src": "https://unsco.unmissions.org/sites/default/files/2026-07/OCHA_Lebanon_Flash_Update%20No%2044.pdf"
+  }
+ ],
+ "control": {
+  "method": "admin1",
+  "asOf": "2026-10-07",
+  "rest": null,
+  "restSrc": null,
+  "srcName": "FDD Long War Journal, 7 Oct 2026 (IDF forward-defense posture); UNIFIL positions count via The National, 22 Sep 2026",
+  "src": "https://www.longwarjournal.org/archives/2026/10/idf-shifts-southern-lebanon-forces-toward-forward-defense-posture-as-troops-prepare-for-winter.php",
+  "licence": null,
+  "areas": [
+   {
+    "side": null,
+    "kind": "contested",
+    "sides": [
+     "a",
+     "b"
+    ],
+    "regions": [
+     "LB-JA",
+     "LB-NA"
+    ]
+   }
+  ]
+ },
+ "sources": [
+  "https://press.un.org/en/2026/sc16376.doc.htm",
+  "https://www.unicef.org/media/184086/file/Lebanon-Humanitarian-Situation-Report-No.5,July-2026.pdf.pdf",
+  "https://reliefweb.int/report/lebanon/lebanon-flash-update-1-escalation-hostilities-lebanon-5-march-2026",
+  "https://unsco.unmissions.org/sites/default/files/2026-07/OCHA_Lebanon_Flash_Update%20No%2044.pdf",
+  "https://www.vaticannews.va/en/world/news/2026-05/lebanon-israel-war-attacks-displacement-humanitarian-iran-us.print.html",
+  "https://www.aljazeera.com/news/2026/6/18/israeli-attacks-on-southern-lebanon-kill-three-despite-us-iran-deal",
+  "https://news.un.org/en/story/2024/10/1155221",
+  "https://documents.un.org/api/symbol/access?s=S/RES/2844(2026)&l=en&t=pdf",
+  "https://documents.un.org/api/symbol/access?s=S/RES/425(1978)&l=en&t=pdf",
+  "https://documents.un.org/api/symbol/access?s=S/RES/2790(2025)&l=en&t=pdf"
+ ],
+ "frozenBasis": null,
+ "checked": "2026-12-05",
+ "notes": "Start assumes no long break between 27 November 2024 and 2 March 2026 (S/RES/2790 of August 2025 records continuing violations, including air and drone strikes): owner to confirm; otherwise start = 2026-03-02. Resolution 2790 does not use the word occupation; it is a demand that a named state withdraw from the other's territory. It predates the March 2026 advance. Resolution 425 (1978) also calls on Israel to withdraw from all Lebanese territory."
+}

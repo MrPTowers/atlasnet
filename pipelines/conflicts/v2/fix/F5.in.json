@@ -1,0 +1,79 @@
+{
+ "job": "F5",
+ "items": [
+  {
+   "id": "central-african-republic-cpc-coalition-of-patriots-for-change",
+   "ask": "start, phase, roots (one of the current ones cites Wikipedia: replace it)",
+   "current": [
+    {
+     "name": "Central African Republic: CPC rebellion",
+     "countries": [
+      "Central African Republic"
+     ],
+     "start": {
+      "date": "2001-05-27",
+      "label": "start recorded by the Uppsala conflict database",
+      "src": "https://ucdp.uu.se/conflict/416"
+     },
+     "roots": {
+      "date": "2020-12-15",
+      "label": "CPC formed by six armed groups led by François Bozizé",
+      "src": "https://en.wikipedia.org/wiki/Coalition_of_Patriots_for_Change"
+     },
+     "phase": null,
+     "summary": "The Coalition of Patriots for Change (CPC), an alliance of armed groups led by former president François Bozizé, fights the government of the Central African Republic, which is supported by Russian forces. A breakaway faction, CPC-F, formed in August 2024. Fighting in the north-west and centre-east continued into 2025 and 2026, and the Human Rights Division of the UN mission reported CPC-affiliated attacks in Ouham in March 2026."
+    }
+   ]
+  },
+  {
+   "id": "ethiopia-benishangul-gumuz",
+   "ask": "start, phase, roots (one of the current ones cites Wikipedia: replace it)",
+   "current": [
+    {
+     "name": "Ethiopia: Benishangul-Gumuz conflict",
+     "countries": [
+      "Ethiopia"
+     ],
+     "start": {
+      "date": "2019-04",
+      "label": "Metekel conflict begins with Gumuz-settler tensions in the Gumuz areas (armed conflict in Metekel zone)",
+      "src": "https://en.wikipedia-on-ipfs.org/wiki/Metekel_conflict"
+     },
+     "roots": null,
+     "phase": {
+      "date": "2026-02-17",
+      "label": "clash in Gocher, Metekel, between state security forces and the OLF-OLA, with fatalities",
+      "src": "https://allafrica.com/stories/202611090550.html"
+     },
+     "summary": "Armed groups in Ethiopia's Benishangul-Gumuz Region, mostly in Metekel and Assosa zones, have clashed with government security forces since 2019, with renewed violence in 2026. In November 2026 residents reported an armed attack in Assosa zone that killed more than 65 people; the figure is unverified and the perpetrators are not confirmed in the reports reviewed."
+    }
+   ]
+  },
+  {
+   "id": "ethiopia-tigray-conflict-federal-government-vs-tplf",
+   "ask": "start, phase, roots (one of the current ones cites Wikipedia: replace it). Consider whether the war of 2020-2022, the peace agreement of November 2022 and the fighting of 2026 are one war with a long break: say so in notes.",
+   "current": [
+    {
+     "name": "Ethiopia: Tigray war",
+     "countries": [
+      "Ethiopia",
+      "Eritrea",
+      "Sudan"
+     ],
+     "start": {
+      "date": "2026-08-01",
+      "label": "heavy fighting resumes between federal forces and Tigrayan forces near the Sudan border",
+      "src": "https://www.hrw.org/news/2026/09/25/ethiopia-indiscriminate-airstrike-in-tigray"
+     },
+     "roots": null,
+     "phase": {
+      "date": "2026-09-23",
+      "label": "wider federal offensive reported in Tigray (AP date via secondary summary; not verified in a primary text)",
+      "src": "https://en.wikipedia.org/wiki/2026_Ethiopian_offensive"
+     },
+     "summary": "Ethiopia's federal forces and allied Tigray Peace Force are fighting the TPLF and Tigray Defence Forces in Tigray. Federal forces recaptured Mekelle in October 2026 according to the UK government bulletin, but control in parts of Tigray remains fluid and contested. A government airstrike on a residential compound in Mekelle on 20 August 2026 wounded 13 civilians, according to Human Rights Watch."
+    }
+   ]
+  }
+ ]
+}

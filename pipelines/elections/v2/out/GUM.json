@@ -1,0 +1,84 @@
+{
+ "iso3": "GUM",
+ "country": "Guam",
+ "legislative": {
+  "name": "2024 Guamanian legislative election",
+  "date": "2024-11-05",
+  "body": "Legislature of Guam",
+  "vote": "At-large block vote for all 15 seats; party totals as published in the official results summary",
+  "certified": null,
+  "national": [
+   {
+    "party": "Republican Party of Guam",
+    "short": "Republican",
+    "pct": 53.67,
+    "votes": 163485,
+    "color": "#3f7fd0"
+   },
+   {
+    "party": "Democratic Party of Guam",
+    "short": "Democratic",
+    "pct": 46.02,
+    "votes": 140197,
+    "color": "#0044C9"
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 0.31,
+    "votes": 947,
+    "color": "#5B636B"
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://drive.google.com/file/d/1ksvvfFqE7rHMcUR0I70xripf6nlDbXND/view",
+   "https://en.wikipedia.org/wiki/2024_Guamanian_legislative_election"
+  ],
+  "notes": "Official: Guam Election Commission, \"2024 General Election Official Results Summary\" (PDF, printed 21 Nov 2024, read from its text layer on Drive; 72 of 72 precincts). Party totals are the sums of the candidate rows: DEM 140,197, REP 163,485; write-in 947; total votes cast 304,629 (matches the summary). Percentages are of 304,629 (matches the Wikipedia infobox 53.67 / 46.02). Certification not stated in the source read, so certified is null. Regions: national-only (the block vote is island-wide, no regional tables). Gubernatorial 2026 is not used here (see presidential). The 2026 general election (3 Nov 2026) is not used: the Guam Election Commission page (gec.guam.gov) was unreachable from this network (connection failed), and Wikipedia and the Pacific Daily News describe its results as unofficial.",
+  "sourceType": "official"
+ },
+ "presidential": {
+  "name": "2022 Guamanian gubernatorial election",
+  "date": "2022-11-08",
+  "body": "Governor of Guam",
+  "round": "single round",
+  "certified": null,
+  "national": [
+   {
+    "party": "Democratic Party of Guam",
+    "short": "Democratic",
+    "pct": 55.49,
+    "votes": 18623,
+    "candidate": "Lou Leon Guerrero",
+    "color": "#0044C9"
+   },
+   {
+    "party": "Republican Party of Guam",
+    "short": "Republican",
+    "pct": 44.06,
+    "votes": 14786,
+    "candidate": "Felix Perez Camacho",
+    "color": "#3f7fd0"
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 0.45,
+    "votes": 152,
+    "color": "#5B636B"
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2022_Guam_general_election",
+   "https://drive.google.com/file/d/1U1ed50wyRgkGds6CpnHlyqhAok3mAlcQ/view"
+  ],
+  "notes": "Not verified against the official PDF: the Guam Election Commission \"Summary Results Report Guam General Election 2022\" (Drive, 24 Nov 2022) downloads as a PDF whose vote numbers are not in its text layer as readable text (my extraction found only labels), so the figures are the Wikipedia table that cites it: Leon Guerrero/Tenorio 18,623 (55.49%), Camacho/Ada 14,786 (44.06%), write-in 152 (0.45%), total 33,561, all matching the current file. The 2026 gubernatorial election (3 Nov 2026) is more recent but Wikipedia cites only unofficial results (Pacific Daily News, 4 Nov 2026) and the GEC page was unreachable, so it is not used. Regions: national-only.",
+  "sourceType": "wikipedia"
+ },
+ "legislative_reason": "",
+ "presidential_reason": "",
+ "changes": [],
+ "checked": "2026-12-21"
+}

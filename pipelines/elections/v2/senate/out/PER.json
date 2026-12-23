@@ -1,0 +1,136 @@
+{
+ "iso3": "PER",
+ "country": "Peru",
+ "senate": {
+  "name": "2026 Peruvian Senate election",
+  "date": "2026-04-12",
+  "body": "Senate",
+  "vote": "national-district list vote (30 seats)",
+  "scope": "all 60 seats; figures are the 30-seat national list",
+  "notUp": [],
+  "flags": [],
+  "newerUncertified": "",
+  "certified": "2026-06-19, Jurado Nacional de Elecciones",
+  "sourceType": "official",
+  "national": [
+   {
+    "party": "Popular Force",
+    "short": "FP",
+    "pct": 15.06,
+    "votes": 2227962,
+    "color": "#E9511B"
+   },
+   {
+    "party": "Together for Peru",
+    "short": "JP",
+    "pct": 12.23,
+    "votes": 1808783,
+    "color": "#60BC0F"
+   },
+   {
+    "party": "Popular Renewal",
+    "short": "RP",
+    "pct": 11.04,
+    "votes": 1633110
+   },
+   {
+    "party": "Party of Good Government",
+    "short": "PBG",
+    "pct": 10.48,
+    "votes": 1549920
+   },
+   {
+    "party": "Civic Party OBRAS",
+    "short": "OBRAS",
+    "pct": 8.84,
+    "votes": 1307340
+   },
+   {
+    "party": "Ahora Nación",
+    "short": "AN",
+    "pct": 8.18,
+    "votes": 1210147
+   },
+   {
+    "party": "Country for All",
+    "short": "PPT",
+    "pct": 5.81,
+    "votes": 859371
+   },
+   {
+    "party": "First the People",
+    "short": "PLG",
+    "pct": 3.54,
+    "votes": 524212
+   },
+   {
+    "party": "SíCreo Party",
+    "short": "SíCreo",
+    "pct": 2.74,
+    "votes": 405601
+   },
+   {
+    "party": "Alliance for Progress",
+    "short": "APP",
+    "pct": 2.66,
+    "votes": 392855
+   },
+   {
+    "party": "Podemos Perú",
+    "short": "Podemos",
+    "pct": 2.24,
+    "votes": 330893
+   },
+   {
+    "party": "Peruvian Aprista Party",
+    "short": "APRA",
+    "pct": 1.71,
+    "votes": 253499
+   },
+   {
+    "party": "Front of Hope 2021",
+    "short": "Esperanza",
+    "pct": 1.65,
+    "votes": 244112
+   },
+   {
+    "party": "Agricultural People's Front of Peru",
+    "short": "FREPAP",
+    "pct": 1.56,
+    "votes": 231172
+   },
+   {
+    "party": "We Are Peru",
+    "short": "Somos Perú",
+    "pct": 1.36,
+    "votes": 201460
+   },
+   {
+    "party": "Popular Cooperation",
+    "short": "Coop. Popular",
+    "pct": 1.12,
+    "votes": 165841
+   },
+   {
+    "party": "Peru First",
+    "short": "Perú Primero",
+    "pct": 1.05,
+    "votes": 154881
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 8.75,
+    "votes": 1294082
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://busquedas.elperuano.pe/dispositivo/NL/2528732-1"
+  ],
+  "notes": "JNE Resolución 1412-2026-JNE (El Peruano, 24 Jun 2026), table of valid votes by party, national single district column: 14,795,241 valid votes. Voters have two Senate ballots: the national list (30 seats, used here, covers the whole country) and a regional ballot (30 seats, 27 circumscriptions; 13,679,747 valid votes), separate from the deputies ballot. Parties with at least 1% listed. Regions left empty (all 26 missing): no department breakdown of the national-list vote could be opened. ONPE's result site returned HTTP 403, datosabiertos.gob.pe blocked the request, JNE Infogob is behind reCAPTCHA; the es.wikipedia Senate annex has empty department tables, and the department table in the main es.wikipedia article is the regional ballot, not this one."
+ },
+ "senate_reason": "",
+ "reason_sources": [],
+ "checked": "2026-12-22"
+}
