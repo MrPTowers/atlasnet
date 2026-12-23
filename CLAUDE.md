@@ -114,12 +114,14 @@ Uriel's upstream tasks (nightly news, monthly conflict refresh, monthly politics
 | Task | When (America/Puerto_Rico) | Updates |
 | --- | --- | --- |
 | ATLAS nightly news (socialist edition) | daily 7:30 PM | Sonnet 5.5 orchestrator + Haiku helpers, no connectors; follows pipelines/news/NEWS.md, validates with merge_news.py, commits site/data/news.json + the day file to `main` and pushes (no Claude credit) |
+| ATLAS weekly conflicts check (socialist edition) | Mondays 9:00 AM (from 2026-12-28) | Sonnet 5.5, no connectors; follows pipelines/conflicts/v2/WEEKLY.md: 8 entries per run, longest unchecked first, plus up to 2 new conflicts, as one pull request for MrPTowers to review (never merges, never pushes to `main`) |
+
+Both run in the "Default" cloud environment, which must allow all network domains: with the restricted setting no source opens and the runs stop (#11).
 
 Planned, each to be confirmed with MrPTowers before creating:
 
 | Task | Updates |
 | --- | --- |
-| Weekly conflicts check (rules written: pipelines/conflicts/v2/WEEKLY.md) | 8 entries per run, longest unchecked first, as a pull request for review: v2/entries/, data/conflicts.json, data/conflicts/* |
 | Monthly politics refresh | data/politics.json (certified seats only), plus data/commentary/politics.json |
 | Monthly economy refresh | economy.json, including the planned inequality, labour, social-spending and climate indicators |
 
