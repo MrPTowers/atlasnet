@@ -1,6 +1,6 @@
 # Nightly news: rules for the orchestrator and the Haiku helpers
 
-The nightly run (cloud scheduled task, 7:30 PM America/Puerto_Rico) builds one day of stories, validates it with `merge_news.py` and commits the updated `site/data/news.json` to `MrPTowers/atlasnet`. Nothing is published to an artifact (local only, see issue #1).
+The nightly run (cloud scheduled task, 7:30 PM America/Puerto_Rico) builds one day of stories, validates it with `merge_news.py` and commits the updated `site/data/news.json` to `MrPTowers/atlasnet`. After the push it copies the days into the database of the artifact ATLAS - Red, which the live page reads. It never publishes or changes the artifact's page files.
 
 ## Roles
 
@@ -63,6 +63,8 @@ The nightly run (cloud scheduled task, 7:30 PM America/Puerto_Rico) builds one d
 
 ## Commentary (level 2 and 3 stories only)
 
+- **Theory is the baseline** (see the house rules in `CLAUDE.md`): argue from classic or modern socialist and communist theory, read on the page and cited (marxists.org, Monthly Review, ...). UN bodies, courts and governments are sources of facts, never the moral yardstick.
+
 - Two paragraphs, about 160 words in all (validator range 110–230), separated by a blank line.
 - 3 to 6 sources. **Every factual claim carries a `[n]` marker** pointing at `sources[n-1]`, and every source is cited at least once.
 - Advocacy voice: a clear socialist, pro-labour, anti-imperialist argument; it may end with a call to action. No insults, no dehumanising language, no fabricated quotes, no claims about private individuals.
@@ -78,3 +80,14 @@ python pipelines/news/merge_news.py pipelines/news/work/<date>.json
 ```
 
 It validates everything above, prints every problem and writes nothing if any is found. On success it replaces that date in `site/data/news.json`, keeps the newest 7 days and sets `updated`. Then commit (`site/data/news.json` and the day file) with a one-sentence message and no Claude credit, and push.
+
+## Copy to the live page (after the push)
+
+Only when the day reached `main`. The artifact is ATLAS - Red, slug `9d053da5-a8cd-4075-b824-16caf6d55dd2`; the tools are the claude-artifacts MCP tools (`mcp__claude-artifacts__db_list`, `db_get`, `db_write_files`, `db_write`; load them with ToolSearch).
+
+1. From the pushed `site/data/news.json`, write one file per day into the git-ignored folder `raw/newsdb/`: `<date>.json` = `{"date", "stories"}`, and `feed.json` = `{"updated"}`.
+2. Read the versions of the documents already there: `db_list` on `news` (with `as_file: true`, so the stories don't fill the context) and on `news_meta`.
+3. In one `db_write_files` call, `set` `news/<date>` for **every** day in the file and `news_meta/feed`, with `ifVersion` for each document that already exists. Rewriting all of them repairs a night that failed.
+4. Read today's document back and report its story count.
+
+Write nothing else, and never delete older days. If a tool is missing or a write is refused, report the exact error and stop; no scripts, tokens or other ways around it. The next evening repairs it.

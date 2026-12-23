@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ATLAS</title>
+<title>ATLAS - Red</title>
+<meta name="claude:search" content="ATLAS - Red is a world map on a 3D globe: daily geopolitical news, economic indicators, governments and parliaments, election results and upcoming elections, alliances and armed conflicts for every country and territory. Data comes from official and recognised sources. Separate, clearly labelled blocks give socialist commentary as opinion.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -845,7 +846,7 @@ RV.sound=()=>{if(!sfx||!AC)return;try{const t=AC.currentTime+.005;RV.click(t,.05
 /* COAT OF ARMS (ARMS): the directly selected country's greyscale arms lie flat on the globe at its geographic centre.
    One 24x24 grid mesh; the vertex shader bends it onto the sphere (size = 45% of the main body's width x scale, at least
    90 px x scale on screen via uU, like the marker ripple) and the fragment shader runs the "decode" entrance from a time
-   uniform (pixel blocks 48 -> 24 -> 12 -> 6 -> 3 -> sharp, 0.16 s each). Look chosen by Uriel: scale 0.65 (0.5 for the
+   uniform (pixel blocks 48 -> 24 -> 12 -> 6 -> 3 -> sharp, 0.16 s each). Chosen look: scale 0.65 (0.5 for the
    largest countries, ARMS.BIG), opacity 60%.
    No colour-layer repaint; one texture upload per country (cached). data/arms.json: name -> {b, x, y, iw, ih (sheet cell), ar, w, c, lic, by, page}. */
 const ARMS={D:null,cur:null,vis:false,sus:false,tok:0,tex:new Map(),SCALE:.65,BIG:{China:.5,India:.5,Russia:.5},OP:.6,
@@ -1014,7 +1015,7 @@ const CMT={politics:null,conflicts:null,alliances:null,loading:{}};
 async function loadCmt(a){if(CMT[a]||CMT.loading[a])return;CMT.loading[a]=true;try{const r=await fetch('data/commentary/'+a+'.json');CMT[a]=r.ok?await r.json():{items:{}}}catch(e){CMT[a]={items:{}}}
  if(a==='politics'&&S.country&&S.ctab==='politics')openCountry(S.country,false);if(a==='conflicts'&&S.conf&&S.conf.sel&&$('#sidehead').textContent==='CONFLICT'&&CONF&&CONF.byId[S.conf.sel]){const t=$('#card').scrollTop;$('#card').innerHTML=confCardHTML(CONF.byId[S.conf.sel]);$('#card').scrollTop=t}
  if(a==='alliances'&&S.ally&&S.ally.sel&&!S.country&&(CMT[a].items||{})[S.ally.sel]){const t=$('#card').scrollTop;allyRenderGroup();$('#card').scrollTop=t}}
-function cmtOk(c){if(!c||!c.text)return false;const n=(c.sources||[]).length;const refs=[...String(c.text).matchAll(/\[(\d+)\]/g)].map(m=>+m[1]);return refs.every(i=>i>=1&&i<=n)&&(c.sources||[]).every(x=>/^https?:\/\//.test(x.url||''))}
+function cmtOk(c){if(!c||!c.text)return false;const n=(c.sources||[]).length;const refs=[...String(c.text).matchAll(/\[(\d+)\]/g)].map(m=>+m[1]);return refs.every(i=>i>=1&&i<=n)&&(c.sources||[]).every(x=>x&&/^https?:\/\//.test(x.url||''))}
 function cmtHTML(c){if(!cmtOk(c))return '';const src=c.sources||[];
  const body=String(c.text).split(/\n\s*\n/).map(par=>'<p>'+esc(par).replace(/\[(\d+)\]/g,(m,i)=>`<sup><a href="${esc(src[i-1].url)}" target="_blank" rel="noopener">[${i}]</a></sup>`)+'</p>').join('');
  return `<div class="cmt" role="note" aria-label="Socialist commentary, editorial opinion"><div class="ck"><span>Socialist commentary · opinion</span>${c.date?`<small>${esc(c.date)}</small>`:''}</div>${body}${src.length?`<ol>${src.map(x=>`<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name||x.url)}</a></li>`).join('')}</ol>`:''}</div>`}
@@ -1105,7 +1106,6 @@ function polHTML(name){if(!POL){loadPol();return '<div class="empty">Loading pol
  const cab=(d.cabinet||[]).filter(c=>c.name);if(!cab.length)h+=`<div class="lbl">CABINET</div>${NOINFO}`;if(cab.length)h+=`<div class="lbl">CABINET</div><table class="ctab">${cab.map(c=>`<tr><td>${esc(c.role)}</td><td>${esc(c.name)}</td></tr>`).join('')}</table>`;
  const e=d.elections||{};h+=CAL.tab(name);if(e.last)h+=`<div class="lbl">LAST ELECTION</div><table class="ctab"><tr><td>${esc(e.last.date||'')}</td><td>${esc(e.last.what||'')}</td></tr></table>`;
  h+=cmtFor('politics',name);
- if(d.notes)h+=`<div class="soon" style="margin-top:12px">${esc(d.notes)}</div>`;
  if(d.sources&&d.sources.length)h+=`<div class="lbl">SOURCES</div><div class="src">${d.sources.slice(0,6).map(u=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u.replace(/^https?:\/\/(www\.)?/,'').slice(0,48))}<span>open ↗</span></a>`).join('')}</div>`;
  return h+`<div class="soon">Politics data as of ${esc(POL.updated||'')}; refreshed monthly.</div>`}
 function openCountry(name,go){const f=S.byName[name];if(!f)return;if(S.ally)S.ally.sel=null;if(S.conf&&S.conf.sel){confLeave();drawPolys()}const same=S.country===name,prev=S.country;if(!same&&S.el&&S.el.country!==name)stopEl();const hadS=S.story;S.country=name;S.story=null;if(hadS){drawPolys();if(newsMode())newsArcs()}if(go)RV.power(f);else if(!same)blip(660,.07);
@@ -1117,7 +1117,7 @@ function openCountry(name,go){const f=S.byName[name];if(!f)return;if(S.ally)S.al
  tagTint();
  const mine=sorted(visible().filter(s=>s.countries.includes(name))),t=S.ctab;
  $('#sidehead').textContent='COUNTRY';
- const news=mine.length?mine.map(s=>`<button class="item" data-id="${esc(s.id)}" style="--c:${CATS[s.cat].c};padding-inline:0"><span class="bar"></span><span><h3>${esc(s.headline)}</h3><span class="meta">${pips(s.level,CATS[s.cat].c)}<span>${esc(s.place)}</span></span></span></button>`).join(''):'<div class="empty">No stories involving '+esc(name)+' today'+(S.on.size<5?' with these filters':'')+'.</div>';
+ const news=mine.length?mine.map(s=>`<button class="item" data-id="${esc(s.id)}" style="--c:${CATS[s.cat].c};padding-inline:0"><span class="bar"></span><span><h3>${esc(s.headline)}</h3><span class="meta">${pips(s.level,CATS[s.cat].c)}<span>${esc(s.place)}</span></span></span></button>`).join(''):'<div class="empty">No stories involving '+esc(name)+' today'+(S.on.size<Object.keys(CATS).length?' with these filters':'')+'.</div>';
  $('#card').innerHTML=`<h2>${esc(name)}</h2><div class="coord">${fmtLL(lat,lng)}</div>
  <div class="tabs" role="tablist"><button class="tab" role="tab" data-tab="news" aria-selected="${t==='news'}">News</button><button class="tab" role="tab" data-tab="economy" aria-selected="${t==='economy'}">Economy</button><button class="tab" role="tab" data-tab="politics" aria-selected="${t==='politics'}">Politics</button><button class="tab" role="tab" data-tab="alliances" aria-selected="${t==='alliances'}">Alliances</button><button class="tab" role="tab" data-tab="conflict" aria-selected="${t==='conflict'}">Conflict</button></div>
  ${t==='conflict'?confCountryHTML(name):t==='alliances'?allyHTML(name):t==='politics'?polHTML(name):t==='economy'?ecoHTML(name):news}${ARMS.credit(name)}`;
@@ -1439,7 +1439,7 @@ let allyRaf=0;$('#legend').addEventListener('input',e=>{if(e.target.id!=='allyYe
 
 /* ---------- CONFLICT ---------- */
 /* data/conflicts.json: active wars, minor armed conflicts and frozen conflicts/occupations, each with sides, control,
-   sourced casualty figures and its start date (docs/superpowers/specs/2026-12-06-conflict-mode-design.md) */
+   sourced casualty figures and its start date */
 let CONF=null,confLoading=null;S.conf={sel:null};
 const CONF_TIERS=[['war','WAR'],['minor','MINOR ARMED CONFLICT'],['frozen','FROZEN / OCCUPATION']],CONF_RANK={war:3,minor:2,frozen:1},
  CONF_FILL={war:'rgba(255,77,77,.75)',minor:'rgba(255,77,77,.3)'},CONF_GREY='rgba(200,206,214,.6)',
@@ -1479,7 +1479,7 @@ function confLegend(){if(!CONF||CONF.failed)return '';
 /* ---------- a selected conflict: sides, control areas, backer arcs ---------- */
 const CONF_COL={blue:'#3d8bff',red:'#ff4d4d',grey1:'#c8ced6',grey2:'#7d8792'},
  /* sides with no sourced aggressor/defender (roles grey1/grey2) get a colour pair picked from the conflict id, so it is the same
-    on every visit; red and blue mean aggressor/defender here, so no pair uses them (Uriel, 11 Dec 2026). Grey = listed, not fighting */
+    on every visit; red and blue mean aggressor/defender here, so no pair uses them. Grey = listed, not fighting */
  CONF_PAIRS=[['#ffd23f','#a86bff'],['#4cd97b','#ff6fb5'],['#ff9f1c','#20c9a6'],['#c6f04a','#8f5bff'],['#20c9a6','#ffd23f']],CONF_STATS={full:0,region:0,last:null,rects:0};
 let CONF_CTL=null,confCtlLoading=null;const CONF_REG={},CONF_AREAS={};
 function loadConfControl(){if(CONF_CTL)return Promise.resolve(CONF_CTL);if(confCtlLoading)return confCtlLoading;
@@ -1503,7 +1503,7 @@ async function confAreas(c){if(!c.control||c.control.method==='none')return [];i
 /* bottom to top: each conflict country in its own side's colour (a state party) or the side holding the rest; areas held by a side;
    contested areas hatched in their sides' colours. Unknown control (no rest side, method none, or no control file) is neutral */
 function confPaintSel(x,k,c){const A=S.conf.areas,ct=c.control||{},known=!!A&&ct.method!=='none',rest=known?ct.rest:null,own={};
- /* a fighting state always shows its side colour; a listed country that isn't fighting is grey unless sourced control gives it a side (Uriel, 11 Dec 2026) */
+ /* a fighting state always shows its side colour; a listed country that isn't fighting is grey unless sourced control gives it a side */
  for(const s of c.sides||[])for(const p of s.parties||[])if(p.kind==='state'&&p.n)own[p.n]=s.id;
  for(const n of c.countries||[]){const f=S.byName[n];if(!f)continue;const sd=own[n]||rest;
   each(x,f,()=>{x.fillStyle=sd&&confFill(x,k,c,sd,.35)||'rgba(200,206,214,.3)';x.fill(f.path,'evenodd');x.strokeStyle=sd?rgba(confSideCol(c,confSide(c,sd)),.9):'rgba(200,206,214,.75)';x.lineWidth=1.5*k;x.stroke(f.path)})}
@@ -1776,12 +1776,16 @@ function fmtDate(s){const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1
 /* ---------- live feed ----------
    The nightly update writes each day to the artifact database ("news/<date>", plus "news_meta/feed"). Those days replace or
    add to the ones in data/news.json (newest 7 kept); if the database can't be reached in time, the saved file is used as is. */
+/* a broken story from the database is left out: drawn as is, it would stop the page from loading */
+const storyOk=s=>{const T=v=>typeof v==='string'&&v.trim(),A=v=>Array.isArray(v),O=v=>v==null;
+ return !!(s&&typeof s==='object'&&T(s.id)&&T(s.headline)&&T(s.summary)&&T(s.why)&&T(s.place)&&Number.isFinite(s.lat)&&Number.isFinite(s.lng)&&Math.abs(s.lat)<=90&&Math.abs(s.lng)<=180&&[1,2,3].includes(s.level)
+  &&A(s.countries)&&s.countries.every(T)&&A(s.sources)&&s.sources.every(x=>x&&T(x.name)&&/^https?:\/\//.test(x.url))&&(O(s.conflict)||A(s.conflict))&&(O(s.thread)||A(s.thread))&&(O(s.commentary)||typeof s.commentary==='object'))};
 async function liveNews(){const wait=(ms,v)=>new Promise(r=>setTimeout(()=>r(v),ms));
  try{const use=window.claude&&window.claude.use;if(!use)return;log('Checking live feed');
   const db=await Promise.race([use.call(window.claude,'db'),wait(5000,null)]);if(!db)throw 0;
   const got=await Promise.race([Promise.all([db.collection('news').orderBy('date','desc').limit(7).get(),db.doc('news_meta/feed').get().catch(()=>null)]),wait(8000,null)]);if(!got)throw 0;
   const [q,m]=got,by={};for(const d of S.news.days)by[d.date]=d;let n=0;
-  for(const s of q.docs){const d=s.data();if(d&&/^\d{4}-\d{2}-\d{2}$/.test(d.date)&&Array.isArray(d.stories)){by[d.date]=JSON.parse(JSON.stringify(d));n++}}
+  for(const s of q.docs){const d=s.data();if(!(d&&/^\d{4}-\d{2}-\d{2}$/.test(d.date)&&Array.isArray(d.stories)))continue;const c=JSON.parse(JSON.stringify(d));c.stories=c.stories.filter(storyOk);if(c.stories.length){by[c.date]=c;n++}}
   S.news.days=Object.values(by).sort((a,b)=>a.date<b.date?1:a.date>b.date?-1:0).slice(0,7);
   const md=m&&m.exists!==false?m.data():null;if(md&&md.updated&&!(new Date(md.updated)<new Date(S.news.updated)))S.news.updated=md.updated;
   log('Live feed · '+n+' days',true)}catch(e){log('Live feed unavailable · using saved feed')}}

@@ -124,6 +124,8 @@ for a3 in sorted({os.path.basename(f)[:-5] for d in ('out', 'referendum/out') fo
         index.pop(country, None)
         if os.path.exists(OUT + a3 + '.json'): os.remove(OUT + a3 + '.json')
         continue
+    for e in keep.values():
+        if isinstance(e, dict): e.pop('notes', None)  # working notes stay in the work folder: the site files are public
     json.dump({'iso3': a3, 'country': country, **keep}, open(OUT + a3 + '.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     index[country] = {'iso3': a3, **{k: {'name': e['name'], 'date': e.get('date')} for k, e in keep.items()}}
     shape = f'{SITE}/data/regions/{a3}.json'

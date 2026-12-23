@@ -65,7 +65,7 @@ def main():
              'system': (c.get('system') or {}).get('value'),
              'leaders': {k: {'title': v.get('title'), 'name': v.get('name')} for k, v in (c.get('leaders') or {}).items() if v and v.get('name')},
              'ruling': (c.get('ruling') or {}).get('value'),
-             'chambers': [], 'cabinet': [], 'elections': {}, 'notes': c.get('notes'), 'sources': []}
+             'chambers': [], 'cabinet': [], 'elections': {}, 'sources': []}  # working notes stay in v2/out: the site file is public
         src = list(c.get('sources') or [])
         for k in ('system', 'ruling'):
             if (c.get(k) or {}).get('source'): src.append(c[k]['source'])
@@ -95,7 +95,7 @@ def main():
                                   'asOf': ch.get('asOf'), 'source': ch.get('source'), 'sourceType': ch.get('sourceType'), 'parties': ps})
             if ch.get('source'): src.append(ch['source'])
         for x in c.get('cabinet') or []:
-            d['cabinet'].append({'role': x.get('role'), 'name': x.get('name'), **({'note': x['note']} if x.get('note') else {}), **({'source': x['source']} if x.get('source') else {})})
+            d['cabinet'].append({'role': x.get('role'), 'name': x.get('name'), **({'source': x['source']} if x.get('source') else {})})
         for k in ('last', 'next'):
             v = (c.get('elections') or {}).get(k)
             if v: d['elections'][k] = {'date': v.get('date'), 'what': v.get('what')}; src.append(v.get('source'))

@@ -1,5 +1,6 @@
 """The rebuilt site/data/politics.json in the Politics tab: every country opens without page errors,
 a chamber with seats draws a seat chart, and the Party / Governing Bloc / Overlay switches work.
+Run the six parts of the every-country test as separate processes (-k 'tab and 0' ...).
 Needs the local server: python -m http.server 8765 --directory site."""
 import json
 import os
@@ -25,13 +26,22 @@ def page(browser):  # noqa: F811
     ctx.close()
 
 
-def test_every_country_politics_tab(page):
+def test_no_working_notes_in_the_site_files():
+    """Helpers' notes stay in pipelines/politics/v2/out; the site file is public (issue #12)."""
+    bad = [n for n, d in POL.items() if 'notes' in d or any('note' in c for c in d.get('cabinet') or [])]
+    assert bad == []
+    d = os.path.join(ROOT, 'site', 'data', 'elections')
+    assert [f for f in os.listdir(d) if '"notes"' in open(os.path.join(d, f), encoding='utf-8').read()] == []
+
+
+@pytest.mark.parametrize('part', range(6))
+def test_every_country_politics_tab(page, part):
     # politics.json loads on demand: wait for it once, or the first country is checked before its data arrives
     n0, d0 = next((n, d) for n, d in POL.items() if ((d.get('leaders') or {}).get('headOfState') or {}).get('name'))
     page.evaluate('n=>{__atlas.S.ctab="politics";__atlas.openCountry(n,false)}', n0)
     page.wait_for_function('t=>(document.querySelector("#card")?.innerText||"").includes(t)', arg=d0['leaders']['headOfState']['name'], timeout=20000)
     bad = []
-    for n, d in POL.items():
+    for n, d in list(POL.items())[part::6]:
         page.evaluate('n=>{__atlas.S.ctab="politics";__atlas.openCountry(n,false)}', n)
         page.wait_for_timeout(60)
         r = page.evaluate('()=>({svg:document.querySelectorAll("#card svg.hemi").length,txt:document.querySelector("#card")?.innerText||""})')
