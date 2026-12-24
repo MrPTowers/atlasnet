@@ -133,3 +133,33 @@ def test_infobox_groups():
 def test_election_dates():
     t = '==January==\n* 16 January: [[Elections in Nigeria|Nigeria]], [[a|President]]<ref>x</ref>\n* 25 January:\n** [[Elections in Niger|Niger]], [[b|Parliament]]\n==Unknown==\n* [[Elections in Ivory Coast|Ivory Coast]], Senate'
     assert T.election_dates(t, POL) == {'Nigeria': ['16 January: Nigeria, President'], 'Niger': ['25 January: Niger, Parliament'], "Côte d'Ivoire": ['Unknown: Ivory Coast, Senate']}
+
+
+def test_overseas_figures_survive_an_outage(tmp_path, monkeypatch, capsys):
+    import overseas_merge as O
+    calls = []
+
+    def down(u, **k):
+        calls.append(u); raise OSError('HTTP Error 500')
+    monkeypatch.setattr(O.urllib.request, 'urlopen', down); monkeypatch.setattr(O.time, 'sleep', lambda s: None)
+    n = copy.deepcopy(ECO)
+    for t in [*O.FR, *O.NL]: del n['countries'][t]
+    f = tmp_path / 'e.json'; f.write_text(json.dumps(n), encoding='utf-8')
+    O.main(f)
+    assert json.loads(f.read_text(encoding='utf-8'))['countries'] == ECO['countries']
+    assert capsys.readouterr().out.count('KEPT') == 8 and len(calls) == 10
+    v = ECO['countries']['Réunion']['s']['gdp']['v']
+    assert O.kept(ECO, 'Réunion', ECO['years'][0] + 1)['s']['gdp']['v'] == v[1:]
+
+
+def test_a_call_is_tried_again(monkeypatch):
+    import io
+    import overseas_merge as O
+    r = [OSError('500'), OSError('500'), io.BytesIO(b'{"a": 1}')]
+
+    def flaky(u, **k):
+        x = r.pop(0)
+        if isinstance(x, Exception): raise x
+        return x
+    monkeypatch.setattr(O.urllib.request, 'urlopen', flaky); monkeypatch.setattr(O.time, 'sleep', lambda s: None)
+    assert O.get('x') == {'a': 1}

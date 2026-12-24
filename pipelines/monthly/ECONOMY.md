@@ -12,7 +12,7 @@ Goal: newest official figures in `site/data/economy.json` and `people.json`. A s
 5. Tests: start the server in `site/` (`python3 -m http.server 8765`), then `python3 -m pytest -q tests/test_imf_fetch.py tests/test_monthly.py`. If one fails, treat it as exit 3.
 6. a) Commit `site/data/economy.json` and `site/data/people.json` only, message "Refresh the economy figures for <month year>.", push to `main`. b) Pull request instead: title "Economy refresh <month year>: please check", body = the limits passed first, then `economy.md`.
 7. Only after a push to `main`: copy the two files to the live page (see POLITICS.md, "Live page").
-8. **Issue**, only if there is something for the owner: one issue "Economy refresh <month year>: for you to check", label `enhancement`, with figures in the commentary that no longer match, and sources that need the owner's browser:
+8. **Issue**, only if there is something for the owner: one issue "Economy refresh <month year>: for you to check", label `enhancement`, with figures in the commentary that no longer match, places "not refreshed" in two reports running, and sources that need the owner's browser:
    - World Inequality Database (987 MB archive) and three ILOSTAT files are not refreshed here, so `wtop1`, `itop10`, `labsh`, `union` and `barg` stay as they are. Remind the owner once a year, in the January run.
    - SIPRI's file name changes each spring (`SIPRI` in `pipelines/economy/mil_merge.py`): in the May run, look on sipri.org for the new link and name it in the issue.
 

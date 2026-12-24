@@ -130,9 +130,11 @@ def main():
     if not run('people', '-c', code, **env):
         return 1
     L = lambda p: json.loads(p.read_text(encoding='utf-8'))
+    held = [l[5:] for l in (W / 'overseas.log').read_text(encoding='utf-8').splitlines() if l.startswith('KEPT ')]
     s1, r1 = compare(L(SITE / 'economy.json'), L(eco))
     s2, r2 = compare_people(L(SITE / 'people.json'), L(ppl))
     stop = s1 + s2
+    r1 += [f'- not refreshed, the published figures stay: {x}' for x in held]
     (W / 'economy.md').write_text('\n'.join(['## Safety limits', *(['**Passed, not applied:**', *('- ' + s for s in stop)] if stop else ['None passed.']),
                                              '', '## Economy', *r1, '', '## People & planet', *r2, '']), encoding='utf-8')
     print((W / 'economy.md').read_text(encoding='utf-8')[:6000])
