@@ -30,5 +30,12 @@ Applies to every commentary, news stories included. Facts stay sourced whatever 
 ## Military bases (2026-12-24)
 
 - **Imperialist bases** (MrPTowers): the bases of the United States and its allies are opposed. China's posts, and those that anti-imperialist governments invited, are treated as defensive.
-- **Writer's reading, not yet confirmed by MrPTowers**: an army that sits on land against its people's will must leave, whatever its flag (Russia in Transnistria, Abkhazia, South Ossetia and Ukraine, Turkey in Iraq, Syria and Cyprus). Mali, Burkina Faso and Niger had the right to choose Russian help; the abuses at Moura are stated. For Armenia and Syria the people should vote on the Russian bases.
+- **Armies on land held against its people's will** (writer's reading, confirmed by MrPTowers 2026-12-24): an army that sits on land against its people's will must leave, whatever its flag (Russia in Transnistria, Abkhazia, South Ossetia and Ukraine, Turkey in Iraq, Syria and Cyprus). Mali, Burkina Faso and Niger had the right to choose Russian help; the abuses at Moura are stated. For Armenia and Syria the people should vote on the Russian bases.
+- **China** (confirmed 2026-12-24): its few posts are defended as a response to US encirclement; the text also says China should keep coming without an army.
+- **African Union**: names the bases of Washington and the old colonial powers, not every foreign base.
 - **Length**: about 300 words each; one text covers the United Arab Emirates and Saudi Arabia.
+
+## French and Dutch overseas territories (confirmed by MrPTowers, 2026-12-24)
+
+- **Mayotte**: against French rule and the deportations; reunion of the four islands by free decision and without force; its people's 1975 choice for France is stated.
+- **Réunion**: its left majority is defended against the right and pushed further, as with other left governments.
