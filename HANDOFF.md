@@ -6,7 +6,7 @@ Written 2026-12-24, so that a new chat can go on without the old one. `CLAUDE.md
 
 - `main` is complete: nothing is uncommitted and no work is half done. ATLAS - Red has the same data and page as `main`.
 - The four scheduled tasks run on their own (`CLAUDE.md`, "Scheduled tasks"). The economy task was tested in the cloud on 2026-12-24: it pushed and updated the live page by itself.
-- The pull request to the upstream repository (UriFuentes/atlasnet, number 27) stays open and untouched, by MrPTowers' decision. The branch `election-calendar` belongs to it: don't delete or change it.
+- The pull request with the election calendar (UriFuentes/atlasnet, number 27) was merged by Uriel on 2026-12-24. Its branch `election-calendar` on this repo is no longer needed; deleting it is MrPTowers' call.
 
 ## Coming up
 
@@ -25,7 +25,7 @@ Ask MrPTowers before starting any of these:
 - **Economic organisations** globe mode (reuses the Alliances engine): the last planned phase.
 - Policy rates for 131 countries (#2).
 - Results maps and missing facts for the eight overseas territories (#17).
-- Tests that fail when the machine is busy (#7).
+- Tests that fail when the machine is busy (#7). Run a failed browser test alone before looking for a bug.
 - Burkina Faso's coat of arms (#3).
 - Data gaps, each listed in its issue: #4, #5, #6, #9, #10, #13, #14, #15, #16.
 
