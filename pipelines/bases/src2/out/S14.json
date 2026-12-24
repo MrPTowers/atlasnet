@@ -50,13 +50,7 @@
    "kind": "press",
    "quote": "Le camp de Gaulle, anciennement base militaire française exclusive, est devenu une académie de formation militaire mixte."
   },
-  "since": {
-   "text": "1976",
-   "src": "https://www.info-militaire.fr/regiments/elements-francais-au-gabon",
-   "srcName": "Info-Militaire, Eléments Français au Gabon",
-   "kind": "press",
-   "quote": "camp des Gardes, devenu camp De Gaulle en 1976"
-  },
+  "since": null,
   "troops": null,
   "ended": null,
   "resistance": [],
@@ -67,7 +61,8 @@
    "troops": "Info-Militaire and defense.gouv pages give 350 for all the French forces in Gabon, not the site; WebSearch Libreville camp de Gaulle gave about 100 from 2025 (Wikipedia figure, not a usable site count)",
    "resistance": "WebSearch camp de Gaulle Libreville manifestation: none found; a 1960s protest search found none",
    "harm": "WebSearch camp de Gaulle Libreville incident or accident: a 2013 soldier lost at sea near Cap Esterias and a 2009 theft of three weapons from the French camp at Cap Esterias (afrik.com) are single incidents not at this camp, not listed; no pollution or abuse found",
-   "wars": "The 1964 intervention (Alwihda, WebSearch) was run against the Baraka camp, not this site: not a row"
+   "wars": "The 1964 intervention (Alwihda, WebSearch) was run against the Baraka camp, not this site: not a row",
+   "since": "1976 is the year the camp was renamed, not the year the French army came"
   },
   "remark": "The 2024 change is to a mixed academy; the site still hosts French forces (Info-Militaire). The since year 1976 is the year the camp took its name; the French presence in Gabon dates from 1960."
  },
@@ -140,13 +135,7 @@
    "kind": "press",
    "quote": "La base navale du fort Saint-Louis abrite 5 navires en permanence. Il s’agit des frégates de surveillance Ventôse et Germinal"
   },
-  "detail": {
-   "text": "Its ships patrol the waters of the Antilles and French Guiana.",
-   "src": "https://info.fr/fort-de-france-martial-heraud-commandement-base-navale/",
-   "srcName": "info.fr, Fort-de-France: Martial Héraud takes command of the naval base (July 2026)",
-   "kind": "press",
-   "quote": "la base assure des missions de surveillance, d’interception et de soutien logistique pour la zone Antilles-Guyane"
-  },
+  "detail": null,
   "since": null,
   "troops": null,
   "ended": null,
@@ -159,7 +148,8 @@
    "troops": "Ship count only (5 ships, RCI 2022); no crew figure for the site opened",
    "resistance": "WebSearch base navale Fort-de-France manifestation/plainte: none found",
    "harm": "WebSearch base navale Fort-de-France pollution/accident: a 2020s diesel spill near a seized boat at Trois-Ilets, where the base sent help (the base cleaned up, did not cause it): not a harm row; no harm by the site found",
-   "wars": "No war or strike run from this naval base found"
+   "wars": "No war or strike run from this naval base found",
+   "detail": "only an AI-written page (info.fr), not used"
   },
   "remark": "info.fr (2026) is an AI-written news page; the RCI 2022 line is the firmer source for the ships."
  },
