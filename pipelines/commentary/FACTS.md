@@ -28,3 +28,11 @@ Job files `jobs/<batch>.json` list your countries with the output path, who gove
 - Give the claim no more than the passage says. A union's or party's own figure is "X says".
 - Work in this order for each country: labour and wages; budget, debt and IMF; owners and foreign companies; police and prisons; US or former colonial power; strikes and movements; left analysis. If a search gives nothing after two tries, move on and name the gap.
 - WSWS is not an approved source.
+
+## Minor and frozen conflicts (`facts/<conflict id>.json`)
+
+Job files `jobs/C<n>.json` give the id, a `size`, a `focus` and `reuse` (fact files that already exist: read them first and don't repeat their facts). First read the conflict's entry in `site/data/conflicts.json` and the section on minor conflicts in `POSITIONS.md`.
+- `full`: 6-8 facts from at least 4 pages plus 1-2 theory entries. `short`: 3-5 facts from at least 3 pages plus a theory entry if one exists.
+- Look for: who owns and profits (mines, gas, land, plantations, arms), which outside powers arm, pay or bomb, what the state does to people there, what the armed groups do to civilians, and unions, peasants, women or left groups on the ground. The newest state of the conflict (2026) must be covered by at least one fact, two for `full`.
+- A figure or accusation from one side is "X says". Report abuses by every side.
+- Commands: always `curl --max-time 25`, one page at a time per site. Never start a command that reads standard input without a file (`cat`, `grep` or `python3 -` with nothing to read): it hangs for hours. Start nothing in the background.

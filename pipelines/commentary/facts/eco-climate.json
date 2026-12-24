@@ -1,0 +1,64 @@
+[
+ {
+  "kind": "data",
+  "ind": "co2cum",
+  "claim": "Share of all CO2 since 1750.",
+  "name": "Global Carbon Budget, Our World in Data",
+  "date": "",
+  "url": "https://github.com/owid/co2-data",
+  "passage": "",
+  "check": {
+   "United States": 23.3,
+   "China": 15.8,
+   "DR Congo": 0.01
+  }
+ },
+ {
+  "kind": "data",
+  "claim": "Population.",
+  "name": "World Bank: Population",
+  "date": "",
+  "url": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+  "passage": ""
+ },
+ {
+  "kind": "fact",
+  "claim": "A 2020 study holds the Global North responsible for 92% of excess emissions.",
+  "name": "Eos: Global North Is Responsible for 92% of Excess Emissions",
+  "date": "2020",
+  "url": "https://eos.org/articles/global-north-is-responsible-for-92-of-excess-emissions",
+  "passage": "the Global North is responsible for 92% of excess global carbon emissions"
+ },
+ {
+  "kind": "data",
+  "ind": "co2pc",
+  "claim": "CO2 per person, inside the country.",
+  "name": "Global Carbon Budget, Our World in Data",
+  "date": "",
+  "url": "https://github.com/owid/co2-data",
+  "passage": "",
+  "check": {
+   "Switzerland": 3.5
+  }
+ },
+ {
+  "kind": "data",
+  "ind": "co2cons",
+  "claim": "CO2 per person, imports counted.",
+  "name": "Global Carbon Budget, Our World in Data",
+  "date": "",
+  "url": "https://github.com/owid/co2-data",
+  "passage": "",
+  "check": {
+   "Switzerland": 13.1
+  }
+ },
+ {
+  "kind": "fact",
+  "claim": "The richest tenth account for 77% of emissions tied to private ownership of capital.",
+  "name": "World Inequality Report 2026, executive summary",
+  "date": "2025-12-10",
+  "url": "https://wir2026.wid.world/?p=183",
+  "passage": "The global wealthiest 10% of individuals account for 77% of global emissions associated with private capital ownership"
+ }
+]

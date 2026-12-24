@@ -1,0 +1,56 @@
+[
+ {
+  "kind": "data",
+  "ind": "labsh",
+  "claim": "Labour's share of GDP.",
+  "name": "ILO modelled estimates, UN SDG database (10.4.1)",
+  "date": "",
+  "url": "https://unstats.un.org/sdgs/dataportal/database",
+  "passage": "",
+  "check": {
+   "World": 52.6,
+   "Mexico": 36.9
+  }
+ },
+ {
+  "kind": "fact",
+  "claim": "The ITUC found the right to strike violated in 87% of countries in 2026.",
+  "name": "Democracy Without Borders: Report warns attacks on workers’ rights are weakening democracy",
+  "date": "2026",
+  "url": "https://www.democracywithoutborders.org/43323/report-warns-attacks-on-workers-rights-are-weakening-democracy/",
+  "passage": "The right to strike was violated in 87 percent of countries"
+ },
+ {
+  "kind": "fact",
+  "claim": "Collective bargaining was restricted in 80% of countries.",
+  "name": "Democracy Without Borders: Report warns attacks on workers’ rights are weakening democracy",
+  "date": "2026",
+  "url": "https://www.democracywithoutborders.org/43323/report-warns-attacks-on-workers-rights-are-weakening-democracy/",
+  "passage": "The right to collective bargaining was restricted in 80 percent of countries"
+ },
+ {
+  "kind": "data",
+  "ind": "vuln",
+  "claim": "Share of workers in vulnerable employment.",
+  "name": "ILO modelled estimates, World Bank",
+  "date": "",
+  "url": "https://data.worldbank.org/indicator/SL.EMP.VULN.ZS",
+  "passage": "",
+  "check": {
+   "World": 42.4,
+   "Chad": 90.2
+  }
+ },
+ {
+  "kind": "data",
+  "ind": "youth",
+  "claim": "Youth unemployment.",
+  "name": "ILO modelled estimates, World Bank",
+  "date": "",
+  "url": "https://data.worldbank.org/indicator/SL.UEM.1524.ZS",
+  "passage": "",
+  "check": {
+   "South Africa": 59.9
+  }
+ }
+]

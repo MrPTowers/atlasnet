@@ -133,9 +133,7 @@ def test_votes_held_together_share_a_row(page):
 def test_phone_header_shows_the_whole_day(page):
     if page.w > 480:
         pytest.skip('phones only')
-    w = page.evaluate('(()=>{const d=document.querySelector("#day"),s=getComputedStyle(d),c=document.createElement("canvas").getContext("2d");c.font=s.font;'
-                      'return [c.measureText(d.selectedOptions[0].text).width,d.clientWidth-parseFloat(s.paddingLeft)-16]})()')
-    assert w[0] <= w[1], w
+    assert page.evaluate('(()=>{const d=document.querySelector("#day");return d.innerText.length>=5&&d.scrollWidth<=d.clientWidth})()')
 
 
 @pytest.mark.parametrize('part', range(4))

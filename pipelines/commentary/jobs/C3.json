@@ -1,0 +1,59 @@
+[
+ {
+  "id": "india-cpi-maoist-insurgency",
+  "out": "pipelines/commentary/facts/india-cpi-maoist-insurgency.json",
+  "size": "full",
+  "focus": "Adivasi land and mining (Bastar, Chhattisgarh), Operation Kagar, killings and surrenders to 2026, Forest Rights Act, security camps, Hasdeo; killings of civilians by both",
+  "reuse": [
+   "pipelines/commentary/facts/gov-india.json"
+  ]
+ },
+ {
+  "id": "philippines-cpp-npa-insurgency",
+  "out": "pipelines/commentary/facts/philippines-cpp-npa-insurgency.json",
+  "size": "full",
+  "focus": "landlessness, agrarian reform, red-tagging, killings of peasants and unionists, US military aid and bases, 2026 state of talks, NPA abuses",
+  "reuse": [
+   "pipelines/commentary/facts/gov-philippines.json"
+  ]
+ },
+ {
+  "id": "india-kashmir-insurgency",
+  "out": "pipelines/commentary/facts/india-kashmir-insurgency.json",
+  "size": "full",
+  "focus": "end of autonomy 2019, detention laws, land and domicile rules, troops, press, workers, Pahalgam attack, 2026",
+  "reuse": [
+   "pipelines/commentary/facts/gov-india.json",
+   "pipelines/commentary/facts/gov-pakistan.json"
+  ]
+ },
+ {
+  "id": "india-pakistan-conflict-operation-sindoor-may-2025",
+  "out": "pipelines/commentary/facts/india-pakistan-conflict-operation-sindoor-may-2025.json",
+  "size": "short",
+  "focus": "May 2025 war, civilians killed, arms suppliers, Indus water treaty, military budgets, left parties and unions against war, 2026",
+  "reuse": [
+   "pipelines/commentary/facts/gov-india.json",
+   "pipelines/commentary/facts/gov-pakistan.json"
+  ]
+ },
+ {
+  "id": "unlfw-insurgency-india",
+  "out": "pipelines/commentary/facts/unlfw-insurgency-india.json",
+  "size": "short",
+  "focus": "northeast India: AFSPA, Naga, Manipur and Assam movements, oil, tea, dams, 2026",
+  "reuse": [
+   "pipelines/commentary/facts/gov-india.json",
+   "pipelines/commentary/facts/gov-myanmar.json"
+  ]
+ },
+ {
+  "id": "philippines-dawlah-islamiyah-maute-group-islamic-state-in-mindanao",
+  "out": "pipelines/commentary/facts/philippines-dawlah-islamiyah-maute-group-islamic-state-in-mindanao.json",
+  "size": "short",
+  "focus": "Marawi 2017 and its displaced, US special forces, dispossession of the Moro, 2026",
+  "reuse": [
+   "pipelines/commentary/facts/gov-philippines.json"
+  ]
+ }
+]

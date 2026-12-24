@@ -1,0 +1,57 @@
+[
+ {
+  "id": "south-sudan-splm-a-io",
+  "out": "pipelines/commentary/facts/south-sudan-splm-a-io.json",
+  "size": "full",
+  "focus": "oil revenue looted, Machar trial, bombing by Uganda and government, displaced and famine, unpaid wages, 2026",
+  "reuse": [
+   "pipelines/commentary/facts/gov-south-sudan.json"
+  ]
+ },
+ {
+  "id": "central-african-republic-cpc-coalition-of-patriots-for-change",
+  "out": "pipelines/commentary/facts/central-african-republic-cpc-coalition-of-patriots-for-change.json",
+  "size": "full",
+  "focus": "France's role, Wagner gold and timber, diamonds, Rwanda, elections, disarmament 2025-26",
+  "reuse": [
+   "pipelines/commentary/facts/gov-central-african-republic.json"
+  ]
+ },
+ {
+  "id": "cameroon-anglophone-crisis-ambazonia-insurgents",
+  "out": "pipelines/commentary/facts/cameroon-anglophone-crisis-ambazonia-insurgents.json",
+  "size": "full",
+  "focus": "colonial partition and 1961 vote, 2016 teachers' and lawyers' strikes, killings by army and separatists, plantation workers (CDC), 2026",
+  "reuse": [
+   "pipelines/commentary/facts/gov-cameroon.json"
+  ]
+ },
+ {
+  "id": "cameroon-far-north-insurgency",
+  "out": "pipelines/commentary/facts/cameroon-far-north-insurgency.json",
+  "size": "short",
+  "focus": "poverty, floods, US and Israeli-trained units, killings, village guards, 2026",
+  "reuse": [
+   "pipelines/commentary/facts/gov-cameroon.json",
+   "pipelines/commentary/facts/nigeria-insurgency.json"
+  ]
+ },
+ {
+  "id": "nigeria-ipob-esn-separatist-insurgency-in-the-south-east",
+  "out": "pipelines/commentary/facts/nigeria-ipob-esn-separatist-insurgency-in-the-south-east.json",
+  "size": "short",
+  "focus": "Biafra war and British oil, Nnamdi Kanu verdict, sit-at-home cost, police and army killings, 2026",
+  "reuse": [
+   "pipelines/commentary/facts/gov-nigeria.json"
+  ]
+ },
+ {
+  "id": "togo-jnim-insurgency-in-the-north",
+  "out": "pipelines/commentary/facts/togo-jnim-insurgency-in-the-north.json",
+  "size": "short",
+  "focus": "Savanes poverty, emergency rule, port and foreign companies, Gnassingbe rule, abuses, 2026",
+  "reuse": [
+   "pipelines/commentary/facts/gov-togo.json"
+  ]
+ }
+]

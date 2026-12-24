@@ -1,0 +1,186 @@
+"""Builds site/data/people.json: 16 inequality, labour, social and climate indicators for the Economy mode.
+
+  python3 pipelines/economy/people_build.py fetch    downloads the API series into raw/people/ (git-ignored)
+  python3 pipelines/economy/people_build.py build    raw/people/ -> site/data/people.json, with checks
+
+The World Inequality Database is one big archive (987 MB), downloaded by hand once per refresh:
+  curl -o raw/people/wid/wid_all_data.zip https://wid.world/bulk_download/wid_all_data.zip
+
+Rules (MrPTowers, 2026-12-24): the latest figure since 2015 is used, with its year; estimates are marked;
+older figures count as "No information". World values are the source's own, never computed here
+(none for WID: its world shares are of all people on earth, not comparable with one country's).
+WID scores its own data from 0 to 5; 0 for income means the country has no data and the figure is copied from its
+region, so both WID figures of that country are left out. The latest real figure goes before a newer estimate.
+Wealth scored 0 or 1 (and income scored 1) is marked as an estimate.
+"""
+import csv
+import datetime
+import io
+import json
+import pathlib
+import sys
+import urllib.request
+import zipfile
+from concurrent.futures import ThreadPoolExecutor
+
+ROOT = pathlib.Path(__file__).resolve().parents[2]
+RAW = ROOT / 'raw/people'
+SINCE = 2015
+WBU = 'https://data.worldbank.org/indicator/'
+SDG = 'https://unstats.un.org/sdgs/dataportal/database'
+GCB = 'https://github.com/owid/co2-data'
+WID = 'https://wid.world/data/'
+# key: (kind, code, source name, link, range allowed)
+IND = {
+    'wtop1': ('wid', ('shweal992j', 'p99p100'), 'World Inequality Database', WID, (5, 90)),
+    'itop10': ('wid', ('sptinc992j', 'p90p100'), 'World Inequality Database', WID, (15, 90)),
+    'gini': ('wb', 'SI.POV.GINI', 'World Bank, Poverty and Inequality Platform', WBU + 'SI.POV.GINI', (15, 75)),
+    'pov3': ('wb', 'SI.POV.DDAY', 'World Bank, Poverty and Inequality Platform', WBU + 'SI.POV.DDAY', (0, 100)),
+    'labsh': ('sdg', 'SL_EMP_GTOTL', 'ILO modelled estimates, UN SDG database (10.4.1)', SDG, (5, 95)),
+    'lrights': ('sdg', 'SL_LBR_NTLCPL', 'ILO, UN SDG database (8.8.2)', SDG, (0, 10)),
+    'vuln': ('wb', 'SL.EMP.VULN.ZS', 'ILO modelled estimates, World Bank', WBU + 'SL.EMP.VULN.ZS', (0, 100)),
+    'youth': ('wb', 'SL.UEM.1524.ZS', 'ILO modelled estimates, World Bank', WBU + 'SL.UEM.1524.ZS', (0, 100)),
+    'health': ('wb', 'SH.XPD.GHED.GD.ZS', 'WHO, World Bank', WBU + 'SH.XPD.GHED.GD.ZS', (0, 30)),
+    'edu': ('wb', 'SE.XPD.TOTL.GD.ZS', 'UNESCO, World Bank', WBU + 'SE.XPD.TOTL.GD.ZS', (0, 30)),
+    'oop': ('wb', 'SH.XPD.OOPC.CH.ZS', 'WHO, World Bank', WBU + 'SH.XPD.OOPC.CH.ZS', (0, 100)),
+    'socprot': ('sdg', 'SI_COV_BENFTS', 'ILO, UN SDG database (1.3.1)', SDG, (0, 100)),
+    'co2pc': ('owid', 'co2_per_capita', 'Global Carbon Budget, Our World in Data', GCB, (0, 80)),
+    'co2cons': ('owid', 'consumption_co2_per_capita', 'Global Carbon Budget, Our World in Data', GCB, (0, 80)),
+    'co2cum': ('owid', 'share_global_cumulative_co2', 'Global Carbon Budget, Our World in Data', GCB, (0, 40)),
+    'relec': ('wb', 'EG.ELC.RNEW.ZS', 'IEA, World Bank', WBU + 'EG.ELC.RNEW.ZS', (0, 100)),
+}
+MODELLED = {'labsh', 'vuln', 'youth'}  # ILO model output for every country
+
+
+def get(url):
+    return urllib.request.urlopen(url, timeout=60).read()
+
+
+def fetch():
+    RAW.mkdir(parents=True, exist_ok=True)
+    jobs = [('owid-co2.csv', 'https://raw.githubusercontent.com/owid/co2-data/master/owid-co2-data.csv')]
+    for kind, code, *_ in IND.values():
+        if kind == 'wb':
+            jobs.append((code + '.json', f'https://api.worldbank.org/v2/country/all/indicator/{code}?format=json&per_page=20000&date={SINCE}:{datetime.date.today().year}'))
+        if kind == 'sdg':
+            jobs.append((code + '.json', f'https://unstats.un.org/sdgapi/v1/sdg/Series/Data?seriesCode={code}&pageSize=20000'))
+
+    def one(j):
+        (RAW / j[0]).write_bytes(get(j[1]))
+        return j[0], (RAW / j[0]).stat().st_size
+    with ThreadPoolExecutor(6) as p:
+        for r in p.map(one, jobs):
+            print(*r)
+
+
+def num(x):
+    try:
+        return float(x)
+    except (TypeError, ValueError):
+        return None
+
+
+def read_wb(code):
+    out = {}
+    pages, rows = json.loads((RAW / f'{code}.json').read_text())
+    assert pages['pages'] == 1, code
+    for r in rows:
+        if r['value'] is not None:
+            out.setdefault('WLD' if r['country']['id'] == '1W' else r['countryiso3code'], {})[int(r['date'])] = (r['value'], False)
+    return out
+
+
+def read_sdg(code, m49):
+    d = json.loads((RAW / f'{code}.json').read_text())
+    assert d['totalPages'] == 1, code
+    out = {}
+    for r in d['data']:
+        v, k = num(r['value']), 'WLD' if str(r['geoAreaCode']) == '1' else m49.get(str(r['geoAreaCode']).zfill(3))
+        if v is None or not k or r['dimensions'].get('Sex', 'BOTHSEX') != 'BOTHSEX':
+            continue
+        y, est = int(r['timePeriodStart']), 'modelled' in r['source'].lower()
+        old = out.setdefault(k, {}).get(y)
+        if old and old[0] != v and old[1] == est:
+            raise SystemExit(f'{code} {k} {y}: two values {old[0]} and {v}')
+        if not old or old[1]:  # a national figure goes before a modelled one
+            out[k][y] = (v, est)
+    return out
+
+
+def read_owid(col):
+    out = {}
+    with open(RAW / 'owid-co2.csv', encoding='utf-8') as f:
+        for r in csv.DictReader(f):
+            k = 'WLD' if r['country'] == 'World' else r['iso_code']
+            if k and int(r['year']) >= SINCE and num(r[col]) is not None:
+                out.setdefault(k, {})[int(r['year'])] = (num(r[col]), False)
+    return out
+
+
+def read_wid(iso2):
+    want = {IND[k][1]: k for k in IND if IND[k][0] == 'wid'}
+    out = {k: {} for k in want.values()}
+    z = zipfile.ZipFile(RAW / 'wid/wid_all_data.zip')
+    names = set(z.namelist())
+    for a2, iso3 in iso2.items():
+        n = f'WID_data_{a2}.csv'
+        if n not in names:
+            continue
+        got = {}
+        for line in io.TextIOWrapper(z.open(n), 'utf-8'):
+            if line[3:13] not in ('shweal992j', 'sptinc992j'):
+                continue
+            c = line.rstrip('\n').split(';')
+            k = want.get((c[1], c[2]))
+            if k and int(c[3]) >= SINCE:
+                got.setdefault(k, {})[int(c[3])] = (float(c[4]) * 100, num(c[7]))
+        inc = got.get('itop10', {})
+        if not inc or not max((q or 0) for _, q in inc.values()):
+            continue  # no national income data: the figures are copied from the region
+        for k, s in got.items():
+            out[k][iso3] = {y: (v, (q or 0) <= 1) for y, (v, q) in s.items()}
+    return out
+
+
+def build(out=ROOT / 'site/data/people.json'):
+    eco = json.loads((ROOT / 'site/data/economy.json').read_text(encoding='utf-8'))
+    iso = json.loads((ROOT / 'pipelines/economy/countries_iso.json').read_text(encoding='utf-8'))
+    m49 = {c['num'].zfill(3): c['iso3'] for c in iso if c.get('num')}
+    iso2 = {c['iso2']: c['iso3'] for c in iso if c.get('iso2')}
+    wid = read_wid(iso2)
+    y0, y1 = eco['years'][0], eco['years'][1]  # the charts share economy.json's years
+    res = {'updated': datetime.date.today().isoformat(), 'y0': y0, 'since': SINCE, 'ind': {}, 'countries': {}}
+    bad = []
+    for k, (kind, code, src, url, (lo, hi)) in IND.items():
+        s = wid[k] if kind == 'wid' else read_wb(code) if kind == 'wb' else read_sdg(code, m49) if kind == 'sdg' else read_owid(code)
+
+        def pack(ser):
+            ser = {y: v for y, v in ser.items() if SINCE <= y <= y1}
+            if not ser:
+                return None
+            dig = 3 if k == 'co2cum' else 2 if k in ('lrights', 'co2pc', 'co2cons') else 1
+            y = max([t for t in ser if not ser[t][1]] or ser)  # the latest real figure goes before a newer estimate
+            v = [round(ser[t][0], dig) if t in ser else None for t in range(y0, max(max(ser), y0) + 1)]
+            return {'l': [round(ser[y][0], dig), y, int(k in MODELLED or ser[y][1])], **({'v': v} if sum(x is not None for x in v) > 1 else {})}
+        w = pack(s.get('WLD', {}))
+        res['ind'][k] = {'src': src, 'url': url, **({'world': w['l'][:2]} if w and k != 'co2cum' else {})}
+        for name, c in eco['countries'].items():
+            ser = s.get(c['iso3'], {})
+            bad += [(k, name, y, round(v[0], 1)) for y, v in ser.items() if not lo <= v[0] <= hi]
+            p = pack({y: v for y, v in ser.items() if lo <= v[0] <= hi})
+            if p:
+                res['countries'].setdefault(name, {})[k] = p
+        n = [c[k]['l'] for c in res['countries'].values() if k in c]
+        ys = sorted(x[1] for x in n)
+        res['ind'][k]['n'] = len(n)
+        print(f"{k:8} {len(n):4} countries, years {ys[0]}-{ys[-1]} median {ys[len(ys) // 2]}, estimates {sum(x[2] for x in n)}, world {res['ind'][k].get('world')}")
+        assert len(n) >= 90, k
+    if bad:
+        print('left out, impossible values in the source:', bad)
+        assert len(bad) <= 10
+    pathlib.Path(out).write_text(json.dumps(res, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+    return res
+
+
+if __name__ == '__main__':
+    {'fetch': fetch, 'build': build}[sys.argv[1]]()

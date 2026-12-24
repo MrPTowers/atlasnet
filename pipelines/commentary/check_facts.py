@@ -1,5 +1,6 @@
 """Check that every fact's passage is really on its page.
 Usage: python3 pipelines/commentary/check_facts.py pipelines/commentary/facts/<id>.json ...
+kind 'data' = figures from site/data/people.json: `check` {country or World: figure} is compared with that file instead.
 A fact file is a list of {kind: fact|theory, claim, name, date, url, passage}. Prints one line per problem."""
 import concurrent.futures as cf
 import html
@@ -29,10 +30,18 @@ def squash(t):
 
 def main(files):
     rows = [(f, i, r) for f in files for i, r in enumerate(json.load(open(f)))]
+    bad = 0
+    pp = json.load(open('site/data/people.json')) if any(r.get('kind') == 'data' for _, _, r in rows) else None
+    for f, i, r in rows:
+        for n, v in (r.get('check') or {}).items() if r.get('kind') == 'data' else ():
+            now = pp['ind'][r['ind']].get('world', [None])[0] if n == 'World' else pp['countries'].get(n, {}).get(r['ind'], {}).get('l', [None])[0]
+            if now is None or abs(now - v) > (.051 if v >= 1 else .006):
+                bad += 1
+                print(f'{f.split("/")[-1]} #{i}: {n} is {now} in people.json, {v} in the text')
+    rows = [x for x in rows if x[2].get('kind') != 'data']
     urls = {r['url'] for _, _, r in rows}
     with cf.ThreadPoolExecutor(8) as ex:
         got = dict(zip(urls, ex.map(page, urls)))
-    bad = 0
     for f, i, r in rows:
         code, t = got[r['url']]
         why = None

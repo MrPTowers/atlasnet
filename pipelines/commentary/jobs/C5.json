@@ -1,0 +1,59 @@
+[
+ {
+  "id": "us-intervention-in-venezuela",
+  "out": "pipelines/commentary/facts/us-intervention-in-venezuela.json",
+  "size": "full",
+  "focus": "attack of 3 January 2026, deaths, oil control, sanctions, Maduro trial, current government, unions, latest state",
+  "reuse": [
+   "pipelines/commentary/facts/gov-venezuela.json"
+  ]
+ },
+ {
+  "id": "colombia-eln-embf-farc-emc",
+  "out": "pipelines/commentary/facts/colombia-eln-embf-farc-emc.json",
+  "size": "full",
+  "focus": "land concentration, paramilitaries, banana companies (Chiquita verdict), Catatumbo 2025, social leaders killed, talks and new government 2026, US strikes",
+  "reuse": [
+   "pipelines/commentary/facts/gov-colombia.json"
+  ]
+ },
+ {
+  "id": "yemen-stc-offensive-and-government-counter-offensive-2025-2026",
+  "out": "pipelines/commentary/facts/yemen-stc-offensive-and-government-counter-offensive-2025-2026.json",
+  "size": "short",
+  "focus": "UAE and Saudi rivalry, Hadramawt oil, STC fate in 2026, South Yemen's socialist past, wages",
+  "reuse": [
+   "pipelines/commentary/facts/gov-yemen.json",
+   "pipelines/commentary/facts/yemen-houthis-vs-government-plc-forces.json"
+  ]
+ },
+ {
+  "id": "united-kingdom-and-united-states-vs-houthi-run-government-of-yemen-north-yemen",
+  "out": "pipelines/commentary/facts/united-kingdom-and-united-states-vs-houthi-run-government-of-yemen-north-yemen.json",
+  "size": "short",
+  "focus": "US/UK strikes 2024-25, Ras Isa port and migrant detention centre deaths, cost, May 2025 truce, Gaza link",
+  "reuse": [
+   "pipelines/commentary/facts/yemen-houthis-vs-government-plc-forces.json",
+   "pipelines/commentary/facts/gov-yemen.json"
+  ]
+ },
+ {
+  "id": "israel-and-yemen-houthi-controlled-yemen-strikes-and-missile-attacks",
+  "out": "pipelines/commentary/facts/israel-and-yemen-houthi-controlled-yemen-strikes-and-missile-attacks.json",
+  "size": "short",
+  "focus": "Israeli strikes on Hodeidah port, Sanaa airport, journalists; Houthi attacks on ships and crews; 2026",
+  "reuse": [
+   "pipelines/commentary/facts/yemen-houthis-vs-government-plc-forces.json",
+   "pipelines/commentary/facts/gov-yemen.json"
+  ]
+ },
+ {
+  "id": "iran-sistan-and-baluchestan-insurgency-jaish-al-adl",
+  "out": "pipelines/commentary/facts/iran-sistan-and-baluchestan-insurgency-jaish-al-adl.json",
+  "size": "short",
+  "focus": "poverty, fuel porters, Zahedan massacre 2022, executions of Baluch, attacks by the group and its new coalition, 2026",
+  "reuse": [
+   "pipelines/commentary/facts/gov-iran.json"
+  ]
+ }
+]

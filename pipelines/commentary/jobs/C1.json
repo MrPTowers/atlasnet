@@ -1,0 +1,59 @@
+[
+ {
+  "id": "western-sahara",
+  "out": "pipelines/commentary/facts/western-sahara.json",
+  "size": "full",
+  "focus": "phosphates, fishing, EU trade, Morocco's wall, Polisario, 2025-26 Security Council texts",
+  "reuse": [
+   "pipelines/commentary/facts/gov-western-sahara.json",
+   "pipelines/commentary/facts/gov-morocco.json"
+  ]
+ },
+ {
+  "id": "cyprus-turkish-military-presence-in-the-north",
+  "out": "pipelines/commentary/facts/cyprus-turkish-military-presence-in-the-north.json",
+  "size": "short",
+  "focus": "1974, British bases, AKEL and Turkish Cypriot unions, bicommunal movement, 2025-26 talks",
+  "reuse": [
+   "pipelines/commentary/facts/gov-cyprus.json"
+  ]
+ },
+ {
+  "id": "abkhazia-and-south-ossetia-georgia",
+  "out": "pipelines/commentary/facts/abkhazia-and-south-ossetia-georgia.json",
+  "size": "short",
+  "focus": "Russian bases, displaced Georgians, Abkhaz protests over Russian investment, NATO promise of 2008",
+  "reuse": [
+   "pipelines/commentary/facts/gov-georgia.json"
+  ]
+ },
+ {
+  "id": "transnistria-moldova",
+  "out": "pipelines/commentary/facts/transnistria-moldova.json",
+  "size": "short",
+  "focus": "Russian troops, gas crisis of 2025, Sheriff company, workers' living conditions",
+  "reuse": [
+   "pipelines/commentary/facts/gov-moldova.json"
+  ]
+ },
+ {
+  "id": "israel-syria",
+  "out": "pipelines/commentary/facts/israel-syria.json",
+  "size": "full",
+  "focus": "Golan occupation since 1967, settlements, land taken since December 2024, strikes, water, Druze residents, 2026 talks",
+  "reuse": [
+   "pipelines/commentary/facts/gov-syria.json",
+   "pipelines/commentary/facts/gov-israel.json"
+  ]
+ },
+ {
+  "id": "black-spark-sabotage-campaign-in-russia",
+  "out": "pipelines/commentary/facts/black-spark-sabotage-campaign-in-russia.json",
+  "size": "short",
+  "focus": "what is known of the group, its leader, refineries hit; Russian anti-war resistance, desertion, prisoners, left groups",
+  "reuse": [
+   "pipelines/commentary/facts/gov-russia.json",
+   "pipelines/commentary/facts/russia-ukraine-war.json"
+  ]
+ }
+]

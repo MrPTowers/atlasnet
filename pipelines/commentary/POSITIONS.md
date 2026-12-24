@@ -15,3 +15,14 @@ Applies to every commentary, news stories included. Facts stay sourced whatever 
 - **Ukraine**: its people's right to defend themselves upheld; the government criticised for labour laws, privatisation, party bans and dependence on NATO.
 - **Taiwan**: against US arming and any war; the question belongs to the people on both sides of the strait; focus on its workers and chip capital.
 - **Colonies and territories**: independence for all of them, whatever earlier referendums said (their results are still stated correctly). Hong Kong and Macao are not treated as colonies: they are part of China, so the China line applies (the writer's reading, told to MrPTowers).
+
+## Minor and frozen conflicts (2026-12-23)
+
+- **Communist guerrillas in India (CPI-Maoist) and the Philippines (NPA)**: fully supportive; defended as revolutionary movements, armed resistance included. Killings of civilians are stated as facts and not endorsed; no call to join, fund or arm anyone.
+- **Colombia (ELN, FARC dissidents)**: the roots (land theft, paramilitaries) explained, today's groups criticised for drug and mining money and for killing social leaders. Peace with land reform.
+- **Kurds (Turkey, Syria, Iran)**: right to decide their future, armed resistance included; the alliance with Washington and any US or Israeli use of Kurdish groups criticised.
+- **Separatist conflicts** (Kashmir, West Papua, Ambazonia, Biafra, Cabinda, Patani, India's northeast): independence for all. Armed groups' abuses of civilians still stated.
+- **Jihadist insurgencies**: the main weight on the West (wars, plunder, Gulf allies) and on the states it props up. Only links a source supports; the groups' killings of the poor are stated and never excused.
+- **Abkhazia, South Ossetia, Transnistria**: all troops out, against Russian garrisons and NATO expansion alike; the peoples decide, refugees included.
+- **Black Spark**: Russians have every reason to oppose the war; strikes, refusal and desertion are the way, a secret group tied to Ukraine's services isn't a workers' movement.
+- **Length**: about 250 words (`full`) or 150 (`short`); batches go live once checked.

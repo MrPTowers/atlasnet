@@ -36,7 +36,7 @@ def load(browser, docs=(), meta=None, mode='ok', size=(1440, 900), **kw):  # noq
     pg.goto(T.URL)
     pg.wait_for_function('document.querySelector("#boot")&&document.querySelector("#boot").classList.contains("gone")', timeout=60000)
     pg.wait_for_timeout(300)
-    r = {'days': pg.evaluate('__atlas.S.news.days.map(d=>d.date)'), 'list': pg.inner_text('#brief'), 'opts': pg.evaluate('document.querySelectorAll("#day option").length'),
+    r = {'days': pg.evaluate('__atlas.S.news.days.map(d=>d.date)'), 'list': pg.inner_text('#brief'), 'day': pg.inner_text('#day'),
          'boot': pg.evaluate('document.querySelector("#boot").textContent'), 'upd': pg.evaluate('document.querySelector("#upd").textContent'), 'errors': pg.errors,
          'x': pg.evaluate('window.__x===undefined')}
     ctx.close()
@@ -49,13 +49,13 @@ SAVED = [d['date'] for d in FEED['days']]
 @pytest.mark.parametrize('size', [(1440, 900), (390, 844)], ids=['desktop', 'phone'])
 def test_quick_new_day_and_replaced_day(browser, size):  # noqa: F811
     r = load(browser, [day('2027-01-05', 'A brand new day'), day(SAVED[0], 'A corrected story')], {'updated': '2027-01-06T00:15:00Z'}, size=size)
-    assert r['errors'] == [] and r['days'] == ['2027-01-05'] + SAVED and r['opts'] == len(SAVED) + 1
+    assert r['errors'] == [] and r['days'] == ['2027-01-05'] + SAVED and 'JAN 5' in r['day']
     assert 'A brand new day' in r['list'] and r['upd'].startswith('8:15') and 'Live feed · 2 days' in r['boot']
 
 
 def test_quick_newest_seven_days_and_unknown_category(browser):  # noqa: F811
     r = load(browser, [day(f'2027-01-{i:02}', f'Day {i}', cat='sports') for i in range(1, 10)])
-    assert r['errors'] == [] and r['days'] == [f'2027-01-{i:02}' for i in range(9, 2, -1)] and 'Day 9' in r['list']
+    assert r['errors'] == [] and r['days'] == [f'2027-01-{i:02}' for i in range(9, 2, -1)] + SAVED and 'Day 9' in r['list']
 
 
 def test_quick_markup_in_a_story_is_text(browser):  # noqa: F811

@@ -1,0 +1,59 @@
+[
+ {
+  "id": "ethiopia-oromo-liberation-army-insurgency",
+  "out": "pipelines/commentary/facts/ethiopia-oromo-liberation-army-insurgency.json",
+  "size": "full",
+  "focus": "Oromo land grabs and 2014-18 protests, mass killings by both, kidnappings, investment farms, 2026",
+  "reuse": [
+   "pipelines/commentary/facts/gov-ethiopia.json",
+   "pipelines/commentary/facts/ethiopia-amhara-conflict-fano.json"
+  ]
+ },
+ {
+  "id": "ethiopia-benishangul-gumuz",
+  "out": "pipelines/commentary/facts/ethiopia-benishangul-gumuz.json",
+  "size": "short",
+  "focus": "GERD dam, land leases, displacement, massacres, 2025-26",
+  "reuse": [
+   "pipelines/commentary/facts/gov-ethiopia.json"
+  ]
+ },
+ {
+  "id": "dr-congo-adf-islamic-state-insurgency",
+  "out": "pipelines/commentary/facts/dr-congo-adf-islamic-state-insurgency.json",
+  "size": "short",
+  "focus": "massacres in Beni, Ituri and Lubero, Ugandan army and trade, gold and cocoa, 2026",
+  "reuse": [
+   "pipelines/commentary/facts/gov-dr-congo.json",
+   "pipelines/commentary/facts/dr-congo-afc-m23-conflict.json"
+  ]
+ },
+ {
+  "id": "katanga-mai-mai-insurgency-dr-congo",
+  "out": "pipelines/commentary/facts/katanga-mai-mai-insurgency-dr-congo.json",
+  "size": "short",
+  "focus": "cobalt and copper, Belgian role in 1960 secession, Gedeon Kyungu, displaced, 2026 if any",
+  "reuse": [
+   "pipelines/commentary/facts/gov-dr-congo.json"
+  ]
+ },
+ {
+  "id": "rwanda-vs-fdlr-foca-democratic-forces-for-the-liberation-of-rwanda",
+  "out": "pipelines/commentary/facts/rwanda-vs-fdlr-foca-democratic-forces-for-the-liberation-of-rwanda.json",
+  "size": "short",
+  "focus": "genocide of 1994 and France's role, FDLR abuses, Rwanda's use of it, Washington accord 2025-26",
+  "reuse": [
+   "pipelines/commentary/facts/gov-rwanda.json",
+   "pipelines/commentary/facts/dr-congo-afc-m23-conflict.json"
+  ]
+ },
+ {
+  "id": "cabinda-separatist-conflict-flec-fac",
+  "out": "pipelines/commentary/facts/cabinda-separatist-conflict-flec-fac.json",
+  "size": "short",
+  "focus": "oil and Chevron, 1975 exclusion, poverty, arrests of activists, 2025-26 attacks",
+  "reuse": [
+   "pipelines/commentary/facts/gov-angola.json"
+  ]
+ }
+]

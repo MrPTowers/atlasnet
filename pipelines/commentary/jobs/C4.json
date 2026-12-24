@@ -1,0 +1,59 @@
+[
+ {
+  "id": "indonesia-opm-papua-conflict",
+  "out": "pipelines/commentary/facts/indonesia-opm-papua-conflict.json",
+  "size": "full",
+  "focus": "1969 Act of Free Choice, Freeport Grasberg, Merauke food estate, troops, displaced, protests 2026, TPNPB killings of civilians",
+  "reuse": [
+   "pipelines/commentary/facts/gov-indonesia.json"
+  ]
+ },
+ {
+  "id": "thailand-brn-led-insurgency-in-the-deep-south",
+  "out": "pipelines/commentary/facts/thailand-brn-led-insurgency-in-the-deep-south.json",
+  "size": "short",
+  "focus": "Patani annexation 1909, Tak Bai 2004, emergency law, 2026 talks, poverty, BRN attacks on civilians",
+  "reuse": [
+   "pipelines/commentary/facts/gov-thailand.json"
+  ]
+ },
+ {
+  "id": "afghanistan-pakistan-border-conflict",
+  "out": "pipelines/commentary/facts/afghanistan-pakistan-border-conflict.json",
+  "size": "full",
+  "focus": "fighting and air strikes 2025-26, Durand Line, border closure and traders, expulsion of Afghan refugees, US war legacy",
+  "reuse": [
+   "pipelines/commentary/facts/gov-afghanistan.json",
+   "pipelines/commentary/facts/gov-pakistan.json",
+   "pipelines/commentary/facts/pakistan-hgb-imp-ttp.json"
+  ]
+ },
+ {
+  "id": "afghanistan-national-resistance-front-insurgency",
+  "out": "pipelines/commentary/facts/afghanistan-national-resistance-front-insurgency.json",
+  "size": "short",
+  "focus": "Panjshir, Taliban abuses, NRF leaders and foreign ties, warlords of the US era, women",
+  "reuse": [
+   "pipelines/commentary/facts/gov-afghanistan.json"
+  ]
+ },
+ {
+  "id": "afghanistan-vs-islamic-state-iskp",
+  "out": "pipelines/commentary/facts/afghanistan-vs-islamic-state-iskp.json",
+  "size": "short",
+  "focus": "origins, US war and bombing, attacks on Hazaras, 2026",
+  "reuse": [
+   "pipelines/commentary/facts/gov-afghanistan.json"
+  ]
+ },
+ {
+  "id": "pakistan-is",
+  "out": "pipelines/commentary/facts/pakistan-is.json",
+  "size": "short",
+  "focus": "ISKP attacks in Pakistan, Shia and party rallies hit, Zia-era and CIA backing of jihadists, 2026",
+  "reuse": [
+   "pipelines/commentary/facts/gov-pakistan.json",
+   "pipelines/commentary/facts/pakistan-hgb-imp-ttp.json"
+  ]
+ }
+]

@@ -1,0 +1,49 @@
+[
+ {
+  "kind": "data",
+  "ind": "health",
+  "claim": "Public health spending, % of GDP.",
+  "name": "WHO, World Bank",
+  "date": "",
+  "url": "https://data.worldbank.org/indicator/SH.XPD.GHED.GD.ZS",
+  "passage": "",
+  "check": {
+   "Cuba": 7.8,
+   "Dominican Republic": 2.9,
+   "Haiti": 0.3
+  }
+ },
+ {
+  "kind": "data",
+  "ind": "oop",
+  "claim": "Share of health spending paid by patients.",
+  "name": "WHO, World Bank",
+  "date": "",
+  "url": "https://data.worldbank.org/indicator/SH.XPD.OOPC.CH.ZS",
+  "passage": "",
+  "check": {
+   "Bangladesh": 79.3,
+   "Nigeria": 71.9
+  }
+ },
+ {
+  "kind": "fact",
+  "claim": "In 2022, 1.6 billion people lived in poverty or were pushed deeper into it by out-of-pocket health costs.",
+  "name": "WHO: Universal health coverage",
+  "date": "",
+  "url": "https://www.who.int/news-room/fact-sheets/detail/universal-health-coverage-(uhc)",
+  "passage": "including 1.6 billion people living in poverty or pushed deeper into it due to out-of-pocket health expenses"
+ },
+ {
+  "kind": "data",
+  "ind": "socprot",
+  "claim": "People covered by at least one social protection benefit.",
+  "name": "ILO, UN SDG database (1.3.1)",
+  "date": "",
+  "url": "https://unstats.un.org/sdgs/dataportal/database",
+  "passage": "",
+  "check": {
+   "World": 52.4
+  }
+ }
+]

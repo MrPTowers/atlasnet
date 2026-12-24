@@ -1,0 +1,57 @@
+[
+ {
+  "id": "turkey-pkk",
+  "out": "pipelines/commentary/facts/turkey-pkk.json",
+  "size": "full",
+  "focus": "PKK dissolution and disarmament, peace commission, laws in 2026, history of repression, village destruction, DEM party, workers",
+  "reuse": [
+   "pipelines/commentary/facts/gov-turkey.json"
+  ]
+ },
+ {
+  "id": "syria-sdf",
+  "out": "pipelines/commentary/facts/syria-sdf.json",
+  "size": "full",
+  "focus": "2026 fighting and agreement with Damascus, oil and wheat in the northeast, US troops and alliance, women's and council structures, abuses by both",
+  "reuse": [
+   "pipelines/commentary/facts/gov-syria.json"
+  ]
+ },
+ {
+  "id": "iran-kurdistan",
+  "out": "pipelines/commentary/facts/iran-kurdistan.json",
+  "size": "short",
+  "focus": "PJAK/KDPI clashes 2026, kolbar porters, executions, US or Israeli contacts with Kurdish groups",
+  "reuse": [
+   "pipelines/commentary/facts/gov-iran.json",
+   "pipelines/commentary/facts/iran-israel-united-states-war.json"
+  ]
+ },
+ {
+  "id": "syria-military-council-for-the-liberation-of-syria-conflict",
+  "out": "pipelines/commentary/facts/syria-military-council-for-the-liberation-of-syria-conflict.json",
+  "size": "short",
+  "focus": "insurgency by former Assad officers, massacres of Alawites March 2025, 2026 state",
+  "reuse": [
+   "pipelines/commentary/facts/gov-syria.json"
+  ]
+ },
+ {
+  "id": "syria-is",
+  "out": "pipelines/commentary/facts/syria-is.json",
+  "size": "short",
+  "focus": "origins in the Iraq war and US prisons, prisons and camps, 2026 attacks, coalition civilian deaths (Raqqa)",
+  "reuse": [
+   "pipelines/commentary/facts/gov-syria.json"
+  ]
+ },
+ {
+  "id": "islamic-state-insurgency-in-iraq",
+  "out": "pipelines/commentary/facts/islamic-state-insurgency-in-iraq.json",
+  "size": "short",
+  "focus": "2003 invasion, Camp Bucca, de-Baathification, Mosul civilian deaths, US troops 2026",
+  "reuse": [
+   "pipelines/commentary/facts/gov-iraq.json"
+  ]
+ }
+]

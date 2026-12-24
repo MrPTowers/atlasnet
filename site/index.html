@@ -61,7 +61,7 @@ header{position:fixed;top:0;left:0;right:0;height:var(--top);display:flex;align-
 #findl{position:absolute;top:calc(100% + 6px);left:0;right:0;min-width:220px;max-height:min(60vh,340px);overflow-y:auto;margin:0;padding:4px;list-style:none;background:rgba(18,11,11,.97);border:1px solid var(--line);border-radius:6px;font:12px "IBM Plex Mono",monospace;z-index:30}
 #findl[hidden]{display:none}#findl li{padding:7px 9px;border-radius:4px;cursor:pointer;color:var(--ink)}#findl li small{color:var(--dim);margin-left:6px}
 #findl li[aria-selected=true]{background:rgba(207,31,46,.24);color:var(--redl)}#findl .none{color:var(--dim);cursor:default}
-@media (max-width:480px){header{padding:0 10px;gap:8px}.ctrl{gap:5px}.brand{gap:6px}.brand b{letter-spacing:.1em;font-size:13px;line-height:1.15}.brand b i{display:block}.brand svg{width:13px;height:13px}.ctrl>*{flex:none}.ctrl select#mode,.ctrl select#day{padding:0 0 0 6px;font-size:11px;letter-spacing:-.02em}.ctrl{flex:1;min-width:0;justify-content:flex-end}.ctrl select#mode{flex:0 1 84px;min-width:0;max-width:none}.ctrl select#day{width:104px}}
+@media (max-width:480px){header{padding:0 10px;gap:8px}.ctrl{gap:5px}.brand{gap:6px}.brand b{letter-spacing:.1em;font-size:13px;line-height:1.15}.brand b i{display:block}.brand svg{width:13px;height:13px}.ctrl>*{flex:none}.ctrl select#mode,.ctrl #day{padding:0 0 0 6px;font-size:11px;letter-spacing:-.02em}.ctrl{flex:1;min-width:0;justify-content:flex-end}.ctrl select#mode{flex:0 1 84px;min-width:0;max-width:none}.ctrl #day{padding-right:6px}}
 @media (max-width:760px){#find{width:34px;padding:0;background-position:50% 50%;color:transparent;cursor:pointer}#find::placeholder{color:transparent}
  .find.open{position:fixed;top:7px;left:8px;right:8px;z-index:31}.find.open #find{width:100%;padding:0 10px 0 30px;background-position:10px 50%;color:var(--ink);background-color:rgba(18,11,11,.98)}.find.open #find::placeholder{color:var(--dim)}}
 .armscr{margin-top:14px;font-size:10px;line-height:1.4}.armscr a{color:inherit;text-decoration:underline}
@@ -69,6 +69,20 @@ header{position:fixed;top:0;left:0;right:0;height:var(--top);display:flex;align-
 #settings[hidden]{display:none}#settings>b{font-weight:600;letter-spacing:.1em;color:var(--dim)}
 #settings .srow{display:flex;flex-direction:column;gap:6px}#settings .srow.h{flex-direction:row;justify-content:space-between;align-items:center}#settings .srow[hidden]{display:none}
 #settings label{display:flex;gap:8px;align-items:center;cursor:pointer}#settings input{accent-color:var(--redl);margin:0}
+/* news calendar (NCAL): month grid from the date button, News mode only */
+#day::after{content:"▾";margin-left:8px;color:var(--dim)}#day[aria-expanded=true]{border-color:var(--redl)}
+#ncal{position:fixed;top:calc(var(--top) + 6px);right:100px;width:292px;padding:10px 12px 12px;background:rgba(18,11,11,.97);border:1px solid var(--line);border-radius:6px;font:12px "IBM Plex Mono",monospace;color:var(--ink);z-index:30}
+#ncal[hidden]{display:none}
+.ncalh{display:flex;align-items:center;justify-content:space-between}.ncalh b{font-weight:600;letter-spacing:.1em}
+.ncalh button{width:38px;height:38px;font-size:20px;line-height:1;border-radius:6px}.ncalh button:hover:not(:disabled){background:rgba(255,255,255,.07)}.ncalh button:disabled{color:var(--faint);opacity:.5;cursor:default}
+.ncalg{display:grid;grid-template-columns:repeat(7,1fr);gap:2px}.ncalw{margin:4px 0;color:var(--dim);font-size:10px;text-align:center}
+.ncalg button{height:38px;border-radius:5px;border:1px solid transparent;background:rgba(255,255,255,.07);font-weight:500}
+.ncalg button:hover{background:rgba(207,31,46,.24)}
+.ncalg button[aria-disabled=true]{background:none;color:var(--faint);font-weight:400;cursor:default}
+.ncalg button.today{border-color:var(--dim)}
+.ncalg button[aria-pressed=true]{background:var(--redl);color:#120b0b;font-weight:600}
+.ncalf{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:10px;color:var(--dim);font-size:11px}
+@media (max-width:760px){#day{flex:none}#day .dw{display:none}#day::after{margin-left:5px}#ncal{right:8px;width:min(320px,calc(100vw - 16px))}.ncalg button,.ncalh button{height:42px}}
 select,.btn{white-space:nowrap;height:34px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--ink);border-radius:6px;padding:0 10px;font:12px "IBM Plex Mono",monospace}
 .btn[aria-pressed=true]{border-color:var(--redl);color:var(--redl)}
 /* panels */
@@ -172,6 +186,10 @@ body.elon .legend{pointer-events:auto}
 .item.er .bar{height:16px;width:4px;border-radius:2px;background:var(--c)}.ern{font:11px "IBM Plex Mono",monospace;color:var(--dim)}.ert{font-size:13px}.item.er b{font:500 12px "IBM Plex Mono",monospace}
 .elg{display:flex;flex-direction:column;gap:5px;min-width:220px;background:rgba(8,11,15,.72);border:1px solid var(--line);border-radius:8px;padding:8px 10px}
 .elg b{color:var(--ink);font-weight:500}.eramp{height:8px;border-radius:2px}.elr{display:flex;justify-content:space-between}.elg .end{display:inline-flex;align-items:center;gap:5px}.elg .end i{width:8px;height:8px;border-radius:2px;background:#5b636b;border:1px solid #8b939c}
+/* PEOPLE & PLANET */
+.ppg{margin:12px 0 0;font:500 12px "IBM Plex Mono",monospace;color:var(--dim)}.tl.pp{border-left:4px solid var(--c);text-align:left;font:inherit;color:inherit;background:none;cursor:pointer}.tl.pp:hover{background:rgba(255,255,255,.05)}.tl.pp small{display:flex;flex-wrap:wrap;gap:2px 8px}.tl.pp small .rk{margin:0}.tl.pp .ppw{flex-basis:100%}
+.ppi{padding:10px 14px;border-bottom:1px solid var(--line);font-size:13px;line-height:1.5}.ppi p{margin:0 0 6px}.ppi .s{font:11px/1.5 "IBM Plex Mono",monospace;color:var(--dim)}.ppi .s a{color:var(--dim)}.ppi .cmt{margin:8px 0 0}
+.ppc summary,.ppt summary{cursor:pointer;padding:6px 0;font:500 12px "IBM Plex Mono",monospace;color:var(--redl)}.item.er b{text-align:right}.ppi .cmt .ck small{white-space:nowrap}@media (min-width:761px){.ppi .cmt{max-height:34vh;overflow-y:auto}}.item.er b small{display:block;font:10px "IBM Plex Mono",monospace;color:var(--dim)}
 body.econ #count{opacity:.4}
 /* conflict mode: list by tier, dossier */
 body.conf #count{opacity:.4}
@@ -215,6 +233,7 @@ canvas.chart{width:100%;height:120px;display:block;margin:4px 0 8px}
 .alt{display:flex;align-items:center;gap:10px}.alt .btn{width:34px;padding:0;height:28px}.alt b{font:600 18px/1 "IBM Plex Mono",monospace;color:var(--ink);width:52px}.alt input{flex:1;accent-color:var(--redl)}
 @media (max-width:760px){body.ally .legend{display:flex;left:12px;right:12px;bottom:calc(var(--tick) + 66px)}body.ally #brief.up~.legend,body.ally.sideopen .legend{display:none}body.ally .alg{width:100%}body.ally .alk{display:none}}
 @media (max-width:760px){.seg button{padding:0 8px}#mode{width:auto;max-width:24vw}body.econ .legend{display:flex;left:12px;right:12px;bottom:calc(var(--tick) + 66px)}body.econ #brief.up~.legend{display:none}body.econ .elg{min-width:0;width:100%}body.econ.sideopen .legend{display:none}#ind{max-width:44vw}}
+@media (max-width:480px){.ctrl select#ind{flex:1 1 60px;max-width:none;min-width:60px;padding:0 0 0 6px;font-size:11px}body.econ .ctrl select#mode{flex:0 0 80px;max-width:none}}
 .ctab{width:100%;border-collapse:collapse;font-size:14px}.ctab td{padding:6px 0;border-bottom:1px solid var(--line)}.ctab td:first-child{color:var(--dim);font:12px "IBM Plex Mono",monospace;width:8.5em}
 .coord{font:12px "IBM Plex Mono",monospace;color:var(--dim)}
 .empty{color:var(--dim);padding:18px 0;font-size:14px}
@@ -287,11 +306,16 @@ body.sideopen .legend{right:calc(var(--right) + 30px)}.legend span{display:inlin
   <span class="x">updated <b id="upd">—</b></span>
  </div>
  <div class="ctrl">
-  <label class="mono" for="day" style="position:absolute;left:-9999px">Day</label>
   <div class="find"><input id="find" type="search" placeholder="Search country" aria-label="Search for a country" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="findl" aria-autocomplete="list"><ul id="findl" role="listbox" aria-label="Matching countries" hidden></ul></div>
   <select id="mode" aria-label="Globe mode"><option value="news">News</option><option value="econ">Economy</option><option value="ally">Alliances</option><option value="conf">Conflict</option></select>
   <select id="ind" aria-label="Economy indicator" hidden></select>
-  <select id="day" aria-label="Choose a day from the last 7 days"></select>
+  <button class="btn" id="day" aria-haspopup="dialog" aria-expanded="false" aria-controls="ncal"></button>
+  <div id="ncal" role="dialog" aria-label="Choose a briefing day" hidden>
+   <div class="ncalh"><button id="ncalprev" aria-label="Previous month">‹</button><b id="ncalm" aria-live="polite"></b><button id="ncalnext" aria-label="Next month">›</button></div>
+   <div class="ncalg ncalw" aria-hidden="true"><span>SU</span><span>MO</span><span>TU</span><span>WE</span><span>TH</span><span>FR</span><span>SA</span></div>
+   <div class="ncalg" id="ncalg"></div>
+   <div class="ncalf"><span id="ncalst" role="status"></span><button class="btn" id="ncallast">Latest</button></div>
+  </div>
   <button class="btn" id="calb" aria-label="Upcoming elections" title="Upcoming elections" aria-expanded="false" aria-controls="cal"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="1.7" y="3" width="12.6" height="11.3" rx="1.5"/><path d="M1.7 6.6h12.6M5 1.2v3.2M11 1.2v3.2M5.4 10.4l1.8 1.7 3.4-3.4"/></svg></button>
   <div id="cal" role="dialog" aria-label="Upcoming elections" hidden><div class="calh"><b>UPCOMING ELECTIONS</b><button class="close" id="calx" aria-label="Close">×</button></div><div id="call"></div></div>
   <button class="btn" id="gear" aria-label="Settings" aria-expanded="false" aria-controls="settings">⚙</button>
@@ -1012,9 +1036,9 @@ const CAL={d:null,loading:false,all:false,TO:'2028-12-31',M:['Jan','Feb','Mar','
  open(on){$('#cal').hidden=!on;$('#calb').setAttribute('aria-expanded',on);if(on){CAL.render();$('#call').scrollTop=0}}};
 /* Socialist commentary: editorial opinion kept apart from the data layer. data/commentary/<area>.json = {updated, items:{key:{text, sources:[{name,url}], date}}};
    news stories carry s.commentary in the same shape. [n] in text links to sources[n-1]; a block whose markers point past its sources is not shown (every fact must be cited). */
-const CMT={politics:null,conflicts:null,alliances:null,loading:{}};
+const CMT={politics:null,conflicts:null,alliances:null,economy:null,loading:{}};
 async function loadCmt(a){if(CMT[a]||CMT.loading[a])return;CMT.loading[a]=true;try{const r=await fetch('data/commentary/'+a+'.json');CMT[a]=r.ok?await r.json():{items:{}}}catch(e){CMT[a]={items:{}}}
- if(a==='politics'&&S.country&&S.ctab==='politics')openCountry(S.country,false);if(a==='conflicts'&&S.conf&&S.conf.sel&&$('#sidehead').textContent==='CONFLICT'&&CONF&&CONF.byId[S.conf.sel]){const t=$('#card').scrollTop;$('#card').innerHTML=confCardHTML(CONF.byId[S.conf.sel]);$('#card').scrollTop=t}
+ if(a==='economy'&&S.mode==='econ'&&IND[S.ind].pp)renderList();if(a==='politics'&&S.country&&S.ctab==='politics')openCountry(S.country,false);if(a==='conflicts'&&S.conf&&S.conf.sel&&$('#sidehead').textContent==='CONFLICT'&&CONF&&CONF.byId[S.conf.sel]){const t=$('#card').scrollTop;$('#card').innerHTML=confCardHTML(CONF.byId[S.conf.sel]);$('#card').scrollTop=t}
  if(a==='alliances'&&S.ally&&S.ally.sel&&!S.country&&(CMT[a].items||{})[S.ally.sel]){const t=$('#card').scrollTop;allyRenderGroup();$('#card').scrollTop=t}}
 function cmtOk(c){if(!c||!c.text)return false;const n=(c.sources||[]).length;const refs=[...String(c.text).matchAll(/\[(\d+)\]/g)].map(m=>+m[1]);return refs.every(i=>i>=1&&i<=n)&&(c.sources||[]).every(x=>x&&/^https?:\/\//.test(x.url||''))}
 function cmtHTML(c){if(!cmtOk(c))return '';const src=c.sources||[];
@@ -1131,7 +1155,8 @@ addEventListener('keydown',e=>{if(e.key==='Escape'&&sideOn())closeSide()});
 let ECO=null,ecoLoading=false;S.mode='news';S.ind='gdppc';
 function newsMode(){return S.mode==='news'}
 try{S.ecoPPP=localStorage.getItem('atlas-ecoppp')==='1';S.ecoCmp=localStorage.getItem('atlas-ecocmp')||'region'}catch(e){S.ecoPPP=false;S.ecoCmp='region'}
-async function loadEco(){if(ECO||ecoLoading)return;ecoLoading=true;try{const r=await fetch('data/economy.json');ECO=r.ok?await r.json():{countries:{},agg:{}}}catch(e){ECO={countries:{},agg:{}}}ecoLoading=false;
+async function loadEco(){if(ECO||ecoLoading)return;ecoLoading=true;let E0;const pq=fetch('data/people.json').then(r=>r.ok?r.json():null).catch(()=>null);try{const r=await fetch('data/economy.json');E0=r.ok?await r.json():{countries:{},agg:{}}}catch(e){E0={countries:{},agg:{}}}
+ const pp=await pq;if(pp){E0.pp=pp;for(const [n,v] of Object.entries(pp.countries))if(E0.countries[n])E0.countries[n].pp=v}ECO=E0;ecoLoading=false;
  if(S.mode==='econ'){drawPolys();renderList();renderFilters()}if(S.country&&S.ctab==='economy')openCountry(S.country,false);if(S.ally&&S.ally.sel&&!S.country)allyRenderGroup()}
 const nf=(x,d=0)=>x==null?'—':Number(x).toLocaleString('en-US',{maximumFractionDigits:d,minimumFractionDigits:d});
 const fBn=b=>b==null?'—':Math.abs(b)>=1000?'$'+nf(b/1000,2)+'T':Math.abs(b)>=1?'$'+nf(b,Math.abs(b)<10?1:0)+'B':'$'+nf(b*1000,0)+'M';
@@ -1154,20 +1179,58 @@ const IND={
  price:{n:'Price level (US = 100)',f:v=>v==null?'—':nf(v,0),t:'seq',d:[10,150],g:e=>e.priceLevel&&e.priceLevel.v},
  policy:{n:'Central bank policy rate',f:fPct,t:'seq',d:[0,25],g:e=>e.policy&&e.policy.rate},
  rating:{n:'S&P credit rating',f:v=>v==null?'—':RATING[RATING.length-v],t:'seq',d:[1,23],g:e=>e.rating&&e.rating.sp?rScore(e.rating.sp.r):null}};
+/* PEOPLE & PLANET: 16 indicators from data/people.json (pipelines/economy/people_build.py), put on each country as e.pp by loadEco.
+   bad: 1 = a high value is worse for people, -1 = a low value is; it sets the colour (red = worse) and the order (worst first).
+   n = name, s = short name on the tile, h = what it measures and what to watch out for. */
+const fT=v=>v==null?'—':nf(v,v<10?2:1)+' t',PPG={ineq:'Inequality',labour:'Labour',social:'Social',climate:'Climate'};
+const PP={
+ wtop1:{c:'ineq',n:'Wealth of the richest 1%',s:'Richest 1% own',f:fPct,d:[15,45],bad:1,h:'Share of all private wealth held by the richest 1% of adults. Mostly estimates: few countries record wealth.'},
+ itop10:{c:'ineq',n:'Income of the richest 10%',s:'Richest 10% earn',f:fPct,d:[28,62],bad:1,h:'Share of national income, before taxes, that goes to the richest 10% of adults. It uses tax records where they exist.'},
+ gini:{c:'ineq',n:'Gini index',s:'Gini index',f:v=>v==null?'—':nf(v,1),d:[25,55],bad:1,h:'0 = everyone has the same, 100 = one person has everything. From household surveys, which miss much of the income of the rich. Some countries measure income and others spending, which looks more equal.'},
+ pov3:{c:'ineq',n:'Extreme poverty',s:'On under $3 a day',f:fPct,d:[0,70],bad:1,h:'Share of people living on less than $3 a day at 2021 prices, adjusted for buying power. A very low line: nobody above it is necessarily out of poverty.'},
+ labsh:{c:'labour',n:"Workers' share of GDP",s:"Workers' share of GDP",f:fPct,d:[30,65],bad:-1,h:'Wages and the labour income of the self-employed as a share of GDP. The rest goes to capital. The UN database has it for only 93 countries, without the United States, China and Russia.'},
+ lrights:{c:'labour',n:'Labour rights violations',s:'Rights violations',f:v=>v==null?'—':nf(v,1)+' / 10',d:[0,10],bad:1,h:'0 = the freedom to organise and bargain is respected, 10 = worst. Scored from ILO reports and national laws. The ILO says it is not meant for comparing countries: those that signed its conventions are checked more closely.'},
+ vuln:{c:'labour',n:'Vulnerable employment',s:'Vulnerable jobs',f:fPct,d:[2,80],bad:1,h:'Share of workers who are self-employed without staff or work unpaid for their family, usually without contract or protection. It does not count insecure wage jobs.'},
+ youth:{c:'labour',n:'Youth unemployment',s:'Youth unemployment',f:fPct,d:[2,40],bad:1,h:'Share of 15 to 24-year-olds in the labour force who have no job and look for one. It is low in many of the poorest countries because people there cannot afford to be without work.'},
+ health:{c:'social',n:'Public health spending',s:'Public health / GDP',f:fPct,d:[.5,9],bad:-1,h:"Government health spending from the country's own resources, as a share of GDP."},
+ edu:{c:'social',n:'Public education spending',s:'Public education / GDP',f:fPct,d:[1.5,8],bad:-1,h:'Government spending on education as a share of GDP.'},
+ oop:{c:'social',n:'Health costs paid by patients',s:'Health paid by patients',f:fPct,d:[5,70],bad:1,h:'Share of all health spending that people pay out of their own pocket when they need care.'},
+ socprot:{c:'social',n:'Social protection cover',s:'Social protection',f:fPct,d:[5,100],bad:-1,h:'Share of people covered by at least one benefit, such as a pension, child benefit, unemployment or sickness pay. It says nothing about how much they get.'},
+ co2pc:{c:'climate',n:'CO₂ per person',s:'CO₂ per person',f:fT,d:[0,18],bad:1,h:"Tonnes a year from fossil fuels and industry inside the country, divided by its population. It hides the gap between a country's rich and poor."},
+ co2cons:{c:'climate',n:'CO₂ per person with imports',s:'CO₂ with imports',f:fT,d:[0,18],bad:1,h:'Tonnes a year for everything the country consumes: goods made elsewhere are added, exported goods taken off.'},
+ co2cum:{c:'climate',n:'Share of all CO₂ ever emitted',s:'Of all CO₂ since 1750',f:v=>v==null?'—':v>0&&v<.01?'<0.01%':nf(v,v<1?2:1)+'%',t:'log',d:[.01,20],bad:1,h:'Share of all CO₂ from fossil fuels and industry since 1750, inside today’s borders. A colony’s emissions count for the colony, not for the power that ruled it.'},
+ relec:{c:'climate',n:'Renewable electricity',s:'Renewable electricity',f:fPct,d:[0,100],bad:-1,h:'Share of electricity from water, wind, sun, biomass and geothermal heat. Nuclear power is not included.'}};
+for(const [k,I] of Object.entries(PP))IND[k]={t:'lin',...I,pp:true,g:e=>e.pp&&e.pp[k]?e.pp[k].l[0]:null};
+const BADSEQ=['#2b343d','#57343b','#8d2b35','#cf1f2e','#ff6b5e'];
+const ppWhen=(e,k)=>{const x=e.pp&&e.pp[k];return x?x.l[1]+(x.l[2]?' est.':''):''};
+/* worst first, ties share a rank */
+function ppRanks(k){const I=IND[k];if(I._r&&I._r.of===ECO)return I._r;const v=Object.entries(ECO.countries).map(([n,e])=>[n,I.g(e)]).filter(([n,x])=>x!=null&&S.byName[n]).sort((a,b)=>I.bad*(b[1]-a[1])||a[0].localeCompare(b[0])),r={};
+ v.forEach(([n,x],i)=>{r[n]=i&&v[i-1][1]===x?r[v[i-1][0]]:i+1});return I._r={of:ECO,list:v,r}}
+function ppSrc(k){const x=ECO.pp&&ECO.pp.ind[k];return x?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.src)}</a>`:''}
+function ppHTML(name,e){const P=e.pp||{},W=k=>ECO.pp&&ECO.pp.ind[k]&&ECO.pp.ind[k].world;let h='<div class="lbl">PEOPLE &amp; PLANET</div>';
+ for(const [g,gn] of Object.entries(PPG)){const ks=Object.keys(PP).filter(k=>PP[k].c===g);h+=`<div class="ppg">${gn}</div><div class="tiles">`+ks.map(k=>{const I=IND[k],x=P[k],r=x&&ppRanks(k),w=W(k);
+   return `<button class="tl pp${x?'':' na'}" data-ppind="${k}" title="${esc(I.n+'. '+I.h)}" style="--c:${x?indColor(k,x.l[0]):'transparent'}"><span>${esc(I.s)}</span><b>${x?esc(I.f(x.l[0])):'No information'}</b><small>${x?ppWhen(e,k)+`<span class="rk">#${r.r[name]} worst of ${r.list.length}</span>`:''}${x&&w?`<span class="ppw">World ${esc(I.f(w[0]))}</span>`:''}</small></button>`}).join('')+'</div>'}
+ const ch=['itop10','youth','health','co2pc'].filter(k=>P[k]&&P[k].v);
+ if(ch.length)h+=`<details class="ppt"><summary>Trends since ${ECO.pp.y0}</summary>${ch.map(k=>`<div class="ch"><div class="chh"><b>${esc(IND[k].n)}</b></div>${lineChart([{v:P[k].v,c:'#e8eaed',name}],{fmt:IND[k].f})}</div>`).join('')}</details>`;
+ return h+`<div class="soon">The left edge of a tile is redder the worse the figure is for people. #1 = worst in the world. "est." = an estimate. Tap a tile to see it on the globe. Sources: World Inequality Database · World Bank · ILO · WHO · UNESCO · IEA · Global Carbon Budget via Our World in Data.</div>`}
+/* above the ranked list: what the indicator measures, its source, and the commentary on its topic */
+function ppIntro(k){const I=IND[k],c=cmtFor('economy',I.c);return `<div class="ppi"><p>${esc(I.h)}</p><p class="s">Worst first · latest figure since ${ECO.pp?ECO.pp.since:2015} · est. = estimate · ${ppSrc(k)}</p>${c?`<details class="ppc" data-ppc${S.ppOpen==null?(mobile()?'':' open'):S.ppOpen?' open':''}><summary>${esc(PPG[I.c])}: Socialist commentary</summary>${c}</details>`:''}</div>`}
 function YI(y){return y-ECO.years[0]}
 function lastVal(e,k){const s=e&&e.s[k];if(!s)return null;const lim=YI(ECO.years[1]);for(let i=Math.min(lim,s.v.length-1);i>=0;i--)if(s.v[i]!=null)return s.v[i];return null}
 function lastYear(e,k){const s=e&&e.s[k];if(!s)return null;const lim=YI(ECO.years[1]);for(let i=Math.min(lim,s.v.length-1);i>=0;i--)if(s.v[i]!=null)return ECO.years[0]+i;return null}
 /* colour ramps (dark-theme friendly) */
 const SEQ=['#10263a','#164b63','#1d7a85','#3fae8f','#a6d96a','#f2e85c'],DIV_N='#ff5a5a',DIV_0='#39424c',DIV_P='#35d0e6';
 const hx=c=>[1,3,5].map(i=>parseInt(c.slice(i,i+2),16)),mix=(a,b,t)=>{const A=hx(a),B=hx(b);return '#'+A.map((v,i)=>Math.round(v+(B[i]-v)*t).toString(16).padStart(2,'0')).join('')};
-function ramp(t){t=Math.max(0,Math.min(1,t));const n=SEQ.length-1,i=Math.min(n-1,Math.floor(t*n));return mix(SEQ[i],SEQ[i+1],t*n-i)}
-function indDomain(k){const I=IND[k];if(I.t!=='log')return I.d;if(I._d)return I._d;const v=Object.values(ECO.countries).map(I.g).filter(x=>x>0).sort((a,b)=>a-b);
+function ramp(t,Q=SEQ){t=Math.max(0,Math.min(1,t));const n=Q.length-1,i=Math.min(n-1,Math.floor(t*n));return mix(Q[i],Q[i+1],t*n-i)}
+function indDomain(k){const I=IND[k];if(I.d)return I.d;if(I._d)return I._d;const v=Object.values(ECO.countries).map(I.g).filter(x=>x>0).sort((a,b)=>a-b);
  I._d=[v[Math.floor(v.length*.03)],v[Math.floor(v.length*.97)]];return I._d}
 function indColor(k,v){if(v==null)return null;const I=IND[k],d=indDomain(k);
+ if(I.pp){const u=I.t==='log'?Math.log(Math.max(v,d[0])/d[0])/Math.log(d[1]/d[0]):(v-d[0])/(d[1]-d[0]);return ramp(I.bad>0?u:1-u,BADSEQ)}
  if(I.t==='div'){return v<0?mix(DIV_0,DIV_N,Math.min(1,v/d[0])):mix(DIV_0,DIV_P,Math.min(1,v/d[1]))}
  if(I.t==='log')return ramp((Math.log(Math.max(v,d[0]))-Math.log(d[0]))/(Math.log(d[1])-Math.log(d[0])));
  return ramp((v-d[0])/(d[1]-d[0]))}
 function ecoLegend(){const I=IND[S.ind];if(!ECO)return '';const d=indDomain(S.ind);
+ if(I.pp){const a=I.f(d[I.bad>0?0:1]),b=I.f(d[I.bad>0?1:0]);return `<div class="elg"><b>${esc(I.n)}</b><div class="eramp" style="background:linear-gradient(90deg,${BADSEQ.join(',')})"></div><div class="elr"><span>${esc(a)}</span><span>${esc(b)} · worse</span></div><span class="end"><i></i>No data</span></div>`}
  const stops=I.t==='div'?`${DIV_N},${DIV_0},${DIV_P}`:SEQ.join(',');
  const lo=I.t==='div'?I.f(d[0]):I.f(d[0]),hi=I.f(d[1]);
  return `<div class="elg"><b>${esc(I.n)}</b><div class="eramp" style="background:linear-gradient(90deg,${stops})"></div><div class="elr"><span>${S.ind==='rating'?'D':esc(lo)}</span>${I.t==='div'?'<span>0</span>':''}<span>${S.ind==='rating'?'AAA':esc(hi)}</span></div><span class="end"><i></i>No data</span></div>`}
@@ -1197,10 +1260,11 @@ function lineChart(series,{fmt=v=>nf(v,1),zero=false,h=126}={}){const Y0=ECO.yea
 function rankTxt(e,k){const r=e.rank&&e.rank[k];return r?`<span class="rk" title="Rank among ${r[1]} economies, highest = #1${r[2]?' ('+r[2]+')':''}">#${r[0]} of ${r[1]}</span>`:''}
 function tile(label,val,sub,rk){const none=val==null||val==='—'||val==='—%';return `<div class="tl${none?' na':''}"><span>${esc(label)}</span><b>${none?'No information':esc(val)}</b><small>${sub?esc(sub):''}${rk||''}</small></div>`}
 function ecoHTML(name){if(!ECO){loadEco();return '<div class="empty">Loading economy data…</div>'}
- const e=ECO.countries[name];if(!e||!Object.keys(e.s).length&&!e.wage&&!e.policy)return NOINFO;
+ const e=ECO.countries[name];if(!e||!Object.keys(e.s).length&&!e.wage&&!e.policy&&!e.pp)return NOINFO;
  const ppp=S.ecoPPP,cmpKey=S.ecoCmp==='world'||!e.region?'World':e.region,AG=ECO.agg[cmpKey]||{},YA=ECO.years[1];
  const gk=ppp?'gdpPPP':'gdp',pk=ppp?'gdppcPPP':'gdppc',ly=k=>{const y=lastYear(e,k);return y?String(y)+(y>YA?' est.':''):''};
  let h=`<div class="kv"><span>Region</span><b style="font-weight:500">${esc(e.region||'—')}${e.income?' · '+esc(e.income):''}</b></div>`;
+ if(ECO.pp)h+=ppHTML(name,e);
  h+=`<div class="seg"><button data-eco="nom" aria-pressed="${!ppp}">Nominal USD</button><button data-eco="ppp" aria-pressed="${ppp}">PPP</button></div> <div class="seg"><button data-eco="region" aria-pressed="${S.ecoCmp!=='world'}">vs Region</button><button data-eco="world" aria-pressed="${S.ecoCmp==='world'}">vs World</button></div>`;
  h+=`<div class="lbl">CORE · ${YA}</div><div class="tiles">`+
   tile(ppp?'GDP (PPP)':'GDP',fBn(lastVal(e,gk)),ly(gk),rankTxt(e,gk))+tile(ppp?'Per person (PPP)':'Per person',fUsd(lastVal(e,pk)),ly(pk),rankTxt(e,pk))+
@@ -1245,17 +1309,21 @@ function ecoHTML(name){if(!ECO){loadEco();return '<div class="empty">Loading eco
  return h}
 /* globe economy mode */
 function ecoRankList(){if(!ECO){loadEco();return '<div class="empty">Loading economy data…</div>'}const I=IND[S.ind];
+ if(I.pp){const R=ppRanks(S.ind);if(!R.list.length)return NOINFO;return ppIntro(S.ind)+R.list.map(([n,x])=>`<button class="item er" data-country="${esc(n)}" style="--c:${indColor(S.ind,x)}"><span class="bar"></span><span class="ern">${R.r[n]}</span><span class="ert">${esc(n)}</span><b>${esc(I.f(x))}<small>${ppWhen(ECO.countries[n],S.ind)}</small></b></button>`).join('')}
  const v=Object.entries(ECO.countries).map(([n,e])=>[n,I.g(e)]).filter(([n,x])=>x!=null&&S.byName[n]).sort((a,b)=>b[1]-a[1]);
  return v.map(([n,x],i)=>`<button class="item er" data-country="${esc(n)}" style="--c:${indColor(S.ind,x)}"><span class="bar"></span><span class="ern">${i+1}</span><span class="ert">${esc(n)}</span><b>${esc(I.f(x))}</b></button>`).join('')}
-function setMode(m){S.mode=m;document.body.classList.toggle('econ',m==='econ');document.body.classList.toggle('ally',m==='ally');document.body.classList.toggle('conf',m==='conf');$('#mode').value=m;$('#ind').hidden=m!=='econ';$('#day').hidden=m!=='news';
+function setMode(m){S.mode=m;document.body.classList.toggle('econ',m==='econ');document.body.classList.toggle('ally',m==='ally');document.body.classList.toggle('conf',m==='conf');$('#mode').value=m;$('#ind').hidden=m!=='econ';$('#day').hidden=m!=='news';if(m!=='news')NCAL.open(false);
  if(m!=='ally')allyStop();
  if(m==='econ'){loadEco();S.ctab='economy'}else if(S.ctab==='economy')S.ctab='news';
  if(m==='ally'){loadAlly();S.ctab='alliances'}else if(S.ctab==='alliances')S.ctab='news';
  if(m==='conf'){loadConf();S.ctab='conflict'}else{if(S.ctab==='conflict')S.ctab='news';if(S.conf.sel){confLeave();if($('#sidehead').textContent==='CONFLICT')closeSide()}}
  try{localStorage.setItem('atlas-mode',m)}catch(e){}drawLayers(false);renderFilters();renderList();if(S.country)openCountry(S.country,false);blip(m==='econ'?700:600,.05)}
-$('#ind').innerHTML=Object.entries(IND).map(([k,v])=>`<option value="${k}">${esc(v.n)}</option>`).join('');$('#ind').value=S.ind;
+$('#ind').innerHTML=[...Object.entries(PPG),['','Economy']].map(([g,n])=>`<optgroup label="${n}">${Object.entries(IND).filter(([k,v])=>(v.c||'')===g).map(([k,v])=>`<option value="${k}">${esc(v.n)}</option>`).join('')}</optgroup>`).join('');$('#ind').value=S.ind;
 $('#mode').addEventListener('change',e=>setMode(e.target.value));
-$('#ind').addEventListener('change',e=>{S.ind=e.target.value;try{localStorage.setItem('atlas-ind',S.ind)}catch(x){}drawPolys();renderFilters();renderList();blip(880,.04)});
+function setInd(k){S.ind=k;$('#ind').value=k;try{localStorage.setItem('atlas-ind',k)}catch(x){}drawPolys();renderFilters();renderList();$('#list').scrollTop=0;blip(880,.04)}
+$('#ind').addEventListener('change',e=>setInd(e.target.value));
+$('#card').addEventListener('click',e=>{const b=e.target.closest('[data-ppind]');if(!b)return;const t=$('#card').scrollTop;if(S.mode!=='econ')setMode('econ');setInd(b.dataset.ppind);$('#card').scrollTop=t});
+$('#list').addEventListener('toggle',e=>{if(e.target.matches('[data-ppc]'))S.ppOpen=e.target.open},true);
 try{const i=localStorage.getItem('atlas-ind');if(i&&IND[i]){S.ind=i;$('#ind').value=i}}catch(e){}
 
 /* ---------- ALLIANCES ---------- */
@@ -1541,7 +1609,7 @@ function confDate(s){const p=confParse(s);return p.prec>=3?`${p.d} ${CONF_M[p.m-
 const confLnk=(u,t='source ↗')=>u?` <a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`:'';
 const confSideName=(c,id)=>{const s=confSide(c,id),p=s&&s.parties&&s.parties[0];return p?p.name:'side '+id};
 /* stories in the loaded news days tagged with this conflict, newest day first */
-function confStories(id){const o=[];((S.news&&S.news.days)||[]).forEach((d,i)=>{for(const st of d.stories||[])if((st.conflict||[]).some(t=>t===id||(CONF&&CONF.aliases||{})[t]===id))o.push({date:d.date,day:i,story:st})});return o}
+function confStories(id){const o=[];((S.news&&S.news.days)||[]).slice(0,7).forEach(d=>{for(const st of d.stories||[])if((st.conflict||[]).some(t=>t===id||(CONF&&CONF.aliases||{})[t]===id))o.push({date:d.date,story:st})});return o}
 function confCardHTML(c){const now=new Date(),ct=c.control||{},col=c.tier==='frozen'?CONF_GREY:'#ff4d4d';
  let h=`<div class="cat" style="--c:${col}"><i></i>${CONF_TIERN[c.tier]||''}${c.type?' · '+esc(c.type.toUpperCase()):''}</div><h2>${esc(c.name)}</h2>
  <div class="coord">${c.start&&c.start.date?`since ${esc(confDate(c.start.date))}${c.start.label?' ('+esc(c.start.label)+')':''} ${c.stopped?'':'· '+esc(confDurText(c.start.date,now,false))}${confLnk(c.start.src)}`:'Start: No information'}</div>`;
@@ -1565,7 +1633,7 @@ function confCardHTML(c){const now=new Date(),ct=c.control||{},col=c.tier==='fro
  h+=`<div class="lbl">SUPPORT (SOURCED)</div>`+((c.support||[]).length?c.support.map(r=>`<div class="crow"><span>${esc(r.n)} → ${esc(confSideName(c,r.side))}<small>${esc(r.kind||'')}${r.alleged?' (alleged)':''}</small></span>${confLnk(r.src)}</div>`).join(''):NOINFO);
  h+=cmtFor('conflicts',c.id);
  const st=confStories(c.id);
- h+=`<div class="lbl">RELATED NEWS</div>`+(st.length?st.map(o=>`<button class="item" data-conf-story="${o.day}|${esc(o.story.id)}" style="--c:${CATS[o.story.cat]?CATS[o.story.cat].c:'#fff'};padding-inline:0"><span class="bar"></span><span><h3>${esc(o.story.headline)}</h3><span class="meta"><span>${esc(o.story.place)} · ${esc(o.date)}</span></span></span></button>`).join(''):'<div class="empty">No stories about this conflict in the last 7 days.</div>');
+ h+=`<div class="lbl">RELATED NEWS</div>`+(st.length?st.map(o=>`<button class="item" data-conf-story="${o.date}|${esc(o.story.id)}" style="--c:${CATS[o.story.cat]?CATS[o.story.cat].c:'#fff'};padding-inline:0"><span class="bar"></span><span><h3>${esc(o.story.headline)}</h3><span class="meta"><span>${esc(o.story.place)} · ${esc(o.date)}</span></span></span></button>`).join(''):'<div class="empty">No stories about this conflict in the last 7 days.</div>');
  h+=`<div class="lbl">SOURCES</div><div class="src">${(c.sources||[]).map(u=>{let host=u;try{host=new URL(u).hostname.replace(/^www\./,'')}catch(e){}return `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(host)}<span>open ↗</span></a>`}).join('')||NOINFO}</div>`;
  if(c.checked)h+=`<div class="dim">Last researched ${esc(confDate(c.checked))}. Battle deaths update monthly.</div>`;
  return h}
@@ -1573,7 +1641,7 @@ function confCardHTML(c){const now=new Date(),ct=c.control||{},col=c.tier==='fro
 function confLinks(s){return [...new Set((s.conflict||[]).map(id=>CONF&&CONF.byId&&CONF.byId[id]).filter(Boolean))].map(c=>`<button class="ct cfl" style="--c:#ff4d4d" data-conf-go="${esc(c.id)}">→ CONFLICT · ${esc(c.name)}</button>`).join('')}
 function confStoryLinks(s){if(!(s.conflict||[]).length)return '';if(!CONF)loadConf().then(()=>{const el=$('#card [data-cfgo]');if(el&&S.story===s)el.innerHTML=confLinks(s)});return `<div class="cfgo cts" data-cfgo>${CONF?confLinks(s):''}</div>`}
 async function confFocus(id){if(S.mode!=='conf')setMode('conf');await loadConf();openConflict(id,true)}
-function confOpenStory(day,id){if(S.mode!=='news')setMode('news');if(day!==S.day&&S.news.days[day])setDay(day);const st=find(id);if(st)openStory(st,true)}
+function confOpenStory(date,id){if(S.mode!=='news')setMode('news');const day=dayIx(date);if(day>=0&&day!==S.day)setDay(day);const st=find(id);if(st)openStory(st,true)}
 /* country panel: the conflicts a country is in, and how */
 function confCountryHTML(name){if(!CONF){loadConf().then(()=>{if(S.country===name&&S.ctab==='conflict')openCountry(name,false)});return '<div class="empty">Loading conflict data…</div>'}if(CONF.failed)return NOINFO;
  const rows=[];for(const c of CONF.conflicts){const r=[];if((c.countries||[]).includes(name))r.push('fighting on its territory');
@@ -1583,7 +1651,7 @@ function confCountryHTML(name){if(!CONF){loadConf().then(()=>{if(S.country===nam
   if(r.length)rows.push(`<button class="item cf" data-conf="${esc(c.id)}" style="--c:${CONF_FILL[c.tier]||CONF_GREY}"><span class="bar ${c.tier}"></span><span class="cfn">${esc(c.name)}<small style="display:block">${esc([...new Set(r)].join(' · '))}</small></span><small>${esc(CONF_TIERN[c.tier]||'')}</small></button>`)}
  return (rows.join('')||NOINFO)+`<div class="dim" style="margin-top:10px">Conflict data as of ${esc(CONF.month||'')}. Names open the conflict.</div>`}
 $('#card').addEventListener('click',e=>{const g=e.target.closest('[data-conf-go],[data-conf-story],[data-conf]');if(!g)return;
- if(g.dataset.confStory){const [d,id]=g.dataset.confStory.split('|');confOpenStory(+d,id);return}confFocus(g.dataset.confGo||g.dataset.conf)});
+ if(g.dataset.confStory){const [d,id]=g.dataset.confStory.split('|');confOpenStory(d,id);return}confFocus(g.dataset.confGo||g.dataset.conf)});
 
 /* ---------- ELECTION RESULTS OVERLAY ---------- */
 let ELX=null;const ELC={};S.el=null;
@@ -1644,10 +1712,10 @@ function stkWheelOn(e){return S.wheel==='shift'?e.shiftKey:true}
 try{S.wheel=localStorage.getItem('atlas-stackwheel')==='shift'?'shift':'wheel'}catch(e){S.wheel='wheel'}
 document.querySelector(`input[name=stackwheel][value=${S.wheel}]`).checked=true;
 function setOpen(on){$('#settings').hidden=!on;$('#gear').setAttribute('aria-expanded',on);if(on)$('#setwheel').hidden=mobile()||matchMedia('(hover: none)').matches}/* no wheel on phones and touch-only tablets */
-$('#gear').addEventListener('click',()=>{setOpen($('#settings').hidden);blip(820,.04)});
+$('#gear').addEventListener('click',()=>{CAL.open(false);NCAL.open(false);setOpen($('#settings').hidden);blip(820,.04)});
 addEventListener('pointerdown',e=>{if(!$('#settings').hidden&&!e.target.closest('#settings,#gear'))setOpen(false)},{passive:true});
 addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#settings').hidden)setOpen(false)});
-$('#calb').addEventListener('click',()=>{setOpen(false);CAL.open($('#cal').hidden);blip(820,.04)});$('#calx').addEventListener('click',()=>CAL.open(false));
+$('#calb').addEventListener('click',()=>{setOpen(false);NCAL.open(false);CAL.open($('#cal').hidden);blip(820,.04)});$('#calx').addEventListener('click',()=>CAL.open(false));
 $('#call').addEventListener('click',e=>{if(e.target.closest('[data-calall]')){const y=$('#call').scrollTop;CAL.all=true;CAL.render();$('#call').scrollTop=y;return}const b=e.target.closest('[data-calc]');if(!b)return;CAL.open(false);S.ctab='politics';openCountry(b.dataset.calc,true)});
 addEventListener('pointerdown',e=>{if(!$('#cal').hidden&&!e.target.closest('#cal,#calb'))CAL.open(false)},{passive:true});
 addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#cal').hidden){CAL.open(false);$('#calb').focus()}});
@@ -1725,7 +1793,7 @@ $('#globe').addEventListener('wheel',e=>{if(e.ctrlKey||!STK.list||mobile()||!stk
 addEventListener('keydown',e=>{if(!STK.list||mobile()||(e.key!=='ArrowDown'&&e.key!=='ArrowUp')||/^(INPUT|SELECT|TEXTAREA)$/.test(e.target.tagName))return;
  e.preventDefault();stkStep(e.key==='ArrowDown'?1:-1)});
 $('#globe').addEventListener('click',e=>{if(!mkDown||Math.hypot(e.clientX-mkDown[0],e.clientY-mkDown[1])>6||screenLL(e.clientX,e.clientY))return;mkTap(e.clientX,e.clientY)});
-window.__atlas={S,FIND,CAL,fitAlt,world,HI,MK,MAP,ARC,RV,ARMS,sorted,closeSide,sideOn,STK,openStory,openCountry,conf:{loaded:()=>!!CONF,sideCol:confSideCol,data:()=>CONF,confDur,confDurText,confTierOf,deselect:confDeselect,open:openConflict,state:()=>({sel:S.conf.sel,areasReady:!!S.conf.areasReady,last:CONF_STATS.last}),_stats:CONF_STATS,_setData:d=>{CONF=JSON.parse(JSON.stringify(d));confIndex();if(S.mode==='conf'){renderList();renderFilters();drawPolys()}}},ally:{loadAlly,allyGroup,allyStatus,allyMembers,allyState,allySetYear,_stats:ALLY_STATS,_refresh:()=>allyRefresh(),_setData:d=>{ALLY=JSON.parse(JSON.stringify(d));allyIndex();allyRefresh()}}};
+window.__atlas={S,FIND,CAL,get NEWS(){return NEWS},get NCAL(){return NCAL},fitAlt,world,HI,MK,MAP,ARC,RV,ARMS,sorted,closeSide,sideOn,STK,openStory,openCountry,conf:{loaded:()=>!!CONF,sideCol:confSideCol,data:()=>CONF,confDur,confDurText,confTierOf,deselect:confDeselect,open:openConflict,state:()=>({sel:S.conf.sel,areasReady:!!S.conf.areasReady,last:CONF_STATS.last}),_stats:CONF_STATS,_setData:d=>{CONF=JSON.parse(JSON.stringify(d));confIndex();if(S.mode==='conf'){renderList();renderFilters();drawPolys()}}},ally:{loadAlly,allyGroup,allyStatus,allyMembers,allyState,allySetYear,_stats:ALLY_STATS,_refresh:()=>allyRefresh(),_setData:d=>{ALLY=JSON.parse(JSON.stringify(d));allyIndex();allyRefresh()}}};
 function stopEl(){if(!S.el)return;S.el=null;ARMS.suspend(false);hideTip();drawPolys();renderFilters();document.body.classList.remove('elon');refreshElButtons()}
 function refreshElButtons(){document.querySelectorAll('[data-elmap]').forEach(b=>b.setAttribute('aria-pressed',!!(S.el&&S.el.country===S.country&&S.el.kind===b.dataset.elmap)))}
 function drawEl(x,k){const E=S.el;if(!E||!E.regs)return;x.lineJoin='round';
@@ -1767,42 +1835,84 @@ document.addEventListener('click',e=>{const t=e.target.closest('[data-id],[data-
  if(t.dataset.polmode){blip(820,.04);const v=t.dataset.polmode;setPolMode(v==='bloc'?(S.ovl?'overlay':'bloc'):(S.ovl?'align':'party'));return}
  if(t.dataset.k){const k=t.dataset.k;S.on.has(k)?S.on.delete(k):S.on.add(k);if(!S.on.size)S.on.add(k);blip(S.on.has(k)?900:500,.05);renderFilters();renderList();drawLayers(false);if(S.country)openCountry(S.country,false);return}
  if(t.dataset.country){openCountry(t.dataset.country,true);return}
- if(t.dataset.day){const i=S.news.days.findIndex(d=>d.date===t.dataset.day);if(i>=0){setDay(i);const s=find(t.dataset.sid);if(s)openStory(s,true)}return}
+ if(t.dataset.day){const {day,sid}=t.dataset,from=S.story,go=()=>{const i=dayIx(day);if(i<0||S.story!==from)return;setDay(i);const s=find(sid);if(s)openStory(s,true)};if(dayIx(day)>=0)go();else NCAL.load(day.slice(0,7)).then(go);return}
  const s=find(t.dataset.id);if(s)openStory(s,true)});
 $('#briefhead').addEventListener('click',()=>{if(mobile())$('#brief').classList.toggle('up')});
-$('#day').addEventListener('change',e=>setDay(+e.target.value));
-function setDay(i){S.day=i;$('#day').value=i;closeSide();const d=S.news.days[i];$('#bdate').textContent=fmtDate(d.date);renderFilters();renderList();drawLayers(true)}
-function fmtDate(s){const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d).toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'}).toUpperCase()}
+const dayIx=date=>S.news.days.findIndex(d=>d.date===date);
+function setDay(i){S.day=i;closeSide();const d=S.news.days[i];$('#day').innerHTML=fmtDate(d.date).replace(/^\w+, |, \d+$/g,'<span class="dw">$&</span>');/* phones show just "DEC 23" */$('#day').setAttribute('aria-label','Briefing day '+fmtDate(d.date)+', open calendar');$('#bdate').textContent=fmtDate(d.date);renderFilters();renderList();drawLayers(true)}
+function fmtDate(s){const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d).toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric',...(y!==new Date().getFullYear()&&{year:'numeric'})}).toUpperCase()}
 
 /* ---------- live feed ----------
-   The nightly update writes each day to the artifact database ("news/<date>", plus "news_meta/feed"). Those days replace or
-   add to the ones in data/news.json (newest 7 kept); if the database can't be reached in time, the saved file is used as is. */
+   The nightly update writes each day to the artifact database ("news/<date>", plus "news_meta/feed"). At load the newest 7 replace
+   or add to the days in data/news.json; if the database can't be reached in time, the saved file is used as is. Older days are
+   fetched a month at a time when the calendar shows that month (NCAL.load). S.news.days stays sorted, newest first. */
 /* a broken story from the database is left out: drawn as is, it would stop the page from loading */
 const storyOk=s=>{const T=v=>typeof v==='string'&&v.trim(),A=v=>Array.isArray(v),O=v=>v==null;
  return !!(s&&typeof s==='object'&&T(s.id)&&T(s.headline)&&T(s.summary)&&T(s.why)&&T(s.place)&&Number.isFinite(s.lat)&&Number.isFinite(s.lng)&&Math.abs(s.lat)<=90&&Math.abs(s.lng)<=180&&[1,2,3].includes(s.level)
   &&A(s.countries)&&s.countries.every(T)&&A(s.sources)&&s.sources.every(x=>x&&T(x.name)&&/^https?:\/\//.test(x.url))&&(O(s.conflict)||A(s.conflict))&&(O(s.thread)||A(s.thread))&&(O(s.commentary)||typeof s.commentary==='object'))};
-async function liveNews(){const wait=(ms,v)=>new Promise(r=>setTimeout(()=>r(v),ms));
+const fixCats=days=>{for(const d of days||[])for(const st of d.stories||[])if(!CATS[st.cat])st.cat='other'};/* an unknown category from a nightly run shows as Other, not an error */
+const NEWS={db:null,from:null,wait:(p,ms)=>Promise.race([p,new Promise(r=>setTimeout(()=>r(null),ms))]),/* from: oldest date read at load; null = the database holds nothing older */
+ add(docs){const cur=S.news.days[S.day]&&S.news.days[S.day].date,by={};let n=0;for(const d of S.news.days)by[d.date]=d;
+  for(const s of docs){const d=s.data();if(d&&/^\d{4}-\d{2}-\d{2}$/.test(d.date)&&Array.isArray(d.stories)&&!(S.booted&&d.date===cur)){/* the day on screen keeps its story objects */const c=JSON.parse(JSON.stringify(d));c.stories=c.stories.filter(storyOk);fixCats([c]);if(c.stories.length){by[c.date]=c;n++}}}
+  S.news.days=Object.values(by).sort((a,b)=>a.date<b.date?1:a.date>b.date?-1:0);if(S.booted)S.day=Math.max(0,dayIx(cur));return n}};
+async function liveNews(){
  try{const use=window.claude&&window.claude.use;if(!use)return;log('Checking live feed');
-  const db=await Promise.race([use.call(window.claude,'db'),wait(5000,null)]);if(!db)throw 0;
-  const got=await Promise.race([Promise.all([db.collection('news').orderBy('date','desc').limit(7).get(),db.doc('news_meta/feed').get().catch(()=>null)]),wait(8000,null)]);if(!got)throw 0;
-  const [q,m]=got,by={};for(const d of S.news.days)by[d.date]=d;let n=0;
-  for(const s of q.docs){const d=s.data();if(!(d&&/^\d{4}-\d{2}-\d{2}$/.test(d.date)&&Array.isArray(d.stories)))continue;const c=JSON.parse(JSON.stringify(d));c.stories=c.stories.filter(storyOk);if(c.stories.length){by[c.date]=c;n++}}
-  S.news.days=Object.values(by).sort((a,b)=>a.date<b.date?1:a.date>b.date?-1:0).slice(0,7);
+  const db=await NEWS.wait(use.call(window.claude,'db'),5000);if(!db)throw 0;
+  const got=await NEWS.wait(Promise.all([db.collection('news').orderBy('date','desc').limit(7).get(),db.doc('news_meta/feed').get().catch(()=>null)]),8000);if(!got)throw 0;
+  const [q,m]=got,n=NEWS.add(q.docs);NEWS.db=db;if(q.docs.length===7)NEWS.from=q.docs[6].data().date;
   const md=m&&m.exists!==false?m.data():null;if(md&&md.updated&&!(new Date(md.updated)<new Date(S.news.updated)))S.news.updated=md.updated;
   log('Live feed · '+n+' days',true)}catch(e){log('Live feed unavailable · using saved feed')}}
+
+/* ---------- news calendar (from Uriel's ATLAS) ----------
+   Separate from the election calendar (CAL).    Days with a briefing are selectable, the rest are greyed out. first = oldest briefing (asked once, on first open), so the
+   back arrow stops there; months = one promise per month already asked for. */
+const NCAL={m:'',f:'',first:null,months:{},
+ ym:(y,m)=>{const d=new Date(Date.UTC(y,m-1,1));return d.toISOString().slice(0,7)},
+ step(ym,n){const [y,m]=ym.split('-').map(Number);return NCAL.ym(y,m+n)},
+ min(){const o=S.news.days[S.news.days.length-1].date;return(NCAL.first&&NCAL.first<o?NCAL.first:o).slice(0,7)},
+ max(){return S.news.days[0].date.slice(0,7)},
+ on:()=>!$('#ncal').hidden,
+ open(on){if(on===NCAL.on())return;$('#ncal').hidden=!on;$('#day').setAttribute('aria-expanded',on);if(!on)return;setOpen(false);CAL.open(false);
+  NCAL.f=S.news.days[S.day].date;NCAL.show(NCAL.f.slice(0,7));NCAL.focus();
+  if(NEWS.from&&!NCAL.first)NEWS.wait(NEWS.db.collection('news').orderBy('date','asc').limit(1).get(),8000).then(q=>{if(q&&q.docs[0]){NCAL.first=q.docs[0].data().date;if(NCAL.on())NCAL.render()}}).catch(()=>{})},
+ show(ym){NCAL.m=ym;if(NCAL.f.slice(0,7)!==ym){const [y,m]=ym.split('-').map(Number);NCAL.f=ym+'-'+String(Math.min(+NCAL.f.slice(8),new Date(y,m,0).getDate())).padStart(2,'0')}NCAL.load(ym);NCAL.render()},
+ load(ym){if(!NEWS.from||ym+'-01'>=NEWS.from)return Promise.resolve();if(NCAL.months[ym])return NCAL.months[ym].p;const end=NCAL.step(ym,1)+'-01',to=end<NEWS.from?end:NEWS.from;
+  const o=NCAL.months[ym]={st:'wait'};
+  return o.p=NEWS.wait(NEWS.db.collection('news').where('date','>=',ym+'-01').where('date','<',to).orderBy('date','desc').limit(31).get(),12000)
+   .then(q=>{if(!q)throw 0;NEWS.add(q.docs);o.st='ok'}).catch(()=>{o.st='fail'}).then(()=>{if(NCAL.on()&&NCAL.m===ym)NCAL.render()})},
+ render(){const had=$('#ncalg').contains(document.activeElement),[y,m]=NCAL.m.split('-').map(Number),n=new Date(y,m,0).getDate(),lead=new Date(y,m-1,1).getDay(),
+   sel=S.news.days[S.day].date,today=new Date().toLocaleDateString('en-CA',{timeZone:'America/Puerto_Rico'}),have=new Set(S.news.days.map(d=>d.date));let h='',k=0;
+  for(let d=1;d<=n;d++){const date=NCAL.m+'-'+String(d).padStart(2,'0'),ok=have.has(date);k+=ok;
+   h+=`<button data-nday="${date}" tabindex="${date===NCAL.f?0:-1}" aria-pressed="${date===sel}"${ok?'':' aria-disabled="true"'}${date===today?' class="today" aria-current="date"':''}${d===1?` style="grid-column:${lead+1}"`:''} aria-label="${fmtDate(date)}${ok?'':', no briefing'}">${d}</button>`}
+  $('#ncalg').innerHTML=h;$('#ncalm').textContent=new Date(y,m-1,1).toLocaleDateString('en-US',{month:'long',year:'numeric'}).toUpperCase();
+  $('#ncalprev').disabled=NCAL.m<=NCAL.min();$('#ncalnext').disabled=NCAL.m>=NCAL.max();$('#ncallast').disabled=S.day===0;
+  const st=(NCAL.months[NCAL.m]||{}).st;$('#ncalst').textContent=st==='wait'?'Loading days…':st==='fail'?'Could not load older days':k?k+(k===1?' briefing':' briefings'):'No briefings';
+  if(had)NCAL.focus()},
+ focus(){const b=$('#ncalg [data-nday="'+NCAL.f+'"]');if(b)b.focus({preventScroll:true})},
+ go(n){const t=NCAL.step(NCAL.m,n);if(t<NCAL.min()||t>NCAL.max())return;if((NCAL.months[t]||{}).st==='fail')delete NCAL.months[t];NCAL.show(t);if(document.activeElement&&document.activeElement.disabled)NCAL.focus()},
+ pick(i){if(i<0)return;NCAL.open(false);$('#day').focus({preventScroll:true});if(i!==S.day)setDay(i);blip(820,.04)},
+ key(e){if(e.key==='Escape'){e.stopPropagation();NCAL.open(false);$('#day').focus({preventScroll:true});return}
+  if(!e.target.dataset.nday)return;const s={ArrowLeft:-1,ArrowRight:1,ArrowUp:-7,ArrowDown:7}[e.key];
+  if(s){e.preventDefault();e.stopPropagation();const d=new Date(NCAL.f+'T00:00Z');d.setUTCDate(d.getUTCDate()+s);const t=d.toISOString().slice(0,10),ym=t.slice(0,7);if(ym<NCAL.min()||ym>NCAL.max())return;
+   NCAL.f=t;if(ym!==NCAL.m)NCAL.show(ym);else NCAL.render();NCAL.focus()}
+  else if(e.key==='PageUp'||e.key==='PageDown'){e.preventDefault();NCAL.go(e.key==='PageUp'?-1:1);NCAL.focus()}}};
+$('#day').addEventListener('click',()=>{if(!S.booted)return;NCAL.open(!NCAL.on());blip(820,.04)});
+$('#ncal').addEventListener('keydown',e=>NCAL.key(e));
+$('#ncalg').addEventListener('click',e=>{const b=e.target.closest('[data-nday]');if(b&&b.getAttribute('aria-disabled')!=='true')NCAL.pick(dayIx(b.dataset.nday))});
+$('#ncalprev').addEventListener('click',()=>NCAL.go(-1));$('#ncalnext').addEventListener('click',()=>NCAL.go(1));$('#ncallast').addEventListener('click',()=>NCAL.pick(0));
+addEventListener('pointerdown',e=>{if(NCAL.on()&&!e.target.closest('#ncal,#day'))NCAL.open(false)},{passive:true});
 /* ---------- load ---------- */
 (async()=>{try{
  log('Loading news feed');bar(.1);S.news=await getJSON('data/news.json','news feed');log('News feed',true);bar(.3);
  await liveNews();
- for(const d of S.news.days||[])for(const st of d.stories||[])if(!CATS[st.cat])st.cat='other';/* an unknown category from a nightly run shows as Other, not an error */
+ fixCats(S.news.days);
  log('Loading borders');const C=await getJSON('data/countries.json','borders');log('Borders · '+C.features.length+' countries & territories',true);bar(.7);
  for(const f of C.features){f.bb=bbox(f.geometry);S.byName[f.properties.n]=f}S.countries=C.features;buildPaths();
  log('Painting map');const img=new Image();img.crossOrigin='anonymous';/* same request mode as globe.gl's loader, so the file is fetched once */img.src='img/earth-gray.jpg';await Promise.all([img.decode(),hiLoad()]);buildBase(img);log('Map',true);attachTex();
  log('Loading cities');S.cities=await getJSON('data/cities.json','cities');prepCities();log('Cities',true);bar(.85);requestAnimationFrame(drawLabels);
- $('#day').innerHTML=S.news.days.map((d,i)=>`<option value="${i}">${esc(fmtDate(d.date))}</option>`).join('');
  const u=new Date(S.news.updated);$('#upd').textContent=isNaN(u)?'—':u.toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit',timeZone:'America/Puerto_Rico'})+' AST';
  log('Rendering globe');bar(1);size();
- setTimeout(()=>{$('#boot').classList.add('gone');loadElIndex();setDay(0);try{const m=localStorage.getItem('atlas-mode');if(m==='econ'||m==='ally'||m==='conf')setMode(m)}catch(e){}world.pointOfView({lat:24,lng:-30,altitude:2.4},0);world.pointOfView({lat:30,lng:20,altitude:2.2},2600)},500);
+ setTimeout(()=>{$('#boot').classList.add('gone');loadElIndex();S.booted=true;setDay(0);try{const m=localStorage.getItem('atlas-mode');if(m==='econ'||m==='ally'||m==='conf')setMode(m)}catch(e){}world.pointOfView({lat:24,lng:-30,altitude:2.4},0);world.pointOfView({lat:30,lng:20,altitude:2.2},2600)},500);
 }catch(err){log('Error: '+err.message)}})();
 function bbox(g){let a=[180,90,-180,-90];const walk=c=>{if(typeof c[0]==='number'){a[0]=Math.min(a[0],c[0]);a[1]=Math.min(a[1],c[1]);a[2]=Math.max(a[2],c[0]);a[3]=Math.max(a[3],c[1])}else c.forEach(walk)};walk(g.coordinates);return a}
 }

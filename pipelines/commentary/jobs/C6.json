@@ -1,0 +1,59 @@
+[
+ {
+  "id": "mozambique-islamic-state-insurgency-in-cabo-delgado",
+  "out": "pipelines/commentary/facts/mozambique-islamic-state-insurgency-in-cabo-delgado.json",
+  "size": "full",
+  "focus": "TotalEnergies gas, rubies, evictions, abuses by army, Rwandan troops paid by EU, 2026 displacement",
+  "reuse": [
+   "pipelines/commentary/facts/gov-mozambique.json"
+  ]
+ },
+ {
+  "id": "mozambique-naparama",
+  "out": "pipelines/commentary/facts/mozambique-naparama.json",
+  "size": "short",
+  "focus": "2024-25 protests, police killings, Naparama in Zambezia and Nampula, poverty, 2026",
+  "reuse": [
+   "pipelines/commentary/facts/gov-mozambique.json"
+  ]
+ },
+ {
+  "id": "kenya-al-shabaab",
+  "out": "pipelines/commentary/facts/kenya-al-shabaab.json",
+  "size": "short",
+  "focus": "invasion of Somalia 2011, US base Manda Bay, abuses against Somalis and Muslims, 2026 attacks",
+  "reuse": [
+   "pipelines/commentary/facts/gov-kenya.json",
+   "pipelines/commentary/facts/somalia-al-shabaab.json"
+  ]
+ },
+ {
+  "id": "somalia-islamic-state-puntland",
+  "out": "pipelines/commentary/facts/somalia-islamic-state-puntland.json",
+  "size": "short",
+  "focus": "Cal Miskaad, US and UAE strikes 2025-26, Bosaso, displaced and migrants",
+  "reuse": [
+   "pipelines/commentary/facts/gov-somalia.json",
+   "pipelines/commentary/facts/somalia-al-shabaab.json"
+  ]
+ },
+ {
+  "id": "niger-insurgency",
+  "out": "pipelines/commentary/facts/niger-insurgency.json",
+  "size": "full",
+  "focus": "Libya war 2011, French uranium, US drone base Agadez, 2023 break, massacres of villagers and army abuses 2025-26",
+  "reuse": [
+   "pipelines/commentary/facts/gov-niger.json"
+  ]
+ },
+ {
+  "id": "benin-and-burkina-faso-jnim-insurgency-in-the-north",
+  "out": "pipelines/commentary/facts/benin-and-burkina-faso-jnim-insurgency-in-the-north.json",
+  "size": "short",
+  "focus": "poverty in the north, W park evictions, French support, attacks and arrests of Fulani, 2026",
+  "reuse": [
+   "pipelines/commentary/facts/gov-benin.json",
+   "pipelines/commentary/facts/burkina-faso-insurgency.json"
+  ]
+ }
+]

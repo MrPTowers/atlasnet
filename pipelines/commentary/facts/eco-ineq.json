@@ -1,0 +1,45 @@
+[
+ {
+  "kind": "fact",
+  "claim": "The richest tenth of humanity own three-quarters of all wealth, the poorer half 2%.",
+  "name": "World Inequality Report 2026, executive summary",
+  "date": "2025-12-10",
+  "url": "https://wir2026.wid.world/?p=183",
+  "passage": "the top 10% own three-quarters of global wealth, while the bottom half holds only 2%"
+ },
+ {
+  "kind": "data",
+  "ind": "wtop1",
+  "claim": "Share of private wealth held by the richest 1%.",
+  "name": "World Inequality Database",
+  "date": "",
+  "url": "https://wid.world/data/",
+  "passage": "",
+  "check": {
+   "South Africa": 54.8,
+   "India": 40.1,
+   "United States": 36.8
+  }
+ },
+ {
+  "kind": "data",
+  "ind": "pov3",
+  "claim": "Share of people on less than $3 a day.",
+  "name": "World Bank, Poverty and Inequality Platform",
+  "date": "",
+  "url": "https://data.worldbank.org/indicator/SI.POV.DDAY",
+  "passage": "",
+  "check": {
+   "World": 10.1,
+   "DR Congo": 85.3
+  }
+ },
+ {
+  "kind": "fact",
+  "claim": "The wealth of billionaires and centi-millionaires grew about 8% a year since the 1990s, nearly twice as fast as that of the bottom half.",
+  "name": "World Inequality Report 2026, executive summary",
+  "date": "2025-12-10",
+  "url": "https://wir2026.wid.world/?p=183",
+  "passage": "has grown at approximately 8% annually, nearly twice the rate of growth experienced by the bottom half of the population"
+ }
+]
