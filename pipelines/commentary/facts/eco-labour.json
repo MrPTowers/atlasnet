@@ -3,13 +3,13 @@
   "kind": "data",
   "ind": "labsh",
   "claim": "Labour's share of GDP.",
-  "name": "ILO modelled estimates, UN SDG database (10.4.1)",
+  "name": "ILO modelled estimates, ILOSTAT",
   "date": "",
-  "url": "https://unstats.un.org/sdgs/dataportal/database",
+  "url": "https://ilostat.ilo.org/data/",
   "passage": "",
   "check": {
-   "World": 52.6,
-   "Mexico": 36.9
+   "World": 52.7,
+   "Mexico": 38.0
   }
  },
  {
@@ -51,6 +51,32 @@
   "passage": "",
   "check": {
    "South Africa": 59.9
+  }
+ },
+ {
+  "kind": "data",
+  "ind": "union",
+  "claim": "Union members, % of employees (Sweden 2019, United States 2020).",
+  "name": "ILO, ILOSTAT",
+  "date": "",
+  "url": "https://ilostat.ilo.org/data/",
+  "passage": "",
+  "check": {
+   "Sweden": 65.2,
+   "United States": 10.3
+  }
+ },
+ {
+  "kind": "data",
+  "ind": "barg",
+  "claim": "Employees covered by a collective agreement, % (Sweden 2019, United States 2020).",
+  "name": "ILO, ILOSTAT",
+  "date": "",
+  "url": "https://ilostat.ilo.org/data/",
+  "passage": "",
+  "check": {
+   "Sweden": 90.0,
+   "United States": 12.1
   }
  }
 ]

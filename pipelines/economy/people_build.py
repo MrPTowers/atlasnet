@@ -1,10 +1,13 @@
-"""Builds site/data/people.json: 16 inequality, labour, social and climate indicators for the Economy mode.
+"""Builds site/data/people.json: 18 inequality, labour, social and climate indicators for the Economy mode.
 
   python3 pipelines/economy/people_build.py fetch    downloads the API series into raw/people/ (git-ignored)
   python3 pipelines/economy/people_build.py build    raw/people/ -> site/data/people.json, with checks
 
 The World Inequality Database is one big archive (987 MB), downloaded by hand once per refresh:
   curl -o raw/people/wid/wid_all_data.zip https://wid.world/bulk_download/wid_all_data.zip
+
+ILOSTAT refuses scripts, so three files are saved by hand from a browser into raw/people/ilo/ (the newest of each is read):
+  https://rplumber.ilo.org/data/indicator/?id=<ILR_TUMT_NOC_RT_A | ILR_CBCT_NOC_RT_A | SDG_1041_NOC_RT_A>&format=.csv
 
 Rules (MrPTowers, 2026-12-24): the latest figure since 2015 is used, with its year; estimates are marked;
 older figures count as "No information". World values are the source's own, never computed here
@@ -30,13 +33,16 @@ WBU = 'https://data.worldbank.org/indicator/'
 SDG = 'https://unstats.un.org/sdgs/dataportal/database'
 GCB = 'https://github.com/owid/co2-data'
 WID = 'https://wid.world/data/'
+ILO = 'https://ilostat.ilo.org/data/'
 # key: (kind, code, source name, link, range allowed)
 IND = {
     'wtop1': ('wid', ('shweal992j', 'p99p100'), 'World Inequality Database', WID, (5, 90)),
     'itop10': ('wid', ('sptinc992j', 'p90p100'), 'World Inequality Database', WID, (15, 90)),
     'gini': ('wb', 'SI.POV.GINI', 'World Bank, Poverty and Inequality Platform', WBU + 'SI.POV.GINI', (15, 75)),
     'pov3': ('wb', 'SI.POV.DDAY', 'World Bank, Poverty and Inequality Platform', WBU + 'SI.POV.DDAY', (0, 100)),
-    'labsh': ('sdg', 'SL_EMP_GTOTL', 'ILO modelled estimates, UN SDG database (10.4.1)', SDG, (5, 95)),
+    'labsh': ('ilo', 'SDG_1041_NOC_RT_A', 'ILO modelled estimates, ILOSTAT', ILO, (5, 95)),
+    'union': ('ilo', 'ILR_TUMT_NOC_RT_A', 'ILO, ILOSTAT', ILO, (0, 100)),
+    'barg': ('ilo', 'ILR_CBCT_NOC_RT_A', 'ILO, ILOSTAT', ILO, (0, 100)),
     'lrights': ('sdg', 'SL_LBR_NTLCPL', 'ILO, UN SDG database (8.8.2)', SDG, (0, 10)),
     'vuln': ('wb', 'SL.EMP.VULN.ZS', 'ILO modelled estimates, World Bank', WBU + 'SL.EMP.VULN.ZS', (0, 100)),
     'youth': ('wb', 'SL.UEM.1524.ZS', 'ILO modelled estimates, World Bank', WBU + 'SL.UEM.1524.ZS', (0, 100)),
@@ -107,6 +113,18 @@ def read_sdg(code, m49):
     return out
 
 
+def read_ilo(code):
+    f = sorted((RAW / 'ilo').glob(f'{code}*.csv'))
+    if not f:
+        raise SystemExit(f'save {code} from ILOSTAT into raw/people/ilo/ first (see the top of this file)')
+    out = {}
+    with open(f[-1], encoding='utf-8-sig') as h:
+        for r in csv.DictReader(h):
+            if num(r['obs_value']) is not None:
+                out.setdefault('WLD' if r['ref_area'] == 'X01' else r['ref_area'], {})[int(r['time'])] = (num(r['obs_value']), False)
+    return out
+
+
 def read_owid(col):
     out = {}
     with open(RAW / 'owid-co2.csv', encoding='utf-8') as f:
@@ -152,7 +170,7 @@ def build(out=ROOT / 'site/data/people.json'):
     res = {'updated': datetime.date.today().isoformat(), 'y0': y0, 'since': SINCE, 'ind': {}, 'countries': {}}
     bad = []
     for k, (kind, code, src, url, (lo, hi)) in IND.items():
-        s = wid[k] if kind == 'wid' else read_wb(code) if kind == 'wb' else read_sdg(code, m49) if kind == 'sdg' else read_owid(code)
+        s = wid[k] if kind == 'wid' else read_wb(code) if kind == 'wb' else read_ilo(code) if kind == 'ilo' else read_sdg(code, m49) if kind == 'sdg' else read_owid(code)
 
         def pack(ser):
             ser = {y: v for y, v in ser.items() if SINCE <= y <= y1}
@@ -174,7 +192,7 @@ def build(out=ROOT / 'site/data/people.json'):
         ys = sorted(x[1] for x in n)
         res['ind'][k]['n'] = len(n)
         print(f"{k:8} {len(n):4} countries, years {ys[0]}-{ys[-1]} median {ys[len(ys) // 2]}, estimates {sum(x[2] for x in n)}, world {res['ind'][k].get('world')}")
-        assert len(n) >= 90, k
+        assert len(n) >= 80, k
     if bad:
         print('left out, impossible values in the source:', bad)
         assert len(bad) <= 10

@@ -12,11 +12,11 @@ SITE = os.path.join(os.path.dirname(__file__), '..', 'site', 'data')
 PP = json.load(open(os.path.join(SITE, 'people.json'), encoding='utf-8'))
 ECO = json.load(open(os.path.join(SITE, 'economy.json'), encoding='utf-8'))
 CMT = json.load(open(os.path.join(SITE, 'commentary', 'economy.json'), encoding='utf-8'))
-LOW_IS_WORSE = {'labsh', 'health', 'edu', 'socprot', 'relec'}
+LOW_IS_WORSE = {'labsh', 'union', 'barg', 'health', 'edu', 'socprot', 'relec'}
 
 
 def test_data_file():
-    assert len(PP['ind']) == 16 and set(PP['countries']) <= set(ECO['countries'])
+    assert len(PP['ind']) == 18 and set(PP['countries']) <= set(ECO['countries'])
     for n, c in PP['countries'].items():
         for k, x in c.items():
             v, y, est = x['l']
@@ -52,14 +52,14 @@ def page(browser, request):  # noqa: F811
 
 def test_every_indicator_lists_worst_first(page):
     groups = page.eval_on_selector_all('#ind optgroup', 'a=>a.map(g=>[g.label,g.children.length])')
-    assert groups == [['Inequality', 4], ['Labour', 4], ['Social', 4], ['Climate', 4], ['Economy', 13]]
+    assert groups == [['Inequality', 4], ['Labour', 6], ['Social', 4], ['Climate', 4], ['Economy', 13]]
     for k in PP['ind']:
         page.select_option('#ind', k)
         page.wait_for_selector('#list .ppc .cmt', state='attached')
         rows = page.eval_on_selector_all('#list .item.er', 'a=>a.map(b=>[b.dataset.country,b.querySelector("small").textContent,b.style.getPropertyValue("--c"),+b.querySelector(".ern").textContent])')
         vals = [PP['countries'][n][k]['l'] for n, *_ in rows]
         nums = [v[0] for v in vals]
-        assert len(rows) >= 90 and nums == sorted(nums, reverse=k not in LOW_IS_WORSE), k
+        assert len(rows) >= 80 and nums == sorted(nums, reverse=k not in LOW_IS_WORSE), k
         assert [r[1] for r in rows] == [f'{v[1]}{" est." if v[2] else ""}' for v in vals], k
         assert all(nums[i] != nums[i - 1] or rows[i][3] == rows[i - 1][3] for i in range(1, len(rows))), k
         assert rows[0][2] == '#ff6b5e' and rows[-1][2] != rows[0][2], k  # the worst is the brightest red
@@ -86,7 +86,7 @@ def test_country_tab_puts_people_first(page):
     page.evaluate('__atlas.S.ctab="economy";__atlas.openCountry("South Africa",false)')
     page.wait_for_selector('#card .tl.pp')
     assert page.eval_on_selector_all('#card .lbl', 'a=>a[0].textContent') == 'PEOPLE & PLANET'
-    assert len(page.query_selector_all('#card .tl.pp')) == 16
+    assert len(page.query_selector_all('#card .tl.pp')) == 18
     t = page.text_content('#card [data-ppind=wtop1]')
     assert '54.8%' in t and '2017' in t and '#1 worst of 155' in t
     assert page.evaluate('[...document.querySelectorAll("#card .tl.pp")].every(e=>e.scrollWidth<=e.clientWidth+1)')

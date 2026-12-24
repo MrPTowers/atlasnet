@@ -1179,7 +1179,7 @@ const IND={
  price:{n:'Price level (US = 100)',f:v=>v==null?'—':nf(v,0),t:'seq',d:[10,150],g:e=>e.priceLevel&&e.priceLevel.v},
  policy:{n:'Central bank policy rate',f:fPct,t:'seq',d:[0,25],g:e=>e.policy&&e.policy.rate},
  rating:{n:'S&P credit rating',f:v=>v==null?'—':RATING[RATING.length-v],t:'seq',d:[1,23],g:e=>e.rating&&e.rating.sp?rScore(e.rating.sp.r):null}};
-/* PEOPLE & PLANET: 16 indicators from data/people.json (pipelines/economy/people_build.py), put on each country as e.pp by loadEco.
+/* PEOPLE & PLANET: 18 indicators from data/people.json (pipelines/economy/people_build.py), put on each country as e.pp by loadEco.
    bad: 1 = a high value is worse for people, -1 = a low value is; it sets the colour (red = worse) and the order (worst first).
    n = name, s = short name on the tile, h = what it measures and what to watch out for. */
 const fT=v=>v==null?'—':nf(v,v<10?2:1)+' t',PPG={ineq:'Inequality',labour:'Labour',social:'Social',climate:'Climate'};
@@ -1188,7 +1188,9 @@ const PP={
  itop10:{c:'ineq',n:'Income of the richest 10%',s:'Richest 10% earn',f:fPct,d:[28,62],bad:1,h:'Share of national income, before taxes, that goes to the richest 10% of adults. It uses tax records where they exist.'},
  gini:{c:'ineq',n:'Gini index',s:'Gini index',f:v=>v==null?'—':nf(v,1),d:[25,55],bad:1,h:'0 = everyone has the same, 100 = one person has everything. From household surveys, which miss much of the income of the rich. Some countries measure income and others spending, which looks more equal.'},
  pov3:{c:'ineq',n:'Extreme poverty',s:'On under $3 a day',f:fPct,d:[0,70],bad:1,h:'Share of people living on less than $3 a day at 2021 prices, adjusted for buying power. A very low line: nobody above it is necessarily out of poverty.'},
- labsh:{c:'labour',n:"Workers' share of GDP",s:"Workers' share of GDP",f:fPct,d:[30,65],bad:-1,h:'Wages and the labour income of the self-employed as a share of GDP. The rest goes to capital. The UN database has it for only 93 countries, without the United States, China and Russia.'},
+ labsh:{c:'labour',n:"Workers' share of GDP",s:"Workers' share of GDP",f:fPct,d:[30,65],bad:-1,h:'Wages and the labour income of the self-employed as a share of GDP. The rest goes to capital. Model estimates by the ILO for every country.'},
+ union:{c:'labour',n:'Union membership',s:'In a union',f:fPct,d:[2,60],bad:-1,h:'Share of employees who belong to a trade union. The figures end in 2020. They count members and say nothing about how free their unions are.'},
+ barg:{c:'labour',n:'Collective bargaining cover',s:'Under a union contract',f:fPct,d:[2,95],bad:-1,h:'Share of employees whose pay and conditions are set by a collective agreement. The figures end in 2020. In some countries the law extends agreements to workers outside the unions.'},
  lrights:{c:'labour',n:'Labour rights violations',s:'Rights violations',f:v=>v==null?'—':nf(v,1)+' / 10',d:[0,10],bad:1,h:'0 = the freedom to organise and bargain is respected, 10 = worst. Scored from ILO reports and national laws. The ILO says it is not meant for comparing countries: those that signed its conventions are checked more closely.'},
  vuln:{c:'labour',n:'Vulnerable employment',s:'Vulnerable jobs',f:fPct,d:[2,80],bad:1,h:'Share of workers who are self-employed without staff or work unpaid for their family, usually without contract or protection. It does not count insecure wage jobs.'},
  youth:{c:'labour',n:'Youth unemployment',s:'Youth unemployment',f:fPct,d:[2,40],bad:1,h:'Share of 15 to 24-year-olds in the labour force who have no job and look for one. It is low in many of the poorest countries because people there cannot afford to be without work.'},
