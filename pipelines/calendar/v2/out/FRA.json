@@ -2,9 +2,9 @@
  "elections": [
   {"type": "presidential", "body": "President", "direct": true, "term_years": 5, "system_note": "Two rounds.",
    "last": {"date": "2022-04-24", "name": "2022 French presidential election", "certified": null},
-   "next": {"date": "2027-04-18", "latest": null, "status": "scheduled", "name": "2027 French presidential election",
+   "next": {"date": "2027-04-11", "latest": null, "status": "scheduled", "name": "2027 French presidential election",
             "rule": null, "source": "https://www.service-public.gouv.fr/particuliers/actualites/A15577", "sourceType": "official", "postponed": []},
-   "cert_lag_days": 3, "results_url": "https://www.conseil-constitutionnel.fr/", "note": "Second round on 2 May 2027; some overseas territories and voters abroad in the Americas vote a day earlier."},
+   "cert_lag_days": 3, "results_url": "https://www.conseil-constitutionnel.fr/", "note": "Second round on 25 April 2027. Voters in some overseas territories vote on Saturday 10 and 24 April 2027 to allow for time differences."},
   {"type": "legislative", "body": "National Assembly", "direct": true, "term_years": 5, "system_note": "Two rounds in single-member constituencies.",
    "last": {"date": "2024-07-07", "name": "2024 French legislative election", "certified": null},
    "next": {"date": null, "latest": "2029-06-18", "status": "due by", "name": "Next French legislative election",
@@ -20,10 +20,11 @@
  ],
  "none_reason": null,
  "sources": ["https://www.service-public.gouv.fr/particuliers/actualites/A15577", "https://www.senat.fr/reglement/pouvoirs_publics31.html", "https://www.senat.fr/reglement/pouvoirs_publics47.html", "https://www.constituteproject.org/constitution/France_2024?lang=en"],
- "checked": "2026-12-22",
+ "checked": "2026-12-24",
  "review": [
   "Legifrance and info.gouv.fr returned 403; the electoral code articles come from the Senate's published compilation, whose version date is not shown.",
   "Assembly deadline: third Tuesday of June 2029 is 19 June, so the last day before expiry is 18 June. Senate: first working day of October 2029 is 1 October (art. 28 of the Constitution), so 30 September.",
   "The 2022 presidential proclamation date was not looked up.",
+  "2026-12-24: service-public.gouv.fr/particuliers/actualites/A15577 (verified 23 December 2026) says: 'Le premier tour se déroulera le 11 avril 2027 et le second tour le 25 avril 2027.' Replaces 18 April and the 2 May second round. The Interior ministry results page returned 403 (Cloudflare).",
   "No national referendum with a set date found (one news search)."
  ]}

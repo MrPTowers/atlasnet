@@ -2,6 +2,8 @@
 
   python3 pipelines/economy/people_build.py fetch    downloads the API series into raw/people/ (git-ignored)
   python3 pipelines/economy/people_build.py build    raw/people/ -> site/data/people.json, with checks
+  python3 pipelines/economy/people_build.py refresh  the same without the two hand-made downloads below: the WID and ILOSTAT
+                                                     indicators are kept from the published file (monthly run)
 
 The World Inequality Database is one big archive (987 MB), downloaded by hand once per refresh:
   curl -o raw/people/wid/wid_all_data.zip https://wid.world/bulk_download/wid_all_data.zip
@@ -20,6 +22,7 @@ import csv
 import datetime
 import io
 import json
+import os
 import pathlib
 import sys
 import urllib.request
@@ -27,7 +30,7 @@ import zipfile
 from concurrent.futures import ThreadPoolExecutor
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
-RAW = ROOT / 'raw/people'
+RAW = pathlib.Path(os.environ.get('PEOPLE_RAW') or ROOT / 'raw/people')
 SINCE = 2015
 WBU = 'https://data.worldbank.org/indicator/'
 SDG = 'https://unstats.un.org/sdgs/dataportal/database'
@@ -160,16 +163,36 @@ def read_wid(iso2):
     return out
 
 
-def build(out=ROOT / 'site/data/people.json'):
-    eco = json.loads((ROOT / 'site/data/economy.json').read_text(encoding='utf-8'))
+def kept(old, k, y0, y1):
+    """One indicator of the published file, moved to this year's chart window."""
+    out = {}
+    for n, c in old['countries'].items():
+        if k in c:
+            p = {'l': c[k]['l']}
+            v = {old['y0'] + i: x for i, x in enumerate(c[k].get('v') or []) if x is not None and y0 <= old['y0'] + i <= y1}
+            if len(v) > 1:
+                p['v'] = [v.get(t) for t in range(y0, max(v) + 1)]
+            out[n] = p
+    return out
+
+
+def build(out=ROOT / 'site/data/people.json', keep=False, eco=ROOT / 'site/data/economy.json'):
+    old = json.loads((ROOT / 'site/data/people.json').read_text(encoding='utf-8')) if keep else None
+    eco = json.loads(pathlib.Path(eco).read_text(encoding='utf-8'))
     iso = json.loads((ROOT / 'pipelines/economy/countries_iso.json').read_text(encoding='utf-8'))
     m49 = {c['num'].zfill(3): c['iso3'] for c in iso if c.get('num')}
     iso2 = {c['iso2']: c['iso3'] for c in iso if c.get('iso2')}
-    wid = read_wid(iso2)
+    wid = {} if keep else read_wid(iso2)
     y0, y1 = eco['years'][0], eco['years'][1]  # the charts share economy.json's years
     res = {'updated': datetime.date.today().isoformat(), 'y0': y0, 'since': SINCE, 'ind': {}, 'countries': {}}
     bad = []
     for k, (kind, code, src, url, (lo, hi)) in IND.items():
+        if keep and kind in ('wid', 'ilo'):
+            res['ind'][k] = old['ind'][k]
+            for name, p in kept(old, k, y0, y1).items():
+                if name in eco['countries']:
+                    res['countries'].setdefault(name, {})[k] = p
+            continue
         s = wid[k] if kind == 'wid' else read_wb(code) if kind == 'wb' else read_ilo(code) if kind == 'ilo' else read_sdg(code, m49) if kind == 'sdg' else read_owid(code)
 
         def pack(ser):
@@ -183,6 +206,8 @@ def build(out=ROOT / 'site/data/people.json'):
         w = pack(s.get('WLD', {}))
         res['ind'][k] = {'src': src, 'url': url, **({'world': w['l'][:2]} if w and k != 'co2cum' else {})}
         for name, c in eco['countries'].items():
+            if c['iso3'] == 'BES':  # one figure for Bonaire, Saba and St. Eustatius together: it is none of theirs
+                continue
             ser = s.get(c['iso3'], {})
             bad += [(k, name, y, round(v[0], 1)) for y, v in ser.items() if not lo <= v[0] <= hi]
             p = pack({y: v for y, v in ser.items() if lo <= v[0] <= hi})
@@ -201,4 +226,4 @@ def build(out=ROOT / 'site/data/people.json'):
 
 
 if __name__ == '__main__':
-    {'fetch': fetch, 'build': build}[sys.argv[1]]()
+    {'fetch': fetch, 'build': build, 'refresh': lambda: build(keep=True)}[sys.argv[1]]()

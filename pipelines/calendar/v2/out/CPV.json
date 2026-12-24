@@ -37,7 +37,7 @@
    "last": {
     "date": "2026-11-15",
     "name": "2026 Cape Verdean presidential election",
-    "certified": null
+    "certified": "2026-11-21"
    },
    "next": {
     "date": null,
@@ -49,7 +49,7 @@
     "sourceType": "official",
     "postponed": []
    },
-   "cert_lag_days": null,
+   "cert_lag_days": 6,
    "results_url": null,
    "note": null
   }
@@ -59,11 +59,13 @@
   "https://www.constituteproject.org/constitution/Cape_Verde_1992?lang=en",
   "https://www.africanews.com/amp/2026/12/09/jose-maria-neves-sworn-in-for-second-term-as-cape-verdes-president/",
   "https://en.wikipedia.org/wiki/2026_Cape_Verdean_presidential_election",
-  "https://en.wikipedia.org/wiki/2026_Cape_Verdean_parliamentary_election"
+  "https://en.wikipedia.org/wiki/2026_Cape_Verdean_parliamentary_election",
+  "https://cne.cv/sala_de_imprensa_/cne-proclama-jose-maria-neves-presidente-da-republica-eleito-com-6396-dos-votos/"
  ],
  "review": [
   "Presidential deadline = 8 Dec 2031 minus 25 days. The 2026 vote (15 Nov) fell after five years from the 9 Nov 2021 oath, so practice differs from the article; the reason was not found (Electoral Code not read).",
-  "Constitution copy is the constituteproject \"1992\" text."
+  "Constitution copy is the constituteproject \"1992\" text.",
+  "2026-12-24: CNE press release (cne.cv, 21 Nov 2026): 'A Comissão Nacional de Eleições (CNE) proclamou, este sábado, 21 de novembro, José Maria Pereira Neves Presidente da República eleito, na sequência da conclusão do apuramento geral dos resultados das Eleições Presidenciais de 15 de novembro de 2026.' Used as certified = 2026-11-21 (the proclamation after the general count, first round, 63.96%). The Constitutional Court rejected a challenge on 20 Nov 2026 (CNE home page)."
  ],
- "checked": "2026-12-23"
+ "checked": "2026-12-24"
 }

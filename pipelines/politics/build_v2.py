@@ -98,7 +98,10 @@ def main():
             d['cabinet'].append({'role': x.get('role'), 'name': x.get('name'), **({'source': x['source']} if x.get('source') else {})})
         for k in ('last', 'next'):
             v = (c.get('elections') or {}).get(k)
-            if v: d['elections'][k] = {'date': v.get('date'), 'what': v.get('what')}; src.append(v.get('source'))
+            if v:
+                src.append(v.get('source'))
+                if k == 'last':  # upcoming dates live only in election-calendar.json
+                    d['elections'][k] = {'date': v.get('date'), 'what': v.get('what')}
         d['sources'] = list(dict.fromkeys(u for u in src if u and re.match(r'https?://', u)))
         out[n] = d
     missing = sorted(names - set(out))

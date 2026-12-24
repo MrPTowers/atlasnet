@@ -32,10 +32,10 @@ Updated 2026-12-24. Built by `pipelines/calendar/v2/build.py` from `v2/out/`; do
 | 2027-03-28 | Hong Kong | governor (indirect) | Chief Executive | scheduled | 2022-05-08 | [official](https://www.info.gov.hk/gia/general/202204/06/P2022040600489.htm) |
 | by 2027-03-31 | San Marino | presidential (indirect) | Captains Regent | due by | — | [wikipedia](https://en.wikipedia.org/wiki/Captains_Regent) |
 | 2027-04-10 | Gambia | legislative | National Assembly | scheduled | 2022-04-09 | [official](https://iec.gm/wp-content/uploads/2025/10/ELECTORALCALENDAR2026-2027.pdf) |
+| 2027-04-11 | France | presidential | President | scheduled | 2022-04-24 | [official](https://www.service-public.gouv.fr/particuliers/actualites/A15577) |
 | 2027-04-15 | Somalia | legislative | House of the People | scheduled | 2022-03-31 | [official](https://niebc.gov.so/blog/2026/10/15/cayimidda-taariikhda-qabashada-doorashooyinka-labada-aqal-ee-baarlamaanka-iyo-madaxweynaha-jamhuuriyadda-federaalka-soomaaliya/) |
 | 2027-04-15 | Somalia | upper house | Upper House | scheduled | 2021-11-13 | [official](https://niebc.gov.so/blog/2026/10/15/cayimidda-taariikhda-qabashada-doorashooyinka-labada-aqal-ee-baarlamaanka-iyo-madaxweynaha-jamhuuriyadda-federaalka-soomaaliya/) |
 | 2027-04-18 | Finland | legislative | Parliament (Eduskunta) | scheduled | 2023-04-02 | [official](https://www.finlex.fi/fi/lainsaadanto/1998/714) |
-| 2027-04-18 | France | presidential | President | scheduled | 2022-04-24 | [official](https://www.service-public.gouv.fr/particuliers/actualites/A15577) |
 | by 2027-04-19 | Timor-Leste | presidential | President | due by | 2022-04-19 | [other](https://www.laohamutuk.org/Justice/2022/PresElec/Law%207-2006%20on%20Presidential%20Elections%20as%20amended%20to%202021En.pdf) |
 | by 2027-04-23 | India | upper house (indirect) | Rajya Sabha | due by | 2026-10-16 | [wikipedia](https://en.wikipedia.org/wiki/2027_Rajya_Sabha_elections) |
 | 2027-05-03 | Burundi | presidential | President | scheduled | 2020-05-20 | [other](https://africa24tv.com/burundi-presidential-election-set-for-may-3-2027-by-presidential-decree/) |
