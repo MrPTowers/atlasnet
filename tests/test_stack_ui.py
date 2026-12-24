@@ -55,18 +55,46 @@ def view(pg):
     pg.mouse.move(5, pg.viewport_size['height'] - 5)
     pg.evaluate('v=>{const w=__atlas.world;w.controls().autoRotate=false;w.pointOfView(v,0)}', VIEW)
     pg.wait_for_function('ids=>ids.every(id=>{const m=__atlas.MK.L.find(m=>m.s.id===id);return m&&m.on})', arg=ON_SCREEN, timeout=20000)
-    settle(pg)
+    settle(pg, VIEW)
 
 
-def settle(pg):
-    """wait until the camera stops (fly-to tweens and the controls' easing)"""
-    last = None
-    for _ in range(60):
-        p = pg.evaluate('()=>{const c=__atlas.world.camera().position;return [c.x,c.y,c.z]}')
-        if last and max(abs(a - b) for a, b in zip(p, last)) < 1e-3:
-            return
-        last = p
-        pg.wait_for_timeout(100)
+STILL = """v=>{const A=window.__atlas,c=A.world.camera().position,p=A.world.pointOfView(),k=[c.x,c.y,c.z].map(n=>n.toFixed(3)).join();
+ const t=performance.now(),slow=t-(window._t||0)>1500;window._t=t;
+ window._n=window._k===k&&!slow?window._n+1:0;window._k=k;
+ if(v&&(Math.abs(p.lat-v.lat)>.01||Math.abs(p.lng-v.lng)>.01||Math.abs(p.altitude-v.altitude)>.001)){A.world.pointOfView(v,0);window._n=0}
+ return window._n>5}"""
+
+
+def settle(pg, at=None):
+    """wait until the camera stops (fly-to tweens and the controls' easing), at the view `at` if given: a fly-to still running
+    takes the camera away again. Counted in drawn
+    frames, none of them slow: without a GPU one frame can take seconds after a selection, and nothing moves meanwhile."""
+    # without damping the globe stops coasting at the next frame; it fades per frame, so it takes very long on a slow machine
+    pg.evaluate('()=>{window._k=null;window._n=0;__atlas.world.controls().enableDamping=false}')
+    pg.wait_for_function(STILL, arg=at, polling='raf', timeout=60000)
+    pg.evaluate('()=>{__atlas.world.controls().enableDamping=true}')
+
+
+SHOWN = 'q=>{const e=document.querySelector(q);return !!e&&e.getClientRects().length>0}'
+
+
+def until(pg, js, arg=None):
+    """wait for a state; a fixed delay is too short on a busy machine"""
+    pg.wait_for_function(js, arg=arg, timeout=15000)
+
+
+def focus(pg, i):
+    """the stack's focus is on story i, and the 120 ms pause between two wheel steps is over"""
+    until(pg, 'i=>__atlas.STK.i===i', i)
+    pg.wait_for_timeout(140)
+
+
+def opened(pg, id):
+    until(pg, 'id=>!!__atlas.S.story&&__atlas.S.story.id===id', id)
+
+
+def card(pg, on=True):
+    until(pg, f'on=>({SHOWN})("#mkcard")===on', on)
 
 
 def reset(pg, memory=False):
@@ -139,12 +167,16 @@ def test_dim_space_story(page):  # Review Focus 5
 def hover(pg, id):
     x, y = scr(pg, id)
     pg.mouse.move(x, y)
-    pg.wait_for_timeout(80)
+    until(pg, f'''([id,x,y])=>{{const A=__atlas,g=A.MK.stackAt(x,y),L=A.STK.list;return ({SHOWN})('#mktip')&&(g?!!L&&L.some(s=>s.id===id):L===null)}}''', [id, x, y])
     return x, y
 
 
 def alt(pg):
     return pg.evaluate('__atlas.world.pointOfView().altitude')
+
+
+def zoomed(pg, a):
+    until(pg, 'a=>Math.abs(__atlas.world.pointOfView().altitude-a)>1e-3', a)
 
 
 def test_popup_counter(page):
@@ -166,8 +198,8 @@ def test_wheel_cycles_not_zoom(page):
     hover(page, 'jer')
     a = alt(page)
     page.mouse.wheel(0, 100)
-    page.wait_for_timeout(300)
-    assert page.evaluate('__atlas.STK.i') == 1 and abs(alt(page) - a) < 1e-6
+    focus(page, 1)
+    assert abs(alt(page) - a) < 1e-6
     assert '2 / 3' in page.inner_text('#mktip .stk') and 'Headline ram' in page.inner_text('#mktip')
     d = dims(page)
     assert d['ram'] == 1 and abs(d['jer'] - 0.3) < 1e-6 and abs(d['gaz'] - 0.3) < 1e-6 and d['doh'] == 1
@@ -176,25 +208,22 @@ def test_wheel_cycles_not_zoom(page):
 def test_wraps_and_click_opens_focus(page):
     reset(page, memory=True)
     x, y = hover(page, 'jer')
-    for _ in range(3):
+    for i in (1, 2, 0):
         page.mouse.wheel(0, 100)
-        page.wait_for_timeout(150)
-    assert page.evaluate('__atlas.STK.i') == 0
+        focus(page, i)
     page.mouse.wheel(0, -100)
-    page.wait_for_timeout(150)
-    assert page.evaluate('__atlas.STK.i') == 2
+    focus(page, 2)
     page.mouse.click(x, y)
-    page.wait_for_timeout(150)
-    assert page.evaluate('__atlas.S.story&&__atlas.S.story.id') == 'gaz'
+    opened(page, 'gaz')
 
 
 def test_keys_cycle(page):
     reset(page, memory=True)
     hover(page, 'jer')
     page.keyboard.press('ArrowDown')
-    assert page.evaluate('__atlas.STK.i') == 1
+    focus(page, 1)
     page.keyboard.press('ArrowUp')
-    assert page.evaluate('__atlas.STK.i') == 0
+    focus(page, 0)
 
 
 def test_trackpad_burst(page):  # Review Focus 4
@@ -204,15 +233,15 @@ def test_trackpad_burst(page):  # Review Focus 4
     for k in range(20):
         page.mouse.wheel(0, 10)
         page.wait_for_timeout(130 if k % 10 == 0 else 15)
-    page.wait_for_timeout(200)
-    assert page.evaluate('__atlas.STK.i') == 2 and abs(alt(page) - a) < 1e-6
+    focus(page, 2)
+    assert abs(alt(page) - a) < 1e-6
 
 
 def test_leave_clears_and_memory(page):
     reset(page, memory=True)
     hover(page, 'jer')
     page.mouse.wheel(0, 100)
-    page.wait_for_timeout(150)
+    focus(page, 1)
     hover(page, 'doh')
     assert page.evaluate('__atlas.STK.list') is None and set(dims(page).values()) == {1}
     hover(page, 'jer')
@@ -228,8 +257,7 @@ def test_single_marker_wheel_zooms(page):
     hover(page, 'doh')
     a = alt(page)
     page.mouse.wheel(0, 200)
-    page.wait_for_timeout(400)
-    assert abs(alt(page) - a) > 1e-3
+    zoomed(page, a)
 
 
 def test_rotation_clears_focus(page):  # Review Focus 1
@@ -246,17 +274,17 @@ def test_selected_story_in_stack(page):  # Review Focus 3
     reset(page, memory=True)
     x, y = hover(page, 'jer')
     page.mouse.click(x, y)  # selects jer, flies to it
+    opened(page, 'jer')
     page.wait_for_timeout(1800)
-    assert page.evaluate('__atlas.S.story.id') == 'jer'
+    settle(page)
     page.mouse.move(5, 895)
     page.wait_for_timeout(2100)
     x, y = hover(page, 'jer')
     page.mouse.wheel(0, 100)
-    page.wait_for_timeout(200)
+    focus(page, 1)
     assert abs(page.evaluate('__atlas.MK.dimOf(__atlas.S.story)') - 0.3) < 1e-6
     page.mouse.click(x, y)
-    page.wait_for_timeout(200)
-    assert page.evaluate('__atlas.S.story.id') == 'ram'
+    opened(page, 'ram')
 
 
 # ---------- Task 3: settings popup (Sound + wheel mode), replacing SFX ----------
@@ -289,14 +317,14 @@ def test_shift_mode(page):
     assert '⇧ scroll' in page.inner_text('#mktip .stk')
     a = alt(page)
     page.mouse.wheel(0, 200)
-    page.wait_for_timeout(400)
-    assert page.evaluate('__atlas.STK.i') == 0 and abs(alt(page) - a) > 1e-3
+    zoomed(page, a)
+    assert page.evaluate('__atlas.STK.i') == 0
+    settle(page)
     hover(page, 'jer')
     page.keyboard.down('Shift')
     page.mouse.wheel(0, 100)
     page.keyboard.up('Shift')
-    page.wait_for_timeout(200)
-    assert page.evaluate('__atlas.STK.i') == 1
+    focus(page, 1)
     page.click('#gear')
     page.check('input[name=stackwheel][value=wheel]')
     page.keyboard.press('Escape')
@@ -321,9 +349,15 @@ def phone(browser):
     pg.context.close()
 
 
+def picked(pg):
+    """globe.gl looks under the pointer once per frame, at most every 50 ms: a click before that counts for the old position"""
+    pg.wait_for_timeout(60)
+    pg.evaluate('()=>new Promise(r=>{let n=0;(function f(){if(++n>3)r();else requestAnimationFrame(f)})()})')
+
+
 def tap(pg, x, y):
     pg.mouse.move(x, y)
-    pg.wait_for_timeout(60)  # globe.gl picks up the pointer position on the next frame
+    picked(pg)
     pg.mouse.click(x, y)
     pg.wait_for_timeout(400)  # globe.gl reports a globe click ~150 ms after it
 
@@ -338,7 +372,8 @@ def test_phone_tap_stack_opens_card(phone):
     phone_reset(phone)
     x, y = scr(phone, 'jer')
     tap(phone, x, y)
-    assert phone.is_visible('#mkcard') and phone.evaluate('__atlas.S.story') is None and phone.evaluate('__atlas.S.country') is None
+    card(phone)
+    assert phone.evaluate('__atlas.S.story') is None and phone.evaluate('__atlas.S.country') is None
     assert '1 / 3' in phone.inner_text('#mkcard') and 'Headline jer' in phone.inner_text('#mkcard')
     assert not phone.is_visible('#mktip')
     d = dims(phone)
@@ -350,37 +385,39 @@ def test_phone_arrows_swipe_and_open(phone):
     x, y = scr(phone, 'jer')
     tap(phone, x, y)
     phone.click('#mkcard button.next')
-    assert phone.evaluate('__atlas.STK.i') == 1 and '2 / 3' in phone.inner_text('#mkcard')
+    focus(phone, 1)
+    assert '2 / 3' in phone.inner_text('#mkcard')
     b = phone.locator('#mkcard .mkb').bounding_box()
     cx, cy = b['x'] + b['width'] / 2, b['y'] + b['height'] / 2
     phone.mouse.move(cx + 60, cy)
     phone.mouse.down()
     phone.mouse.move(cx - 60, cy, steps=5)
     phone.mouse.up()
-    phone.wait_for_timeout(100)
-    assert phone.evaluate('__atlas.STK.i') == 2 and phone.is_visible('#mkcard')
+    focus(phone, 2)
+    assert phone.is_visible('#mkcard')
     phone.click('#mkcard button.prev')
-    assert phone.evaluate('__atlas.STK.i') == 1
+    focus(phone, 1)
     phone.click('#mkcard .mkb')
-    phone.wait_for_timeout(150)
-    assert phone.evaluate('__atlas.S.story.id') == 'ram' and not phone.is_visible('#mkcard')
+    opened(phone, 'ram')
+    card(phone, False)
 
 
 def test_phone_single_marker_opens(phone):
     phone_reset(phone)
     x, y = scr(phone, 'doh')
     tap(phone, x, y)
-    assert phone.evaluate('__atlas.S.story.id') == 'doh' and not phone.is_visible('#mkcard')
+    opened(phone, 'doh')
+    card(phone, False)
 
 
 def test_phone_tap_elsewhere_closes(phone):
     phone_reset(phone)
     x, y = scr(phone, 'jer')
     tap(phone, x, y)
-    assert phone.is_visible('#mkcard')
+    card(phone)
     tap(phone, x - 60, y + 80)  # globe (Sinai), no marker: only closes the card
-    phone.wait_for_timeout(150)
-    assert not phone.is_visible('#mkcard') and set(dims(phone).values()) == {1}
+    card(phone, False)
+    assert set(dims(phone).values()) == {1}
     assert phone.evaluate('__atlas.S.country') is None and phone.evaluate('__atlas.S.story') is None
 
 
@@ -388,12 +425,13 @@ def test_phone_drag_closes(phone):
     phone_reset(phone)
     x, y = scr(phone, 'jer')
     tap(phone, x, y)
+    card(phone)
     phone.mouse.move(x + 80, y + 60)
     phone.mouse.down()
     phone.mouse.move(x + 160, y + 60, steps=8)
     phone.mouse.up()
-    phone.wait_for_timeout(150)
-    assert not phone.is_visible('#mkcard') and phone.evaluate('__atlas.STK.list') is None
+    card(phone, False)
+    assert phone.evaluate('__atlas.STK.list') is None
 
 
 def test_phone_settings_hides_wheel_row(phone):
@@ -410,7 +448,7 @@ def test_wheel_line_mode_one_notch(page):  # Firefox: deltaMode 1, deltaY 3 per 
     reset(page, memory=True)
     x, y = hover(page, 'jer')
     page.evaluate(WHEEL, [x, y, {'deltaY': 3, 'deltaMode': 1}])
-    assert page.evaluate('__atlas.STK.i') == 1
+    focus(page, 1)
 
 
 def test_pinch_zoom_not_swallowed(page):  # trackpad pinch = wheel with ctrlKey
@@ -418,28 +456,27 @@ def test_pinch_zoom_not_swallowed(page):  # trackpad pinch = wheel with ctrlKey
     x, y = hover(page, 'jer')
     a = alt(page)
     page.evaluate(WHEEL, [x, y, {'deltaY': 100, 'ctrlKey': True}])
-    page.wait_for_timeout(400)
-    assert page.evaluate('__atlas.STK.i') == 0 and abs(alt(page) - a) > 1e-3  # globe.gl zoomed
+    zoomed(page, a)  # by globe.gl
+    assert page.evaluate('__atlas.STK.i') == 0
 
 
 def test_arc_click_opens_focused(page):  # with arcs on, a click on a stack can land on an arc
     reset(page, memory=True)
     x, y = hover(page, 'jer')
     page.mouse.wheel(0, 100)
-    page.wait_for_timeout(200)
+    focus(page, 1)
     page.evaluate("([x,y])=>{const A=__atlas,g=A.MK.L.find(m=>m.s.id==='gaz').s;A.world.onArcClick()({s:g},{clientX:x,clientY:y})}", [x, y])
-    page.wait_for_timeout(200)
-    assert page.evaluate('__atlas.S.story.id') == 'ram'
+    opened(page, 'ram')
 
 
 def test_phone_second_stack_keeps_card(phone):
     phone_reset(phone)
     x, y = scr(phone, 'jer')
     tap(phone, x, y)
-    assert phone.is_visible('#mkcard')
+    card(phone)
     x, y = scr(phone, 'bag')
     tap(phone, x, y)
-    phone.wait_for_timeout(200)
+    until(phone, '()=>!!__atlas.STK.list&&__atlas.STK.list[0].id==="bag"')
     assert phone.is_visible('#mkcard') and 'Headline bag' in phone.inner_text('#mkcard')
     assert phone.evaluate('__atlas.STK.list.map(s=>s.id)') == ['bag', 'bas']
 
@@ -464,3 +501,14 @@ def test_tablet_hides_wheel_setting(tablet):
     tablet.click('#gear')
     assert tablet.is_visible('#snd') and not tablet.is_visible('#setwheel')
     tablet.keyboard.press('Escape')
+
+
+def test_quick_tap_uses_its_own_position(tablet):
+    """globe.gl looks under the pointer every 50 ms at most: a tap shorter than that must neither be lost nor open the country tapped before"""
+    for q, n in (((23.0, 45.0), 'Saudi Arabia'), ((26.5, 30.0), 'Egypt'), ((23.0, 45.0), 'Saudi Arabia')):
+        phone_reset(tablet)
+        tablet.touchscreen.tap(40, tablet.viewport_size['height'] - 20)  # the last known position is off the globe
+        settle(tablet, VIEW)
+        p = tablet.evaluate('([a,b])=>{const c=__atlas.world.getScreenCoords(a,b),r=document.querySelector("#globe canvas").getBoundingClientRect();return [c.x+r.left,c.y+r.top]}', q)
+        tablet.touchscreen.tap(*p)
+        until(tablet, 'n=>__atlas.S.country===n', n)

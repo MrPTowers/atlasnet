@@ -19,6 +19,14 @@ def browser():
         b.close()
 
 
+@pytest.fixture(autouse=True)
+def close_pages(browser):
+    """an open page keeps rendering, so pages left open starve the later ones"""
+    yield
+    for ctx in browser.contexts:
+        ctx.close()
+
+
 def boot(browser):
     ctx = browser.new_context(viewport={'width': 1440, 'height': 900})
     pg = ctx.new_page()
@@ -125,6 +133,7 @@ def test_tab_switch_keeps_without_replay(browser):
     shown(pg, 'Brazil')
     t0 = state(pg)['t0']
     pg.click('#card .tab[data-tab=economy]')
+    pg.wait_for_selector('#card .tab[data-tab=economy][aria-selected=true]')
     pg.wait_for_timeout(400)
     s = state(pg)
     assert s['mesh'] and s['t0'] == t0

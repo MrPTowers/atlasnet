@@ -48,15 +48,21 @@ def test_margin_and_open_sea(page):
     assert page.evaluate(AT, [-34.4, -8, 1.5, 2]) is None             # just off Brazil: a big country needs a direct hit
 
 
+# the point's place on screen once the view has settled: a boot flight still running moves the camera again, and getScreenCoords is old until a frame is drawn
+AIM = '''([lng,lat])=>{const w=__atlas.world,v=w.pointOfView(),q=w.getScreenCoords(lat,lng,0),k=q.x.toFixed(1)+q.y.toFixed(1);
+ if(Math.abs(v.lat-lat)+Math.abs(v.lng-lng)+Math.abs(v.altitude-.4)>.01){w.pointOfView({lat,lng,altitude:.4},0);window._n=0;return false}
+ const t=performance.now(),slow=t-(window._t||0)>1500;window._t=t;  // right after a selection one frame can take seconds without a GPU
+ window._n=window._k===k&&!slow?window._n+1:0;window._k=k;return window._n>7&&[q.x,q.y]}'''
+
+
 def test_real_click(page):
     for n in ('Anguilla', 'Guadeloupe'):
         x, y = I[n][0]
-        page.evaluate('([lng,lat])=>{__atlas.world.pointOfView({lat,lng,altitude:.4},0)}', [x, y])
-        page.wait_for_timeout(700)
-        p = page.evaluate('([lng,lat])=>__atlas.world.getScreenCoords(lat,lng,0)', [x, y])
+        page.evaluate('()=>{window._k=null;window._n=0}')
+        px, py = page.wait_for_function(AIM, arg=[x, y], polling='raf', timeout=60000).json_value()
         if page.w > 700:
-            page.mouse.move(p['x'] - 3, p['y']); page.wait_for_timeout(400); page.mouse.move(p['x'], p['y']); page.wait_for_timeout(400)
-        (page.touchscreen.tap if page.w < 700 else page.mouse.click)(p['x'], p['y'])
+            page.mouse.move(px - 3, py); page.wait_for_timeout(400); page.mouse.move(px, py); page.wait_for_timeout(400)
+        (page.touchscreen.tap if page.w < 700 else page.mouse.click)(px, py)
         page.wait_for_function('n=>__atlas.S.country===n', arg=n, timeout=15000)
         page.evaluate('closeSide()')
-        page.wait_for_timeout(300)
+        page.wait_for_timeout(1600)  # closing flies the globe back

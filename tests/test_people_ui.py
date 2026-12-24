@@ -90,6 +90,9 @@ def test_country_tab_puts_people_first(page):
     t = page.text_content('#card [data-ppind=wtop1]')
     assert '54.8%' in t and '2017' in t and '#1 worst of 155' in t
     assert page.evaluate('[...document.querySelectorAll("#card .tl.pp")].every(e=>e.scrollWidth<=e.clientWidth+1)')
+    page.evaluate('()=>Promise.all(document.querySelector("#side").getAnimations().map(a=>a.finished))')  # the panel may still be sliding in
+    # after a selection the software renderer uploads the colour layer: one frame of several seconds, during which no click gets through
+    page.wait_for_function('()=>{const n=performance.now();window._q=n-(window._l||0)<900?(window._q||0)+1:0;window._l=n;return window._q>7}', timeout=90000)
     page.click('#card .ppt summary')
     assert len(page.query_selector_all('#card .ppt svg.lc')) == 4
     page.click('#card [data-ppind=oop]')

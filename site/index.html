@@ -968,8 +968,12 @@ function drawLayers(){
  world.arcLabel(a=>mobile()?'':`<div class="tip">${esc(a.s.headline)}</div>`);
  newsArcs();drawPolys();
 }
-world.onArcClick((a,ev)=>{if(a.conf){openConflict(a.id,true);return}if(a.ally){if(typeof openGroup==='function')openGroup(a.g);return}if(ev&&mkTap(ev.clientX,ev.clientY))return;openStory(a.s,true)})/* an arc starts under its story's marker: a stack's focus wins */
- .onGlobeClick(({lat,lng},ev)=>{if(ev&&mkTap(ev.clientX,ev.clientY))return;if(ev&&baseTap(ev.clientX,ev.clientY))return;if(ev&&!S.el&&TR.tap(ev.clientX,ev.clientY))return;if(S.el){const g=regionAt(lat,lng);if(g){elHover(g);showTip(g,ev?ev.clientX:PTR[0],ev?ev.clientY:PTR[1]);return}elHover(null);hideTip()}const f=countryAt(lat,lng)||(ev&&countryNear(ev.clientX,ev.clientY));if(f)openCountry(f.properties.n,true);else if((S.country||S.base.own||S.base.sel)&&!S.story)closeSide()});
+/* globe.gl looks under the pointer at most every 50 ms, so a quick tap or click can still carry the previous position (another country, or no click at all):
+   the position is worked out from the click itself, and one globe.gl missed is handled one frame later (the click listener near the end) */
+function globeClick(lat,lng,ev){const p=ev&&screenLL(ev.clientX,ev.clientY);if(p)[lat,lng]=[p.lat,p.lng];
+ if(ev&&mkTap(ev.clientX,ev.clientY))return;if(ev&&baseTap(ev.clientX,ev.clientY))return;if(ev&&!S.el&&TR.tap(ev.clientX,ev.clientY))return;if(S.el){const g=regionAt(lat,lng);if(g){elHover(g);showTip(g,ev?ev.clientX:PTR[0],ev?ev.clientY:PTR[1]);return}elHover(null);hideTip()}const f=countryAt(lat,lng)||(ev&&countryNear(ev.clientX,ev.clientY));if(f)openCountry(f.properties.n,true);else if((S.country||S.base.own||S.base.sel)&&!S.story)closeSide()}
+world.onArcClick((a,ev)=>{mkDown=null;if(a.conf){openConflict(a.id,true);return}if(a.ally){if(typeof openGroup==='function')openGroup(a.g);return}if(ev&&mkTap(ev.clientX,ev.clientY))return;openStory(a.s,true)})/* an arc starts under its story's marker: a stack's focus wins */
+ .onGlobeClick(({lat,lng},ev)=>{mkDown=null;globeClick(lat,lng,ev)});
 
 world.onZoom(p=>{S.alt=p.altitude;hiLod();detWant()});
 /* city names: flat text on one 2D overlay, redrawn only when the camera actually moves */
@@ -2066,14 +2070,15 @@ mkCard.querySelector('.prev').addEventListener('click',()=>stkStep(-1));mkCard.q
 addEventListener('pointerdown',e=>{if(STK.card&&!e.target.closest('#mkcard,#globe'))stkCardClose()},{passive:true});/* a tap on the rest of the page */
 $('#globe').addEventListener('pointermove',e=>{if(e.pointerType!=='touch')mkPickQ()},{passive:true});
 $('#globe').addEventListener('pointerleave',()=>{if(STK.card)return;mkCur=null;stkFocus(null);mkTipShow()});/* touch pointers 'leave' after every tap: keep the card's stack */
-$('#globe').addEventListener('pointerdown',e=>{mkDown=[e.clientX,e.clientY]},{passive:true});
+$('#globe').addEventListener('pointerdown',e=>{mkDown=[e.clientX,e.clientY,e.pointerType]},{passive:true});
 /* capture phase: over a stack the wheel never reaches globe.gl's zoom. Deltas add up so a trackpad steps about once per wheel notch (100) */
 $('#globe').addEventListener('wheel',e=>{if(e.ctrlKey||!STK.list||mobile()||!stkWheelOn(e))return;/* ctrlKey: a trackpad pinch, which stays a zoom */e.preventDefault();e.stopPropagation();
  const now=performance.now();STK.acc+=(e.deltaY||e.deltaX)*(e.deltaMode===1?40:1);/* Firefox: lines, 3 per notch */
  if(Math.abs(STK.acc)>=100&&now-STK.t>=120){stkStep(STK.acc>0?1:-1);STK.acc=0;STK.t=now}},{capture:true,passive:false});
 addEventListener('keydown',e=>{if(!STK.list||mobile()||(e.key!=='ArrowDown'&&e.key!=='ArrowUp')||/^(INPUT|SELECT|TEXTAREA)$/.test(e.target.tagName))return;
  e.preventDefault();stkStep(e.key==='ArrowDown'?1:-1)});
-$('#globe').addEventListener('click',e=>{if(!mkDown||Math.hypot(e.clientX-mkDown[0],e.clientY-mkDown[1])>6||screenLL(e.clientX,e.clientY))return;mkTap(e.clientX,e.clientY)});
+$('#globe').addEventListener('click',e=>{const d=mkDown;if(!d||Math.hypot(e.clientX-d[0],e.clientY-d[1])>6)return;if(!screenLL(e.clientX,e.clientY)){mkTap(e.clientX,e.clientY);return}
+ if(d[2]==='touch'||(e.clientX===d[0]&&e.clientY===d[1]))requestAnimationFrame(()=>{if(mkDown===d){mkDown=null;globeClick(0,0,e)}})/* globe.gl's own click clears mkDown first */});
 window.__atlas={trade:{TR,loaded:()=>!!TRD,data:()=>TRD,open:openGate,flow:tradeFlow,tipHTML:n=>TR.cTip(n),_setData:(a,t,l)=>trdSet(a,t,l)},bases:{data:()=>BASES,load:loadBases,open:openBase,owner:openOwner,at:baseAt,mesh:()=>BDOT.mesh,_setData:d=>{BASES=d;baseIndex()}},S,FIND,CAL,get NEWS(){return NEWS},get NCAL(){return NCAL},fitAlt,world,HI,MK,MAP,ARC,RV,ARMS,sorted,closeSide,sideOn,STK,openStory,openCountry,conf:{loaded:()=>!!CONF,sideCol:confSideCol,data:()=>CONF,confDur,confDurText,confTierOf,deselect:confDeselect,open:openConflict,state:()=>({sel:S.conf.sel,areasReady:!!S.conf.areasReady,last:CONF_STATS.last}),_stats:CONF_STATS,_setData:d=>{CONF=JSON.parse(JSON.stringify(d));confIndex();if(S.mode==='conf'){renderList();renderFilters();drawPolys()}}},ally:{loadAlly,allyGroup,allyStatus,allyMembers,allyState,allySetYear,_stats:ALLY_STATS,_refresh:()=>allyRefresh(),_setData:d=>{ALLY=JSON.parse(JSON.stringify(d));allyIndex();allyRefresh()}}};
 function stopEl(){if(!S.el)return;S.el=null;ARMS.suspend(false);hideTip();drawPolys();renderFilters();document.body.classList.remove('elon');refreshElButtons()}
 function refreshElButtons(){document.querySelectorAll('[data-elmap]').forEach(b=>b.setAttribute('aria-pressed',!!(S.el&&S.el.country===S.country&&S.el.kind===b.dataset.elmap)))}
