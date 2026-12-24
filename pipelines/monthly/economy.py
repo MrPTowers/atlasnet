@@ -56,6 +56,10 @@ def compare(old, new):
         stop.append('countries missing: ' + ', '.join(gone))
     count = lambda d, f: {k: n for k in {k for e in d['countries'].values() for k in f(e)} for n in [sum(k in f(e) for e in d['countries'].values())]}
     extra = lambda e: [k for k in ('wage', 'policy', 'rating', 'partners', 'priceLevel', 'fxNow') if e.get(k) and not (k == 'policy' and e[k].get('rate') is None)]
+    P = [(n, o['partners'], e['partners']) for n, e in new['countries'].items() if e.get('partners') and (o := old['countries'].get(n, {})).get('partners') not in (None, e['partners'])]
+    if P:
+        big = [f'{n} {k} {x[k]} -> {y[k]}' for n, x, y in P for k in ('totX', 'totM') if x.get(k) and y.get(k) and not .5 <= y[k] / x[k] <= 2]
+        L.append(f'- trade partners: newer figures for {len(P)} countries' + (', totals halved or doubled: ' + ', '.join(big[:15]) if big else ''))
     for f in (lambda e: e['s'], extra):
         a, b = count(old, f), count(new, f)
         for k in sorted(a):

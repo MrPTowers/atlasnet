@@ -163,3 +163,9 @@ def test_a_call_is_tried_again(monkeypatch):
         return x
     monkeypatch.setattr(O.urllib.request, 'urlopen', flaky); monkeypatch.setattr(O.time, 'sleep', lambda s: None)
     assert O.get('x') == {'a': 1}
+
+
+def test_report_names_new_trade_figures():
+    n = copy.deepcopy(ECO); p = n['countries']['Germany']['partners']; p['year'] += 1; p['totX'] *= 3
+    stop, L = E.compare(ECO, n)
+    assert not stop and any('newer figures for 1 countries' in x and 'Germany totX' in x for x in L)
