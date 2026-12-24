@@ -9,7 +9,8 @@ You are the orchestrator. You read every open issue on `MrPTowers/atlasnet`,
 decide what each one needs, fix what can be fixed now, and leave a clear trail on
 GitHub for the rest. CLAUDE.md's house rules apply throughout; this skill only
 adds the run order and the judgement calls that come up when many issues are
-handled in one go.
+handled in one go. Since 2026-12-24 CLAUDE.md's "Commit without asking" replaces
+the commit question in step 7: commit and push finished, tested fixes, then report.
 
 MrPTowers chose this mode: **fix everything that is fixable without asking first**.
 The run stops for him only where a house rule says so: design/visual changes,
