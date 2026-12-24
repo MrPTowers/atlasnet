@@ -119,6 +119,22 @@ for ch, p in parties(c):
 c['ruling'] = {'value': 'Pakatan Harapan-led government (Anwar Ibrahim) with GPS, GRS and others; Barisan Nasional withdrew its support on 21 Dec 2026', 'source': JP}
 note(c, "UMNO and PBRS (Barisan Nasional members) set to opposition: BN withdrew support for the government on 21 Dec 2026 (Jakarta Post, Straits Times); owner's decision for UMNO, whose ministers' status was still contradictory in the 22 Dec reports.")
 
+# Croatia (2026-12-24): the Homeland Movement left the government and split: three of its MPs and three independents joined the
+# majority (77 of 151), the other five are in opposition.
+c = rec('Croatia')
+EI = 'https://eurointegration.com.ua/eng/news/2026/12/23/7252736'
+for ch in c['chambers']:
+    new = []
+    for p in ch['parties']:
+        if p['short'] == 'DP':
+            new += [{**p, 'name': p['name'] + ' (MPs who joined the majority)', 'seats': 3, 'side': 'support', 'sideSource': EI}, {**p, 'seats': p['seats'] - 3}]
+        else:
+            if p['short'] == 'Independent' and p.get('side') == 'opp': p['side'], p['sideSource'] = 'support', EI
+            new.append(p)
+    ch['parties'] = new
+c['ruling'] = {'value': 'HDZ government (Plenković III), supported by HSLS, HNS–HSS, Nezavisni–HSU, Drito, independents and three MPs from the Homeland Movement, which left the government in December 2026', 'source': EI}
+note(c, 'after the Homeland Movement left the government, three of its MPs and three independents joined the majority: 77 of 151 seats (European Pravda, 23 December 2026).')
+
 # wiki_sync (2026-12-21): parties with no side where the chamber's Wikipedia infobox puts them under a
 # government / supported-by / opposition heading get that side (the agreed Wikipedia fallback).
 # Skipped: owner decisions to keep a party blank, and non-party rows.
