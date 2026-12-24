@@ -21,6 +21,8 @@ API = "https://commons.wikimedia.org/w/api.php"
 
 # Entities without an ISO numeric code in countries.json
 EXTRA = {"Kosovo": "Q1246"}
+# Commons files used instead of Wikidata's, where that is out of date
+FILES = {"Burkina Faso": "Coat of arms of Burkina Faso (2025-present).svg"}  # the motto changed (constitutional law 033-2024/ALT of 29 October 2024, then the law on the arms); issue #3
 
 
 def get(url, tries=6):
@@ -90,6 +92,8 @@ def main():
                     row["kind"], row["file"] = {"arms": "coat of arms (P94)", "armsItem": "coat of arms item (P237/P18)",
                                                 "seal": "seal (P158)"}[kind], c[0]
                     break
+        if e["n"] in FILES:
+            row["kind"], row["file"] = "coat of arms (chosen by hand, see FILES)", FILES[e["n"]]
         plan.append(row)
 
     # Commons metadata, 50 titles per call
