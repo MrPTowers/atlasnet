@@ -373,13 +373,28 @@
       "votes": 1312
      }
     ]
+   },
+   "TN-12": {
+    "total": 140575,
+    "results": [
+     {
+      "short": "Yes",
+      "pct": 94.01,
+      "votes": 132154
+     },
+     {
+      "short": "No",
+      "pct": 5.99,
+      "votes": 8421
+     }
+    ]
    }
   },
   "sources": [
    "https://www.isie.tn/wp-content/uploads/2025/05/%D8%AA%D9%82%D8%B1%D9%8A%D8%B1%20%D8%A7%D8%B3%D9%80%D8%AA%D9%81%D8%AA%D8%A7%D8%A1%2025%20%D8%AC%D9%88%D9%8A%D9%84%D9%8A%D9%80%D8%A9%202022.pdf",
    "https://en.wikipedia.org/wiki/2022_Tunisian_constitutional_referendum"
   ],
-  "notes": "Final results from annex 9 of the ISIE report on the referendum (scanned page read as an image): registered 9,278,541, voted 2,830,094 (30.50%), 56,479 spoiled and 17,008 blank (2.6% together, left out), Yes 2,607,884, No 148,723. The 33 sub-commission rows add up to both totals. Tunis, Nabeul and Sfax each sum two sub-commissions. Ariana (132,154 Yes, 8,421 No) is in the source but not in the job's regions; voters abroad are not mapped. No minimum turnout applied (Wikipedia). No later referendum found."
+  "notes": "Final results from annex 9 of the ISIE report on the referendum (scanned page read as an image): registered 9,278,541, voted 2,830,094 (30.50%), 56,479 spoiled and 17,008 blank (2.6% together, left out), Yes 2,607,884, No 148,723. The 33 sub-commission rows add up to both totals. Tunis, Nabeul and Sfax each sum two sub-commissions. Ariana (132,154 Yes, 8,421 No) was added on 2026-12-24 with its own shape; voters abroad are not mapped. No minimum turnout applied (Wikipedia). No later referendum found."
  },
  "referendum_reason": "",
  "reason_sources": [],

@@ -1,0 +1,905 @@
+{
+ "iso3": "MTQ",
+ "country": "Martinique",
+ "legislative": {
+  "name": "2021 Martinique territorial election",
+  "date": "2021-06-27",
+  "round": "second round",
+  "body": "Assembly of Martinique",
+  "vote": "list votes, second round; by commune",
+  "certified": "2021-06-28, Ministry of the Interior, results of the second round",
+  "turnout": 44.83,
+  "national": [
+   {
+    "party": "Alians Matinik (Serge Letchimy, PPM)",
+    "short": "PPM",
+    "pct": 37.72,
+    "votes": 50104,
+    "color": "#F08A6C"
+   },
+   {
+    "party": "Gran Sanblé pou Matinik (Alfred Marie-Jeanne, MIM)",
+    "short": "MIM",
+    "pct": 35.27,
+    "votes": 46857,
+    "color": "#8E5BD0"
+   },
+   {
+    "party": "La Martinique Ensemble (Catherine Conconne)",
+    "short": "LME",
+    "pct": 14.47,
+    "votes": 19218,
+    "color": "#4FB3BF"
+   },
+   {
+    "party": "Ansanm Pou Péyi Nou (Jean-Philippe Nilor, Péyi-A)",
+    "short": "Péyi-A",
+    "pct": 12.54,
+    "votes": 16664,
+    "color": "#D7263D"
+   }
+  ],
+  "regions": {
+   "97201": {
+    "total": 656,
+    "results": [
+     {
+      "short": "PPM",
+      "pct": 51.52,
+      "votes": 338
+     },
+     {
+      "short": "MIM",
+      "pct": 25.0,
+      "votes": 164
+     },
+     {
+      "short": "LME",
+      "pct": 15.55,
+      "votes": 102
+     },
+     {
+      "short": "Péyi-A",
+      "pct": 7.93,
+      "votes": 52
+     }
+    ]
+   },
+   "97202": {
+    "total": 1683,
+    "results": [
+     {
+      "short": "MIM",
+      "pct": 61.68,
+      "votes": 1038
+     },
+     {
+      "short": "PPM",
+      "pct": 22.34,
+      "votes": 376
+     },
+     {
+      "short": "Péyi-A",
+      "pct": 8.5,
+      "votes": 143
+     },
+     {
+      "short": "LME",
+      "pct": 7.49,
+      "votes": 126
+     }
+    ]
+   },
+   "97203": {
+    "total": 1795,
+    "results": [
+     {
+      "short": "PPM",
+      "pct": 57.21,
+      "votes": 1027
+     },
+     {
+      "short": "MIM",
+      "pct": 25.91,
+      "votes": 465
+     },
+     {
+      "short": "Péyi-A",
+      "pct": 10.58,
+      "votes": 190
+     },
+     {
+      "short": "LME",
+      "pct": 6.3,
+      "votes": 113
+     }
+    ]
+   },
+   "97204": {
+    "total": 1521,
+    "results": [
+     {
+      "short": "PPM",
+      "pct": 45.89,
+      "votes": 698
+     },
+     {
+      "short": "MIM",
+      "pct": 24.19,
+      "votes": 368
+     },
+     {
+      "short": "Péyi-A",
+      "pct": 16.24,
+      "votes": 247
+     },
+     {
+      "short": "LME",
+      "pct": 13.68,
+      "votes": 208
+     }
+    ]
+   },
+   "97205": {
+    "total": 1473,
+    "results": [
+     {
+      "short": "PPM",
+      "pct": 37.75,
+      "votes": 556
+     },
+     {
+      "short": "MIM",
+      "pct": 32.52,
+      "votes": 479
+     },
+     {
+      "short": "LME",
+      "pct": 17.58,
+      "votes": 259
+     },
+     {
+      "short": "Péyi-A",
+      "pct": 12.15,
+      "votes": 179
+     }
+    ]
+   },
+   "97206": {
+    "total": 2386,
+    "results": [
+     {
+      "short": "MIM",
+      "pct": 32.31,
+      "votes": 771
+     },
+     {
+      "short": "LME",
+      "pct": 29.13,
+      "votes": 695
+     },
+     {
+      "short": "PPM",
+      "pct": 21.08,
+      "votes": 503
+     },
+     {
+      "short": "Péyi-A",
+      "pct": 17.48,
+      "votes": 417
+     }
+    ]
+   },
+   "97207": {
+    "total": 6203,
+    "results": [
+     {
+      "short": "MIM",
+      "pct": 39.87,
+      "votes": 2473
+     },
+     {
+      "short": "PPM",
+      "pct": 24.0,
+      "votes": 1489
+     },
+     {
+      "short": "Péyi-A",
+      "pct": 23.04,
+      "votes": 1429
+     },
+     {
+      "short": "LME",
+      "pct": 13.09,
+      "votes": 812
+     }
+    ]
+   },
+   "97208": {
+    "total": 292,
+    "results": [
+     {
+      "short": "MIM",
+      "pct": 42.47,
+      "votes": 124
+     },
+     {
+      "short": "PPM",
+      "pct": 39.73,
+      "votes": 116
+     },
+     {
+      "short": "LME",
+      "pct": 9.25,
+      "votes": 27
+     },
+     {
+      "short": "Péyi-A",
+      "pct": 8.56,
+      "votes": 25
+     }
+    ]
+   },
+   "97209": {
+    "total": 25514,
+    "results": [
+     {
+      "short": "PPM",
+      "pct": 51.87,
+      "votes": 13234
+     },
+     {
+      "short": "MIM",
+      "pct": 24.56,
+      "votes": 6266
+     },
+     {
+      "short": "LME",
+      "pct": 15.77,
+      "votes": 4023
+     },
+     {
+      "short": "Péyi-A",
+      "pct": 7.8,
+      "votes": 1991
+     }
+    ]
+   },
+   "97210": {
+    "total": 7226,
+    "results": [
+     {
+      "short": "MIM",
+      "pct": 39.14,
+      "votes": 2828
+     },
+     {
+      "short": "PPM",
+      "pct": 29.35,
+      "votes": 2121
+     },
+     {
+      "short": "Péyi-A",
+      "pct": 15.98,
+      "votes": 1155
+     },
+     {
+      "short": "LME",
+      "pct": 15.53,
+      "votes": 1122
+     }
+    ]
+   },
+   "97211": {
+    "total": 402,
+    "results": [
+     {
+      "short": "PPM",
+      "pct": 55.22,
+      "votes": 222
+     },
+     {
+      "short": "MIM",
+      "pct": 39.05,
+      "votes": 157
+     },
+     {
+      "short": "LME",
+      "pct": 2.99,
+      "votes": 12
+     },
+     {
+      "short": "Péyi-A",
+      "pct": 2.74,
+      "votes": 11
+     }
+    ]
+   },
+   "97212": {
+    "total": 3406,
+    "results": [
+     {
+      "short": "MIM",
+      "pct": 39.37,
+      "votes": 1341
+     },
+     {
+      "short": "PPM",
+      "pct": 38.34,
+      "votes": 1306
+     },
+     {
+      "short": "LME",
+      "pct": 14.47,
+      "votes": 493
+     },
+     {
+      "short": "Péyi-A",
+      "pct": 7.81,
+      "votes": 266
+     }
+    ]
+   },
+   "97213": {
+    "total": 11017,
+    "results": [
+     {
+      "short": "MIM",
+      "pct": 37.22,
+      "votes": 4100
+     },
+     {
+      "short": "PPM",
+      "pct": 35.18,
+      "votes": 3876
+     },
+     {
+      "short": "LME",
+      "pct": 17.06,
+      "votes": 1880
+     },
+     {
+      "short": "Péyi-A",
+      "pct": 10.54,
+      "votes": 1161
+     }
+    ]
+   },
+   "97214": {
+    "total": 3059,
+    "results": [
+     {
+      "short": "MIM",
+      "pct": 54.0,
+      "votes": 1652
+     },
+     {
+      "short": "PPM",
+      "pct": 28.34,
+      "votes": 867
+     },
+     {
+      "short": "LME",
+      "pct": 11.7,
+      "votes": 358
+     },
+     {
+      "short": "Péyi-A",
+      "pct": 5.95,
+      "votes": 182
+     }
+    ]
+   },
+   "97215": {
+    "total": 467,
+    "results": [
+     {
+      "short": "PPM",
+      "pct": 64.45,
+      "votes": 301
+     },
+     {
+      "short": "MIM",
+      "pct": 27.62,
+      "votes": 129
+     },
+     {
+      "short": "LME",
+      "pct": 5.35,
+      "votes": 25
+     },
+     {
+      "short": "Péyi-A",
+      "pct": 2.57,
+      "votes": 12
+     }
+    ]
+   },
+   "97216": {
+    "total": 1314,
+    "results": [
+     {
+      "short": "PPM",
+      "pct": 41.25,
+      "votes": 542
+     },
+     {
+      "short": "MIM",
+      "pct": 29.45,
+      "votes": 387
+     },
+     {
+      "short": "Péyi-A",
+      "pct": 15.6,
+      "votes": 205
+     },
+     {
+      "short": "LME",
+      "pct": 13.7,
+      "votes": 180
+     }
+    ]
+   },
+   "97217": {
+    "total": 3066,
+    "results": [
+     {
+      "short": "MIM",
+      "pct": 48.99,
+      "votes": 1502
+     },
+     {
+      "short": "PPM",
+      "pct": 29.35,
+      "votes": 900
+     },
+     {
+      "short": "Péyi-A",
+      "pct": 14.12,
+      "votes": 433
+     },
+     {
+      "short": "LME",
+      "pct": 7.53,
+      "votes": 231
+     }
+    ]
+   },
+   "97218": {
+    "total": 1787,
+    "results": [
+     {
+      "short": "PPM",
+      "pct": 49.64,
+      "votes": 887
+     },
+     {
+      "short": "MIM",
+      "pct": 27.36,
+      "votes": 489
+     },
+     {
+      "short": "LME",
+      "pct": 13.65,
+      "votes": 244
+     },
+     {
+      "short": "Péyi-A",
+      "pct": 9.35,
+      "votes": 167
+     }
+    ]
+   },
+   "97219": {
+    "total": 789,
+    "results": [
+     {
+      "short": "Péyi-A",
+      "pct": 65.27,
+      "votes": 515
+     },
+     {
+      "short": "MIM",
+      "pct": 17.36,
+      "votes": 137
+     },
+     {
+      "short": "PPM",
+      "pct": 13.18,
+      "votes": 104
+     },
+     {
+      "short": "LME",
+      "pct": 4.18,
+      "votes": 33
+     }
+    ]
+   },
+   "97220": {
+    "total": 6040,
+    "results": [
+     {
+      "short": "MIM",
+      "pct": 78.53,
+      "votes": 4743
+     },
+     {
+      "short": "Péyi-A",
+      "pct": 12.37,
+      "votes": 747
+     },
+     {
+      "short": "PPM",
+      "pct": 5.89,
+      "votes": 356
+     },
+     {
+      "short": "LME",
+      "pct": 3.21,
+      "votes": 194
+     }
+    ]
+   },
+   "97221": {
+    "total": 4333,
+    "results": [
+     {
+      "short": "MIM",
+      "pct": 45.33,
+      "votes": 1964
+     },
+     {
+      "short": "PPM",
+      "pct": 27.39,
+      "votes": 1187
+     },
+     {
+      "short": "LME",
+      "pct": 14.42,
+      "votes": 625
+     },
+     {
+      "short": "Péyi-A",
+      "pct": 12.85,
+      "votes": 557
+     }
+    ]
+   },
+   "97222": {
+    "total": 7387,
+    "results": [
+     {
+      "short": "PPM",
+      "pct": 39.01,
+      "votes": 2882
+     },
+     {
+      "short": "MIM",
+      "pct": 31.76,
+      "votes": 2346
+     },
+     {
+      "short": "LME",
+      "pct": 18.02,
+      "votes": 1331
+     },
+     {
+      "short": "Péyi-A",
+      "pct": 11.21,
+      "votes": 828
+     }
+    ]
+   },
+   "97223": {
+    "total": 3326,
+    "results": [
+     {
+      "short": "MIM",
+      "pct": 50.18,
+      "votes": 1669
+     },
+     {
+      "short": "LME",
+      "pct": 19.69,
+      "votes": 655
+     },
+     {
+      "short": "PPM",
+      "pct": 17.17,
+      "votes": 571
+     },
+     {
+      "short": "Péyi-A",
+      "pct": 12.96,
+      "votes": 431
+     }
+    ]
+   },
+   "97224": {
+    "total": 4710,
+    "results": [
+     {
+      "short": "MIM",
+      "pct": 35.86,
+      "votes": 1689
+     },
+     {
+      "short": "PPM",
+      "pct": 32.65,
+      "votes": 1538
+     },
+     {
+      "short": "LME",
+      "pct": 20.53,
+      "votes": 967
+     },
+     {
+      "short": "Péyi-A",
+      "pct": 10.96,
+      "votes": 516
+     }
+    ]
+   },
+   "97225": {
+    "total": 1751,
+    "results": [
+     {
+      "short": "PPM",
+      "pct": 27.7,
+      "votes": 485
+     },
+     {
+      "short": "MIM",
+      "pct": 26.61,
+      "votes": 466
+     },
+     {
+      "short": "LME",
+      "pct": 23.7,
+      "votes": 415
+     },
+     {
+      "short": "Péyi-A",
+      "pct": 21.99,
+      "votes": 385
+     }
+    ]
+   },
+   "97226": {
+    "total": 1776,
+    "results": [
+     {
+      "short": "MIM",
+      "pct": 43.81,
+      "votes": 778
+     },
+     {
+      "short": "Péyi-A",
+      "pct": 24.16,
+      "votes": 429
+     },
+     {
+      "short": "PPM",
+      "pct": 19.54,
+      "votes": 347
+     },
+     {
+      "short": "LME",
+      "pct": 12.5,
+      "votes": 222
+     }
+    ]
+   },
+   "97227": {
+    "total": 3885,
+    "results": [
+     {
+      "short": "PPM",
+      "pct": 38.25,
+      "votes": 1486
+     },
+     {
+      "short": "Péyi-A",
+      "pct": 29.03,
+      "votes": 1128
+     },
+     {
+      "short": "MIM",
+      "pct": 24.14,
+      "votes": 938
+     },
+     {
+      "short": "LME",
+      "pct": 8.57,
+      "votes": 333
+     }
+    ]
+   },
+   "97228": {
+    "total": 7160,
+    "results": [
+     {
+      "short": "PPM",
+      "pct": 63.52,
+      "votes": 4548
+     },
+     {
+      "short": "MIM",
+      "pct": 22.43,
+      "votes": 1606
+     },
+     {
+      "short": "LME",
+      "pct": 9.15,
+      "votes": 655
+     },
+     {
+      "short": "Péyi-A",
+      "pct": 4.9,
+      "votes": 351
+     }
+    ]
+   },
+   "97229": {
+    "total": 6960,
+    "results": [
+     {
+      "short": "PPM",
+      "pct": 36.95,
+      "votes": 2572
+     },
+     {
+      "short": "MIM",
+      "pct": 29.91,
+      "votes": 2082
+     },
+     {
+      "short": "LME",
+      "pct": 20.88,
+      "votes": 1453
+     },
+     {
+      "short": "Péyi-A",
+      "pct": 12.26,
+      "votes": 853
+     }
+    ]
+   },
+   "97230": {
+    "total": 3974,
+    "results": [
+     {
+      "short": "PPM",
+      "pct": 50.15,
+      "votes": 1993
+     },
+     {
+      "short": "MIM",
+      "pct": 25.89,
+      "votes": 1029
+     },
+     {
+      "short": "LME",
+      "pct": 13.46,
+      "votes": 535
+     },
+     {
+      "short": "Péyi-A",
+      "pct": 10.49,
+      "votes": 417
+     }
+    ]
+   },
+   "97231": {
+    "total": 2199,
+    "results": [
+     {
+      "short": "PPM",
+      "pct": 43.11,
+      "votes": 948
+     },
+     {
+      "short": "MIM",
+      "pct": 31.51,
+      "votes": 693
+     },
+     {
+      "short": "LME",
+      "pct": 13.69,
+      "votes": 301
+     },
+     {
+      "short": "Péyi-A",
+      "pct": 11.69,
+      "votes": 257
+     }
+    ]
+   },
+   "97232": {
+    "total": 3374,
+    "results": [
+     {
+      "short": "MIM",
+      "pct": 44.07,
+      "votes": 1487
+     },
+     {
+      "short": "Péyi-A",
+      "pct": 22.23,
+      "votes": 750
+     },
+     {
+      "short": "PPM",
+      "pct": 21.67,
+      "votes": 731
+     },
+     {
+      "short": "LME",
+      "pct": 12.03,
+      "votes": 406
+     }
+    ]
+   },
+   "97233": {
+    "total": 844,
+    "results": [
+     {
+      "short": "PPM",
+      "pct": 49.29,
+      "votes": 416
+     },
+     {
+      "short": "MIM",
+      "pct": 30.33,
+      "votes": 256
+     },
+     {
+      "short": "LME",
+      "pct": 12.09,
+      "votes": 102
+     },
+     {
+      "short": "Péyi-A",
+      "pct": 8.29,
+      "votes": 70
+     }
+    ]
+   },
+   "97234": {
+    "total": 1068,
+    "results": [
+     {
+      "short": "PPM",
+      "pct": 54.4,
+      "votes": 581
+     },
+     {
+      "short": "MIM",
+      "pct": 22.57,
+      "votes": 241
+     },
+     {
+      "short": "Péyi-A",
+      "pct": 15.45,
+      "votes": 165
+     },
+     {
+      "short": "LME",
+      "pct": 7.58,
+      "votes": 81
+     }
+    ]
+   }
+  },
+  "sourceType": "official",
+  "sources": [
+   "https://static.data.gouv.fr/resources/elections-regionales-2021-resultats-du-second-tour/20210628-115640/resultats-par-commune-3-.csv",
+   "https://static.data.gouv.fr/resources/elections-regionales-2021-resultats-du-second-tour/20210628-115556/reg-resultats-par-region-4-.csv"
+  ],
+  "notes": "Built by overseas.py from the ministry's files; the communes add up to the region."
+ },
+ "presidential": null,
+ "presidential_reason": "votes in the French presidential election, not one of its own",
+ "changes": [],
+ "checked": "2026-12-24"
+}

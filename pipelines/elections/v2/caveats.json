@@ -50,15 +50,8 @@
  "KGZ": {
   "legislative": "No party lists: all candidates are counted as one independent bloc"
  },
- "SYC": {
-  "legislative": "Ile Perseverance (about 5% of votes) has no shape on the map and counts only nationally",
-  "presidential": "Ile Perseverance (about 5% of votes) has no shape on the map and counts only nationally"
- },
  "THA": {
   "legislative": "Shares count \"none of the above\" ballots, shown inside Others"
- },
- "ALA": {
-  "legislative": "5 of 16 municipalities (about 25% of votes) have no shape on the map"
  },
  "PER": {
   "presidential": "Lima is left empty: the source gives one figure for its two map regions",
@@ -124,5 +117,11 @@
  },
  "BHS": {
   "referendum": "Certification not confirmed"
+ },
+ "MYT": {
+  "legislative": "First round, by the label the ministry gave each pair of candidates; the seats were decided a week later"
+ },
+ "BES-SAB": {
+  "legislative": "The official file leaves out one list; its 95 votes are shown as Others"
  }
 }

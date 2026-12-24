@@ -1,0 +1,51 @@
+{
+ "iso3": "BES-SAB",
+ "country": "Saba",
+ "legislative": {
+  "name": "2023 Saba island council election",
+  "date": "2023-03-15",
+  "body": "Island Council of Saba",
+  "vote": "list votes",
+  "certified": "2023, published by the Electoral Council of the Netherlands (Kiesraad)",
+  "national": [
+   {
+    "party": "Windward Islands People's Movement",
+    "short": "WIPM",
+    "pct": 59.33,
+    "votes": 617,
+    "color": "#4A90D9"
+   },
+   {
+    "party": "Party for Progress, Equality and Prosperity",
+    "short": "PEP",
+    "pct": 31.15,
+    "votes": 324,
+    "color": "#F2A33A"
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 9.13,
+    "votes": 95,
+    "color": "#5B636B"
+   },
+   {
+    "party": "Saba Carin People Party",
+    "short": "SCPP",
+    "pct": 0.38,
+    "votes": 4,
+    "color": "#B388EB"
+   }
+  ],
+  "regions": {},
+  "sourceType": "official",
+  "sources": [
+   "https://data.overheid.nl/sites/default/files/dataset/139bd69c-dfc7-47e3-9cfa-79d789769079/resources/Verkiezingsuitslag_ER2023.csv"
+  ],
+  "notes": "95 of 1040 valid votes belong to a list the official file leaves out; shown as Others."
+ },
+ "presidential": null,
+ "presidential_reason": "no head of government elected by the people",
+ "changes": [],
+ "checked": "2026-12-24"
+}

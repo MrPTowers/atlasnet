@@ -2099,7 +2099,7 @@ function elLegend(){const E=S.el;if(!E)return '';const el=E.el;
   <span class="end">${E.natOnly?'National results only (no regional breakdown) · '+(mobile()?'Tap':'Hover')+' the country':(mobile()?'Tap':'Hover')+' a region for full results'}</span>${elSrc(el)}</div>`}
 /* where the shown figures come from: official / Wikipedia / the site's name, linked to the page used */
 function elSrc(el){let h;try{const u=new URL(el.src);if(!/^https?:$/.test(u.protocol))return '';h=u.hostname.replace(/^www\./,'')}catch(e){return ''}
- return `<span class="elsrc">Source: <a href="${esc(el.src)}" target="_blank" rel="noopener">${el.sourceType==='wikipedia'?'Wikipedia':(el.sourceType==='official'?'official · ':'')+esc(h)}</a></span>`}
+ return `<span class="elsrc">Source: <a href="${esc(el.src)}" target="_blank" rel="noopener">${el.sourceType==='wikipedia'?'Wikipedia':(el.sourceType==='official'?'official · ':'')+esc(h)}</a></span>${S.el&&S.el.g.credit&&!S.el.natOnly?`<span class="wpn">Shapes: ${esc(S.el.g.credit)}</span>`:''}`}
 /* tooltip */
 const tip=document.createElement('div');tip.id='eltip';tip.hidden=true;document.body.appendChild(tip);
 function hideTip(){tip.hidden=true}

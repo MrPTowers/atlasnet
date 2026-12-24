@@ -505,6 +505,226 @@
       "votes": 9
      }
     ]
+   },
+   "ALA-12": {
+    "total": 1212,
+    "results": [
+     {
+      "short": "C",
+      "pct": 32.01,
+      "votes": 388
+     },
+     {
+      "short": "L",
+      "pct": 22.69,
+      "votes": 275
+     },
+     {
+      "short": "M",
+      "pct": 8.58,
+      "votes": 104
+     },
+     {
+      "short": "ObS",
+      "pct": 19.88,
+      "votes": 241
+     },
+     {
+      "short": "S",
+      "pct": 9.41,
+      "votes": 114
+     },
+     {
+      "short": "ÅF",
+      "pct": 2.81,
+      "votes": 34
+     },
+     {
+      "short": "HI",
+      "pct": 4.54,
+      "votes": 55
+     },
+     {
+      "short": "Others",
+      "pct": 0.08,
+      "votes": 1
+     }
+    ]
+   },
+   "ALA-13": {
+    "total": 225,
+    "results": [
+     {
+      "short": "C",
+      "pct": 27.11,
+      "votes": 61
+     },
+     {
+      "short": "L",
+      "pct": 18.67,
+      "votes": 42
+     },
+     {
+      "short": "M",
+      "pct": 5.33,
+      "votes": 12
+     },
+     {
+      "short": "ObS",
+      "pct": 34.67,
+      "votes": 78
+     },
+     {
+      "short": "S",
+      "pct": 3.56,
+      "votes": 8
+     },
+     {
+      "short": "ÅF",
+      "pct": 4.44,
+      "votes": 10
+     },
+     {
+      "short": "HI",
+      "pct": 5.33,
+      "votes": 12
+     },
+     {
+      "short": "Others",
+      "pct": 0.89,
+      "votes": 2
+     }
+    ]
+   },
+   "ALA-14": {
+    "total": 739,
+    "results": [
+     {
+      "short": "C",
+      "pct": 30.18,
+      "votes": 223
+     },
+     {
+      "short": "L",
+      "pct": 19.76,
+      "votes": 146
+     },
+     {
+      "short": "M",
+      "pct": 7.98,
+      "votes": 59
+     },
+     {
+      "short": "ObS",
+      "pct": 28.55,
+      "votes": 211
+     },
+     {
+      "short": "S",
+      "pct": 7.71,
+      "votes": 57
+     },
+     {
+      "short": "ÅF",
+      "pct": 1.62,
+      "votes": 12
+     },
+     {
+      "short": "HI",
+      "pct": 4.06,
+      "votes": 30
+     },
+     {
+      "short": "Others",
+      "pct": 0.14,
+      "votes": 1
+     }
+    ]
+   },
+   "ALA-15": {
+    "total": 878,
+    "results": [
+     {
+      "short": "C",
+      "pct": 33.14,
+      "votes": 291
+     },
+     {
+      "short": "L",
+      "pct": 23.01,
+      "votes": 202
+     },
+     {
+      "short": "M",
+      "pct": 6.61,
+      "votes": 58
+     },
+     {
+      "short": "ObS",
+      "pct": 23.69,
+      "votes": 208
+     },
+     {
+      "short": "S",
+      "pct": 6.83,
+      "votes": 60
+     },
+     {
+      "short": "ÅF",
+      "pct": 1.37,
+      "votes": 12
+     },
+     {
+      "short": "HI",
+      "pct": 5.13,
+      "votes": 45
+     },
+     {
+      "short": "Others",
+      "pct": 0.23,
+      "votes": 2
+     }
+    ]
+   },
+   "ALA-16": {
+    "total": 509,
+    "results": [
+     {
+      "short": "C",
+      "pct": 29.47,
+      "votes": 150
+     },
+     {
+      "short": "L",
+      "pct": 22.59,
+      "votes": 115
+     },
+     {
+      "short": "M",
+      "pct": 5.89,
+      "votes": 30
+     },
+     {
+      "short": "ObS",
+      "pct": 23.38,
+      "votes": 119
+     },
+     {
+      "short": "S",
+      "pct": 10.81,
+      "votes": 55
+     },
+     {
+      "short": "ÅF",
+      "pct": 2.55,
+      "votes": 13
+     },
+     {
+      "short": "HI",
+      "pct": 5.3,
+      "votes": 27
+     }
+    ]
    }
   },
   "sources": [
@@ -513,7 +733,7 @@
    "https://www.asub.ax/sites/default/files/media/document/VAL%202023.pdf",
    "https://en.wikipedia.org/wiki/2023_%C3%85landic_legislative_election"
   ],
-  "notes": "Re-read 2026-12-21. Official pages read: val.ax notice (Central Election Board fixed the result on 18 Oct 2023 after a recount), valresultat.ax 2023 lagtingsval (embedded data: 14,044 valid votes, 8 lists; its stage label still reads PRELIMINARY although the count is finished and val.ax confirms certification), and the ASUB Statistik 2023:7 PDF, Table 8 (valid votes by municipality and list). National votes match the file exactly. No newer election (next Lagting election is October 2027). Regions: added the 11 municipalities that are map regions, from ASUB Table 8 (each row sums to its total). The 5 municipalities with no map shape (Finstrom, Geta, Hammarland, Saltvik, Sund; 3563 of 14,044 votes, about 25%) are left out. Caveats from the table footnote: Sottunga's advance votes are counted in Foglo, and Geta's in Saltvik, so Foglo includes Sottunga's advance votes and Sottunga (24 votes) is incomplete. 'Others' = independent Jannik Svensson (22 votes), shown only where he had votes. Percentages are of valid votes, computed from official counts. Aland is a single constituency; the municipal split is statistical, not an electoral unit.",
+  "notes": "Re-read 2026-12-21. Official pages read: val.ax notice (Central Election Board fixed the result on 18 Oct 2023 after a recount), valresultat.ax 2023 lagtingsval (embedded data: 14,044 valid votes, 8 lists; its stage label still reads PRELIMINARY although the count is finished and val.ax confirms certification), and the ASUB Statistik 2023:7 PDF, Table 8 (valid votes by municipality and list). National votes match the file exactly. No newer election (next Lagting election is October 2027). Regions: added the 11 municipalities that are map regions, from ASUB Table 8 (each row sums to its total). Finström, Geta, Hammarland, Saltvik and Sund were added on 2026-12-24 with their own shapes; the 16 rows add up to the national votes. Caveats from the table footnote: Sottunga's advance votes are counted in Foglo, and Geta's in Saltvik, so Foglo includes Sottunga's advance votes and Sottunga (24 votes) is incomplete. 'Others' = independent Jannik Svensson (22 votes), shown only where he had votes. Percentages are of valid votes, computed from official counts. Aland is a single constituency; the municipal split is statistical, not an electoral unit.",
   "sourceType": "official"
  },
  "presidential": null,
@@ -526,7 +746,14 @@
    "old": null,
    "new": null,
    "source": "https://www.asub.ax/sites/default/files/media/document/VAL%202023.pdf"
+  },
+  {
+   "election": "legislative",
+   "what": "five municipalities added",
+   "old": null,
+   "new": 3563,
+   "source": "https://www.asub.ax/sites/default/files/media/document/VAL%202023.pdf"
   }
  ],
- "checked": "2026-12-21"
+ "checked": "2026-12-24"
 }

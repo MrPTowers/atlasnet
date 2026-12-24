@@ -436,32 +436,32 @@
     ]
    },
    "TZ-14": {
-    "total": 710770,
+    "total": 487706,
     "results": [
      {
       "short": "CCM",
-      "pct": 67.24,
-      "votes": 477926
+      "pct": 66.36,
+      "votes": 323634
      },
      {
       "short": "CHADEMA",
-      "pct": 30.69,
-      "votes": 218164
+      "pct": 30.91,
+      "votes": 150749
      },
      {
       "short": "ACT-Wazalendo",
-      "pct": 0.73,
-      "votes": 5189
+      "pct": 0.86,
+      "votes": 4207
      },
      {
       "short": "CUF",
-      "pct": 0.1,
-      "votes": 702
+      "pct": 0.09,
+      "votes": 441
      },
      {
       "short": "Others",
-      "pct": 1.24,
-      "votes": 8789
+      "pct": 1.78,
+      "votes": 8675
      }
     ]
    },
@@ -934,13 +934,43 @@
       "votes": 7774
      }
     ]
+   },
+   "TZ-31": {
+    "total": 223064,
+    "results": [
+     {
+      "short": "CCM",
+      "pct": 69.17,
+      "votes": 154292
+     },
+     {
+      "short": "CHADEMA",
+      "pct": 30.22,
+      "votes": 67415
+     },
+     {
+      "short": "ACT-Wazalendo",
+      "pct": 0.44,
+      "votes": 982
+     },
+     {
+      "short": "CUF",
+      "pct": 0.12,
+      "votes": 261
+     },
+     {
+      "short": "Others",
+      "pct": 0.05,
+      "votes": 114
+     }
+    ]
    }
   },
   "sources": [
    "https://www.inec.go.tz/uploads/documents/sw-1713180982-1624892417-matokeo%20final%205%20january%202021%20special%20gazzete.pdf",
    "https://en.wikipedia.org/wiki/2025_Tanzanian_general_election"
   ],
-  "notes": "Figures are our sum of the per-constituency candidate votes in the NEC gazette of 5 January 2021 (the gazette prints no national party totals), 236 contested constituencies; the 28 constituencies returned unopposed (CCM) have no votes and are not counted. Two separate text extractions of the PDF agree. They are higher than the Wikipedia table used before (CCM +133k, CHADEMA +42k, ACT +22k; several small parties match exactly); the gazette wins. Percentages are of the sum of candidate votes. Songwe region (split from Mbeya in 2016) has no shape on the map and is added into Mbeya. The 2025 election (29 Oct 2025) is newer but no party vote totals were found: the INEC results pages open list only the 2020 gazette for parliament and Wikipedia leaves the votes blank, so 2020 is kept.",
+  "notes": "Figures are our sum of the per-constituency candidate votes in the NEC gazette of 5 January 2021 (the gazette prints no national party totals), 236 contested constituencies; the 28 constituencies returned unopposed (CCM) have no votes and are not counted. Two separate text extractions of the PDF agree. They are higher than the Wikipedia table used before (CCM +133k, CHADEMA +42k, ACT +22k; several small parties match exactly); the gazette wins. Percentages are of the sum of candidate votes. Songwe region (split from Mbeya in 2016) has its own shape since 2026-12-24: Mbozi, Momba, Tunduma and Vwawa; Ileje and Songwe were unopposed. The 2025 election (29 Oct 2025) is newer but no party vote totals were found: the INEC results pages open list only the 2020 gazette for parliament and Wikipedia leaves the votes blank, so 2020 is kept.",
   "sourceType": "official"
  },
  "presidential": {
@@ -1038,7 +1068,14 @@
    "old": null,
    "new": null,
    "source": "https://www.inec.go.tz/uploads/documents/sw-1713180982-1624892417-matokeo%20final%205%20january%202021%20special%20gazzete.pdf"
+  },
+  {
+   "election": "legislative",
+   "what": "TZ-31 (Songwe) split from TZ-14 (Mbeya)",
+   "old": 710770,
+   "new": 223064,
+   "source": "https://www.inec.go.tz/uploads/documents/sw-1713180982-1624892417-matokeo%20final%205%20january%202021%20special%20gazzete.pdf"
   }
  ],
- "checked": "2026-12-22"
+ "checked": "2026-12-24"
 }

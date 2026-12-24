@@ -1,0 +1,94 @@
+{
+ "iso3": "MYT",
+ "country": "Mayotte",
+ "legislative": {
+  "name": "2021 Mayotte departmental election",
+  "date": "2021-06-20",
+  "round": "first round (second round 2021-06-27)",
+  "body": "Departmental Council of Mayotte",
+  "vote": "votes for candidate pairs in the 13 cantons, first round, summed by official label",
+  "certified": "2021-06-22, Ministry of the Interior, results of the first round",
+  "national": [
+   {
+    "party": "Miscellaneous centre",
+    "short": "DVC",
+    "pct": 29.96,
+    "votes": 16587,
+    "color": "#E6D27C"
+   },
+   {
+    "party": "The Republicans",
+    "short": "LR",
+    "pct": 18.48,
+    "votes": 10228,
+    "color": "#3F7FD0"
+   },
+   {
+    "party": "Miscellaneous right",
+    "short": "DVD",
+    "pct": 18.46,
+    "votes": 10218,
+    "color": "#86B6E8"
+   },
+   {
+    "party": "Miscellaneous left",
+    "short": "DVG",
+    "pct": 15.01,
+    "votes": 8310,
+    "color": "#F08A6C"
+   },
+   {
+    "party": "Miscellaneous",
+    "short": "DIV",
+    "pct": 13.43,
+    "votes": 7434,
+    "color": "#8E9AA3"
+   },
+   {
+    "party": "Union of centre and left",
+    "short": "UCG",
+    "pct": 2.95,
+    "votes": 1633,
+    "color": "#C9A24B"
+   },
+   {
+    "party": "Democratic Movement (MoDem)",
+    "short": "MDM",
+    "pct": 0.78,
+    "votes": 434,
+    "color": "#FF9F1C"
+   },
+   {
+    "party": "Union of centre and right",
+    "short": "UCD",
+    "pct": 0.4,
+    "votes": 224,
+    "color": "#7FA3C0"
+   },
+   {
+    "party": "National Rally",
+    "short": "RN",
+    "pct": 0.28,
+    "votes": 154,
+    "color": "#20407E"
+   },
+   {
+    "party": "Union of the centre",
+    "short": "UC",
+    "pct": 0.25,
+    "votes": 139,
+    "color": "#D9C27A"
+   }
+  ],
+  "regions": {},
+  "sourceType": "official",
+  "sources": [
+   "https://static.data.gouv.fr/resources/elections-departementales-2021-resultats-du-1er-tour/20210622-165856/resultats-par-niveau-can-t1-france-entiere.txt"
+  ],
+  "notes": "The labels are the ones the ministry gave the candidates, not always their party."
+ },
+ "presidential": null,
+ "presidential_reason": "votes in the French presidential election, not one of its own",
+ "changes": [],
+ "checked": "2026-12-24"
+}

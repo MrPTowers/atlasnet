@@ -754,13 +754,43 @@
       "votes": 8
      }
     ]
+   },
+   "SC-26": {
+    "total": 2889,
+    "results": [
+     {
+      "short": "US",
+      "pct": 52.09,
+      "votes": 1505
+     },
+     {
+      "short": "LDS",
+      "pct": 31.67,
+      "votes": 915
+     },
+     {
+      "short": "LNS",
+      "pct": 8.62,
+      "votes": 249
+     },
+     {
+      "short": "Others",
+      "pct": 5.64,
+      "votes": 163
+     },
+     {
+      "short": "SUM",
+      "pct": 1.97,
+      "votes": 57
+     }
+    ]
    }
   },
   "sources": [
    "https://ecs.sc/2025-election-results/",
    "https://en.wikipedia.org/wiki/2025_Seychellois_general_election"
   ],
-  "notes": "Official ECS page 'Results by political party and electoral area' (image table, read visually) matches all national figures (US 30,880; LDS 28,159; SUM 1,316; LNS 852; MLS 700; IC 414 + SPNM 326 + IBT 190 grouped as Others = 930; valid 62,837) and the 25 matched area rows (spot-checked). Shares are of valid votes. CHANGE: the old file put the ECS area 'Ile Perseverance' (2,889 valid votes) into SYC-1 Outer Islands by elimination. Ile Perseverance is a Mahe electoral area (reclaimed land near Victoria), not the Outer Islands, so SYC-1 is now left empty; 25 of 26 ECS areas (about 95% of valid votes) are filled. ECS 'Inner Islands' stays in SC-15 (La Digue and Inner Islands). ECS electoral areas may differ slightly from district borders. No newer National Assembly election (next due 2030). Only up-to-date constituency votes are shown; proportional seats not recorded.",
+  "notes": "Official ECS page 'Results by political party and electoral area' (image table, read visually) matches all national figures (US 30,880; LDS 28,159; SUM 1,316; LNS 852; MLS 700; IC 414 + SPNM 326 + IBT 190 grouped as Others = 930; valid 62,837) and the 25 matched area rows (spot-checked). Shares are of valid votes. CHANGE: the old file put the ECS area 'Ile Perseverance' (2,889 valid votes) into SYC-1 Outer Islands by elimination. Ile Perseverance is a Mahe electoral area (reclaimed land near Victoria), not the Outer Islands, so SYC-1 is now left empty; 25 of 26 ECS areas (about 95% of valid votes) are filled. ECS 'Inner Islands' stays in SC-15 (La Digue and Inner Islands). ECS electoral areas may differ slightly from district borders. No newer National Assembly election (next due 2030). Only up-to-date constituency votes are shown; proportional seats not recorded. 2026-12-24: Ile Perseverance (2,889 valid votes; party figures = national minus the other 25 areas, which add up to its published total) has its own shape now.",
   "sourceType": "official"
  },
  "presidential": {
@@ -1161,13 +1191,28 @@
       "votes": 989
      }
     ]
+   },
+   "SC-26": {
+    "total": 2996,
+    "results": [
+     {
+      "short": "US",
+      "pct": 62.25,
+      "votes": 1865
+     },
+     {
+      "short": "LDS",
+      "pct": 37.75,
+      "votes": 1131
+     }
+    ]
    }
   },
   "sources": [
    "https://ecs.sc/2025-presidential-2nd-round-results/",
    "https://en.wikipedia.org/wiki/2025_Seychelles_presidential_election"
   ],
-  "notes": "Second-round (11 Oct 2025) results from the ECS page of slide images, one slide per electoral area plus an overall slide (Herminie 34,389 / Ramkalawan 30,823, valid 65,212, as in the old file). Area slides read visually; the 26 area votes sum to the national totals. 25 areas filled (Inner Islands in SC-15); Ile Perseverance (2,996 valid votes, Herminie 1,865 / Ramkalawan 1,131) is a Mahe area not matching any job region and is left out, as in the legislative file. Regions are shares of area valid votes. First round (28 Sep 2025) not used since the run-off decided it. No certification date on the ECS pages.",
+  "notes": "Second-round (11 Oct 2025) results from the ECS page of slide images, one slide per electoral area plus an overall slide (Herminie 34,389 / Ramkalawan 30,823, valid 65,212, as in the old file). Area slides read visually; the 26 area votes sum to the national totals. 25 areas filled (Inner Islands in SC-15); Ile Perseverance (2,996 valid votes, Herminie 1,865 / Ramkalawan 1,131) is a Mahe area not matching any job region and is left out, as in the legislative file. Regions are shares of area valid votes. First round (28 Sep 2025) not used since the run-off decided it. No certification date on the ECS pages. 2026-12-24: Ile Perseverance added with its own shape.",
   "sourceType": "official"
  },
  "legislative_reason": "",
@@ -1193,7 +1238,14 @@
    "old": null,
    "new": null,
    "source": "https://ecs.sc/2025-presidential-2nd-round-results/"
+  },
+  {
+   "election": "both",
+   "what": "SC-26 (Ile Perseverance) added",
+   "old": null,
+   "new": null,
+   "source": "https://ecs.sc/2025-presidential-2nd-round-results/"
   }
  ],
- "checked": "2026-12-22"
+ "checked": "2026-12-24"
 }

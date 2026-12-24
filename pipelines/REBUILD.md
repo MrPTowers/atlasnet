@@ -24,6 +24,8 @@ python pipelines/map/build_places_lists.py raw/ne/ne_10m_populated_places_simple
 python -m pipelines.map.build_regions_all raw/ne/ne_10m_admin_1_states_provinces.geojson raw/ne/us_counties_fips.geojson raw/stage <ISO3,ISO3,... the region files to build>
 ```
 
+Then run `python pipelines/elections/add_regions.py raw/shapes [site dir]`: it adds the regions Natural Earth lacks (its docstring lists the downloads).
+
 `build_regions_all` keeps a region's previous fallback id (`<ISO3>-<n>`) when its name is unchanged, so election and conflict data keep pointing at it.
 
 ## 3. Coats of arms and capitals (Wikidata, Wikimedia Commons)

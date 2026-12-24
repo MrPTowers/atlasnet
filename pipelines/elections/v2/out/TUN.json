@@ -494,6 +494,26 @@
       "votes": 618
      }
     ]
+   },
+   "TN-12": {
+    "total": 131340,
+    "results": [
+     {
+      "short": "Saied",
+      "pct": 84.56,
+      "votes": 111056
+     },
+     {
+      "short": "Zammel",
+      "pct": 13.01,
+      "votes": 17091
+     },
+     {
+      "short": "Maghzaoui",
+      "pct": 2.43,
+      "votes": 3193
+     }
+    ]
    }
   },
   "sources": [
@@ -501,7 +521,7 @@
    "https://www.isie.tn/wp-content/uploads/2025/03/%D8%AA%D9%82%D8%B1%D9%8A%D8%B1_%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D9%91%D8%A9_%D9%84%D8%B3%D9%86%D8%A9_2024.pdf",
    "https://en.wikipedia.org/wiki/2024_Tunisian_presidential_election"
   ],
-  "notes": "National figures match ISIE decision 552 of 11 Oct 2024 (final results; scanned PDF, read as page images): Saied 2,438,954 (90.69%), Zammel 197,551 (7.35%), Maghzaoui 52,903 (1.97%); 84,953 invalid and 34,187 blank ballots. Regions checked against the collection-centre table (24 governorates, p. 236 of the file) in ISIE's report on the 2024 presidential election: all match except Bizerte, where Saied has 115,672 (ATLAS had 111,672). With that fix the 24 governorates add up exactly to the report's in-country totals (Saied 2,362,247, Zammel 180,166, Maghzaoui 48,639). Ariana (TN-12; Saied 111,056, Zammel 17,091, Maghzaoui 3,193) is in the source but not in the job's regions, so it is left out; diaspora votes excluded. Region percentages are computed from the votes. Only three candidates were approved; ISIE did not apply Administrative Court reinstatements of others. Zammel was in pre-trial detention during the campaign.",
+  "notes": "National figures match ISIE decision 552 of 11 Oct 2024 (final results; scanned PDF, read as page images): Saied 2,438,954 (90.69%), Zammel 197,551 (7.35%), Maghzaoui 52,903 (1.97%); 84,953 invalid and 34,187 blank ballots. Regions checked against the collection-centre table (24 governorates, p. 236 of the file) in ISIE's report on the 2024 presidential election: all match except Bizerte, where Saied has 115,672 (ATLAS had 111,672). With that fix the 24 governorates add up exactly to the report's in-country totals (Saied 2,362,247, Zammel 180,166, Maghzaoui 48,639). Ariana (TN-12; Saied 111,056, Zammel 17,091, Maghzaoui 3,193) was added on 2026-12-24 with its own shape; diaspora votes excluded. Region percentages are computed from the votes. Only three candidates were approved; ISIE did not apply Administrative Court reinstatements of others. Zammel was in pre-trial detention during the campaign.",
   "body": "President of the Republic",
   "vote": "two-round system (won in the first round)",
   "sourceType": "official"
@@ -522,7 +542,14 @@
    "old": "120774; 92.46/5.98/1.56",
    "new": "124774; 92.71/5.79/1.51",
    "source": "https://www.isie.tn/wp-content/uploads/2025/03/%D8%AA%D9%82%D8%B1%D9%8A%D8%B1_%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D9%91%D8%A9_%D9%84%D8%B3%D9%86%D8%A9_2024.pdf"
+  },
+  {
+   "election": "presidential",
+   "what": "TN-12 (Ariana) added",
+   "old": null,
+   "new": 131340,
+   "source": "https://www.isie.tn/wp-content/uploads/2025/03/%D8%AA%D9%82%D8%B1%D9%8A%D8%B1_%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D9%91%D8%A9_%D9%84%D8%B3%D9%86%D8%A9_2024.pdf"
   }
  ],
- "checked": "2026-12-22"
+ "checked": "2026-12-24"
 }

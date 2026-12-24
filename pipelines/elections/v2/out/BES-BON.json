@@ -1,0 +1,65 @@
+{
+ "iso3": "BES-BON",
+ "country": "Bonaire",
+ "legislative": {
+  "name": "2023 Bonaire island council election",
+  "date": "2023-03-15",
+  "body": "Island Council of Bonaire",
+  "vote": "list votes",
+  "certified": "2023, published by the Electoral Council of the Netherlands (Kiesraad)",
+  "national": [
+   {
+    "party": "Bonaire Democratic Party",
+    "short": "PDB",
+    "pct": 38.85,
+    "votes": 3975,
+    "color": "#D7263D"
+   },
+   {
+    "party": "Bonaire Patriotic Union",
+    "short": "UPB",
+    "pct": 28.42,
+    "votes": 2908,
+    "color": "#2E8B57"
+   },
+   {
+    "party": "Bonaire People's Movement",
+    "short": "MPB",
+    "pct": 19.88,
+    "votes": 2034,
+    "color": "#F2A33A"
+   },
+   {
+    "party": "Movement 21",
+    "short": "M21",
+    "pct": 9.63,
+    "votes": 985,
+    "color": "#4A90D9"
+   },
+   {
+    "party": "1 Union pa Pueblo",
+    "short": "1 Union",
+    "pct": 2.62,
+    "votes": 268,
+    "color": "#B388EB"
+   },
+   {
+    "party": "Suzy Thode list",
+    "short": "Thode",
+    "pct": 0.61,
+    "votes": 62,
+    "color": "#9AA3AB"
+   }
+  ],
+  "regions": {},
+  "sourceType": "official",
+  "sources": [
+   "https://data.overheid.nl/sites/default/files/dataset/139bd69c-dfc7-47e3-9cfa-79d789769079/resources/Verkiezingsuitslag_ER2023.csv"
+  ],
+  "notes": "The lists add up to the valid votes."
+ },
+ "presidential": null,
+ "presidential_reason": "no head of government elected by the people",
+ "changes": [],
+ "checked": "2026-12-24"
+}

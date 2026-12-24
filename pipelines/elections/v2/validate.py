@@ -1,4 +1,4 @@
-import json, sys, os
+import json, re, sys, os
 sys.stdout.reconfigure(encoding='utf-8')
 f = sys.argv[1]; errs = []; warn = []
 try: d = json.load(open(f, encoding='utf-8'))
@@ -6,7 +6,7 @@ except Exception as e: print('INVALID JSON:', e); sys.exit(1)
 idx = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'regions_index.json'), encoding='utf-8'))
 a3 = d.get('iso3'); ids = {r['id'] for r in idx.get(a3, {}).get('regions', [])}
 if a3 not in idx: errs.append('iso3 must be one of the job countries')
-if d.get('checked') not in ('2026-12-21', '2026-12-22', '2026-12-23'): errs.append('checked must be the date you checked (2026-12-2x)')
+if not re.fullmatch(r'20\d\d-\d\d-\d\d', str(d.get('checked'))) or d['checked'] < '2026-12-21': errs.append('checked must be the date you checked (YYYY-MM-DD)')
 if not isinstance(d.get('changes'), list): errs.append('changes must be a list (empty if nothing changed)')
 for c in d.get('changes') or []:
     if not isinstance(c, dict) or not c.get('what') or not str(c.get('source') or '').startswith('http'): errs.append(f'change without what/source: {str(c)[:80]}')
