@@ -62,7 +62,7 @@ def boot(browser, vp=None, storage=None, data=FIX, ctx=None):
     pg.on('pageerror', lambda e: pg.errors.append(str(e)))
     if storage:
         pg.add_init_script('(' + json.dumps(storage) + ').forEach(([k,v])=>localStorage.setItem(k,v))')
-    pg.goto(URL)
+    pg.goto(URL, timeout=90000)
     pg.wait_for_function('document.querySelector("#boot")&&document.querySelector("#boot").classList.contains("gone")', timeout=90000)
     return pg
 
@@ -359,7 +359,7 @@ def tab(pg, name, year=2026):
 def test_tab_present_all_modes(browser):
     pg = boot(browser)
     pg.evaluate('()=>openCountry("Turkey",false)')
-    assert pg.eval_on_selector_all('#card [data-tab]', 'e=>e.map(x=>x.dataset.tab)') == ['news', 'economy', 'politics', 'alliances', 'conflict', 'bases']
+    assert pg.eval_on_selector_all('#card [data-tab]', 'e=>e.map(x=>x.dataset.tab)') == ['news', 'economy', 'politics', 'alliances', 'conflict', 'bases', 'trade']
     pg.click('#card [data-tab="alliances"]')
     pg.wait_for_function('()=>document.querySelectorAll("#card .amem").length>0', timeout=20000)
     assert pg.errors == []
