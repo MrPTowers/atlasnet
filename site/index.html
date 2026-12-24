@@ -42,7 +42,8 @@ header{position:fixed;top:0;left:0;right:0;height:var(--top);display:flex;align-
 .brand{display:flex;align-items:baseline;gap:10px}
 .brand b{font:600 18px/1 "IBM Plex Mono",monospace;letter-spacing:.32em}
 .brand svg,.bootbox svg{width:15px;height:15px;fill:var(--redl);align-self:center;flex:none}.brand b i,.bootbox b i{font-style:normal;color:var(--redl)}
-.status{flex:1;display:flex;gap:18px;justify-content:center;font:12px/1 "IBM Plex Mono",monospace;color:var(--dim);white-space:nowrap;overflow:hidden}
+.status{flex:1;min-width:0;display:flex;flex-wrap:wrap;height:16px;gap:18px;justify-content:center;font:12px/16px "IBM Plex Mono",monospace;color:var(--dim);white-space:nowrap;overflow:hidden}/* what does not fit wraps out of sight */
+.status>span{flex:none}.status::before{content:'';width:0;height:16px;margin-right:-18px}
 .status span b{color:var(--ink);font-weight:500}
 .ctrl{display:flex;gap:8px;align-items:center}
 #gear,#calb{width:34px;padding:0;font-size:16px}#calb svg{display:block;margin:auto}
