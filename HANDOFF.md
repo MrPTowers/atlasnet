@@ -23,14 +23,13 @@ The politics run lists commentary texts that no longer fit the government in off
 Ask MrPTowers before starting any of these:
 
 - **Economic organisations** globe mode (reuses the Alliances engine): the last planned phase.
-- Policy rates for 131 countries (#2).
-- Results maps and missing facts for the eight overseas territories (#17).
-- Tests that fail when the machine is busy (#7). Run a failed browser test alone before looking for a bug.
-- Burkina Faso's coat of arms (#3).
-- Data gaps, each listed in its issue: #4, #5, #6, #9, #10, #13, #14, #15, #16.
+- A scheduled refresh for ship traffic (Trade routes) and for the policy rates that aren't from the BIS.
+- Deleting the first-generation policy-rate files (`pipelines/economy/make_rate_jobs.py`, `RATES.md`, `unions_to_extra.py`).
+- Data gaps, each listed in its issue: #4, #5, #9, #10, #13, #14, #15, #16, #17.
 
 ## Small things to know
 
 - Doubtful votes, old values kept: the date of the next parliamentary votes in Montenegro (30 June or 12 July 2027) and Angola (24 or 31 August 2027 at the latest); the days Brazil's and Bulgaria's 2026 presidential results were certified (official sites didn't open).
+- Malaysia's cabinet is unsettled since Barisan Nasional left the government on 21 December 2026: the ministers shown are from before; check foreign affairs, defence and environment.
 - Mongolia's finance and interior ministers rest on the press and Wikipedia: no official page naming them opened.
 - Suriname's and Liberia's 2025 exports more than doubled in UN Comtrade; not checked against another source.
