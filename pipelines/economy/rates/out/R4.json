@@ -1,0 +1,23 @@
+{
+"Venezuela": {"rate": null, "note": "not verified"},
+"Bermuda": {"rate": null, "note": "not verified: likely no BMA policy rate (USD peg), but bma.bm returned 403"},
+"Tunisia": {"rate": null, "note": "not verified: BCT site unreachable; latest found 7% held at a Wednesday meeting in Oct 2026 (news only, date unconfirmed)", "source": "https://www.zawya.com/en/economy/north-africa/tunisia-bct-executive-board-keeps-key-interest-rate-unchanged-at-7-sv26ctak"},
+"Taiwan": {"rate": 2.125, "since": "2026-12-18", "bank": "Central Bank of the Republic of China (Taiwan)", "name": "Discount Rate", "source": "https://www.cbc.gov.tw/en/cp-448-197377-c4caa-2.html", "official": true, "quote": "raise the discount rate, the rate on refinancing of secured loans, and the rate on temporary accommodations by 0.125 percentage points ... from 2%, 2.375%, and 4.25% to 2.125%, 2.5%, and 4.375%, respectively, effective December 18, 2026."},
+"Sudan": {"rate": null, "note": "not verified"},
+"Sierra Leone": {"rate": null, "note": "not verified: bsl.gov.sl did not resolve; search-only figures (MPR 16.75 from March 2026, possible later change) not confirmed"},
+"Qatar": {"rate": null, "note": "not verified: sources conflict on the 2026 repo level; QNA shows repo 4.35 (Oct 2026) and a December change was reported but not confirmed"},
+"Oman": {"rate": null, "note": "not verified"},
+"Nepal": {"rate": 4.25, "since": "2026-11-30", "bank": "Nepal Rastra Bank", "name": "Policy Rate", "source": "https://www.sharesansar.com/newsdetail/nepal-rastra-bank-keeps-policy-rate-at-425-in-first-quarterly-review-of-fy-208384-2026-12-01", "official": false, "quote": "keeping the policy rate unchanged at 4.25 percent."},
+"Mauritania": {"rate": null, "note": "not verified"},
+"Liberia": {"rate": 16.0, "since": "2026-10", "bank": "Central Bank of Liberia", "name": "Monetary Policy Rate", "source": "https://www.cbl.org.lr/", "official": true, "quote": "MPC Maintains Monetary Policy Rate (MPR) at 16.0 Percent"},
+"Kazakhstan": {"rate": 15.75, "since": "2026-10-23", "bank": "National Bank of Kazakhstan", "name": "Base Rate", "source": "https://www.nationalbank.kz/en/news/press-relizy/20503", "official": true, "quote": "has decided to set the base rate at 15.75% per annum"},
+"Honduras": {"rate": 6.0, "since": "2026-09-21", "bank": "Banco Central de Honduras", "name": "Tasa de Política Monetaria (TPM)", "source": "https://www.elheraldo.hn/economia/bch-sube-tasa-de-politica-monetaria-de-575-a-6-para-bajar-inflacion-AG32075995", "official": false, "quote": "de 5.75% a 6% y será efectivo a partir de este lunes. El ajuste de la TPM entra en vigencia este lunes 21 de septiembre"},
+"Ghana": {"rate": null, "note": "not verified: the bank's Nov 2026 decision PDF could not be read (latest found, unconfirmed: MPR 11.0 from 14.0); July 2026 MPR 14.0 confirmed via press only"},
+"Eritrea": {"rate": null, "note": "not verified"},
+"Costa Rica": {"rate": 2.75, "since": "2026-11-27", "bank": "Banco Central de Costa Rica", "name": "Tasa de Política Monetaria (TPM)", "source": "https://www.bccr.fi.cr/cr/es/noticias/comunicados-de-prensa/por-unanimidad-la-junta-directiva-del-bccr-acordo-reducir-la-tasa-de-politica-monetaria-en-25-puntos-base-para-ubicarla-en-2,75-porciento-anual.html", "official": true, "quote": "para ubicarla en 2,75% anual a partir del 27 de noviembre"},
+"Cambodia": {"rate": null, "note": "not verified"},
+"Bosnia and Herzegovina": {"rate": null, "note": "currency board arrangement (convertible mark pegged to the euro); no policy rate", "source": "https://www.cbbh.ba/"},
+"Bangladesh": {"rate": null, "note": "not verified: dhakatribune returned 403 and bangladesh bank site not checked; search-only repo 9.5 (from Aug 2026)"},
+"Angola": {"rate": 14.0, "since": "2026-11-17", "bank": "Banco Nacional de Angola", "name": "Taxa BNA (taxa de juro de referência)", "source": "https://www.verangola.net/va/pt/112026/BancaSeguros/50806/BNA-reduz-taxa-de-refer%C3%AAncia-em-075-pontos-percentuais-para-14-por-cento.htm", "official": false, "quote": "uma redução da taxa de juro de referência em 0,75 pontos percentuais, de 14,75 por cento para 14 por cento"},
+"BEAC (Central African CFA franc)": {"rate": 4.5, "since": "2026-12-14", "bank": "Banque des Etats de l'Afrique Centrale (BEAC)", "name": "Taux directeur (taux d'intérêt des appels d'offres)", "source": "https://www.financialafrik.com/2026/12/15/cemac-la-beac-maintient-son-taux-directeur-a-45/", "official": false, "quote": "Réuni le 14 décembre 2026 à N'Djamena ... a maintenu son principal taux directeur à 4,50%"}
+}

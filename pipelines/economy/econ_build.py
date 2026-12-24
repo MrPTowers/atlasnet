@@ -1,7 +1,7 @@
 """Build economy.json from raw downloads in $ECON_HOME/raw (default <repo>/raw/econ/raw); output $ECON_OUT."""
 import os as _os
 E = _os.environ.get('ECON_HOME', _os.path.join(_os.path.dirname(_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))), 'raw', 'econ'))
-import json, csv, re, glob, os, math, collections
+import json, csv, re, glob, os, sys, math, collections
 R = E + '/raw/'
 OUT = os.environ.get('ECON_OUT', E + '/economy.json')
 PREV = _os.environ.get('ECON_PREV', '')  # optional last published file: partners carried over when not refreshed (off unless set)
@@ -159,25 +159,11 @@ def bis_entry(a2):
     last = max(d)
     yearly = [d.get(f'{y}-12', d.get(max([k for k in d if k.startswith(str(y))], default=''), None)) for y in range(Y0, YA + 1)]
     return {'rate': d[last], 'asOf': last, 'src': 'BIS', 'hist': yearly}
-EURO = {'AUT','BEL','HRV','CYP','EST','FIN','FRA','DEU','GRC','IRL','ITA','LVA','LTU','LUX','MLT','NLD','PRT','SVK','SVN','ESP','BGR'}
-ANCHOR = {'USD': 'US', 'AUD': 'AU', 'NZD': 'NZ', 'GBP': 'GB', 'DKK': 'DK', 'CHF': 'CH', 'INR': 'IN', 'ZAR': 'ZA'}
-helpers = {}
-for f in glob.glob(E + '/rate_out/*.json'):
-    try: helpers.update(json.load(open(f)))
-    except Exception as ex: print('bad rate file', f, ex)
-extra = json.load(open(E + '/rates_extra.json')) if os.path.exists(E + '/rates_extra.json') else {}
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'rates'))
+import merge as rates  # central banks the BIS lacks: pipelines/economy/rates/
 for name, e in C.items():
     a2 = next((r['iso2'] for r in rows if r['name'] == name), None)
-    i3 = e['iso3']; cur = e['currency']
-    p = None
-    if a2 in bis: p = bis_entry(a2); p['bank'] = None
-    elif i3 in EURO: p = bis_entry('XM'); p['bank'] = 'European Central Bank'
-    elif name in helpers and helpers[name].get('rate') is not None:
-        h = helpers[name]; p = {'rate': h['rate'], 'asOf': h.get('since'), 'bank': h.get('bank'), 'src': h.get('source')}
-    elif cur in extra: p = dict(extra[cur])
-    elif cur in ANCHOR and ANCHOR[cur] != a2 and ANCHOR[cur] in bis:
-        p = bis_entry(ANCHOR[cur]); p['note'] = f'Uses the {cur}; rate shown is the issuing central bank\'s'
-    elif name in helpers: p = {'rate': None, 'note': helpers[name].get('note')}
+    p = rates.policy(name, e, bis_entry, bis_entry(a2) if a2 else None)
     if p: e['policy'] = p
 
 # ---------- Credit ratings (Wikipedia list) ----------
@@ -244,7 +230,7 @@ if PREV and os.path.exists(PREV):
     for n, e in C.items():
         o = old.get(n) or {}
         if 'partners' not in e and o.get('partners'): e['partners'] = o['partners']
-        if (not e.get('policy') or e['policy'].get('rate') is None) and (o.get('policy') or {}).get('rate') is not None:
+        if (not e.get('policy') or e['policy'].get('rate') is None) and (o.get('policy') or {}).get('src') == 'BIS' and (o.get('policy') or {}).get('rate') is not None:
             e['policy'] = dict(o['policy']); e['policy']['stale'] = True
 
 # ---------- Ranks (latest actual year with broad coverage) ----------

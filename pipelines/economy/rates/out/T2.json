@@ -1,0 +1,93 @@
+{
+ "Tonga": {
+  "rate": 2,
+  "since": "2026-08",
+  "bank": "National Reserve Bank of Tonga",
+  "name": "Policy rate",
+  "source": "https://www.reservebank.to/data/docs/publications/mps/NRBT_MPS_aug2026.pdf",
+  "official": true,
+  "quote": "Maintain the NRBT policy rate at 2% and the Interest Rate Corridor"
+ },
+ "Ethiopia": {
+  "rate": 16,
+  "since": "2026-11-03",
+  "bank": "National Bank of Ethiopia",
+  "name": "NBE Policy Rate (NBR)",
+  "source": "https://nbe.gov.et/",
+  "official": true,
+  "quote": "NBE POLICY RATE (NBR) 16%"
+ },
+ "Tunisia": {
+  "rate": 7,
+  "since": "2026-11-25",
+  "bank": "Banque Centrale de Tunisie",
+  "name": "Taux directeur",
+  "source": "https://www.bct.gov.tn/",
+  "official": true,
+  "quote": "Taux d'intérêt directeur au 24/12/2026: 7,00000 %"
+ },
+ "Madagascar": {
+  "rate": 12.5,
+  "since": "2026-11-03",
+  "bank": "Banque Centrale de Madagascar (BFM)",
+  "name": "Taux directeur",
+  "source": "https://fr.allafrica.com/stories/202611100692.html",
+  "official": false,
+  "quote": "maintenir son taux directeur à 12,50%"
+ },
+ "Macao": {
+  "rate": 4.5,
+  "since": "2026-12-10",
+  "bank": "Monetary Authority of Macao",
+  "name": "Base rate",
+  "source": "https://macaudailytimes.com.mo/amcm-raises-base-interest-rate-to-4-5.html",
+  "official": false,
+  "quote": "raised its base interest rate by 25 basis points to 4.5%"
+ },
+ "Mauritius": {
+  "rate": 5,
+  "since": "2026-11-11",
+  "bank": "Bank of Mauritius",
+  "name": "Key Rate",
+  "source": "https://www.cnbcafrica.com/2026/mauritius-central-bank-raises-key-rate-on-broadening-inflationary-pressures",
+  "official": false,
+  "quote": "raised its key interest rate by 25 basis points to 5.0%"
+ },
+ "Jordan": {
+  "rate": null,
+  "note": "not verified: news reports a 25 basis point rise effective 13 December 2026, but the new level could not be confirmed on a page",
+  "source": "https://news.az/news/jordan-raises-interest-rates-by-25-basis-points"
+ },
+ "Guyana": {
+  "rate": null,
+  "note": "not verified"
+ },
+ "Vietnam": {
+  "rate": null,
+  "note": "not verified: the State Bank of Vietnam site refused the request (403); only aggregator posts were found"
+ },
+ "South Sudan": {
+  "rate": null,
+  "note": "not verified: only an undated news report of a 13% Central Bank Rate was found"
+ },
+ "Barbados": {
+  "rate": null,
+  "note": "not verified: only an aggregator shows 2.0%"
+ },
+ "Cambodia": {
+  "rate": null,
+  "note": "not verified"
+ },
+ "Syria": {
+  "rate": null,
+  "note": "not verified: only a CEIC data page shows 5.00% (Sep 2026)"
+ },
+ "North Korea": {
+  "rate": null,
+  "note": "not verified"
+ },
+ "Myanmar": {
+  "rate": null,
+  "note": "not verified: latest policy rate found is 9% from 2024, no 2026 decision found"
+ }
+}

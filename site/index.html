@@ -1326,7 +1326,7 @@ function ecoHTML(name){if(!ECO){loadEco();return '<div class="empty">Loading eco
  h+=`<div class="lbl">MARKETS &amp; MONEY</div><div class="tiles">`;
  const fx=e.fxNow,cur=e.currency;
  h+=tile('Currency',cur||'—',fx&&cur!=='USD'?`${nf(fx.rate,fx.rate<10?3:fx.rate<1000?2:0)} per US$`:cur==='USD'?'US dollar':'');
- const p=e.policy;h+=tile('Policy rate',p&&p.rate!=null?fPct(p.rate):'—',p&&p.rate!=null&&p.asOf?'since '+p.asOf:'',p&&p.rate!=null?rankTxt(e,'policy'):'');
+ const p=e.policy;h+=tile('Policy rate',p&&p.rate!=null?fPct(p.rate):'—',p&&p.rate!=null&&p.asOf?'as of '+p.asOf:'',p&&p.rate!=null?rankTxt(e,'policy'):'');
  const sp=e.rating&&e.rating.sp;h+=tile('S&P rating',sp?sp.r:'—',sp?sp.outlook:'not rated',rankTxt(e,'rating'))+'</div>';
  if(p&&(p.bank||p.note||p.src))h+=`<div class="soon" style="margin-top:6px">${esc(p.bank||'')}${p.note?' '+esc(p.note):''}${p.src&&/^https?:/.test(p.src)?` · <a href="${esc(p.src)}" target="_blank" rel="noopener">source ↗</a>`:p.src==='BIS'?' · BIS policy rate statistics':''}</div>`;
  if(cur!=='USD')h+=`<div class="ch"><div class="chh"><b>${esc(cur||'Currency')} per US$ (yearly avg.)</b><span>${e.s.fx?'WB':''}</span></div>${e.s.fx?lineChart([{v:e.s.fx.v,c:'#a98bff',name:cur,shade:true}],{fmt:v=>nf(v,v<10?2:0)}):NOINFO}</div>`;
