@@ -1708,11 +1708,11 @@ const baseFacts=(L,f)=>L.map(r=>`<div class="bfact">${esc(r.text)}${confLnk(r.sr
 function baseHTML(b){const T=BTYPE[b.type],cl=b.status==='closed';
  let h=`<div class="cat" style="--c:${cl?BGREY:baseCol(b.owner)}"><i></i>${cl?'CLOSED BASE':esc(T[0].toUpperCase())}</div><h2>${esc(b.name)}</h2><div class="coord">${esc(b.place)} · ${fmtLL(b.lat,b.lng)}</div>
  <div class="crow"><span>Owner</span><button class="lnk" data-owner="${esc(b.owner)}">${esc(b.owner)}</button></div><div class="crow"><span>Host</span><button class="lnk" data-country="${esc(b.host)}">${esc(b.host)}</button></div>
- <div class="crow"><span>${cl?'Years':'Since'}</span><b>${cl?`${esc(b.since?b.since+'–'+b.until:'until '+b.until)}`:esc(b.since||'No information')}</b></div>`;
+ <div class="crow"><span>${cl?'Years':'Since'}</span><b>${cl?`${esc(b.since?b.since+'–'+b.until:'until '+b.until)}`:esc(b.since||'No information')}</b>${b.since&&b.sinceSrc?confLnk(b.sinceSrc.src):''}</div>`;
  if(b.troops)h+=`<div class="crow"><span>Troops<small>${esc(b.troops.year)}</small></span><b style="font-weight:500;text-align:right">${esc(b.troops.text)}</b>${confLnk(b.troops.src)}</div>`;
  if(b.own)h+=`<div class="dim">${esc(b.host)} is a colony or territory of ${esc(b.owner)}, so ATLAS counts this base apart from those in other countries.</div>`;
- h+=`<p>${esc(b.use)}${confLnk(b.src,(b.srcName||'source')+' ↗')}${b.wiki?' <small class="dim">(Wikipedia)</small>':''}</p>`;
- if(cl&&b.ended)h+=`<div class="lbl">HOW IT ENDED</div><p>${esc(b.ended)}</p>`;if(b.note)h+=`<div class="dim">${esc(b.note)}</div>`;
+ h+=`<p>${esc(b.use)}${confLnk(b.src,(b.srcName||'source')+' ↗')}${b.wiki?' <small class="dim">(Wikipedia)</small>':''}${b.more?' '+esc(b.more.text)+confLnk(b.more.src,b.more.srcName+' ↗'):''}</p>`;
+ if(cl&&b.ended)h+=`<div class="lbl">HOW IT ENDED</div><p>${esc(b.ended)}${b.endedSrc?confLnk(b.endedSrc.src,b.endedSrc.srcName+' ↗'):''}</p>`;if(b.note)h+=`<div class="dim">${esc(b.note)}</div>`;
  h+=`<div class="lbl">LOCAL RESISTANCE</div>`+(b.resistance.length?baseFacts(b.resistance):NOINFO)+`<div class="lbl">HARM DONE</div>`+(b.harm.length?baseFacts(b.harm):NOINFO);
  h+=`<div class="lbl">WARS IT SERVED</div>`+(b.wars.length?baseFacts(b.wars,r=>r.id?` <button class="lnk" data-conf-go="${esc(r.id)}">conflict card →</button>`:''):NOINFO);
  return h}

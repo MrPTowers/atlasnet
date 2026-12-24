@@ -17,6 +17,21 @@
 - **Without the host's consent**: Guantánamo, Crimea, Transnistria, South Ossetia, the Turkish zones in Iraq, Syria and Cyprus, the areas Israel holds, and the US occupation bases in Iraq and Afghanistan.
 - **Closed**: Assab (dismantled 2021), Adji Kossei in Chad (2024), the Emirati sites in Yemen (2026), Camp Singara (September 2026), Baledogle (October 2026). Keflavik is one entry (closed 2006, back 2016).
 - **Taura (Ecuador)**: listed as rotating; the card says the president denies there is a base.
-- **Sources**: Wikipedia carries 232 of the 365 entries and US Congress report R48123 another 53, each marked; better sources are still wanted (issue #16).
+- **Sources**: at first Wikipedia carried 232 of the 365 entries; see the source pass below.
 - **Gulf states**: one text for the United Arab Emirates and Saudi Arabia.
 - **Overseas territories**: Bonaire, Saba and St. Eustatius are three separate territories; the eight territories' economy figures have no world rank.
+
+## Better sources (MrPTowers, 2026-12-24, issue #16)
+
+- **Scope**: all 232 entries that rested on Wikipedia.
+- **No better source found**: the entry stays on the map with its Wikipedia mark. Nine are left.
+- **Order**: independent sources first, military pages after them.
+- **Extras**: also look for missing troop figures, start years, protests, harm and wars, each with its own source.
+
+Made while working:
+
+- US government media (VOA, RFE/RL and sister outlets) count as state media, so they are not used as sources of facts.
+- Laarbruch (UK, Germany) was dropped: it closed in 1999, before the map's limit of 2000.
+- Bosaso (UAE, Somalia) is closed: Somalia suspended the Emirates' military activities in January 2026 and they left.
+- Kidal (Russia, Mali) stays closed: Mali's army and its Russian allies re-entered the town in October 2026, but no source found says there is a Russian base again.
+- A start year is the year the owner arrived, not the year the site was built (Gyumri 1992, Dushanbe 2004).

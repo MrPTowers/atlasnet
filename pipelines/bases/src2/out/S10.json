@@ -1,0 +1,347 @@
+{
+ "us-casey": {
+  "main": {
+   "text": "A US Army camp in Dongducheon, the northernmost of the 2nd Infantry Division.",
+   "src": "https://www.dvidshub.net/news/printable/66653",
+   "srcName": "DVIDS: Camp Casey anniversary bridges 60 years of history (2011)",
+   "kind": "military",
+   "quote": "is now the northern-most installation of the 2nd Infantry Division, home to the 1st Heavy Brigade Combat Team, 210th Fires Brigade and U.S. Army Garrison Casey units"
+  },
+  "detail": {
+   "text": "An artillery brigade is based here today.",
+   "src": "https://www.army.mil/article/295891/210th_field_artillery_brigade_shinhan_university_launch_fall_program_celebrate_13_year_partnership",
+   "srcName": "US Army: 210th Field Artillery Brigade, Shinhan University launch fall program (2026)",
+   "kind": "military",
+   "quote": "Soldiers assigned to the 210th Field Artillery Brigade, 2nd Infantry Division/ROK-U.S. Combined Division, and students from Shinhan University gathered Sept. 17 at Camp Casey"
+  },
+  "since": {
+   "text": "1951",
+   "src": "https://www.dvidshub.net/news/printable/66653",
+   "srcName": "DVIDS: Camp Casey anniversary bridges 60 years of history (2011)",
+   "kind": "military",
+   "quote": "The camp, established in May 1951 and filling a mile-wide by three-mile long valley near Dongducheon, was officially dedicated in 1952"
+  },
+  "troops": null,
+  "ended": null,
+  "resistance": [
+   {
+    "text": "In January 2015 Dongducheon city stepped up its protests against keeping some 2nd Infantry Division troops at Camp Casey.",
+    "src": "https://www.koreatimes.co.kr/southkorea/20150113/city-protests-us-troop-presence",
+    "srcName": "The Korea Times: City protests US troop presence (2015)",
+    "kind": "press",
+    "quote": "Dongducheon is stepping up its protests of the decision to keep some U.S. troops from the 2nd U.S. Infantry Division (2ID) stationed in the city"
+   }
+  ],
+  "harm": [
+   {
+    "text": "In 2025 an ambulance for a Geolsan Village resident was delayed because emergency staff lacked the pass to drive through Camp Casey and had to take a mountain detour.",
+    "src": "https://www.koreatimes.co.kr/southkorea/society/20250428/mountain-residents-clash-with-us-military-over-better-access-to-village",
+    "srcName": "The Korea Times: Mountain residents clash with US military over better access to village (2025)",
+    "kind": "press",
+    "quote": "it was delayed because emergency personnel had to detour around Camp Casey"
+   }
+  ],
+  "wars": [],
+  "searched": [
+   "look.py wiki Camp Casey (Wikipedia only, not used as source)",
+   "WebSearch Camp Casey protest residents",
+   "WebSearch 210th Field Artillery Brigade mission",
+   "look.py page army.mil 210th articles",
+   "WebSearch Camp Casey established 1952 history",
+   "look.py page DVIDS Camp Casey anniversary",
+   "look.py page Korea Times 2015 and 2025 articles",
+   "WebFetch asiae 2025 protest article (redirect, no quote)"
+  ],
+  "looked": {
+   "troops": "searched WebSearch Camp Casey troops 2025 and army.mil; no newer site-level figure opened, only Wikipedia (not used)",
+   "resistance": "searches: Camp Casey protest residents Dongducheon; asiae 2025 protest article could not be read beyond headline",
+   "harm": "searches: Camp Casey protest residents, Geolsan access pass; 1992 murder already in has",
+   "wars": "searched Camp Casey strikes launched from; no war row found in opened pages"
+  },
+  "remark": "Entry says since 1952; the DVIDS 2011 article gives May 1951 as establishment and 1952 as official dedication. Main source is a 2011 military page for the units; a 2026 army.mil page confirms the 210th at Camp Casey."
+ },
+ "us-hovey": {
+  "main": {
+   "text": "The headquarters of the US Army brigade that rotates through South Korea.",
+   "src": "https://www.dvidshub.net/news/printable/500668",
+   "srcName": "DVIDS: $2.2 Million update improves Rotational Stryker Brigade building on USAG Yongsan-Casey (2025)",
+   "kind": "military",
+   "quote": "The building will be the new home of 1-4 SBCT, also known as Raider Brigade, is based out of Fort Carson, Colorado"
+  },
+  "detail": {
+   "text": "The headquarters reopened in 2025 after a $2.2 million rebuild.",
+   "src": "https://www.koreatimes.co.kr/amp/southkorea/defense/20250616/us-army-reopens-rotational-units-headquarters-in-south-korea-after-22-million-upgrade",
+   "srcName": "The Korea Times (Yonhap): US Army reopens rotational unit's headquarters in Korea (2025)",
+   "kind": "press",
+   "quote": "The headquarters of a rotational U.S. military unit in Korea reopened Monday after undergoing a $2.2 million update to expand its operational capabilities"
+  },
+  "since": null,
+  "troops": null,
+  "ended": null,
+  "resistance": [],
+  "harm": [],
+  "wars": [],
+  "searched": [
+   "look.py wiki/globalsecurity lead (Wikipedia and globalsecurity not used as main)",
+   "WebSearch Camp Hovey Stryker headquarters",
+   "look.py page Korea Times 2025 and DVIDS 500668",
+   "WebSearch Camp Hovey closure 2019 relocation"
+  ],
+  "looked": {
+   "since": "searched Camp Hovey founding date and history; only the Wikipedia article and the 2019 closure plan turned up, no dated founding source opened",
+   "troops": "searched Camp Hovey troops and Stryker brigade strength; no site-level figure in opened pages",
+   "resistance": "searches: Camp Hovey protest residents Dongducheon; the 1992 protests at Camp Hovey gates are only in Wikipedia, not opened",
+   "harm": "searches: Camp Hovey pollution OR crash OR evicted; none in opened pages",
+   "wars": "searched Camp Hovey strikes launched from; none in opened pages"
+  },
+  "remark": "The 2019 closure plan in some sources did not happen: a 2025 DVIDS and a 2025 Korea Times article show the Hovey headquarters in use; the old use text is kept as is."
+ },
+ "us-tango": {
+  "main": {
+   "text": "An underground bunker near Seoul from which US commanders would lead a war against North Korea.",
+   "src": "https://www.koreatimes.co.kr/amp/southkorea/defense/20100321/exclusive-us-offers-to-sell-command-bunker-to-s-korea",
+   "srcName": "The Korea Times: US Offers to Sell Command Bunker to S. Korea (2010)",
+   "kind": "press",
+   "quote": "The bunker, known as CP Tango (Command Post Theater, Air, Naval, Ground Operations), is the main command and control center from which U.S. military leaders would direct any combat against North Korea"
+  },
+  "detail": {
+   "text": "In 2019 the US asked South Korea to pay for running it.",
+   "src": "https://www.koreatimes.co.kr/southkorea/politics/20190327/us-asks-south-to-cover-fees-of-using-wartime-command-bunker",
+   "srcName": "The Korea Times: US asks South to cover fees of using wartime command bunker (2019)",
+   "kind": "press",
+   "quote": "The United States has asked South Korea to cover the operation and maintenance costs for a U.S.-controlled wartime command bunker complex here"
+  },
+  "since": null,
+  "troops": null,
+  "ended": null,
+  "resistance": [],
+  "harm": [],
+  "wars": [],
+  "searched": [
+   "look.py page Tango lead (2005 State Department remarks, used only for the name)",
+   "WebSearch Command Post Tango Seongnam",
+   "look.py page usfk.mil Tango article (403, refused)",
+   "look.py page Korea Times 2010 and 2019 articles"
+  ],
+  "looked": {
+   "since": "searched Command Post Tango built 1970s, construction date; only Wikipedia and a mirror gave the 1970s, no source opened",
+   "troops": "searched Command Post Tango personnel; no figure in opened pages",
+   "resistance": "searched Command Post Tango protest; none found in opened pages",
+   "harm": "searched Command Post Tango pollution OR accident; none found",
+   "wars": "searched Command Post Tango wartime operations; the bunker is a plan for war, no strike launched from it in opened pages"
+  },
+  "remark": null
+ },
+ "us-chinhae": {
+  "main": {
+   "text": "A US Navy base in Jinhae that supports US ships and forces in Korea.",
+   "src": "https://installations.militaryonesource.mil/in-depth-overview/commander-fleet-activities-chinhae",
+   "srcName": "Military OneSource: Commander Fleet Activities Chinhae (DoD)",
+   "kind": "military",
+   "quote": "Commander, Fleet Activities Chinhae powers the United States Naval Shore Forces through resilient infrastructure, integrated base operating support and responsive operations that support U.S. Forces and U.S. Naval Forces Korea"
+  },
+  "detail": null,
+  "since": {
+   "text": "1946",
+   "src": "https://installations.militaryonesource.mil/in-depth-overview/commander-fleet-activities-chinhae",
+   "srcName": "Military OneSource: Commander Fleet Activities Chinhae (DoD)",
+   "kind": "military",
+   "quote": "The Fleet Activities, Chinhae had its origin as a U.S. Naval Advisory Group in 1946"
+  },
+  "troops": null,
+  "ended": null,
+  "resistance": [],
+  "harm": [],
+  "wars": [],
+  "searched": [
+   "look.py page Military OneSource Chinhae (main, history)",
+   "look.py page DVIDS, pacom.mil, navy.mil, cnic.navy.mil Chinhae (403, refused)",
+   "WebSearch Chinhae US Navy base history and mission",
+   "WebSearch Jinhae US naval base protest, pollution, crime"
+  ],
+  "looked": {
+   "troops": "searched Chinhae sailors and civilians numbers; navy.mil says about 300 but that page refused (403), not used",
+   "resistance": "searched Jinhae US naval base protest; only the South Korean Naval Academy and a port project turned up, not about this base",
+   "harm": "searched Jinhae US naval base pollution and crime; nothing about this base in opened pages",
+   "wars": "searched Chinhae strikes launched from; none in opened pages"
+  },
+  "remark": "Military sources only (most .mil pages refused the reader). Entry has no start year; the Military OneSource history gives 1946 as the origin as a Naval Advisory Group, later Fleet Activities Chinhae."
+ },
+ "us-kunsan": {
+  "main": {
+   "text": "A US air base on the west coast, home of the 8th Fighter Wing.",
+   "src": "https://view.asiae.co.kr/en/article/2026021913390435056",
+   "srcName": "The Asia Business Daily (Yonhap photo credit): Fuel Spill at USFK Bases Within Ten Days (2026)",
+   "kind": "press",
+   "quote": "the U.S. Air Force 8th Fighter Wing determined that, due to an accident that occurred at Gunsan Air Base on January 26"
+  },
+  "detail": null,
+  "since": null,
+  "troops": null,
+  "ended": null,
+  "resistance": [],
+  "harm": [
+   {
+    "text": "In January 2026 a fuel tank accident at Gunsan Air Base leaked about 41,600 litres of jet fuel, the base's fighter wing said.",
+    "src": "https://view.asiae.co.kr/en/article/2026021913390435056",
+    "srcName": "The Asia Business Daily: Fuel Spill at USFK Bases Within Ten Days (2026)",
+    "kind": "press",
+    "quote": "Published 19 Feb.2026 13:39(KST) Share ... approximately 11,000 gallons (about 41,600 L) of jet fuel leaked from a fuel tank"
+   }
+  ],
+  "wars": [],
+  "searched": [
+   "look.py page Kunsan lead pages (Chosun 2018 and worldaerodata: empty or archived, not used)",
+   "WebSearch Kunsan 8th Fighter Wing history and mission",
+   "WebSearch Kunsan first US unit 1951",
+   "WebSearch Gunsan protest, noise, pollution, crash",
+   "look.py page asiae 2026 fuel spill article",
+   "WebSearch Stars and Stripes Kunsan F-16 Wolf Pack"
+  ],
+  "looked": {
+   "since": "searched Kunsan first US Air Force unit; search summaries give April 1951 but the base pages (kunsan.af.mil, 403) and the DoD fact sheet PDF (403) could not be opened, so no since row",
+   "troops": "searched Kunsan F-16 aircraft count and personnel; only base press pages (refused) gave any number, none opened",
+   "resistance": "searched Gunsan residents protest the base; a 1998 citizens' group and a 2012 march appear only on a blog page, not used; no press source opened",
+   "harm": "searched Gunsan base pollution, noise, crash; fuel leak 2026 found; noise and bombing-range disputes concern other sites",
+   "wars": "searched Kunsan strikes launched from; none in opened pages"
+  },
+  "remark": "Entry says since 1945 and no source opened here confirms that year; search summaries give April 1951 as the first US unit, not opened. The 8th Fighter Wing (F-16s) is in the 2026 press; the aircraft count is not sourced. Most base pages refused the reader."
+ },
+ "us-osan": {
+  "main": {
+   "text": "An air base south of Seoul that is home to the 7th Air Force and the 51st Fighter Wing.",
+   "src": "https://www.stripes.com/theaters/asia_pacific/2026-03-20/pfas-drinking-water-osan-south-korea-21125332.html",
+   "srcName": "Stars and Stripes: Low levels of PFAS chemical detected in drinking water on US base in South Korea (2026)",
+   "kind": "press",
+   "quote": "Osan Air Base is home to the 7th Air Force and 51st Fighter Wing south of Seoul, South Korea"
+  },
+  "detail": null,
+  "since": null,
+  "troops": null,
+  "ended": null,
+  "resistance": [
+   {
+    "text": "In August 2026 six South Korean student activists forced their way through Osan's main gate in a protest over perceived US interference in a proposed semiconductor complex.",
+    "src": "https://www.stripes.com/branches/air_force/2026-08-05/student-activist-gate-crashers-osan-korea-22461943.html",
+    "srcName": "Stars and Stripes: Osan gate-crashers were student activists protesting US role in Korean semiconductor project (2026)",
+    "kind": "press",
+    "quote": "Published August 5, 2026 · OSAN AIR BASE, South Korea — Six South Korean student activists forced their way through this installation's main gate this week while two others were stopped outside during a protest over perceived U.S. interference in a proposed $522 billion semiconductor complex"
+   }
+  ],
+  "harm": [
+   {
+    "text": "In August 2023 the city of Pyeongtaek, where the base lies, finished paying about 57,000 residents for the noise of the military aircraft.",
+    "src": "https://www.asiae.co.kr/en/article/2023083014435452034",
+    "srcName": "The Asia Business Daily: Pyeongtaek City Completes Compensation Payments to Residents Near Military Airfield (2023)",
+    "kind": "press",
+    "quote": "Published 30 Aug.2023 14:43(KST) ... completed the payment of compensation to approximately 57,000 residents living in noise control areas near the military airbase"
+   }
+  ],
+  "wars": [],
+  "searched": [
+   "look.py page Osan leads (Reuters 401, Yahoo 429, osan.af.mil and pacaf.af.mil 403 refused)",
+   "WebSearch Osan 51st Fighter Wing and Seventh Air Force",
+   "WebSearch Osan Air Base Pyeongtaek protest, noise, pollution, crime",
+   "look.py page Stripes 2026 PFAS and gate articles",
+   "look.py page Asia Business Daily 2023 compensation article"
+  ],
+  "looked": {
+   "since": "searched Osan first US unit 1951; only the base's history pages (refused) and Wikipedia mention 1951, none opened",
+   "troops": "searched Osan personnel and aircraft numbers; the aircraft types (A-10, F-16) appear in search summaries of base pages (refused), not in an opened page",
+   "resistance": "searches: Osan protest, Osan gate, Osan Pyeongtaek residents protest; 2026 gate protest found",
+   "harm": "searches: Osan PFAS, pollution, anthrax, noise; the 2026 PFOS sample is not counted (the base says the sample points to a source off base); the anthrax item (2021) could not be opened (429)",
+   "wars": "searched Osan strikes launched from; none in opened pages"
+  },
+  "remark": "The 2023 compensation was for aircraft noise near the military airbase in Pyeongtaek; the article does not name Osan, so the link is by place. Entry gives since 1951 with no source opened here."
+ },
+ "us-seongju-thaad": {
+  "main": {
+   "text": "A US missile defence battery on a former golf course.",
+   "src": "https://www.npr.org/2022/01/08/1070512969/us-missile-defense-thaad-south-korea-north-korea-china",
+   "srcName": "NPR: South Korean village protests U.S. plans for missile defense upgrades (2022)",
+   "kind": "press",
+   "quote": "Activists demonstrate against a U.S. missile defense system installed in Seongju county, South Korea, since 2017. Protesters stand near the entrance of the base, the site of a former golf course"
+  },
+  "detail": {
+   "text": "A US air defence brigade runs it.",
+   "src": "https://missilethreat.csis.org/thaad-battery-south-korea-completes-setup",
+   "srcName": "CSIS Missile Threat: THAAD Battery in South Korea Completes Setup (2017)",
+   "kind": "research",
+   "quote": "The 35th Air Defense Artillery brigade, the unit charged with manning the system, is set to be joined by additional U.S. and ROK troops"
+  },
+  "since": {
+   "text": "2017",
+   "src": "https://www.npr.org/2022/01/08/1070512969/us-missile-defense-thaad-south-korea-north-korea-china",
+   "srcName": "NPR: South Korean village protests U.S. plans for missile defense upgrades (2022)",
+   "kind": "press",
+   "quote": "a U.S. missile defense system installed in Seongju county, South Korea, since 2017"
+  },
+  "troops": null,
+  "ended": null,
+  "resistance": [
+   {
+    "text": "In January 2022 residents of Seongju county protested US plans to upgrade the THAAD base.",
+    "src": "https://www.npr.org/2022/01/08/1070512969/us-missile-defense-thaad-south-korea-north-korea-china",
+    "srcName": "NPR: South Korean village protests U.S. plans for missile defense upgrades (2022)",
+    "kind": "press",
+    "quote": "A South Korean village is protesting U.S. plans for THAAD missile defense upgrades January 8, 2022 3:00 AM ET"
+   }
+  ],
+  "harm": [],
+  "wars": [],
+  "searched": [
+   "look.py page NPR 2022 Seongju village protest",
+   "look.py page CSIS Missile Threat battery completion 2017",
+   "look.py page VOA 2016 golf course site",
+   "look.py page Guardian 2016 agreement",
+   "WebSearch THAAD Seongju golf course battery 2017",
+   "NYT 2016 and 2017 and Reuters 2016 pages refused (401/403), not used"
+  ],
+  "looked": {
+   "troops": "searched THAAD Seongju personnel and troop numbers; the CSIS page gives only the unit, no figure",
+   "harm": "searched THAAD Seongju health, radar, pollution, crash; the 2016 fears about health are concerns, not harm shown, so no row",
+   "wars": "searched THAAD Seongju launched or used in strikes; none, it is a defence battery in opened pages",
+   "resistance": "the 2016 head-shaving protest is already in has; the 2022 village protest added"
+  },
+  "remark": "Entry says since 2017; the NPR page gives 2017 for the installation. The South Korean government announced the golf-course site in September 2016 (VOA, not used as a source here)."
+ },
+ "us-moron": {
+  "main": {
+   "text": "A Spanish air base where the US may keep tanker aircraft and send its planes through, under the defence agreement between the two countries.",
+   "src": "https://www.boe.es/buscar/doc.php?id=BOE-A-1989-10178",
+   "srcName": "BOE: Convenio de Cooperación para la Defensa entre España y Estados Unidos (Spanish official gazette, treaty text)",
+   "kind": "government",
+   "quote": "2. BASE AEREA DE MORON 2.1 DESCRIPCION Y FINALIDADES ... UN DESTACAMENTO DE AVIONES CISTERNA CON CARACTER PERMANENTE O ROTATIVO, Y DESPLIEGUE Y TRANSITO DE AERONAVES DE LOS ESTADOS UNIDOS DE AMERICA"
+  },
+  "detail": null,
+  "since": null,
+  "troops": null,
+  "ended": null,
+  "resistance": [
+   {
+    "text": "In June 2015 dozens of people protested in Madrid against handing the Morón de la Frontera base to the US.",
+    "src": "https://www.publico.es/espana/gobierno-complices-barbarie-belicista-y.html",
+    "srcName": "Público: \"El Gobierno nos hace cómplices de la barbarie belicista\" (2015)",
+    "kind": "press",
+    "quote": "Público 29/06/2015 23:48 ... Decenas de personas se han concentrado este lunes en Madrid para denunciar la cesión de la base militar de Morón de la Frontera (Sevilla) a Estados Unidos"
+   }
+  ],
+  "harm": [],
+  "wars": [],
+  "searched": [
+   "look.py page BOE treaty text (main, Spanish)",
+   "look.py page Público 2015 protest",
+   "WebSearch Morón protest Spanish press",
+   "WebSearch Morón strikes Libya, Iran, Syria",
+   "look.py page BBC 2014 crash (Spanish aircraft, not used)",
+   "Olive Press 2025 and 2026 pages refused (403, security check)"
+  ],
+  "looked": {
+   "since": "searched Morón US use since 1958; no opened source gives that year; the BOE treaty text is the 1988 agreement, not the start of US use",
+   "troops": "the BOE text gives 2,105 military and 188 civilian personnel for the agreement as a whole, not for Morón, so no site figure",
+   "harm": "searched Morón US pollution, crash, crime; the 2014 and 2010 crashes involve Spanish aircraft, not US, so no row",
+   "wars": "searched Morón strikes Libya, Iran, Syria; in 2026 Spain refused use of the bases for strikes on Iran (press summary, not opened), so no row; Libya 2011 only in a press summary that did not open"
+  },
+  "remark": "Entry says since 1958; no opened source confirms it. The BOE text is the Spain–US defence agreement (gazette 1989). The US Marine crisis-response unit and the B-52 deployments named in the entry's use text rest on pages not opened here."
+ }
+}

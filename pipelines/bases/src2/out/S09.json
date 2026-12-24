@@ -1,0 +1,349 @@
+{
+ "us-munoz-rivera-guard": {
+  "main": {
+   "text": "A Puerto Rico Air National Guard base inside the Luis Muñoz Marín airport grounds in Carolina, where the wing trains and runs contingency and communications units.",
+   "src": "https://www.presenciapr.com/inician-construccion-de-nuevas-facilidades-en-la-base-aerea-muniz/",
+   "srcName": "Periódico Presencia (Puerto Rico), Dec 2026 page",
+   "kind": "press",
+   "quote": "Inician construcción de nuevas facilidades en la Base Aérea Muñiz ... Las modernas edificaciones servirán para adiestrar al personal aéreo y apoyar las capacidades de respuesta de contingencia"
+  },
+  "since": null,
+  "troops": null,
+  "ended": null,
+  "resistance": [],
+  "harm": [],
+  "wars": [],
+  "searched": [
+   "WebSearch: Muñiz Air National Guard Base news (press and official pages)",
+   "WebSearch in Spanish: Base Muñiz Guardia Nacional Aérea Carolina noticia",
+   "primerahora.com and telemundopr.com pages on the base",
+   "crs Muñiz, crs Puerto Rico (CRS R48123)",
+   "PFAS search: only law-firm pages and knowyourexposure.com, rejected",
+   "Coronet Oak not opened"
+  ],
+  "looked": {
+   "since": "Searched press and CRS R48123 for 1956: no non-Wikipedia source opened that gives the year; 156wg.ang.af.mil history page refused (403).",
+   "troops": "CRS R48123 has no Puerto Rico figure for this base; no press troop count found.",
+   "resistance": "Spanish press search for protests against the base: none found.",
+   "harm": "searches: PFAS foam contamination Muñiz (only law-firm pages, rejected; DoD status in law-firm pages only); Telemundo 2016 explosion (near the base, operator Aerostar, not the base's harm, skipped); Primera Hora 2020 threat call (a hoax, not harm).",
+   "wars": "searches: Coronet Oak (no page opened); Tropic Thunder 2026 and Dec 2026 press notice of military flights: exercises, not wars; no war row sourced."
+  },
+  "remark": "The Wikipedia entry says the Puerto Rico Air National Guard moved here in 1956; no second source opened for the year, so since is left as null. The press source calls the base a Base Aérea Muñiz home of the 156th Wing (named as Ala 156 in Presencia).",
+  "detail": {
+   "text": "The new buildings train air personnel and support the wing's contingency response and communications units, which can deploy quickly anywhere in the world.",
+   "src": "https://www.presenciapr.com/inician-construccion-de-nuevas-facilidades-en-la-base-aerea-muniz/",
+   "srcName": "Periódico Presencia (Puerto Rico), Dec 2026 page",
+   "kind": "press",
+   "quote": "Las modernas edificaciones servirán para adiestrar al personal aéreo y apoyar las capacidades de respuesta de contingencia y de comunicaciones de despliegue rápido, las cuales pueden ser proporcionadas alrededor del mundo"
+  }
+ },
+ "us-al-udeid": {
+  "main": {
+   "text": "A US Air Force base in Qatar that hosts a forward headquarters of US Central Command.",
+   "src": "https://www.everycrsreport.com/reports/R48123.html",
+   "srcName": "Congressional Research Service, R48123: U.S. Overseas Basing: Background and Issues for Congress",
+   "kind": "parliament",
+   "quote": "CENTCOM is headquartered in Tampa, Florida, and operates a forward headquarters at Al Udeid Air Base in Qatar."
+  },
+  "since": null,
+  "troops": null,
+  "ended": null,
+  "resistance": [],
+  "harm": [],
+  "wars": [
+   {
+    "id": null,
+    "text": "In 2015 B-1 bombers flying from the base struck ISIS targets in Iraq and Syria.",
+    "src": "https://theaviationist.com/2015/03/02/video-night-and-day-b1-launches/",
+    "srcName": "The Aviationist, 2 March 2015",
+    "kind": "press",
+    "year": 2015,
+    "quote": "Published on: March 2, 2015 ... B-1 Lancer bombers with the 34th Expeditionary Bomb Squadron launch from Al Udeid airbase, in Qatar, to pound ISIS targets in Iraq and Syria."
+   }
+  ],
+  "searched": [
+   "crs Al Udeid (CRS R48123, opened)",
+   "WebSearch: Al Udeid protest OR pollution OR strikes launched from Qatar base",
+   "news results on Iranian strikes on the base (already in has, not repeated)"
+  ],
+  "looked": {
+   "since": "Searched CRS R48123 for the start of US presence; it gives no year for Al Udeid; the 2003 move named in has is not repeated.",
+   "troops": "CRS R48123 gives only the whole-country DMDC figure (303 permanently assigned in Qatar, March 2024) and media estimates for Qatar as a whole; no site figure, so left null.",
+   "resistance": "searches: Al Udeid protest; no protest against the base found in the search results opened.",
+   "harm": "searches: Al Udeid pollution OR crash OR evicted; no harm source found.",
+   "wars": "searches: strikes launched from Al Udeid: the 2015 B-1 launches (one row). The 2025 and 2026 Iranian strikes on the base are in has."
+  },
+  "remark": null,
+  "detail": {
+   "text": "Bombers and fighters flew from here in the anti-ISIS air campaign; in 2015 B-1 Lancer bombers of the 34th Expeditionary Bomb Squadron launched from the base.",
+   "src": "https://theaviationist.com/2015/03/02/video-night-and-day-b1-launches/",
+   "srcName": "The Aviationist, 2 March 2015",
+   "kind": "press",
+   "quote": "Published on: March 2, 2015 ... B-1 Lancer bombers with the 34th Expeditionary Bomb Squadron launch from Al Udeid airbase, in Qatar, to pound ISIS targets in Iraq and Syria."
+  }
+ },
+ "us-campia-turzii": {
+  "main": {
+   "src": "https://www.airandspaceforces.com/usaf-begins-basing-mq-9s-in-romania",
+   "srcName": "Air & Space Forces Magazine (2021)",
+   "kind": "press",
+   "text": "A Romanian air base where the US Air Force stationed Reaper drones and about 90 people in January 2021.",
+   "quote": "Reapers and about 90 Airmen are now based at Romanian Air Force Base 71 at Campia Turzii"
+  },
+  "since": null,
+  "troops": null,
+  "ended": null,
+  "resistance": [],
+  "harm": [
+   {
+    "text": "A US Air Force MQ-9 Reaper drone crashed during a training mission south of the base in July 2022; the Romanian defence minister said no one was injured.",
+    "src": "https://www.aerotime.aero/articles/31592-usaf-reaper-drone-crash-romania",
+    "srcName": "AeroTime, 14 July 2022",
+    "kind": "press",
+    "quote": "An MQ-9 Reaper drone operated by the United States Air Force crashed during a training mission south of the Romanian Air Force 71st Air Base in Campia Turzii, Romania. According to the Romanian Defense Minister Vasile Dîncu, the crash caused no injuries"
+   }
+  ],
+  "wars": [],
+  "searched": [
+   "WebSearch not used for this base; opened the lead RFE/RL article and the AeroTime crash article",
+   "defensie.nl MQ-9 page (Dutch Reapers at Romania, not a US base row)",
+   "scramble.nl 306 Squadron page refused (403), not used"
+  ],
+  "looked": {
+   "since": "Opened the RFE/RL and roaf.ro leads: no start year for US use found in the pages opened (the 2019 date in has is not repeated).",
+   "troops": "No site-level US troop figure in the press pages opened; the DVIDS 2023 pages give construction money only, not troops.",
+   "resistance": "searches: protests against the base in the opened pages: none found.",
+   "harm": "searches: pollution and accidents at Campia Turzii: the 2022 US drone crash is the one row sourced (an aircraft crash, not a traffic accident); the migflug.com report was a single unconfirmed source and not used.",
+   "wars": "searches: Reaper operations from Campia Turzii; the pages opened name drone surveillance over the Black Sea, not a war; no war row sourced."
+  },
+  "remark": "The Wikipedia lead says the base is the RoAF 71st Air Base; the 2019 start in the entry rests on Wikipedia and was not confirmed by an opened source. Only the US drone crash was sourced.",
+  "detail": {
+   "text": "US F-22 fighters have also trained here, for NATO's air defence of its eastern flank.",
+   "src": "https://www.everycrsreport.com/reports/R48123.html",
+   "srcName": "US Congress research service (R48123, 2024)",
+   "kind": "parliament",
+   "quote": "F-22 units have conducted training at Camp Turzii, Romania, to support NATO Allied Air Command’s Air Shielding mission along the eastern flank"
+  }
+ },
+ "us-kogalniceanu": {
+  "main": {
+   "text": "A Romanian air base near Constanța where US Army logistics staff support the US personnel stationed there.",
+   "src": "https://www.bbc.com/news/articles/c977wggg4pgo",
+   "srcName": "BBC News, 'Romanian village set to become Nato's biggest airbase in Europe', 22 June 2024",
+   "kind": "press",
+   "quote": "Scott Delay of American Army Support - Black Sea, plans logistics for the 1,840 US personnel the base currently supports."
+  },
+  "since": null,
+  "troops": {
+   "text": "1,840 US personnel supported by the base",
+   "year": 2024,
+   "src": "https://www.bbc.com/news/articles/c977wggg4pgo",
+   "srcName": "BBC News, 22 June 2024",
+   "kind": "press",
+   "quote": "plans logistics for the 1,840 US personnel the base currently supports."
+  },
+  "ended": null,
+  "resistance": [],
+  "harm": [],
+  "wars": [
+   {
+    "id": null,
+    "text": "In 2003 the base became a major staging area for the airborne invasion of Iraq.",
+    "src": "https://www.icij.org/investigations/collateraldamage/its-zeal-please-us-romania-tramples-foreigners-rights/",
+    "srcName": "ICIJ, 'In its zeal to please U.S., Romania tramples foreigners' rights'",
+    "kind": "press",
+    "year": 2003,
+    "quote": "Mihail Kogalniceanu air base became a major staging area for the airborne invasion"
+   }
+  ],
+  "searched": [
+   "BBC article opened (press, 2024)",
+   "WebSearch in Romanian: baza Kogălniceanu militari americani protest poluare accident",
+   "Fanatik article opened for the crash row",
+   "baricadaromania.substack.com protest page seen, not used (a blog without an author)"
+  ],
+  "looked": {
+   "since": "Opened the BBC and the roaf.ro lead; no year for US presence at the base in the pages opened; the 1999 date in the entry is not repeated.",
+   "troops": "searches: 2025 drawdown: CNN (detail row); the 1,000 national figure is not a site figure.",
+   "resistance": "searches: protest at Kogălniceanu; a World BEYOND War protest in Dec 2025 was found in the results, but the page opened is a blog without a named author, so not used.",
+   "harm": "searches: CIA transfers and the Council of Europe reports on Romania: the ICIJ article describes Romania as a transit point for CIA flights, not this base; the Council of Europe reports (Marty, 2006-2007) are blocked (403) and the base-level claim could not be opened; the 2022 traffic crash is dropped as too small.",
+   "wars": "searches: 2003 airlift: ICIJ (one row); the USAF 2003 story (military, not used because press is available)."
+  },
+  "remark": "The 2025 drawdown (CNN) pulled a brigade rotation out of the base; the entry's 1,840 (BBC, 2024) is older.",
+  "detail": {
+   "text": "US troops and aircraft used the base; in October 2025 US troops were pulled from it after a brigade rotation ended.",
+   "src": "https://www.cnn.com/2025/10/29/politics/us-withdrawing-troops-romania",
+   "srcName": "CNN, 29 October 2025",
+   "kind": "press",
+   "year": 2025,
+   "quote": "The US troops will be pulled from Mihail Kogalniceanu Air Base on the Black Sea, just across from Crimea"
+  }
+ },
+ "us-prince-sultan": {
+  "main": {
+   "text": "A Saudi air base at Al Kharj where most US Air Force personnel in Saudi Arabia are stationed, including the 378th Air Expeditionary Wing and tanker aircraft.",
+   "src": "https://www.everycrsreport.com/reports/R48123.html",
+   "srcName": "Congressional Research Service, R48123: U.S. Overseas Basing: Background and Issues for Congress",
+   "kind": "parliament",
+   "quote": "Most of these personnel appear to be stationed at Saudi Arabia’s Prince Sultan Air Base (PSAB), which hosts the 378th Air Expeditionary Wing"
+  },
+  "since": {
+   "text": "1990",
+   "src": "https://www.airandspaceforces.com/article/0712PSAB/",
+   "srcName": "Air & Space Forces Magazine, 'The Short, Strange Life of PSAB' (2012)",
+   "kind": "press",
+   "quote": "The US Air Force first occupied the sprawling base in two frantic months from November 1990 to January 1991, then departed."
+  },
+  "troops": {
+   "text": "about 2,200 airmen and soldiers assigned to the base",
+   "year": 2023,
+   "src": "https://www.everycrsreport.com/reports/R48123.html",
+   "srcName": "Congressional Research Service, R48123 (quoting AFCENT, October 2023)",
+   "kind": "parliament",
+   "quote": "supports approximately 2,200 airmen and soldiers assigned to PSAB"
+  },
+  "ended": null,
+  "resistance": [],
+  "harm": [],
+  "wars": [
+   {
+    "id": null,
+    "text": "In 1991 the US Air Force built up the base to base strike aircraft close to the battle areas of the Gulf War against Iraq.",
+    "src": "https://www.airandspaceforces.com/article/0712PSAB/",
+    "srcName": "Air & Space Forces Magazine (2012)",
+    "kind": "press",
+    "year": 1991,
+    "quote": "he wanted to open up the site so he could base strike aircraft close to battle areas"
+   }
+  ],
+  "searched": [
+   "crs Prince Sultan Air Base (CRS R48123, opened)",
+   "WebSearch: Prince Sultan Air Base Al Kharj protest, incident, attack",
+   "press reports of the March 2026 strikes (already in has, not repeated)"
+  ],
+  "looked": {
+   "since": "Searched CRS R48123 and the press pages in the results for the start year of US use; no year beyond the 1990 in has was found in an opened source.",
+   "troops": "CRS figure of about 2,200 assigned to the base (AFCENT, Oct 2023) used; the 2,321 for all of Saudi Arabia is not a site figure.",
+   "resistance": "searches: protest near Prince Sultan Air Base: none found.",
+   "harm": "searches: incident or harm at PSAB: only the 2026 strike damage and casualties, already in has; no new harm row.",
+   "wars": "searches: wars run from PSAB: the 1991 Gulf War build-up (one row) and the 2026 strikes on the base (in has)."
+  },
+  "remark": null,
+  "detail": {
+   "text": "The base hosts US Air Force tanker refuelling aircraft, and combat aircraft on rotation.",
+   "src": "https://www.everycrsreport.com/reports/R48123.html",
+   "srcName": "Congressional Research Service, R48123",
+   "kind": "parliament",
+   "quote": "Air Force capabilities at PSAB include tanker refueling aircraft."
+  }
+ },
+ "us-changi-naval-base": {
+  "main": {
+   "text": "A Singapore navy base that US military forces have access to; it is one of the facilities listed for US access in Singapore.",
+   "src": "https://www.everycrsreport.com/reports/R48123.html",
+   "srcName": "Congressional Research Service, R48123: U.S. Overseas Basing: Background and Issues for Congress",
+   "kind": "parliament",
+   "quote": "Facilities to which the U.S. military has access include Changi Naval Base and Sembawang shipyard"
+  },
+  "since": null,
+  "troops": null,
+  "ended": null,
+  "resistance": [],
+  "harm": [],
+  "wars": [],
+  "searched": [
+   "crs Changi Naval Base (CRS R48123, opened)",
+   "WebSearch: Changi Naval Base US Navy access protest, accident, pollution",
+   "lead: straitstimes and economictimes access stories (not opened: the crs passage already gives the access)"
+  ],
+  "looked": {
+   "since": "Searched CRS R48123 for a start year of US access; none given. The 1990 in the entry rests on Wikipedia.",
+   "troops": "CRS gives only a whole-country figure for Singapore (229 permanently assigned, March 2024), not for Changi; left null.",
+   "resistance": "searches: protest at Changi Naval Base: none found.",
+   "harm": "searches: accident or pollution linked to US use of Changi: the 2017 USS John S. McCain collision happened in the Singapore Strait, not caused by the base; not used.",
+   "wars": "searches: wars run from Changi: none found."
+  },
+  "remark": "The base is a Singapore navy base; the CRS report counts it as a facility with US access, not a US base, so the owner's tie is access only."
+ },
+ "us-navy-region-center-singapore": {
+  "main": {
+   "text": "A small US Navy unit in Singapore that coordinates logistical support for visiting US surface warships at Sembawang.",
+   "src": "https://www.everycrsreport.com/reports/R48123.html",
+   "srcName": "Congressional Research Service, R48123: U.S. Overseas Basing: Background and Issues for Congress",
+   "kind": "parliament",
+   "quote": "The United States maintains a small permanent presence at its Navy Region Center Singapore, which coordinates logistical support for visiting surface warships"
+  },
+  "since": null,
+  "troops": null,
+  "ended": null,
+  "resistance": [],
+  "harm": [],
+  "wars": [],
+  "searched": [
+   "crs Navy Region Center Singapore (CRS R48123, opened)",
+   "WebSearch: Navy Region Center Singapore Sembawang US Navy protest, pollution, incident",
+   "DVIDS safety and cleanup pages seen (military, routine, not harm)"
+  ],
+  "looked": {
+   "since": "CRS R48123 gives no start year for this centre; the 1990 in the entry rests on Wikipedia.",
+   "troops": "The entry's figure (229) is for all of Singapore, not this site; the CRS gives no site figure, so left null.",
+   "resistance": "searches: protest against the centre: none found; a noise petition concerns the air base, not this centre.",
+   "harm": "searches: pollution or incidents: only routine cleanups and an unrelated gas scare; nothing sourced as harm from the centre.",
+   "wars": "searches: wars run from Sembawang: none found; the centre coordinates ship support, not strikes."
+  },
+  "remark": "The entry's troop figure (about 229) covers all US personnel assigned to Singapore, so it was dropped from the site entry; the centre is a small permanent presence per CRS."
+ },
+ "us-carroll": {
+  "main": {
+   "text": "A US Army camp in Chilgok, North Gyeongsang province, of the Eighth US Army.",
+   "src": "https://www.koreatimes.co.kr/www/news/nation/2011/05/116_87510.html",
+   "srcName": "The Korea Times, 23 May 2011 (Eighth US Army acknowledges burial at Camp Carroll)",
+   "kind": "press",
+   "quote": "The Eighth U.S. Army based in Korea acknowledged Monday that it had buried harmful chemical substances that included dioxin at Camp Carroll in Chilgok, North Gyeongsang Province."
+  },
+  "since": null,
+  "troops": null,
+  "ended": null,
+  "resistance": [
+   {
+    "text": "In 2011 activist groups hung about three dozen signs outside the base's main gate in Waegwan, urging the US to investigate and apologise for an alleged Agent Orange burial.",
+    "src": "https://www.stripes.com/news/pacific/korea/agent-orange-allegations-putting-strain-on-local-community-1.145895",
+    "srcName": "Stars and Stripes, 7 June 2011",
+    "kind": "press",
+    "quote": "Across the street are some of the three dozen or so signs hung by activist groups urging the U.S. government and U.S. military to investigate and apologize for its alleged burial of Agent Orange at the base in the late 1970s."
+   }
+  ],
+  "harm": [
+   {
+    "text": "In May 2011 the Eighth US Army acknowledged it had buried dioxin-containing chemicals at Camp Carroll.",
+    "src": "https://www.koreatimes.co.kr/www/news/nation/2011/05/116_87510.html",
+    "srcName": "The Korea Times, 23 May 2011",
+    "kind": "press",
+    "year": 2011,
+    "quote": "The Eighth U.S. Army based in Korea acknowledged Monday that it had buried harmful chemical substances that included dioxin at Camp Carroll in Chilgok, North Gyeongsang Province. ... we have discovered information about materials buried at Camp Carroll in 1978."
+   }
+  ],
+  "wars": [],
+  "searched": [
+   "koreatimes 2011 article opened (main, harm context)",
+   "WebSearch: Camp Carroll Waegwan US base protest, pollution, crime, relocation",
+   "stripes 2011 article opened (protest signs)",
+   "chosun.com 2011 lead: 404, not used"
+  ],
+  "looked": {
+   "since": "Opened the Korea Times and Stripes pages: neither gives a year for the start of US use; the 1959 in the entry rests on Wikipedia.",
+   "troops": "No site troop figure in the press pages opened; the Patriot battalion named in has is not a headcount.",
+   "resistance": "searches: protests at Camp Carroll: the 2011 signs and small protests are sourced; no later protest found.",
+   "harm": "searches: 2011 burial and dioxin: the Korea Times row; the Army Corps 2011 contamination report appears in a search summary only, not opened.",
+   "wars": "searches: strikes or wars run from Camp Carroll: none found; a base that stores stocks and houses an air defence battalion is not a war run from it."
+  },
+  "remark": "The Korea Times puts the camp in Chilgok county; Stars and Stripes puts it in Waegwan, the town in Chilgok county. The entry's town name is kept.",
+  "detail": {
+   "text": "In 2007 a Patriot missile battalion began a one-year tour at Camp Carroll in Waegwan.",
+   "src": "https://www.stripes.com/news/1st-battalion-44th-air-defense-artillery-arrives-at-camp-carroll-1.70362",
+   "srcName": "Stars and Stripes, 26 October 2007",
+   "kind": "press",
+   "quote": "Published October 26, 2007 · Troops from a Patriot missile battalion have started arriving at Camp Carroll in Waegwan, South Korea, to replace a fellow battalion."
+  }
+ }
+}

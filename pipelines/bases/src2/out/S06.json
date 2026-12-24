@@ -1,0 +1,324 @@
+{
+ "us-tower-22": {
+  "main": {
+   "src": "https://www.everycrsreport.com/reports/R48123.html",
+   "srcName": "US Congress research service (R48123, 2024)",
+   "kind": "parliament",
+   "text": "A US outpost near the borders of Iraq and Syria, close to the US base at al-Tanf in Syria.",
+   "quote": "Tower 22 is reportedly located near the borders of Iraq and Syria and close to the U.S. base at Al Tanf in Syria"
+  },
+  "since": null,
+  "troops": {
+   "text": "about 350 US military personnel",
+   "year": 2024,
+   "src": "https://www.everycrsreport.com/reports/R48123.html",
+   "srcName": "Congressional Research Service R48123, U.S. Overseas Basing",
+   "kind": "parliament",
+   "quote": "In January 2024, U.S. Central Command reported that about 350 U.S. military personnel were deployed to a location known as Tower 22."
+  },
+  "ended": null,
+  "resistance": [],
+  "harm": [],
+  "wars": [
+   {
+    "id": null,
+    "text": "US troops at Tower 22 were deployed to work on combating the Islamic State, Defense Secretary Lloyd Austin said in January 2024.",
+    "src": "https://www.bbc.co.uk/news/live/world-us-canada-68121694",
+    "srcName": "BBC News live coverage",
+    "kind": "press",
+    "quote": "Secretary of Defense Lloyd Austin said troops were deployed there to fight the Islamic State"
+   }
+  ],
+  "searched": [
+   "look.py crs Tower 22 (CRS R48123)",
+   "Al Jazeera 28 Jan 2024",
+   "CNN 29 Jan 2024",
+   "BBC live 28 Jan 2024"
+  ],
+  "looked": {
+   "since": "searched CRS R48123 and the January 2024 news pages: no year when the US presence began at Tower 22 (the 2016 date in the BBC text refers to Al Tanf in Syria, not this site)",
+   "troops": "CRS R48123 gives about 350 personnel in January 2024",
+   "resistance": "searched Tower 22 protest residents Jordan: none found in the pages opened",
+   "harm": "searched Tower 22 harm or pollution in the pages opened: none found",
+   "wars": "BBC and CNN pages on the January 2024 drone attack and the Islamic State mission"
+  },
+  "remark": "The base is named Tower 22 in the sources; the BBC places it in Rukban, northeast Jordan, close to the Syrian and Iraqi borders."
+ },
+ "us-bondsteel": {
+  "main": {
+   "src": "https://www.everycrsreport.com/reports/R48123.html",
+   "srcName": "US Congress research service (R48123, 2024)",
+   "kind": "parliament",
+   "text": "The headquarters of US military activity in the Balkans.",
+   "quote": "maintains a headquarters for U.S. military activity in the Balkans at Camp Bondsteel in Kosovo"
+  },
+  "since": null,
+  "troops": null,
+  "ended": null,
+  "resistance": [],
+  "harm": [
+   {
+    "text": "Prisoners were held here for months without trial, in conditions like those at Guantánamo, said the Council of Europe's human rights commissioner, who visited in 2002.",
+    "src": "https://www.spiegel.de/international/clandestine-camps-in-europe-everyone-knew-what-was-going-on-in-bondsteel-a-388556.html",
+    "srcName": "Der Spiegel interview with Alvaro Gil-Robles",
+    "kind": "press",
+    "quote": "Prisoners were locked up for months in the Kosovo military camp without trial in conditions similar to those at Guantanamo.",
+    "year": 2002
+   }
+  ],
+  "wars": [],
+  "searched": [
+   "CRS R48123 (look.py crs Bondsteel)",
+   "Spiegel interview 2002 (opened)",
+   "Irish Times on the Council of Europe visit (opened)",
+   "NATO KFOR chronicle (opened, no text)",
+   "Kosovo protests: no source found"
+  ],
+  "looked": {
+   "since": "NATO KFOR chronicle 1999 and the Irish Times and Spiegel pages opened: none gives the year the US came; 1999 kept from the entry, unconfirmed",
+   "troops": "searched Camp Bondsteel troops in the pages opened: no current figure found",
+   "resistance": "searched Camp Bondsteel protest Kosovo in the pages opened: none found",
+   "harm": "searched Bondsteel detention and secret prison: Spiegel 2002 interview and Irish Times (opened); the US denied secret jails (Irish Times, in has)",
+   "wars": "KFOR is a NATO mission; no strike or war run from the camp found in the pages opened"
+  },
+  "remark": null,
+  "detail": null
+ },
+ "us-ali-al-salem": {
+  "main": {
+   "text": "A Kuwaiti air base that is the main airlift hub for the US command in the Middle East.",
+   "src": "https://www.everycrsreport.com/reports/R48123.html",
+   "srcName": "Congressional Research Service R48123, U.S. Overseas Basing",
+   "kind": "parliament",
+   "quote": "the primary airlift hub and gateway for delivering combat power to joint and coalition forces",
+   "year": 2024
+  },
+  "since": null,
+  "troops": null,
+  "ended": null,
+  "resistance": [],
+  "harm": [],
+  "wars": [],
+  "searched": [
+   "CRS R48123 Kuwait section (look.py crs)",
+   "CBS News live updates 6 Apr 2026 (opened)",
+   "Il Messaggero 4 Mar 2026 (opened)",
+   "La Stampa 18 Mar 2026 (opened)",
+   "Bloomberg and AFCENT pages (refused, 403)"
+  ],
+  "looked": {
+   "since": "searched Ali Al Salem history and US presence in the pages opened: no year found",
+   "troops": "CRS R48123: about 13,500 US personnel in Kuwait in July 2021, primarily at Camp Arifjan and Ali Al-Salem together; no figure for this base alone",
+   "resistance": "searched Ali Al Salem protest Kuwait: none found in the pages opened",
+   "harm": "searched Ali Al Salem residents or harm: none found; the April 2026 strike is an attack on the base and not a harm row",
+   "wars": "CRS and the April 2026 CBS page: attacks on the base, not strikes launched from it; the 2003 use is in has"
+  },
+  "remark": "Bloomberg and AFCENT pages refused access (403), so the 386th Air Expeditionary Wing claim rests on the existing entry.",
+  "detail": {
+   "text": "An Iranian drone strike on the base in April 2026 injured 15 Americans, according to two US officials.",
+   "src": "https://www.cbsnews.com/live-updates/iran-war-trump-deadline-power-plants-bridges-ceasefire-push-air-force-rescue/",
+   "srcName": "CBS News live updates",
+   "kind": "press",
+   "quote": "An Iranian drone strike on Ali Al Salem Air Base in Kuwait overnight injured 15 Americans",
+   "year": 2026
+  }
+ },
+ "us-arifjan": {
+  "main": {
+   "text": "The forward headquarters of the US Army command for the Middle East.",
+   "src": "https://www.everycrsreport.com/reports/R48123.html",
+   "srcName": "Congressional Research Service R48123, U.S. Overseas Basing",
+   "kind": "parliament",
+   "quote": "Camp Arifjan hosts the forward headquarters of U.S. Army Central (USARCENT), the Army component of CENTCOM."
+  },
+  "since": null,
+  "troops": null,
+  "ended": null,
+  "resistance": [],
+  "harm": [],
+  "wars": [],
+  "searched": [
+   "CRS R48123 Kuwait section and site table (opened, look.py crs)",
+   "CTV News 2017 on Kuwait deployment (opened, not about the camp)",
+   "DoD IG report 10-085 (opened via look.py: no Arifjan text)"
+  ],
+  "looked": {
+   "since": "searched Camp Arifjan opening year in CRS R48123 and the pages opened: none found",
+   "troops": "CRS gives about 13,500 US personnel in Kuwait in 2021 across Camp Arifjan and Ali Al-Salem together, no figure for this camp alone",
+   "resistance": "searched Camp Arifjan protest Kuwait in the pages opened: none found",
+   "harm": "searched Camp Arifjan pollution or incidents in the pages opened: none found",
+   "wars": "CRS places the camp as the army HQ and logistics hub; no strike or war launched from it found in the pages opened"
+  },
+  "remark": "The CRS report PDF refuses the checker (403); the quote is in the cached copy read with look.py."
+ },
+ "us-buehring": {
+  "main": {
+   "text": "A US military camp in northwestern Kuwait, struck by an Iranian drone in March 2026.",
+   "src": "https://www.aljazeera.com/video/newsfeed/2026/3/1/iranian-drone-strikes-us-military-facility-in-kuwait",
+   "srcName": "Al Jazeera",
+   "kind": "press",
+   "quote": "Footage captured the moment an Iranian drone struck the US military’s Camp Buehring in northwestern Kuwait"
+  },
+  "since": null,
+  "troops": null,
+  "ended": null,
+  "resistance": [],
+  "harm": [],
+  "wars": [
+   {
+    "text": "Brigades trained at the Udairi Range complex in Kuwait for offensive operations before the 2003 invasion of Iraq.",
+    "src": "https://www.globalsecurity.org/military/library/report/2004/onpoint/ch-2.htm",
+    "srcName": "US Army On Point report (2004), copy on GlobalSecurity",
+    "kind": "government",
+    "quote": "Brigades began training in earnest, using the Udairi Range complex and the vast expanse of desert to practice offensive operations.",
+    "year": 2003,
+    "id": null
+   }
+  ],
+  "searched": [
+   "Al Jazeera 1 Mar 2026 (opened)",
+   "AOL contractors article (opened)",
+   "DVIDS sustainable oasis (opened)",
+   "Army On Point 2004 ch-2 (opened)",
+   "WebSearch: Buehring protest, pollution, Iraq staging (snippets; only the health record and Wikipedia mirrors)"
+  ],
+  "looked": {
+   "since": "searched Camp Buehring opening year in the pages opened: none found; 2003 kept from the entry, unconfirmed",
+   "troops": "searched Camp Buehring troop numbers in the pages opened: none",
+   "resistance": "searched Camp Buehring protest: the search found none; no protest source opened",
+   "harm": "searched Camp Buehring pollution and burn pits: only a military health record (POEMS, ph.health.mil) and a DVIDS page, which are military sources and not usable for harm",
+   "wars": "searched Camp Buehring and the 2003 Iraq invasion: Army On Point report (opened) on the Udairi range; no source opened says the camp itself launched strikes"
+  },
+  "remark": "Staging-post use is in the entry and not confirmed by an independent page opened here. The Wikiwand copy refused access."
+ },
+ "us-kwajalein": {
+  "main": {
+   "src": "https://www.everycrsreport.com/reports/R48123.html",
+   "srcName": "US Congress research service (R48123, 2024)",
+   "kind": "parliament",
+   "text": "A US Army garrison that hosts the Ronald Reagan test site for ballistic missile defence.",
+   "quote": "The United States maintains Army Garrison Kwajalein Atoll (which hosts the Ronald Reagan Ballistic Missile Defense Test Site) in the Marshall Islands"
+  },
+  "since": null,
+  "troops": null,
+  "ended": null,
+  "resistance": [
+   {
+    "text": "Operation Homecoming, begun in June 1982, aimed to stop the base's operation and to win compensation for landowners forced out.",
+    "src": "https://nvdatabase.swarthmore.edu/content/marshall-islanders-campaign-against-nuclear-testing-sites-1982",
+    "srcName": "Swarthmore Nonviolence Database, Operation Homecoming",
+    "kind": "research",
+    "quote": "natives responded by initiating Operation Homecoming to prevent the operation of the base",
+    "year": 1982
+   }
+  ],
+  "harm": [],
+  "wars": [],
+  "searched": [
+   "PIR 2003 lease article (archived, opened)",
+   "PIR 2011 agreement (archived, opened)",
+   "Swarthmore Nonviolence database Homecoming 1982 (opened)",
+   "libcom Homecoming 1982 (opened)",
+   "Columbia HRLR PDF (opened)",
+   "CRS R48123 (look.py crs Kwajalein)"
+  ],
+  "looked": {
+   "since": "searched Kwajalein US use start year in the pages opened: 1944 is in the entry, no independent page opened gives it",
+   "troops": "searched Kwajalein troop numbers in the pages opened: none",
+   "resistance": "searched Operation Homecoming 1982 and displacement: Swarthmore Nonviolence database (opened); libcom summary (opened, not used as source)",
+   "harm": "searched Kwajalein Ebeye displacement and missile-test pollution: no independent page with the quote opened; Columbia Human Rights Law Review PDF opened, no text used",
+   "wars": "searched Kwajalein strikes launched from the atoll: only the missile tests in the 2003 page; no war found in the pages opened"
+  },
+  "remark": null
+ },
+ "us-volkel": {
+  "main": {
+   "text": "A Dutch air base at Volkel where US nuclear bombs are stored underground, according to former Dutch Prime Minister Ruud Lubbers (2013).",
+   "src": "https://www.bbc.co.uk/news/world-europe-22840880",
+   "srcName": "BBC News, 2013",
+   "kind": "press",
+   "quote": "US nuclear weapons are stored on Dutch territory, says former Dutch Prime Minister Ruud Lubbers. ... they were stored underground in strong-rooms at the Volkel air base in Brabant"
+  },
+  "since": null,
+  "troops": null,
+  "ended": null,
+  "resistance": [
+   {
+    "text": "Fifteen protesters were arrested in August 2023 at Volkel air base while protesting against nuclear weapons.",
+    "src": "https://nltimes.nl/2023/08/09/fifteen-arrested-new-protest-nuclear-weapons-volkel-air-base",
+    "srcName": "NL Times, 9 Aug 2023",
+    "kind": "press",
+    "quote": "Fifteen protesters were arrested Wednesday morning after trying to enter the grounds of Volkel Air Base",
+    "year": 2023
+   }
+  ],
+  "harm": [],
+  "wars": [],
+  "searched": [
+   "BBC 2013 Lubbers (opened)",
+   "NOS (opened)",
+   "Channel 4 (opened)",
+   "NL Times 2023 (opened)",
+   "WebSearch: Volkel protest court case (snippets)"
+  ],
+  "looked": {
+   "since": "searched Volkel US nuclear storage start year in the pages opened: none found",
+   "troops": "searched 703rd Munitions Support Squadron personnel numbers in the pages opened: none found; only the military factsheet lead, which does not count",
+   "resistance": "searched Volkel protests and court cases: NL Times 2023 (opened); no court ruling found in the pages opened",
+   "harm": "searched Volkel harm, accidents or pollution in the pages opened: none found",
+   "wars": "searched Volkel strikes or missions in the pages opened: none found"
+  },
+  "remark": null
+ },
+ "us-tinian": {
+  "main": {
+   "text": "A Pacific island where the US Air Force had an airfield rebuilt from 2024; US commanders call it crucial to their plans in the region.",
+   "src": "https://www.militarytimes.com/global/asia-pacific/2024/04/10/us-air-force-issues-409-million-award-for-long-sought-pacific-airfield/",
+   "srcName": "Military Times / Defense News, 10 Apr 2024",
+   "kind": "press",
+   "quote": "The U.S. Air Force has awarded a contract for an airfield on Tinian, a Pacific island military leaders consider crucial to their plans in the region",
+   "year": 2024
+  },
+  "since": null,
+  "troops": null,
+  "ended": null,
+  "resistance": [
+   {
+    "text": "Four Northern Marianas community groups sued in 2016 over Navy live-fire plans for Tinian and Pagan; in October 2017 a judge let the case go on.",
+    "src": "https://earthjustice.org/press/2017/federal-judge-denies-motion-to-dismiss-lawsuit-over-p-gan-tinian-training",
+    "srcName": "Earthjustice press release, 13 Oct 2017",
+    "kind": "ngo",
+    "quote": "Judge allows case to move forward to determine whether Navy considered all the impacts associated with live-fire training plans for Northern Mariana Islands",
+    "year": 2017
+   }
+  ],
+  "harm": [],
+  "wars": [
+   {
+    "text": "The US Air Force launched bomber raids against Japan from Tinian during World War II.",
+    "src": "https://www.militarytimes.com/global/asia-pacific/2024/04/10/us-air-force-issues-409-million-award-for-long-sought-pacific-airfield/",
+    "srcName": "Military Times / Defense News, 10 Apr 2024",
+    "kind": "press",
+    "quote": "The Air Force launched bomber raids against Japan from Tinian during World War II.",
+    "year": 1945,
+    "id": null
+   }
+  ],
+  "searched": [
+   "NPS Tinian article (opened)",
+   "Military Times 2024 airfield award (opened)",
+   "Earthjustice 2017 (opened)",
+   "RNZ Marianas article (opened)",
+   "WebSearch: Tinian airfield, residents lawsuit (snippets)"
+  ],
+  "looked": {
+   "since": "searched Tinian lease start in the NPS article and the pages opened: no year for the current lease found",
+   "troops": "searched Tinian US troop numbers in the pages opened: none found",
+   "resistance": "searched Tinian residents lawsuit and divert airfield: Earthjustice 2017 release (opened), RNZ 2017 article (opened); no ruling after 2018 found",
+   "harm": "searched Tinian pollution, ordnance or accidents in the pages opened: Chiget Beach is in has; no further row found",
+   "wars": "NPS article: B-29s from Tinian in 1945; no later war launched from the island found in the pages opened"
+  },
+  "remark": "The NPS page is a government source and calls the military presence important to the island economy; the lease share (two thirds) in the entry is not in the pages opened here.",
+  "detail": null
+ }
+}

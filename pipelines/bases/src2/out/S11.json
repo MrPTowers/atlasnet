@@ -1,0 +1,335 @@
+{
+ "us-rota": {
+  "main": {
+   "text": "A Spanish naval base shared with the US Navy, home port of six US destroyers.",
+   "src": "https://www.defensenews.com/news/2026/11/03/on-american-destroyers-avoid-a-self-inflicted-wound-in-spain/",
+   "srcName": "Defense News (opinion column, 3 Nov 2026)",
+   "kind": "press",
+   "quote": "The base hosts six Arleigh Burke-class guided-missile destroyers, up from four under a 2023 agreement."
+  },
+  "detail": null,
+  "since": {
+   "text": "1953",
+   "src": "https://www.elindependiente.com/espana/2023/09/26/70-anos-base-de-rota-fuerte-valiosa-alianza-espana-y-eeuu/amp/",
+   "srcName": "El Independiente (EFE), 26 Sep 2023",
+   "kind": "press",
+   "quote": "el 26 de septiembre de 1953, del Convenio Bilateral de Defensa"
+  },
+  "troops": null,
+  "ended": null,
+  "resistance": [
+   {
+    "text": "In 2025 a march to Rota was called by the Andalusian platform Bases fuera, OTAN no, demanding the dismantling of the bases and NATO's exit.",
+    "src": "https://diariobahiadecadiz.com/rota/convocada-marcha-a-rota-2025-solo-la-unidad-mas-amplia-puede-llevarnos-a-derrotar-al-monstruo-asesino-imperialista",
+    "srcName": "Diario Bahia de Cadiz, 2025",
+    "kind": "press",
+    "quote": "Cartel de la convocatoria de este 2025 DESDE LO AÑOS 80 ... al desmantelamiento de las bases y la salida de la OTAN"
+   }
+  ],
+  "harm": [],
+  "wars": [
+   {
+    "id": "iran-israel-united-states-war",
+    "text": "In the two years before November 2026, Rota-based destroyers rotated into the Eastern Mediterranean and supported Israel's defence against Iranian ballistic missile attacks.",
+    "src": "https://www.defensenews.com/news/2026/11/03/on-american-destroyers-avoid-a-self-inflicted-wound-in-spain/",
+    "srcName": "Defense News (opinion column, 3 Nov 2026)",
+    "kind": "press",
+    "quote": "supporting the defense of Israel against Iranian ballistic missile attacks"
+   }
+  ],
+  "searched": [
+   "Rota base destroyers and purpose (Defense News 2026)",
+   "Rota 1953 agreement date (El Independiente 2023)",
+   "Rota protests (VOA 2021)",
+   "Rota Spanish local protests and harm (Spanish search, nothing found)",
+   "Rota economy and crew (Publico 2022)"
+  ],
+  "looked": {
+   "troops": "Publico 2022: each of two destroyers has a crew of about 300; no current site figure in the sources opened, so null. Defense News 2026 gives ship count only.",
+   "harm": "Searched 'Rota base protesta vecinos destructores' and 'Rota base contaminacion' in Spanish, and English search for Rota pollution or crimes; only the 2011 Stripes report on an NCIS drug inquiry, which is not local harm, found."
+  },
+  "remark": "Stripes 2011 report on the commander's removal was opened and not used: it concerns a drug inquiry inside the base only."
+ },
+ "us-u-tapao": {
+  "main": {
+   "text": "A Thai air base open to US forces, which refuelled here on the way to the wars in Iraq and Afghanistan.",
+   "src": "https://www.everycrsreport.com/files/2026-01-28_IF10253_82f9b378f150e9e7237547f943966536c41b9f88.html",
+   "srcName": "Congressional Research Service: Thailand: Background and U.S. Relations (IF10253, 28 Jan 2026)",
+   "kind": "parliament",
+   "quote": "The U.S. military used U-Tapao for refueling operations during its campaigns in Iraq and Afghanistan in the 2000s"
+  },
+  "detail": {
+   "text": "In the war on Vietnam it was a forward base for B-52 bombers.",
+   "src": "https://www.globalsecurity.org/military/facility/utapao.htm",
+   "srcName": "GlobalSecurity.org (research; used as nothing better opened)",
+   "kind": "research",
+   "quote": "U-Tapao Royal Thai Navy Airfield was a forward operating base for B-52 Stratofortresses and KC-135 Stratotankers of the Strategic Air Command (SAC)"
+  },
+  "since": {
+   "text": "1966",
+   "src": "https://www.globalsecurity.org/military/facility/utapao.htm",
+   "srcName": "GlobalSecurity.org (research)",
+   "kind": "research",
+   "quote": "Operational dates for American forces in Utapao were between 18 April 1966 to 20 June 1976."
+  },
+  "troops": null,
+  "ended": null,
+  "resistance": [],
+  "harm": [],
+  "wars": [],
+  "searched": [
+   "U-Tapao B-52 history and closure (press and aviation search)",
+   "U-Tapao 2025-2026 US use (Nation Thailand, CRS 2026)",
+   "U-Tapao protests (search: nothing found about protests tied to the base)"
+  ],
+  "looked": {
+   "troops": "Searched for a current US headcount at U-Tapao (Cobra Gold and Marines reports); only exercise participation, no site figure in sources opened.",
+   "resistance": "Searched 'U-Tapao protest' and Thai-language news; the 1975 riots already in the entry, no new protest with a source found in the pages opened.",
+   "harm": "Searched U-Tapao pollution, crashes and incidents; no harm to residents found in the pages opened; an aviation-safety record was listed in the leads but not opened, so it is not used.",
+   "wars": "The Vietnam B-52 use is already in the entry; the sources opened (CRS, GlobalSecurity) name no war beyond Iraq and Afghanistan refuelling, which needs a conflict id not in conflict_ids.txt, so no new row."
+  },
+  "remark": "Nation Thailand 13 Mar 2026: Thai navy chief says no US request to use U-tapao as a base was made. Access and exercises, not a permanent base; the entry's type 'access' stands."
+ },
+ "us-incirlik": {
+  "main": {
+   "text": "A Turkish air base from which the US runs air operations. It also keeps nuclear bombs there.",
+   "src": "https://www.militarytimes.com/2016/07/28/thousands-protest-outside-u-s-base-in-turkey/",
+   "srcName": "Military Times (Andrew Tilghman), 28 Jul 2016",
+   "kind": "press",
+   "quote": "The U.S. military maintains an arsenal of nuclear weapons at Incirlik and it is an operational hub for the air campaign against the Islamic State"
+  },
+  "detail": null,
+  "since": null,
+  "troops": {
+   "text": "Nearly 3,000 US troops were based there in 2016.",
+   "year": 2016,
+   "src": "https://www.militarytimes.com/2016/07/28/thousands-protest-outside-u-s-base-in-turkey/",
+   "srcName": "Military Times (Andrew Tilghman), 28 Jul 2016",
+   "kind": "press",
+   "quote": "home to nearly 3,000 U.S. troops"
+  },
+  "ended": null,
+  "resistance": [
+   {
+    "text": "In July 2016 thousands of Turkish protesters marched outside the base, burning American flags and demanding its closure.",
+    "src": "https://www.militarytimes.com/2016/07/28/thousands-protest-outside-u-s-base-in-turkey/",
+    "srcName": "Military Times (Andrew Tilghman), 28 Jul 2016",
+    "kind": "press",
+    "quote": "Thousands of Turkish protesters filled the streets outside the U.S. military base at Incirlik, Turkey, on Thursday, burning American flags and demanding that the government close the base."
+   },
+   {
+    "text": "On 5 November 2023 Turkish police used water cannon and tear gas on pro-Palestinian protesters outside the base.",
+    "src": "https://stripes.com/branches/air_force/2023-11-06/incirlik-air-base-protests-11955392.html",
+    "srcName": "Stars and Stripes, 6 Nov 2023",
+    "kind": "press",
+    "quote": "Turkish police use water cannons to disperse protesters at a pro-Palestinian rally Nov. 5, 2023, outside Incirlik Air Base"
+   }
+  ],
+  "harm": [],
+  "wars": [
+   {
+    "id": "islamic-state-insurgency-in-iraq",
+    "text": "In 2016 the base was used for the air campaign against the Islamic State group in Iraq and Syria.",
+    "src": "https://www.militarytimes.com/2016/07/28/thousands-protest-outside-u-s-base-in-turkey/",
+    "srcName": "Military Times (Andrew Tilghman), 28 Jul 2016",
+    "kind": "press",
+    "quote": "for the air campaign against the Islamic State group in Iraq and Syria"
+   }
+  ],
+  "searched": [
+   "Incirlik protests (Stars and Stripes 2023, Military Times 2016, CTV 2026)",
+   "Incirlik troops and nuclear weapons (Military Times 2016; FAS and official-count search, nothing official)",
+   "Incirlik since 1955 (not found in sources opened)"
+  ],
+  "looked": {
+   "since": "Searched for the 1955 start of US use in press and base pages; no source opened gave the year, so the entry's 1955 stays unsourced and is not written here.",
+   "troops": "Searched for a 2025 official count; none found. The 2016 figure is the newest sourced one.",
+   "harm": "Searched Incirlik pollution, crimes and accidents in English and Turkish; no harm to residents found in the pages opened.",
+   "wars": "Found the 2016 ISIS air campaign row above; the 2023 Gaza protests and the 2026 Iran-war reporting (CTV) do not show the base launching strikes, so no further rows."
+  },
+  "remark": "Troops figure is from 2016; no newer sourced count. The nuclear-weapons statement is the 2016 Military Times reporter's claim, not confirmed by an official source opened here."
+ },
+ "us-izmir": {
+  "main": {
+   "text": "A small US Air Force station that depends on Incirlik.",
+   "src": "https://www.airandspaceforces.com/tag/izmir-air-station/",
+   "srcName": "Air & Space Forces Magazine (Jennifer-Leigh Oprihory, 30 Oct 2020)",
+   "kind": "press",
+   "quote": "No personnel from the 425th Air Base Squadron at Izmir Air Station, Turkey—a geographically separated unit of Incirlik Air Base's 39th Air Base Wing—"
+  },
+  "detail": null,
+  "since": null,
+  "troops": null,
+  "ended": null,
+  "resistance": [],
+  "harm": [],
+  "wars": [],
+  "searched": [
+   "Izmir Air Station history and units (web search: fan wiki and militarybases.com only, weak)",
+   "Izmir Air Station fact sheet (incirlik.af.mil, 403)",
+   "Izmir Air Station news (Air & Space Forces Magazine, opened: 425th squadron)",
+   "NATO Air Command farewell, Izmir (Anadolu, not used: state media)"
+  ],
+  "looked": {
+   "since": "Searched Izmir Air Station start date; the sources found give September 1952 only through a fan wiki and militarybases.com (weak, not opened as press) and the 1953 and 1956 dates conflict, so no year is written here.",
+   "troops": "Searched Izmir personnel counts; none found in the pages opened.",
+   "resistance": "Searched Izmir protests against the US base; none found.",
+   "harm": "Searched Izmir pollution, crashes and incidents; none found in the pages opened.",
+   "wars": "No war or strike run from Izmir Air Station found in the pages opened."
+  },
+  "remark": "The Anadolu page on NATO Air Command leaving Izmir in 2013 concerns NATO's own command, not this US station; not used (state media). The 1952 start is still the Wikipedia date and is unsourced here."
+ },
+ "us-kurecik": {
+  "main": {
+   "text": "A radar run by the US that spots missile launches for NATO's missile defence.",
+   "src": "https://turkishminute.com/2025/06/17/radar-in-turkey-gives-us-early-access-to-iranian-missile-launches-israel-may-benefit/",
+   "srcName": "Turkish Minute, 17 Jun 2025",
+   "kind": "press",
+   "quote": "The US-operated AN/TPY-2 radar installation in Kürecik, Malatya province, is capable of detecting missile launches"
+  },
+  "detail": null,
+  "since": null,
+  "troops": null,
+  "ended": null,
+  "resistance": [
+   {
+    "text": "In April 2026 labour and left groups from Malatya marched on the radar to demand that it be closed. Security forces stopped them on the way.",
+    "src": "https://www.cumhuriyet.com.tr/turkiye/kurecik-te-nato-protestosu-emperyalist-siyonist-saldirganliga-hayir-kurecik-ussu-kapatilsin-2492388",
+    "srcName": "Cumhuriyet (Turkish daily)",
+    "kind": "press",
+    "quote": "güvenlik güçleri tarafından durdurulan grup, görüşmelerin ardından basın açıklamasını burada yaptı. 4.04.2026"
+   }
+  ],
+  "harm": [],
+  "wars": [],
+  "searched": [
+   "Kurecik radar role and operator (Turkish Minute 2025, Bloomberg 2026 snippet, GlobalSecurity)",
+   "Kurecik protests (Cumhuriyet 2026, Evrensel 2026, Halk TV and Cumhuriyet 2025 calls; Evrensel blocked)",
+   "Kurecik US Army personnel (Hurriyet 2012 snippet, page refused; GlobalSecurity 2012 Soldiers mention)"
+  ],
+  "looked": {
+   "since": "Searched the start year: GlobalSecurity says NATO control from 2012 and an AP report of 2011 says the radar was planned; no source opened gives a start year for US operation, so no year here.",
+   "troops": "Hurriyet 2012 snippet names 50 soldiers arriving, but the page refused the look-up, so not used; no current count found.",
+   "harm": "Searched Kurecik pollution, accidents and incidents; none found in the pages opened.",
+   "wars": "Searched for strikes or wars run from Kurecik; the 2026 Iran-war reports say the radar detected missiles, but the pages opened did not confirm a war role, so no row."
+  },
+  "remark": "Operator is disputed: Wikipedia and Turkish Minute say the US runs the radar, GlobalSecurity says NATO control since 2012. The entry says 'US-operated' only as Turkish Minute words it."
+ },
+ "us-al-dhafra": {
+  "main": {
+   "text": "An Emirati air base from which a US wing flies refuelling, spying and command missions.",
+   "src": "https://www.military.com/dodbuzz/2017/08/28/air-force-acknowledges-clandestine-base-in-uae",
+   "srcName": "Military.com (Oriana Pawlyk), 28 Aug 2017",
+   "kind": "press",
+   "quote": "carry out missions such as air refueling, intelligence, surveillance and reconnaissance, command and control"
+  },
+  "detail": {
+   "text": "The first US F-35A fighters sent to the Middle East came here in 2019.",
+   "src": "https://www.thenationalnews.com/uae/us-air-force-sends-next-generation-fighter-jets-to-uae-1.849993",
+   "srcName": "The National (Daniel Sanderson), 2019",
+   "kind": "press",
+   "quote": "The US Air Force has deployed F-35A Lightning II stealth fighters to the Middle East for the first time. The jets arrived at Al Dhafra Air Base in Abu Dhabi"
+  },
+  "since": null,
+  "troops": null,
+  "ended": null,
+  "resistance": [],
+  "harm": [],
+  "wars": [],
+  "searched": [
+   "Al Dhafra mission and the 380th wing (Military.com 2017)",
+   "Al Dhafra F-35 deployment (The National 2019)",
+   "Al Dhafra troops and controversy (web search: troop figures unverified, no protests or harm found)",
+   "Al Dhafra 380th fact sheet (afcent.af.mil, refused)",
+   "Al Dhafra Iran-attack precautions (Khaleej Times)"
+  ],
+  "looked": {
+   "since": "The 380th wing's establishment on 25 January 2002 appears in a web-search summary only; the AFCENT fact sheet refused the look-up, and no press page opened gives the year, so since stays unsourced here.",
+   "troops": "Searched Al Dhafra troop numbers: a data site and a Medium post give about 5,000 for 2025-2026, unverified by a primary source, so not used; Al Jazeera gives no base figure.",
+   "resistance": "Searched Al Dhafra protests and Emirati resident objections; none found.",
+   "harm": "Searched Al Dhafra harm to residents or workers; none found in the pages opened.",
+   "wars": "The Iraq and Syria air campaign role is already in the entry; the Khaleej Times Iran-attack page and the military.com 2017 article name no new war run from the base, so no new row."
+  },
+  "remark": null
+ },
+ "us-croughton": {
+  "main": {
+   "text": "A communications base that handles about a third of US military traffic in Europe.",
+   "src": "https://www.independent.co.uk/news/uk/home-news/pentagon-to-open-major-200m-intelligence-centre-in-britain-a6942856.html",
+   "srcName": "The Independent, 2016",
+   "kind": "press",
+   "quote": "a US Air Force base near Milton Keynes, which already processes about a third of US military communications in Europe"
+  },
+  "detail": {
+   "text": "It is a command and computer hub for US operations around the world.",
+   "src": "https://www.theguardian.com/world/2014/aug/27/drones-us-military",
+   "srcName": "The Guardian, 2014",
+   "kind": "press",
+   "quote": "a base where US air force personnel staff a command, control, communications and computer support hub for global operations"
+  },
+  "since": null,
+  "troops": null,
+  "ended": null,
+  "resistance": [],
+  "harm": [],
+  "wars": [
+   {
+    "id": null,
+    "text": "A complaint by the rights group Reprieve says a fibre circuit built in 2012 from Croughton was installed to facilitate US drone air strikes in Yemen and Somalia.",
+    "src": "https://www.theguardian.com/world/2014/aug/27/drones-us-military",
+    "srcName": "The Guardian, 2014",
+    "kind": "press",
+    "quote": "built by BT in 2012 was installed to facilitate air strikes in Yemen and Somalia by US air force drones, according to a complaint filed by the human rights group Reprieve"
+   }
+  ],
+  "searched": [
+   "Croughton purpose (The Independent 2016 and BBC 2020 on the Dunn crash)",
+   "Croughton drone strikes and spy data (The Guardian 2014, The Independent on Watson letter)",
+   "Croughton protests and expansion opposition (BBC 2020: family and MP calls, not counted as resistance)"
+  ],
+  "looked": {
+   "harm": "Searched Croughton harm: the Harry Dunn death is already in the entry; the Independent and BBC pieces opened on spy data and the Dunn case add no new harm row.",
+   "since": "Searched the 1950 start: no press source opened gives the year, so no since is written here; the Wikipedia year stays unsourced.",
+   "troops": "Searched for a current headcount at Croughton; none in the pages opened.",
+   "resistance": "Searched protests against Croughton; the 2020 calls by the Dunn family and an MP to block planning applications are calls rather than protests, votes or court cases, so not listed."
+  },
+  "remark": "The Harry Dunn crash entry in 'harm' is already there; the BBC 2020 page confirms it happened outside the base."
+ },
+ "us-fairford": {
+  "main": {
+   "text": "A British air base that US bombers use in rotation. Twelve B-1 bombers were based here until October 2026.",
+   "src": "https://www.theguardian.com/us-news/2026/oct/05/no-10-says-raf-fairford-safe-us-withdraws-bombers-from-base",
+   "srcName": "The Guardian, Oct 2026",
+   "kind": "press",
+   "quote": "Aircraft trackers reported that an entire squadron of 12 B-1 bombers based at Fairford had redeployed from the British base to the US on Sunday"
+  },
+  "detail": null,
+  "since": null,
+  "troops": null,
+  "ended": null,
+  "resistance": [],
+  "harm": [],
+  "wars": [
+   {
+    "id": "iran-israel-united-states-war",
+    "text": "In 2026 US bombers flew from here to bomb Iran.",
+    "src": "https://www.theguardian.com/us-news/2026/oct/05/no-10-says-raf-fairford-safe-us-withdraws-bombers-from-base",
+    "srcName": "The Guardian, Oct 2026",
+    "kind": "press",
+    "quote": "which was used for US air force bombing runs against Iran earlier"
+   }
+  ],
+  "searched": [
+   "Fairford B-1 deployments and withdrawal (The Guardian Oct 2026)",
+   "Fairford strikes on Iran (BBC 2026 article on the B-1 arrival)",
+   "Fairford arrests and plot (leads: Guardian and Times on the 2026 arrests, not opened)"
+  ],
+  "looked": {
+   "since": "Searched the 1950 start: no press page opened gives it; the entry's year stays unsourced here.",
+   "troops": "Searched for a personnel count at Fairford; the 2026 reports give aircraft (12 B-1s) but no personnel figure, so null.",
+   "resistance": "Searched Fairford protests: none in the pages opened.",
+   "harm": "The 2026 arrests over a plot against the base were opened in the lead list only; a plot against the base is not harm done by it, so no row. Searched Fairford incidents: none found."
+  },
+  "remark": "The Guardian 2026 piece says the base's bombers went to the US after an Iran-backed plot warning; the entry's 'rotating' type stands."
+ }
+}

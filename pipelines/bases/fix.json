@@ -1,7 +1,8 @@
 {
  "drop": {
   "md-cobasna": "guarded by, and counted with, the Russian force in Transnistria",
-  "sg-us-ebbing": "planned only, not confirmed as operating"
+  "sg-us-ebbing": "planned only, not confirmed as operating",
+  "uk-laarbruch": "the air base closed in 1999 (Forces News), before the 2000 limit of the map; 2003 is the civil airport"
  },
  "set": {
   "us-zama": {
@@ -355,8 +356,8 @@
    "use": "A site in the capital kept ready for US forces in central and southern Africa."
   },
   "us-manas": {
-   "_": "page talk",
-   "ended": "Kyrgyzstan ended the agreement and took the base back in 2014."
+   "_": "Radio Free Europe is US government media: dropped, the 2009 vote is in src2",
+   "resistance": []
   },
   "us-soto-cano": {
    "_": "page talk",
@@ -377,7 +378,9 @@
   "us-vieques": {
    "_": "a standing range, not a rotation",
    "type": "permanent",
-   "use": "A bombing range and training ground of the US Navy, used from 1941."
+   "use": "A bombing range and training ground of the US Navy, used from 1941.",
+   "resistance": [],
+   "harm": []
   },
   "us-guantanamo": {
    "_": "wording",
@@ -511,15 +514,27 @@
    ]
   },
   "uae-assab": {
-   "_": "the source reports the base being dismantled in 2021",
+   "_": "Voice of America is US government media: replaced",
    "status": "closed",
    "until": "2021",
    "ended": "The Emirates dismantled the base and shipped its equipment out from February 2021, as they pulled back from the war in Yemen.",
-   "use": "A port and airstrip from which weapons and Sudanese troops were sent to the war in Yemen."
+   "use": "A port and airstrip from which weapons and Sudanese troops were sent to the war in Yemen.",
+   "src": "https://al-monitor.com/originals/2021/02/uae-emirates-dismantling-base-military-eritrea-assab-africa.html",
+   "srcName": "Al-Monitor, February 2021",
+   "wars": [
+    {
+     "id": null,
+     "text": "From 2015 the Emirates sent Sudanese troops and heavy weapons to the war in Yemen from here.",
+     "src": "https://al-monitor.com/originals/2021/02/uae-emirates-dismantling-base-military-eritrea-assab-africa.html",
+     "srcName": "Al-Monitor, February 2021"
+    }
+   ]
   },
   "uae-bosaso": {
-   "_": "wording",
-   "use": "An airport the Emirates use to supply forces in Sudan's war. Somalia's federal government says this use is not authorised."
+   "_": "left in January 2026 (Middle East Eye, Raxanreeb); NoonPost August 2026 speaks of it in the past and of the US expanding the site",
+   "use": "An airport the Emirates use to supply forces in Sudan's war. Somalia's federal government says this use is not authorised.",
+   "status": "closed",
+   "until": "2026"
   },
   "uae-socotra": {
    "_": "wording",
@@ -702,6 +717,71 @@
      "srcName": "UN News: UN mission in Iraq condemns attack in Duhok which left 8 dead"
     }
    ]
+  },
+  "fr-saint-jean-du-maroni-9rima": {
+   "_": "the regiment sits in Cayenne, only its river section is here; 1890 is the regiment's founding year",
+   "name": "9th Marine Infantry Regiment, river section at Saint-Jean-du-Maroni",
+   "since": null
+  },
+  "us-niamey": {
+   "_": "Voice of America is US government media: replaced",
+   "src": "https://www.everycrsreport.com/reports/R48123.html",
+   "srcName": "US Congress research service (R48123, 2024)",
+   "use": "One of two US bases in Niger, near the capital, used for counterterrorism operations and for training Niger's forces.",
+   "ended": "Niger ended the agreement in March 2024. Nearly 800 US soldiers left the base in early July 2024.",
+   "endedSrc": {
+    "src": "https://www.arabnews.pk/world/us-military-completes-withdrawal-from-final-base-in-niger-2563316",
+    "srcName": "AFP in Arab News, 5 August 2024"
+   },
+   "resistance": [
+    {
+     "text": "In March 2024 Niger's government ended its military agreement with Washington and called the presence of US soldiers illegal.",
+     "src": "https://www.arabnews.pk/world/us-military-completes-withdrawal-from-final-base-in-niger-2563316",
+     "srcName": "AFP in Arab News, 5 August 2024"
+    }
+   ],
+   "wars": []
+  },
+  "us-agadez": {
+   "_": "Voice of America is US government media: replaced",
+   "src": "https://www.thestar.com.my/news/world/2024/08/05/us-military-completes-withdrawal-from-key-drone-base-in-niger",
+   "srcName": "Reuters in The Star, 5 August 2024",
+   "use": "A drone base built for $100 million, from which the US gathered intelligence on armed Islamist groups.",
+   "ended": "Niger ended the agreement in March 2024. The last US soldiers left on 5 August 2024.",
+   "endedSrc": {
+    "src": "https://www.arabnews.pk/world/us-military-completes-withdrawal-from-final-base-in-niger-2563316",
+    "srcName": "AFP in Arab News, 5 August 2024"
+   },
+   "since": null,
+   "resistance": [
+    {
+     "text": "In April 2024 people in Agadez gathered to protest against the US military presence.",
+     "src": "https://www.thestar.com.my/news/world/2024/08/05/us-military-completes-withdrawal-from-key-drone-base-in-niger",
+     "srcName": "Reuters in The Star, 5 August 2024"
+    },
+    {
+     "text": "In March 2024 Niger's government ended its military agreement with Washington and called the presence of US soldiers illegal.",
+     "src": "https://www.arabnews.pk/world/us-military-completes-withdrawal-from-final-base-in-niger-2563316",
+     "srcName": "AFP in Arab News, 5 August 2024"
+    }
+   ],
+   "wars": []
+  },
+  "us-camp-bucca": {
+   "_": "the prison closed in September 2009",
+   "until": "2009"
+  },
+  "in-tajikistan-ayni": {
+   "_": "handed over in 2022; the public report came in 2025",
+   "until": "2022"
+  },
+  "ru-lourdes": {
+   "_": "closed in 2001 according to the BBC",
+   "until": "2001"
+  },
+  "fr-ouagadougou": {
+   "_": "re-sourced in src2",
+   "resistance": []
   }
  },
  "add": [

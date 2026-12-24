@@ -4,7 +4,8 @@ B = os.path.dirname(os.path.abspath(__file__)); R = os.path.join(B, '..', '..')
 NAMES = set(open(f'{R}/pipelines/alliances/country_names.txt', encoding='utf-8').read().split('\n')) - {''}
 CONF = {l.split('  ')[0] for l in open(f'{B}/conflict_ids.txt', encoding='utf-8') if l.strip()}
 KEYS = {'id', 'name', 'owner', 'host', 'place', 'lat', 'lng', 'type', 'status', 'since', 'until', 'ended', 'troops', 'use', 'src', 'srcName', 'wiki', 'resistance', 'harm', 'wars', 'note'}
-STATE = re.compile(r'^https?://([\w-]+\.)*(tass\.(com|ru)|rt\.com|sputnik\w*\.\w+|xinhuanet\.com|news\.cn|globaltimes\.cn|cgtn\.com|trtworld\.com|presstv\.\w+|telesur\w*\.net|kcna\.\w+|aa\.com\.tr)/')
+OPT = {'sinceSrc', 'endedSrc', 'more'}  # own source of the opening year and the closure, a second sentence on the use; added by build.py
+STATE = re.compile(r'^https?://([\w-]+\.)*(tass\.(com|ru)|rt\.com|sputnik\w*\.\w+|xinhuanet\.com|news\.cn|globaltimes\.cn|cgtn\.com|trtworld\.com|presstv\.\w+|telesur\w*\.net|kcna\.\w+|aa\.com\.tr|voanews\.com|voaafrica\.com|rferl\.org|europalibera\.org|svoboda\.org|azattyq\.org)/')
 TALK = re.compile(r'\b(the|this|that) (page|article|source|text)\b|\blist id\b|\bsnippet\b|\(page\b|\bper Wikipedia', re.I)  # helper talk, not for readers
 url = lambda u: isinstance(u, str) and re.match(r'https?://\S+$', u) is not None
 G = {}
@@ -36,7 +37,9 @@ def check(rows):
     E, W, ids = [], [], set()
     for i, b in enumerate(rows):
         w = f"{i} {b.get('id')}"; e = lambda m: E.append(f'{w}: {m}')
-        if set(b) != KEYS: e(f'keys: missing {sorted(KEYS - set(b))}, extra {sorted(set(b) - KEYS)}'); continue
+        if set(b) - OPT != KEYS: e(f'keys: missing {sorted(KEYS - set(b))}, extra {sorted(set(b) - KEYS - OPT)}'); continue
+        for k in OPT & set(b):
+            if not url(b[k].get('src')) or not b[k].get('srcName'): e(f'{k} needs src and srcName')
         if not re.fullmatch(r'[a-z]{2,3}(-[a-z0-9]+)+', str(b['id'])) or b['id'] in ids: e('bad or repeated id')
         ids.add(b['id'])
         for k in ('owner', 'host'):

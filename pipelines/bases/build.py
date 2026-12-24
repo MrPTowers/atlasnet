@@ -21,6 +21,7 @@ def tidy(t):
     t = re.sub(r'^(?:Wikipedia|VOA|RFI|CRS|Stars and Stripes): *', '', t)
     t = re.sub(r',? (?:according to|per|as reported by) (?:the )?Wikipedia(?: article(?: on the base)?)?|, Wikipedia reports|,? listed by CRS among the persistent US (?:bases|sites) in (?:Japan|South Korea)', '', t)
     t = re.sub(r'\b(?:Wikipedia|CRS) says (?:that )?', '', t)
+    t = re.sub(r',? per (?:an? |the )?[A-ZÀ-Ý][^.;]*?(?: \(\d{4}\))?\.$', '.', t)  # ", per Stars and Stripes.": the link says it
     t = re.sub(r'\s+([.,;])', r'\1', t).strip()
     return t[:1].upper() + t[1:]
 
@@ -43,11 +44,34 @@ def merge(files):
     return rows
 
 
+def second(rows):
+    """src2/ = the second source pass (SOURCES2.md): better sources, and the details they added. src2/fix.json {id: {field: value, "_": reason}}
+    replaces fields of a patch ("drop_old" = {list: [beginnings of Wikipedia rows a sourced row now covers]}). What a patch leaves on the old source keeps that source by name (sinceSrc, endedSrc)."""
+    P = {k: v for f in sorted(glob.glob(f'{B}/src2/out/S*.json')) for k, v in json.load(open(f, encoding='utf-8')).items()}
+    X = f'{B}/src2/fix.json'; fix = json.load(open(X, encoding='utf-8')) if os.path.exists(X) else {}
+    cite = lambda c: {'src': c['src'], 'srcName': c['srcName']}
+    for b in rows:
+        p = {**P.pop(b['id'], {}), **fix.pop(b['id'], {})}; m = p.get('main'); old = cite(b)
+        if m: b.update(use=tidy(m['text']), wiki=False, **cite(m))
+        if p.get('detail'): b['more'] = {'text': tidy(p['detail']['text']), **cite(p['detail'])}
+        for k in ('since', 'ended'):
+            if p.get(k): b[k] = tidy(p[k]['text']); b[k + 'Src'] = cite(p[k])
+            elif m and b[k]: b[k + 'Src'] = old
+            if b.get(k + 'Src', {}).get('src') == b['src']: del b[k + 'Src']
+        if p.get('troops'): b['troops'] = {k: p['troops'][k] for k in ('text', 'year', 'src')}
+        for k in ('resistance', 'harm', 'wars'):
+            cut = (p.get('drop_old') or {}).get(k, [])  # Wikipedia rows that a sourced row now covers: beginnings of their text, "" = all
+            b[k] = [r for r in b[k] if 'wikipedia.org' not in r['src'] or not any(r['text'].startswith(c) for c in cut)]
+            b[k] = (b[k] + [{'text': tidy(r['text']), **cite(r), **({'id': r.get('id')} if k == 'wars' else {})} for r in p.get(k) or []])[:5]
+    if P or fix: print('src2: no entry for', sorted({*P, *fix}))
+    return rows
+
+
 def main(a):
     files = sorted(glob.glob(f'{B}/out/B*.json')); jobs = {os.path.basename(f) for f in glob.glob(f'{B}/jobs/B*.json')}
     miss = sorted(jobs - {os.path.basename(f) for f in files})
     if miss and '--partial' not in a: sys.exit(f'missing: {miss}')
-    rows = merge(files); E, W = V.check(rows)
+    rows = second(merge(files)); E, W = V.check(rows)
     if E and '--partial' not in a: sys.exit('\n'.join(E))
     if E: bad = {e.split(' ')[1].rstrip(':') for e in E}; rows = [b for b in rows if b['id'] not in bad]; print('left out:', bad)
     T = json.load(open(f'{R}/pipelines/alliances/territories.json', encoding='utf-8'))
