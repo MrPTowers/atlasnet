@@ -1,0 +1,41 @@
+{
+ "country": "St. Eustatius",
+ "iso3": "BES-EUX",
+ "system": "Special municipality of the Netherlands",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Island Council of St. Eustatius",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "Directly elected for four years under the Dutch electoral law (Kieswet).",
+   "last": {
+    "date": "2023-03-15",
+    "name": "2023 Dutch island council elections",
+    "certified": null
+   },
+   "next": {
+    "date": "2027-03-17",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2027 Dutch island council elections",
+    "rule": "Kiesraad: the next island council elections are on 17 March 2027.",
+    "source": "https://www.kiesraad.nl/verkiezingen/eilandsraden",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.kiesraad.nl/verkiezingen/eilandsraden",
+  "https://en.wikipedia.org/wiki/2023_Dutch_island_council_elections"
+ ],
+ "checked": "2026-12-24",
+ "review": [
+  "Last vote date (15 March 2023) taken from the English Wikipedia article on the 2023 island council elections; the Kiesraad results database was not opened, so the certification date is unknown."
+ ]
+}

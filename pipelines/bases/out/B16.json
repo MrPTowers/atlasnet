@@ -1,0 +1,792 @@
+[
+ {
+  "id": "us-victory",
+  "name": "Victory Base Complex",
+  "owner": "United States",
+  "host": "Iraq",
+  "place": "Baghdad airport",
+  "lat": 33.2438,
+  "lng": 44.22,
+  "type": "imposed",
+  "status": "closed",
+  "since": "2003",
+  "until": "2011",
+  "ended": "The US handed the camps to Iraq before its withdrawal in December 2011.",
+  "troops": null,
+  "use": "The cluster of camps around Baghdad's airport and Saddam Hussein's palaces from which the US ran the occupation of Iraq.",
+  "src": "https://en.wikipedia.org/wiki/Victory_Base_Complex",
+  "srcName": "Wikipedia: Victory Base Complex",
+  "wiki": true,
+  "resistance": [],
+  "harm": [],
+  "wars": [
+   {
+    "text": "The headquarters of the war and occupation of Iraq that began in 2003.",
+    "src": "https://en.wikipedia.org/wiki/Victory_Base_Complex",
+    "srcName": "Wikipedia: Victory Base Complex",
+    "id": null
+   }
+  ],
+  "note": ""
+ },
+ {
+  "id": "us-balad",
+  "name": "Joint Base Balad (Camp Anaconda)",
+  "owner": "United States",
+  "host": "Iraq",
+  "place": "Balad",
+  "lat": 33.9333,
+  "lng": 44.3667,
+  "type": "imposed",
+  "status": "closed",
+  "since": "2003",
+  "until": "2011",
+  "ended": "Handed back to the Iraqi air force on 8 November 2011, during the US withdrawal.",
+  "troops": null,
+  "use": "The second-largest US base of the Iraq war and the supply hub of the whole occupation.",
+  "src": "https://en.wikipedia.org/wiki/Balad_Air_Base",
+  "srcName": "Wikipedia: Balad Air Base",
+  "wiki": true,
+  "resistance": [],
+  "harm": [],
+  "wars": [
+   {
+    "text": "Captured in April 2003 during the invasion of Iraq and used for the occupation until 2011.",
+    "src": "https://en.wikipedia.org/wiki/Balad_Air_Base",
+    "srcName": "Wikipedia: Balad Air Base",
+    "id": null
+   }
+  ],
+  "note": ""
+ },
+ {
+  "id": "us-camp-bucca",
+  "name": "Camp Bucca",
+  "owner": "United States",
+  "host": "Iraq",
+  "place": "Umm Qasr",
+  "lat": 30.0669,
+  "lng": 47.8747,
+  "type": "imposed",
+  "status": "closed",
+  "since": "2003",
+  "until": "2010",
+  "ended": "The US closed the camp and handed it to Iraq in December 2010.",
+  "troops": null,
+  "use": "A prison camp of the occupation, where many prisoners were sent after the torture at Abu Ghraib became known.",
+  "src": "https://en.wikipedia.org/wiki/Camp_Bucca",
+  "srcName": "Wikipedia: Camp Bucca",
+  "wiki": true,
+  "resistance": [],
+  "harm": [
+   {
+    "text": "The Red Cross, Amnesty International and others documented the abuse of prisoners here over many years.",
+    "src": "https://en.wikipedia.org/wiki/Camp_Bucca",
+    "srcName": "Wikipedia: Camp Bucca"
+   }
+  ],
+  "wars": [
+   {
+    "text": "A camp of the war and occupation of Iraq.",
+    "src": "https://en.wikipedia.org/wiki/Camp_Bucca",
+    "srcName": "Wikipedia: Camp Bucca",
+    "id": null
+   }
+  ],
+  "note": ""
+ },
+ {
+  "id": "us-abu-ghraib",
+  "name": "Abu Ghraib prison",
+  "owner": "United States",
+  "host": "Iraq",
+  "place": "Abu Ghraib",
+  "lat": 33.2925,
+  "lng": 44.065,
+  "type": "imposed",
+  "status": "closed",
+  "since": "2003",
+  "until": "2006",
+  "ended": "The US handed the prison to the Iraqi government in 2006.",
+  "troops": null,
+  "use": "Saddam Hussein's prison, which US forces took over and ran as a prison of the occupation.",
+  "src": "https://en.wikipedia.org/wiki/Abu_Ghraib_prison",
+  "srcName": "Wikipedia: Abu Ghraib prison",
+  "wiki": true,
+  "resistance": [],
+  "harm": [
+   {
+    "text": "US guards tortured and humiliated Iraqi prisoners here; photographs of it became known around the world.",
+    "src": "https://en.wikipedia.org/wiki/Abu_Ghraib_prison",
+    "srcName": "Wikipedia: Abu Ghraib prison"
+   }
+  ],
+  "wars": [
+   {
+    "text": "A prison of the war and occupation of Iraq.",
+    "src": "https://en.wikipedia.org/wiki/Abu_Ghraib_prison",
+    "srcName": "Wikipedia: Abu Ghraib prison",
+    "id": null
+   }
+  ],
+  "note": ""
+ },
+ {
+  "id": "us-erbil",
+  "name": "Erbil air base",
+  "owner": "United States",
+  "host": "Iraq",
+  "place": "Erbil",
+  "lat": 36.2375,
+  "lng": 43.9631,
+  "type": "permanent",
+  "status": "closed",
+  "since": "2014",
+  "until": "2026",
+  "ended": "The last US and coalition troops left at the end of September 2026, under an agreement with the Iraqi government.",
+  "troops": null,
+  "use": "The last US base in Iraq, at the airport of the Kurdistan Region's capital, where the remaining foreign troops were gathered at the end of 2025.",
+  "src": "https://www.aljazeera.com/news/2026/9/30/pentagon-says-us-troop-withdrawal-from-iraq-is-complete",
+  "srcName": "Al Jazeera",
+  "wiki": false,
+  "resistance": [],
+  "harm": [],
+  "wars": [
+   {
+    "text": "US forces returned to Iraq in 2014 for the war against Islamic State.",
+    "src": "https://www.aljazeera.com/news/2026/9/30/pentagon-says-us-troop-withdrawal-from-iraq-is-complete",
+    "srcName": "Al Jazeera",
+    "id": "islamic-state-insurgency-in-iraq"
+   }
+  ],
+  "note": ""
+ },
+ {
+  "id": "us-harir",
+  "name": "Harir Air Base",
+  "owner": "United States",
+  "host": "Iraq",
+  "place": "Harir, Erbil province",
+  "lat": 36.5269,
+  "lng": 44.3472,
+  "type": "rotating",
+  "status": "closed",
+  "since": "2014",
+  "until": "2026",
+  "ended": "US forces left Iraq by the end of September 2026.",
+  "troops": null,
+  "use": "An airfield used by US special forces and aircraft in the war against Islamic State.",
+  "src": "https://en.wikipedia.org/wiki/Harir_Air_Base",
+  "srcName": "Wikipedia: Harir Air Base",
+  "wiki": true,
+  "resistance": [
+   {
+    "text": "A member of the Iraqi parliament called US plans for a base here unacceptable and said they aimed to occupy Iraq again.",
+    "src": "https://en.wikipedia.org/wiki/Harir_Air_Base",
+    "srcName": "Wikipedia: Harir Air Base"
+   }
+  ],
+  "harm": [],
+  "wars": [
+   {
+    "text": "Seized by US paratroopers in the 2003 invasion and used again against Islamic State.",
+    "src": "https://en.wikipedia.org/wiki/Harir_Air_Base",
+    "srcName": "Wikipedia: Harir Air Base",
+    "id": "islamic-state-insurgency-in-iraq"
+   }
+  ],
+  "note": "Closing: Al Jazeera 30 Sep 2026."
+ },
+ {
+  "id": "us-kandahar",
+  "name": "Kandahar Airfield",
+  "owner": "United States",
+  "host": "Afghanistan",
+  "place": "Kandahar",
+  "lat": 31.5058,
+  "lng": 65.8478,
+  "type": "imposed",
+  "status": "closed",
+  "since": "2001",
+  "until": "2021",
+  "ended": "US forces left in 2021, before the Taliban returned to power.",
+  "troops": null,
+  "use": "One of the first bases of the US invasion, seized by US marines in December 2001, and later the centre of the war in southern Afghanistan.",
+  "src": "https://en.wikipedia.org/wiki/Kandahar_International_Airport",
+  "srcName": "Wikipedia: Kandahar International Airport",
+  "wiki": true,
+  "resistance": [],
+  "harm": [],
+  "wars": [
+   {
+    "text": "A main base of the war in Afghanistan, 2001 to 2021.",
+    "src": "https://en.wikipedia.org/wiki/Kandahar_International_Airport",
+    "srcName": "Wikipedia: Kandahar International Airport",
+    "id": null
+   }
+  ],
+  "note": ""
+ },
+ {
+  "id": "us-leatherneck",
+  "name": "Camp Leatherneck",
+  "owner": "United States",
+  "host": "Afghanistan",
+  "place": "Helmand",
+  "lat": 31.8639,
+  "lng": 64.2081,
+  "type": "imposed",
+  "status": "closed",
+  "since": "2009",
+  "until": "2014",
+  "ended": "Closed in 2014 as US marines left Helmand.",
+  "troops": null,
+  "use": "The US Marine Corps's camp for the troop increase in Helmand, next to Britain's Camp Bastion.",
+  "src": "https://en.wikipedia.org/wiki/Camp_Leatherneck",
+  "srcName": "Wikipedia: Camp Leatherneck",
+  "wiki": true,
+  "resistance": [],
+  "harm": [],
+  "wars": [
+   {
+    "text": "Built for the war in Afghanistan.",
+    "src": "https://en.wikipedia.org/wiki/Camp_Leatherneck",
+    "srcName": "Wikipedia: Camp Leatherneck",
+    "id": null
+   }
+  ],
+  "note": ""
+ },
+ {
+  "id": "us-qasrak",
+  "name": "Qasrak",
+  "owner": "United States",
+  "host": "Syria",
+  "place": "Qasrak, Hasakah",
+  "lat": 36.8,
+  "lng": 40.7,
+  "type": "imposed",
+  "status": "closed",
+  "since": null,
+  "until": "2026",
+  "ended": "The last US convoy left on 16 April 2026 and the Syrian army took the base over.",
+  "troops": null,
+  "use": "The last US base in Syria, in the north-east held at the time by the Syrian Democratic Forces.",
+  "src": "https://www.aljazeera.com/news/2026/4/16/syria-takes-control-of-all-bases-where-us-forces-were-deployed",
+  "srcName": "Al Jazeera",
+  "wiki": false,
+  "resistance": [],
+  "harm": [],
+  "wars": [
+   {
+    "text": "Part of the US campaign against Islamic State in Syria, which began in 2014.",
+    "src": "https://www.aljazeera.com/news/2026/4/16/syria-takes-control-of-all-bases-where-us-forces-were-deployed",
+    "srcName": "Al Jazeera",
+    "id": "syria-is"
+   }
+  ],
+  "note": "Coordinates approximate (between Tell Tamer and Hasakah)."
+ },
+ {
+  "id": "us-rmelan",
+  "name": "Rmelan (Abu Hajar) airfield",
+  "owner": "United States",
+  "host": "Syria",
+  "place": "Rmelan, Hasakah",
+  "lat": 36.8978,
+  "lng": 41.9975,
+  "type": "imposed",
+  "status": "closed",
+  "since": null,
+  "until": "2026",
+  "ended": "Handed to the Syrian air force in March 2026, when US troops left Syria.",
+  "troops": null,
+  "use": "An airfield in Syria's north-eastern oil region used by US forces with the Syrian Democratic Forces, without the consent of the Syrian government of the time.",
+  "src": "https://en.wikipedia.org/wiki/Abu_Hajar_Airport",
+  "srcName": "Wikipedia: Abu Hajar Airport",
+  "wiki": true,
+  "resistance": [],
+  "harm": [],
+  "wars": [
+   {
+    "text": "Part of the US campaign against Islamic State in Syria.",
+    "src": "https://en.wikipedia.org/wiki/Abu_Hajar_Airport",
+    "srcName": "Wikipedia: Abu Hajar Airport",
+    "id": "syria-is"
+   }
+  ],
+  "note": ""
+ },
+ {
+  "id": "us-al-omar",
+  "name": "Al-Omar oil field",
+  "owner": "United States",
+  "host": "Syria",
+  "place": "Al-Omar, Deir ez-Zor",
+  "lat": 35.1517,
+  "lng": 40.5758,
+  "type": "imposed",
+  "status": "closed",
+  "since": "2017",
+  "until": "2026",
+  "ended": "US forces left all their sites in Syria by 16 April 2026.",
+  "troops": null,
+  "use": "US troops at Syria's largest oil field, held with the Syrian Democratic Forces after Islamic State lost it.",
+  "src": "https://en.wikipedia.org/wiki/Al-Omar_field",
+  "srcName": "Wikipedia: Al-Omar field",
+  "wiki": true,
+  "resistance": [],
+  "harm": [],
+  "wars": [
+   {
+    "text": "Part of the US campaign against Islamic State in Syria.",
+    "src": "https://en.wikipedia.org/wiki/Al-Omar_field",
+    "srcName": "Wikipedia: Al-Omar field",
+    "id": "syria-is"
+   }
+  ],
+  "note": "Closing: Al Jazeera 16 Apr 2026; the exact date of this site not found."
+ },
+ {
+  "id": "us-campbell-heidelberg",
+  "name": "Campbell Barracks, Heidelberg",
+  "owner": "United States",
+  "host": "Germany",
+  "place": "Heidelberg",
+  "lat": 49.3867,
+  "lng": 8.6842,
+  "type": "permanent",
+  "status": "closed",
+  "since": "1945",
+  "until": "2013",
+  "ended": "Closed as the US Army moved its headquarters to Wiesbaden and cut its bases in Germany.",
+  "troops": null,
+  "use": "The headquarters of the US Army in Europe for more than sixty years.",
+  "src": "https://en.wikipedia.org/wiki/Campbell_Barracks",
+  "srcName": "Wikipedia: Campbell Barracks",
+  "wiki": true,
+  "resistance": [],
+  "harm": [],
+  "wars": [],
+  "note": ""
+ },
+ {
+  "id": "us-bamberg",
+  "name": "Warner Barracks, Bamberg",
+  "owner": "United States",
+  "host": "Germany",
+  "place": "Bamberg",
+  "lat": 49.907,
+  "lng": 10.925,
+  "type": "permanent",
+  "status": "closed",
+  "since": "1945",
+  "until": "2014",
+  "ended": "Closed in 2014 and turned over to the German government.",
+  "troops": null,
+  "use": "A garrison of the US Army from the end of the Second World War.",
+  "src": "https://en.wikipedia.org/wiki/Warner_Barracks",
+  "srcName": "Wikipedia: Warner Barracks",
+  "wiki": true,
+  "resistance": [],
+  "harm": [],
+  "wars": [],
+  "note": ""
+ },
+ {
+  "id": "us-schweinfurt",
+  "name": "US garrison Schweinfurt",
+  "owner": "United States",
+  "host": "Germany",
+  "place": "Schweinfurt",
+  "lat": 50.05,
+  "lng": 10.17,
+  "type": "permanent",
+  "status": "closed",
+  "since": "1945",
+  "until": "2014",
+  "ended": "Returned to the German government on 19 September 2014 as the US gathered its troops in fewer places.",
+  "troops": null,
+  "use": "A garrison of US Army combat units from the end of the Second World War.",
+  "src": "https://en.wikipedia.org/wiki/U.S._Army_Garrison_Schweinfurt",
+  "srcName": "Wikipedia: U.S. Army Garrison Schweinfurt",
+  "wiki": true,
+  "resistance": [],
+  "harm": [],
+  "wars": [],
+  "note": "Coordinates: town."
+ },
+ {
+  "id": "us-shariki",
+  "name": "Shariki radar site",
+  "owner": "United States",
+  "host": "Japan",
+  "place": "Tsugaru, Aomori",
+  "lat": 40.9475,
+  "lng": 140.3593,
+  "type": "permanent",
+  "status": "active",
+  "since": "2006",
+  "until": null,
+  "ended": null,
+  "troops": null,
+  "use": "A US Army missile defence radar facing North Korea and Russia, run by a small unit since 2006.",
+  "src": "https://www.stripes.com/branches/army/2026-09-14/missile-defense-radar-site-japan-22855622.html",
+  "srcName": "Stars and Stripes",
+  "wiki": false,
+  "resistance": [],
+  "harm": [],
+  "wars": [],
+  "note": "Coordinates: village, Wikipedia."
+ },
+ {
+  "id": "us-kyogamisaki",
+  "name": "Kyogamisaki radar site",
+  "owner": "United States",
+  "host": "Japan",
+  "place": "Kyotango, Kyoto",
+  "lat": 35.7667,
+  "lng": 135.2,
+  "type": "permanent",
+  "status": "active",
+  "since": "2014",
+  "until": null,
+  "ended": null,
+  "troops": null,
+  "use": "The second US Army missile defence radar in Japan, on a cape in Kyoto prefecture.",
+  "src": "https://www.japan-press.co.jp/s/news/?id=5713",
+  "srcName": "Japan Press Weekly",
+  "wiki": false,
+  "resistance": [
+   {
+    "text": "Residents of Kyoto prefecture founded a group in May 2013 to block the radar.",
+    "src": "https://www.japan-press.co.jp/s/news/?id=5713",
+    "srcName": "Japan Press Weekly"
+   }
+  ],
+  "harm": [],
+  "wars": [],
+  "note": "Operational since 2014 (US Defense Department release, seen in search). Approximate coordinates: the cape."
+ },
+ {
+  "id": "rw-cabo-delgado",
+  "name": "Rwandan force in Cabo Delgado",
+  "owner": "Rwanda",
+  "host": "Mozambique",
+  "place": "Mocímboa da Praia and Palma",
+  "lat": -11.35,
+  "lng": 40.3333,
+  "type": "rotating",
+  "status": "active",
+  "since": "2021",
+  "until": null,
+  "ended": null,
+  "troops": null,
+  "use": "Rwandan soldiers and police sent under a secret agreement between the two governments, first to the districts where TotalEnergies and others plan to export gas.",
+  "src": "https://issafrica.org/iss-today/are-rwandan-troops-becoming-cabo-delgado-s-main-security-provider",
+  "srcName": "Institute for Security Studies",
+  "wiki": false,
+  "resistance": [],
+  "harm": [],
+  "wars": [
+   {
+    "text": "They retook Mocímboa da Praia with the Mozambican army in August 2021 and have fought the insurgents since.",
+    "src": "https://en.wikipedia.org/wiki/Moc%C3%ADmboa_da_Praia",
+    "srcName": "Wikipedia: Mocímboa da Praia",
+    "id": "mozambique-islamic-state-insurgency-in-cabo-delgado"
+   }
+  ],
+  "note": ""
+ },
+ {
+  "id": "tr-qatar",
+  "name": "Turkish bases in Doha",
+  "owner": "Turkey",
+  "host": "Qatar",
+  "place": "Doha",
+  "lat": 25.23,
+  "lng": 51.45,
+  "type": "permanent",
+  "status": "active",
+  "since": "2015",
+  "until": null,
+  "ended": null,
+  "troops": null,
+  "use": "Turkey's military base in the Gulf, backed since November 2026 by a mutual defence agreement between the two states.",
+  "src": "https://www.aljazeera.com/news/2026/11/13/turkiye-and-qatar-sign-mutual-defence-agreement",
+  "srcName": "Al Jazeera",
+  "wiki": false,
+  "resistance": [],
+  "harm": [],
+  "wars": [],
+  "note": "Coordinates: city."
+ },
+ {
+  "id": "fr-gao",
+  "name": "Gao",
+  "owner": "France",
+  "host": "Mali",
+  "place": "Gao",
+  "lat": 16.2483,
+  "lng": 0.0056,
+  "type": "permanent",
+  "status": "closed",
+  "since": "2013",
+  "until": "2022",
+  "ended": "French troops left after Mali's military government fell out with Paris and turned to Russia. Gao, the last base, was handed over on 15 August 2022.",
+  "troops": null,
+  "use": "France's largest base in Africa during its nine-year war in the Sahel.",
+  "src": "https://www.aljazeera.com/news/2022/8/16/last-french-troops-leave-mali-ending-nine-year-deployment",
+  "srcName": "Al Jazeera",
+  "wiki": false,
+  "resistance": [],
+  "harm": [
+   {
+    "text": "A French air strike on 3 January 2021 killed 19 civilians at Bounti, according to a UN inquiry; villagers said it had hit a wedding.",
+    "src": "https://en.wikipedia.org/wiki/Operation_Barkhane",
+    "srcName": "Wikipedia: Operation Barkhane"
+   }
+  ],
+  "wars": [
+   {
+    "text": "The centre of France's operations Serval and Barkhane.",
+    "src": "https://www.aljazeera.com/news/2022/8/16/last-french-troops-leave-mali-ending-nine-year-deployment",
+    "srcName": "Al Jazeera",
+    "id": "mali-war"
+   }
+  ],
+  "note": ""
+ },
+ {
+  "id": "fr-timbuktu",
+  "name": "Timbuktu",
+  "owner": "France",
+  "host": "Mali",
+  "place": "Timbuktu",
+  "lat": 16.7306,
+  "lng": -3.0075,
+  "type": "permanent",
+  "status": "closed",
+  "since": "2013",
+  "until": "2021",
+  "ended": "Handed to the Malian army on 14 December 2021, after Kidal and Tessalit.",
+  "troops": null,
+  "use": "A French base in the north of Mali.",
+  "src": "https://www.aljazeera.com/news/2021/12/15/french-forces-leave-malis-timbuktu-after-nearly-9-years",
+  "srcName": "Al Jazeera",
+  "wiki": false,
+  "resistance": [],
+  "harm": [],
+  "wars": [
+   {
+    "text": "A base of France's operations Serval and Barkhane.",
+    "src": "https://www.aljazeera.com/news/2021/12/15/french-forces-leave-malis-timbuktu-after-nearly-9-years",
+    "srcName": "Al Jazeera",
+    "id": "mali-war"
+   }
+  ],
+  "note": ""
+ },
+ {
+  "id": "fr-tessalit",
+  "name": "Tessalit",
+  "owner": "France",
+  "host": "Mali",
+  "place": "Tessalit",
+  "lat": 20.2011,
+  "lng": 1.0125,
+  "type": "permanent",
+  "status": "closed",
+  "since": "2013",
+  "until": "2021",
+  "ended": "Handed over in late 2021 as France cut its force in northern Mali.",
+  "troops": null,
+  "use": "A forward base in the far north of Mali, near Algeria.",
+  "src": "https://www.africanews.com/2021/12/14/french-troops-leave-mali-s-timbuktu-after-nine-years/",
+  "srcName": "Africanews",
+  "wiki": false,
+  "resistance": [],
+  "harm": [],
+  "wars": [
+   {
+    "text": "A base of France's operations Serval and Barkhane.",
+    "src": "https://en.wikipedia.org/wiki/Operation_Barkhane",
+    "srcName": "Wikipedia: Operation Barkhane",
+    "id": "mali-war"
+   }
+  ],
+  "note": ""
+ },
+ {
+  "id": "fr-kidal",
+  "name": "Kidal",
+  "owner": "France",
+  "host": "Mali",
+  "place": "Kidal",
+  "lat": 18.4389,
+  "lng": 1.4083,
+  "type": "permanent",
+  "status": "closed",
+  "since": "2013",
+  "until": "2021",
+  "ended": "Handed over in late 2021 as France cut its force in northern Mali.",
+  "troops": null,
+  "use": "A forward base in the far north of Mali.",
+  "src": "https://www.africanews.com/2021/12/14/french-troops-leave-mali-s-timbuktu-after-nine-years/",
+  "srcName": "Africanews",
+  "wiki": false,
+  "resistance": [],
+  "harm": [],
+  "wars": [
+   {
+    "text": "A base of France's operations Serval and Barkhane.",
+    "src": "https://en.wikipedia.org/wiki/Operation_Barkhane",
+    "srcName": "Wikipedia: Operation Barkhane",
+    "id": "mali-war"
+   }
+  ],
+  "note": ""
+ },
+ {
+  "id": "fr-niamey",
+  "name": "Projected Air Base, Niamey",
+  "owner": "France",
+  "host": "Niger",
+  "place": "Niamey",
+  "lat": 13.4817,
+  "lng": 2.1703,
+  "type": "permanent",
+  "status": "closed",
+  "since": "2013",
+  "until": "2023",
+  "ended": "Niger's military government ended the agreements in August 2023; the last French soldiers left on 22 December.",
+  "troops": null,
+  "use": "A base for drones and fighters at the capital's airport and, after the retreat from Mali, the centre of France's war in the Sahel.",
+  "src": "https://en.wikipedia.org/wiki/Diori_Hamani_International_Airport",
+  "srcName": "Wikipedia: Diori Hamani International Airport",
+  "wiki": true,
+  "resistance": [],
+  "harm": [],
+  "wars": [
+   {
+    "text": "The base of France's operations in Mali from 2013 and in Niger until 2023.",
+    "src": "https://en.wikipedia.org/wiki/Diori_Hamani_International_Airport",
+    "srcName": "Wikipedia: Diori Hamani International Airport",
+    "id": "niger-insurgency"
+   }
+  ],
+  "note": ""
+ },
+ {
+  "id": "fr-ouallam",
+  "name": "Ouallam",
+  "owner": "France",
+  "host": "Niger",
+  "place": "Ouallam",
+  "lat": 14.317,
+  "lng": 2.087,
+  "type": "rotating",
+  "status": "closed",
+  "since": null,
+  "until": "2023",
+  "ended": "Handed to Niger's army in October 2023, after the military government told the French to leave.",
+  "troops": null,
+  "use": "A forward base near the borders with Mali and Burkina Faso.",
+  "src": "https://kvia.com/news/ap-national/2023/10/23/france-completes-withdrawal-of-troops-from-northern-base-in-niger-as-part-of-planned-departure/",
+  "srcName": "AP via KVIA",
+  "wiki": false,
+  "resistance": [],
+  "harm": [],
+  "wars": [
+   {
+    "text": "Used in the war against jihadist groups in the border region.",
+    "src": "https://kvia.com/news/ap-national/2023/10/23/france-completes-withdrawal-of-troops-from-northern-base-in-niger-as-part-of-planned-departure/",
+    "srcName": "AP via KVIA",
+    "id": "niger-insurgency"
+   }
+  ],
+  "note": "Coordinates: town."
+ },
+ {
+  "id": "fr-ouagadougou",
+  "name": "Special forces base, Ouagadougou",
+  "owner": "France",
+  "host": "Burkina Faso",
+  "place": "Kamboinsin, near Ouagadougou",
+  "lat": 12.46,
+  "lng": -1.55,
+  "type": "permanent",
+  "status": "closed",
+  "since": null,
+  "until": "2023",
+  "ended": "Burkina Faso's military government ended the agreement in January 2023; the French flag was lowered in February.",
+  "troops": null,
+  "use": "The base of the French special forces in the Sahel (Task Force Sabre).",
+  "src": "https://en.wikipedia.org/wiki/French_military_withdrawal_from_West_Africa_%282022%E2%80%932025%29",
+  "srcName": "Wikipedia: French military withdrawal from West Africa (2022–2025)",
+  "wiki": true,
+  "resistance": [
+   {
+    "text": "Crowds demanded the departure of the French troops after the 2022 coup and attacked the French cultural centre in Ouagadougou in October 2022.",
+    "src": "https://en.wikipedia.org/wiki/French_military_withdrawal_from_West_Africa_%282022%E2%80%932025%29",
+    "srcName": "Wikipedia: French military withdrawal from West Africa (2022–2025)"
+   }
+  ],
+  "harm": [],
+  "wars": [
+   {
+    "text": "French special forces hunted jihadist leaders across the Sahel from here.",
+    "src": "https://fr.wikipedia.org/wiki/Op%C3%A9ration_Barkhane",
+    "srcName": "Wikipédia: Opération Barkhane",
+    "id": "burkina-faso-insurgency"
+   }
+  ],
+  "note": ""
+ },
+ {
+  "id": "fr-abu-dhabi",
+  "name": "Naval base, Abu Dhabi",
+  "owner": "France",
+  "host": "United Arab Emirates",
+  "place": "Mina Zayed, Abu Dhabi",
+  "lat": 24.5215,
+  "lng": 54.3961,
+  "type": "permanent",
+  "status": "active",
+  "since": null,
+  "until": null,
+  "ended": null,
+  "troops": null,
+  "use": "A naval base and joint headquarters in Abu Dhabi's port, with a quay long enough for France's aircraft carrier.",
+  "src": "https://fr.wikipedia.org/wiki/Forces_fran%C3%A7aises_aux_%C3%89mirats_arabes_unis",
+  "srcName": "Wikipédia: Forces françaises aux Émirats arabes unis",
+  "wiki": true,
+  "resistance": [],
+  "harm": [],
+  "wars": [],
+  "note": ""
+ },
+ {
+  "id": "fr-zayed-military-city",
+  "name": "Zayed Military City",
+  "owner": "France",
+  "host": "United Arab Emirates",
+  "place": "near Abu Dhabi",
+  "lat": 24.41,
+  "lng": 54.6,
+  "type": "permanent",
+  "status": "active",
+  "since": null,
+  "until": null,
+  "ended": null,
+  "troops": null,
+  "use": "The camp of the French army's armoured battlegroup in the Emirates.",
+  "src": "https://fr.wikipedia.org/wiki/Forces_fran%C3%A7aises_aux_%C3%89mirats_arabes_unis",
+  "srcName": "Wikipédia: Forces françaises aux Émirats arabes unis",
+  "wiki": true,
+  "resistance": [],
+  "harm": [],
+  "wars": [],
+  "note": "Coordinates approximate."
+ }
+]

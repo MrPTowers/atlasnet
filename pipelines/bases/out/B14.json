@@ -1,0 +1,127 @@
+[
+ {
+  "id": "uae-assab",
+  "name": "Assab base (Assab International Airport)",
+  "owner": "United Arab Emirates",
+  "host": "Eritrea",
+  "place": "Assab",
+  "lat": 13.072,
+  "lng": 42.645,
+  "type": "permanent",
+  "status": "active",
+  "since": "2015",
+  "until": null,
+  "ended": null,
+  "troops": null,
+  "use": "Port and airstrip used to ferry heavy weapons and Sudanese troops to the war in Yemen, with barracks.",
+  "src": "https://www.voanews.com/africa/uae-dismantles-eritrea-base-it-pulls-back-after-yemen-war",
+  "srcName": "VOA: UAE dismantles Eritrea base as it pulls back after Yemen war",
+  "wiki": false,
+  "resistance": [],
+  "harm": [],
+  "wars": [
+   {
+    "id": null,
+    "text": "Used from September 2015 to ferry weapons and Sudanese troops into the war in Yemen, per UN experts and AP satellite analysis.",
+    "src": "https://www.voanews.com/africa/uae-dismantles-eritrea-base-it-pulls-back-after-yemen-war",
+    "srcName": "VOA: UAE dismantles Eritrea base as it pulls back after Yemen war"
+   }
+  ],
+  "note": "Owner's brief said closed in 2021. Sources disagree: parts were razed in 2019, equipment left by February 2021 and drone hangars were dismantled, but the UAE's 30-year lease was still reported in force and Emirati attack helicopters were still seen at the base (AP, 2021). Kept as active until a source says the lease ended. Coordinates from Wikipedia (Assab International Airport), a point at the airport."
+ },
+ {
+  "id": "uae-berbera",
+  "name": "Berbera base (Berbera airport and port)",
+  "owner": "United Arab Emirates",
+  "host": "Somalia",
+  "place": "Berbera",
+  "lat": 10.389,
+  "lng": 44.941,
+  "type": "permanent",
+  "status": "active",
+  "since": null,
+  "until": null,
+  "ended": null,
+  "troops": null,
+  "use": "Air and naval base under a lease that Somaliland's parliament approved in 2017; the UAE may use it for training, surveillance and military operations, according to Somaliland's foreign minister.",
+  "src": "https://english.alarabiya.net/News/gulf/2017/02/12/Somaliland-agrees-to-UAE-military-base-in-northern-port",
+  "srcName": "Al Arabiya: Somaliland agrees to UAE military base in northern port",
+  "wiki": false,
+  "resistance": [
+   {
+    "text": "Somalia's federal government claims sovereignty over Somaliland and opposes the agreements Hargeisa made, and on 12 January 2026 it cancelled its agreements with the UAE, including port and defence deals.",
+    "src": "https://www.aljazeera.com/news/2026/01/12/somalia-cancels-all-agreements-with-uae-over-alleged-sovereignty-violations",
+    "srcName": "Al Jazeera: Somalia cancels all agreements with UAE"
+   }
+  ],
+  "harm": [],
+  "wars": [
+   {
+    "id": null,
+    "text": "Used as a logistics point for the UAE's intervention in Yemen, according to press reporting.",
+    "src": "https://www.bloomberg.com/news/articles/2017-05-24/u-a-e-may-fly-warplanes-from-somalia-as-it-expands-africa-reach",
+    "srcName": "Bloomberg: UAE may fly warplanes from Somalia"
+   }
+  ],
+  "note": "Held by Somaliland (not in country_names.txt; host given as Somalia, the state Somaliland is part of by that list). Somalia's cancellation names the ports of Berbera, Bosaso and Kismayo, but Berbera is held by Somaliland, which Mogadishu does not recognise. The Al Jazeera report does not say the cancelled deals cover the Berbera base. Lease length is reported as 25 or 30 years. Coordinates from Wikipedia (Berbera Airport). 2026 expansion is reported from satellite imagery only; not in this entry. Not verified: the Berbera base's current status. Opening year not sourced; the 2017 agreement is the approval date."
+ },
+ {
+  "id": "uae-bosaso",
+  "name": "Bosaso base (Bosaso Airport)",
+  "owner": "United Arab Emirates",
+  "host": "Somalia",
+  "place": "Bosaso",
+  "lat": 11.276,
+  "lng": 49.15,
+  "type": "access",
+  "status": "active",
+  "since": null,
+  "until": null,
+  "ended": null,
+  "troops": null,
+  "use": "Logistics hub used by the UAE for supplies to forces in Sudan's war, according to Wikipedia; the federal government says the UAE's use of Somali airspace and airports is unauthorised.",
+  "src": "https://en.wikipedia.org/wiki/Bosaso_Airport",
+  "srcName": "Wikipedia: Bosaso Airport",
+  "wiki": true,
+  "resistance": [
+   {
+    "text": "On 12 January 2026 the Somali federal government cancelled its agreements with the UAE, citing actions against the country's sovereignty and unity.",
+    "src": "https://www.aljazeera.com/news/2026/01/12/somalia-cancels-all-agreements-with-uae-over-alleged-sovereignty-violations",
+    "srcName": "Al Jazeera: Somalia cancels all agreements with UAE"
+   }
+  ],
+  "harm": [],
+  "wars": [
+   {
+    "id": null,
+    "text": "Used to arm forces in the Sudan civil war, according to Wikipedia.",
+    "src": "https://en.wikipedia.org/wiki/Bosaso_Airport",
+    "srcName": "Wikipedia: Bosaso Airport"
+   }
+  ],
+  "note": "Type set to access: the UAE has no standing force listed here, and Mogadishu says it cancelled the UAE's agreements in January 2026. Bosaso sits in Puntland, where the federal government has limited control. Reports say the UAE was pulling out of Somali bases after the cancellation (Middle East Eye, as reported by a search summary); not opened, so not in the entry. Sudan-supply claim rests on Wikipedia only."
+ },
+ {
+  "id": "uae-socotra",
+  "name": "Socotra",
+  "owner": "United Arab Emirates",
+  "host": "Yemen",
+  "place": "Hadibu, Socotra",
+  "lat": 12.65,
+  "lng": 53.9,
+  "type": "access",
+  "status": "closed",
+  "since": null,
+  "until": "2026",
+  "ended": "Early January 2026, the UAE said it had completed its withdrawal of forces from Yemen after Saudi Arabia backed a demand that Emirati forces leave within 24 hours. The Yemeni government then took control of the island from UAE-backed STC forces, according to Maritime Executive.",
+  "troops": null,
+  "use": "The UAE held effective control of the island through the STC until January 2026.",
+  "src": "https://maritime-executive.com/article/uae-s-withdrawal-from-socotra-illustrates-challenges-for-peace-in-yemen",
+  "srcName": "Maritime Executive: UAE's withdrawal from Socotra",
+  "wiki": false,
+  "resistance": [],
+  "harm": [],
+  "wars": [],
+  "note": "Start year not sourced: null until a source is opened. Coordinates are a point on Socotra island from the Socotra Airport article (12 37 50 N, 53 54 20 E gives the airport at Hadibu). The island's current control rests on one January 2026 article; check later reporting. Saudi Task Force 808 (battalion-sized) was on the island and is not an entry."
+ }
+]

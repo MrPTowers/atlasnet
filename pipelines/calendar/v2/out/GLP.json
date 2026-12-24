@@ -1,0 +1,43 @@
+{
+ "country": "Guadeloupe",
+ "iso3": "GLP",
+ "system": "Overseas department and region of France",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Regional Council of Guadeloupe",
+   "direct": true,
+   "term_years": 6,
+   "system_note": "Lists, two rounds with a majority bonus.",
+   "last": {
+    "date": "2021-06-27",
+    "name": "2021 French regional and territorial elections",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2028-03-31",
+    "status": "due by",
+    "name": "Next French regional and territorial elections (Regional Council of Guadeloupe)",
+    "rule": "The regional and territorial elections are set for March 2028; the day is not fixed yet.",
+    "source": "https://fr.wikipedia.org/wiki/%C3%89lections_r%C3%A9gionales_fran%C3%A7aises_de_2028",
+    "sourceType": "wikipedia",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://fr.wikipedia.org/wiki/%C3%89lections_r%C3%A9gionales_fran%C3%A7aises_de_2021",
+  "https://fr.wikipedia.org/wiki/%C3%89lections_r%C3%A9gionales_fran%C3%A7aises_de_2028",
+  "https://en.wikipedia.org/wiki/Regional_Council_of_Guadeloupe"
+ ],
+ "checked": "2026-12-24",
+ "review": [
+  "The French electoral law text fixing March 2028 was not opened (legifrance not tried); the date rests on French Wikipedia.",
+  "Certification date of the June 2021 vote not found."
+ ]
+}

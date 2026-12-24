@@ -1,0 +1,45 @@
+[
+ {
+  "id": "us-thumrait", "name": "RAFO Thumrait air base", "owner": "United States", "host": "Oman",
+  "place": "Thumrait, Dhofar Governorate", "lat": 17.666, "lng": 54.024,
+  "type": "access", "status": "active", "since": null, "until": null, "ended": null,
+  "troops": null,
+  "use": "Omani air base that the US Air Force uses as a tenant; it is also used by British and Indian air forces during exercises.",
+  "src": "https://en.wikipedia.org/wiki/RAFO_Thumrait", "srcName": "Wikipedia: RAFO Thumrait", "wiki": true,
+  "resistance": [], "harm": [], "wars": [],
+  "note": "Wikipedia says US forces used the base for Desert Shield, Desert Storm and the Afghanistan war, and a DynCorp contract stores US war reserve materiel there; the contract text was not opened. No troop figure. Opening year for US use not found."
+ },
+ {
+  "id": "us-tower-22", "name": "Tower 22", "owner": "United States", "host": "Jordan",
+  "place": "Rukban area, northeast Jordan near the Syrian and Iraqi borders", "lat": 33.314, "lng": 38.703,
+  "type": "rotating", "status": "active", "since": null, "until": null, "ended": null,
+  "troops": null,
+  "use": "US military outpost in northeast Jordan; press reports say it supplies the US garrison at al-Tanf in Syria.",
+  "src": "https://en.wikipedia.org/wiki/Tower_22_drone_attack", "srcName": "Wikipedia: Tower 22 drone attack", "wiki": true,
+  "resistance": [],
+  "harm": [{"text": "A drone attack by the Islamic Resistance in Iraq killed three US soldiers and injured 47 at Tower 22 on 28 January 2024.", "src": "https://en.wikipedia.org/wiki/Tower_22_drone_attack", "srcName": "Wikipedia: Tower 22 drone attack"}],
+  "wars": [{"id": "israel-palestine", "text": "Wikipedia counts the attack among the attacks on US bases during the Gaza war, carried out by Iranian-backed militias.", "src": "https://en.wikipedia.org/wiki/Tower_22_drone_attack", "srcName": "Wikipedia: Tower 22 drone attack"}],
+  "note": "Still in use in 2026 is not confirmed: no official or press source opened says whether it is still operating. A 350-troop figure appears in press coverage (The Intercept) that was not opened, so it is left out. Coordinates from the Wikipedia article."
+ },
+ {
+  "id": "us-site-512", "name": "Site 512 (Har Qeren radar)", "owner": "United States", "host": "Israel",
+  "place": "Har Qeren, Negev desert", "lat": 30.996, "lng": 34.494,
+  "type": "permanent", "status": "active", "since": null, "until": null, "ended": null,
+  "troops": null,
+  "use": "US Army AN/TPY-2 missile-warning radar for ballistic missile launches from Iran and its allies.",
+  "src": "https://en.wikipedia.org/wiki/Site_512", "srcName": "Wikipedia: Site 512", "wiki": true,
+  "resistance": [], "harm": [],
+  "wars": [{"id": "iran-israel-united-states-war", "text": "Wikipedia says the radar provides missile early warning against Iranian launches toward Israel and other US allies, and it is named as one of the sites of the Missile Defense Agency's regional radars.", "src": "https://en.wikipedia.org/wiki/Site_512", "srcName": "Wikipedia: Site 512"}],
+  "note": "Wikipedia says 100 soldiers at first and a 2023 expansion with capacity for 1,000; no current troop figure. A 2023 expansion of $35.8 million is in the article. Some sources name the Dimona radar facility as the same installation and others as a separate one; not settled, so only this entry is made. The Wikipedia article's facts are not checked against an official source. Opening year not found."
+ },
+ {
+  "id": "us-al-anad", "name": "Al-Anad Air Base", "owner": "United States", "host": "Yemen",
+  "place": "Tuban district, Lahij Governorate", "lat": 13.176, "lng": 44.762,
+  "type": "rotating", "status": "closed", "since": null, "until": 2015, "ended": "US special forces left in March 2015, when AQAP briefly took over Lahij and then Houthi fighters took the base.",
+  "troops": null,
+  "use": "Yemeni air base that served as a headquarters for US intelligence and counterterrorism operations in southern Yemen until 2015.",
+  "src": "https://en.wikipedia.org/wiki/Al-Anad_Air_Base", "srcName": "Wikipedia: Al-Anad Air Base", "wiki": true,
+  "resistance": [], "harm": [], "wars": [],
+  "note": "Only the Wikipedia article was opened; the US side (Pentagon or press) is not. The article describes the base as Yemen's, and the base's Houthi-era attacks (2019, 2021) are not linked to the US. Opening year not found."
+ }
+]

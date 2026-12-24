@@ -36,3 +36,10 @@ Job files `jobs/C<n>.json` give the id, a `size`, a `focus` and `reuse` (fact fi
 - Look for: who owns and profits (mines, gas, land, plantations, arms), which outside powers arm, pay or bomb, what the state does to people there, what the armed groups do to civilians, and unions, peasants, women or left groups on the ground. The newest state of the conflict (2026) must be covered by at least one fact, two for `full`.
 - A figure or accusation from one side is "X says". Report abuses by every side.
 - Commands: always `curl --max-time 25`, one page at a time per site. Never start a command that reads standard input without a file (`cat`, `grep` or `python3 -` with nothing to read): it hangs for hours. Start nothing in the background.
+
+## Foreign military bases (`facts/bases-<owner>.json`, `facts/bases-overview.json`)
+
+First read `pipelines/bases/DECISIONS.md` and the owner's rows in `pipelines/bases/out/*.json` (resistance, harm and wars rows already have sources: don't repeat them). 7-9 facts from at least 5 pages plus 1-2 theory entries per file.
+- Look for: what the bases cost and who pays (host-nation support, rents, contracts), which companies earn, which wars they served in 2025-2026, land taken, legal immunity of the soldiers, what people, unions, parties and movements around the bases do now, and what governments answered; expulsions and closures won.
+- `theory`: a left author's argument about this owner's bases or about bases as such (Monthly Review, MR Online, Tricontinental, Jacobin, Morning Star, Peoples Dispatch, ROAPE, MERIP, Declassified UK, CND, World BEYOND War, solidnet.org).
+- At least three facts from 2026. A government's or campaign's figure is "X says".

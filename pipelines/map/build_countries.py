@@ -52,7 +52,7 @@ move('Golan Heights','Israel','Syria')
 for a,b in [('Somaliland','Somalia'),('N. Cyprus','Cyprus'),('Siachen Glacier','India')]:
     C[b]=unary_union([C[b],C.pop(a)]).buffer(0)
 # friendly names
-REN={'United States of America':'United States','Dem. Rep. Congo':'DR Congo','Central African Rep.':'Central African Republic','Bosnia and Herz.':'Bosnia and Herzegovina','Dominican Rep.':'Dominican Republic','Eq. Guinea':'Equatorial Guinea','S. Sudan':'South Sudan','Solomon Is.':'Solomon Islands','Marshall Is.':'Marshall Islands','N. Mariana Is.':'Northern Mariana Islands','Cayman Is.':'Cayman Islands','Falkland Is.':'Falkland Islands','Faeroe Is.':'Faroe Islands','Cook Is.':'Cook Islands','U.S. Virgin Is.':'U.S. Virgin Islands','British Virgin Is.':'British Virgin Islands','Turks and Caicos Is.':'Turks and Caicos Islands','W. Sahara':'Western Sahara','Fr. Polynesia':'French Polynesia','Fr. S. Antarctic Lands':'French Southern Lands','Heard I. and McDonald Is.':'Heard and McDonald Islands','S. Geo. and the Is.':'South Georgia','St. Vin. and Gren.':'St. Vincent and the Grenadines','Antigua and Barb.':'Antigua and Barbuda','St. Kitts and Nevis':'St. Kitts and Nevis','São Tomé and Principe':'São Tomé and Príncipe','Wallis and Futuna Is.':'Wallis and Futuna','St. Pierre and Miquelon':'St. Pierre and Miquelon','Br. Indian Ocean Ter.':'British Indian Ocean Territory','Indian Ocean Ter.':'Australian Indian Ocean Territories','Ashmore and Cartier Is.':'Ashmore and Cartier Islands','eSwatini':'Eswatini','Macedonia':'North Macedonia','Czechia':'Czechia','Côte d\'Ivoire':'Côte d\'Ivoire'}
+from build_names import REN
 feats=[]
 for n,g in C.items():
     s0=set_precision(g.simplify(0.03, preserve_topology=True),0.01)

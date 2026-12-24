@@ -1,14 +1,17 @@
 """Build site/data/commentary/{conflicts,alliances,politics,economy}.json entries from pipelines/commentary/texts/*.txt.
-A text file holds blocks: '## conflicts|alliances <id>' or '## politics <country name>' (facts/gov-<country-name>.json) or '## economy <topic>' (facts/eco-<topic>.json) then paragraphs. Citations: {n} = entry n of facts/<id>.json,
+A text file holds blocks: '## conflicts|alliances <id>' or '## politics <country name>' (facts/gov-<country-name>.json) or '## economy <topic>' (facts/eco-<topic>.json) or '## bases <overview | owner>' (facts/bases-<owner>.json) then paragraphs. Citations: {n} = entry n of facts/<id>.json,
 {other-id:n} = entry n of another fact file, {t:key} = theory.json. They are numbered in order of first use.
 Usage: python3 pipelines/commentary/build.py [--date YYYY-MM-DD]"""
 import glob
 import json
+import os
 import re
 import sys
 from datetime import date
 
 P = 'pipelines/commentary/'
+KINDS = ('conflicts', 'alliances', 'politics', 'economy', 'bases')
+SLUG = {'politics': 'gov-', 'economy': 'eco-', 'bases': 'bases-'}
 D = sys.argv[sys.argv.index('--date') + 1] if '--date' in sys.argv else date.today().isoformat()
 TH = json.load(open(P + 'theory.json'))
 FC = {}
@@ -45,18 +48,19 @@ def build(i, body):
 
 
 def main():
-    out = {k: json.load(open(f'site/data/commentary/{k}.json')) for k in ('conflicts', 'alliances', 'politics', 'economy')}
+    out = {k: json.load(open(f)) if os.path.exists(f := f'site/data/commentary/{k}.json') else {'updated': D, 'items': {}} for k in KINDS}
     ids = {'conflicts': {c['id'] for c in json.load(open('site/data/conflicts.json'))['conflicts']},
            'alliances': {g['id'] for g in json.load(open('site/data/alliances.json'))['groups']},
            'politics': set(json.load(open('site/data/politics.json'))['countries']),
-           'economy': {'ineq', 'labour', 'social', 'climate'}}
+           'economy': {'ineq', 'labour', 'social', 'climate'},
+           'bases': {'overview'} | (set(json.load(open(B))['owners']) if os.path.exists(B := 'site/data/bases.json') else set())}
     for f in sorted(glob.glob(P + 'texts/*.txt')):
         for b in re.split(r'(?m)^## ', open(f).read())[1:]:
             head, body = b.split('\n', 1)
             kind, i = head.split(' ', 1)
             i = i.strip()
             assert i in ids[kind], i
-            e = build('gov-' + i.lower().replace(' ', '-') if kind == 'politics' else 'eco-' + i if kind == 'economy' else i, body)
+            e = build(SLUG[kind] + i.lower().replace(' ', '-') if kind in SLUG else i, body)
             old = out[kind]['items'].get(i)
             if old and old['text'] == e['text'] and old['sources'] == e['sources']:
                 e['date'] = old['date']

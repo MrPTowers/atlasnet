@@ -237,8 +237,9 @@ def test_rotation_clears_focus(page):  # Review Focus 1
     hover(page, 'jer')
     assert page.evaluate('__atlas.STK.list') is not None
     page.evaluate("()=>{__atlas.world.pointOfView({lat:31.8,lng:60,altitude:2.2},0)}")
-    page.wait_for_timeout(200)
-    assert page.evaluate('__atlas.STK.list') is None and set(dims(page).values()) == {1}
+    page.wait_for_function('()=>__atlas.STK.list===null', timeout=5000)  # not a fixed wait: slow on a busy machine
+    page.wait_for_timeout(100)
+    assert set(dims(page).values()) == {1}
 
 
 def test_selected_story_in_stack(page):  # Review Focus 3
@@ -455,7 +456,7 @@ def test_tablet_touch_tap_opens_card(tablet):
     assert tablet.evaluate('innerWidth') > 760
     x, y = scr(tablet, 'jer')
     tablet.touchscreen.tap(x, y)
-    tablet.wait_for_timeout(400)
+    tablet.wait_for_selector('#mkcard', state='visible', timeout=5000)
     assert tablet.is_visible('#mkcard') and tablet.evaluate('__atlas.S.story') is None
 
 

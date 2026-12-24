@@ -199,6 +199,13 @@ body.conf #count{opacity:.4}
 .cfgo{margin-top:12px}.cfl{--c:#ff4d4d}
 .item.cf .bar.frozen{background:repeating-linear-gradient(45deg,rgba(200,206,214,.8) 0 2px,transparent 2px 4px)}
 /* alliances mode: group list, timeline legend */
+.item.bo{grid-template-columns:3px 1fr auto;align-items:center;padding:8px 14px}.item.bo .bar{height:16px}.item.bo small{font:11px "IBM Plex Mono",monospace;color:var(--faint)}
+.item.bs{grid-template-columns:16px 1fr;align-items:center;padding:6px 0;width:100%}.item.bs small{display:block;font:11px/1.4 "IBM Plex Mono",monospace;color:var(--faint)}#list .item.bs{padding-inline:14px}
+.bdt{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--c);flex:none;box-sizing:border-box}.bdt.rotating{background:none;border:2px solid var(--c)}.bdt.access{background:none;border:2px solid var(--c);border-radius:0;transform:rotate(45deg) scale(.85)}.bdt.imposed{border-radius:0;clip-path:polygon(50% 0,100% 100%,0 100%)}.bdt.closed{background:none;border:1px dashed var(--c)}.bdt.own{box-shadow:0 0 0 2px var(--bg,#0c0a0a),0 0 0 3px var(--c)}
+#card .coord+.crow{margin-top:10px}#card .crow+.dim,#card .crow+p{margin-top:12px}.bhost{display:flex;justify-content:space-between;margin:10px 0 2px;font:600 12px "IBM Plex Mono",monospace}.bhost small{color:var(--faint)}.lnk{background:none;border:0;padding:0;font:inherit;color:var(--redl);cursor:pointer;text-align:left}.lnk:hover{text-decoration:underline}.bfact{margin:0 0 8px;font-size:13px;line-height:1.5}
+.legend .blk{display:inline-flex;align-items:center;gap:6px}.legend .blk .bsw{width:14px;height:10px;border-radius:0;display:inline-block}
+body.bases #count{opacity:.4}
+.blg{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:6px 14px;max-width:min(600px,calc(100vw - var(--left,340px) - 60px))}body.sideopen .blg{max-width:min(430px,calc(100vw - var(--left,340px) - var(--right) - 90px))}.blg .blk{white-space:nowrap}
 body.ally #count{opacity:.4}
 .allyhd{display:flex;justify-content:space-between;align-items:center;padding:6px 14px 2px;font:500 10.5px "IBM Plex Mono",monospace;color:var(--faint);letter-spacing:.08em}
 .ayr{font-style:normal}
@@ -285,7 +292,7 @@ body.sideopen .legend{right:calc(var(--right) + 30px)}.legend span{display:inlin
 }
 @media (prefers-reduced-motion:reduce){.track{animation:none}}
 .ovsw{height:24px;padding:0 8px;font-size:11px}
-@media (max-width:760px){body:not(.econ):not(.elon):not(.ally) .legend{display:flex;left:12px;right:auto;bottom:calc(var(--tick) + 66px)}body:not(.econ):not(.elon):not(.ally) .legend span{display:none}body:not(.econ):not(.elon):not(.ally) #brief.up~.legend,body:not(.econ):not(.elon):not(.ally).sideopen .legend{display:none}}
+@media (max-width:760px){body:not(.econ):not(.elon):not(.ally):not(.bases) .legend{display:flex;left:12px;right:auto;bottom:calc(var(--tick) + 66px)}body:not(.econ):not(.elon):not(.ally):not(.bases) .legend span{display:none}body.bases .legend{display:flex;left:12px;right:12px;bottom:calc(var(--tick) + 66px)}body.bases #brief.up~.legend,body.bases.sideopen .legend{display:none}body.bases .blg{justify-content:flex-start;max-width:none;font-size:10px;gap:4px 10px}body:not(.econ):not(.elon):not(.ally) #brief.up~.legend,body:not(.econ):not(.elon):not(.ally).sideopen .legend{display:none}}
 </style>
 </head>
 <body>
@@ -307,7 +314,7 @@ body.sideopen .legend{right:calc(var(--right) + 30px)}.legend span{display:inlin
  </div>
  <div class="ctrl">
   <div class="find"><input id="find" type="search" placeholder="Search country" aria-label="Search for a country" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="findl" aria-autocomplete="list"><ul id="findl" role="listbox" aria-label="Matching countries" hidden></ul></div>
-  <select id="mode" aria-label="Globe mode"><option value="news">News</option><option value="econ">Economy</option><option value="ally">Alliances</option><option value="conf">Conflict</option></select>
+  <select id="mode" aria-label="Globe mode"><option value="news">News</option><option value="econ">Economy</option><option value="ally">Alliances</option><option value="conf">Conflict</option><option value="bases">Bases</option></select>
   <select id="ind" aria-label="Economy indicator" hidden></select>
   <button class="btn" id="day" aria-haspopup="dialog" aria-expanded="false" aria-controls="ncal"></button>
   <div id="ncal" role="dialog" aria-label="Choose a briefing day" hidden>
@@ -394,7 +401,7 @@ const ctr=world.controls();ctr.autoRotate=true;ctr.autoRotateSpeed=.35;ctr.minDi
 let idleT;ctr.addEventListener('start',()=>{ctr.autoRotate=false;clearTimeout(idleT);idleT=setTimeout(()=>{if(!sideOn())ctr.autoRotate=true},45000)});
 function size(){world.width(innerWidth).height(innerHeight);sizeLabels();offset()}
 /* the side panel is open for a story, a country or an alliance group's dashboard */
-const sideOn=()=>!!(S.story||S.country||S.ally&&S.ally.sel||S.conf&&S.conf.sel);
+const sideOn=()=>!!(S.story||S.country||S.ally&&S.ally.sel||S.conf&&S.conf.sel||S.base&&(S.base.own||S.base.sel));
 /* phone: the card is a bottom sheet; its height (a share of the screen, remembered) is set by dragging its top edge */
 const SH={f:.38};try{const v=+localStorage.getItem('atlas-sheet');if(v>.1&&v<1)SH.f=v}catch(e){}
 SH.lo=()=>110;SH.hi=()=>Math.max(SH.lo(),innerHeight-$('footer').offsetHeight-$('header').offsetHeight-48);
@@ -476,6 +483,7 @@ function bbRects(f){const b=f.bb,R=[bbPx(b)];if(b[2]>180)R.push(bbPx([-180,b[1],
 function hlRedraw(a,b){if(a===b)return;for(const n of [a,b]){if(!n)continue;const f=S.byName[n];if(!f||!f.bb){drawPolys();return}for(const r of bbRects(f))drawPolysRegion(r)}}
 function paintPolys(x,k){const H=S.heat;x.lineJoin='round';
  if(S.mode==='conf'){paintConf(x,k);return}
+ if(S.mode==='bases'){basePaint(x,k);return}
  if(S.mode==='ally'){paintAlly(x,k);return}
  if(S.mode==='econ'){if(ECO)for(const f of S.countries){const n=f.properties.n,e=ECO.countries[n],v=e?IND[S.ind].g(e):null,c=indColor(S.ind,v);
    each(x,f,()=>{if(c){x.fillStyle=rgba(c,.62);x.fill(f.path,'evenodd');x.strokeStyle=rgba(c,.95);x.lineWidth=1.2*k;x.stroke(f.path)}
@@ -651,6 +659,15 @@ function hiLod(){if(!HI.coarse)return;const a=S.alt||2.2;if(a<1.4)hiFine();/* st
 function inRing(r,x,y){let c=false;for(let i=0,j=r.length-1;i<r.length;j=i++){const [xi,yi]=r[i],[xj,yj]=r[j];if((yi>y)!==(yj>y)&&x<(xj-xi)*(y-yi)/(yj-yi)+xi)c=!c}return c}
 function countryAt(lat,lng){for(const f of S.countries){const b=f.bb;for(const L of [lng,lng+360,lng-360]){if(L<b[0]||L>b[2]||lat<b[1]||lat>b[3])continue;
  for(const poly of f.polys)if(inRing(poly[0],L,lat)&&!poly.slice(1).some(h=>inRing(h,L,lat)))return f}}return null}
+/* small islands are a few pixels wide: a click or tap just beside a small country (f.small, set at boot) still opens it, the nearest
+   within 10 px (20 on phones). Big countries need a direct hit, so a click on open sea still closes the panel. */
+function countryNear(x,y){const o=screenLL(x,y),q=screenLL(x+4,y)||screenLL(x-4,y);if(!o||!q)return null;const k=Math.cos(o.lat*Math.PI/180),wrap=d=>((d+540)%360)-180;
+ let best=null,m=Math.hypot(wrap(q.lng-o.lng)*k,q.lat-o.lat)/4*(mobile()?20:10);
+ for(const f of S.countries){if(!f.small)continue;const b=f.bb;if(o.lat<b[1]-m||o.lat>b[3]+m)continue;
+  for(const L of [o.lng,o.lng+360,o.lng-360]){if(L<b[0]-m/k||L>b[2]+m/k)continue;
+   for(const p of f.polys){const r=p[0];for(let i=0,j=r.length-1;i<r.length;j=i++){const ax=(r[j][0]-L)*k,ay=r[j][1]-o.lat,dx=(r[i][0]-r[j][0])*k,dy=r[i][1]-r[j][1],
+     u=Math.max(0,Math.min(1,-(ax*dx+ay*dy)/(dx*dx+dy*dy||1))),d=Math.hypot(ax+u*dx,ay+u*dy);if(d<m){m=d;best=f}}}}}return best}
+const areaDeg=f=>f.polys.reduce((s,p)=>{const r=p[0];let a=0;for(let i=0,j=r.length-1;i<r.length;j=i++)a+=r[j][0]*r[i][1]-r[i][0]*r[j][1];return s+Math.abs(a)/2},0);
 function arcsFor(list){const out=[];
  for(const s of list){if(s.space)continue;for(const c of s.countries){const f=S.byName[c];if(!f)continue;const [lng,lat]=f.properties.c;
   if(Math.hypot(lat-s.lat,lng-s.lng)<4)continue;
@@ -933,14 +950,15 @@ function drawLayers(){
  RV.stop();
  /* globe.gl's arcs are never drawn (see ARC.hush); they only carry the hover label and click */
  world.arcColor(()=>'rgba(0,0,0,0)').arcStroke(.8).arcCurveResolution(48).arcCircularResolution(4).arcDashLength(1).arcDashGap(0).arcDashInitialGap(0).arcDashAnimateTime(0);
- if(S.mode==='ally'){MK.set([]);world.arcLabel(a=>mobile()?'':`<div class="tip">${esc(a.lbl)}</div>`);allySetArcs(true);drawPolys();return}
- if(S.mode==='conf'){MK.set([]);world.arcLabel(a=>mobile()?'':`<div class="tip">${esc(a.lbl)}</div>`);confSetArcs(S.conf.sel&&CONF&&CONF.byId&&CONF.byId[S.conf.sel]);drawPolys();return}
- MK.set(newsMode()?visible():[]);
+ if(S.mode==='ally'){MK.set([]);world.arcLabel(a=>mobile()?'':`<div class="tip">${esc(a.lbl)}</div>`);allySetArcs(true);baseDots();drawPolys();return}
+ if(S.mode==='conf'){MK.set([]);world.arcLabel(a=>mobile()?'':`<div class="tip">${esc(a.lbl)}</div>`);confSetArcs(S.conf.sel&&CONF&&CONF.byId&&CONF.byId[S.conf.sel]);baseDots();drawPolys();return}
+ if(S.mode==='bases'){MK.set([]);world.arcLabel(a=>mobile()?'':`<div class="tip">${esc(a.lbl)}</div>`);baseSetArcs();baseDots();drawPolys();return}
+ baseDots();MK.set(newsMode()?visible():[]);
  world.arcLabel(a=>mobile()?'':`<div class="tip">${esc(a.s.headline)}</div>`);
  newsArcs();drawPolys();
 }
 world.onArcClick((a,ev)=>{if(a.conf){openConflict(a.id,true);return}if(a.ally){if(typeof openGroup==='function')openGroup(a.g);return}if(ev&&mkTap(ev.clientX,ev.clientY))return;openStory(a.s,true)})/* an arc starts under its story's marker: a stack's focus wins */
- .onGlobeClick(({lat,lng},ev)=>{if(ev&&mkTap(ev.clientX,ev.clientY))return;if(S.el){const g=regionAt(lat,lng);if(g){elHover(g);showTip(g,ev?ev.clientX:PTR[0],ev?ev.clientY:PTR[1]);return}elHover(null);hideTip()}const f=countryAt(lat,lng);if(f)openCountry(f.properties.n,true);else if(S.country&&!S.story)closeSide()});
+ .onGlobeClick(({lat,lng},ev)=>{if(ev&&mkTap(ev.clientX,ev.clientY))return;if(ev&&baseTap(ev.clientX,ev.clientY))return;if(S.el){const g=regionAt(lat,lng);if(g){elHover(g);showTip(g,ev?ev.clientX:PTR[0],ev?ev.clientY:PTR[1]);return}elHover(null);hideTip()}const f=countryAt(lat,lng)||(ev&&countryNear(ev.clientX,ev.clientY));if(f)openCountry(f.properties.n,true);else if((S.country||S.base.own||S.base.sel)&&!S.story)closeSide()});
 
 world.onZoom(p=>{S.alt=p.altitude;hiLod();detWant()});
 /* city names: flat text on one 2D overlay, redrawn only when the camera actually moves */
@@ -948,7 +966,7 @@ const LC=$('#labels'),LX=LC.getContext('2d'),LD=Math.min(devicePixelRatio||1,2);
 function sizeLabels(){LC.width=innerWidth*LD;LC.height=innerHeight*LD;lastCam='';LC.blank=false}
 function prepCities(){const r=Math.PI/180;S.cities=S.cities.map(c=>{const ph=(90-c[1])*r,th=(90-c[2])*r;return {n:c[0],lat:c[1],lng:c[2],cap:c[3],u:[Math.sin(ph)*Math.cos(th),Math.cos(ph),Math.sin(ph)*Math.sin(th)]}}).sort((a,b)=>b.cap-a.cap)}
 function drawLabels(){requestAnimationFrame(drawLabels);if(!S.cities.length)return;
- const cam=world.camera().position,key=cam.x.toFixed(2)+','+cam.y.toFixed(2)+','+cam.z.toFixed(2);if(key===lastCam)return;lastCam=key;
+ const cam=world.camera().position,key=cam.x.toFixed(2)+','+cam.y.toFixed(2)+','+cam.z.toFixed(2);if(key!==lastCam){lastCam=key;LC.more=1}else if(LC.more)LC.more=0;else return;/* one more draw after the camera stops: on a slow frame the last step's projection arrives a frame late */
  const alt=cam.length()/100-1;if(alt>1.15&&LC.blank)return;/* zoomed out there are no labels: clear once, not every frame of a rotation */
  LX.setTransform(LD,0,0,LD,0,0);LX.clearRect(0,0,innerWidth,innerHeight);LC.blank=alt>1.15;if(LC.blank)return;
  const all=alt<.6,boxes=[],mb=[];let drawn=0;
@@ -965,12 +983,12 @@ function drawLabels(){requestAnimationFrame(drawLabels);if(!S.cities.length)retu
 /* ---------- UI ---------- */
 function pips(l,c){return `<span class="pips" style="--c:${c}" title="Hotspot level ${l} of 3">${[1,2,3].map(i=>`<i class="${i<=l?'f':''}"></i>`).join('')}</span>`}
 function renderFilters(){_renderFilters();if(S.el)$('#legend').innerHTML=elLegend()}
-function _renderFilters(){if(S.mode==='conf'){$('#filters').innerHTML='';$('#legend').innerHTML=confLegend();return}if(S.mode==='ally'){$('#filters').innerHTML='';$('#legend').innerHTML=allyLegend();return}if(S.mode==='econ'){$('#filters').innerHTML='';$('#legend').innerHTML=ecoLegend();return}const all=stories();
+function _renderFilters(){if(S.mode==='conf'){$('#filters').innerHTML='';$('#legend').innerHTML=confLegend();return}if(S.mode==='bases'){$('#filters').innerHTML='';$('#legend').innerHTML=baseLegend();return}if(S.mode==='ally'){$('#filters').innerHTML='';$('#legend').innerHTML=allyLegend();return}if(S.mode==='econ'){$('#filters').innerHTML='';$('#legend').innerHTML=ecoLegend();return}const all=stories();
  $('#filters').innerHTML=Object.entries(CATS).map(([k,v])=>`<button class="chip" style="--c:${v.c}" data-k="${k}" aria-pressed="${S.on.has(k)}"><i></i>${esc(v.n)} <small>${all.filter(s=>s.cat===k).length}</small></button>`).join('');
  $('#legend').innerHTML=`<button class="btn ovsw" data-ov aria-pressed="${S.ov}" title="Shade countries by their stories' main topic">COUNTRY OVERLAY ${S.ov?'ON':'OFF'}</button>`+Object.entries(CATS).map(([k,v])=>`<span style="--c:${v.c}"><i></i>${esc(v.n.split(' ')[0].replace(',',''))}</span>`).join('')}
 $('#legend').addEventListener('click',e=>{if(!e.target.closest('[data-ov]'))return;S.ov=!S.ov;renderFilters();drawPolys();newsArcs();blip(S.ov?900:500,.05)});
 function sorted(list){return [...list].sort((a,b)=>b.level-a.level||(a.cat==='other')-(b.cat==='other'))}
-function renderList(){if(S.mode==='conf'){$('#bdate').textContent=CONF&&!CONF.failed?confHead():'';$('#bcount').textContent='';$('#list').innerHTML=renderConfList();const b=$('#briefhead span');if(b&&b.firstChild)b.firstChild.textContent='CONFLICT · ';return}if(S.mode==='ally'){$('#bdate').textContent=ALLY&&!ALLY.failed?S.ally.shown.size+' SHOWN':'';$('#bcount').textContent='';allyPut($('#list'),renderAllyList());const b=$('#briefhead span');if(b&&b.firstChild)b.firstChild.textContent='ALLIANCES · ';return}if(S.mode==='econ'){$('#bdate').textContent=ECO?IND[S.ind].n.toUpperCase():'';$('#bcount').textContent='';$('#list').innerHTML=ecoRankList();const b=$('#briefhead span');if(b&&b.firstChild)b.firstChild.textContent='ECONOMY · ';return}{const b=$('#briefhead span');if(b&&b.firstChild)b.firstChild.textContent='DAILY BRIEFING · ';if(S.news&&S.news.days[S.day])$('#bdate').textContent=fmtDate(S.news.days[S.day].date)}const v=sorted(visible());$('#bcount').textContent=v.length+' / '+stories().length;$('#count').textContent=v.length;
+function renderList(){if(S.mode==='bases'){$('#bdate').textContent=BASES&&!BASES.failed?BASES.act.length+' SITES':'';$('#bcount').textContent='';const l=$('#list'),y=l.scrollTop;l.innerHTML=baseList();l.scrollTop=y;const b=$('#briefhead span');if(b&&b.firstChild)b.firstChild.textContent='BASES · ';return}if(S.mode==='conf'){$('#bdate').textContent=CONF&&!CONF.failed?confHead():'';$('#bcount').textContent='';$('#list').innerHTML=renderConfList();const b=$('#briefhead span');if(b&&b.firstChild)b.firstChild.textContent='CONFLICT · ';return}if(S.mode==='ally'){$('#bdate').textContent=ALLY&&!ALLY.failed?S.ally.shown.size+' SHOWN':'';$('#bcount').textContent='';allyPut($('#list'),renderAllyList());const b=$('#briefhead span');if(b&&b.firstChild)b.firstChild.textContent='ALLIANCES · ';return}if(S.mode==='econ'){$('#bdate').textContent=ECO?IND[S.ind].n.toUpperCase():'';$('#bcount').textContent='';$('#list').innerHTML=ecoRankList();const b=$('#briefhead span');if(b&&b.firstChild)b.firstChild.textContent='ECONOMY · ';return}{const b=$('#briefhead span');if(b&&b.firstChild)b.firstChild.textContent='DAILY BRIEFING · ';if(S.news&&S.news.days[S.day])$('#bdate').textContent=fmtDate(S.news.days[S.day].date)}const v=sorted(visible());$('#bcount').textContent=v.length+' / '+stories().length;$('#count').textContent=v.length;
  $('#list').innerHTML=v.length?v.map(s=>`<button class="item${S.story===s?' on':''}" data-id="${esc(s.id)}" style="--c:${CATS[s.cat].c}"><span class="bar"></span><span><h3>${esc(s.headline)}</h3><span class="meta">${pips(s.level,CATS[s.cat].c)}<span>${esc(s.place)}</span></span></span></button>`).join(''):'<div class="empty" style="padding:18px 14px">No stories match these filters.</div>';
  const t=sorted(visible());const items=t.map(s=>`<button data-id="${esc(s.id)}" style="--c:${CATS[s.cat].c}"><i></i>${esc(s.headline)}</button>`).join('');$('#track').innerHTML=items+items}
 function find(id){return stories().find(s=>s.id===id)}
@@ -990,7 +1008,7 @@ function fitAlt(f){const lb=landBox(f);if(!lb)return Math.min(S.alt,1.8);const t
  alt=(t,T)=>{t=Math.min(Math.max(t,.0005),1.4);return Math.sin(t)/(FIT*T)-1+Math.cos(t)};
  return Math.min(3,Math.max(.15,alt(lb.w,tv*Math.max(120,vw)/H),alt(lb.h,tv*Math.max(120,vh)/H)))}/* .15 = controls.minDistance 115 */
 function fly(lat,lng,alt=1.55){ctr.autoRotate=false;world.pointOfView({lat,lng,altitude:alt},1300)}
-function openStory(s,go){ARMS.hide();if(S.ally)S.ally.sel=null;if(S.conf&&S.conf.sel)confLeave();const prev=S.country;S.story=s;drawPolys();if(newsMode())newsArcs();S.country=null;world.htmlElementsData([]);blip(980,.07);
+function openStory(s,go){ARMS.hide();baseLeave();if(S.ally)S.ally.sel=null;if(S.conf&&S.conf.sel)confLeave();const prev=S.country;S.story=s;drawPolys();if(newsMode())newsArcs();S.country=null;world.htmlElementsData([]);blip(980,.07);
  const c=CATS[s.cat].c;$('#sidehead').textContent=s.space?'STORY · ORBIT':'STORY';
  const thread=(s.thread||[]).map(t=>`<button class="ct" style="--c:${c}" data-day="${esc(t.date)}" data-sid="${esc(t.id)}">${esc(t.date)}</button>`).join('');
  $('#card').innerHTML=`<div class="cat" style="--c:${c}"><i></i>${esc(CATS[s.cat].n)} · ${pips(s.level,c)}</div>
@@ -1036,8 +1054,9 @@ const CAL={d:null,loading:false,all:false,TO:'2028-12-31',M:['Jan','Feb','Mar','
  open(on){$('#cal').hidden=!on;$('#calb').setAttribute('aria-expanded',on);if(on){CAL.render();$('#call').scrollTop=0}}};
 /* Socialist commentary: editorial opinion kept apart from the data layer. data/commentary/<area>.json = {updated, items:{key:{text, sources:[{name,url}], date}}};
    news stories carry s.commentary in the same shape. [n] in text links to sources[n-1]; a block whose markers point past its sources is not shown (every fact must be cited). */
-const CMT={politics:null,conflicts:null,alliances:null,economy:null,loading:{}};
+const CMT={politics:null,conflicts:null,alliances:null,economy:null,bases:null,loading:{}};
 async function loadCmt(a){if(CMT[a]||CMT.loading[a])return;CMT.loading[a]=true;try{const r=await fetch('data/commentary/'+a+'.json');CMT[a]=r.ok?await r.json():{items:{}}}catch(e){CMT[a]={items:{}}}
+ if(a==='bases'&&S.mode==='bases'){renderList();if(S.base.own&&!S.base.sel){const y=$('#card').scrollTop;$('#card').innerHTML=baseOwnerHTML(S.base.own);$('#card').scrollTop=y}}
  if(a==='economy'&&S.mode==='econ'&&IND[S.ind].pp)renderList();if(a==='politics'&&S.country&&S.ctab==='politics')openCountry(S.country,false);if(a==='conflicts'&&S.conf&&S.conf.sel&&$('#sidehead').textContent==='CONFLICT'&&CONF&&CONF.byId[S.conf.sel]){const t=$('#card').scrollTop;$('#card').innerHTML=confCardHTML(CONF.byId[S.conf.sel]);$('#card').scrollTop=t}
  if(a==='alliances'&&S.ally&&S.ally.sel&&!S.country&&(CMT[a].items||{})[S.ally.sel]){const t=$('#card').scrollTop;allyRenderGroup();$('#card').scrollTop=t}}
 function cmtOk(c){if(!c||!c.text)return false;const n=(c.sources||[]).length;const refs=[...String(c.text).matchAll(/\[(\d+)\]/g)].map(m=>+m[1]);return refs.every(i=>i>=1&&i<=n)&&(c.sources||[]).every(x=>x&&/^https?:\/\//.test(x.url||''))}
@@ -1133,7 +1152,7 @@ function polHTML(name){if(!POL){loadPol();return '<div class="empty">Loading pol
  h+=cmtFor('politics',name);
  if(d.sources&&d.sources.length)h+=`<div class="lbl">SOURCES</div><div class="src">${d.sources.slice(0,6).map(u=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u.replace(/^https?:\/\/(www\.)?/,'').slice(0,48))}<span>open ↗</span></a>`).join('')}</div>`;
  return h+`<div class="soon">Politics data as of ${esc(POL.updated||'')}; refreshed monthly.</div>`}
-function openCountry(name,go){const f=S.byName[name];if(!f)return;if(S.ally)S.ally.sel=null;if(S.conf&&S.conf.sel){confLeave();drawPolys()}const same=S.country===name,prev=S.country;if(!same&&S.el&&S.el.country!==name)stopEl();const hadS=S.story;S.country=name;S.story=null;if(hadS){drawPolys();if(newsMode())newsArcs()}if(go)RV.power(f);else if(!same)blip(660,.07);
+function openCountry(name,go){const f=S.byName[name];if(!f)return;if(baseLeave())drawPolys();if(S.ally)S.ally.sel=null;if(S.conf&&S.conf.sel){confLeave();drawPolys()}const same=S.country===name,prev=S.country;if(!same&&S.el&&S.el.country!==name)stopEl();const hadS=S.story;S.country=name;S.story=null;if(hadS){drawPolys();if(newsMode())newsArcs()}if(go)RV.power(f);else if(!same)blip(660,.07);
  if(go)ARMS.show(name);else if(ARMS.cur!==name)ARMS.hide();
  const P=PLACES.D&&PLACES.D[name],[lng,lat]=P?(P.k||P.g):f.properties.c,[clng,clat]=P?P.g:f.properties.c;
  if(!same){const el=document.createElement('div');el.className='tag';S.tagEl=el;
@@ -1144,11 +1163,11 @@ function openCountry(name,go){const f=S.byName[name];if(!f)return;if(S.ally)S.al
  $('#sidehead').textContent='COUNTRY';
  const news=mine.length?mine.map(s=>`<button class="item" data-id="${esc(s.id)}" style="--c:${CATS[s.cat].c};padding-inline:0"><span class="bar"></span><span><h3>${esc(s.headline)}</h3><span class="meta">${pips(s.level,CATS[s.cat].c)}<span>${esc(s.place)}</span></span></span></button>`).join(''):'<div class="empty">No stories involving '+esc(name)+' today'+(S.on.size<Object.keys(CATS).length?' with these filters':'')+'.</div>';
  $('#card').innerHTML=`<h2>${esc(name)}</h2><div class="coord">${fmtLL(lat,lng)}</div>
- <div class="tabs" role="tablist"><button class="tab" role="tab" data-tab="news" aria-selected="${t==='news'}">News</button><button class="tab" role="tab" data-tab="economy" aria-selected="${t==='economy'}">Economy</button><button class="tab" role="tab" data-tab="politics" aria-selected="${t==='politics'}">Politics</button><button class="tab" role="tab" data-tab="alliances" aria-selected="${t==='alliances'}">Alliances</button><button class="tab" role="tab" data-tab="conflict" aria-selected="${t==='conflict'}">Conflict</button></div>
- ${t==='conflict'?confCountryHTML(name):t==='alliances'?allyHTML(name):t==='politics'?polHTML(name):t==='economy'?ecoHTML(name):news}${ARMS.credit(name)}`;
+ <div class="tabs" role="tablist"><button class="tab" role="tab" data-tab="news" aria-selected="${t==='news'}">News</button><button class="tab" role="tab" data-tab="economy" aria-selected="${t==='economy'}">Economy</button><button class="tab" role="tab" data-tab="politics" aria-selected="${t==='politics'}">Politics</button><button class="tab" role="tab" data-tab="alliances" aria-selected="${t==='alliances'}">Alliances</button><button class="tab" role="tab" data-tab="conflict" aria-selected="${t==='conflict'}">Conflict</button><button class="tab" role="tab" data-tab="bases" aria-selected="${t==='bases'}">Bases</button></div>
+ ${t==='bases'?baseCountryHTML(name):t==='conflict'?confCountryHTML(name):t==='alliances'?allyHTML(name):t==='politics'?polHTML(name):t==='economy'?ecoHTML(name):news}${ARMS.credit(name)}`;
  if(!same||go){openSide();renderList();hlRedraw(prev,name)}if(go)fly(clat,clng,fitAlt(f))}
 function openSide(){$('#side').classList.add('open');document.body.classList.add('sideopen');if(mobile())$('#brief').classList.remove('up');offset()}
-function closeSide(){ARMS.hide();if(S.ally)S.ally.sel=null;if(S.conf&&S.conf.sel){confLeave();drawPolys()}const prev=S.country,hadS=S.story;S.story=null;if(hadS){drawPolys();if(newsMode())newsArcs()}S.country=null;world.htmlElementsData([]);$('#side').classList.remove('open');document.body.classList.remove('sideopen');renderList();hlRedraw(prev,null);offset();blip(420,.05)}
+function closeSide(){ARMS.hide();if(baseLeave())drawPolys();if(S.ally)S.ally.sel=null;if(S.conf&&S.conf.sel){confLeave();drawPolys()}const prev=S.country,hadS=S.story;S.story=null;if(hadS){drawPolys();if(newsMode())newsArcs()}S.country=null;world.htmlElementsData([]);$('#side').classList.remove('open');document.body.classList.remove('sideopen');renderList();hlRedraw(prev,null);offset();blip(420,.05)}
 $('#close').addEventListener('click',closeSide);
 addEventListener('keydown',e=>{if(e.key==='Escape'&&sideOn())closeSide()});
 /* ---------- ECONOMY ---------- */
@@ -1314,11 +1333,12 @@ function ecoRankList(){if(!ECO){loadEco();return '<div class="empty">Loading eco
  if(I.pp){const R=ppRanks(S.ind);if(!R.list.length)return NOINFO;return ppIntro(S.ind)+R.list.map(([n,x])=>`<button class="item er" data-country="${esc(n)}" style="--c:${indColor(S.ind,x)}"><span class="bar"></span><span class="ern">${R.r[n]}</span><span class="ert">${esc(n)}</span><b>${esc(I.f(x))}<small>${ppWhen(ECO.countries[n],S.ind)}</small></b></button>`).join('')}
  const v=Object.entries(ECO.countries).map(([n,e])=>[n,I.g(e)]).filter(([n,x])=>x!=null&&S.byName[n]).sort((a,b)=>b[1]-a[1]);
  return v.map(([n,x],i)=>`<button class="item er" data-country="${esc(n)}" style="--c:${indColor(S.ind,x)}"><span class="bar"></span><span class="ern">${i+1}</span><span class="ert">${esc(n)}</span><b>${esc(I.f(x))}</b></button>`).join('')}
-function setMode(m){S.mode=m;document.body.classList.toggle('econ',m==='econ');document.body.classList.toggle('ally',m==='ally');document.body.classList.toggle('conf',m==='conf');$('#mode').value=m;$('#ind').hidden=m!=='econ';$('#day').hidden=m!=='news';if(m!=='news')NCAL.open(false);
+function setMode(m){S.mode=m;document.body.classList.toggle('econ',m==='econ');document.body.classList.toggle('ally',m==='ally');document.body.classList.toggle('conf',m==='conf');document.body.classList.toggle('bases',m==='bases');$('#mode').value=m;$('#ind').hidden=m!=='econ';$('#day').hidden=m!=='news';if(m!=='news')NCAL.open(false);
  if(m!=='ally')allyStop();
  if(m==='econ'){loadEco();S.ctab='economy'}else if(S.ctab==='economy')S.ctab='news';
  if(m==='ally'){loadAlly();S.ctab='alliances'}else if(S.ctab==='alliances')S.ctab='news';
  if(m==='conf'){loadConf();S.ctab='conflict'}else{if(S.ctab==='conflict')S.ctab='news';if(S.conf.sel){confLeave();if($('#sidehead').textContent==='CONFLICT')closeSide()}}
+ if(m==='bases'){loadBases();S.ctab='bases'}else{if(S.ctab==='bases')S.ctab='news';if(S.base.own||S.base.sel)closeSide()}
  try{localStorage.setItem('atlas-mode',m)}catch(e){}drawLayers(false);renderFilters();renderList();if(S.country)openCountry(S.country,false);blip(m==='econ'?700:600,.05)}
 $('#ind').innerHTML=[...Object.entries(PPG),['','Economy']].map(([g,n])=>`<optgroup label="${n}">${Object.entries(IND).filter(([k,v])=>(v.c||'')===g).map(([k,v])=>`<option value="${k}">${esc(v.n)}</option>`).join('')}</optgroup>`).join('');$('#ind').value=S.ind;
 $('#mode').addEventListener('change',e=>setMode(e.target.value));
@@ -1604,6 +1624,106 @@ function confLeave(){if(!S.conf||!S.conf.sel)return;S.conf.sel=null;S.conf.areas
 function confDeselect(){if(!S.conf.sel)return;confLeave();drawPolys();renderList()}
 $('#list').addEventListener('click',e=>{if(S.mode!=='conf')return;const b=e.target.closest('[data-conf]');if(b)openConflict(b.dataset.conf,true)});
 
+/* ---------- BASES ---------- */
+/* data/bases.json (pipelines/bases): foreign military bases as named, sourced sites. A site's `type` is permanent, rotating, access or
+   imposed (held without the host's consent); `own` marks a site in the owner's own colony or territory, counted apart; closed ones
+   (since 2000) are only listed. All dots are one screen-facing mesh: shape = type, colour = owner, outer ring = own territory. */
+let BASES=null,basesLoading=null;S.base={own:null,sel:null};
+const BTYPE={permanent:['Permanent base',0,'Permanent'],rotating:['Rotating or smaller presence',1,'Rotating'],access:['Access agreement',2,'Access'],imposed:["Without the host's consent",3,"Without consent"]},BGREY='#8d949c';
+function baseIndex(){const B=BASES.bases=BASES.bases||[];BASES.owners=BASES.owners||{};BASES.byId=Object.fromEntries(B.map(b=>[b.id,b]));BASES.act=B.filter(b=>b.status!=='closed');
+ const O={};for(const b of B){const o=O[b.owner]=O[b.owner]||{n:b.owner,act:[],closed:[]};(b.status==='closed'?o.closed:o.act).push(b)}
+ for(const o of Object.values(O)){o.abroad=o.act.filter(b=>!b.own);o.terr=o.act.filter(b=>b.own);o.hosts=new Set(o.abroad.map(b=>b.host))}
+ BASES.O=O;BASES.rank=Object.values(O).sort((a,b)=>b.abroad.length-a.abroad.length||b.act.length-a.act.length||a.n.localeCompare(b.n))}
+function loadBases(){if(BASES)return Promise.resolve();if(basesLoading)return basesLoading;
+ basesLoading=fetch('data/bases.json').then(r=>r.ok?r.json():Promise.reject()).catch(()=>({bases:[],failed:true})).then(d=>{BASES=d;baseIndex();basesLoading=null;
+  if(S.mode==='bases'){renderList();renderFilters();baseDots();drawPolys()}});return basesLoading}
+const baseCol=o=>(BASES&&BASES.owners[o]||{}).col||'#c9ced6',basePl=(n,w)=>`${n} ${w}${n===1?'':w.endsWith('y')?'':'s'}`,hostsTxt=n=>`${n} ${n===1?'country':'countries'}`;
+/* which active sites the map shows: the picked owner's, or all */
+const baseShown=()=>!BASES||S.mode!=='bases'?[]:S.base.own?BASES.act.filter(b=>b.owner===S.base.own):BASES.act;
+function baseCounts(){const c={};for(const b of baseShown())c[b.host]=(c[b.host]||0)+1;return c}
+const BSTEP=[[1,.16],[2,.27],[4,.4],[8,.54],[15,.7]],baseShade=n=>{let a=0;for(const [m,v] of BSTEP)if(n>=m)a=v;return a};
+function basePaint(x,k){const C=baseCounts(),o=S.base.own,col=o?baseCol(o):'#ff8f86';
+ for(const f of S.countries){const n=f.properties.n,a=baseShade(C[n]||0),me=n===o,cur=n===S.country;if(!a&&!me&&!cur)continue;
+  each(x,f,()=>{if(a){x.fillStyle=rgba(col,a);x.fill(f.path,'evenodd');x.strokeStyle=rgba(col,.8);x.lineWidth=1.1*k;x.stroke(f.path)}
+   if(me){x.fillStyle=rgba(col,.12);x.fill(f.path,'evenodd');x.strokeStyle=col;x.lineWidth=2.6*k;x.stroke(f.path)}
+   if(cur){x.strokeStyle='#ffffff';x.lineWidth=3*k;x.stroke(f.path)}})}}
+const BDOT={mesh:null,L:[]};
+function baseDots(){if(S.mode!=='bases'){if(BDOT.mesh)BDOT.mesh.visible=false;BDOT.L=[];return}if(!BASES)return;if(!MK.init()){setTimeout(baseDots,150);return}
+ if(!BDOT.mesh){const m=MK.mat(`uniform vec2 uV;attribute vec2 aO;attribute vec3 aC;attribute vec4 aK;varying vec2 vP;varying vec3 vC;varying vec4 vK;
+void main(){float h=aK.x+12.;vP=aO*h;vC=aC;vK=aK;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);gl_Position.xy+=aO*h*2./uV*gl_Position.w;}`,
+`uniform float uT;varying vec2 vP;varying vec3 vC;varying vec4 vK;
+void main(){float R=vK.x,l=length(vP),d;vec2 q=abs(vP);
+ if(vK.y<.5)d=l-R;else if(vK.y<1.5)d=abs(l-R+1.1)-1.3;else if(vK.y<2.5)d=abs((q.x+q.y)*.7071-R*.86)-1.2;else d=max(q.x*.866+vP.y*.5,-vP.y)-R*.62;
+ if(vK.z>.5)d=min(d,abs(l-R-3.4)-.55);
+ float a=1.-smoothstep(-.4,.6,d),o=(1.-smoothstep(.6,2.2,d))*.75,s=0.;
+ if(vK.w>.5){float p=fract(uT/1.6);s=(1.-smoothstep(.7,1.6,abs(l-R-3.-7.*p)))*(1.-p);}
+ vec3 c=mix(vec3(.04),vC,a);float A=max(max(a,o),s);if(s>max(a,o))c=vec3(1.);if(A<.02)discard;gl_FragColor=vec4(c,A);}`,'atlas-base-dots');
+  const Geo=MK.br.geometry.constructor;BDOT.mesh=new MK.br.constructor(new Geo(),m);BDOT.mesh.frustumCulled=false;BDOT.mesh.renderOrder=20;
+  BDOT.mesh.onBeforeRender=(r)=>{MK.U.uT.value=MK.now();MK.U.uV.value=[r.domElement.clientWidth,r.domElement.clientHeight]};world.scene().add(BDOT.mesh)}
+ let L=baseShown();const s=S.base.sel&&BASES.byId[S.base.sel];if(s)L=L.filter(b=>b!==s).concat(s);/* the picked one last, on top (a closed one only then) */
+ BDOT.L=L.map(b=>({b,c:MK.ll(b.lat,b.lng,100.35)}));
+ const n=L.length,P=new Float32Array(n*12),O=new Float32Array(n*8),C=new Float32Array(n*12),K=new Float32Array(n*16),I=[];
+ BDOT.L.forEach(({b,c},i)=>{const col=ARC.col(b.status==='closed'?BGREY:baseCol(b.owner)),k=[b===s?7.5:4.8,(BTYPE[b.type]||BTYPE.permanent)[1],b.own?1:0,b===s?1:0];
+  [[-1,-1],[1,-1],[1,1],[-1,1]].forEach((o,q)=>{const v=i*4+q;P.set(c,v*3);O.set(o,v*2);C.set(col,v*3);K.set(k,v*4)});const v=i*4;I.push(v,v+1,v+2,v,v+2,v+3)});
+ const g=BDOT.mesh.geometry,A=MK.Attr;g.setAttribute('position',new A(P,3));g.setAttribute('aO',new A(O,2));g.setAttribute('aC',new A(C,3));g.setAttribute('aK',new A(K,4));g.setIndex(I);BDOT.mesh.visible=n>0}
+/* the sites under a screen point, nearest first (front side of the globe only) */
+function baseAt(cx,cy){if(!BDOT.L.length||!BDOT.mesh||!BDOT.mesh.visible)return [];const cam=world.camera(),r=world.renderer().domElement.getBoundingClientRect(),o=cam.position,v=o.clone(),lim=mobile()?20:9,H=[];
+ for(const {b,c} of BDOT.L){const [x,y,z]=c;if(x*(o.x-x)+y*(o.y-y)+z*(o.z-z)<0)continue;v.set(x,y,z).project(cam);const d=Math.hypot(r.left+(v.x+1)/2*r.width-cx,r.top+(1-v.y)/2*r.height-cy);if(d<lim)H.push([d,b])}
+ return H.sort((a,b)=>a[0]-b[0]).map(h=>h[1])}
+function baseTap(x,y){if(S.mode!=='bases')return false;const L=baseAt(x,y);if(!L.length)return false;baseTipHide();const i=L.findIndex(b=>b.id===S.base.sel);openBase(L[(i+1)%L.length].id,false);return true}/* clicking again steps through sites on one spot */
+const baseTip=document.createElement('div');baseTip.className='tip';baseTip.id='basetip';baseTip.style.cssText='position:fixed;z-index:55;pointer-events:none';baseTip.hidden=true;document.body.appendChild(baseTip);
+function baseTipHide(){baseTip.hidden=true;baseTip._k=null}
+let baseTipQ=false;$('#globe').addEventListener('pointermove',e=>{if(S.mode!=='bases'||e.pointerType==='touch'||baseTipQ)return;const x=e.clientX,y=e.clientY;baseTipQ=true;requestAnimationFrame(()=>{baseTipQ=false;const L=baseAt(x,y);if(!L.length){baseTipHide();return}
+ const k=L.map(b=>b.id).join();if(baseTip._k!==k){baseTip._k=k;baseTip.innerHTML=`<b>${esc(L[0].name)}</b><br>${esc(L[0].owner)} in ${esc(L[0].host)}<br><span style="opacity:.7">${esc(BTYPE[L[0].type][0])}${L.length>1?` · ${L.length-1} more here, click again or zoom in`:''}</span>`}
+ baseTip.hidden=false;const w=baseTip.offsetWidth,h=baseTip.offsetHeight;baseTip.style.left=Math.min(innerWidth-w-8,x+14)+'px';baseTip.style.top=Math.max(8,Math.min(innerHeight-h-8,y+14))+'px'})},{passive:true});
+$('#globe').addEventListener('pointerleave',baseTipHide);
+/* one arc from the picked owner's capital to each host */
+function baseArcs(){const o=S.mode==='bases'&&S.base.own;if(!o||!BASES)return [];const at=n=>{const f=S.byName[n],P=PLACES.D&&PLACES.D[n];return P?(P.g||P.k):f?f.properties.c:null},P=PLACES.D&&PLACES.D[o],a=P&&P.k||at(o);if(!a)return [];
+ return Object.entries(baseCounts()).filter(([h])=>h!==o&&at(h)).map(([h,n])=>{const e=at(h);return {startLat:a[1],startLng:a[0],endLat:e[1],endLng:e[0],col:baseCol(o),alpha:.75,lbl:`${o} → ${h}: ${n} ${n===1?'site':'sites'}`}})}
+function baseSetArcs(){const A=baseArcs();world.arcsData(A);ARC.set(A)}
+/* a story, country or closed panel drops the picked owner and site; true if the map must be repainted */
+function baseLeave(){if(!S.base||!S.base.own&&!S.base.sel)return false;S.base.own=S.base.sel=null;if(S.mode==='bases'){baseSetArcs();baseDots()}return true}
+function basePanel(head,html){const prev=S.country,story=S.story;ARMS.hide();if(S.ally)S.ally.sel=null;if(S.conf&&S.conf.sel)confLeave();S.country=null;S.story=null;world.htmlElementsData([]);$('#sidehead').textContent=head;$('#card').innerHTML=html;$('#card').scrollTop=0;openSide();return prev||story}
+async function openOwner(o){if(S.mode!=='bases')setMode('bases');await loadBases();if(!BASES.O[o])return;S.base.own=o;S.base.sel=null;basePanel('BASES · OWNER',baseOwnerHTML(o));renderList();renderFilters();baseSetArcs();baseDots();drawPolys();blip(760,.06);
+ const P=PLACES.D&&PLACES.D[o];if(P&&P.g)fly(P.g[1],P.g[0],2.4)}
+async function openBase(id,go=true){if(S.mode!=='bases')setMode('bases');await loadBases();const b=BASES.byId[id];if(!b)return;if(S.base.own&&S.base.own!==b.owner)S.base.own=null;S.base.sel=id;basePanel('BASE',baseHTML(b));renderList();renderFilters();baseSetArcs();baseDots();drawPolys();blip(880,.05);
+ if(go)fly(b.lat,b.lng,Math.min(S.alt||2,.7))}
+const baseDot=(b)=>`<i class="bdt ${b.status==='closed'?'closed':b.type}${b.own?' own':''}" style="--c:${b.status==='closed'?BGREY:baseCol(b.owner)}"></i>`;
+const baseRow=(b,sub)=>`<button class="item bs${S.base.sel===b.id?' on':''}" data-base="${esc(b.id)}">${baseDot(b)}<span class="cfn">${esc(b.name)}<small>${esc(sub)}</small></span></button>`;
+const baseByHost=(L,k='host')=>{const G={};for(const b of L)(G[b[k]]=G[b[k]]||[]).push(b);return Object.entries(G).sort((a,b)=>b[1].length-a[1].length||a[0].localeCompare(b[0]))};
+function baseList(){if(!BASES){loadBases();return '<div class="empty">Loading bases…</div>'}if(BASES.failed||!BASES.act.length)return NOINFO;
+ const c=cmtFor('bases','overview');
+ return `<div class="ppi"><p>Foreign military bases as named sites, each with its own source. No list is complete: some bases are secret or denied.</p>${c?`<details class="ppc"${mobile()?'':' open'}><summary>Socialist commentary</summary>${c}</details>`:''}</div><div class="aset">COUNTRIES WITH BASES ABROAD</div>`+
+ BASES.rank.map(o=>`<button class="item bo${S.base.own===o.n?' on':''}" data-owner="${esc(o.n)}" style="--c:${baseCol(o.n)}"><span class="bar"></span><span class="cfn">${esc(o.n)}</span><small>${o.abroad.length?`${o.abroad.length} in ${hostsTxt(o.hosts.size)}`:o.terr.length?`${o.terr.length} in its territories`:'closed'}</small></button>`).join('')}
+function baseLegend(){if(!BASES||BASES.failed)return '';const col=S.base.own?baseCol(S.base.own):'#ff8f86';
+ return `<div class="blg">`+Object.entries(BTYPE).map(([k,v])=>`<span class="blk"><i class="bdt ${k}" style="--c:${S.base.own?col:'#e9edf2'}"></i>${esc(v[2])}</span>`).join('')+`<span class="blk"><i class="bdt permanent own" style="--c:${S.base.own?col:'#e9edf2'}"></i>Own territory</span><span class="blk">Sites per country ${BSTEP.map(([n,a],i)=>`<i class="bsw" style="background:${rgba(col,a)}"></i>${n}${i===BSTEP.length-1?'+':''}`).join(' ')}</span></div>`}
+function baseOwnerHTML(n){const o=BASES.O[n],w=(BASES.owners[n]||{}).wbw,cnt=k=>o.abroad.filter(b=>b.type===k).length;
+ let h=`<div class="cat" style="--c:${baseCol(n)}"><i></i>MILITARY BASES ABROAD</div><h2>${esc(n)}</h2><div class="coord">${o.abroad.length} in ${hostsTxt(o.hosts.size)}${o.terr.length?` · ${o.terr.length} more in its own territories`:''}</div>`;
+ h+=Object.entries(BTYPE).map(([k,v])=>cnt(k)?`<div class="crow"><span>${esc(v[0])}</span><b>${cnt(k)}</b></div>`:'').join('');
+ if(w)h+=`<div class="dim">World BEYOND War, a campaign against bases, counts ${nf(w.bases)} in ${hostsTxt(w.countries)}${confLnk(BASES.wbwSrc)}. It also counts smaller sites separately; ATLAS lists named sites it could source.</div>`;
+ h+=cmtFor('bases',n==='Saudi Arabia'?'United Arab Emirates':n);/* one text covers both Gulf monarchies */
+ for(const [L,t] of [[o.abroad,'IN OTHER COUNTRIES'],[o.terr,'IN ITS OWN COLONIES AND TERRITORIES'],[o.closed,'CLOSED OR EXPELLED SINCE 2000']])if(L.length)h+=`<div class="lbl">${t}</div>`+baseByHost(L).map(([c,B])=>`<div class="bhost"><button class="lnk" data-country="${esc(c)}">${esc(c)}</button><small>${B.length}</small></div>`+B.map(b=>baseRow(b,b.status==='closed'?`${b.since?b.since+'–':'until '}${b.until}`:BTYPE[b.type][0]+(b.since?` · since ${b.since}`:''))).join('')).join('');
+ return h}
+const baseFacts=(L,f)=>L.map(r=>`<div class="bfact">${esc(r.text)}${confLnk(r.src,(r.srcName||'source')+' ↗')}${f?f(r):''}</div>`).join('');
+function baseHTML(b){const T=BTYPE[b.type],cl=b.status==='closed';
+ let h=`<div class="cat" style="--c:${cl?BGREY:baseCol(b.owner)}"><i></i>${cl?'CLOSED BASE':esc(T[0].toUpperCase())}</div><h2>${esc(b.name)}</h2><div class="coord">${esc(b.place)} · ${fmtLL(b.lat,b.lng)}</div>
+ <div class="crow"><span>Owner</span><button class="lnk" data-owner="${esc(b.owner)}">${esc(b.owner)}</button></div><div class="crow"><span>Host</span><button class="lnk" data-country="${esc(b.host)}">${esc(b.host)}</button></div>
+ <div class="crow"><span>${cl?'Years':'Since'}</span><b>${cl?`${esc(b.since?b.since+'–'+b.until:'until '+b.until)}`:esc(b.since||'No information')}</b></div>`;
+ if(b.troops)h+=`<div class="crow"><span>Troops<small>${esc(b.troops.year)}</small></span><b style="font-weight:500;text-align:right">${esc(b.troops.text)}</b>${confLnk(b.troops.src)}</div>`;
+ if(b.own)h+=`<div class="dim">${esc(b.host)} is a colony or territory of ${esc(b.owner)}, so ATLAS counts this base apart from those in other countries.</div>`;
+ h+=`<p>${esc(b.use)}${confLnk(b.src,(b.srcName||'source')+' ↗')}${b.wiki?' <small class="dim">(Wikipedia)</small>':''}</p>`;
+ if(cl&&b.ended)h+=`<div class="lbl">HOW IT ENDED</div><p>${esc(b.ended)}</p>`;if(b.note)h+=`<div class="dim">${esc(b.note)}</div>`;
+ h+=`<div class="lbl">LOCAL RESISTANCE</div>`+(b.resistance.length?baseFacts(b.resistance):NOINFO)+`<div class="lbl">HARM DONE</div>`+(b.harm.length?baseFacts(b.harm):NOINFO);
+ h+=`<div class="lbl">WARS IT SERVED</div>`+(b.wars.length?baseFacts(b.wars,r=>r.id?` <button class="lnk" data-conf-go="${esc(r.id)}">conflict card →</button>`:''):NOINFO);
+ return h}
+/* the country panel's Bases tab */
+function baseCountryHTML(name){if(!BASES){loadBases().then(()=>{if(S.country===name&&S.ctab==='bases')openCountry(name,false)});return '<div class="empty">Loading bases…</div>'}if(BASES.failed)return NOINFO;
+ const H=BASES.bases.filter(b=>b.host===name),a=H.filter(b=>b.status!=='closed'),c=H.filter(b=>b.status==='closed'),o=BASES.O[name];let h='';
+ if(a.length)h+=`<div class="lbl">FOREIGN BASES HERE · ${a.length}</div>`+baseByHost(a,'owner').map(([n,B])=>`<div class="bhost"><button class="lnk" data-owner="${esc(n)}">${esc(n)}</button><small>${B.length}</small></div>`+B.map(b=>baseRow(b,BTYPE[b.type][0]+(b.since?` · since ${b.since}`:''))).join('')).join('');
+ if(c.length)h+=`<div class="lbl">CLOSED OR EXPELLED SINCE 2000</div>`+c.map(b=>baseRow(b,`${b.owner} · ${b.since?b.since+'–':'until '}${b.until}`)).join('');
+ if(o)h+=`<div class="lbl">ITS BASES ABROAD</div><div class="crow"><span>${o.abroad.length?`${o.abroad.length} in ${hostsTxt(o.hosts.size)}`:o.terr.length?`${o.terr.length} in its own territories`:'Only closed ones'}</span><button class="lnk" data-owner="${esc(name)}">show on the map →</button></div>`;
+ return h||`<div class="empty">No foreign base in ${esc(name)} is listed here, and none of its own abroad.</div>`}
+for(const el of ['#list','#card'])$(el).addEventListener('click',e=>{const b=e.target.closest('[data-base]'),o=e.target.closest('[data-owner]');if(b)openBase(b.dataset.base,true);else if(o)openOwner(o.dataset.owner)});
 /* ---------- conflict dossier (side panel) ---------- */
 const CONF_CAS={battle_deaths:'Battle-related deaths',civilians_killed:'Civilians killed',killed_total:'Killed (total)',military_killed:'Military personnel killed',displaced_internal:'Internally displaced',refugees:'Refugees'},
  CONF_TIERN={war:'WAR',minor:'MINOR ARMED CONFLICT',frozen:'FROZEN / OCCUPATION'},CONF_M='Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ');
@@ -1795,7 +1915,7 @@ $('#globe').addEventListener('wheel',e=>{if(e.ctrlKey||!STK.list||mobile()||!stk
 addEventListener('keydown',e=>{if(!STK.list||mobile()||(e.key!=='ArrowDown'&&e.key!=='ArrowUp')||/^(INPUT|SELECT|TEXTAREA)$/.test(e.target.tagName))return;
  e.preventDefault();stkStep(e.key==='ArrowDown'?1:-1)});
 $('#globe').addEventListener('click',e=>{if(!mkDown||Math.hypot(e.clientX-mkDown[0],e.clientY-mkDown[1])>6||screenLL(e.clientX,e.clientY))return;mkTap(e.clientX,e.clientY)});
-window.__atlas={S,FIND,CAL,get NEWS(){return NEWS},get NCAL(){return NCAL},fitAlt,world,HI,MK,MAP,ARC,RV,ARMS,sorted,closeSide,sideOn,STK,openStory,openCountry,conf:{loaded:()=>!!CONF,sideCol:confSideCol,data:()=>CONF,confDur,confDurText,confTierOf,deselect:confDeselect,open:openConflict,state:()=>({sel:S.conf.sel,areasReady:!!S.conf.areasReady,last:CONF_STATS.last}),_stats:CONF_STATS,_setData:d=>{CONF=JSON.parse(JSON.stringify(d));confIndex();if(S.mode==='conf'){renderList();renderFilters();drawPolys()}}},ally:{loadAlly,allyGroup,allyStatus,allyMembers,allyState,allySetYear,_stats:ALLY_STATS,_refresh:()=>allyRefresh(),_setData:d=>{ALLY=JSON.parse(JSON.stringify(d));allyIndex();allyRefresh()}}};
+window.__atlas={bases:{data:()=>BASES,load:loadBases,open:openBase,owner:openOwner,at:baseAt,mesh:()=>BDOT.mesh,_setData:d=>{BASES=d;baseIndex()}},S,FIND,CAL,get NEWS(){return NEWS},get NCAL(){return NCAL},fitAlt,world,HI,MK,MAP,ARC,RV,ARMS,sorted,closeSide,sideOn,STK,openStory,openCountry,conf:{loaded:()=>!!CONF,sideCol:confSideCol,data:()=>CONF,confDur,confDurText,confTierOf,deselect:confDeselect,open:openConflict,state:()=>({sel:S.conf.sel,areasReady:!!S.conf.areasReady,last:CONF_STATS.last}),_stats:CONF_STATS,_setData:d=>{CONF=JSON.parse(JSON.stringify(d));confIndex();if(S.mode==='conf'){renderList();renderFilters();drawPolys()}}},ally:{loadAlly,allyGroup,allyStatus,allyMembers,allyState,allySetYear,_stats:ALLY_STATS,_refresh:()=>allyRefresh(),_setData:d=>{ALLY=JSON.parse(JSON.stringify(d));allyIndex();allyRefresh()}}};
 function stopEl(){if(!S.el)return;S.el=null;ARMS.suspend(false);hideTip();drawPolys();renderFilters();document.body.classList.remove('elon');refreshElButtons()}
 function refreshElButtons(){document.querySelectorAll('[data-elmap]').forEach(b=>b.setAttribute('aria-pressed',!!(S.el&&S.el.country===S.country&&S.el.kind===b.dataset.elmap)))}
 function drawEl(x,k){const E=S.el;if(!E||!E.regs)return;x.lineJoin='round';
@@ -1909,12 +2029,12 @@ addEventListener('pointerdown',e=>{if(NCAL.on()&&!e.target.closest('#ncal,#day')
  await liveNews();
  fixCats(S.news.days);
  log('Loading borders');const C=await getJSON('data/countries.json','borders');log('Borders · '+C.features.length+' countries & territories',true);bar(.7);
- for(const f of C.features){f.bb=bbox(f.geometry);S.byName[f.properties.n]=f}S.countries=C.features;buildPaths();
+ for(const f of C.features){f.bb=bbox(f.geometry);S.byName[f.properties.n]=f}S.countries=C.features;buildPaths();for(const f of S.countries)f.small=areaDeg(f)<1.6;
  log('Painting map');const img=new Image();img.crossOrigin='anonymous';/* same request mode as globe.gl's loader, so the file is fetched once */img.src='img/earth-gray.jpg';await Promise.all([img.decode(),hiLoad()]);buildBase(img);log('Map',true);attachTex();
  log('Loading cities');S.cities=await getJSON('data/cities.json','cities');prepCities();log('Cities',true);bar(.85);requestAnimationFrame(drawLabels);
  const u=new Date(S.news.updated);$('#upd').textContent=isNaN(u)?'—':u.toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit',timeZone:'America/Puerto_Rico'})+' AST';
  log('Rendering globe');bar(1);size();
- setTimeout(()=>{$('#boot').classList.add('gone');loadElIndex();S.booted=true;setDay(0);try{const m=localStorage.getItem('atlas-mode');if(m==='econ'||m==='ally'||m==='conf')setMode(m)}catch(e){}world.pointOfView({lat:24,lng:-30,altitude:2.4},0);world.pointOfView({lat:30,lng:20,altitude:2.2},2600)},500);
+ setTimeout(()=>{$('#boot').classList.add('gone');loadElIndex();S.booted=true;setDay(0);try{const m=localStorage.getItem('atlas-mode');if(m==='econ'||m==='ally'||m==='conf'||m==='bases')setMode(m)}catch(e){}world.pointOfView({lat:24,lng:-30,altitude:2.4},0);world.pointOfView({lat:30,lng:20,altitude:2.2},2600)},500);
 }catch(err){log('Error: '+err.message)}})();
 function bbox(g){let a=[180,90,-180,-90];const walk=c=>{if(typeof c[0]==='number'){a[0]=Math.min(a[0],c[0]);a[1]=Math.min(a[1],c[1]);a[2]=Math.max(a[2],c[0]);a[3]=Math.max(a[3],c[1])}else c.forEach(walk)};walk(g.coordinates);return a}
 }

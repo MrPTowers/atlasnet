@@ -1,6 +1,6 @@
 # ATLAS election calendar
 
-Updated 2026-12-23. Built by `pipelines/calendar/v2/build.py` from `v2/out/`; do not edit by hand.
+Updated 2026-12-24. Built by `pipelines/calendar/v2/build.py` from `v2/out/`; do not edit by hand.
 
 | Next | Country | Election | Body | Status | Last held | Source |
 |---|---|---|---|---|---|---|
@@ -26,6 +26,9 @@ Updated 2026-12-23. Built by `pipelines/calendar/v2/build.py` from `v2/out/`; do
 | 2027-03-14 | St-Martin | legislative | Territorial Council | scheduled | 2022-03-27 | [other](https://www.maire-info.com/article.php?id=31132) |
 | 2027-03-14 | St. Pierre and Miquelon | legislative | Territorial Council | scheduled | 2022-03-27 | [other](https://www.maire-info.com/outre-mer/conseils-territoriaux-dans-les-collectivites-doutre-mer-les-elections-auront-lieu-le-14-mars-article-31132) |
 | 2027-03-14 | Wallis and Futuna | legislative | Territorial Assembly | scheduled | 2022-03-20 | [other](https://la1ere.franceinfo.fr/wallisfutuna/alofi/elections-territoriales-les-electeurs-de-wallis-et-futuna-voteront-le-14-mars-2027-1747239.html) |
+| 2027-03-17 | Bonaire | legislative | Island Council of Bonaire | scheduled | 2023-03-15 | [official](https://www.kiesraad.nl/verkiezingen/eilandsraden) |
+| 2027-03-17 | Saba | legislative | Island Council of Saba | scheduled | 2023-03-15 | [official](https://www.kiesraad.nl/verkiezingen/eilandsraden) |
+| 2027-03-17 | St. Eustatius | legislative | Island Council of St. Eustatius | scheduled | 2023-03-15 | [official](https://www.kiesraad.nl/verkiezingen/eilandsraden) |
 | 2027-03-28 | Hong Kong | governor (indirect) | Chief Executive | scheduled | 2022-05-08 | [official](https://www.info.gov.hk/gia/general/202204/06/P2022040600489.htm) |
 | by 2027-03-31 | San Marino | presidential (indirect) | Captains Regent | due by | — | [wikipedia](https://en.wikipedia.org/wiki/Captains_Regent) |
 | 2027-04-10 | Gambia | legislative | National Assembly | scheduled | 2022-04-09 | [official](https://iec.gm/wp-content/uploads/2025/10/ELECTORALCALENDAR2026-2027.pdf) |
@@ -110,6 +113,11 @@ Updated 2026-12-23. Built by `pipelines/calendar/v2/build.py` from `v2/out/`; do
 | by 2028-03-12 | Tunisia | legislative | Assembly of the Representatives of the People | due by | 2023-01-29 | [official](https://www.constituteproject.org/constitution/Tunisia_2022?lang=en) |
 | by 2028-03-25 | Djibouti | legislative | National Assembly | due by | 2023-02-24 | [other](https://aceproject.org/ero-en/regions/africa/DJ/djibouti-loi-organique-nb0-1-an-92-relative-aux) |
 | 2028-03-26 | Turkmenistan | legislative | Mejlis | scheduled | 2023-03-26 | [other](https://base.spinform.ru/show_doc.fwx?rgn=59796) |
+| by 2028-03-31 | French Guiana | legislative | Assembly of French Guiana | due by | 2021-06-27 | [wikipedia](https://fr.wikipedia.org/wiki/%C3%89lections_r%C3%A9gionales_fran%C3%A7aises_de_2028) |
+| by 2028-03-31 | Guadeloupe | legislative | Regional Council of Guadeloupe | due by | 2021-06-27 | [wikipedia](https://fr.wikipedia.org/wiki/%C3%89lections_r%C3%A9gionales_fran%C3%A7aises_de_2028) |
+| by 2028-03-31 | Martinique | legislative | Assembly of Martinique | due by | 2021-06-27 | [wikipedia](https://fr.wikipedia.org/wiki/%C3%89lections_r%C3%A9gionales_fran%C3%A7aises_de_2028) |
+| by 2028-03-31 | Mayotte | legislative | Departmental Council of Mayotte | due by | 2021-06-27 | [wikipedia](https://fr.wikipedia.org/wiki/Conseil_d%C3%A9partemental_de_Mayotte) |
+| by 2028-03-31 | Réunion | legislative | Regional Council of Réunion | due by | 2021-06-27 | [wikipedia](https://fr.wikipedia.org/wiki/%C3%89lections_r%C3%A9gionales_fran%C3%A7aises_de_2028) |
 | 2028-04-12 | South Korea | legislative | National Assembly | scheduled | 2024-04-10 | [official](https://elaw.klri.re.kr/eng_service/lawViewContent.do?hseq=64713) |
 | by 2028-04-19 | Cuba | legislative | National Assembly of People's Power | due by | 2023-03-26 | [official](https://www.constituteproject.org/constitution/Cuba_2019?lang=en) |
 | by 2028-04-19 | Cuba | presidential (indirect) | President of the Republic | due by | 2023-04-19 | [official](https://www.constituteproject.org/constitution/Cuba_2019?lang=en) |

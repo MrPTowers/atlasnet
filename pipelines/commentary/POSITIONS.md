@@ -26,3 +26,9 @@ Applies to every commentary, news stories included. Facts stay sourced whatever 
 - **Abkhazia, South Ossetia, Transnistria**: all troops out, against Russian garrisons and NATO expansion alike; the peoples decide, refugees included.
 - **Black Spark**: Russians have every reason to oppose the war; strikes, refusal and desertion are the way, a secret group tied to Ukraine's services isn't a workers' movement.
 - **Length**: about 250 words (`full`) or 150 (`short`); batches go live once checked.
+
+## Military bases (2026-12-24)
+
+- **Imperialist bases** (MrPTowers): the bases of the United States and its allies are opposed. China's posts, and those that anti-imperialist governments invited, are treated as defensive.
+- **Writer's reading, not yet confirmed by MrPTowers**: an army that sits on land against its people's will must leave, whatever its flag (Russia in Transnistria, Abkhazia, South Ossetia and Ukraine, Turkey in Iraq, Syria and Cyprus). Mali, Burkina Faso and Niger had the right to choose Russian help; the abuses at Moura are stated. For Armenia and Syria the people should vote on the Russian bases.
+- **Length**: about 300 words each; one text covers the United Arab Emirates and Saudi Arabia.

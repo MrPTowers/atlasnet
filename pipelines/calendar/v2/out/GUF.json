@@ -1,0 +1,44 @@
+{
+ "country": "French Guiana",
+ "iso3": "GUF",
+ "system": "Overseas department and region of France with a single territorial assembly",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Assembly of French Guiana",
+   "direct": true,
+   "term_years": 6,
+   "system_note": "Lists, two rounds with a majority bonus.",
+   "last": {
+    "date": "2021-06-27",
+    "name": "2021 French regional and territorial elections",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2028-03-31",
+    "status": "due by",
+    "name": "Next French regional and territorial elections (Assembly of French Guiana)",
+    "rule": "The regional and territorial elections are set for March 2028; the day is not fixed yet.",
+    "source": "https://fr.wikipedia.org/wiki/%C3%89lections_r%C3%A9gionales_fran%C3%A7aises_de_2028",
+    "sourceType": "wikipedia",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://fr.wikipedia.org/wiki/%C3%89lections_r%C3%A9gionales_fran%C3%A7aises_de_2021",
+  "https://fr.wikipedia.org/wiki/%C3%89lections_r%C3%A9gionales_fran%C3%A7aises_de_2028",
+  "https://en.wikipedia.org/wiki/Assembly_of_French_Guiana"
+ ],
+ "checked": "2026-12-24",
+ "review": [
+  "The French electoral law text fixing March 2028 was not opened (legifrance not tried); the date rests on French Wikipedia.",
+  "Certification date of the June 2021 vote not found.",
+  "The Guiana assembly seat of Gabriel Serville is vacant since 30 September 2026 (by-election not part of this entry)."
+ ]
+}

@@ -1,0 +1,615 @@
+[
+ {
+  "id": "us-zama",
+  "name": "Camp Zama",
+  "owner": "United States",
+  "host": "Japan",
+  "place": "Zama and Sagamihara, Kanagawa",
+  "lat": 35.514,
+  "lng": 139.394,
+  "type": "permanent",
+  "status": "active",
+  "since": null,
+  "until": null,
+  "ended": null,
+  "troops": null,
+  "use": "Army post in Kanagawa; listed by CRS among the persistent US bases in Japan, where Army ground units are based.",
+  "src": "https://www.everycrsreport.com/reports/R48123.html",
+  "srcName": "CRS R48123, U.S. Overseas Basing (Appendix B, Table B-1; Japan section)",
+  "wiki": false,
+  "resistance": [],
+  "harm": [],
+  "wars": [],
+  "note": null
+ },
+ {
+  "id": "us-yokosuka",
+  "name": "U.S. Fleet Activities Yokosuka",
+  "owner": "United States",
+  "host": "Japan",
+  "place": "Yokosuka, Kanagawa",
+  "lat": 35.293,
+  "lng": 139.671,
+  "type": "permanent",
+  "status": "active",
+  "since": null,
+  "until": null,
+  "ended": null,
+  "troops": null,
+  "use": "Navy base at Yokosuka, listed by CRS among the persistent US bases in Japan. CRS counts Navy vessels in Japan including an aircraft carrier, destroyers and cruisers.",
+  "src": "https://www.everycrsreport.com/reports/R48123.html",
+  "srcName": "CRS R48123, U.S. Overseas Basing (Appendix B, Table B-1; Japan section)",
+  "wiki": false,
+  "resistance": [],
+  "harm": [],
+  "wars": [],
+  "note": null
+ },
+ {
+  "id": "us-sasebo",
+  "name": "U.S. Fleet Activities Sasebo",
+  "owner": "United States",
+  "host": "Japan",
+  "place": "Sasebo, Nagasaki",
+  "lat": 33.163,
+  "lng": 129.711,
+  "type": "permanent",
+  "status": "active",
+  "since": null,
+  "until": null,
+  "ended": null,
+  "troops": null,
+  "use": "Navy base at Sasebo, listed by CRS among the persistent US bases in Japan.",
+  "src": "https://www.everycrsreport.com/reports/R48123.html",
+  "srcName": "CRS R48123, U.S. Overseas Basing (Appendix B, Table B-1; Japan section)",
+  "wiki": false,
+  "resistance": [],
+  "harm": [],
+  "wars": [],
+  "note": null
+ },
+ {
+  "id": "us-atsugi",
+  "name": "Naval Air Facility Atsugi",
+  "owner": "United States",
+  "host": "Japan",
+  "place": "Yamato and Ayase, Kanagawa",
+  "lat": 35.455,
+  "lng": 139.45,
+  "type": "permanent",
+  "status": "active",
+  "since": "1945",
+  "until": null,
+  "ended": null,
+  "troops": null,
+  "use": "Naval air facility, listed by CRS among the persistent US bases in Japan.",
+  "src": "https://www.everycrsreport.com/reports/R48123.html",
+  "srcName": "CRS R48123, U.S. Overseas Basing (Appendix B, Table B-1; Japan section)",
+  "wiki": false,
+  "resistance": [
+   {
+    "text": "Residents have sued the government over aircraft noise since 1976; in 2014 a Yokohama court refused a request to ground US military aircraft; a 2015 Tokyo High Court ruling ordered payments to residents (article).",
+    "src": "https://en.wikipedia.org/wiki/Naval_Air_Facility_Atsugi",
+    "srcName": "Wikipedia: Naval Air Facility Atsugi (Noise lawsuits)"
+   }
+  ],
+  "harm": [],
+  "wars": [],
+  "note": " Since 1945: the article says the first US advance party landed on 28 August 1945; the Imperial Japanese Navy built the field in 1938."
+ },
+ {
+  "id": "us-iwakuni",
+  "name": "Marine Corps Air Station Iwakuni",
+  "owner": "United States",
+  "host": "Japan",
+  "place": "Iwakuni, Yamaguchi",
+  "lat": 34.145,
+  "lng": 132.244,
+  "type": "permanent",
+  "status": "active",
+  "since": null,
+  "until": null,
+  "ended": null,
+  "troops": null,
+  "use": "Marine air station, listed by CRS among the persistent US bases in Japan; CRS says Navy and Marine aircraft are based in mainland Japan.",
+  "src": "https://www.everycrsreport.com/reports/R48123.html",
+  "srcName": "CRS R48123, U.S. Overseas Basing (Appendix B, Table B-1; Japan section)",
+  "wiki": false,
+  "resistance": [],
+  "harm": [],
+  "wars": [],
+  "note": null
+ },
+ {
+  "id": "us-yokota",
+  "name": "Yokota Air Base",
+  "owner": "United States",
+  "host": "Japan",
+  "place": "Fussa, Akishima and nearby towns, Tokyo",
+  "lat": 35.749,
+  "lng": 139.349,
+  "type": "permanent",
+  "status": "active",
+  "since": null,
+  "until": null,
+  "ended": null,
+  "troops": null,
+  "use": "Air base in western Tokyo, listed by CRS among the persistent US bases in Japan; CRS lists tanker and airlift aircraft based in Japan.",
+  "src": "https://www.everycrsreport.com/reports/R48123.html",
+  "srcName": "CRS R48123, U.S. Overseas Basing (Appendix B, Table B-1; Japan section)",
+  "wiki": false,
+  "resistance": [
+   {
+    "text": "Residents resisted the base from the end of the US occupation over noise, fuel leaks and repeated crashes, and local people sued over it (article, Lawsuits section).",
+    "src": "https://en.wikipedia.org/wiki/Yokota_Air_Base",
+    "srcName": "Wikipedia: Yokota Air Base (Lawsuits)"
+   }
+  ],
+  "harm": [
+   {
+    "text": "In 2012 about 3,000 litres of PFOS-containing concentrate leaked into the ground at Yokota without notice to Japanese authorities, according to an academic analysis of prefecture and FOIA records (2020).",
+    "src": "https://apjjf.org/2020/16/jmitchell",
+    "srcName": "Asia-Pacific Journal (J. Mitchell, 2020): PFAS contamination in Japan"
+   }
+  ],
+  "wars": [],
+  "note": null
+ },
+ {
+  "id": "us-misawa",
+  "name": "Misawa Air Base",
+  "owner": "United States",
+  "host": "Japan",
+  "place": "Misawa, Aomori",
+  "lat": 40.705,
+  "lng": 141.372,
+  "type": "permanent",
+  "status": "active",
+  "since": null,
+  "until": null,
+  "ended": null,
+  "troops": null,
+  "use": "Air base in northern Honshu, listed by CRS among the persistent US bases in Japan; CRS lists fighter aircraft based in mainland Japan.",
+  "src": "https://www.everycrsreport.com/reports/R48123.html",
+  "srcName": "CRS R48123, U.S. Overseas Basing (Appendix B, Table B-1; Japan section)",
+  "wiki": false,
+  "resistance": [],
+  "harm": [],
+  "wars": [],
+  "note": null
+ },
+ {
+  "id": "us-torii",
+  "name": "U.S. Army Garrison Okinawa (Torii Station)",
+  "owner": "United States",
+  "host": "Japan",
+  "place": "Yomitan, Okinawa",
+  "lat": 26.379,
+  "lng": 127.737,
+  "type": "permanent",
+  "status": "active",
+  "since": null,
+  "until": null,
+  "ended": null,
+  "troops": null,
+  "use": "Army garrison on Okinawa, listed by CRS among the persistent US bases in Japan. CRS says Army and Marine units on Okinawa support the III Marine Expeditionary Force.",
+  "src": "https://www.everycrsreport.com/reports/R48123.html",
+  "srcName": "CRS R48123, U.S. Overseas Basing (Appendix B, Table B-1; Japan section)",
+  "wiki": false,
+  "resistance": [],
+  "harm": [],
+  "wars": [],
+  "note": "Named in the CRS table as U.S. Army Garrison Okinawa. Coordinates from the Torii Station page on Wikipedia (not used as a source)."
+ },
+ {
+  "id": "us-butler",
+  "name": "Marine Corps Base Camp Butler",
+  "owner": "United States",
+  "host": "Japan",
+  "place": "Okinawa",
+  "lat": 26.297,
+  "lng": 127.783,
+  "type": "permanent",
+  "status": "active",
+  "since": "1955",
+  "until": null,
+  "ended": null,
+  "troops": null,
+  "use": "Marine base on Okinawa, listed by CRS among the persistent US bases in Japan. CRS says Marine ground units of the III Marine Expeditionary Force are stationed on Okinawa.",
+  "src": "https://www.everycrsreport.com/reports/R48123.html",
+  "srcName": "CRS R48123, U.S. Overseas Basing (Appendix B, Table B-1; Japan section)",
+  "wiki": false,
+  "resistance": [],
+  "harm": [],
+  "wars": [],
+  "note": " Since 1955: the Wikipedia infobox gives 1955 as the built year of Camp Butler."
+ },
+ {
+  "id": "us-futenma",
+  "name": "Marine Corps Air Station Futenma",
+  "owner": "United States",
+  "host": "Japan",
+  "place": "Ginowan, Okinawa",
+  "lat": 26.271,
+  "lng": 127.748,
+  "type": "permanent",
+  "status": "active",
+  "since": "1945",
+  "until": null,
+  "ended": null,
+  "troops": null,
+  "use": "Marine air station in the middle of Ginowan city, with 58 aircraft (CH-53E, AH-1Z, UH-1Y, MV-22B Osprey and fixed-wing) and the 36th Marine Aircraft Group as its main unit (Okinawa Prefecture, 2024). The base area is 4.806 km2.",
+  "src": "https://www.everycrsreport.com/reports/R48123.html",
+  "srcName": "CRS R48123, U.S. Overseas Basing (Appendix B, Table B-1; Japan section)",
+  "wiki": false,
+  "resistance": [
+   {
+    "text": "In September 1995 three US servicemen from Camp Hansen abducted and raped a 12-year-old Okinawan girl; a rally of about 85,000 people in Ginowan on 21 October 1995 protested the crime and the bases, the largest in Okinawa since 1960.",
+    "src": "https://en.wikipedia.org/wiki/1995_Okinawa_rape_incident",
+    "srcName": "Wikipedia: 1995 Okinawa rape incident"
+   },
+   {
+    "text": "After a September 1995 assault on a schoolgirl by three US servicemen, the 1996 SACO agreement promised the return of Futenma within 5 to 7 years of a replacement being completed.",
+    "src": "https://www.pref.okinawa.lg.jp/heiwakichi/futenma/1017409/1017427.html",
+    "srcName": "Okinawa Prefectural Government: Futenma return issue, timeline"
+   },
+   {
+    "text": "In a December 1997 Nago referendum on an offshore heliport for Futenma's replacement, 52.86% voted against (conditional votes included).",
+    "src": "https://www.pref.okinawa.lg.jp/heiwakichi/futenma/1017409/1017427.html",
+    "srcName": "Okinawa Prefectural Government: Futenma return issue, timeline"
+   },
+   {
+    "text": "The prefectural government's litigation record on the Henoko replacement (Camp Schwab sea reclamation) runs to 2026, in December 2023 the national government approved the landfill itself by substitute execution, and the prefecture's appeal was refused by the Supreme Court in February 2024.",
+    "src": "https://www.pref.okinawa.lg.jp/heiwakichi/futenma/1017409/1027449.html",
+    "srcName": "Okinawa Prefectural Government: Henoko litigation record (updated 2026-12-23)"
+   }
+  ],
+  "harm": [
+   {
+    "text": "On 13 August 2004 a CH-53D helicopter from the base crashed on the campus of Okinawa International University; three crew were injured.",
+    "src": "https://www.pref.okinawa.lg.jp/heiwakichi/kichi/1017460/1017463.html",
+    "srcName": "Okinawa Prefectural Government: Futenma Air Station overview (page updated 2024)"
+   },
+   {
+    "text": "Since reversion to Japan, aircraft accidents and incidents linked to Futenma number 115 (15 fixed-wing, 100 helicopter) up to the end of 2017, about 15% of all US aircraft accidents on Okinawa since then (prefecture count).",
+    "src": "https://www.pref.okinawa.lg.jp/heiwakichi/kichi/1017460/1017463.html",
+    "srcName": "Okinawa Prefectural Government: Futenma Air Station overview (page updated 2024)"
+   },
+   {
+    "text": "In December 2017 a CH-53E dropped a window of about 7.7 kg on the grounds of Futenma Daini Elementary School.",
+    "src": "https://www.pref.okinawa.lg.jp/heiwakichi/kichi/1017460/1017463.html",
+    "srcName": "Okinawa Prefectural Government: Futenma Air Station overview (page updated 2024)"
+   },
+   {
+    "text": "In October 2026 Okinawan police arrested a Marine of the III Marine Expeditionary Force based at Futenma and indicted him for the robbery and killing of a 39-year-old woman in Naha; he denies murder. The government protested to the US and the US military imposed a 30-day curfew on its personnel.",
+    "src": "https://www.pbs.org/newshour/world/a-u-s-marine-has-been-arrested-in-the-killing-of-a-woman-on-okinawa-triggering-outrage-in-japan",
+    "srcName": "PBS NewsHour, October 2026 (Marine arrest, Okinawa)"
+   }
+  ],
+  "wars": [],
+  "note": "The Henoko relocation (Camp Schwab, Nago) is not in the CRS table and has no entry of its own; its record is in the resistance rows here. Troop figure not sourced (the prefecture gives aircraft). Opening year: the article says the base dates from the Battle of Okinawa in 1945 (Wikipedia infobox 'built 1945')."
+ },
+ {
+  "id": "us-kadena",
+  "name": "Kadena Air Base",
+  "owner": "United States",
+  "host": "Japan",
+  "place": "Kadena, Chatan and Okinawa City, Okinawa",
+  "lat": 26.352,
+  "lng": 127.769,
+  "type": "permanent",
+  "status": "active",
+  "since": null,
+  "until": null,
+  "ended": null,
+  "troops": null,
+  "use": "Air base on Okinawa, listed by CRS among the persistent US bases in Japan. CRS says Marine and Air Force fighter, tilt-rotor, airlift and tanker aircraft are based on Okinawa, the closest US installations to Taiwan.",
+  "src": "https://www.everycrsreport.com/reports/R48123.html",
+  "srcName": "CRS R48123, U.S. Overseas Basing (Appendix B, Table B-1; Japan section)",
+  "wiki": false,
+  "resistance": [],
+  "harm": [
+   {
+    "text": "On 30 June 1959 an F-100 from the base crashed into an elementary school on Okinawa after an engine fire; 11 students and six residents were killed and 210 people injured (article).",
+    "src": "https://en.wikipedia.org/wiki/Kadena_Air_Base",
+    "srcName": "Wikipedia: Kadena Air Base (Accidents and incidents)"
+   },
+   {
+    "text": "On 30 September 1974 a US Air Force C-130 failed to take off and crashed inside Kadena, injuring two crew (prefecture list).",
+    "src": "https://www.pref.okinawa.lg.jp/heiwakichi/kichi/1017460/1017464.html",
+    "srcName": "Okinawa Prefectural Government: past aircraft accidents list"
+   },
+   {
+    "text": "A 2008 well in the Kadena well field measured 1,870 parts per trillion of PFOA and PFOS, and the prefecture stopped using it (article, citing the prefecture's data).",
+    "src": "https://apjjf.org/2020/16/jmitchell",
+    "srcName": "Asia-Pacific Journal (J. Mitchell, 2020): PFAS contamination in Japan"
+   }
+  ],
+  "wars": [
+   {
+    "id": null,
+    "text": "On 19 November 1968 a B-52 of the base's strategic wing broke up and caught fire after aborting takeoff on an Arc Light bombing mission to South Vietnam; two crew died.",
+    "src": "https://en.wikipedia.org/wiki/Kadena_Air_Base",
+    "srcName": "Wikipedia: Kadena Air Base (Accidents and incidents)"
+   }
+  ],
+  "note": " Opening: built 1945 as Yara Hikojo Airfield (Wikipedia infobox); US use from that year is not stated, so since is null."
+ },
+ {
+  "id": "us-schwab",
+  "name": "Camp Schwab",
+  "owner": "United States",
+  "host": "Japan",
+  "place": "Henoko, Nago, Okinawa",
+  "lat": 26.525,
+  "lng": 128.044,
+  "type": "permanent",
+  "status": "active",
+  "since": null,
+  "until": null,
+  "ended": null,
+  "troops": null,
+  "use": "Marine Corps camp in Nago, home to the 4th Marine Regiment and other units (Wikipedia, Camp Schwab article). The Henoko site is the planned replacement for Futenma.",
+  "src": "https://en.wikipedia.org/wiki/Camp_Schwab",
+  "srcName": "Wikipedia: Camp Schwab",
+  "wiki": true,
+  "resistance": [
+   {
+    "text": "In a December 1997 Nago referendum on an offshore heliport tied to the Futenma replacement, 52.86% voted against (conditional votes included).",
+    "src": "https://www.pref.okinawa.lg.jp/heiwakichi/futenma/1017409/1017427.html",
+    "srcName": "Okinawa Prefectural Government: Futenma return issue, timeline"
+   },
+   {
+    "text": "The Supreme Court refused the prefecture's appeals in February 2024 (against the state's substitute execution) and in January 2025 (against a court ruling on the approval revocation), according to the prefecture's litigation record.",
+    "src": "https://www.pref.okinawa.lg.jp/heiwakichi/futenma/1017409/1027449.html",
+    "srcName": "Okinawa Prefectural Government: Henoko litigation record (updated 2026-12-23)"
+   },
+   {
+    "text": "In a non-binding prefectural referendum on 24 February 2019, about 72% of votes cast (434,273 votes) opposed the Henoko landfill; turnout was 52.48%.",
+    "src": "https://en.wikipedia.org/wiki/2019_Okinawan_referendum",
+    "srcName": "Wikipedia: 2019 Okinawan referendum"
+   }
+  ],
+  "harm": [],
+  "wars": [],
+  "note": "Not in the CRS table; included because the owner's decision and the ask name it. Troops not sourced per site (the Wikipedia article gives 28,000 for all US forces on Okinawa)."
+ },
+ {
+  "id": "us-hansen",
+  "name": "Camp Hansen",
+  "owner": "United States",
+  "host": "Japan",
+  "place": "Kin, Okinawa",
+  "lat": 26.46,
+  "lng": 127.92,
+  "type": "permanent",
+  "status": "active",
+  "since": "1965",
+  "until": null,
+  "ended": null,
+  "troops": null,
+  "use": "Marine camp on Okinawa, part of Marine Corps Base Camp Butler, housing about 6,000 Marines.",
+  "src": "https://en.wikipedia.org/wiki/Camp_Hansen",
+  "srcName": "Wikipedia: Camp Hansen",
+  "wiki": true,
+  "resistance": [
+   {
+    "text": "In September 1995 three US servicemen from Camp Hansen abducted and raped a 12-year-old Okinawan girl; a rally of about 85,000 people in Ginowan on 21 October 1995 protested the crime and the bases, the largest in Okinawa since 1960.",
+    "src": "https://en.wikipedia.org/wiki/1995_Okinawa_rape_incident",
+    "srcName": "Wikipedia: 1995 Okinawa rape incident"
+   }
+  ],
+  "harm": [
+   {
+    "text": "In September 1995 three US servicemen from Camp Hansen abducted and raped a 12-year-old Okinawan girl; a rally of about 85,000 people in Ginowan on 21 October 1995 protested the crime and the bases, the largest in Okinawa since 1960.",
+    "src": "https://en.wikipedia.org/wiki/1995_Okinawa_rape_incident",
+    "srcName": "Wikipedia: 1995 Okinawa rape incident"
+   }
+  ],
+  "wars": [],
+  "note": "Troops: Wikipedia gives about 6,000 Marines with no year, so no troops figure is entered. Opening: completed 20 September 1965 (Wikipedia)."
+ },
+ {
+  "id": "us-kinser",
+  "name": "Camp Kinser",
+  "owner": "United States",
+  "host": "Japan",
+  "place": "Urasoe and Naha, Okinawa",
+  "lat": 26.2525,
+  "lng": 127.6974,
+  "type": "permanent",
+  "status": "active",
+  "since": null,
+  "until": null,
+  "ended": null,
+  "troops": null,
+  "use": "Marine Corps logistics base on Okinawa (Wikipedia).",
+  "src": "https://en.wikipedia.org/wiki/Camp_Kinser",
+  "srcName": "Wikipedia: Camp Kinser",
+  "wiki": true,
+  "resistance": [],
+  "harm": [
+   {
+    "text": "In 1975 a large leak of hexavalent chromium at the base was reported at about 8,000 times safe levels; the US consulate in Naha called the accident a 'flap' (article, citing US documents).",
+    "src": "https://en.wikipedia.org/wiki/Camp_Kinser",
+    "srcName": "Wikipedia: Camp Kinser (Environmental pollution)"
+   },
+   {
+    "text": "A 1993 US government report, classified at the time, discussed possible toxic contamination at the camp, including Vietnam-era insecticides such as DDT buried there (article, citing US military documents).",
+    "src": "https://en.wikipedia.org/wiki/Camp_Kinser",
+    "srcName": "Wikipedia: Camp Kinser (Environmental pollution)"
+   }
+  ],
+  "wars": [],
+  "note": "Opening year and troops not in the article. Coordinates from the article's infobox."
+ },
+ {
+  "id": "us-courtney",
+  "name": "Camp Courtney",
+  "owner": "United States",
+  "host": "Japan",
+  "place": "Uruma, Okinawa",
+  "lat": 26.3919,
+  "lng": 127.8594,
+  "type": "permanent",
+  "status": "active",
+  "since": "1956",
+  "until": null,
+  "ended": null,
+  "troops": null,
+  "use": "Home of III Marine Expeditionary Force, 3rd Marine Division and 3d MEB headquarters; part of Camp Butler (Wikipedia).",
+  "src": "https://en.wikipedia.org/wiki/Camp_Courtney",
+  "srcName": "Wikipedia: Camp Courtney",
+  "wiki": true,
+  "resistance": [],
+  "harm": [],
+  "wars": [],
+  "note": "Opened January 1956 as Camp Tengan (Wikipedia History). Troops not sourced per site. The 2002 Michael Brown incident happened just outside the base and is not counted as harm from it."
+ },
+ {
+  "id": "us-foster",
+  "name": "Camp Foster",
+  "owner": "United States",
+  "host": "Japan",
+  "place": "Ginowan, Okinawa City, Chatan and Kitanakagusuku",
+  "lat": 26.3014,
+  "lng": 127.7797,
+  "type": "permanent",
+  "status": "active",
+  "since": null,
+  "until": null,
+  "ended": null,
+  "troops": null,
+  "use": "Marine base, one of the main sites of Camp Butler on Okinawa (Wikipedia).",
+  "src": "https://en.wikipedia.org/wiki/Camp_Foster",
+  "srcName": "Wikipedia: Camp Foster",
+  "wiki": true,
+  "resistance": [],
+  "harm": [
+   {
+    "text": "In October 2013 Japanese officials entered the base to look for buried cultural properties and found dozens of abandoned metal drums; the city of Ginowan was only told in March 2014 (article).",
+    "src": "https://en.wikipedia.org/wiki/Camp_Foster",
+    "srcName": "Wikipedia: Camp Foster (Environmental investigation)"
+   }
+  ],
+  "wars": [],
+  "note": "Opening year not in the article; formerly Camp Zukeran. Troops not sourced per site."
+ },
+ {
+  "id": "us-northern-training-area",
+  "name": "Northern Training Area (Camp Gonsalves)",
+  "owner": "United States",
+  "host": "Japan",
+  "place": "Kunigami and Higashi villages, northern Okinawa",
+  "lat": 26.689,
+  "lng": 128.2292,
+  "type": "rotating",
+  "status": "active",
+  "since": "1958",
+  "until": null,
+  "ended": null,
+  "troops": null,
+  "use": "US Marine jungle warfare training area in the Yanbaru forest, the largest US training facility on Okinawa.",
+  "src": "https://en.wikipedia.org/wiki/Camp_Gonsalves",
+  "srcName": "Wikipedia: Camp Gonsalves",
+  "wiki": true,
+  "resistance": [
+   {
+    "text": "Residents of Takae began a sit-in in 2007 against new helipads; police later ordered the works halted, and protests grew again in July 2016 against six new helipads.",
+    "src": "https://en.wikipedia.org/wiki/Camp_Gonsalves",
+    "srcName": "Wikipedia: Camp Gonsalves (Takae citizens' sit-in protests)"
+   }
+  ],
+  "harm": [
+   {
+    "text": "In 2006 the US disclosed that it had used the defoliant Agent Orange in the jungle training centre in the 1960s; local citizens have asked for an investigation into current chemical and biological agent use (article).",
+    "src": "https://en.wikipedia.org/wiki/Camp_Gonsalves",
+    "srcName": "Wikipedia: Camp Gonsalves (Takae citizens' sit-in protests)"
+   }
+  ],
+  "wars": [],
+  "note": "Type 'rotating' because it is a training area used by Marine units that rotate; the article calls it a training area, not a garrison. Troops not sourced. Its 'Camp Gonsalves' name is kept in the name field."
+ },
+ {
+  "id": "us-camp-fuji",
+  "name": "Camp Fuji (Combined Arms Training Center)",
+  "owner": "United States",
+  "host": "Japan",
+  "place": "Gotemba, Shizuoka",
+  "lat": 35.3206,
+  "lng": 138.8687,
+  "type": "rotating",
+  "status": "active",
+  "since": "1953",
+  "until": null,
+  "ended": null,
+  "troops": null,
+  "use": "US Marine Corps training installation at the foot of Mount Fuji, one of the Camp Butler complex (Wikipedia).",
+  "src": "https://en.wikipedia.org/wiki/Camp_Fuji",
+  "srcName": "Wikipedia: Camp Fuji",
+  "wiki": true,
+  "resistance": [],
+  "harm": [],
+  "wars": [],
+  "note": "Since 1953: the article says half of the former North Camp went to the Marine Corps that year. Troops not sourced. Type rotating because the article describes a training centre, not a garrison."
+ },
+ {
+  "id": "us-sagami",
+  "name": "Sagami General Depot",
+  "owner": "United States",
+  "host": "Japan",
+  "place": "Sagamihara, Kanagawa",
+  "lat": 35.5808,
+  "lng": 139.3778,
+  "type": "permanent",
+  "status": "active",
+  "since": "1945",
+  "until": null,
+  "ended": null,
+  "troops": null,
+  "use": "Army logistics and supply depot, still in use as a logistics and supply facility (Wikipedia).",
+  "src": "https://en.wikipedia.org/wiki/Sagami_General_Depot",
+  "srcName": "Wikipedia: Sagami General Depot",
+  "wiki": true,
+  "resistance": [],
+  "harm": [
+   {
+    "text": "At about 12:45 a.m. on 24 August 2015 explosions were reported in a storage building at the depot holding tanks of nitrogen, Freon, oxygen and compressed air (article).",
+    "src": "https://en.wikipedia.org/wiki/Sagami_General_Depot",
+    "srcName": "Wikipedia: Sagami General Depot (History)"
+   }
+  ],
+  "wars": [
+   {
+    "id": null,
+    "text": "Supported US forces in the Korean War, according to the depot's history.",
+    "src": "https://en.wikipedia.org/wiki/Sagami_General_Depot",
+    "srcName": "Wikipedia: Sagami General Depot (History)"
+   }
+  ],
+  "note": "Built 1935 as an Imperial Japanese Army arsenal; occupied by US forces in September 1945 (article), which is used as the opening year. Troops not sourced."
+ },
+ {
+  "id": "us-kure",
+  "name": "Kure Pier 6",
+  "owner": "United States",
+  "host": "Japan",
+  "place": "Kure, Hiroshima",
+  "lat": 34.2492,
+  "lng": 132.5658,
+  "type": "permanent",
+  "status": "active",
+  "since": null,
+  "until": null,
+  "ended": null,
+  "troops": null,
+  "use": "US Navy pier at the Kure naval port, listed by CRS among the persistent US sites in Japan (CRS R48123, Table B-1).",
+  "src": "https://www.everycrsreport.com/reports/R48123.html",
+  "srcName": "CRS R48123, U.S. Overseas Basing (Appendix B, Table B-1)",
+  "wiki": false,
+  "resistance": [],
+  "harm": [],
+  "wars": [],
+  "note": "Coordinates are the city centre of Kure from the Wikipedia article on Kure; the pier itself is not located in a source opened here. Opening year, troops and incidents not sourced."
+ }
+]

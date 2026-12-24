@@ -11,7 +11,10 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]
 NE_URL = 'https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_admin_0_countries.geojson'
 # entities whose status is disputed never inherit another state's memberships (neutrality)
 NEVER = {'Palestine', 'Western Sahara', 'Taiwan', 'Kosovo', 'Antarctica'}
-EXTRA = {'Hong Kong': 'China', 'Macao': 'China'}
+EXTRA = {'Hong Kong': 'China', 'Macao': 'China',
+         # split off from their state's shape by pipelines/map/refine_small.py
+         **dict.fromkeys(('Guadeloupe', 'Martinique', 'French Guiana', 'Réunion', 'Mayotte'), 'France'),
+         **dict.fromkeys(('Bonaire', 'Saba', 'St. Eustatius'), 'Netherlands')}
 
 
 def territory_map(ne, names, ren):
@@ -27,7 +30,7 @@ def territory_map(ne, names, ren):
 
 
 def ren_from_build_countries():
-    src = (ROOT / 'pipelines/map/build_countries.py').read_text(encoding='utf-8')
+    src = (ROOT / 'pipelines/map/build_names.py').read_text(encoding='utf-8')
     return ast.literal_eval(re.search(r'^REN=(\{.*\})$', src, re.M).group(1))
 
 
