@@ -175,8 +175,8 @@ def test_phone_layout(browser):
 
 
 def test_hover_arcs_are_handed_over_when_the_year_rests(page):
-    page.evaluate('__atlas.sanc.setYear(1995)')
-    assert page.evaluate('__atlas.world.arcsData().length') == 0
+    # one call: between two, the arcs may already be handed over
+    assert page.evaluate('()=>{__atlas.sanc.setYear(1995);return __atlas.world.arcsData().length}') == 0
     page.wait_for_function('__atlas.sanc.arcs().length>0&&__atlas.world.arcsData().length===__atlas.sanc.arcs().length', timeout=8000)
 
 

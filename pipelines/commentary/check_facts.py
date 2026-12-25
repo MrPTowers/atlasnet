@@ -1,6 +1,7 @@
 """Check that every fact's passage is really on its page.
 Usage: python3 pipelines/commentary/check_facts.py pipelines/commentary/facts/<id>.json ...
 kind 'data' = figures from site/data/people.json: `check` {country or World: figure} is compared with that file instead.
+kind 'vote' = a tally from site/data/unvotes/: `check` {id, n: [yes, no, abstained, did not vote]} or {vetoes: country, from, to, title (pattern), count}.
 A fact file is a list of {kind: fact|theory, claim, name, date, url, passage}. Prints one line per problem."""
 import concurrent.futures as cf
 import html
@@ -28,6 +29,29 @@ def squash(t):
     return re.sub(r'[^a-z0-9%$]', '', t)
 
 
+def vote_problem(c):
+    V = getattr(vote_problem, 'v', None)
+    if not V:
+        m = json.load(open('site/data/unvotes/meta.json'))
+        rows = [json.loads(x.rstrip().rstrip(',')) for x in open('site/data/unvotes/index.json') if len(x) > 3]
+        V = vote_problem.v = ([q[0] or q[1] for q in m['members']], rows)
+    names, rows = V
+    if 'id' in c:
+        n = next((x[9] for x in rows if x[0] == c['id']), None)
+        if n != c['n']:
+            return f'vote {c["id"]} is {n}, not {c["n"]}'
+        m = json.load(open('site/data/unvotes/meta.json'))
+        roll = next(v[c['id']] for v in (json.load(open('site/data/unvotes/' + x[0])) for x in m['chunks']) if c['id'] in v)
+        for key, letter in (('no', 'N'), ('abstained', 'A')):
+            who = sorted(names[i] for i, x in enumerate(roll) if x == letter)
+            if key in c and who != sorted(c[key]):
+                return f'vote {c["id"]}, {key}: {who}'
+        return None
+    # separate votes on parts of one draft count once
+    k = {(x[2], x[4], x[7]) for x in rows if x[11] and c['vetoes'] in [names[i] for i in x[11]] and c.get('from', '') <= x[2] <= c.get('to', '9') and re.search(c.get('title', ''), x[7], re.I)}
+    return None if len(k) == c['count'] else f'{c["vetoes"]}: {len(k)} vetoed drafts, not {c["count"]}'
+
+
 def main(files):
     rows = [(f, i, r) for f in files for i, r in enumerate(json.load(open(f)))]
     bad = 0
@@ -38,7 +62,11 @@ def main(files):
             if now is None or abs(now - v) > (.051 if v >= 1 else .006):
                 bad += 1
                 print(f'{f.split("/")[-1]} #{i}: {n} is {now} in people.json, {v} in the text')
-    rows = [x for x in rows if x[2].get('kind') != 'data']
+    for f, i, r in rows:
+        if r.get('kind') == 'vote' and (why := vote_problem(r['check'])):
+            bad += 1
+            print(f'{f.split("/")[-1]} #{i}: {why}')
+    rows = [x for x in rows if x[2].get('kind') not in ('data', 'vote')]
     urls = {r['url'] for _, _, r in rows}
     with cf.ThreadPoolExecutor(8) as ex:
         got = dict(zip(urls, ex.map(page, urls)))

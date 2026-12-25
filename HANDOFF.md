@@ -26,7 +26,6 @@ Ask MrPTowers before starting any of these:
 - A scheduled refresh for the policy rates that aren't from the BIS.
 - Deleting the first-generation policy-rate files (`pipelines/economy/make_rate_jobs.py`, `RATES.md`, `unions_to_extra.py`).
 - A refresh for Sanctions and UN votes (#20): the UN Library's newest file names have to be read in a browser.
-- Socialist commentary for the Sanctions and UN votes modes.
 - Data gaps, each listed in its issue: #4, #5, #9, #10, #13, #14, #15, #16, #17, #20.
 
 ## Small things to know

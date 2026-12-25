@@ -43,3 +43,11 @@ First read `pipelines/bases/DECISIONS.md` and the owner's rows in `pipelines/bas
 - Look for: what the bases cost and who pays (host-nation support, rents, contracts), which companies earn, which wars they served in 2025-2026, land taken, legal immunity of the soldiers, what people, unions, parties and movements around the bases do now, and what governments answered; expulsions and closures won.
 - `theory`: a left author's argument about this owner's bases or about bases as such (Monthly Review, MR Online, Tricontinental, Jacobin, Morning Star, Peoples Dispatch, ROAPE, MERIP, Declassified UK, CND, World BEYOND War, solidnet.org).
 - At least three facts from 2026. A government's or campaign's figure is "X says".
+
+## Sanctions and UN votes (`facts/sanc-<overview | un | eu | us>.json`, `facts/un-<overview | cuba | palestine | veto>.json`)
+
+First read the last section of `POSITIONS.md` and your job file `jobs/V<n>.json`. 7-9 facts from at least 5 pages plus 1-2 theory entries per topic; at least three facts from 2026 where the topic is current.
+- Look for: who suffers (food, medicine, wages, deaths, with the study or body that says so), who decides and who profits, exemptions made for the sender's own companies, who called for the measure (unions, liberation movements) and who resists it now, and what a vote changed or did not change.
+- Studies and UN rapporteurs are "X says" or "a study in X estimates". Give an estimate's period.
+- `theory`: a left author's argument about this very topic, not about the UN or imperialism in general.
+- Votes and vetoes themselves are taken from the site's own data by the main session: don't collect tallies.

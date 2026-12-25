@@ -39,3 +39,9 @@ Applies to every commentary, news stories included. Facts stay sourced whatever 
 
 - **Mayotte**: against French rule and the deportations; reunion of the four islands by free decision and without force; its people's 1975 choice for France is stated.
 - **Réunion**: its left majority is defended against the right and pushed further, as with other left governments.
+
+## Sanctions and UN votes (decided by MrPTowers, 2026-12-25)
+
+- **Sanctions are judged by who is hit**: against economic sanctions and blockades that starve working people, whoever the target is, Russia included. For boycotts and arms embargoes that the oppressed themselves call for (apartheid South Africa, Israel).
+- **The veto**: a privilege of five powers that should be abolished, and each use is weighed. US vetoes for Israel are the main target; China's are treated as mostly defensive, as in the China line; Russia's over Ukraine are criticised.
+- **Texts**: Sanctions has an overview, the UN, the EU and the US Treasury; UN votes has an overview, the US blockade of Cuba, Palestine and the veto. About 300 words each. UN votes are facts about who voted how, never the moral yardstick.

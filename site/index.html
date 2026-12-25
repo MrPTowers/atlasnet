@@ -1108,9 +1108,11 @@ const CAL={d:null,loading:false,all:false,TO:'2028-12-31',M:['Jan','Feb','Mar','
  open(on){$('#cal').hidden=!on;$('#calb').setAttribute('aria-expanded',on);if(on){CAL.render();$('#call').scrollTop=0}}};
 /* Socialist commentary: editorial opinion kept apart from the data layer. data/commentary/<area>.json = {updated, items:{key:{text, sources:[{name,url}], date}}};
    news stories carry s.commentary in the same shape. [n] in text links to sources[n-1]; a block whose markers point past its sources is not shown (every fact must be cited). */
-const CMT={politics:null,conflicts:null,alliances:null,economy:null,bases:null,loading:{}};
+const CMT={politics:null,conflicts:null,alliances:null,economy:null,bases:null,sanctions:null,unvotes:null,loading:{}};
 async function loadCmt(a){if(CMT[a]||CMT.loading[a])return;CMT.loading[a]=true;try{const r=await fetch('data/commentary/'+a+'.json');CMT[a]=r.ok?await r.json():{items:{}}}catch(e){CMT[a]={items:{}}}
  if(a==='bases'&&S.mode==='bases'){renderList();if(S.base.own&&!S.base.sel){const y=$('#card').scrollTop;$('#card').innerHTML=baseOwnerHTML(S.base.own);$('#card').scrollTop=y}}
+ if(a==='sanctions'&&S.mode==='sanc'){renderList();if(S.sanc.sel&&!S.country&&!S.story){const y=$('#card').scrollTop;sancRenderSender();$('#card').scrollTop=y}}
+ if(a==='unvotes'&&S.mode==='un'){renderList();if(S.un.card&&!S.country&&!S.story){const y=$('#card').scrollTop;unRenderCard();$('#card').scrollTop=y}}
  if(a==='economy'&&S.mode==='econ'&&IND[S.ind].pp)renderList();if(a==='politics'&&S.country&&S.ctab==='politics')openCountry(S.country,false);if(a==='conflicts'&&S.conf&&S.conf.sel&&$('#sidehead').textContent==='CONFLICT'&&CONF&&CONF.byId[S.conf.sel]){const t=$('#card').scrollTop;$('#card').innerHTML=confCardHTML(CONF.byId[S.conf.sel]);$('#card').scrollTop=t}
  if(a==='alliances'&&S.ally&&S.ally.sel&&!S.country&&(CMT[a].items||{})[S.ally.sel]){const t=$('#card').scrollTop;allyRenderGroup();$('#card').scrollTop=t}}
 function cmtOk(c){if(!c||!c.text)return false;const n=(c.sources||[]).length;const refs=[...String(c.text).matchAll(/\[(\d+)\]/g)].map(m=>+m[1]);return refs.every(i=>i>=1&&i<=n)&&(c.sources||[]).every(x=>x&&/^https?:\/\//.test(x.url||''))}
@@ -1118,6 +1120,8 @@ function cmtHTML(c){if(!cmtOk(c))return '';const src=c.sources||[];
  const body=String(c.text).split(/\n\s*\n/).map(par=>'<p>'+esc(par).replace(/\[(\d+)\]/g,(m,i)=>`<sup><a href="${esc(src[i-1].url)}" target="_blank" rel="noopener">[${i}]</a></sup>`)+'</p>').join('');
  return `<div class="cmt" role="note" aria-label="Socialist commentary, editorial opinion"><div class="ck"><span>Socialist commentary · opinion</span>${c.date?`<small>${esc(c.date)}</small>`:''}</div>${body}${src.length?`<ol>${src.map(x=>`<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name||x.url)}</a></li>`).join('')}</ol>`:''}</div>`}
 function cmtFor(a,key){if(!CMT[a]){loadCmt(a);return ''}return cmtHTML((CMT[a].items||{})[key])}
+/* a mode's overview text above its list; open stays as the reader left it */
+function cmtIntro(a,open){const c=cmtFor(a,'overview'),k=(S.cmtOpen=S.cmtOpen||{})[a];return c?`<div class="ppi"><details class="ppc" data-cmti="${a}"${(k==null?open:k)?' open':''}><summary>Socialist commentary</summary>${c}</details></div>`:''}
 function pOrder(p){const i=POS.indexOf(p.position);return p.position==='big-tent'?3:i<0?7:i}
 function pColor(p,mode){if((mode==='overview'||mode==='official'||mode==='gov')&&/^#[0-9a-f]{6}$/i.test(p.color||''))return p.color;return SPEC[p.position]||'#6b737b'}
 const SIDES=[['gov','GOVERNMENT','#eef3f7',1],['support','SUPPORTS GOVT','#eef3f7',.75],['opp','OPPOSITION','#6f7b88',.4],['none','OTHER / UNPLACED','#3a4149',.4]];
@@ -1403,7 +1407,7 @@ $('#mode').addEventListener('change',e=>setMode(e.target.value));
 function setInd(k){S.ind=k;$('#ind').value=k;try{localStorage.setItem('atlas-ind',k)}catch(x){}drawPolys();renderFilters();renderList();$('#list').scrollTop=0;blip(880,.04)}
 $('#ind').addEventListener('change',e=>setInd(e.target.value));
 $('#card').addEventListener('click',e=>{const b=e.target.closest('[data-ppind]');if(!b)return;const t=$('#card').scrollTop;if(S.mode!=='econ')setMode('econ');setInd(b.dataset.ppind);$('#card').scrollTop=t});
-$('#list').addEventListener('toggle',e=>{if(e.target.matches('[data-ppc]'))S.ppOpen=e.target.open},true);
+$('#list').addEventListener('toggle',e=>{if(e.target.dataset.cmti)(S.cmtOpen=S.cmtOpen||{})[e.target.dataset.cmti]=e.target.open;if(e.target.matches('[data-ppc]'))S.ppOpen=e.target.open},true);
 try{const i=localStorage.getItem('atlas-ind');if(i&&IND[i]){S.ind=i;$('#ind').value=i}}catch(e){}
 
 /* ---------- ALLIANCES ---------- */
@@ -1645,7 +1649,7 @@ function sancLegend(){if(!SANC||SANC.failed)return '';const c=SANC.senders.map(s
 const sancDots=F=>`<span class="sdots">${F.map(id=>`<i style="background:${sancSender(id).colour}" title="${esc(sancSender(id).name)}"></i>`).join('')}</span>`;
 function renderSancList(){if(!SANC){loadSanc();return '<div class="empty">Loading sanctions data…</div>'}if(SANC.failed)return NOINFO;const y=S.sanc.year,
   L=Object.keys(SANC.byN).map(n=>[n,sancState(n,y)]).filter(([n,F])=>F.length&&S.byName[n]).sort((a,b)=>b[1].length-a[1].length||a[0].localeCompare(b[0]));
- return `<div class="allyhd"><span>WHO SANCTIONS · AS OF <em class="ayr">${y}</em></span></div>`+SANC.senders.map(s=>{const on=S.sanc.shown.has(s.id);
+ return cmtIntro('sanctions',!mobile())+`<div class="allyhd"><span>WHO SANCTIONS · AS OF <em class="ayr">${y}</em></span></div>`+SANC.senders.map(s=>{const on=S.sanc.shown.has(s.id);
   return `<div class="grp${on?'':' off'}${S.sanc.sel===s.id?' sel':''}" style="--c:${s.colour}"><button class="tg" data-sanc-t="${s.id}" aria-pressed="${on}" aria-label="Show ${esc(s.name)} sanctions on the globe"></button><button class="gn" data-sanc-g="${s.id}"><span>${esc(s.name)}</span><small>${sancTargets(s.id,y).length||'—'}</small></button></div>`}).join('')+
   `<div class="aset">COUNTRIES WITH A PROGRAMME · ${L.length}</div>`+(L.length?L.map(([n,F])=>`<button class="sctry${S.country===n?' on':''}" data-country="${esc(n)}"><span>${esc(n)}</span>${sancDots(F)}</button>`).join(''):'<div class="empty" style="padding:4px 14px">None from the lists shown.</div>')}
 /* ---- programme rows, shared by the country tab and the sender dashboard ---- */
@@ -1673,7 +1677,7 @@ function sancRenderSender(){const s=sancSender(S.sanc.sel);if(!s)return;const y=
  <div class="facts"><span>SEAT <b>${esc(s.seat.city)}</b></span><span>COUNTRIES · ${y} <b>${sancTargets(s.id,y).length}</b></span></div>
  <p class="gpur">${esc(s.purpose||'')}${s.purposeSrc?' '+sancSrc(s.purposeSrc):''}</p>
  <div class="lbl">COUNTRIES WITH A PROGRAMME OVER TIME · FOLLOWS THE TIMELINE</div><canvas class="chart" aria-label="Countries with a programme by year"></canvas>
- <div class="lbl">IN FORCE · ${y}</div>${cur.map(r=>sancRow(r,{country:true})).join('')||'<div class="empty">None.</div>'}
+ ${cmtFor('sanctions',s.id)}<div class="lbl">IN FORCE · ${y}</div>${cur.map(r=>sancRow(r,{country:true})).join('')||'<div class="empty">None.</div>'}
  ${past.length?`<div class="lbl">ENDED BY ${y}</div>${past.map(r=>sancRow(r,{country:true})).join('')}`:''}
  ${T.length?`<div class="lbl">WORLDWIDE PROGRAMMES · NOT ON THE MAP</div>${T.map(t=>`<div class="trt"><span><b>${esc(t.name)}</b><small>${esc(t.note||'')} ${sancSrc(t.src)}</small></span><em>${t.from?'since '+yr4(t.from):''}</em></div>`).join('')}`:''}
  ${gap?`<div class="lbl">GAPS</div><div class="dim">${esc(gap)}</div>`:''}
@@ -1742,7 +1746,7 @@ function unFilter(){const u=S.un,tok=++UN.tok,q=unFold(u.q).trim(),W=q.split(/\s
 const unBar=r=>{const n=r.n,t=Math.max(n.reduce((a,b)=>a+b,0),r.veto?r.d<'1966'?11:15:1);return `<span class="unb" aria-hidden="true">${[...'YNAX'].map((k,i)=>n[i]?`<i style="width:${100*n[i]/t}%;background:${UN_V[k][1]}"></i>`:'').join('')}</span>`};
 const unItem=r=>`<button class="item uni${r.id===S.un.id?' on':''}" data-un="${esc(r.id)}"${r.id===S.un.id?' aria-current="true"':''}><span class="unt">${esc(r.t)}</span><span class="unm"><span>${esc(unSym(r))}</span><span>${unDate(r.d)}</span>${r.veto?'<em>VETOED</em>':`<b title="Yes – no – abstained">${r.n.slice(0,3).join('–')}</b>`}</span>${unBar(r)}</button>`;
 const unMoreBtn=()=>{const l=UN.hit.length-S.un.show;return l>0?`<button class="btn unmore" data-unmore>Show ${Math.min(50,l)} more of ${unN(l)}</button>`:''};
-function unList(){if(UN.failed)return NOINFO;if(!UN.rows.length){unLoad();return '<div class="empty" style="padding:18px 14px">Loading UN votes…</div>'}const u=S.un,L=UN.hit;let h='';
+function unList(){if(UN.failed)return NOINFO;if(!UN.rows.length){unLoad();return '<div class="empty" style="padding:18px 14px">Loading UN votes…</div>'}const u=S.un,L=UN.hit;let h=u.q||u.body||u.veto||u.day?'':cmtIntro('unvotes',false);
  if(u.day){const p=unDayStep(-1),n=unDayStep(1);h+=`<div class="und"><button data-unday="${p||''}"${p?'':' disabled'} aria-label="Previous day with votes">‹</button><b>${unDate(u.day).toUpperCase()}<small>${L.length} recorded ${L.length===1?'vote':'votes'}</small></b><button data-unday="${n||''}"${n?'':' disabled'} aria-label="Next day with votes">›</button><button data-unday="" aria-label="Show every day">×</button></div>`}
  else h+=`<div class="unh"><span>${unN(L.length)} ${L.length===1?'VOTE':'VOTES'}${UN.done?'':' SO FAR'}</span><button data-unsort>${u.old?'Oldest first':'Newest first'} ⇅</button></div>`;
  return h+(L.length?L.slice(0,u.show).map(unItem).join('')+unMoreBtn():`<div class="empty" style="padding:18px 14px">${UN.done?'No recorded vote matches.':'Searching…'}</div>`)+
@@ -1763,6 +1767,9 @@ const unWho=(i,d)=>{const {n,l}=unName(i,d);return n?`<button class="lnk" data-c
 const unAnd=L=>L.length<2?L.join(''):L.slice(0,-1).join(', ')+' and '+L[L.length-1];
 /* that day's votes in the order they are listed by number */
 const unDay=r=>[...UN.days.get(r.d)].reverse();
+/* the commentary on a vote's subject: the US blockade of Cuba, Palestine, the veto; a second one is folded */
+const UN_CMT={cuba:['The blockade of Cuba',r=>/embargo/i.test(r.t)&&/Cuba/.test(r.t)],palestine:['Palestine',r=>/Palestin|occupied (Arab|Palestinian|Syrian)? ?territor/i.test(r.t)||r.sub.some(i=>/^PALESTIN|^TERRITORIES OCCUPIED BY ISRAEL/.test(UN.meta.subjects[i]))],veto:['The veto',r=>!!r.veto]};
+function unCmt(r){return Object.keys(UN_CMT).filter(k=>UN_CMT[k][1](r)).map(k=>[k,cmtFor('unvotes',k)]).filter(q=>q[1]).map(([k,c],i)=>i?`<details class="ppc"><summary>Socialist commentary: ${UN_CMT[k][0]}</summary>${c}</details>`:c).join('')}
 function unCardHTML(r){const s=UN.votes.get(r.id),D=unDay(r),j=D.indexOf(r),part=s&&s.includes('?'),pv=(k,l,t)=>{const q=D[k];return `<button class="btn" data-ungo="${q?esc(q.id):''}" data-unk="${l}"${q?` title="${esc(q.t)}"`:' disabled'}>${t}</button>`};
  let h=`<div class="cat" style="--c:var(--dim)">${UN_BODY[r.b].toUpperCase()}</div><h2>${esc(r.t)}</h2><div class="coord">${esc(unSym(r))} · ${unDate(r.d)}</div>
  <div class="unres"><b>${r.veto?'Vetoed':'Adopted'}</b>${r.veto?` by ${unAnd(r.veto.map(i=>esc(unName(i,r.d).l)))}`:''}</div>${unBar(r)}
@@ -1772,6 +1779,7 @@ function unCardHTML(r){const s=UN.votes.get(r.id),D=unDay(r),j=D.indexOf(r),part
  h+=`<div class="unnav">${pv(j-1,'p','‹ Previous')}<span>${D.length>1?`${j+1} of ${D.length} that day`:'Only recorded vote that day'}</span>${pv(j+1,'n','Next ›')}</div>`;
  h+=`<div class="lbl">WHO VOTED WHAT</div>`+(s?[...'YNAX?'].map(k=>{const L=[...s].flatMap((c,i)=>c===k?[i]:[]);return L.length?`<details class="unl" style="--c:${UN_V[k][1]}"${L.length<=20?' open':''}><summary><i></i>${UN_V[k][0]}<b>${L.length}</b></summary><p>${L.map(i=>unWho(i,r.d)).join(', ')}</p></details>`:''}).join(''):UN.bad?NOINFO:'<div class="empty">Loading the roll call…</div>');
  const kv=(k,v)=>v?`<div class="kv"><span>${k}</span><b style="font-weight:500">${v}</b></div>`:'';
+ h+=unCmt(r);
  h+=`<div class="lbl">RECORD</div>`+kv('Draft',esc(r.dr.split('|').join(', ')))+kv('Meeting',esc(r.m))+kv('Session',esc(unSes(r.s)))+kv('Agenda item',r.ag<0?'':esc(UN.meta.agendas[r.ag]))+kv('That day',`<button class="lnk" data-unall="${r.d}">all ${D.length>1?D.length+' votes':'votes'} of ${unDate(r.d)}</button>`);
  if(r.sub.length)h+=`<div class="lbl">SUBJECTS</div><div class="cts">${r.sub.map(i=>`<button class="ct" data-unsub="${esc(UN.meta.subjects[i])}" title="Search this subject">${esc(UN.meta.subjects[i])}</button>`).join('')}</div>`;
  return h+`<div class="lbl">SOURCE</div><div class="src"><a href="${esc(r.url||'https://digitallibrary.un.org/record/'+r.id)}" target="_blank" rel="noopener">${r.veto?'Record of the meeting':'UN Digital Library record'}<span>open ↗</span></a></div>

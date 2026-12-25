@@ -1,5 +1,5 @@
 """Build site/data/commentary/{conflicts,alliances,politics,economy}.json entries from pipelines/commentary/texts/*.txt.
-A text file holds blocks: '## conflicts|alliances <id>' or '## politics <country name>' (facts/gov-<country-name>.json) or '## economy <topic>' (facts/eco-<topic>.json) or '## bases <overview | owner>' (facts/bases-<owner>.json) then paragraphs. Citations: {n} = entry n of facts/<id>.json,
+A text file holds blocks: '## conflicts|alliances <id>' or '## politics <country name>' (facts/gov-<country-name>.json) or '## economy <topic>' (facts/eco-<topic>.json) or '## bases <overview | owner>' (facts/bases-<owner>.json) or '## sanctions <overview | sender id>' (facts/sanc-<id>.json) or '## unvotes <overview | cuba | palestine | veto>' (facts/un-<id>.json) then paragraphs. Citations: {n} = entry n of facts/<id>.json,
 {other-id:n} = entry n of another fact file, {t:key} = theory.json. They are numbered in order of first use.
 Usage: python3 pipelines/commentary/build.py [--date YYYY-MM-DD]"""
 import glob
@@ -10,8 +10,8 @@ import sys
 from datetime import date
 
 P = 'pipelines/commentary/'
-KINDS = ('conflicts', 'alliances', 'politics', 'economy', 'bases')
-SLUG = {'politics': 'gov-', 'economy': 'eco-', 'bases': 'bases-'}
+KINDS = ('conflicts', 'alliances', 'politics', 'economy', 'bases', 'sanctions', 'unvotes')
+SLUG = {'politics': 'gov-', 'economy': 'eco-', 'bases': 'bases-', 'sanctions': 'sanc-', 'unvotes': 'un-'}
 D = sys.argv[sys.argv.index('--date') + 1] if '--date' in sys.argv else date.today().isoformat()
 TH = json.load(open(P + 'theory.json'))
 FC = {}
@@ -52,6 +52,8 @@ def main():
     ids = {'conflicts': {c['id'] for c in json.load(open('site/data/conflicts.json'))['conflicts']},
            'alliances': {g['id'] for g in json.load(open('site/data/alliances.json'))['groups']},
            'politics': set(json.load(open('site/data/politics.json'))['countries']),
+           'sanctions': {'overview'} | {s['id'] for s in json.load(open('site/data/sanctions.json'))['senders']},
+           'unvotes': {'overview', 'cuba', 'palestine', 'veto'},
            'economy': {'ineq', 'labour', 'social', 'climate'},
            'bases': {'overview'} | (set(json.load(open(B))['owners']) if os.path.exists(B := 'site/data/bases.json') else set())}
     for f in sorted(glob.glob(P + 'texts/*.txt')):

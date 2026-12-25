@@ -1,0 +1,126 @@
+[
+ {
+  "kind": "fact",
+  "claim": "The 1945 Yalta formula proposed that Security Council decisions on all other matters need an affirmative vote of seven members including the concurring votes of the permanent members.",
+  "name": "Office of the Historian: Foreign Relations of the United States, 1945, Malta, Document 357",
+  "date": "1945",
+  "url": "https://history.state.gov/historicaldocuments/frus1945Malta/d357",
+  "passage": "Decisions of the Security Council on all other matters should be made by an affirmative vote of seven members including the concurring votes of the permanent members"
+ },
+ {
+  "kind": "fact",
+  "claim": "The United States vetoed a Security Council draft demanding a permanent Gaza ceasefire on 18 September 2025, its latest veto on Gaza, after five earlier ones.",
+  "name": "UN News: Security Council: US votes against resolution on Gaza ceasefire",
+  "date": "2025-09-18",
+  "url": "https://news.un.org/en/story/2025/09/1165881",
+  "passage": "Since then, the US has vetoed five other resolutions calling for a ceasefire, most recently in June."
+ },
+ {
+  "kind": "fact",
+  "claim": "Russia vetoed a Security Council draft on 25 February 2022 that would have demanded it stop its attack on Ukraine, while 11 members voted in favour and China, India and the United Arab Emirates abstained.",
+  "name": "UN News: Russia blocks Security Council action on Ukraine",
+  "date": "2022-02-26",
+  "url": "https://news.un.org/en/story/2022/02/1112802",
+  "passage": "While 11 of the Council’s 15 members voted in favour of the text, China India, and the United Arab Emirates abstained."
+ },
+ {
+  "kind": "fact",
+  "claim": "Russia and China vetoed a Bahrain-drafted Security Council resolution on the Strait of Hormuz on 7 April 2026, which 11 members supported; China's envoy Fu Cong said adopting it would have sent the wrong message.",
+  "name": "Al Jazeera: Russia and China block UN resolution on Strait of Hormuz",
+  "date": "2026-04-07",
+  "url": "https://aljazeera.com/news/2026/4/7/russia-and-china-block-un-resolution-on-strait-of-hormuz",
+  "passage": "China’s UN envoy Fu Cong said adopting such a draft when the US was threatening the survival of a civilisation would have sent the wrong message."
+ },
+ {
+  "kind": "fact",
+  "claim": "Russia and China vetoed a US-drafted Security Council resolution on 17 September 2026 that would have extended the mandate of the Iran sanctions monitoring panel of experts.",
+  "name": "The National: Russia and China veto US draft to extend UN monitoring of Iran sanctions",
+  "date": "2026-09-17",
+  "url": "https://www.thenationalnews.com/news/us/2026/09/17/russia-and-china-veto-us-draft-to-extend-un-monitoring-of-iran-sanctions/",
+  "passage": "Russia and China vetoed a US-drafted UN Security Council resolution to extend the mandate of a panel monitoring Iran sanctions"
+ },
+ {
+  "kind": "fact",
+  "claim": "The African Union still calls for at least two permanent seats on the Security Council with full prerogatives, including the veto while it exists, as the AU chairperson said in 2026.",
+  "name": "African Union: AUC Chairperson reaffirmed Africa's united & principled position on UN Security Council reform",
+  "date": "2026",
+  "url": "https://au.int/en/node/46373",
+  "passage": "Africa continues to call for no fewer than two permanent seats with full prerogatives, including the veto while it exists"
+ },
+ {
+  "kind": "theory",
+  "claim": "Tricontinental argues that while five veto-holding powers decide questions of war and sanctions for all of humanity, Asia, Africa and Latin America are left asking permission, so the UN must change.",
+  "name": "Tricontinental: The UN Must Change to Serve the World: The Nineteenth Asia Newsletter (2026)",
+  "date": "2026",
+  "url": "https://thetricontinental.org/asia/newsletter-the-un-must-change/",
+  "passage": "While five veto-holding powers decide questions of war and sanctions for all of humanity, Asia, Africa, and Latin America are left asking permission"
+ },
+ {
+  "kind": "vote",
+  "claim": "The United States vetoed 38 drafts on Palestine and the territories Israel occupies, up to 30 October 2026.",
+  "name": "United Nations: list of Security Council vetoes",
+  "date": "2026-10-30",
+  "url": "https://psdata.un.org/dataset/DPPA-SCVETOES",
+  "check": {
+   "vetoes": "United States",
+   "count": 38,
+   "to": "2026-10-30",
+   "title": "Palestin|occupied Arab"
+  },
+  "by": "main"
+ },
+ {
+  "kind": "vote",
+  "claim": "The United States vetoed 20 drafts on South Africa, Namibia and Rhodesia.",
+  "name": "United Nations: list of Security Council vetoes",
+  "date": "2026-10-30",
+  "url": "https://psdata.un.org/dataset/DPPA-SCVETOES",
+  "check": {
+   "vetoes": "United States",
+   "count": 20,
+   "title": "South Africa|Namibia|southern Africa|Rhodesia"
+  },
+  "by": "main"
+ },
+ {
+  "kind": "vote",
+  "claim": "Britain vetoed 24 drafts on South Africa, Namibia and Rhodesia.",
+  "name": "United Nations: list of Security Council vetoes",
+  "date": "2026-10-30",
+  "url": "https://psdata.un.org/dataset/DPPA-SCVETOES",
+  "check": {
+   "vetoes": "United Kingdom",
+   "count": 24,
+   "title": "South Africa|Namibia|southern Africa|Rhodesia"
+  },
+  "by": "main"
+ },
+ {
+  "kind": "vote",
+  "claim": "Russia has vetoed six drafts on Ukraine since 2014.",
+  "name": "United Nations: list of Security Council vetoes",
+  "date": "2026-10-30",
+  "url": "https://psdata.un.org/dataset/DPPA-SCVETOES",
+  "check": {
+   "vetoes": "Russia",
+   "count": 6,
+   "from": "2014",
+   "to": "2026-10-30",
+   "title": "Ukraine"
+  },
+  "by": "main"
+ },
+ {
+  "kind": "vote",
+  "claim": "China (the People’s Republic) has vetoed 22 drafts.",
+  "name": "United Nations: list of Security Council vetoes",
+  "date": "2026-10-30",
+  "url": "https://psdata.un.org/dataset/DPPA-SCVETOES",
+  "check": {
+   "vetoes": "China",
+   "count": 22,
+   "to": "2026-10-30"
+  },
+  "by": "main"
+ }
+]
