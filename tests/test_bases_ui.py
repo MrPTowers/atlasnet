@@ -112,7 +112,7 @@ def test_country_tab_and_links(page):
     tabs = page.eval_on_selector_all('#card .tab', 'L=>L.map(e=>{const r=e.getBoundingClientRect();return [r.left,r.right,r.top]})')
     box = page.locator('#card').bounding_box()
     assert page.evaluate('[...document.querySelectorAll("#card .tab")].every(e=>e.scrollWidth<=e.clientWidth+1)')  # no name wider than its tab
-    assert len(tabs) == 7 and max(x[1] for x in tabs) <= box['x'] + box['width'] + 1 and len({x[2] for x in tabs}) == 1
+    assert len(tabs) == 9 and max(x[1] for x in tabs) <= box['x'] + box['width'] + 1 and len({x[2] for x in tabs}) == 2   # two rows of five
     page.evaluate("document.querySelector('#card [data-base=us-a]').click()")
     page.wait_for_function("document.querySelector('#card h2').textContent==='Base us-a'")
     page.evaluate("document.querySelector('#card [data-owner]').click()")

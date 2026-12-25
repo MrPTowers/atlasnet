@@ -5,7 +5,7 @@
 # At most 3 browser parts at once; a part stops after LIMIT seconds (default 170). Logs: tests/shots/log/. Exit 1 if a part fails.
 cd "$(dirname "$0")/.." || exit 1
 PY=.venv/bin/python; [ -x "$PY" ] || PY=python3
-[ "$1" = quick ] && set -- test_monthly test_imf_fetch test_mil_merge test_calendar_status test_news_pipeline test_alliances_pipeline test_arms_pipeline test_conflicts_pipeline test_conflicts_v2_pipeline
+[ "$1" = quick ] && set -- test_monthly test_imf_fetch test_mil_merge test_calendar_status test_news_pipeline test_alliances_pipeline test_arms_pipeline test_conflicts_pipeline test_conflicts_v2_pipeline test_trade_pipeline test_sanctions_pipeline test_unvotes_pipeline
 "$PY" -c 'import pytest' 2>/dev/null || { echo 'pytest is missing: run bash tests/setup.sh first'; exit 1; }
 [ $# -gt 0 ] || { sed -n 2,5p "$0"; exit 1; }
 D=tests/shots/log; mkdir -p "$D"

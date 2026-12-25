@@ -359,7 +359,7 @@ def tab(pg, name, year=2026):
 def test_tab_present_all_modes(browser):
     pg = boot(browser)
     pg.evaluate('()=>openCountry("Turkey",false)')
-    assert pg.eval_on_selector_all('#card [data-tab]', 'e=>e.map(x=>x.dataset.tab)') == ['news', 'economy', 'politics', 'alliances', 'conflict', 'bases', 'trade']
+    assert pg.eval_on_selector_all('#card [data-tab]', 'e=>e.map(x=>x.dataset.tab)') == ['news', 'economy', 'politics', 'alliances', 'sanctions', 'conflict', 'bases', 'trade', 'un']
     pg.click('#card [data-tab="alliances"]')
     pg.wait_for_function('()=>document.querySelectorAll("#card .amem").length>0', timeout=20000)
     assert pg.errors == []
@@ -433,7 +433,7 @@ def test_click_survives_year_step(apage):
 
 def test_tab_click_survives_year_step(apage):
     tab(apage, 'Turkey', 1960)
-    apage.wait_for_timeout(800)  # the side panel may still be sliding in
+    apage.wait_for_timeout(4000)  # the side panel may still be sliding in
     b = apage.locator('#card [data-tab="news"]').bounding_box()
     apage.mouse.move(b['x'] + b['width'] / 2, b['y'] + b['height'] / 2)
     apage.mouse.down()
