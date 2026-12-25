@@ -14,7 +14,7 @@ Written 2026-12-24, so that a new chat can go on without the old one. `CLAUDE.md
 | --- | --- | --- |
 | Monday 2026-12-28, 9:00 AM | first weekly conflicts check | review its pull request with MrPTowers; only they decide on merging. Check that it has no credit line |
 | Friday 2027-01-01, 9:00 AM | first monthly politics and calendar run | never run in the cloud before: read its log, commit and issue |
-| Friday 2027-01-15, 9:00 AM | monthly economy run | look at its report |
+| Friday 2027-01-15, 9:00 AM | monthly economy run, now with ship traffic | look at its report |
 
 The politics run lists commentary texts that no longer fit the government in office. They are rewritten in a chat with MrPTowers, by `pipelines/commentary/POSITIONS.md`.
 
@@ -23,7 +23,7 @@ The politics run lists commentary texts that no longer fit the government in off
 Ask MrPTowers before starting any of these:
 
 - **Economic organisations** globe mode (reuses the Alliances engine): the last planned phase.
-- A scheduled refresh for ship traffic (Trade routes) and for the policy rates that aren't from the BIS.
+- A scheduled refresh for the policy rates that aren't from the BIS.
 - Deleting the first-generation policy-rate files (`pipelines/economy/make_rate_jobs.py`, `RATES.md`, `unions_to_extra.py`).
 - Data gaps, each listed in its issue: #4, #5, #9, #10, #13, #14, #15, #16, #17.
 

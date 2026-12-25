@@ -82,6 +82,16 @@ def test_calendar_check():
     assert C.calendar(CAL, n)[0]
 
 
+def test_ship_traffic(monkeypatch, tmp_path):
+    old = json.load(open(R / 'site/data/trade-traffic.json', encoding='utf-8'))
+    new = copy.deepcopy(old); new['points']['suez']['now'] = old['points']['suez']['now'] / 2
+    assert len(E.compare_traffic(old, old)) == 1 and 'suez' in E.compare_traffic(old, new)[1]
+    monkeypatch.setattr(E, 'W', tmp_path)
+    monkeypatch.setattr(E, 'run', lambda name, *a: (tmp_path / 'traffic.log').write_text('PortWatch: down') and False)
+    ok, lines = E.traffic()  # a failure keeps the published file and is reported
+    assert not ok and 'PortWatch: down' in lines[0]
+
+
 def test_economy_limits():
     assert E.compare(ECO, ECO)[0] == [] and E.compare_people(PPL, PPL)[0] == []
     n = copy.deepcopy(ECO); names = [c for c in n['countries'] if 'gdp' in n['countries'][c]['s']]

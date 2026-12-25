@@ -1,13 +1,14 @@
-"""Monthly economy refresh: site/data/economy.json and people.json, from the official databases, no research needed.
+"""Monthly economy refresh: site/data/economy.json, people.json and trade-traffic.json, from the official databases, no research needed.
 
   python3 pipelines/monthly/economy.py [--minutes 12] [--no-fetch] [--dry]
 
-Downloads into raw/monthly/ (git-ignored), builds both files next to the published ones, compares them and writes
+Downloads into raw/monthly/ (git-ignored), builds the files next to the published ones, compares them and writes
 raw/monthly/economy.md. Exit 0 = the new files are in site/data; 3 = a safety limit was passed, the new files are
 in raw/monthly/ only (open a pull request, see ECONOMY.md); 1 = a source or a step failed, nothing changed.
 --minutes = time for UN Comtrade, which throttles; reporters it doesn't reach keep their published figures.
 The World Inequality Database (987 MB) and three ILOSTAT files need a browser or a big download: those five
 indicators are kept as published.
+Ship traffic (IMF PortWatch) never stops the run: if it fails, the published file stays and economy.md says so.
 """
 import argparse
 import json
@@ -112,6 +113,25 @@ def compare_people(old, new):
     return stop, L
 
 
+def compare_traffic(old, new):
+    """Report lines for two trade-traffic.json files."""
+    L = [f'- ships counted up to {old["asOf"]} -> {new["asOf"]}']
+    for k, q in new['points'].items():
+        p = old['points'].get(k)
+        if p and p['now'] and not .67 <= q['now'] / p['now'] <= 1.5:
+            L.append(f'- {k}: {p["now"]} -> {q["now"]} ships a day (2023: {q["base"]})')
+    return L
+
+
+def traffic():
+    """Ship traffic into raw/monthly/trade-traffic.json: (refreshed?, report lines)."""
+    new = W / 'trade-traffic.json'
+    shutil.copy(SITE / 'trade-traffic.json', new)  # traffic.py takes the 2023 averages from the file it replaces
+    if not run('traffic', ROOT / 'pipelines/trade/traffic.py', '--out', new):
+        return False, ['- **not refreshed**, the published figures stay: ' + ((W / 'traffic.log').read_text(encoding='utf-8').strip().splitlines() or ['no message'])[-1]]
+    return True, compare_traffic(*(json.loads(p.read_text(encoding='utf-8')) for p in (SITE / 'trade-traffic.json', new)))
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--minutes', type=float, default=12); ap.add_argument('--no-fetch', action='store_true'); ap.add_argument('--dry', action='store_true')
@@ -138,15 +158,18 @@ def main():
     s1, r1 = compare(L(SITE / 'economy.json'), L(eco))
     s2, r2 = compare_people(L(SITE / 'people.json'), L(ppl))
     stop = s1 + s2
+    ships, r3 = traffic()
     r1 += [f'- not refreshed, the published figures stay: {x}' for x in held]
     (W / 'economy.md').write_text('\n'.join(['## Safety limits', *(['**Passed, not applied:**', *('- ' + s for s in stop)] if stop else ['None passed.']),
-                                             '', '## Economy', *r1, '', '## People & planet', *r2, '']), encoding='utf-8')
+                                             '', '## Economy', *r1, '', '## People & planet', *r2, '', '## Ship traffic', *r3, '']), encoding='utf-8')
     print((W / 'economy.md').read_text(encoding='utf-8')[:6000])
     if stop:
         print('STOP: a safety limit was passed; nothing was written to site/')
         return 3
     if not a.dry:
         shutil.copy(eco, SITE / 'economy.json'); shutil.copy(ppl, SITE / 'people.json')
+        if ships:
+            shutil.copy(W / 'trade-traffic.json', SITE / 'trade-traffic.json')
         print('written to site/data')
     return 0
 
