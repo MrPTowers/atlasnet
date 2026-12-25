@@ -23,7 +23,6 @@ The politics run lists commentary texts that no longer fit the government in off
 Ask MrPTowers before starting any of these:
 
 - **Economic organisations** globe mode (reuses the Alliances engine): the last planned phase.
-- **For MrPTowers, before 15 January:** in the monthly economy task, step 6, add `data/trade-traffic.json` to the files for the live page. Until then the run updates ship traffic on main only.
 - A scheduled refresh for the policy rates that aren't from the BIS.
 - Deleting the first-generation policy-rate files (`pipelines/economy/make_rate_jobs.py`, `RATES.md`, `unions_to_extra.py`).
 - Data gaps, each listed in its issue: #4, #5, #9, #10, #13, #14, #15, #16, #17.
