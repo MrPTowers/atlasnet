@@ -6,6 +6,7 @@ import json
 import re
 import subprocess
 import sys
+import time
 import unicodedata
 
 from pipelines.boriken import econ_texts as ET
@@ -302,7 +303,7 @@ def check():
         P = dict(zip(urls, map(n, x.map(page, urls))))
     for u in urls:
         if len(P[u]) < 1000:                 # a refusal or a slow answer: once more, alone
-            P[u] = n(page(u))
+            time.sleep(1.5); P[u] = n(page(u))
     shut = [u for u in urls if P[u].startswith('justamoment')]
     bad = [(k, len(P[u])) for k, (u, _, q) in SRC.items() if q and u not in shut and n(q) not in P[u]]
     print(len(SRC), 'sources; passage not found:', bad or 'none', '; closed to scripts (open by hand):', shut or 'none')

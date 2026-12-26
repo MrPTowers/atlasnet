@@ -22,6 +22,7 @@ One day of 5 to 8 stories about Puerto Rico, every text in Spanish and English. 
 - Not allowed: CiberCuba, AI summaries, social media posts as the only source. State media only as what that government says.
 - Plain `curl` or WebFetch. A site that refuses is left alone: no caches, mirrors or tricks.
 - Open feeds: metro.pr/arc/outboundfeeds/rss/, periodismoinvestigativo.com/feed/, claridadpuertorico.com/feed/, eyboricua.com/feed/, esnoticiapr.com/feed/, radioisla.tv/feed/, bandera.org/feed/.
+- `python3 -m pipelines.boriken.news.look feeds <from> <to> [regex]` lists the headlines of the open feeds (NotiCel's is noticel.com/feed/); `... look read <url>` prints an article's text.
 - **Every source carries `quote`**: a passage of 8 to 40 words copied word for word from the page, holding the main fact or figure. Start the quote where the sentence starts, so that no "whether", "alleges" or "according to" is lost. `check.py` looks for it on the page.
 
 ## Accuracy

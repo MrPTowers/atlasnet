@@ -9,7 +9,7 @@ from pathlib import Path
 import pytest
 
 B = Path(__file__).resolve().parent.parent / 'boriken'
-MODES = ('gov', 'status', 'mayors', 'leg', 'power', 'econ', 'debt', 'land')
+MODES = ('news', 'gov', 'status', 'mayors', 'leg', 'power', 'econ', 'work', 'debt', 'land')
 load = lambda f: json.loads((B / 'data' / f).read_text())
 
 
@@ -119,6 +119,66 @@ def test_data_land():
     assert '16.2%' in load('texts.json')['explain']['protected'][0]['a']['es'] and '26 lugares' in es
 
 
+def test_data_work():
+    w, m, t = load('work.json'), load('map.json')['mun'], load('texts.json')
+    assert set(w['mun']) == set(m) and w['pr']['jobs'] == 947557 and w['pr']['pay'] == 700
+    placed = sum(x['jobs'] or 0 for x in w['mun'].values())
+    assert .99 < placed / w['pr']['jobs'] <= 1                   # a few jobs have no municipality
+    cmt = t['commentary']['work-jobs']['text']['en']
+    pay = {n: x['pay'] for n, x in w['mun'].items() if x['pay']}
+    assert max(pay, key=pay.get) == 'Juncos' and min(pay, key=pay.get) == 'Las Marías'
+    assert f"${pay['Juncos']:,}" in cmt and f"${pay['Las Marías']}" in cmt
+
+
+def test_data_union_votes():
+    d, m = load('unionvotes.json'), load('map.json')['mun']
+    v = d['votes'] if isinstance(d, dict) else d
+    assert all(x['m'] is None or x['m'] in m for x in v) and len({json.dumps(x) for x in v}) == len(v)
+    for x in v:                                                  # the result fits the count
+        yes = max([u[1] for u in x['u']], default=0)
+        assert x['o'] in ('won', 'lost', 'unk')
+        if x['o'] == 'won':
+            assert yes > x['a'], x
+        if x['o'] == 'lost' and len(x['u']) == 1:
+            assert yes <= x['a'], x
+    won = sum(x['o'] == 'won' for x in v)
+    for l, s in (('es', f'{won} de {len(v)}'), ('en', f'{won} times out of {len(v)}')):
+        assert s in load('texts.json')['commentary']['work-unions']['text'][l]
+
+
+def test_data_work_texts():
+    w, m = load('texts.json')['work'], load('map.json')['mun']
+    f = w['fights']
+    assert set(w['topic']) == {'jobs', 'unions', 'fights', 'rights'} and len({x['id'] for x in f}) == len(f) >= 25
+    for x in f:
+        assert re.fullmatch(r'\d{4}(-\d\d){0,2}', x['d']) and x['o'] in ('won', 'part', 'lost', 'open', 'unk') and (x['m'] is None or x['m'] in m) and x['src'], x['id']
+    for x in f + w['unions'] + [i for g in w['rights'] for i in g['items']]:
+        assert x['src'] and all(s['url'].startswith('https://') for s in x['src'])
+
+
+def test_data_news():
+    from pipelines.boriken.news.check import validate
+    from pipelines.boriken.news.merge import merge
+    d, m = load('news.json'), load('map.json')['mun']
+    both(d)
+    assert d['days'] and [x['date'] for x in d['days']] == sorted({x['date'] for x in d['days']}, reverse=True)
+    assert all(n in m for x in d['days'] for s in x['stories'] for n in s['mun'])
+    f = max((B.parent / 'pipelines/boriken/news/work').glob('*.json'))
+    raw = f.read_text()
+    assert not validate(json.loads(raw), m)
+    def broken(change):
+        x = json.loads(raw)
+        change(x)
+        return validate(x, m)
+    assert broken(lambda x: x['stories'][0]['headline'].pop('en'))
+    assert broken(lambda x: x['stories'][0].update(mun=['Miami']))
+    assert broken(lambda x: x['stories'][0].update(sources=[]))
+    assert broken(lambda x: x['stories'][0].update(cat='sport'))
+    old = {'days': [{'date': f'2026-12-{i}', 'stories': []} for i in range(24, 15, -1)]}
+    new = merge(old, json.loads(raw), 'now')['days']
+    assert len(new) == 7 and new[0]['date'] == f.stem and 'quote' not in json.dumps(new[0])
+
+
 class Quiet(http.server.SimpleHTTPRequestHandler):
     def log_message(self, *a):
         pass
@@ -141,9 +201,13 @@ def browser():
         b.close()
 
 
-def boot(browser, site, w, h, touch=False, hash='', locale='es'):
+def boot(browser, site, w, h, touch=False, hash='#gobernacion', init=None, block=None):
     c = browser.new_context(viewport={'width': w, 'height': h}, has_touch=touch, is_mobile=touch)
     c.route('**/fonts.g*/**', lambda r: r.abort())
+    if init:
+        c.add_init_script(init)
+    if block:
+        c.route(block, lambda r: r.fulfill(status=404))
     p = c.new_page()
     p.errs = []
     p.on('pageerror', lambda e: p.errs.append(str(e)))
@@ -153,6 +217,11 @@ def boot(browser, site, w, h, touch=False, hash='', locale='es'):
 
 
 VIEWS = {'desktop': (1440, 860, False), 'phone': (390, 844, True)}
+
+
+@pytest.fixture(params=VIEWS)
+def view(request):
+    return request.param
 
 
 @pytest.fixture(params=VIEWS)
@@ -180,7 +249,7 @@ def test_every_mode_in_both_languages(page):
             t = panel(page)
             assert 'undefined' not in t and 'NaN' not in t and '[object' not in t and len(t) > 200, (lang, m)
             assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), (lang, m)
-            assert page.locator('#panel .cmt').count() >= 1, (lang, m)
+            assert m == 'news' or page.locator('#panel .cmt').count() >= 1, (lang, m)
     assert page.evaluate("localStorage.getItem('boriken-lang')") == 'en'
 
 
@@ -369,3 +438,73 @@ def test_desktop_uncited_commentary_is_hidden(browser, site):
     assert p.locator('.cmt').count() >= 1
     p.evaluate("() => { __bor.D().texts.commentary.gov.text.es += ' [99]'; __bor.render(); }")
     assert p.locator('.cmt').count() == 0
+
+def test_news(browser, site, view):
+    p = boot(browser, site, *VIEWS[view], hash='')
+    n = len(load('news.json')['days'][0]['stories'])
+    assert p.evaluate('__bor.S.mode') == 'news' and p.locator('#panel [data-story]').count() == n
+    assert p.locator('nav [aria-current], nav [aria-selected=true], nav [aria-pressed=true]').first.inner_text().upper() == 'NOTICIAS'
+    ids = p.eval_on_selector_all('#panel [data-story]', 'b => b.map(x => x.dataset.story)')
+    for i in ids:
+        p.click(f'#panel [data-story="{i}"]')
+        t = panel(p)
+        assert p.locator('#panel .src a').count() >= 1 and 'undefined' not in t and 'null' not in t, i
+        p.click('#panel [data-do=back]')
+    d = p.evaluate("(() => { const q = __bor.M.pts[0]; const M = __bor.M, r = document.getElementById('mapbox').getBoundingClientRect(), a = __bor.dotAt ? q.p : q.p; return [r.left + M.x + a[0] * M.k, r.top + M.y + a[1] * M.k]; })()")
+    tap(p, *d) if VIEWS[view][2] else p.mouse.click(*d)
+    assert p.evaluate('__bor.S.pt || __bor.S.mun')
+    assert not p.errs
+
+
+DB = """(() => { const day = (d, h) => ({date: d, stories: [{id: 'x' + d, cat: 'labour', level: 2, mun: ['Ponce'], headline: {es: h, en: h}, summary: {es: 'r', en: 's'}, why: {es: 'p', en: 'w'}, sources: [{name: 'Claridad', url: 'https://claridadpuertorico.com/', date: d}]}]});
+  const all = [day('2027-01-15', 'Huelga de prueba'), ...[...Array(8)].map((_, i) => day('2027-01-0' + (i + 1), 'Otra')), day('2026-11-02', 'Vieja'), {date: '2027-01-16', stories: [{id: 'broken'}]}];
+  const q = (l) => ({where: (f, o, v) => q(l.filter(x => o === '>=' ? x[f] >= v : x[f] < v)), orderBy: (f, o) => q([...l].sort((a, b) => (o === 'desc' ? -1 : 1) * a[f].localeCompare(b[f]))), limit: n => q(l.slice(0, n)), get: async () => ({docs: l.map(x => ({data: () => x}))})});
+  window.claude = {use: async n => n === 'db' ? {collection: () => q(all)} : null}; })()"""
+
+
+def test_news_from_the_database(browser, site, view):
+    p = boot(browser, site, *VIEWS[view], hash='', init=DB)
+    p.wait_for_function("document.querySelector('#panel').innerText.includes('Huelga de prueba')")      # newest day, a broken one is skipped
+    p.click('#panel .cal summary')
+    for _ in range(2):                                           # an older month is asked for when it is shown
+        p.wait_for_function("!document.querySelector('#panel [data-cal=\"-1\"]').disabled")
+        p.click('#panel [data-cal="-1"]')
+    p.click('#panel [data-nd="2026-11-02"]:enabled')
+    assert 'Vieja' in panel(p) and not p.errs
+
+
+def test_desktop_news_missing(browser, site):
+    p = boot(browser, site, 1440, 860, hash='', block='**/data/news.json')
+    assert 'No hay noticias' in panel(p) or 'noticias' in panel(p).lower()
+    assert not p.errs
+
+
+def test_work_topics(page):
+    page.click('[data-mode=work]')
+    for lang in ('es', 'en'):
+        page.evaluate("l => { __bor.S.lang = l; __bor.render(); }", lang)
+        for k in ('jobs', 'unions', 'fights', 'rights'):
+            page.evaluate('k => __bor.wtopic(k)', k)
+            page.wait_for_function('__bor.D().uv')
+            t = panel(page)
+            assert len(t) > 300 and 'undefined' not in t and 'NaN' not in t and 'null' not in t, (lang, k)
+            assert page.locator('#panel .cmt').count() == 1, k
+            assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), k
+    page.evaluate("() => { __bor.S.lang = 'es'; __bor.wtopic('fights'); }")
+    ids = [x['id'] for x in load('texts.json')['work']['fights']]
+    for i in ids:
+        page.evaluate("i => { __bor.S.pt = i; __bor.render(); }", i)
+        assert page.locator('#panel .src a').count() >= 1, i
+    page.evaluate("() => { __bor.S.pt = null; __bor.S.era = 1; __bor.render(); }")
+    assert 'Capetillo' in panel(page) and '2026' not in page.inner_text('#panel .rows')
+
+
+def test_work_municipality(page):
+    page.click('[data-mode=work]')
+    for k in ('jobs', 'unions', 'fights'):
+        page.evaluate('k => __bor.wtopic(k)', k)
+        page.wait_for_function('__bor.D().uv')
+        for n in page.eval_on_selector_all('#find option', 'o => o.map(x => x.value).filter(Boolean)'):
+            page.evaluate("n => { __bor.S.mun = n; __bor.S.pt = null; __bor.render(); }", n)
+            t = panel(page)
+            assert n in t and 'NaN' not in t and 'undefined' not in t and 'null' not in t, (k, n)
