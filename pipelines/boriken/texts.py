@@ -10,6 +10,7 @@ import unicodedata
 
 from pipelines.boriken import econ_texts as ET
 from pipelines.boriken import land_texts as LT
+from pipelines.boriken import work_texts as WT
 
 W, WE = 'https://en.wikipedia.org/wiki/', 'https://es.wikipedia.org/wiki/'
 LAW, MET = 'https://www.law.cornell.edu/uscode/text/48/', 'https://www.metro.pr/noticias/'
@@ -271,6 +272,9 @@ SRC.update(ET.SRC); EXPLAIN.update(ET.EXPLAIN); CMT.update(ET.CMT)
 assert not set(SRC) & set(LT.SRC), set(SRC) & set(LT.SRC)
 assert not set(EXPLAIN) & set(LT.EXPLAIN) and not set(CMT) & set(LT.CMT)
 SRC.update(LT.SRC); EXPLAIN.update(LT.EXPLAIN); CMT.update(LT.CMT)
+assert not set(SRC) & set(WT.SRC), set(SRC) & set(WT.SRC)
+assert not set(EXPLAIN) & set(WT.EXPLAIN) and not set(CMT) & set(WT.CMT)
+SRC.update(WT.SRC); EXPLAIN.update(WT.EXPLAIN); CMT.update(WT.CMT)
 OUT = 'boriken/data/texts.json'
 s_ = lambda k: {'url': SRC[k][0], 'name': SRC[k][1]}
 
@@ -319,6 +323,9 @@ if __name__ == '__main__':
                   **{k: [{**x, 'src': [s_(y) for y in x['src']]} for x in v] for k, v in (('bases', LT.BASES), ('coast', LT.COAST))},
                   'toxic': {k: {**v, 'src': [{'url': v['src'][0], 'name': v['src'][1]}]} for k, v in LT.TOXIC.items()},
                   'time': {k: [{'d': d, 'text': t, 'src': [s_(x) for x in s]} for d, t, s in v] for k, v in LT.TIME.items()}},
+         'work': {'topic': {k: {'text': t, 'src': [s_(x) for x in s]} for k, (t, s) in WT.TOPIC.items()}, 'density': WT.DENSITY,
+                  **{k: [{**x, 'src': [s_(y) for y in x['src']]} for x in v] for k, v in (('unions', WT.UNIONS), ('fights', WT.FIGHTS))},
+                  'rights': [{'t': t, 'items': [{'q': q, 'a': a, 'src': [s_(y) for y in s]} for q, a, s in v]} for t, v in WT.RIGHTS]},
          'commentary': {k: cite(v) for k, v in CMT.items()}}
     json.dump(d, open(OUT, 'w'), ensure_ascii=False, separators=(',', ':'))
     used = json.dumps(d)

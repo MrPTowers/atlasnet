@@ -4,11 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ATLAS - Borikén</title>
-<meta name="claude:search" content="ATLAS - Borikén is a detailed map of Puerto Rico and its 78 municipalities, in Spanish with an English switch: elections for governor since 1952, every status vote since 1967, the mayors, the Senate and House by district, a chart of who really decides over the island, maps of poverty, income, population since 1920, housing, exempted taxes and power cuts, and a timeline of the fiscal board, the debt and the electricity grid, military bases since 1901, Vieques and Culebra, polluted sites, wars and recruitment, farms, coastal struggles and protected land. Tap a municipality to see its results, mayor and districts. Separate, clearly labelled blocks give socialist commentary. Dark situation-room look with red accents.">
+<meta name="claude:search" content="ATLAS - Borikén is a detailed map of Puerto Rico and its 78 municipalities, in Spanish with an English switch: daily news of the island with the places on the map, jobs and pay by municipality, unions, strikes since the 1890s, rights at work, elections for governor since 1952, every status vote since 1967, the mayors, the Senate and House by district, a chart of who really decides over the island, maps of poverty, income, population since 1920, housing, exempted taxes and power cuts, and a timeline of the fiscal board, the debt and the electricity grid, military bases since 1901, Vieques and Culebra, polluted sites, wars and recruitment, farms, coastal struggles and protected land. Tap a municipality to see its results, mayor and districts. Separate, clearly labelled blocks give socialist commentary. Dark situation-room look with red accents.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="preload" href="data/map.json" as="fetch" crossorigin>
+<link rel="preload" href="data/news.json" as="fetch" crossorigin>
 <link rel="preload" href="data/votes.json" as="fetch" crossorigin>
 <link rel="preload" href="img/relief.webp" as="image">
 <style>
@@ -45,6 +46,8 @@ details{border-top:1px solid var(--line)}details:last-of-type{border-bottom:1px 
 .pt{display:inline-block;padding:0 6px;border-radius:3px;font:600 13px/20px var(--mono);background:var(--c);color:var(--t,#fff)}
 .cmt{border-left:4px solid var(--red);padding:12px 14px;margin:22px 0;background:rgba(207,31,46,.15)}.cmt .ck{display:block;margin-bottom:6px;font:600 13px var(--mono);color:var(--redl)}.cmt p{font-size:15.5px}.cmt sup a{text-decoration:none;font-size:11px}.cmt ol{margin:8px 0 0;padding-left:20px;font-size:13px;color:var(--dim)}.cmt ol a{color:var(--dim)}
 svg{display:block;width:100%;overflow:visible}svg text{fill:var(--dim);font:13px "IBM Plex Sans",sans-serif}
+.nw button{display:block;padding:12px 0}.nw b{display:block;margin:5px 0 3px;font-weight:500;line-height:1.35}.nw b.lead{font-size:18.5px;font-weight:600;line-height:1.28}.ct{display:inline-block;padding-left:9px;border-left:4px solid var(--c);font-size:14px;line-height:1.2;font-weight:500}.nmeta{margin:0 0 6px}
+.cal{margin-top:20px}.calh{display:grid;grid-template-columns:44px 1fr 44px;align-items:center;text-align:center}.calh button{height:44px;font-size:22px}.calg{display:grid;grid-template-columns:repeat(7,1fr);gap:2px;padding-bottom:14px;text-align:center}.calg i{font:500 13px/28px var(--mono);color:var(--dim)}.calg button{height:42px;border-radius:6px;font:500 15px var(--mono);background:#2a1616}.calg button:disabled,.calh button:disabled{color:#7d706a;background:none;cursor:default}.calg [aria-pressed=true]{background:var(--ink);color:#120b0b}
 /* who really decides: a chart over the map area */
 #power{grid-area:m/m/t/m;overflow:auto;padding:22px clamp(14px,2.4vw,34px) 40px;background:var(--bg)}#power[hidden],#mapbox[hidden]{display:none}
 .tier{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin:0 0 6px}.tier button{display:flex;flex-direction:column;gap:3px;padding:12px 14px;min-height:92px;text-align:left;border-radius:6px;background:#1d1111;border:1px solid var(--line)}.tier.us button{background:#5d1118}.tier button b{font-size:17px;line-height:1.2}.tier button span{font-size:14px;line-height:1.35;color:#e5d6cc}.tier button[aria-pressed=true]{outline:3px solid var(--ink)}

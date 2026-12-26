@@ -4,18 +4,22 @@ const $ = i => document.getElementById(i);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
 const href = u => /^https?:\/\//.test(u) ? esc(u) : '#';
 const store = {get: k => { try { return localStorage.getItem(k); } catch { return null; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch { } }};
-const S = {lang: store.get('boriken-lang') === 'en' ? 'en' : 'es', mode: 'gov', y: 2024, st: '2024', q: 0, ch: 'senate', mun: null, dist: null, pow: null, m: 'poverty', py: 2025, oy: 2026, ty: 2024, tp: 'bases', by: 2026, pt: null};
-const MODES = {gov: 'gobernacion', status: 'estatus', mayors: 'alcaldias', leg: 'legislatura', power: 'poder', econ: 'economia', debt: 'junta-y-deuda', land: 'tierra-y-bases'};
+const S = {lang: store.get('boriken-lang') === 'en' ? 'en' : 'es', mode: 'news', nd: null, cal: null, wt: 'jobs', wm: 'pay', era: 0, y: 2024, st: '2024', q: 0, ch: 'senate', mun: null, dist: null, pow: null, m: 'poverty', py: 2025, oy: 2026, ty: 2024, tp: 'bases', by: 2026, pt: null};
+const MODES = {news: 'noticias', gov: 'gobernacion', status: 'estatus', mayors: 'alcaldias', leg: 'legislatura', power: 'poder', econ: 'economia', work: 'trabajo', debt: 'junta-y-deuda', land: 'tierra-y-bases'};
 
 /* every word of the interface, in both languages */
 const T = {
-  es: {land: 'Tierra y bases', mil: 'Lo militar', soil: 'La tierra', topic: 'Tema', loading: 'Cargando…', TP: {bases: 'Bases, hoy y antes', vieques: 'Vieques y Culebra', toxic: 'Contaminación', wars: 'Guerras y reclutamiento', farms: 'Dueños y fincas', coast: 'Costa y rescates', protected: 'Tierra protegida'},
+  es: {news: 'Noticias', work: 'Trabajo', newsT: d => `Noticias del ${d}`, newsH: 'Resúmenes de lo que publicaron los medios enlazados. El punto en el mapa marca dónde ocurre.', CAT: {labour: 'Trabajo', land: 'Tierra y vivienda', colony: 'Colonia y bases', services: 'Servicios', politics: 'Política', other: 'Otros'}, whole: 'Toda la isla', why: 'Por qué importa', thread: 'Antes', days: 'Días anteriores', noNews: 'No hay noticias guardadas.', newsM: 'En las noticias', noneM: 'Ninguna noticia de los días cargados.', allNews: '← Todas las noticias', prevM: 'Mes anterior', nextM: 'Mes siguiente', wait: 'Buscando…',
+    WT: {jobs: 'Empleos y paga', unions: 'Uniones y votaciones', fights: 'Huelgas y luchas', rights: 'Tus derechos'}, WM: {pay: 'Paga semanal promedio', grow: 'Cambio en empleos, 2014 a 2025', pub: 'Empleos del gobierno'}, jobsT: (n, p) => `${n} empleos, $${p} por semana`, jobsN: n => `${n} empleos`, q1: (n, p) => `Primer trimestre de 2026: ${n} empleos, $${p} por semana.`, sect: 'Dónde está el empleo', SE: {gob: 'Gobierno', make: 'Manufactura', trade: 'Comercio y transporte', fin: 'Finanzas y bienes raíces', prof: 'Servicios a empresas', care: 'Salud y educación privadas', food: 'Hoteles, comida y ocio', other: 'Otros servicios', nat: 'Agricultura y minería', build: 'Construcción', info: 'Información'}, hid: a => `La agencia oculta la cifra de: ${a}.`, y25: 'promedio de 2025', unionsL: 'Las uniones principales', votesL: 'Votaciones para tener unión', forA: (a, b) => `${a} a favor, ${b} en contra`, memb: (n, y) => `${n} (${y})`, SEC: {pub: 'Sector público', priv: 'Sector privado', both: 'Público y privado'}, RES: {won: 'Ganó la unión', lost: 'Perdió la unión', unk: 'Resultado no claro'}, moreV: n => `Ver ${n} más`, uvN: n => n === 1 ? '1 votación' : `${n} votaciones`, wonN: n => `ganó la unión en ${n}`, decert: 'votación para quitar la unión', nlrb: 'Junta Nacional de Relaciones del Trabajo (NLRB), resultados de Puerto Rico', uvT: (n, w) => `Desde 2004 hubo ${n} votaciones en empresas privadas. La unión ganó ${w}.`, uvH: 'Cada fila: votos por la unión y votos en contra. Solo la empresa privada: los empleados del gobierno votan bajo otra ley y no hay una lista pública.', ERA: ['Todas', '1895–1930', '1931–1969', '1970–1999', '2000–2019', '2020–hoy'], OUT: {won: 'Ganada', part: 'Ganada en parte', lost: 'Perdida', open: 'Abierta', unk: 'Resultado no documentado'}, fightsT: n => `${n} huelgas y luchas`, noPlace: 'En toda la isla o sin un lugar documentado', help: 'Dónde reclamar',
+    land: 'Tierra y bases', mil: 'Lo militar', soil: 'La tierra', topic: 'Tema', loading: 'Cargando…', TP: {bases: 'Bases, hoy y antes', vieques: 'Vieques y Culebra', toxic: 'Contaminación', wars: 'Guerras y reclutamiento', farms: 'Dueños y fincas', coast: 'Costa y rescates', protected: 'Tierra protegida'},
     basesT: (n, y) => `${n} ${n === 1 ? 'instalación' : 'instalaciones'} en uso en ${y}`, inuse: 'En uso', shut: 'Cerrada', now: 'hoy', used: 'En uso', milland: 'Terreno militar', refuge: 'Refugio federal', toxT: (a, b) => `${a} lugares contaminados siguen en la lista federal, ${b} salieron`, listed: 'Sigue en la lista', deleted: 'Ya salió', navy: 'Lo contaminó la Marina', listS: d => `En la lista desde ${d}`, listE: d => `hasta ${d}`, vetT: p => `${p}% de la población adulta es veterana`, ofAdults: 'veteranos por cada 100 adultos',
     farmT: n => `${n} fincas`, farmS: (p, n) => `${p}% de la isla es terreno de fincas (${n} cuerdas)`, hidden: 'Dato oculto por el censo', farmland: 'Terreno de fincas', farmsN: n => n === 1 ? '1 finca' : `${n} fincas`, protT: p => `${p}% de la tierra está protegida`, prot: 'Tierra protegida', karst: 'Zona del carso', area: 'Área protegida', noK: p => `sin el carso, ${p}%`, coastT: 'Peleas por la costa y la tierra', st: {open: 'Abierta', won: 'Ganada', lost: 'Perdida'}, asOfS: d => `Según una fuente de ${d}`, vets: 'Veteranos', here: 'En este municipio', none: 'No hay ninguno documentado', biggest: 'Las áreas más grandes', since1: y => `desde ${y}`, onMap: 'En el mapa', backAll: '← Volver a la lista',
     econ: 'Economía', debt: 'Junta y deuda', measure: 'Qué muestra el mapa', high: 'Los más altos', low: 'Los más bajos', gain: 'Los que más ganaron', loss: 'Los que más perdieron', compare: 'Comparación', all: 'Todas las medidas', popH: 'Población desde 1920', people: 'habitantes', since2: y => `desde ${y}`, distr: 'Distrito de LUMA', hoursY: 'Horas sin luz por cliente, toda la isla', hours: 'horas', fy: y => `año fiscal ${y}`, times: n => `${n} interrupciones por cliente`, distNote: d => `Cifra de todo el distrito de ${d}, no solo de este municipio.`, noTax: 'El informe solo nombra los diez municipios con las cantidades más altas.', table: 'Ver las cifras', isle: 'Puerto Rico', US: 'Estados Unidos', MS: 'Misisipi', PR: 'Puerto Rico', before: 'antes', aft: 'después', debtT: 'Quién manda en el dinero', debtN: 'La Junta, la deuda, los recortes y la luz: qué pasó, quién cobró y quién pagó.', line: 'Cronología', mill: ' millones', kinds: {deuda: 'Deuda', junta: 'Junta', recorte: 'Recorte', luz: 'Luz', lucha: 'Lucha'}, survey: 'Encuesta 2020-2024', per: 'de cada municipio',
     G: {pobreza: 'Pobreza e ingreso', gente: 'Población', casa: 'Vivienda', dinero: 'Privilegios y luz'}, M: {poverty: 'Pobreza', childpov: 'Pobreza infantil', income: 'Ingreso del hogar', gini: 'Desigualdad', food: 'Asistencia nutricional', work: 'Participación laboral', unemp: 'Desempleo', pop: 'Cambio en la población', age: 'Edad mediana', vacant: 'Viviendas vacías', season: 'Casas de temporada', rent: 'Renta mensual', burden: 'Renta que ahoga', tax: 'Contribuciones exentas', out: 'Horas sin luz'},
     gov: 'Gobernación', status: 'Estatus', mayors: 'Alcaldías', leg: 'Legislatura', power: 'Quién decide', find: 'Buscar municipio', island: 'Todo Puerto Rico', back: '← Todo Puerto Rico', govT: y => `Elección a la gobernación de ${y}`, votes: 'votos', noinfo: 'No hay información', noexist: 'No aparece como municipio aparte en los resultados de ese año.', closest: 'Más reñido', hist: 'Voto por partido desde 1952', histNote: '% de los votos por candidaturas', who: 'Quién ganó en cada municipio', wins: n => n === 1 ? '1 municipio' : `${n} municipios`, src: 'Fuentes', ballots: '% de las papeletas', ofReg: p => `${p} del electorado inscrito`, valid: 'Contando solo las papeletas con una opción marcada', turnout: p => `Votó el ${p} del electorado inscrito.`, noTurn: 'El electorado inscrito no aparece en la tabla usada.', asked: 'La pregunta', camp: 'Quién la convocó y quién la boicoteó', after: 'Qué hizo Washington', mayor: 'Alcaldía', mayorsT: 'Las 78 alcaldías', mayorsN: 'Color: partido de quien ocupa la alcaldía hoy. Intensidad: ventaja en 2024.', margin: m => `ganó por ${m} puntos en 2024`, since: 'desde', repl: 'Reemplazó a', closestM: 'Las alcaldías más reñidas de 2024', dists: 'Distritos', senate: 'Senado', house: 'Cámara', sdist: 'Distrito senatorial', hdist: 'Distrito representativo', seats: 'escaños', atl: 'Por acumulación', bydist: 'Por distrito', two: 'Cada distrito senatorial elige dos personas.', cand: 'Resultado de 2024', cmt: 'Comentario socialista · opinión', read: 'Para entender', zin: 'Acercar', zout: 'Alejar', fit: 'Ver todo', pick: 'Toca un municipio para ver sus resultados.', part1: 'Pregunta 1', part2: 'Pregunta 2', others: 'Otros', blank: 'En blanco', opened: 'Escoge un recuadro para ver quién lo nombra y qué puede bloquear.', asof: 'Al día', special: 'Incluye votos sin municipio (policías o ausentes) en el total.', now: 'hoy', multi: 'Un municipio puede estar en varios distritos.', about: 'Sobre esta página', aboutT: 'ATLAS - Borikén separa los datos de la opinión. Los resultados, escaños y cargos vienen de fuentes oficiales o reconocidas, con enlace. Los recuadros rojos son comentario socialista: opinión abierta, con sus fuentes. Lo que falta se muestra como «No hay información».', shapes: 'Mapa: US Census Bureau (2024). Relieve: Terrain Tiles (USGS, SRTM).', err: 'No se pudieron cargar los datos. Recarga la página.'},
-  en: {land: 'Land and bases', mil: 'Military', soil: 'Land', topic: 'Topic', loading: 'Loading…', TP: {bases: 'Bases, now and before', vieques: 'Vieques and Culebra', toxic: 'Contamination', wars: 'Wars and recruitment', farms: 'Owners and farms', coast: 'Coast and land struggles', protected: 'Protected land'},
+  en: {news: 'News', work: 'Work', newsT: d => `News of ${d}`, newsH: 'Summaries of what the linked outlets reported. The dot on the map shows where it happens.', CAT: {labour: 'Work', land: 'Land and housing', colony: 'Colony and bases', services: 'Services', politics: 'Politics', other: 'Other'}, whole: 'Whole island', why: 'Why it matters', thread: 'Earlier', days: 'Earlier days', noNews: 'No news stored.', newsM: 'In the news', noneM: 'No story in the days loaded.', allNews: '← All news', prevM: 'Previous month', nextM: 'Next month', wait: 'Looking…',
+    WT: {jobs: 'Jobs and pay', unions: 'Unions and votes', fights: 'Strikes and struggles', rights: 'Your rights'}, WM: {pay: 'Average weekly pay', grow: 'Change in jobs, 2014 to 2025', pub: 'Government jobs'}, jobsT: (n, p) => `${n} jobs, $${p} a week`, jobsN: n => `${n} jobs`, q1: (n, p) => `First quarter of 2026: ${n} jobs, $${p} a week.`, sect: 'Where the jobs are', SE: {gob: 'Government', make: 'Manufacturing', trade: 'Trade and transport', fin: 'Finance and real estate', prof: 'Business services', care: 'Private health and education', food: 'Hotels, food and leisure', other: 'Other services', nat: 'Farming and mining', build: 'Construction', info: 'Information'}, hid: a => `The bureau withholds the figure for: ${a}.`, y25: '2025 average', unionsL: 'The main unions', votesL: 'Votes to have a union', forA: (a, b) => `${a} for, ${b} against`, memb: (n, y) => `${n} (${y})`, SEC: {pub: 'Public sector', priv: 'Private sector', both: 'Public and private'}, RES: {won: 'Union won', lost: 'Union lost', unk: 'Result unclear'}, moreV: n => `Show ${n} more`, uvN: n => n === 1 ? '1 vote' : `${n} votes`, wonN: n => `the union won ${n}`, decert: 'vote to remove the union', nlrb: 'National Labor Relations Board (NLRB), results for Puerto Rico', uvT: (n, w) => `Since 2004 there have been ${n} votes in private companies. The union won ${w}.`, uvH: 'Each row: votes for the union and votes against. Private companies only: government workers vote under another law, with no public list.', ERA: ['All', '1895–1930', '1931–1969', '1970–1999', '2000–2019', '2020–now'], OUT: {won: 'Won', part: 'Partly won', lost: 'Lost', open: 'Open', unk: 'Outcome not documented'}, fightsT: n => `${n} strikes and struggles`, noPlace: 'Across the island or with no documented place', help: 'Where to complain',
+    land: 'Land and bases', mil: 'Military', soil: 'Land', topic: 'Topic', loading: 'Loading…', TP: {bases: 'Bases, now and before', vieques: 'Vieques and Culebra', toxic: 'Contamination', wars: 'Wars and recruitment', farms: 'Owners and farms', coast: 'Coast and land struggles', protected: 'Protected land'},
     basesT: (n, y) => `${n} ${n === 1 ? 'site' : 'sites'} in use in ${y}`, inuse: 'In use', shut: 'Closed', now: 'today', used: 'In use', milland: 'Military land', refuge: 'Federal refuge', toxT: (a, b) => `${a} polluted places still on the federal list, ${b} taken off`, listed: 'Still listed', deleted: 'Taken off', navy: 'Polluted by the Navy', listS: d => `Listed since ${d}`, listE: d => `until ${d}`, vetT: p => `${p}% of adults are veterans`, ofAdults: 'veterans per 100 adults',
     farmT: n => `${n} farms`, farmS: (p, n) => `${p}% of the island is farmland (${n} cuerdas)`, hidden: 'Withheld by the census', farmland: 'Farmland', farmsN: n => n === 1 ? '1 farm' : `${n} farms`, protT: p => `${p}% of the land is protected`, prot: 'Protected land', karst: 'Karst zone', area: 'Protected area', noK: p => `without the karst zone, ${p}%`, coastT: 'Struggles over the coast and the land', st: {open: 'Open', won: 'Won', lost: 'Lost'}, asOfS: d => `According to a source from ${d}`, vets: 'Veterans', here: 'In this municipality', none: 'None documented', biggest: 'The largest areas', since1: y => `since ${y}`, onMap: 'On the map', backAll: '← Back to the list',
     econ: 'Economy', debt: 'Board and debt', measure: 'What the map shows', high: 'Highest', low: 'Lowest', gain: 'Gained most', loss: 'Lost most', compare: 'Comparison', all: 'All measures', popH: 'Population since 1920', people: 'inhabitants', since2: y => `since ${y}`, distr: 'LUMA district', hoursY: 'Hours without power per customer, whole island', hours: 'hours', fy: y => `fiscal year ${y}`, times: n => `${n} interruptions per customer`, distNote: d => `Figure for the whole district of ${d}, not only this municipality.`, noTax: 'The report names only the ten municipalities with the highest amounts.', table: 'Show the figures', isle: 'Puerto Rico', US: 'United States', MS: 'Mississippi', PR: 'Puerto Rico', before: 'before', aft: 'after', debtT: 'Who runs the money', debtN: 'The board, the debt, the cuts and the power grid: what happened, who was paid and who paid.', line: 'Timeline', mill: ' million', kinds: {deuda: 'Debt', junta: 'Board', recorte: 'Cut', luz: 'Power', lucha: 'Struggle'}, survey: 'Survey 2020-2024', per: 'of each municipality',
@@ -37,6 +41,7 @@ const oname = o => OPT[o][S.lang === 'es' ? 1 : 2];
 const num = n => n.toLocaleString(S.lang === 'es' ? 'es-PR' : 'en-US');
 const pct = (a, b, d = 1) => b ? (100 * a / b).toFixed(d) + '%' : '–';
 const day = d => { const [y, m, x] = d.split('-').map(Number); return new Intl.DateTimeFormat(S.lang, {year: 'numeric', ...(m && {month: 'long'}), ...(x && {day: 'numeric'}), timeZone: 'UTC'}).format(new Date(Date.UTC(y, (m || 1) - 1, x || 1))); };
+const shortDay = d => new Intl.DateTimeFormat(S.lang, {day: 'numeric', month: 'short', timeZone: 'UTC'}).format(new Date(d + 'T00:00Z'));
 const sum = a => a.reduce((x, y) => x + y, 0);
 const top = v => v.indexOf(Math.max(...v));
 
@@ -240,9 +245,9 @@ function colours() {
   if (S.mode === 'leg') for (const i in D.map[S.ch]) { const s = seatOf(S.ch, +i); f[i] = shade(pcol(s.who[0].party), .75); if (s.who[1] && s.who[1].party !== s.who[0].party) M.two[i] = shade(pcol(s.who[1].party), .75); for (const w of s.who) K[w.party] = (K[w.party] || 0) + 1; }
   if (S.mode === 'econ') for (const m in D.map.mun) { const v = val(m); if (v != null) { const i = binOf(S.m, v); f[m] = hue(S.m)[i]; K[i] = (K[i] || 0) + 1; } }
   M.pts = M.over = null;
-  if (S.mode === 'land') landMap(f);
+  if (S.mode === 'land') landMap(f); else if (S.mode === 'news') newsMap(f); else if (S.mode === 'work') workMap(f);
   M.fill = f; M.count = K; M.dirty = true;
-  if (S.mode === 'land') return;
+  if (['land', 'news', 'work'].includes(S.mode)) return;
   if (S.mode === 'econ') {
     const b = breaks(S.m), pre = MONEY[S.m] || S.m === 'tax' ? '$' : '', suf = S.m === 'tax' ? ' M' : pre || ['out', 'gini', 'age'].includes(S.m) ? '' : '%', N = v => num(v).replace('-', '−'), to = S.m === 'pop' ? (S.lang === 'es' ? ' a ' : ' to ') : '–';
     const lab = i => !i ? `< ${pre}${N(b[0])}${suf}` : i === 4 ? `≥ ${pre}${N(b[3])}${suf}` : `${pre}${N(b[i - 1])}${to}${N(b[i])}${suf}`;
@@ -254,6 +259,8 @@ function colours() {
 }
 function tip(n) {
   if (S.mode === 'land') return landTip(n);
+  if (S.mode === 'news') return newsTip(n);
+  if (S.mode === 'work') return workTip(n);
   if (S.mode === 'econ') return `<b>${esc(n)}</b>${fmt(S.m, val(n))}${S.m === 'out' ? `<br>${t('distr')}: ${esc(distOf(n))}` : ''}`;
   if (S.mode === 'mayors') { const a = mayor(n); return `<b>${esc(n)}</b>${esc(a.name)} (${esc(a.party)})`; }
   if (S.mode === 'leg') return `<b>${t(S.ch === 'senate' ? 'sdist' : 'hdist')} ${n}</b>${seatOf(S.ch, +n).who.map(w => `${esc(w.n)} (${esc(w.party)})`).join('<br>')}`;
@@ -267,7 +274,7 @@ const CEE = {es: 'Comisión Estatal de Elecciones', en: 'State Elections Commiss
 const voteSrc = u => srcs([{url: u, name: u.includes('ceepur') ? CEE : EPR}]);
 const read = k => { const a = D.texts.explain[k] || []; return a.length ? `<h3>${t('read')}</h3>` + a.map(x => `<details><summary>${esc(L(x.q))}</summary><p>${esc(L(x.a))}</p>${srcs(x.src)}</details>`).join('') : ''; };
 function cmt(k) {                         // opinion: hidden when a [n] marker has no source
-  const c = D.texts.commentary[k], s = c && L(c.text);
+  const c = typeof k === 'string' ? D.texts.commentary[k] : k, s = c && L(c.text);
   if (!s || !c.sources?.length || [...s.matchAll(/\[(\d+)\]/g)].some(m => !c.sources[m[1] - 1]) || c.sources.some(x => !/^https?:/.test(x.url))) return '';
   return `<aside class="cmt"><span class="ck">★ ${t('cmt')}</span>${esc(s).split(/\n\n+/).map(p => `<p>${p.replace(/\[(\d+)\]/g, (_, n) => `<sup><a href="${href(c.sources[n - 1].url)}">[${n}]</a></sup>`)}</p>`).join('')}<ol>${c.sources.map(x => `<li><a href="${href(x.url)}">${esc(L(x.name))}</a></li>`).join('')}</ol></aside>`;
 }
@@ -433,6 +440,114 @@ Object.assign(PANEL, {
   },
   debt() { return `<h2>${t('debtT')}</h2><p>${t('debtN')}</p>${wide.matches ? '' : debtBoard()}${cmt('debt')}${read('debt')}${cmt('light')}${about()}`; },
 });
+/* ---------- news: one day at a time; the page's file first, then the days in the artifact's database replace or add to it ---------- */
+const CATC = {labour: '#b98cff', land: '#4db873', colony: '#ff4b55', services: '#ffb02e', politics: '#5b98ff', other: '#c9bdb4'};
+const NW = {days: [], db: null, months: {}, first: null};
+const okStory = s => s && s.id && L(s.headline) && L(s.summary) && Array.isArray(s.mun) && Array.isArray(s.sources) && s.sources.length && s.sources.every(x => /^https?:/.test(x.url));
+function addDays(list) {
+  let n = 0;
+  for (const d of list) { if (!d || !/^\d{4}-\d{2}-\d{2}$/.test(d.date) || !Array.isArray(d.stories)) continue; const st = d.stories.filter(okStory); if (!st.length) continue; const i = NW.days.findIndex(x => x.date === d.date), v = {date: d.date, stories: st}; i < 0 ? NW.days.push(v) : NW.days[i] = v; n++; }
+  NW.days.sort((a, b) => a.date < b.date ? 1 : -1); return n;
+}
+const today = () => NW.days.find(d => d.date === S.nd) || NW.days[0], strip = () => NW.days.slice(0, 7).reverse();
+const place = s => s.mun.length ? s.mun.join(', ') : t('whole');
+const story = () => { if (!S.pt || !today()) return null; const id = S.pt.split('~')[0]; return today().stories.find(s => s.id === id); };
+const newsPts = () => (today()?.stories || []).flatMap(s => s.mun.filter(m => D.map.mun[m]).map((m, i) => ({id: s.id + (i ? '~' + i : ''), n: s.headline, m, p: D.map.mun[m].c, c: CATC[s.cat] || CATC.other, ring: s.level > 1})));
+function newsMap(f) {
+  const s = story(); M.pts = newsPts(); M.label = false;
+  if (s) for (const m of s.mun) f[m] = shade(CATC[s.cat] || CATC.other, .35);
+  const cs = [...new Set((today()?.stories || []).filter(s => s.mun.length).map(s => s.cat))];
+  $('legend').innerHTML = cs.map(c => key(CATC[c] || CATC.other, t('CAT')[c] || t('CAT').other)).join('');
+}
+const newsTip = n => { if (n[0] !== '•') return `<b>${esc(n)}</b>`; const p = M.pts?.find(p => '•' + p.id === n); return p ? `<b>${esc(L(p.n))}</b>${esc(p.m)}` : ''; };
+const catTag = c => `<span class="ct" style="--c:${CATC[c] || CATC.other}">${t('CAT')[c] || t('CAT').other}</span>`;
+const newsRow = (s, d) => `<li><button data-story="${esc(s.id)}" data-day="${d}">${catTag(s.cat)}<b class="${s.level > 1 ? 'lead' : ''}">${esc(L(s.headline))}</b><small>${esc(place(s))}</small></button></li>`;
+const byLevel = a => [...a].sort((x, y) => y.level - x.level);
+function calendar() {
+  const last = NW.days[0].date.slice(0, 7), ym = S.cal || last, [y, m] = ym.split('-').map(Number), have = new Set(NW.days.map(d => d.date)), n = new Date(Date.UTC(y, m, 0)).getUTCDate(), off = (new Date(Date.UTC(y, m - 1, 1)).getUTCDay() + 6) % 7;
+  const first = (NW.first || NW.days.at(-1).date).slice(0, 7), wd = [...Array(7)].map((_, i) => new Intl.DateTimeFormat(S.lang, {weekday: 'narrow', timeZone: 'UTC'}).format(new Date(Date.UTC(2024, 0, 1 + i))));
+  return `<details class="cal" ${S.cal ? 'open' : ''}><summary>${t('days')}</summary><div class="calh"><button data-cal="-1" aria-label="${t('prevM')}" ${ym <= first ? 'disabled' : ''}>‹</button><b>${day(ym)}</b><button data-cal="1" aria-label="${t('nextM')}" ${ym >= last ? 'disabled' : ''}>›</button></div><div class="calg">${wd.map(w => `<i>${w}</i>`).join('')}${'<i></i>'.repeat(off)}${[...Array(n)].map((_, i) => { const d = `${ym}-${String(i + 1).padStart(2, '0')}`; return `<button data-nd="${d}" ${have.has(d) ? '' : 'disabled'} aria-pressed="${d === today().date}" aria-label="${day(d)}">${i + 1}</button>`; }).join('')}</div>${NW.months[ym] === 'wait' ? `<p class="dim">${t('wait')}</p>` : ''}</details>`;
+}
+const limit = (p, ms) => Promise.race([p, new Promise((_, r) => setTimeout(() => r(Error('slow')), ms))]);
+async function loadMonth(ym) {              // an older month is asked for once, when the calendar shows it
+  if (!NW.db || NW.months[ym]) return;
+  const [y, m] = ym.split('-').map(Number), to = new Date(Date.UTC(y, m, 1)).toISOString().slice(0, 10);
+  NW.months[ym] = 'wait';
+  try { const q = await limit(NW.db.collection('news').where('date', '>=', ym + '-01').where('date', '<', to).orderBy('date', 'desc').limit(31).get(), 12000); addDays(q.docs.map(d => d.data())); NW.months[ym] = 'ok'; } catch (e) { console.warn(e); delete NW.months[ym]; }
+  if (S.mode === 'news') render(true);
+}
+async function liveNews() {
+  const use = window.claude?.use; if (!use) return;
+  try {
+    const db = await limit(use.call(window.claude, 'db'), 10000); if (!db) return;
+    const c = db.collection('news'), q = await limit(c.orderBy('date', 'desc').limit(7).get(), 10000), d0 = S.nd, was = JSON.stringify(NW.days);
+    NW.db = db; addDays(q.docs.map(d => d.data()));
+    limit(c.orderBy('date', 'asc').limit(1).get(), 10000).then(a => { NW.first = a.docs[0]?.data().date || null; if (S.mode === 'news' && S.cal) render(true); }).catch(() => {});
+    if (S.mode === 'news' && !d0 && was !== JSON.stringify(NW.days)) render(true);
+  } catch (e) { console.warn('news database:', e); }
+}
+PANEL.news = () => {
+  const d = today(); if (!d) return `<p>${t('noNews')}</p>${about()}`;
+  if (S.mun) {
+    const L_ = NW.days.flatMap(x => x.stories.filter(s => s.mun.includes(S.mun)).map(s => [s, x.date]));
+    return `${back()}<h2>${esc(S.mun)}</h2><h3>${t('newsM')}</h3>${L_.length ? `<ul class="rows nw">${L_.map(([s, x]) => newsRow(s, x).replace('</small>', ` · ${day(x)}</small>`)).join('')}</ul>` : `<p class="dim">${t('noneM')}</p>`}`;
+  }
+  const s = story();
+  if (s) {
+    const th = (s.thread || []).map(x => [NW.days.find(d => d.date === x.date)?.stories.find(y => y.id === x.id), x.date]).filter(x => x[0]);
+    return `<button class="back" data-do="back">${t('allNews')}</button><p class="nmeta">${catTag(s.cat)} <span class="dim">${esc(place(s))} · ${day(d.date)}</span></p><h2>${esc(L(s.headline))}</h2><p>${esc(L(s.summary))}</p>${L(s.why) ? `<h3>${t('why')}</h3><p>${esc(L(s.why))}</p>` : ''}<p class="src">${t('src')}: ${s.sources.map(x => `<a href="${href(x.url)}">${esc(L(x.name))}</a>${x.date ? ` (${day(x.date)})` : ''}`).join(' · ')}</p>${s.commentary ? cmt(s.commentary) : ''}${th.length ? `<h3>${t('thread')}</h3><ul class="rows nw">${th.map(([y, x]) => newsRow(y, x).replace('</small>', ` · ${day(x)}</small>`)).join('')}</ul>` : ''}`;
+  }
+  return `<h2>${t('newsT')(day(d.date))}</h2><p class="dim">${t('newsH')}</p><ul class="rows nw">${byLevel(d.stories).map(s => newsRow(s, d.date)).join('')}</ul>${calendar()}${about()}`;
+};
+/* ---------- work: four topics ---------- */
+const WT = ['jobs', 'unions', 'fights', 'rights'], WM = ['pay', 'grow', 'pub'], OUTC = {won: '#3fbf74', part: '#ffb02e', lost: '#a89b92', open: '#ff4b55', unk: '#d9cdc4'}, ERAS = [[0, 9999], [0, 1930], [1931, 1969], [1970, 1999], [2000, 2019], [2020, 9999]];
+const WB = {pay: [480, 530, 580, 660], grow: [-10, -2, 2, 10], pub: [10, 15, 20, 30]};
+const wval = (a, k = S.wm) => k === 'pay' ? a.pay : k === 'grow' ? 100 * (a.jobs / a.jobs14 - 1) : 100 * sum(a.pub) / a.jobs;
+const wfmt = (v, k = S.wm) => k === 'pay' ? dol(v) : k === 'grow' ? fmt('pop', v) : v.toFixed(1) + '%', wbin = (v, k = S.wm) => WB[k].filter(b => v >= b).length, whue = k => k === 'grow' ? DIV : RAMP;
+const WX = () => D.texts.work, inEra = x => { const y = +x.d.slice(0, 4), [a, z] = ERAS[S.era]; return y >= a && y <= z; };
+const workPts = () => S.wt === 'fights' ? WX().fights.filter(x => x.m && inEra(x)).map(x => ({...x, p: x.p || D.map.mun[x.m].c, c: OUTC[x.o]})) : [];
+function workMap(f) {
+  M.pts = workPts(); M.label = S.wt === 'fights' && S.era > 0;
+  if (S.wt === 'jobs') {
+    const k = S.wm, b = WB[k], u = v => k === 'pay' ? '$' + v : num(v).replace('-', '−') + '%', to = k === 'grow' ? (S.lang === 'es' ? ' a ' : ' to ') : '–';
+    for (const m in D.map.mun) f[m] = whue(k)[wbin(wval(D.work.mun[m]))];
+    $('legend').innerHTML = `<b>${t('WM')[k]}</b>` + whue(k).map((c, i) => key(c, !i ? `< ${u(b[0])}` : i === 4 ? `≥ ${u(b[3])}` : u(b[i - 1]) + to + u(b[i]))).join('');
+  } else if (S.wt === 'unions') {          // shaded by the number of votes held there
+    if (!D.uv) return void ($('legend').innerHTML = '');
+    for (const m in D.map.mun) { const n = uvOf(m).length; if (n) f[m] = RAMP[UVB.filter(b => n >= b).length]; }
+    $('legend').innerHTML = `<b>${t('votesL')}</b>` + RAMP.map((c, i) => key(c, !i ? `1–${UVB[0] - 1}` : i === 4 ? `≥ ${UVB[3]}` : `${UVB[i - 1]}–${UVB[i] - 1}`)).join('');
+  } else { const ks = [...new Set(M.pts.map(p => p.o))]; $('legend').innerHTML = Object.keys(OUTC).filter(k => ks.includes(k)).map(k => key(OUTC[k], t('OUT')[k])).join(''); }
+}
+const UVB = [4, 8, 16, 32], uvOf = m => D.uv.votes.filter(v => v.m === m), uvSum = l => ({n: l.length, won: l.filter(v => v.o === 'won').length});
+const uvRow = v => `<li><div class="r"><span>${key(OUTC[v.o], esc(v.e), v.o === 'lost')}</span><span class="v">${v.u.map(u => u[1]).join('+')}–${v.a}</span><small>${v.u.map(u => esc(u[0])).join(' / ')}<br>${v.m ? `<b>${esc(v.m)}</b> · ` : ''}${day(v.d)} · ${v.t === 'RD' ? t('decert') + ' · ' : ''}${t('RES')[v.o]}</small></div></li>`;
+const uvList = (l, n) => `<ul class="rows uv">${l.slice(0, n).map(uvRow).join('')}</ul>${l.length > n ? `<details class="more"><summary>${t('moreV')(l.length - n)}</summary><ul class="rows uv">${l.slice(n).map(uvRow).join('')}</ul></details>` : ''}`;
+const uvBlock = () => { if (!D.uv) return `<p class="dim">${t('loading')}</p>`; const v = D.uv.votes, s = uvSum(v), ys = [...Array(5)].map((_, i) => [2005 + i * 5, Math.min(2009 + i * 5, 2026)]), c = ys.map(([a, z]) => v.filter(x => +x.d.slice(0, 4) >= a && +x.d.slice(0, 4) <= z)), mx = Math.max(...c.map(l => l.length));
+  return `<h3>${t('votesL')}</h3><p>${t('uvT')(s.n, s.won)}</p>${ys.map(([a, z], i) => bar(`${a}–${z}`, `${c[i].length}`, pct(c[i].length, mx), '#e88d3c', t('wonN')(uvSum(c[i]).won))).join('')}<p class="dim">${t('uvH')}</p>${uvList(v, 12)}<p class="src">${t('src')}: <a href="https://www.nlrb.gov/reports/graphs-data/recent-election-results?f%5B0%5D=state%3APR">${t('nlrb')}</a></p>`; };
+const workTip = n => { if (n[0] === '•') { const p = M.pts?.find(p => '•' + p.id === n); return p ? `<b>${esc(L(p.n))}</b>${dateOf(p.d)}` : ''; } return `<b>${esc(n)}</b>` + (S.wt === 'jobs' ? `${t('WM')[S.wm]}: ${wfmt(wval(D.work.mun[n]))}` : S.wt === 'unions' && D.uv ? t('uvN')(uvOf(n).length) : ''); };
+const workHead = () => `<label class="pick"><span>${t('topic')}</span><select id="wtopic">${WT.map(k => `<option value="${k}" ${k === S.wt ? 'selected' : ''}>${t('WT')[k]}</option>`).join('')}</select></label>`;
+const sectors = a => { const l = [['gob', sum(a.pub)], ...Object.entries(a.sect)].sort((x, y) => y[1] - x[1]); return `<h3>${t('sect')}</h3>${l.map(([k, n]) => bar(t('SE')[k], pct(n, a.jobs), pct(n, l[0][1]), k === 'gob' ? '#8c827c' : '#e88d3c', t('jobsN')(num(n)))).join('')}${a.hid.length ? `<p class="dim">${t('hid')(a.hid.map(k => t('SE')[k]).join(', '))}</p>` : ''}`; };
+const wRow = p => `<li><button data-wp="${esc(p.id)}"><span>${key(OUTC[p.o], esc(L(p.n)), p.hollow)}</span><span class="v">${p.d.slice(0, 4)}</span><small>${esc(p.m || t('whole'))} · ${t('OUT')[p.o]}</small></button></li>`;
+const wItem = () => WX().fights.find(x => x.id === S.pt);
+PANEL.work = () => {
+  if (!D.work) return `<p>${t('loading')}</p>`;
+  const k = S.wt, W = WX(), x = W.topic[k], m = S.mun;
+  if (m) {
+    const a = D.work.mun[m], f = W.fights.filter(x => x.m === m), v = D.uv ? uvOf(m) : [], none = `<p class="dim">${t('none')}.</p>`;
+    const J = `<h3>${t('WT').jobs}</h3><p class="huge">${dol(a.pay)} <span class="dim">${t('WM').pay}, ${t('y25')}</span></p><ul class="rows">${[['jobs', t('jobsN')(num(a.jobs)), t('y25')], ['grow', wfmt(wval(a, 'grow'), 'grow'), t('WM').grow], ['pub', wfmt(wval(a, 'pub'), 'pub'), t('WM').pub]].map(([, v, l]) => `<li><div class="r"><span>${l}</span><span class="v">${v}</span></div></li>`).join('')}</ul>${sectors(a)}`, F_ = `<h3>${t('WT').fights}</h3>${f.length ? `<ul class="rows">${f.map(x => wRow(x).replace('<button', '<button data-wt="fights"')).join('')}</ul>` : none}`, V = `<h3>${t('votesL')}</h3>${v.length ? uvList(v, 12) : none}`;
+    return `${back()}<h2>${esc(m)}</h2>${(k === 'unions' ? [V, F_, J] : k === 'fights' ? [F_, J, V] : [J, F_, V]).join('')}${srcs(W.topic.jobs.src)}`;
+  }
+  const p = S.pt && wItem();
+  if (p) return `<button class="back" data-do="back">${t('backAll')}</button><h2>${esc(L(p.n))}</h2><p class="dim">${esc(p.m || t('whole'))}. ${dateOf(p.d)}. ${t('OUT')[p.o]}.</p>${p.text ? `<p>${esc(L(p.text))}</p>` : ''}${srcs(p.src)}`;
+  const own = {
+    jobs() { const a = D.work.pr, l = Object.keys(D.work.mun).sort((x, y) => wval(D.work.mun[y]) - wval(D.work.mun[x])), row = n => `<span class="v">${wfmt(wval(D.work.mun[n]))}</span>`;
+      return `<div class="seg">${WM.map(q => `<button data-wm="${q}" aria-pressed="${q === S.wm}">${t('WM')[q]}</button>`).join('')}</div><p class="huge">${wfmt(wval(a))} <span class="dim">${t('WM')[S.wm]}, ${t('isle')}</span></p><p class="dim">${t('q1')(num(a.q[0]), a.q[1])}</p>${cmt('work-jobs')}<h3>${t('high')}</h3>${munRows(l.slice(0, 6), row)}<h3>${t('low')}</h3>${munRows(l.slice(-6).reverse(), row)}${sectors(a)}`; },
+    unions: () => `${cmt('work-unions')}<h3>${t('unionsL')}</h3>${W.unions.map(u => `<details><summary>${esc(L(u.n))}</summary><p>${esc(L(u.text))}</p><p class="dim">${t('SEC')[u.sec]}</p>${srcs(u.src)}</details>`).join('')}${uvBlock()}`,
+    fights() { const l = W.fights.filter(inEra); return `${cmt('work-fights')}<ul class="rows">${l.map(wRow).join('')}</ul>`; },
+    rights: () => `${W.rights.map(g => `<h3>${esc(L(g.t))}</h3>${g.items.map(i => `<details><summary>${esc(L(i.q))}</summary><p>${esc(L(i.a))}</p>${srcs(i.src)}</details>`).join('')}`).join('')}${cmt('work-rights')}`}[k]();
+  const h = {jobs: () => t('jobsT')(num(D.work.pr.jobs), D.work.pr.pay), unions: () => t('WT').unions, fights: () => t('fightsT')(W.fights.filter(inEra).length), rights: () => t('WT').rights}[k]();
+  return `${workHead()}<h2>${h}</h2><p>${esc(L(x.text))}</p>${own}${read('work-' + k)}${srcs(x.src)}${about()}`;
+};
+function wtopic(k) { S.wt = k; S.pt = S.mun = null; hover(null); render(); glide(home()); }
 const note = (k, i) => { const x = D.texts.notes?.[k]?.[i]; return x ? `<p>${esc(L(x.text))}</p>${srcs(x.src)}` : ''; };
 function munCard(m, main, mayorFirst) {
   const a = mayor(m), d = D.map.mun[m];
@@ -463,8 +578,9 @@ function render(keep) {
   document.body.classList.toggle('pow', pow); document.body.classList.toggle('sel', !!S.pow); document.body.classList.toggle('debt', debt);
   mapEl.hidden = pow; $('power').hidden = !pow;
   const T1 = S.mode === 'gov' ? D.votes.governor.map(g => [g.y, g.y === S.y, pcol(g.who[top(g.total)][0])]) : S.mode === 'status' ? D.votes.status.map(v => [v.id, v.id === S.st, OPT[v.q[0].opts[top(v.q[0].total)]][0]])
+    : S.mode === 'news' ? strip().map(d => [d.date, d === today(), '#ff4b55', shortDay(d.date)]) : S.mode === 'work' ? (S.wt === 'fights' ? ERAS.map((_, i) => [i, i === S.era, i ? '#ff4b55' : '#8c827c', t('ERA')[i]]) : [])
     : S.mode === 'land' ? (S.tp === 'bases' && D.land ? BY.map(y => [y, y === S.by, inUse(y) ? '#ff4b55' : '#8c827c']) : []) : S.mode !== 'econ' ? [] : S.m === 'pop' ? D.econ.pop.years.slice(1).map(y => [y, y === S.py, DIV[binOf('pop', popAt(D.econ.pop.total, y))]]) : S.m === 'out' ? [2022, 2023, 2024, 2025, 2026].map(y => [y, y === S.oy, RAMP[binOf('out', D.econ.power.system.saidi[y] / 60)]]) : S.m === 'tax' ? [2023, 2024].map(y => [y, y === S.ty, RAMP[4]]) : [];
-  $('time').innerHTML = T1.map(([y, on, c]) => `<button data-y="${y}" aria-pressed="${on}" style="--c:${c}">${y}</button>`).join('');
+  $('time').innerHTML = T1.map(([y, on, c, l]) => `<button data-y="${y}" aria-pressed="${on}" style="--c:${c}">${l || y}</button>`).join('');
   const on = $('time').querySelector('[aria-pressed=true]'); if (on) $('time').scrollLeft = on.offsetLeft - $('time').clientWidth / 2;
   const y = $('panel').scrollTop;
   $('panel').innerHTML = PANEL[S.mode](); $('panel').scrollTop = keep ? y : 0;
@@ -484,7 +600,12 @@ function go(m) { if (!MODES[m]) return; const was = S.dist || S.mode === 'land' 
 document.addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b || !D.map) return; const d = b.dataset;
   if (d.mode) { go(d.mode); try { history_(d.mode); } catch { } }
-  else if (d.y) { if (S.mode === 'gov') S.y = +d.y; else if (S.mode === 'land') { S.by = +d.y; S.pt = null; } else if (S.mode === 'econ') S[{pop: 'py', out: 'oy', tax: 'ty'}[S.m]] = +d.y; else { S.st = d.y; S.q = 0; } const f = document.activeElement === b; render(true); if (f) $('time').querySelector('[aria-pressed=true]').focus(); }
+  else if (d.y) { if (S.mode === 'news') { S.nd = d.y; S.pt = S.mun = null; } else if (S.mode === 'work') { S.era = +d.y; S.pt = null; } else if (S.mode === 'gov') S.y = +d.y; else if (S.mode === 'land') { S.by = +d.y; S.pt = null; } else if (S.mode === 'econ') S[{pop: 'py', out: 'oy', tax: 'ty'}[S.m]] = +d.y; else { S.st = d.y; S.q = 0; } const f = document.activeElement === b; render(true); if (f) $('time').querySelector('[aria-pressed=true]').focus(); }
+  else if (d.story) { S.nd = d.day; S.mun = null; S.pt = null; pickDot(d.story); glide(home()); }
+  else if (d.nd) { S.nd = d.nd; S.pt = null; render(); }
+  else if (d.cal) { const x = new Date((S.cal || NW.days[0].date.slice(0, 7)) + '-01T00:00Z'); x.setUTCMonth(x.getUTCMonth() + +d.cal); S.cal = x.toISOString().slice(0, 7); render(true); loadMonth(S.cal); }
+  else if (d.wm) { S.wm = d.wm; render(true); }
+  else if (d.wp) { if (d.wt) S.wt = d.wt; S.mun = null; S.pt = null; pickDot(d.wp); glide(home()); }
   else if (d.v) topic(VIEW[d.v][0]);
   else if (d.tp) topic(d.tp);
   else if (d.pt) { const n = d.pt; if (d.at) { S.tp = d.at; if (d.at === 'bases') S.by = 2026; } S.mun = null; S.pt = null; pickDot(n); if (S.tp !== 'vieques') glide(fitView()); }
@@ -497,19 +618,20 @@ document.addEventListener('click', e => {
   else if (d.do === 'back') { S.mun = S.dist = S.pt = null; render(); glide(home()); }
   else if (b.id === 'es' || b.id === 'en') { S.lang = b.id; store.set('boriken-lang', b.id); render(true); }
 });
-document.addEventListener('change', e => { if (e.target.id === 'topic') { topic(e.target.value); $('topic').focus(); } if (e.target.id !== 'measure') return; S.m = e.target.value; render(); $('measure').focus(); });
+document.addEventListener('change', e => { if (e.target.id === 'wtopic') { wtopic(e.target.value); $('wtopic').focus(); } if (e.target.id === 'topic') { topic(e.target.value); $('topic').focus(); } if (e.target.id !== 'measure') return; S.m = e.target.value; render(); $('measure').focus(); });
 const history_ = m => { location.hash = MODES[m]; };
 const fromHash = () => Object.keys(MODES).find(m => '#' + MODES[m] === location.hash);
-addEventListener('hashchange', () => { const m = fromHash() || 'gov'; if (D.map && m !== S.mode) go(m); });
+addEventListener('hashchange', () => { const m = fromHash() || 'news'; if (D.map && m !== S.mode) go(m); });
 $('find').onchange = e => { const m = e.target.value; if (['leg', 'power', 'debt'].includes(S.mode)) S.mode = 'gov'; S.mun = m || null; S.pt = null; render(); m ? show(m) : glide(home()); };
 new ResizeObserver(() => D.map && size()).observe(mapEl);
 
 const get = f => fetch(`data/${f}.json`).then(r => { if (!r.ok) throw Error(f); return r.json(); });
-Promise.all(['map', 'votes', 'offices', 'texts', 'economy'].map(get)).then(([map, votes, offices, texts, econ]) => {
-  D = {map, votes, offices, texts, econ}; prep(map); S.mode = fromHash() || 'gov'; render(); size();
+Promise.all([...['map', 'votes', 'offices', 'texts', 'economy', 'work'].map(get), get('news').catch(() => ({days: []}))]).then(([map, votes, offices, texts, econ, work, news]) => {
+  D = {map, votes, offices, texts, econ, work}; addDays(news.days || []); prep(map); liveNews(); S.mode = fromHash() || 'news'; render(); size();
   get('land').then(l => { for (const k of ['areas', 'mil']) for (const a of l[k]) a.p = path(a.r); D.land = l; if (S.mode === 'land') { render(); if (!S.mun) Object.assign(M, home()); frame(); } }).catch(e => { console.error(e); if (S.mode === 'land') $('panel').innerHTML = `<p>${t('err')}</p>`; });
+  get('unionvotes').then(v => { D.uv = v; if (S.mode === 'work') render(true); }).catch(console.error);
   const im = new Image(); im.onload = () => { M.relief = im; M.dirty = true; frame(); }; im.src = 'img/relief.webp';
   document.fonts?.ready.then(() => { M.dirty = true; frame(); });
 }).catch(e => { console.error(e); $('panel').innerHTML = `<p>${t('err')}</p>`; });
-window.__bor = {S, M, D: () => D, at, dotAt, spots, topic, pick, go, render, zoomAt, areas};
+window.__bor = {S, M, NW, wtopic, addDays, D: () => D, at, dotAt, spots, topic, pick, go, render, zoomAt, areas};
 }
