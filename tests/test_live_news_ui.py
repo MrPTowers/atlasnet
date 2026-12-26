@@ -89,3 +89,15 @@ def test_fault_broken_documents_do_not_stop_the_page(browser):  # noqa: F811
 def test_fault_day_without_any_usable_story_is_skipped(browser):  # noqa: F811
     r = load(browser, [{'date': '2027-01-06', 'stories': []}, {'date': SAVED[0], 'stories': []}])
     assert r['errors'] == [] and r['days'] == SAVED
+
+
+@pytest.mark.parametrize('size', [(1440, 900), (390, 844)], ids=['desktop', 'phone'])
+def test_quick_a_full_day_and_an_older_story(browser, size):  # noqa: F811
+    d = {'date': '2027-01-05', 'stories': []}
+    for i in range(32):
+        s = day('2027-01-05', f'Story number {i}')['stories'][0]
+        s.update(id=f's{i}', sources=[{'name': 'Src', 'url': 'https://example.org/a', 'date': '2026-12-31' if i == 7 else '2027-01-04'}])
+        d['stories'].append(s)
+    r = load(browser, [d], size=size)
+    assert r['errors'] == [] and all(f'Story number {i}' in r['list'] for i in range(32))
+    assert r['list'].upper().count('STORY FROM 2026-12-31') == 1 == r['list'].upper().count('STORY FROM')

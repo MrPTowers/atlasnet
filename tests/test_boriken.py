@@ -473,6 +473,15 @@ def test_news_from_the_database(browser, site, view):
     assert 'Vieja' in panel(p) and not p.errs
 
 
+def test_news_older_story_shows_its_date(browser, site, view):
+    full = DB.replace("const all = [", "const full = day('2027-01-20', 'Noticia'); full.stories = [...Array(15)].map((_, i) => ({...full.stories[0], id: 'n' + i, sources: [{...full.stories[0].sources[0], date: i === 3 ? '2027-01-14' : '2027-01-19'}]})); const all = [full, ")
+    p = boot(browser, site, *VIEWS[view], hash='', init=full)
+    p.wait_for_function("document.querySelectorAll('#panel [data-story]').length === 15")
+    assert panel(p).count('noticia del 14 de enero') == 1 == panel(p).count('noticia del')
+    p.click('#panel [data-story=n3]')
+    assert 'noticia del 14 de enero' in panel(p) and not p.errs
+
+
 def test_desktop_news_missing(browser, site):
     p = boot(browser, site, 1440, 860, hash='', block='**/data/news.json')
     assert 'No hay noticias' in panel(p) or 'noticias' in panel(p).lower()
