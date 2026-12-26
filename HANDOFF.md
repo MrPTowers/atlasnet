@@ -6,7 +6,7 @@ Written 2026-12-24, last updated 2026-12-26, so that a new chat can go on withou
 
 The Puerto Rico page ([issue 21](https://github.com/MrPTowers/atlasnet/issues/21)), a private artifact since 2026-12-26; `CLAUDE.md`, "ATLAS - Borikén", says how it is built. Step 1 = elections for governor, status votes, mayors, legislature, "Who really decides", with texts and commentary in Spanish and English.
 
-- MrPTowers has not read the five commentary texts yet (`pipelines/boriken/texts.py`, CMT).
+- The commentary was reviewed with MrPTowers on 2026-12-26; the agreed line is in `pipelines/boriken/DECISIONS.md`.
 - Next: step 2 (colony and economy), then 3 (land and military) and 4 (labour and daily news). Ask MrPTowers before creating the nightly news run.
 - Gaps: no verified full list of board members; no registered-voter figure for 1967; the campaign and aftermath of the 1993 vote; the names of the write-in candidates. `facts/P7.json` (list of governors, parties) is not used yet.
 - Changing the year is one repaint of about 50 ms on a desktop and 220 ms on a 4x slowed phone, without a graphics card; not yet tried on a real phone.

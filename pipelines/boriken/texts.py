@@ -31,6 +31,12 @@ SRC = {
     'mvc26': (MET + '2026/12/14/victoria-ciudadana-apuesta-por-la-alianza/', 'Metro, 14-12-2026', 'promover una nueva alianza con el Partido Independentista Puertorriqueño (PIP) y otras fuerzas políticas del país bajo una sola columna electoral'),
     'bern': ('https://internationalviewpoint.org/A-New-Alliance-Could-Change-Puerto-Rican-Politics', 'Rafael Bernabe, International Viewpoint, 2024', 'I would say neither party is a socialist party.'),
     'duo': ('https://internationalviewpoint.org/A-New-Alliance-Could-Change-Puerto-Rican-Politics', 'Ed Morales, International Viewpoint, 2024', 'a series of uprisings by nationalist forces have been met with repression by US agencies'),
+    'prog': ('https://www.metro.pr/noticias/2024/09/18/alianza-pip-mvc-presenta-su-futuro-programa-de-gobierno', 'Metro, 18-9-2024', 'Convocarán una Asamblea Constitucional de Estatus como mecanismo procesal para que el pueblo ejerza su derecho a la libre determinación'),
+    'bern23': ('https://www.metro.pr/noticias/2023/12/19/bernabe-rechaza-calificacion-de-la-alianza-pip-mvc-como-independentista-socialista-o-comunista/', 'Metro, 19-12-2023', 'el hecho de que haya independentistas no quiere decir que la alianza sea independentista'),
+    'rumbo': ('https://marxismo.mx/19659-2', 'Rumbo Alterno, ICR Puerto Rico (2024)', 'el rompimiento que nos ofrece es importante y necesario pero no es suficiente'),
+    'cam': ('https://truthout.org/articles/a-people-s-recovery-radical-organizing-in-post-maria-puerto-rico', 'Juan Carlos Dávila, Truthout (2017)', 'The CAMs fight hunger while striving to raise the political consciousness of participants.'),
+    'gag': (W + 'Gag_Law_(Puerto_Rico)', 'Wikipedia: Gag Law', 'It was passed by a legislature that was overwhelmingly dominated by members of the Popular Democratic Party (PPD)'),
+    'ppd52': (W + 'Popular_Democratic_Party_(Puerto_Rico)', 'Wikipedia: PPD', 'In 1952 he assumed the responsibility of pushing forward the drafting of a constitution to create the Commonwealth of Puerto Rico'),
     'can': (W + 'Can%C3%B3vanas,_Puerto_Rico', 'Wikipedia: Canóvanas', 'Canóvanas was a barrio (district) of the municipality of Loíza for over 400 years.'),
     'cane': (WE + 'Can%C3%B3vanas', 'Wikipedia (es): Canóvanas', 'Fundado en 1970'),
     'flo': (WE + 'Florida_(Puerto_Rico)', 'Wikipedia (es): Florida', 'Fue fundado el 14 de junio de 1971.'),
@@ -182,17 +188,23 @@ POWER = {'big': {'n': '0', 'text': b('votos finales tiene el pueblo de Puerto Ri
 CMT = {
     'gov': b("""Durante medio siglo dos partidos se turnaron la administración de la colonia. En 2004 el PPD y el PNP sumaban el 97% de los votos; en 2024, menos del 63% {g04}. Juan Dalmau, independentista, quedó segundo con el 30.7% y ganó siete municipios, San Juan y Caguas entre ellos {gov24}. Eso no cayó del cielo: viene de las calles que tumbaron a Ricardo Rosselló en 2019 {ross}, de la quiebra, de los apagones y de décadas de lucha que la represión no pudo borrar {duo}.
 
-Hay que defender ese avance y la Alianza que lo hizo posible. La asamblea del MVC votó el 13 de diciembre por ir con el PIP en una sola columna en 2028 {mvc26}. Es el paso correcto.
+De todo lo que había en la papeleta, la Alianza del PIP y el MVC era la mejor opción. Eso no la hace buena para la clase trabajadora. Sus diez puntos de 2024 prometen un gobierno honesto y cancelar los contratos de LUMA y Genera, pero no dicen una palabra sobre no pagar la deuda, y en vez de la independencia ofrecen una asamblea de estatus {prog}. Rafael Bernabe, entonces senador del MVC, lo aclaró él mismo: la alianza no es independentista {bern23} y ninguno de los dos partidos es socialista {bern}. Comunistas de aquí lo resumieron bien: romper con el bipartidismo es necesario, pero no es suficiente {rumbo}.
 
-Pero ganar la gobernación no es ganar el poder. Rafael Bernabe, socialista y una de las voces del MVC, lo dice claro: ninguno de los dos partidos es socialista {bern}. James Connolly escribió para Irlanda lo que vale para Borikén: quien cambia la bandera sin organizar la república socialista trabaja en vano {connolly}. La tarea es empujar la Alianza desde abajo: sindicatos, comunidades y estudiantes con un programa propio. Sacar a la Junta, no pagar la deuda, recuperar la electricidad para el pueblo, independencia y socialismo.""",
+El MVC ya votó por buscar una sola columna con el PIP para 2028 {mvc26}. Otra papeleta no cambia nada por sí sola. James Connolly lo escribió para Irlanda: quien cambia la bandera sin organizar la república socialista trabaja en vano {connolly}.
+
+Para valer la pena, la Alianza tiene que salir de la campaña y entrar en los barrios. Después de María, los Centros de Apoyo Mutuo dieron de comer a la gente y levantaron conciencia política a la vez, sin esperar al gobierno {cam}. Ese es el trabajo: comedores, brigadas, lucha por la vivienda, comités de trabajadores, todos los días y no cada cuatro años. El poder se construye ahí. El voto, cuando más, lo refleja.""",
              """For half a century two parties took turns managing the colony. In 2004 the PPD and the PNP had 97% of the vote between them; in 2024, less than 63% {g04}. Juan Dalmau, who stands for independence, came second with 30.7% and won seven municipalities, San Juan and Caguas among them {gov24}. That did not fall from the sky: it comes from the streets that brought down Ricardo Rosselló in 2019 {ross}, from the bankruptcy, from the blackouts, and from decades of struggle that repression could not erase {duo}.
 
-That advance must be defended, and so must the Alianza that made it possible. On 13 December the MVC’s assembly voted to run with the PIP on a single ticket in 2028 {mvc26}. It is the right step.
+Of everything on the ballot, the Alianza of the PIP and the MVC was the best option. That does not make it good for the working class. Its ten points of 2024 promise honest government and an end to the LUMA and Genera contracts, but say not one word about refusing to pay the debt, and in place of independence they offer a status assembly {prog}. Rafael Bernabe, then a senator for the MVC, made it clear himself: the alliance does not stand for independence {bern23}, and neither party is a socialist party {bern}. Communists here summed it up well: breaking with the two-party system is necessary, but it is not enough {rumbo}.
 
-But winning the governor’s office is not winning power. Rafael Bernabe, a socialist and one of the MVC’s voices, says it plainly: neither party is a socialist party {bern}. James Connolly wrote of Ireland what holds for Borikén: whoever changes the flag without organising the socialist republic works in vain {connolly}. The task is to push the Alianza from below: unions, communities and students with a programme of their own. Out with the board, no payment of the debt, electricity back in the people’s hands, independence and socialism."""),
+The MVC has already voted to seek a single ticket with the PIP for 2028 {mvc26}. Another ballot changes nothing by itself. James Connolly wrote it of Ireland: whoever changes the flag without organising the socialist republic works in vain {connolly}.
+
+To be worth anything, the Alianza has to leave the campaign trail and go into the neighbourhoods. After María, the mutual aid centres fed people and raised political consciousness at the same time, without waiting for the government {cam}. That is the work: community kitchens, brigades, housing struggles, workers’ committees, every day and not every four years. Power is built there. The vote, at most, reflects it."""),
     'status': b("""Siete veces le han preguntado a Puerto Rico qué quiere ser y siete veces ha mandado el mismo: el Congreso. Ninguna consulta lo obligó a nada {w20n}. Un amo que organiza encuestas sobre la libertad, y luego las archiva, sigue siendo un amo.
 
 Los números tampoco dicen lo que pregona el PNP. En 2017 la estadidad sacó 97% porque el resto del país se quedó en su casa: votó el 23% {p17}. En 2024 ganó con 620,782 votos, el 31% del electorado inscrito, mientras más de 180,000 personas entregaban la papeleta en blanco {pl24}. La independencia y la libre asociación juntas pasaron de 438,000 votos.
+
+El PPD tampoco es salida: es el partido que construyó este arreglo. Una legislatura dominada por el PPD aprobó en 1948 la Ley de la Mordaza, que hizo delito hablar de independencia y hasta tener la bandera {gag}. Cuatro años después, su líder, Luis Muñoz Marín, impulsó la constitución del Estado Libre Asociado {ppd52}: la misma colonia con otro nombre.
 
 Lenin exigía que la clase trabajadora del país opresor reclame para las colonias el derecho a separarse {lenin}. Marx decía de Irlanda que su emancipación nacional era la primera condición de la emancipación social de la clase obrera inglesa {marx70}. Vale igual para quien trabaja en Nueva York o en Orlando: el mismo capital que recorta escuelas aquí recorta salarios allá.
 
@@ -202,6 +214,8 @@ La salida es la independencia, ganada por un pueblo organizado y no concedida po
                 """Seven times Puerto Rico has been asked what it wants to be, and seven times the same master has decided: Congress. No vote ever bound it to anything {w20n}. A master who runs polls on freedom and then files them away is still a master.
 
 Nor do the numbers say what the PNP claims. In 2017 statehood took 97% because the rest of the country stayed home: 23% voted {p17}. In 2024 it won with 620,782 votes, 31% of registered voters, while more than 180,000 people handed in a blank ballot {pl24}. Independence and free association together passed 438,000 votes.
+
+The PPD is no way out either: it is the party that built this arrangement. In 1948 a legislature dominated by the PPD passed the Gag Law, which made it a crime to speak of independence or even to own the flag {gag}. Four years later its leader, Luis Muñoz Marín, pushed through the constitution of the Commonwealth {ppd52}: the same colony under another name.
 
 Lenin insisted that the workers of the oppressor country demand the colonies’ right to secede {lenin}. Marx said of Ireland that its national emancipation was the first condition of the English working class’s own social emancipation {marx70}. The same goes for whoever works in New York or Orlando: the capital that cuts schools here cuts wages there.
 
@@ -220,32 +234,32 @@ The municipality is where people feel the colony first. Ricardo Rosselló’s go
 In the Paris Commune Marx saw another way to govern a city: councillors elected in every ward, answerable to their people and revocable at short terms {marx71c}. A municipality like that, with neighbourhood assemblies deciding the budget, can be a school of people’s power. Let us demand the funds back without conditions, run by the people and not by the local boss of the day."""),
     'leg': b("""Con el 43% de los votos por distrito, el PNP se llevó 30 de los 40 escaños de distrito de la Cámara {hou24}. En el Senado tiene 19 de 28 {sen}. El sistema de distritos convierte una minoría de votos en una aplanadora.
 
-La candidatura más votada al Senado por acumulación en toda la isla fue la de una independentista, María de Lourdes Santiago, con 178,575 votos {sen24}. Esa voz hay que defenderla y multiplicarla.
+La candidatura más votada al Senado por acumulación en toda la isla fue la de una independentista, María de Lourdes Santiago, con 178,575 votos {sen24}. Mucha gente quiere salir de esto. Pero un voto no organiza a nadie.
 
 Aun así, nadie debe confundir el Capitolio con el poder. Cuando la legislatura quiso devolver derechos que la reforma laboral de 2017 les quitó a los trabajadores, la Junta demandó y una jueza federal anuló la ley {l41}. Marx se burlaba de un parlamento donde el pueblo decide cada tres o seis años qué miembro de la clase dominante lo va a representar mal {marx71}. En una colonia es peor: ni siquiera esos mandan.
 
-El escaño sirve si se usa como tribuna: para denunciar, para llevar la huelga y la comunidad adentro, y para exigir representación proporcional, el fin de la Junta y los derechos laborales de vuelta.""",
+Un escaño sirve, cuando más, como tribuna: para denunciar y para llevar adentro la voz de la huelga y de la comunidad. Los derechos laborales y el fin de la Junta se ganan afuera, en el taller, en la calle y en el barrio.""",
              """With 43% of the district vote, the PNP took 30 of the 40 district seats in the House {hou24}. In the Senate it has 19 of 28 {sen}. The district system turns a minority of votes into a steamroller.
 
-The most-voted at-large candidate for the Senate on the whole island stands for independence: María de Lourdes Santiago, with 178,575 votes {sen24}. That voice must be defended and multiplied.
+The most-voted at-large candidate for the Senate on the whole island stands for independence: María de Lourdes Santiago, with 178,575 votes {sen24}. Many people want out of this. But a vote organises nobody.
 
 Even so, nobody should mistake the Capitol for power. When the legislature tried to give back rights that the 2017 labour reform had taken from workers, the board sued and a federal judge struck the law down {l41}. Marx mocked a parliament where the people decide every three or six years which member of the ruling class is to misrepresent them {marx71}. In a colony it is worse: not even those are in charge.
 
-A seat is worth something when it is used as a platform: to denounce, to bring the strike and the community inside, and to demand proportional representation, an end to the board and labour rights restored."""),
+A seat is worth, at most, what a platform is worth: to denounce, and to carry the voice of the strike and the community inside. Labour rights and an end to the board are won outside, in the workplace, in the street and in the neighbourhood."""),
     'power': b("""Este cuadro es el retrato de una colonia. Arriba mandan quienes Puerto Rico no elige; abajo gobiernan, hasta donde los dejan, quienes sí. La Junta decide el presupuesto a su sola discreción {p2142}, nadie en la isla puede supervisarla {p2128}, y encima la pagamos: PROMESA va por $1,980 millones {cost}. Es el gobierno de los bonistas.
 
 Trump quiso botar a la mayoría de la Junta y el tribunal lo frenó {inj}. Ninguno de los dos pleitos es nuestro. No queremos una Junta mejor ni otra escogida por otro presidente: queremos que se vaya.
 
 La colonia ya enseñó cómo responde a quien la desafía: en 1937, bajo un gobernador nombrado por Estados Unidos, la policía abrió fuego contra una marcha pacífica en Ponce y murieron 19 personas, 17 de ellas civiles {ponce}. En 1964 Che Guevara llevó la solidaridad con Puerto Rico y con Pedro Albizu Campos a la tribuna de la ONU {che}. Esa solidaridad entre pueblos hace falta hoy.
 
-Exigimos: abolir la Junta, cancelar la deuda, sacar a LUMA y a Genera, y la independencia, con el poder en manos de quienes trabajan esta tierra.""",
+Exigimos: abolir la Junta, cancelar toda la deuda, sacar a LUMA y a Genera y poner la electricidad en manos públicas, dirigida por sus trabajadores y las comunidades y no por políticos, y la independencia, con el poder en manos de quienes trabajan esta tierra.""",
                """This chart is the portrait of a colony. At the top, those Puerto Rico does not elect give the orders; below, those it does elect govern as far as they are allowed. The board decides the budget at its sole discretion {p2142}, nobody on the island may oversee it {p2128}, and we pay for it on top: PROMESA has reached $1.98 billion {cost}. It is government by bondholders.
 
 Trump tried to sack most of the board and the court stopped him {inj}. Neither side of that lawsuit is ours. We don’t want a better board, or one picked by another president: we want it gone.
 
 The colony has already shown how it answers those who defy it: in 1937, under a US-appointed governor, police opened fire on a peaceful march in Ponce and 19 people died, 17 of them civilians {ponce}. In 1964 Che Guevara took solidarity with Puerto Rico and with Pedro Albizu Campos to the floor of the UN {che}. That solidarity between peoples is needed today.
 
-We demand: abolish the board, cancel the debt, throw out LUMA and Genera, and independence, with power in the hands of those who work this land."""),
+We demand: abolish the board, cancel the whole debt, throw out LUMA and Genera and put electricity in public hands, run by its workers and the communities and not by politicians, and independence, with power in the hands of those who work this land."""),
 }
 
 OUT = 'boriken/data/texts.json'
