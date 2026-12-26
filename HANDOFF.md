@@ -13,7 +13,7 @@ The Puerto Rico page ([issue 21](https://github.com/MrPTowers/atlasnet/issues/21
 - Step 3 = "Tierra y bases" (bases, Vieques and Culebra, contamination, wars; farms, coast, protected land). Its five commentary blocks (mil, vieques, toxic, wars, land) were reviewed with MrPTowers on 2026-12-26 (positions in DECISIONS.md).
 - Step 3 gaps: the list of bases is not complete (no usable source for Fort Brooke, Henry Barracks, Tortuguero, Sabana Seca's dates, Isla Grande); PFAS at the bases (the Army's pages refuse scripts); cancer by municipality; dead in Iraq and Afghanistan; JROTC and enlistment figures; the share of land the military once held; farm counts 1910-2012; imported food rests on one 2020 study; no recent source for Playas pa'l Pueblo, Sol y Playa (2023), Isabela Reefs (2025) and Playuela (2017). The page of the Centro de Periodismo Investigativo on the seed companies is behind a browser check, so its passage can only be checked by hand.
 - Watch: the forces at Roosevelt Roads and any new use of Vieques; Esencia (location approved in July 2026, residents weigh a lawsuit, Law 82 of 2026 asks a bond); PC 25 on the shoreline; automatic draft registration (announced for December 2026, not confirmed as begun); AES. All in land_texts.py.
-- Step 4 = "Noticias" and "Trabajo" (2026-12-26). Its four commentary blocks (work-jobs, work-unions, work-fights, work-rights) and the first day's news commentary have not been reviewed with MrPTowers yet: above all the points on the leaderships of SPT, IBEW and AMPR.
+- Step 4 = "Noticias" and "Trabajo" (2026-12-26). Its four commentary blocks (work-jobs, work-unions, work-fights, work-rights) were reviewed with MrPTowers on 2026-12-26 (positions in DECISIONS.md). The three commentaries of the first news day were not part of that review.
 - The nightly Borikén news run (8:40 PM, Puerto Rico time) was approved and created on 2026-12-26. MrPTowers has to add the repository in its settings (a task created from a chat starts without one). Then read the report of its first run (that evening) and look at the page the next day.
 - Step 4 gaps: no union count for the island after 2014; no votes of the public sector; how several strikes ended (UPR workers' union, September 2026, among others); members of several unions; no figures on deaths at work.
 - Gaps: no verified full list of board members; no registered-voter figure for 1967; the campaign and aftermath of the 1993 vote; the names of the write-in candidates. `facts/P7.json` (list of governors, parties) is not used yet.
@@ -38,7 +38,7 @@ The politics run lists commentary texts that no longer fit the government in off
 Next work in a chat, already agreed:
 
 - **Commentary for Economic blocs**: the mode is live with an empty slot. Agree the positions with MrPTowers first, then write the texts (kind `orgs`, keyed by organisation id, plus `overview`).
-- **ATLAS - Borikén**: review the step 4 commentary; look at the first nightly runs.
+- **ATLAS - Borikén**: look at the first nightly runs.
 
 ## Offered, not decided
 

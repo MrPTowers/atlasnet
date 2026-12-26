@@ -42,3 +42,9 @@ A separate artifact only about Puerto Rico, in the look of ATLAS - Red. Backlog 
 - **Outlets**: island press, investigative and local, left and movement press (as their own account), wire and US press. No state media except as a government's view, no CiberCuba.
 - **Schedule**: 8:40 PM daily, after the ATLAS - Red news; creating it needs MrPTowers' final OK. Every day stays in the artifact's database; the page opens on the newest day and has a calendar.
 - **Commentary line**: defend every union against bosses and the state; criticise leaderships that bargain down or tie workers to the PPD or PNP; rank-and-file democracy. Public workers' strike ban: the right to strike is taken, not granted; scrap the ban and back strikes that break it.
+
+## Step 4 commentary, reviewed 2026-12-26
+- The leaderships of Asociación de Maestros (2019 pension deal), IBEW (LUMA) and SPT (campaign money) are criticised by name; the facts stay as the sources give them.
+- SPT's $400,000 to $500,000 went to Victoria Ciudadana: say so. Union money belongs in strike funds, not in any party, the Alianza's included.
+- Strike ban: "strike even where it is banned", and say the risk is real: strike together, with a fund and the community organised beforehand.
+- The strikes text ends with workers' power: assemblies that govern, an independent and socialist Puerto Rico (Marx on the Paris Commune).
