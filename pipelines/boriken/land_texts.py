@@ -56,7 +56,7 @@ SRC = {
     'lux': (MIA + 'luxemburg/1913/accumulation-capital/ch32.htm', b('Luxemburgo, La acumulación del capital (1913)', 'Luxemburg, The Accumulation of Capital (1913)'), 'Later, it is employed to subject the modern colonies'),
     'lieb': (MIA + 'liebknecht-k/works/1915/05/main-enemy-home.htm', b('Karl Liebknecht, El enemigo principal está en casa (1915)', 'Karl Liebknecht, The Main Enemy Is at Home (1915)'), 'The main enemy of every people is in their own country!'),
     'len15': (MIA + 'lenin/works/1915/s-w/ch01.htm', b('Lenin, El socialismo y la guerra (1915)', 'Lenin, Socialism and War (1915)'), 'every Socialist would sympathise with the victory of the oppressed, dependent, unequal states'),
-    'soil': (MIA + 'marx/works/1867-c1/ch15.htm', 'Marx, El capital I (1867)', 'not only of robbing the labourer, but of robbing the soil'), 'mari': (MIA + 'mariateg/works/7-interpretive-essays/essay03.htm', b('Mariátegui, Siete ensayos (1928)', 'Mariátegui, Seven Essays (1928)'), 'the complete obsolescence of the humanitarian and philanthropic points of view'),
+    'soil': (MIA + 'marx/works/1867-c1/ch15.htm', 'Marx, El capital I (1867)', 'not only of robbing the labourer, but of robbing the soil'), 'exprop': (MIA + 'marx/works/1867-c1/ch32.htm', b('Marx, El capital I, capítulo 32 (1867)', 'Marx, Capital I, chapter 32 (1867)'), 'The expropriators are expropriated'), 'eng72b': (MIA + 'marx/works/1872/housing-question/ch01.htm', b('Engels, El problema de la vivienda, parte I (1872)', 'Engels, The Housing Question, part I (1872)'), 'by the expropriation of the present owners and by quartering in their houses the homeless'), 'mari': (MIA + 'mariateg/works/7-interpretive-essays/essay03.htm', b('Mariátegui, Siete ensayos (1928)', 'Mariátegui, Seven Essays (1928)'), 'the complete obsolescence of the humanitarian and philanthropic points of view'),
 }
 SRC = {k: (u, 'Wikipedia: ' + unquote(u.split('/wiki/')[1].split('#')[0]).replace('_', ' ') if n == 'Wikipedia' else n, q) for k, (u, n, q) in SRC.items()}
 S = lambda id, es, en, m, lat, lon, spans, text, *src: {'id': id, 'n': b(es, en), 'm': m, 'p': px(lon, lat), 'on': spans, 'text': text, 'src': list(src)}
@@ -230,30 +230,38 @@ Marx escribió que la agricultura capitalista progresa robándole al trabajador 
 
 Ninguna agencia se plantó frente a las cenizas. Se plantó la gente, con el Campamento Contra las Cenizas en Peñuelas {pen}.
 
-Exigimos que pague quien contaminó, con cárcel para los dueños y no solo multas; que AES cierre ya, con sus trabajadores en empleos públicos con el mismo salario; agua limpia para cada comunidad, y que sean las comunidades y los trabajadores quienes decidan qué se produce y cómo.""",
+Una multa es un costo más del negocio. Marx escribió que a los expropiadores les llega la hora de ser expropiados {exprop}. Que les llegue también a quienes nos expropiaron el agua y el suelo.
+
+Exigimos expropiar sin compensación a las compañías que contaminaron y poner sus plantas, tierras y cuentas en manos públicas, bajo el control de sus trabajadores y de las comunidades; que ese dinero, y el de la Marina, pague la limpieza completa; que se deje de quemar carbón ya, con cada trabajador de AES en un empleo público con el mismo salario; y agua limpia para cada comunidad.""",
                """Look at who made the mess. A drug company in Barceloneta, a landfill in Peñuelas, the Navy in Vieques and Sabana Seca {npl}. The profit left and the poison stayed in our soil and our water.
 
 Marx wrote that capitalist agriculture advances by robbing the worker and the soil as well {soil}. In a colony that robbery comes cheaper still: there is nobody to hold to account. The United States tested war herbicides at El Yunque {orange}. AES spread more than two million tons of coal ash as fill, according to Earthjustice {aesash}, and in 2024, for failures in monitoring its ash pile in Guayama, the federal fine was $71,845 {aesfine}. In 2025 a law extended the burning of coal to 2032 {aes32}.
 
 No agency stood up to the ash. The people did, with the Camp Against the Ash in Peñuelas {pen}.
 
-We demand that whoever polluted pays, with prison for the owners and not only fines; that AES close now, with its workers in public jobs at the same wage; clean water for every community; and that communities and workers decide what is produced and how."""),
-    'wars': b("""A la juventud puertorriqueña le decimos: no te enlistes. Y a quien ya lleva el uniforme: niégate a pelear contra Venezuela, contra Cuba o contra cualquier pueblo.
+A fine is one more cost of doing business. Marx wrote that the hour comes for the expropriators to be expropriated {exprop}. Let it come too for those who expropriated our water and our soil.
+
+We demand that the companies that polluted be expropriated without compensation, and their plants, land and accounts put in public hands, under the control of their workers and the communities; that this money, and the Navy’s, pay for a full cleanup; that the burning of coal stop now, with every AES worker in a public job at the same wage; and clean water for every community."""),
+    'wars': b("""A la juventud puertorriqueña le decimos: no te enlistes. No le regales tu cuerpo al imperio que ocupa tu país. Y a quien ya lleva el uniforme: niégate a pelear contra Venezuela, contra Cuba o contra cualquier pueblo, y no te niegues a solas. Organiza la negativa en tu unidad.
 
 Quien se enlista no es el enemigo. Es gente trabajadora a la que le ofrecen salario, estudios y seguro médico. El reclutador lo sabe: en una isla donde cuatro de cada diez personas viven en la pobreza {acs}, la necesidad hace el trabajo del servicio obligatorio. Mandan a morir a gente que no puede votar por quien da la orden. Solo en Corea murieron 732 o 756, según la fuente {k732}{k756}, y a 95 soldados del Regimiento 65 los llevaron a corte marcial en un mes {k65}.
 
 En 1915, en plena guerra, Karl Liebknecht escribió en Alemania que el enemigo principal de cada pueblo está en su propio país {lieb}. El nuestro está en Washington, en la Junta y en los consejos de las compañías que cobran por cada misil, no en Caracas ni en La Habana.
 
-Negarse tiene historia aquí. Lo hizo el Partido Nacionalista en 1940 {alb}. Según The Militant, 100,000 jóvenes se negaron cuando Corea {k100}, y cuando Vietnam arrestaron a cientos {vnone}. Los estudiantes pelearon por sacar el ROTC de la UPR, y a Antonia Martínez Lagares la mató un policía {anto}. Negarse también tiene riesgos, y nadie debe correrlos solo: la GI Rights Hotline orienta {gi}, y Madres contra la Guerra acompaña {mad}.
+Negarse tiene historia aquí. Lo hizo el Partido Nacionalista en 1940 {alb}. Según The Militant, 100,000 jóvenes se negaron cuando Corea {k100}, y cuando Vietnam arrestaron a cientos {vnone}. Los estudiantes pelearon por sacar el ROTC de la UPR, y a Antonia Martínez Lagares la mató un policía {anto}. Quien se niega a solas puede acabar en corte marcial. Una unidad entera que se niega puede detener una guerra. Hay riesgos, y nadie debe correrlos sin apoyo: la GI Rights Hotline orienta {gi}, y Madres contra la Guerra acompaña {mad}.
+
+A estudiantes, familias y maestros: saquen al reclutador de la escuela. Exijan que no entregue sus datos {opt}, organicen asambleas y piquetes, y no lo dejen trabajar en paz.
 
 Exigimos reclutadores y ROTC fuera de las escuelas y de la universidad, ninguna inscripción en el Servicio Selectivo {auto}, amparo para quien se niegue, atención digna para cada veterano, y empleo y estudios gratuitos para que nadie tenga que vender la vida para vivirla.""",
-              """To the youth of Puerto Rico we say: do not enlist. And to those already in uniform: refuse to fight against Venezuela, against Cuba or against any people.
+              """To the youth of Puerto Rico we say: do not enlist. Do not hand your body to the empire that occupies your country. And to those already in uniform: refuse to fight against Venezuela, against Cuba or against any people, and do not refuse alone. Organise the refusal in your unit.
 
 Those who enlist are not the enemy. They are working people who are offered a wage, an education and health insurance. The recruiter knows it: on an island where four in ten people live in poverty {acs}, need does the work of the draft. They send to their deaths people who cannot vote for whoever gives the order. In Korea alone 732 or 756 died, depending on the source {k732}{k756}, and 95 soldiers of the 65th Regiment were court-martialled within a month {k65}.
 
 In 1915, in the middle of the war, Karl Liebknecht wrote in Germany that the main enemy of every people is in its own country {lieb}. Ours is in Washington, on the board and in the boardrooms of the companies that are paid for every missile, not in Caracas or Havana.
 
-Refusing has a history here. The Nationalist Party did it in 1940 {alb}. According to The Militant, 100,000 young people refused during Korea {k100}, and hundreds were arrested during Vietnam {vnone}. Students fought to get the ROTC out of the UPR, and Antonia Martínez Lagares was killed by a policeman {anto}. Refusing also has its risks, and nobody should run them alone: the GI Rights Hotline gives advice {gi}, and Mothers Against the War stand alongside {mad}.
+Refusing has a history here. The Nationalist Party did it in 1940 {alb}. According to The Militant, 100,000 young people refused during Korea {k100}, and hundreds were arrested during Vietnam {vnone}. Students fought to get the ROTC out of the UPR, and Antonia Martínez Lagares was killed by a policeman {anto}. Whoever refuses alone can end up in a court-martial. A whole unit that refuses can stop a war. There are risks, and nobody should run them without support: the GI Rights Hotline gives advice {gi}, and Mothers Against the War stand alongside {mad}.
+
+To students, families and teachers: drive the recruiter out of the school. Demand that it not hand over your details {opt}, hold assemblies and pickets, and do not let recruiters work in peace.
 
 We demand recruiters and ROTC out of the schools and the university, no registration with the Selective Service {auto}, protection for those who refuse, decent care for every veteran, and jobs and free education so that nobody has to sell their life to live it."""),
     'land': b("""Primero fue el azúcar. El Congreso puso en 1900 un límite de 500 acres a las corporaciones {l500}, y en 1939 las cuatro grandes controlaban en promedio más de 40,000 cada una {pico}. La ley estaba escrita. Lo que faltaba era quien la hiciera cumplir contra sus dueños. La hicieron temblar los trabajadores de la caña en la huelga de 1934 {s34}.
@@ -264,7 +272,9 @@ Marx escribió que el capital le roba al trabajador y al suelo a la vez {soil}. 
 
 Cuando la gente se organiza, gana. En Rincón un campamento en la playa {camp} acabó con el permiso anulado {syp}. En el noreste salvaron la costa donde anida el tinglar {nec}. En Villa Sin Miedo la policía arrasó las casas {vsm2}, pero no la idea: la tierra es de quien la vive y la trabaja.
 
-Exigimos la tierra pública para quien siembra, en cooperativas y con salario; las semilleras fuera; ni un hotel más sobre la costa; ni un desalojo; y las playas, enteras, para el pueblo.""",
+Por eso no pedimos permiso. Una de cada cinco viviendas de la isla está vacía {acs}, y hay gente sin techo. Engels escribió que con las casas que ya existen se podía aliviar la falta de vivienda, expropiando a sus dueños para alojar a quien no tiene {eng72b}. A quien no tiene casa ni tierra le decimos: júntate con tus vecinos y rescaten la tierra ociosa, las escuelas cerradas y los edificios abandonados. A los demás nos toca defender cada rescate cuando llegue la policía.
+
+Exigimos títulos y servicios para cada comunidad rescatada; la tierra pública para quien siembra, en cooperativas y con salario; las semilleras fuera; ni un hotel más sobre la costa; ni un desalojo; y las playas, enteras, para el pueblo.""",
               """First it was sugar. In 1900 Congress set a limit of 500 acres on corporations {l500}, and in 1939 the big four controlled on average more than 40,000 each {pico}. The law was on the books. What was missing was anyone to enforce it against its owners. It was the cane workers who shook them, in the strike of 1934 {s34}.
 
 Today it is the seed companies and the hotels. By 2017 the seed multinationals already held 14% of the best public land in the south {seed}, while food is imported. In Cabo Rojo the Esencia project wants 1,549 cuerdas of coast {es} and already has $497.6 million in tax credits {estax}. And a law of 2026 demands a bond of 10% of the project’s value from anyone who wants to challenge it in court {l82}. In other words: justice for those who can pay for it.
@@ -273,5 +283,7 @@ Marx wrote that capital robs the worker and the soil at once {soil}. That is why
 
 When people organise, they win. In Rincón a camp on the beach {camp} ended with the permit voided {syp}. In the northeast they saved the coast where the leatherback nests {nec}. At Villa Sin Miedo the police razed the houses {vsm2}, but not the idea: the land belongs to those who live on it and work it.
 
-We demand public land for those who sow it, in cooperatives and with a wage; the seed companies out; not one more hotel on the shore; not one eviction; and the beaches, all of them, for the people."""),
+That is why we do not ask for permission. One in five homes on the island is vacant {acs}, and there are people without a roof. Engels wrote that the houses that already exist could relieve the housing shortage, by expropriating their owners to house those who have none {eng72b}. To those without a home or land we say: get together with your neighbours and take over idle land, closed schools and abandoned buildings. It falls to the rest of us to defend every rescue when the police come.
+
+We demand titles and services for every community built on rescued land; public land for those who sow it, in cooperatives and with a wage; the seed companies out; not one more hotel on the shore; not one eviction; and the beaches, all of them, for the people."""),
 }
