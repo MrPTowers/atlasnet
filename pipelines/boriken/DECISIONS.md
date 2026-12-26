@@ -50,4 +50,5 @@ A separate artifact only about Puerto Rico, in the look of ATLAS - Red. Backlog 
 - The strikes text ends with workers' power: assemblies that govern, an independent and socialist Puerto Rico (Marx on the Paris Commune).
 
 ## News, 2026-12-26
+- More stories (this replaces the numbers above): ATLAS - Red 24 to 32 a day, Borikén 10 to 15 with up to 5 main stories (level 2 or 3, with commentary). A quiet day fills up to the minimum with stories up to 7 days old, their date shown.
 - War and intervention in the Caribbean and Latin America (Cuba, Venezuela, ...) must never be missed, whether or not the article mentions Puerto Rico. Both nightly runs, ATLAS - Red and Borikén, look for it first and answer in the day file's `watch` ("Never miss" in both NEWS.md files).

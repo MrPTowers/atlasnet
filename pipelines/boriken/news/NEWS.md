@@ -1,6 +1,6 @@
 # Daily news of ATLAS - Borikén: rules
 
-One day of 5 to 8 stories about Puerto Rico, every text in Spanish and English. Decided by MrPTowers on 2026-12-26 (`pipelines/boriken/DECISIONS.md`, step 4).
+One day of 10 to 15 stories about Puerto Rico, every text in Spanish and English. Decided by MrPTowers on 2026-12-26 (`pipelines/boriken/DECISIONS.md`, step 4).
 
 ## Two layers, kept apart
 - `headline`, `summary`, `why` are plain factual reporting: who did what, where, the figures and who says so. No opinion, no loaded words. The perspective lives in the choice of stories and in `commentary`.
@@ -9,15 +9,15 @@ One day of 5 to 8 stories about Puerto Rico, every text in Spanish and English. 
 ## Choice of stories
 - **Movement first**: at least half of the day in the categories `labour`, `land` and `colony`. Then the day's main political news and services.
 - Diaspora stories only when they concern Puerto Rico itself. No celebrities, sport, ordinary crime or accidents, unless they show something about work, land, the colony or public services.
-- **Nothing older than 3 days**: the event, or a real new development, is within 3 days of the day's date and at least one source was published in that window. Read the date on the opened page. Don't repeat a story of the last 7 days without a new development (then set `thread`).
-- A quiet day may have 3 or 4 stories: say why in `shortDay`. Never fill up.
-- Level 3 = changes life across the island; 2 = significant; 1 = smaller. Set it from the event alone. At most 3 stories at level 2 or 3; if more qualify, keep the strongest at 2 and say so in the report.
+- **Nothing older than 3 days, except to fill a quiet day (next point)**: the event, or a real new development, is within 3 days of the day's date and at least one source was published in that window. Read the date on the opened page. Don't repeat a story of the last 7 days without a new development (then set `thread`).
+- **Under 10 stories after a second look** (MrPTowers, 2026-12-26): fill up to 10 with stories 4 to 7 days old that no earlier day has, checked like the rest; the page shows their date. Only if that isn't enough either, a day may have 3 to 9: say why in `shortDay`. Never fill up with unchecked or trivial stories.
+- Level 3 = changes life across the island; 2 = significant; 1 = smaller. Set it from the event alone. At most 5 stories at level 2 or 3; if more qualify, keep the strongest at 2 and say so in the report.
 - Level 2 and 3 need two different outlets (the same agency text counts once).
 
 ## Never miss (MrPTowers, 2026-12-26)
 - **War and intervention in the Caribbean and Latin America**, above all the United States against Cuba and Venezuela: threats, deadlines, deployments, exercises, seizures, closed airspace, what governments and movements answer. It belongs here even when the article doesn't mention Puerto Rico: the island's bases, airports, ports and soldiers are part of it. Category `colony`; `mun` = the base or port used here (Ceiba for Roosevelt Roads, Carolina for Muñiz), otherwise `[]`.
 - Every night, before choosing the rest: `python3 -m pipelines.boriken.news.look war <3 days ago> <date>`. Then look for what it means here: planes, ships and troops on the island, Puerto Rican soldiers, protests, what the governor and the parties say.
-- A real new step is level 2 at least, and level 3 when an attack is ordered, begun or announced with a date. It is a daily development, not a repeat: link the earlier days in `thread`. Say what is confirmed, by whom, and what is only a report. It keeps its place when more than 3 stories qualify for level 2.
+- A real new step is level 2 at least, and level 3 when an attack is ordered, begun or announced with a date. It is a daily development, not a repeat: link the earlier days in `thread`. Say what is confirmed, by whom, and what is only a report. It keeps its place when more than 5 stories qualify for level 2.
 - The day file must answer in `watch`: `{"stories": ["story-id", ...]}`, or `{"stories": [], "none": "what was looked at and why there is no story"}`. The checker refuses a day without it.
 
 ## Categories

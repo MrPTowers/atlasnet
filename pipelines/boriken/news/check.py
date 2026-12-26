@@ -11,7 +11,7 @@ from pathlib import Path
 
 from pipelines.boriken.news.look import BYFEED, article
 from pipelines.boriken.web import page as web
-from pipelines.news.merge_news import check_watch, good_url, host, is_state
+from pipelines.news.merge_news import check_fill, check_watch, good_url, host, is_state
 
 ROOT = Path(__file__).resolve().parents[3]
 CATS = ('labour', 'land', 'colony', 'services', 'politics', 'other')
@@ -50,8 +50,8 @@ def sources(src, w, errs, day=None):
                 errs.append(f'{w}: source {i} needs its publication date')
     if ages and min(ages) < -1:
         errs.append(f'{w}: a source is dated after the day')
-    elif ages and min(ages) > 3:
-        errs.append(f'{w}: newest source is {min(ages)} days old (at most 3)')
+    elif ages and min(ages) > 7:
+        errs.append(f'{w}: newest source is {min(ages)} days old (at most 7, and over 3 only to fill a quiet day)')
     return src
 
 
@@ -79,15 +79,16 @@ def validate(d, muns, known=()):
         day = date.fromisoformat(d['date'])
     except (KeyError, TypeError, ValueError):
         return ['day: needs a real date']
-    if not isinstance(st, list) or not (3 if d.get('shortDay') else 5) <= len(st) <= 8:
-        errs.append(f'day: {len(st or [])} stories (5 to 8; 3 or 4 only with a shortDay reason)')
+    full, most = (10, 15) if d['date'] >= '2026-12-26' else (5, 8)      # the first day was made under the older numbers
+    if not isinstance(st, list) or not (3 if d.get('shortDay') else full) <= len(st) <= most:
+        errs.append(f'day: {len(st or [])} stories ({full} to {most}; fewer, but at least 3, only with a shortDay reason)')
     st = st or []
     if len({s.get('id') for s in st}) < len(st):
         errs.append('day: duplicate id')
     if sum(s.get('cat') in MOVE for s in st) * 2 < len(st):
         errs.append('day: at least half must be labour, land or colony')
-    if sum(s.get('level') in (2, 3) for s in st) > 3:
-        errs.append('day: at most 3 stories at level 2 or 3')
+    if sum(s.get('level') in (2, 3) for s in st) > 5:
+        errs.append('day: at most 5 stories at level 2 or 3')
     for s in st:
         w = s.get('id') or '?'
         if not re.fullmatch(r'[a-z0-9]+(-[a-z0-9]+)*', w):
@@ -110,6 +111,7 @@ def validate(d, muns, known=()):
         for t in s.get('thread') or []:
             if (t.get('date'), t.get('id')) not in known:
                 errs.append(f'{w}: thread points at an unknown story {t}')
+    check_fill(st, day, full, errs)
     check_watch({**d, 'stories': st}, errs)
     return errs
 

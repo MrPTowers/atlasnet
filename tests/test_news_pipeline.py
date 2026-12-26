@@ -22,7 +22,7 @@ def story(i, cat='other', level=1, **kw):
     return s
 
 
-def day(n=20, quota=5, **kw):
+def day(n=26, quota=5, **kw):
     st = [story(i, 'labour' if i < quota else 'other') for i in range(n)]
     d = {'date': '2026-12-21', 'stories': st}
     d.update(kw)
@@ -48,13 +48,13 @@ def test_unknown_cat_country_and_count():
     d['stories'][1]['countries'] = ['Gaul']
     e = errs(d)
     assert any('unknown cat' in x for x in e) and any("'Gaul'" in x for x in e)
-    assert any('stories (16-24' in x for x in errs(day(n=10, quota=5)))
+    assert any('stories (24-32' in x for x in errs(day(n=10, quota=5)))
 
 
 def test_short_day_needs_a_reason():
     assert any('shortDay' in e for e in errs(day(n=10)))
     assert errs(day(n=10, shortDay='Holiday: few fresh, checkable stories.')) == []
-    assert any('stories (16-24' in e for e in errs(day(n=7, shortDay='x')))
+    assert any('stories (24-32' in e for e in errs(day(n=7, shortDay='x')))
     assert 'shortDay' not in M.merge({'days': []}, day(n=10, shortDay='x'))['days'][0]
 
 
@@ -64,7 +64,7 @@ def test_sources_are_dated_and_fresh():
     src['date'] = '2026-12-18'
     assert errs(d) == []
     src['date'] = '2026-12-17'
-    assert any('4 days old' in e for e in errs(d))
+    assert any('only fill a quiet day' in e for e in errs(d))        # 4 days old, on a full day
     src['date'] = '2026-12-25'
     assert any('dated after the day' in e for e in errs(d))
     del src['date']
@@ -156,3 +156,13 @@ def test_watch_is_answered():
     assert not e(watch={'stories': [d['stories'][0]['id']]})
     assert not e(watch={'stories': [], 'none': 'Checked the look war list, AP and EFE: no new step in the last three days.'})
     assert 'watch' not in M.merge({'days': []}, {**d, 'watch': {'stories': ['s0']}})['days'][0]
+
+
+def test_older_stories_only_fill_a_quiet_day():
+    def aged(n, when):
+        d = day(n=n)
+        d['stories'][-1]['sources'][0]['date'] = when
+        return errs(d)
+    assert aged(24, '2026-12-15') == []                                  # 6 days old, on a day filled to its minimum
+    assert any('only fill a quiet day' in e for e in aged(25, '2026-12-15'))
+    assert any('days old' in e for e in aged(24, '2026-12-13'))

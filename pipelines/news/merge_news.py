@@ -17,7 +17,9 @@ CATS = {'conflict', 'diplomacy', 'trade', 'elections', 'labour', 'climate', 'oth
 QUOTA_CATS = {'labour', 'climate'}
 QUOTA = 5
 MAX_AGE = 3        # days between a story's newest source and the day's date
-MIN_STORIES = 8    # under 16 needs a shortDay reason
+OLD_AGE = 7        # for the older stories that fill a quiet day up to its minimum
+FULL = (24, 32)    # stories a day; fewer needs a shortDay reason
+MIN_STORIES = 8
 STATE_MEDIA = {'granma.cu', 'xinhuanet.com', 'news.cn', 'globaltimes.cn', 'chinadaily.com.cn', 'cgtn.com', 'kcna.kp',
                'rt.com', 'tass.com', 'tass.ru', 'sputnikglobe.com', 'presstv.ir', 'irna.ir', 'sana.sy', 'telesurtv.net',
                'prensa-latina.cu'}
@@ -59,8 +61,22 @@ def check_dates(src, where, today, errs):
             errs.append(f'{where}: source {i + 1} needs its publication date (YYYY-MM-DD)')
     if ages and min(ages) < -1:
         errs.append(f'{where}: a source is dated after the day')
-    elif ages and min(ages) > MAX_AGE:
-        errs.append(f'{where}: newest source is {min(ages)} days old (at most {MAX_AGE})')
+    elif ages and min(ages) > OLD_AGE:
+        errs.append(f'{where}: newest source is {min(ages)} days old (at most {OLD_AGE}, and over {MAX_AGE} only to fill a quiet day)')
+
+
+
+def check_fill(stories, today, full, errs):
+    """stories 4 to 7 days old may only fill a quiet day up to its minimum"""
+    old = []
+    for s in stories:
+        try:
+            if min((today - datetime.strptime(x['date'], '%Y-%m-%d').date()).days for x in s['sources']) > MAX_AGE:
+                old.append(s.get('id'))
+        except (KeyError, TypeError, ValueError):
+            pass
+    if old and len(stories) > full:
+        errs.append(f'day: stories over {MAX_AGE} days old only fill a quiet day up to {full} stories; this day has {len(stories)}, drop {len(stories) - full} or more of {old}')
 
 
 def sentences(text):
@@ -123,8 +139,9 @@ def validate(day, names, conflicts):
     except ValueError:
         return ['day: date is not a real date']
     short = isinstance(day.get('shortDay'), str) and day['shortDay'].strip()
-    if not (MIN_STORIES if short else 16) <= len(st) <= 24:
-        errs.append(f'day: {len(st)} stories (16-24; {MIN_STORIES}-15 only with a shortDay reason)')
+    if not (MIN_STORIES if short else FULL[0]) <= len(st) <= FULL[1]:
+        errs.append(f'day: {len(st)} stories ({FULL[0]}-{FULL[1]}; {MIN_STORIES}-{FULL[0] - 1} only with a shortDay reason)')
+    check_fill(st, today, FULL[0], errs)
     ids = set()
     for k, s in enumerate(st):
         w = f'story {k + 1} ({s.get("id", "?")})'

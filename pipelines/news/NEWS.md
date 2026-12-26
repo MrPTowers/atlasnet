@@ -4,7 +4,7 @@ The nightly run (cloud scheduled task, 7:30 PM America/Puerto_Rico) builds one d
 
 ## Roles
 
-- **Orchestrator (Sonnet 5.5, the scheduled task's model):** splits the world into helper jobs, picks the day's ~20 stories, sets their levels, opens the sources and checks the helpers' claims (see Checking), writes `pipelines/news/work/<date>.json`, runs `merge_news.py`, commits.
+- **Orchestrator (Sonnet 5.5, the scheduled task's model):** splits the world into helper jobs, picks the day's ~28 stories, sets their levels, opens the sources and checks the helpers' claims (see Checking), writes `pipelines/news/work/<date>.json`, runs `merge_news.py`, commits.
 - **Helpers (Haiku, `effort: low`, parallel, background):** one job per region or topic. Each returns candidate stories in the schema below, with a source URL for every claim. Helpers must not create reminders or scheduled tasks.
   Suggested jobs: Americas, Europe, Middle East & North Africa, Sub-Saharan Africa, Asia-Pacific, Labour & social (worldwide), Climate & environment (worldwide), Commentary (writes the commentary for the chosen level 2–3 stories, after selection).
 
@@ -15,8 +15,8 @@ The nightly run (cloud scheduled task, 7:30 PM America/Puerto_Rico) builds one d
 
 ## Story selection
 
-- About 20 stories a day (16–24). A quiet day may have fewer (never under 8): set `shortDay` in the day file to a sentence saying why. Never fill up with old or unchecked stories.
-- **Nothing older than 3 days.** The event, or a real new development in it, happened within 3 days of the day's date, and at least one source was published in that window. A feature, anniversary piece or round-up published now about older events does not count. Every story source carries its publication date (`date`); open the page to read it, never guess it from a search result.
+- **About 28 stories a day (24–32; MrPTowers, 2026-12-26).** Ask each helper for 6 to 8 candidates. Too few left after checking: send a second round. Still under 24: fill up to 24 with stories 4 to 7 days old that no earlier day has, checked like the rest; the page shows their date. Only if that isn't enough either, a day may have fewer (never under 8): set `shortDay` in the day file to a sentence saying why. Never fill up with unchecked or trivial stories.
+- **Nothing older than 3 days, except to fill a quiet day (above).** The event, or a real new development in it, happened within 3 days of the day's date, and at least one source was published in that window. A feature, anniversary piece or round-up published now about older events does not count. Every story source carries its publication date (`date`); open the page to read it, never guess it from a search result.
 - Levels: 3 = major (global significance, mass casualties, change of government), 2 = significant, 1 = minor. **Set every level from the event alone, before any commentary is considered.** Never lower a level because commentary or a second source is missing: find it, or drop the story and name it in the final report.
 - **Level 2 and 3 stories need at least two sources from different outlets.** Two sites carrying the same agency text count as one.
 - **Quota: at least 5 stories in `labour` or `climate`.** Inequality stories (wealth, tax, housing, welfare, poverty) are filed under `labour`. If a day really has fewer than 5 sourced stories in those categories, set `quotaShort` in the day file to a sentence saying why; the validator otherwise refuses the day.
