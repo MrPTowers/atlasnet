@@ -98,6 +98,18 @@ def check_commentary(c, where, errs):
         errs.append(f'{where}: commentary date must be YYYY-MM-DD')
 
 
+def check_watch(day, errs):
+    """the standing question of NEWS.md, "Never miss": is there a new step towards war or intervention in the Caribbean or Latin America?"""
+    if day['date'] < '2026-12-26':
+        return
+    w = day.get('watch') or {}
+    ids, none = w.get('stories') or [], w.get('none')
+    if set(ids) - {s.get('id') for s in day['stories']}:
+        errs.append(f'day: watch names a story that is not in the day: {ids}')
+    if not ids and not (isinstance(none, str) and len(none.split()) >= 8):
+        errs.append('day: watch is empty: name the story on war or intervention in the Caribbean and Latin America, or say in `none` what was looked at and why there is no story')
+
+
 def validate(day, names, conflicts):
     errs = []
     date = day.get('date')
@@ -164,13 +176,14 @@ def validate(day, names, conflicts):
     q = sum(1 for s in st if s.get('cat') in QUOTA_CATS)
     if q < QUOTA and not (isinstance(day.get('quotaShort'), str) and day['quotaShort'].strip()):
         errs.append(f'day: {q} labour/climate stories, quota is {QUOTA} (or explain in quotaShort)')
+    check_watch(day, errs)
     return errs
 
 
 def merge(news, day, now=None):
     now = now or datetime.now(AST)
     by = {d['date']: d for d in news.get('days', [])}
-    out = {k: v for k, v in day.items() if k not in ('quotaShort', 'shortDay')}
+    out = {k: v for k, v in day.items() if k not in ('quotaShort', 'shortDay', 'watch')}
     for s in out['stories']:
         s.setdefault('space', False)
         s.setdefault('thread', [])

@@ -23,6 +23,17 @@ The nightly run (cloud scheduled task, 7:30 PM America/Puerto_Rico) builds one d
 - Weight toward stories that matter to working people: strikes and labour disputes, wages and cost of living, housing, public services, privatisation, union rights, inequality and tax justice, climate impacts and policy, the human cost of wars, arms sales, sanctions' effects on civilians, decolonisation and self-determination.
 - Still cover the day's major world news (wars, elections, diplomacy, trade). The quota adds to the news, it doesn't replace it.
 
+## Never miss (MrPTowers, 2026-12-26)
+
+Some news is too important to drop out on a busy day. Look for it every night, before choosing the rest:
+
+- **War and intervention in the Caribbean and Latin America**: the United States threatening, preparing or carrying out an attack, blockade, landing or seizure (Cuba, Venezuela, Haiti, Panama, Mexico, Colombia, ...), troops, warships and bases used for it, airspace or shipping closed for it, embassies emptied, and what governments and movements answer. A threat, a deadline, a deployment or a denial is news before any shot is fired. Give the Americas helper this as its first question, and look yourself: `python3 -m pipelines.boriken.news.look war <3 days ago> <date>` (El Nuevo Día, Primera Hora, NotiCel and others), AP, EFE, Reuters, Al Jazeera, CBS, ABC, Miami Herald.
+- **Any other state openly preparing to attack another**, by the same measure.
+
+A real new step is level 2 at least, and level 3 when an attack is ordered, begun or announced with a date. It is a daily development, not a repeat: link the earlier days in `thread`. Say what is confirmed, by whom, and what is only a report. When this and another story compete for the last place, this one stays.
+
+The day file must answer in `watch`: `{"stories": ["story-id", ...]}`, or `{"stories": [], "none": "what was looked at and why there is no story"}`. The validator refuses a day without it.
+
 ## Checking (orchestrator, before the merge)
 
 - Level 2 and 3: open every story source and compare each figure, name, date and quote with the page. Level 1: open at least one source.
@@ -73,7 +84,7 @@ The nightly run (cloud scheduled task, 7:30 PM America/Puerto_Rico) builds one d
 
 ## Day file and merge
 
-`pipelines/news/work/<date>.json` = `{"date": "YYYY-MM-DD", "stories": [...], "quotaShort": null, "shortDay": null}`. Then:
+`pipelines/news/work/<date>.json` = `{"date": "YYYY-MM-DD", "stories": [...], "quotaShort": null, "shortDay": null, "watch": {"stories": ["..."]}}`. Then:
 
 ```
 python pipelines/news/merge_news.py pipelines/news/work/<date>.json

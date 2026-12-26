@@ -48,3 +48,6 @@ A separate artifact only about Puerto Rico, in the look of ATLAS - Red. Backlog 
 - SPT's $400,000 to $500,000 went to Victoria Ciudadana: say so. Union money belongs in strike funds, not in any party, the Alianza's included.
 - Strike ban: "strike even where it is banned", and say the risk is real: strike together, with a fund and the community organised beforehand.
 - The strikes text ends with workers' power: assemblies that govern, an independent and socialist Puerto Rico (Marx on the Paris Commune).
+
+## News, 2026-12-26
+- War and intervention in the Caribbean and Latin America (Cuba, Venezuela, ...) must never be missed, whether or not the article mentions Puerto Rico. Both nightly runs, ATLAS - Red and Borikén, look for it first and answer in the day file's `watch` ("Never miss" in both NEWS.md files).

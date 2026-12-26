@@ -11,7 +11,7 @@ from pathlib import Path
 
 from pipelines.boriken.news.look import BYFEED, article
 from pipelines.boriken.web import page as web
-from pipelines.news.merge_news import good_url, host, is_state
+from pipelines.news.merge_news import check_watch, good_url, host, is_state
 
 ROOT = Path(__file__).resolve().parents[3]
 CATS = ('labour', 'land', 'colony', 'services', 'politics', 'other')
@@ -110,6 +110,7 @@ def validate(d, muns, known=()):
         for t in s.get('thread') or []:
             if (t.get('date'), t.get('id')) not in known:
                 errs.append(f'{w}: thread points at an unknown story {t}')
+    check_watch({**d, 'stories': st}, errs)
     return errs
 
 

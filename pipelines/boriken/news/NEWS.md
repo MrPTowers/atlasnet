@@ -14,6 +14,12 @@ One day of 5 to 8 stories about Puerto Rico, every text in Spanish and English. 
 - Level 3 = changes life across the island; 2 = significant; 1 = smaller. Set it from the event alone. At most 3 stories at level 2 or 3; if more qualify, keep the strongest at 2 and say so in the report.
 - Level 2 and 3 need two different outlets (the same agency text counts once).
 
+## Never miss (MrPTowers, 2026-12-26)
+- **War and intervention in the Caribbean and Latin America**, above all the United States against Cuba and Venezuela: threats, deadlines, deployments, exercises, seizures, closed airspace, what governments and movements answer. It belongs here even when the article doesn't mention Puerto Rico: the island's bases, airports, ports and soldiers are part of it. Category `colony`; `mun` = the base or port used here (Ceiba for Roosevelt Roads, Carolina for Muñiz), otherwise `[]`.
+- Every night, before choosing the rest: `python3 -m pipelines.boriken.news.look war <3 days ago> <date>`. Then look for what it means here: planes, ships and troops on the island, Puerto Rican soldiers, protests, what the governor and the parties say.
+- A real new step is level 2 at least, and level 3 when an attack is ordered, begun or announced with a date. It is a daily development, not a repeat: link the earlier days in `thread`. Say what is confirmed, by whom, and what is only a report. It keeps its place when more than 3 stories qualify for level 2.
+- The day file must answer in `watch`: `{"stories": ["story-id", ...]}`, or `{"stories": [], "none": "what was looked at and why there is no story"}`. The checker refuses a day without it.
+
 ## Categories
 `labour` strikes, unions, wages, pensions, layoffs · `land` land, housing, evictions, coast, environment, farming · `colony` the board, the debt, status, Washington, bases and wars · `services` power, water, health, schools, UPR, transport · `politics` government, legislature, parties, courts, corruption · `other`
 
@@ -21,6 +27,7 @@ One day of 5 to 8 stories about Puerto Rico, every text in Spanish and English. 
 - Allowed: El Nuevo Día, Primera Hora, Metro, NotiCel, El Vocero, WAPA, Telemundo, Radio Isla, WIPR, Centro de Periodismo Investigativo, Ey Boricua, Es Noticia, regional weeklies, AP, EFE, NBC, CBS, Latino Rebels, government and court pages; left and movement press (Claridad, Bandera Roja, The Militant, unions' and communities' own pages) **as their own account** ("según Claridad").
 - Not allowed: CiberCuba, AI summaries, social media posts as the only source. State media only as what that government says.
 - Plain `curl` or WebFetch. A site that refuses is left alone: no caches, mirrors or tricks.
+- El Nuevo Día and Primera Hora have no feed but an open news sitemap; `look` reads both, with their keywords.
 - Open feeds: metro.pr/arc/outboundfeeds/rss/, periodismoinvestigativo.com/feed/, claridadpuertorico.com/feed/, eyboricua.com/feed/, esnoticiapr.com/feed/, radioisla.tv/feed/, bandera.org/feed/.
 - `python3 -m pipelines.boriken.news.look feeds <from> <to> [regex]` lists the headlines of the open feeds (NotiCel's is noticel.com/feed/); `... look read <url>` prints an article's text.
 - **Every source carries `quote`**: a passage of 8 to 40 words copied word for word from the page, holding the main fact or figure. Start the quote where the sentence starts, so that no "whether", "alleges" or "according to" is lost. `check.py` looks for it on the page.
@@ -45,7 +52,7 @@ One day of 5 to 8 stories about Puerto Rico, every text in Spanish and English. 
 ```
 `mun` = the municipalities where it happens, spelled as in `boriken/data/map.json`; `[]` = the whole island.
 
-Day file: `pipelines/boriken/news/work/<date>.json` = `{"date", "stories", "shortDay": null}`. Then `python3 -m pipelines.boriken.news.check <file>` (rules, and every quote on its page) and `python3 -m pipelines.boriken.news.merge <file>` (writes `boriken/data/news.json`, the newest 7 days).
+Day file: `pipelines/boriken/news/work/<date>.json` = `{"date", "stories", "shortDay": null, "watch": {"stories": ["..."]}}`. Then `python3 -m pipelines.boriken.news.check <file>` (rules, and every quote on its page) and `python3 -m pipelines.boriken.news.merge <file>` (writes `boriken/data/news.json`, the newest 7 days).
 
 ## Nightly run (8:40 PM, Puerto Rico time)
 1. Research: `look feeds`, then three Haiku helpers in parallel, split as R1, R2 and R3 in `JOB.md`, with today's date in place of the one there. The orchestrator checks their stories itself: every source opened, every date read on the page.

@@ -144,3 +144,15 @@ def test_cli_writes_nothing_on_error(tmp_path):
     good.write_text(json.dumps(day()))
     assert M.main([str(good), '--news', str(news)]) == 0
     assert json.loads(news.read_text())['days'][0]['date'] == '2026-12-21'
+
+
+def test_watch_is_answered():
+    d = day()
+    d['date'] = '2026-12-26'
+    for s in d['stories']:
+        s['sources'][0]['date'] = '2026-12-26'
+    e = lambda **w: [x for x in errs({**d, **w}) if 'watch' in x]
+    assert e() and e(watch={'stories': []}) and e(watch={'stories': [], 'none': 'nothing'}) and e(watch={'stories': ['not-there']})
+    assert not e(watch={'stories': [d['stories'][0]['id']]})
+    assert not e(watch={'stories': [], 'none': 'Checked the look war list, AP and EFE: no new step in the last three days.'})
+    assert 'watch' not in M.merge({'days': []}, {**d, 'watch': {'stories': ['s0']}})['days'][0]
