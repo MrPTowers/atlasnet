@@ -46,3 +46,10 @@ One day of 5 to 8 stories about Puerto Rico, every text in Spanish and English. 
 `mun` = the municipalities where it happens, spelled as in `boriken/data/map.json`; `[]` = the whole island.
 
 Day file: `pipelines/boriken/news/work/<date>.json` = `{"date", "stories", "shortDay": null}`. Then `python3 -m pipelines.boriken.news.check <file>` (rules, and every quote on its page) and `python3 -m pipelines.boriken.news.merge <file>` (writes `boriken/data/news.json`, the newest 7 days).
+
+## Nightly run (8:40 PM, Puerto Rico time)
+1. Research: `look feeds`, then three Haiku helpers in parallel, split as R1, R2 and R3 in `JOB.md`, with today's date in place of the one there. The orchestrator checks their stories itself: every source opened, every date read on the page.
+2. `check` without `--offline`, then `merge`. Fix the real problem when one complains; never change a date, level or source only to please the checker.
+3. Commit only `boriken/data/news.json` and `pipelines/boriken/news/work/<date>.json`, push to `main`.
+4. After the push, copy to the page's database (ATLAS - Borikén, slug `759204d4-5a96-4ccc-9cfe-b9e675f11f22`) with the claude-artifacts tools: `merge` has written `raw/newsdb-boriken/<date>.json` for every day in the file and `feed.json`. Read the versions (`db_list` on `news` with `as_file: true`, and on `news_meta`), then one `db_write_files` call, op `set`, for `news/<date>` of every one of those days and `news_meta/feed`, with `ifVersion` where the document exists. Read today's document back and count its stories.
+5. Never publish page files, never delete older days. If a tool is missing or a write is refused, report the exact error and stop: the next evening repairs it.

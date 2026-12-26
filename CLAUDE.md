@@ -175,11 +175,12 @@ Uriel's upstream tasks (nightly news, monthly conflict refresh, monthly politics
 | Task | When (America/Puerto_Rico) | Updates |
 | --- | --- | --- |
 | ATLAS nightly news (socialist edition) | daily 7:30 PM | Sonnet 5.5 orchestrator + Haiku helpers, no connectors; follows pipelines/news/NEWS.md, validates with merge_news.py, commits site/data/news.json + the day file to `main` and pushes (no Claude credit), then copies the days into the ATLAS - Red database |
+| ATLAS - Borikén nightly news | daily 8:40 PM | follows pipelines/boriken/news/NEWS.md, "Nightly run": 5 to 8 stories in both languages, checked and merged, pushed to `main` (no Claude credit), then copied into the ATLAS - Borikén database |
 | ATLAS weekly conflicts check (socialist edition) | Mondays 9:00 AM (from 2026-12-28) | Sonnet 5.5, no connectors; follows pipelines/conflicts/v2/WEEKLY.md: 8 entries per run, longest unchecked first, plus up to 2 new conflicts, as one pull request for MrPTowers to review (never merges, never pushes to `main`) |
 | ATLAS monthly politics and calendar (socialist edition) | 1st of the month, 9:00 AM (from 2027-01-01) | Sonnet 5.5 + Haiku helpers; follows pipelines/monthly/POLITICS.md: election calendar, then the countries whose politics moved |
 | ATLAS monthly economy (socialist edition) | 15th of the month, 9:00 AM (from 2027-01-15) | Sonnet 5.5, no research; follows pipelines/monthly/ECONOMY.md; also ship traffic |
 
-All four run in the "ATLAS" cloud environment (network access: Full; with a restricted environment such as "Default" no source opens and the runs stop, #11). They also need the Claude GitHub App installed on `MrPTowers/atlasnet`, or their pushes are refused.
+All five run in the "ATLAS" cloud environment (network access: Full; with a restricted environment such as "Default" no source opens and the runs stop, #11). They also need the Claude GitHub App installed on `MrPTowers/atlasnet`, or their pushes are refused.
 
 The monthly runs push straight to `main` and update the data files of ATLAS - Red themselves; past a safety limit they open a pull request instead, and doubtful cases, outdated commentary and waiting results maps go into one issue per run (decided by MrPTowers, 2026-12-24).
 

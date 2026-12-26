@@ -10,7 +10,7 @@ from datetime import date
 from pathlib import Path
 
 from pipelines.boriken.news.look import BYFEED, article
-from pipelines.boriken.texts import page as web
+from pipelines.boriken.web import page as web
 from pipelines.news.merge_news import good_url, host, is_state
 
 ROOT = Path(__file__).resolve().parents[3]

@@ -1,10 +1,8 @@
 """Every text of ATLAS - Borikén that isn't a number, in Spanish and English -> boriken/data/texts.json (`python3 -m pipelines.boriken.texts`; `--check`
 looks for every quoted passage on its page). SRC = key: (link, name, exact passage). In a text, {key} becomes a numbered [n] marker. Facts sit in STATUS,
 EXPLAIN, NOTES and POWER; CMT is the labelled opinion layer (positions: DECISIONS.md and pipelines/commentary/POSITIONS.md)."""
-import html
 import json
 import re
-import subprocess
 import sys
 import time
 import unicodedata
@@ -12,6 +10,7 @@ import unicodedata
 from pipelines.boriken import econ_texts as ET
 from pipelines.boriken import land_texts as LT
 from pipelines.boriken import work_texts as WT
+from pipelines.boriken.web import page
 
 W, WE = 'https://en.wikipedia.org/wiki/', 'https://es.wikipedia.org/wiki/'
 LAW, MET = 'https://www.law.cornell.edu/uscode/text/48/', 'https://www.metro.pr/noticias/'
@@ -284,15 +283,6 @@ def cite(t):
     order = list(dict.fromkeys(re.findall(r'\{(\w+)\}', t['es'])))
     assert set(order) == set(re.findall(r'\{(\w+)\}', t['en'])), set(order) ^ set(re.findall(r'\{(\w+)\}', t['en']))
     return {'text': {l: re.sub(r'\{(\w+)\}', lambda m: f'[{order.index(m[1]) + 1}]', t[l]) for l in t}, 'sources': [s_(k) for k in order]}
-
-
-def page(u):
-    raw = subprocess.run(['curl', '-sL', '--compressed', '--max-time', '40', u], capture_output=True).stdout
-    if raw[:4] == b'%PDF':
-        raw = subprocess.run(['pdftotext', '-layout', '-', '-'], input=raw, capture_output=True).stdout
-    s = raw.decode('utf8', 'ignore') if b'ISO-8859-1' not in raw[:80] else raw.decode('latin-1')
-    s = re.sub(r'<(script|style|sup)[^>]*>.*?</\1>', '', s, flags=re.S)
-    return html.unescape(re.sub('<[^>]*>', ' ', s))
 
 
 def check():
