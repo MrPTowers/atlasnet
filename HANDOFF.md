@@ -2,12 +2,15 @@
 
 Written 2026-12-24, last updated 2026-12-26, so that a new chat can go on without the old one. `CLAUDE.md` holds the lasting rules; this file only the current state. Update it, or empty it, when it is out of date.
 
-## ATLAS - Borikén: step 1 done (2026-12-26)
+## ATLAS - Borikén: steps 1 and 2 done (2026-12-26)
 
 The Puerto Rico page ([issue 21](https://github.com/MrPTowers/atlasnet/issues/21)), a private artifact since 2026-12-26; `CLAUDE.md`, "ATLAS - Borikén", says how it is built. Step 1 = elections for governor, status votes, mayors, legislature, "Who really decides", with texts and commentary in Spanish and English.
 
 - The commentary was reviewed with MrPTowers on 2026-12-26; the agreed line is in `pipelines/boriken/DECISIONS.md`.
-- Next: step 2 (colony and economy), then 3 (land and military) and 4 (labour and daily news). Ask MrPTowers before creating the nightly news run.
+- Step 2 = "Economía" (15 measures by municipality) and "Junta y deuda" (charts, timeline). Its four commentary blocks (econ, tax, debt, light) follow the agreed line but MrPTowers has not read them yet.
+- Step 2 gaps: no outages by municipality (LUMA files districts only); no residence of Law 22 investors by municipality; exempted taxes only for the ten largest municipalities; no debt figures year by year (GAO charts only; the budget portal and gao.gov refuse automated requests); no population series before 1920 (the 1899 and 1910 figures found don't add up to the island).
+- Watch: LUMA's request for reconsideration (filed 2026-12-07) after the Supreme Court voided its contract extension on 2026-11-25; PREPA's debt plan. Both stand in econ_texts.py (TIMELINE, CMT light).
+- Next: step 3 (land and military), then 4 (labour and daily news). Ask MrPTowers before creating the nightly news run.
 - Gaps: no verified full list of board members; no registered-voter figure for 1967; the campaign and aftermath of the 1993 vote; the names of the write-in candidates. `facts/P7.json` (list of governors, parties) is not used yet.
 - Changing the year is one repaint of about 50 ms on a desktop and 220 ms on a 4x slowed phone, without a graphics card; not yet tried on a real phone.
 

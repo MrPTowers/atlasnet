@@ -9,6 +9,7 @@ from pathlib import Path
 import pytest
 
 B = Path(__file__).resolve().parent.parent / 'boriken'
+MODES = ('gov', 'status', 'mayors', 'leg', 'power', 'econ', 'debt')
 load = lambda f: json.loads((B / 'data' / f).read_text())
 
 
@@ -70,6 +71,31 @@ def test_data_texts():
     assert set(t['status']) == {'1967', '1993', '1998', '2012', '2017', '2020', '2024'}
 
 
+def test_data_economy():
+    e, m = load('economy.json'), load('map.json')['mun']
+    assert set(e['mun']) == set(e['pop']['mun']) == set(e['power']['dist']) == set(m)
+    for i, total in enumerate(e['pop']['total']):                # every census adds up to the island
+        assert sum(p[i] or 0 for p in e['pop']['mun'].values()) == total, e['pop']['years'][i]
+    assert e['ref']['PR']['poverty'][0] == 40.5 and e['ref']['US']['income'][0] == 80734
+    for n, x in e['mun'].items():
+        for k, v in x.items():
+            assert v is None or v[0] >= 0 and (k in ('income', 'rent') or v[0] <= 100), (n, k)
+    assert len(e['power']['customers']) == 16 and set(e['power']['dist'].values()) == set(e['power']['customers'])
+    assert sorted(len(v) for v in e['tax']['mun'].values()) == [10, 10]
+
+
+def test_data_economy_texts():
+    t = load('texts.json')
+    app = (B / 'app.js').read_text()
+    assert set(t['measures']) == set(re.findall(r"'(\w+)'", re.search(r'const GROUPS = (.*);', app)[1]))
+    assert [x['d'] for x in t['timeline']] == sorted(x['d'] for x in t['timeline'])
+    for x in [*t['timeline'], *t['charts'].values(), *t['measures'].values()]:
+        assert x['src'] and all(s['url'].startswith('https://') for s in x['src'])
+    c, e = t['charts']['law22'], load('economy.json')
+    assert '26,297' in c['text']['es'] and e['ref']['PR']['income'][0] == 26297      # the numbers written into texts are the ones on the map
+    assert '40.5%' in t['commentary']['econ']['text']['en']
+
+
 class Quiet(http.server.SimpleHTTPRequestHandler):
     def log_message(self, *a):
         pass
@@ -126,7 +152,7 @@ def test_every_mode_in_both_languages(page):
     for lang in ('es', 'en'):
         page.click('#' + lang)
         assert page.evaluate('document.documentElement.lang') == lang
-        for m in ('gov', 'status', 'mayors', 'leg', 'power'):
+        for m in MODES:
             page.click(f'[data-mode={m}]')
             t = panel(page)
             assert 'undefined' not in t and 'NaN' not in t and '[object' not in t and len(t) > 200, (lang, m)
@@ -173,7 +199,7 @@ def test_offices(page):
 
 
 def test_search_box_in_every_mode(page):
-    for m in ('gov', 'status', 'mayors', 'leg', 'power'):
+    for m in MODES:
         page.click(f'[data-mode={m}]')
         page.select_option('#find', 'Lares')
         assert 'Lares' in panel(page), m
@@ -181,12 +207,52 @@ def test_search_box_in_every_mode(page):
 
 
 def test_open_tab_in_view_and_sources_once(page):
-    for m in ('gov', 'status', 'mayors', 'leg', 'power'):
+    for m in MODES:
         page.click(f'[data-mode={m}]')
         assert page.evaluate("(() => { const r = document.querySelector('nav [aria-selected=true]').getBoundingClientRect(); return r.left >= 0 && r.right <= innerWidth + 1; })()"), m
         for u in page.eval_on_selector_all('#panel .src', 'p => p.map(x => [...x.querySelectorAll("a")].map(a => a.href))'):
             assert len(u) == len(set(u)), m
+    page.click('[data-mode=power]')
     page.wait_for_function("(() => { const a = document.querySelector('.big b').getBoundingClientRect(), b = document.querySelector('.big span').getBoundingClientRect(); return a.right <= b.left; })()")
+
+
+def test_every_measure(page):
+    page.click('[data-mode=econ]')
+    for k in page.eval_on_selector_all('#measure option', 'o => o.map(x => x.value)'):
+        page.select_option('#measure', k)
+        years = page.eval_on_selector_all('#time button', 'b => b.map(x => x.dataset.y)')
+        assert len(years) == {'pop': 11, 'out': 5, 'tax': 2}.get(k, 0), k
+        for y in years or [None]:
+            if y:
+                page.click(f'#time [data-y="{y}"]')
+            n = page.evaluate('Object.keys(__bor.M.fill).length')
+            assert n == (10 if k == 'tax' else 78) or k in ('pop', 'out') and n >= 70, (k, y, n)
+            assert 'NaN' not in panel(page) and 'undefined' not in panel(page) + page.inner_text('#legend'), (k, y)
+        assert page.locator('#panel .cmt').count() == 1, k
+        page.select_option('#find', 'Culebra')
+        assert 'NaN' not in panel(page) and 'undefined' not in panel(page) and '1,7' in panel(page), k
+        page.click('[data-do=back]')
+
+
+def test_economy_card(page):
+    page.click('[data-mode=econ]')
+    page.select_option('#find', 'Lares')
+    assert page.inner_text('#panel h2') == 'Lares' and '67.6%' in panel(page)
+    page.click('[data-m=out]')
+    assert page.evaluate('__bor.S.m') == 'out' and 'todo el distrito de Aguadilla' in panel(page) and '28.2' in panel(page)
+    page.click('[data-do=back]')
+    page.click('#time [data-y="2022"]')
+    assert 'No hay información' in page.inner_text('#legend')          # Toa Baja's district has no figures that year
+
+
+def test_debt_board(page):
+    page.click('[data-mode=debt]')
+    where = '#power' if page.viewport_size['width'] > 820 else '#panel'
+    assert page.is_hidden('#mapbox') and page.locator(f'{where} .tml li').count() == len(load('texts.json')['timeline'])
+    assert page.locator(f'{where} .ch').count() == 5 and page.locator('.tml').count() == 1
+    assert page.locator('#panel .cmt').count() == 2 and '$1,975 millones' in page.inner_text(where)
+    page.select_option('#find', 'Lares')
+    assert page.evaluate('__bor.S.mode') == 'gov' and page.is_visible('#mapbox')
 
 
 def test_missing_before_1970(page):

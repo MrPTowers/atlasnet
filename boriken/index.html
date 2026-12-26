@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ATLAS - Borikén</title>
-<meta name="claude:search" content="ATLAS - Borikén is a detailed map of Puerto Rico and its 78 municipalities, in Spanish with an English switch: elections for governor since 1952, every status vote since 1967, the mayors, the Senate and House by district, and a chart of who really decides over the island. Tap a municipality to see its results, mayor and districts. Separate, clearly labelled blocks give socialist commentary. Dark situation-room look with red accents.">
+<meta name="claude:search" content="ATLAS - Borikén is a detailed map of Puerto Rico and its 78 municipalities, in Spanish with an English switch: elections for governor since 1952, every status vote since 1967, the mayors, the Senate and House by district, a chart of who really decides over the island, maps of poverty, income, population since 1920, housing, exempted taxes and power cuts, and a timeline of the fiscal board, the debt and the electricity grid. Tap a municipality to see its results, mayor and districts. Separate, clearly labelled blocks give socialist commentary. Dark situation-room look with red accents.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -48,8 +48,14 @@ svg{display:block;width:100%;overflow:visible}svg text{fill:var(--dim);font:13px
 .tier{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin:0 0 6px}.tier button{display:flex;flex-direction:column;gap:3px;padding:12px 14px;min-height:92px;text-align:left;border-radius:6px;background:#1d1111;border:1px solid var(--line)}.tier.us button{background:#5d1118}.tier button b{font-size:17px;line-height:1.2}.tier button span{font-size:14px;line-height:1.35;color:#e5d6cc}.tier button[aria-pressed=true]{outline:3px solid var(--ink)}
 .tl{margin:18px 0 8px;font-size:15px;font-weight:600}.dn{margin:4px 0 0;padding-left:14px;color:var(--redl);font-size:15px;line-height:1.4}
 .big{display:flex;gap:14px;align-items:baseline;margin:0 0 18px}.big b{flex:none;font:600 clamp(44px,6vw,76px)/1 var(--mono);color:var(--redl)}.big span{font-size:18px;line-height:1.35;max-width:34em}
+.pick{display:block;margin:0 0 16px}.pick span{display:block;margin-bottom:4px;font-size:14px;color:var(--dim)}.pick select{width:100%;height:44px;padding:0 10px;border:1px solid var(--red);border-radius:6px;background:#1d1111;color:var(--ink);font:500 16px "IBM Plex Sans",sans-serif}
+.huge{margin:0 0 6px;font:600 32px/1.15 var(--mono);color:var(--ink)}.huge .dim{font:15px "IBM Plex Sans",sans-serif}
+/* board and debt: charts and timeline over the map area */
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(24px,3vw,52px);max-width:1180px}.cols>div>h3:first-child,.ch:first-child h3{margin-top:0}.ch{max-width:540px;margin-bottom:34px}.pn{margin:14px 0 -4px;font-weight:500}
+.tml{list-style:none;margin:0;padding:0 0 0 18px;border-left:2px solid var(--line)}.tml li{position:relative;margin-bottom:18px}.tml li::before{content:"";position:absolute;left:-24px;top:6px;width:10px;height:10px;border-radius:50%;background:#8c827c;box-shadow:0 0 0 3px var(--bg)}.tml .lucha::before{background:var(--redl)}.tml p{margin:0}.tml .dim b{font-weight:500;color:var(--ink)}.tml .lucha .dim b{color:var(--redl)}
+@media(max-width:1180px){.cols{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:820px){
-body{grid-template:var(--top) auto min(37vh,300px) auto minmax(0,1fr)/minmax(0,1fr);grid-template-areas:"h" "n" "m" "t" "p"}body.pow{grid-template-rows:var(--top) auto minmax(0,1fr) 0 0}body.pow.sel{grid-template-rows:var(--top) auto minmax(0,1fr) 0 minmax(0,1fr)}
+body{grid-template:var(--top) auto min(37vh,300px) auto minmax(0,1fr)/minmax(0,1fr);grid-template-areas:"h" "n" "m" "t" "p"}body.pow{grid-template-rows:var(--top) auto minmax(0,1fr) 0 0}body.pow.sel{grid-template-rows:var(--top) auto minmax(0,1fr) 0 minmax(0,1fr)}body.pow.debt{grid-template-rows:var(--top) auto 0 0 minmax(0,1fr)}body.debt #power{display:none}.tml li::before{box-shadow:0 0 0 3px var(--panel)}
 #panel{border:0;border-top:1px solid var(--line);padding:14px 16px 40px}header{padding:0 12px;gap:8px}h1{font-size:14px;letter-spacing:.1em;gap:7px}header select{max-width:112px;font-size:16px}.lang button{width:36px}nav button{padding:0 14px}
 #legend{left:10px;bottom:6px;font-size:13px;gap:2px 10px}.zoom{right:8px;top:8px}.zoom{display:flex}.zoom button{width:40px;height:40px}.zoom button+button{border-top:0;border-left:1px solid var(--line)}.tier{grid-template-columns:repeat(2,minmax(0,1fr))}.tier button{padding:10px}
 }

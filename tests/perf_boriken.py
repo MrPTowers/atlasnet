@@ -8,6 +8,7 @@ JS = """async () => {
   await run('drag', 90, i => { B.M.x += i % 60 < 30 ? 4 : -4; B.zoomAt(1); });
   await run('zoom', 90, i => B.zoomAt(i < 45 ? 1.04 : 1 / 1.04));
   await run('years', 38, i => { B.S.y = 1952 + i % 19 * 4; B.render(true); });
+  B.S.m = 'pop'; B.go('econ'); await run('population', 33, i => { const Y = B.D().econ.pop.years; B.S.py = Y[1 + i % 11]; B.render(true); });
   out.paint = +B.M.stats.ms.toFixed(1); return out; }"""
 with sync_playwright() as p:
     b = p.chromium.launch(executable_path='/opt/pw-browsers/chromium')

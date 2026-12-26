@@ -7,6 +7,8 @@ import re
 import subprocess
 import sys
 
+from pipelines.boriken import econ_texts as ET
+
 W, WE = 'https://en.wikipedia.org/wiki/', 'https://es.wikipedia.org/wiki/'
 LAW, MET = 'https://www.law.cornell.edu/uscode/text/48/', 'https://www.metro.pr/noticias/'
 EPR, CEE = 'https://electionspuertorico.org/', 'https://elecciones2024.ceepur.org/Escrutinio_General_123/data/'
@@ -262,6 +264,8 @@ The colony has already shown how it answers those who defy it: in 1937, under a 
 We demand: abolish the board, cancel the whole debt, throw out LUMA and Genera and put electricity in public hands, run by its workers and the communities and not by politicians, and independence, with power in the hands of those who work this land."""),
 }
 
+assert not set(SRC) & set(ET.SRC)
+SRC.update(ET.SRC); EXPLAIN.update(ET.EXPLAIN); CMT.update(ET.CMT)
 OUT = 'boriken/data/texts.json'
 s_ = lambda k: {'url': SRC[k][0], 'name': SRC[k][1]}
 
@@ -285,8 +289,11 @@ def check():
     from concurrent.futures import ThreadPoolExecutor
     n = lambda s: re.sub(r'[\W_]+', '', s).lower()
     urls = list(dict.fromkeys(v[0] for v in SRC.values()))
-    with ThreadPoolExecutor(4) as x:
+    with ThreadPoolExecutor(12) as x:
         P = dict(zip(urls, map(n, x.map(page, urls))))
+    for u in urls:
+        if len(P[u]) < 1000:                 # a refusal or a slow answer: once more, alone
+            P[u] = n(page(u))
     bad = [(k, len(P[u])) for k, (u, _, q) in SRC.items() if q and n(q) not in P[u]]
     print(len(SRC), 'sources; passage not found:', bad or 'none')
 
@@ -299,6 +306,9 @@ if __name__ == '__main__':
          'explain': {k: [{'q': q, 'a': a, 'src': [s_(x) for x in s]} for q, a, s in v] for k, v in EXPLAIN.items()},
          'notes': {k: {i: {'text': t, 'src': [s_(x) for x in s]} for i, (t, s) in v.items()} for k, v in NOTES.items()},
          'power': {**POWER, 'tiers': [{**x, 'boxes': [{**y, 'facts': [{'text': t, 'src': s_(k)} for t, k in y['facts']]} for y in x['boxes']]} for x in POWER['tiers']]},
+         'measures': {k: {'text': t, 'src': [s_(x) for x in s]} for k, (t, s) in ET.MEASURE.items()},
+         'timeline': [{'d': d, 'k': k, 'text': t, 'src': [s_(x) for x in s]} for d, k, t, s in ET.TIMELINE],
+         'charts': {k: {**v, 'src': [s_(x) for x in v['src']]} for k, v in ET.CHARTS.items()},
          'commentary': {k: cite(v) for k, v in CMT.items()}}
     json.dump(d, open(OUT, 'w'), ensure_ascii=False, separators=(',', ':'))
     used = json.dumps(d)

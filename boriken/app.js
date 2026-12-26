@@ -4,13 +4,17 @@ const $ = i => document.getElementById(i);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
 const href = u => /^https?:\/\//.test(u) ? esc(u) : '#';
 const store = {get: k => { try { return localStorage.getItem(k); } catch { return null; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch { } }};
-const S = {lang: store.get('boriken-lang') === 'en' ? 'en' : 'es', mode: 'gov', y: 2024, st: '2024', q: 0, ch: 'senate', mun: null, dist: null, pow: null};
-const MODES = {gov: 'gobernacion', status: 'estatus', mayors: 'alcaldias', leg: 'legislatura', power: 'poder'};
+const S = {lang: store.get('boriken-lang') === 'en' ? 'en' : 'es', mode: 'gov', y: 2024, st: '2024', q: 0, ch: 'senate', mun: null, dist: null, pow: null, m: 'poverty', py: 2025, oy: 2026, ty: 2024};
+const MODES = {gov: 'gobernacion', status: 'estatus', mayors: 'alcaldias', leg: 'legislatura', power: 'poder', econ: 'economia', debt: 'junta-y-deuda'};
 
 /* every word of the interface, in both languages */
 const T = {
-  es: {gov: 'Gobernación', status: 'Estatus', mayors: 'Alcaldías', leg: 'Legislatura', power: 'Quién decide', find: 'Buscar municipio', island: 'Todo Puerto Rico', back: '← Todo Puerto Rico', govT: y => `Elección a la gobernación de ${y}`, votes: 'votos', noinfo: 'No hay información', noexist: 'No aparece como municipio aparte en los resultados de ese año.', closest: 'Más reñido', hist: 'Voto por partido desde 1952', histNote: '% de los votos por candidaturas', who: 'Quién ganó en cada municipio', wins: n => n === 1 ? '1 municipio' : `${n} municipios`, src: 'Fuentes', ballots: '% de las papeletas', ofReg: p => `${p} del electorado inscrito`, valid: 'Contando solo las papeletas con una opción marcada', turnout: p => `Votó el ${p} del electorado inscrito.`, noTurn: 'El electorado inscrito no aparece en la tabla usada.', asked: 'La pregunta', camp: 'Quién la convocó y quién la boicoteó', after: 'Qué hizo Washington', mayor: 'Alcaldía', mayorsT: 'Las 78 alcaldías', mayorsN: 'Color: partido de quien ocupa la alcaldía hoy. Intensidad: ventaja en 2024.', margin: m => `ganó por ${m} puntos en 2024`, since: 'desde', repl: 'Reemplazó a', closestM: 'Las alcaldías más reñidas de 2024', dists: 'Distritos', senate: 'Senado', house: 'Cámara', sdist: 'Distrito senatorial', hdist: 'Distrito representativo', seats: 'escaños', atl: 'Por acumulación', bydist: 'Por distrito', two: 'Cada distrito senatorial elige dos personas.', cand: 'Resultado de 2024', cmt: 'Comentario socialista · opinión', read: 'Para entender', zin: 'Acercar', zout: 'Alejar', fit: 'Ver todo', pick: 'Toca un municipio para ver sus resultados.', part1: 'Pregunta 1', part2: 'Pregunta 2', others: 'Otros', blank: 'En blanco', opened: 'Escoge un recuadro para ver quién lo nombra y qué puede bloquear.', asof: 'Al día', special: 'Incluye votos sin municipio (policías o ausentes) en el total.', now: 'hoy', multi: 'Un municipio puede estar en varios distritos.', about: 'Sobre esta página', aboutT: 'ATLAS - Borikén separa los datos de la opinión. Los resultados, escaños y cargos vienen de fuentes oficiales o reconocidas, con enlace. Los recuadros rojos son comentario socialista: opinión abierta, con sus fuentes. Lo que falta se muestra como «No hay información».', shapes: 'Mapa: US Census Bureau (2024). Relieve: Terrain Tiles (USGS, SRTM).', err: 'No se pudieron cargar los datos. Recarga la página.'},
-  en: {gov: 'Governor', status: 'Status', mayors: 'Mayors', leg: 'Legislature', power: 'Who decides', find: 'Find a municipality', island: 'All of Puerto Rico', back: '← All of Puerto Rico', govT: y => `${y} election for governor`, votes: 'votes', noinfo: 'No information', noexist: 'Not listed as a separate municipality in that year’s results.', closest: 'Closest', hist: 'Vote by party since 1952', histNote: '% of votes for candidates', who: 'Who won in each municipality', wins: n => n === 1 ? '1 municipality' : `${n} municipalities`, src: 'Sources', ballots: '% of ballots cast', ofReg: p => `${p} of registered voters`, valid: 'Counting only ballots with an option marked', turnout: p => `${p} of registered voters took part.`, noTurn: 'The table used here does not give the number of registered voters.', asked: 'The question', camp: 'Who called it and who boycotted it', after: 'What Washington did', mayor: 'Mayor', mayorsT: 'The 78 mayors', mayorsN: 'Colour: party of whoever is mayor today. Strength: margin in 2024.', margin: m => `won by ${m} points in 2024`, since: 'since', repl: 'Replaced', closestM: 'The closest mayoral races of 2024', dists: 'Districts', senate: 'Senate', house: 'House', sdist: 'Senate district', hdist: 'House district', seats: 'seats', atl: 'At large', bydist: 'By district', two: 'Each Senate district elects two people.', cand: '2024 result', cmt: 'Socialist commentary · opinion', read: 'Background', zin: 'Zoom in', zout: 'Zoom out', fit: 'Show all', pick: 'Tap a municipality to see its results.', part1: 'Question 1', part2: 'Question 2', others: 'Others', blank: 'Blank', opened: 'Pick a box to see who appoints it and what it can block.', asof: 'As of', special: 'The total includes votes with no municipality (police or absentee).', now: 'today', multi: 'A municipality can lie in several districts.', about: 'About this page', aboutT: 'ATLAS - Borikén keeps data and opinion apart. Results, seats and offices come from official or recognised sources, with links. The red boxes are socialist commentary: open opinion, with its sources. Whatever is missing is shown as “No information”.', shapes: 'Map: US Census Bureau (2024). Relief: Terrain Tiles (USGS, SRTM).', err: 'The data could not be loaded. Reload the page.'},
+  es: {econ: 'Economía', debt: 'Junta y deuda', measure: 'Qué muestra el mapa', high: 'Los más altos', low: 'Los más bajos', gain: 'Los que más ganaron', loss: 'Los que más perdieron', compare: 'Comparación', all: 'Todas las medidas', popH: 'Población desde 1920', people: 'habitantes', since2: y => `desde ${y}`, distr: 'Distrito de LUMA', hoursY: 'Horas sin luz por cliente, toda la isla', hours: 'horas', fy: y => `año fiscal ${y}`, times: n => `${n} interrupciones por cliente`, distNote: d => `Cifra de todo el distrito de ${d}, no solo de este municipio.`, noTax: 'El informe solo nombra los diez municipios con las cantidades más altas.', table: 'Ver las cifras', isle: 'Puerto Rico', US: 'Estados Unidos', MS: 'Misisipi', PR: 'Puerto Rico', before: 'antes', aft: 'después', debtT: 'Quién manda en el dinero', debtN: 'La Junta, la deuda, los recortes y la luz: qué pasó, quién cobró y quién pagó.', line: 'Cronología', mill: ' millones', kinds: {deuda: 'Deuda', junta: 'Junta', recorte: 'Recorte', luz: 'Luz', lucha: 'Lucha'}, survey: 'Encuesta 2020-2024', per: 'de cada municipio',
+    G: {pobreza: 'Pobreza e ingreso', gente: 'Población', casa: 'Vivienda', dinero: 'Privilegios y luz'}, M: {poverty: 'Pobreza', childpov: 'Pobreza infantil', income: 'Ingreso del hogar', gini: 'Desigualdad', food: 'Asistencia nutricional', work: 'Participación laboral', unemp: 'Desempleo', pop: 'Cambio en la población', age: 'Edad mediana', vacant: 'Viviendas vacías', season: 'Casas de temporada', rent: 'Renta mensual', burden: 'Renta que ahoga', tax: 'Contribuciones exentas', out: 'Horas sin luz'},
+    gov: 'Gobernación', status: 'Estatus', mayors: 'Alcaldías', leg: 'Legislatura', power: 'Quién decide', find: 'Buscar municipio', island: 'Todo Puerto Rico', back: '← Todo Puerto Rico', govT: y => `Elección a la gobernación de ${y}`, votes: 'votos', noinfo: 'No hay información', noexist: 'No aparece como municipio aparte en los resultados de ese año.', closest: 'Más reñido', hist: 'Voto por partido desde 1952', histNote: '% de los votos por candidaturas', who: 'Quién ganó en cada municipio', wins: n => n === 1 ? '1 municipio' : `${n} municipios`, src: 'Fuentes', ballots: '% de las papeletas', ofReg: p => `${p} del electorado inscrito`, valid: 'Contando solo las papeletas con una opción marcada', turnout: p => `Votó el ${p} del electorado inscrito.`, noTurn: 'El electorado inscrito no aparece en la tabla usada.', asked: 'La pregunta', camp: 'Quién la convocó y quién la boicoteó', after: 'Qué hizo Washington', mayor: 'Alcaldía', mayorsT: 'Las 78 alcaldías', mayorsN: 'Color: partido de quien ocupa la alcaldía hoy. Intensidad: ventaja en 2024.', margin: m => `ganó por ${m} puntos en 2024`, since: 'desde', repl: 'Reemplazó a', closestM: 'Las alcaldías más reñidas de 2024', dists: 'Distritos', senate: 'Senado', house: 'Cámara', sdist: 'Distrito senatorial', hdist: 'Distrito representativo', seats: 'escaños', atl: 'Por acumulación', bydist: 'Por distrito', two: 'Cada distrito senatorial elige dos personas.', cand: 'Resultado de 2024', cmt: 'Comentario socialista · opinión', read: 'Para entender', zin: 'Acercar', zout: 'Alejar', fit: 'Ver todo', pick: 'Toca un municipio para ver sus resultados.', part1: 'Pregunta 1', part2: 'Pregunta 2', others: 'Otros', blank: 'En blanco', opened: 'Escoge un recuadro para ver quién lo nombra y qué puede bloquear.', asof: 'Al día', special: 'Incluye votos sin municipio (policías o ausentes) en el total.', now: 'hoy', multi: 'Un municipio puede estar en varios distritos.', about: 'Sobre esta página', aboutT: 'ATLAS - Borikén separa los datos de la opinión. Los resultados, escaños y cargos vienen de fuentes oficiales o reconocidas, con enlace. Los recuadros rojos son comentario socialista: opinión abierta, con sus fuentes. Lo que falta se muestra como «No hay información».', shapes: 'Mapa: US Census Bureau (2024). Relieve: Terrain Tiles (USGS, SRTM).', err: 'No se pudieron cargar los datos. Recarga la página.'},
+  en: {econ: 'Economy', debt: 'Board and debt', measure: 'What the map shows', high: 'Highest', low: 'Lowest', gain: 'Gained most', loss: 'Lost most', compare: 'Comparison', all: 'All measures', popH: 'Population since 1920', people: 'inhabitants', since2: y => `since ${y}`, distr: 'LUMA district', hoursY: 'Hours without power per customer, whole island', hours: 'hours', fy: y => `fiscal year ${y}`, times: n => `${n} interruptions per customer`, distNote: d => `Figure for the whole district of ${d}, not only this municipality.`, noTax: 'The report names only the ten municipalities with the highest amounts.', table: 'Show the figures', isle: 'Puerto Rico', US: 'United States', MS: 'Mississippi', PR: 'Puerto Rico', before: 'before', aft: 'after', debtT: 'Who runs the money', debtN: 'The board, the debt, the cuts and the power grid: what happened, who was paid and who paid.', line: 'Timeline', mill: ' million', kinds: {deuda: 'Debt', junta: 'Board', recorte: 'Cut', luz: 'Power', lucha: 'Struggle'}, survey: 'Survey 2020-2024', per: 'of each municipality',
+    G: {pobreza: 'Poverty and income', gente: 'Population', casa: 'Housing', dinero: 'Privileges and power'}, M: {poverty: 'Poverty', childpov: 'Child poverty', income: 'Household income', gini: 'Inequality', food: 'Food assistance', work: 'Labour participation', unemp: 'Unemployment', pop: 'Change in population', age: 'Median age', vacant: 'Vacant homes', season: 'Seasonal homes', rent: 'Monthly rent', burden: 'Rent burden', tax: 'Exempted taxes', out: 'Hours without power'},
+    gov: 'Governor', status: 'Status', mayors: 'Mayors', leg: 'Legislature', power: 'Who decides', find: 'Find a municipality', island: 'All of Puerto Rico', back: '← All of Puerto Rico', govT: y => `${y} election for governor`, votes: 'votes', noinfo: 'No information', noexist: 'Not listed as a separate municipality in that year’s results.', closest: 'Closest', hist: 'Vote by party since 1952', histNote: '% of votes for candidates', who: 'Who won in each municipality', wins: n => n === 1 ? '1 municipality' : `${n} municipalities`, src: 'Sources', ballots: '% of ballots cast', ofReg: p => `${p} of registered voters`, valid: 'Counting only ballots with an option marked', turnout: p => `${p} of registered voters took part.`, noTurn: 'The table used here does not give the number of registered voters.', asked: 'The question', camp: 'Who called it and who boycotted it', after: 'What Washington did', mayor: 'Mayor', mayorsT: 'The 78 mayors', mayorsN: 'Colour: party of whoever is mayor today. Strength: margin in 2024.', margin: m => `won by ${m} points in 2024`, since: 'since', repl: 'Replaced', closestM: 'The closest mayoral races of 2024', dists: 'Districts', senate: 'Senate', house: 'House', sdist: 'Senate district', hdist: 'House district', seats: 'seats', atl: 'At large', bydist: 'By district', two: 'Each Senate district elects two people.', cand: '2024 result', cmt: 'Socialist commentary · opinion', read: 'Background', zin: 'Zoom in', zout: 'Zoom out', fit: 'Show all', pick: 'Tap a municipality to see its results.', part1: 'Question 1', part2: 'Question 2', others: 'Others', blank: 'Blank', opened: 'Pick a box to see who appoints it and what it can block.', asof: 'As of', special: 'The total includes votes with no municipality (police or absentee).', now: 'today', multi: 'A municipality can lie in several districts.', about: 'About this page', aboutT: 'ATLAS - Borikén keeps data and opinion apart. Results, seats and offices come from official or recognised sources, with links. The red boxes are socialist commentary: open opinion, with its sources. Whatever is missing is shown as “No information”.', shapes: 'Map: US Census Bureau (2024). Relief: Terrain Tiles (USGS, SRTM).', err: 'The data could not be loaded. Reload the page.'},
 };
 const t = k => T[S.lang][k];
 const L = o => typeof o === 'string' ? o : o?.[S.lang] ?? o?.es ?? '';
@@ -196,11 +200,19 @@ function colours() {
   if (S.mode === 'status') { const q = Q(); for (const m in q.mun) put(m, q.mun[m], q.opts.map(o => OPT[o][0]), q.opts); }
   if (S.mode === 'mayors') for (const m in D.map.mun) { const a = mayor(m); f[m] = shade(pcol(a.party), a.m / 40 + .25); K[a.party] = (K[a.party] || 0) + 1; }
   if (S.mode === 'leg') for (const i in D.map[S.ch]) { const s = seatOf(S.ch, +i); f[i] = shade(pcol(s.who[0].party), .75); if (s.who[1] && s.who[1].party !== s.who[0].party) M.two[i] = shade(pcol(s.who[1].party), .75); for (const w of s.who) K[w.party] = (K[w.party] || 0) + 1; }
+  if (S.mode === 'econ') for (const m in D.map.mun) { const v = val(m); if (v != null) { const i = binOf(S.m, v); f[m] = hue(S.m)[i]; K[i] = (K[i] || 0) + 1; } }
   M.fill = f; M.count = K; M.dirty = true;
+  if (S.mode === 'econ') {
+    const b = breaks(S.m), pre = MONEY[S.m] || S.m === 'tax' ? '$' : '', suf = S.m === 'tax' ? ' M' : pre || ['out', 'gini', 'age'].includes(S.m) ? '' : '%', N = v => num(v).replace('-', '−'), to = S.m === 'pop' ? (S.lang === 'es' ? ' a ' : ' to ') : '–';
+    const lab = i => !i ? `< ${pre}${N(b[0])}${suf}` : i === 4 ? `≥ ${pre}${N(b[3])}${suf}` : `${pre}${N(b[i - 1])}${to}${N(b[i])}${suf}`;
+    $('legend').innerHTML = `<b>${t('M')[S.m]}, ${whenOf(S.m)}</b>` + hue(S.m).map((c, i) => `<span><span class="sw" style="--c:${c}"></span>${lab(i)}</span>`).join('') + (Object.keys(f).length < 78 ? `<span><span class="sw" style="--c:#3b302c"></span>${t('noinfo')}</span>` : '');
+    return;
+  }
   const st = S.mode === 'status';
   $('legend').innerHTML = Object.entries(K).sort((a, b) => b[1] - a[1]).map(([p, n]) => `<span><span class="sw" style="--c:${st ? OPT[p][0] : pcol(p)}"></span>${esc(st ? oname(p) : pname(p))} <b>${n}</b></span>`).join('') + (Object.keys(f).length < Object.keys(areas()).length ? `<span><span class="sw" style="--c:#554943"></span>${t('noinfo')}</span>` : '');
 }
 function tip(n) {
+  if (S.mode === 'econ') return `<b>${esc(n)}</b>${fmt(S.m, val(n))}${S.m === 'out' ? `<br>${t('distr')}: ${esc(distOf(n))}` : ''}`;
   if (S.mode === 'mayors') { const a = mayor(n); return `<b>${esc(n)}</b>${esc(a.name)} (${esc(a.party)})`; }
   if (S.mode === 'leg') return `<b>${t(S.ch === 'senate' ? 'sdist' : 'hdist')} ${n}</b>${seatOf(S.ch, +n).who.map(w => `${esc(w.n)} (${esc(w.party)})`).join('<br>')}`;
   const [v, name] = S.mode === 'gov' ? [G().mun[n], i => { const w = G().who[i]; return w[1] || t('others'); }] : [Q().mun[n], i => oname(Q().opts[i])];
@@ -271,6 +283,53 @@ const PANEL = {
     return b ? `<h2>${esc(L(b.name))}</h2>${b.facts.map(f => `<p>${esc(L(f.text))} <span class="src"><a href="${href(f.src.url)}">${esc(L(f.src.name))}</a></span></p>`).join('')}${cmt('power-' + b.id)}` : `<h2>${t('power')}</h2><p>${t('opened')}</p>${cmt('power')}${read('power')}${about()}`;
   },
 };
+/* ---------- economy: one measure at a time over the municipalities ---------- */
+const GROUPS = {pobreza: ['poverty', 'childpov', 'income', 'gini', 'food', 'work', 'unemp'], gente: ['pop', 'age'], casa: ['vacant', 'season', 'rent', 'burden'], dinero: ['tax', 'out']};
+const RAMP = ['#703f2b', '#98502a', '#c2692c', '#ec9240', '#ffd08c'], DIV = ['#f0453f', '#b0615c', '#8c827c', '#6f8fc4', '#4f92ff'];
+const MONEY = {income: 100, rent: 10}, BREAKS = {pop: [-10, -2, 2, 10], out: [12, 20, 28, 36], tax: [250, 500, 1000, 3000]};
+const dol = n => '$' + num(Math.round(n)), mill = n => S.lang === 'es' ? `$${num(n)} millones` : n >= 1000 ? `$${num(+(n / 1000).toFixed(2))} billion` : `$${num(n)} million`;
+const fmt = (k, v) => v == null ? t('noinfo') : MONEY[k] ? dol(v) : k === 'tax' ? mill(v) : k === 'pop' ? `${v > 0 ? '+' : v < 0 ? '−' : ''}${Math.abs(v).toFixed(1)}%` : k === 'gini' || k === 'age' ? v.toFixed(1) : k === 'out' ? `${v.toFixed(1)} ${t('hours')}` : v.toFixed(1) + '%';
+const popAt = (a, y) => { const Y = D.econ.pop.years, i = Y.indexOf(y); let j = i - 1; while (j >= 0 && a[j] == null) j--; return a[i] == null || j < 0 ? null : 100 * (a[i] / a[j] - 1); };
+const distOf = m => D.econ.power.dist[m], outH = (d, y) => { const v = D.econ.power.saidi[d]?.[y]; return v == null ? null : v / 60; };
+const val = (m, k = S.m) => k === 'pop' ? popAt(D.econ.pop.mun[m], S.py) : k === 'tax' ? D.econ.tax.mun[S.ty][m] ?? null : k === 'out' ? outH(distOf(m), S.oy) : D.econ.mun[m][k]?.[0] ?? null;
+const err = (o, k) => o?.[k]?.[1] != null ? ` <span class="dim">± ${MONEY[k] ? dol(o[k][1]) : o[k][1].toFixed(1)}</span>` : '';
+const islandVal = k => k === 'pop' ? popAt(D.econ.pop.total, S.py) : k === 'tax' ? D.econ.tax.total[S.ty] : k === 'out' ? D.econ.power.system.saidi[S.oy] / 60 : D.econ.ref.PR[k][0];
+function breaks(k) {
+  if (BREAKS[k]) return BREAKS[k];
+  const v = Object.keys(D.map.mun).map(m => val(m, k)).filter(x => x != null).sort((a, b) => a - b), r = MONEY[k] || 1;
+  return BREAKS[k] = [.2, .4, .6, .8].map(q => Math.round(v[Math.floor(v.length * q)] / r) * r);
+}
+const binOf = (k, v) => breaks(k).filter(b => v >= b).length, hue = k => k === 'pop' ? DIV : RAMP;
+const whenOf = k => k === 'pop' ? `${D.econ.pop.years[D.econ.pop.years.indexOf(S.py) - 1]}–${S.py}` : k === 'out' ? t('fy')(S.oy) : k === 'tax' ? String(S.ty) : t('survey');
+const picker = () => `<label class="pick"><span>${t('measure')}</span><select id="measure">${Object.entries(GROUPS).map(([g, a]) => `<optgroup label="${t('G')[g]}">${a.map(k => `<option value="${k}" ${k === S.m ? 'selected' : ''}>${t('M')[k]}</option>`).join('')}</optgroup>`).join('')}</select></label>`;
+function curve(pts, label, unit) {           // one line with its end points named; every figure in the table below it
+  const W = 320, H = 150, x0 = pts[0][0], x1 = pts.at(-1)[0], hi = Math.max(...pts.map(p => p[1])) * 1.08, X = x => 8 + (x - x0) / (x1 - x0) * (W - 24), Y = v => 14 + (1 - v / hi) * (H - 38), mx = pts.reduce((a, b) => b[1] > a[1] ? b : a), l = pts.at(-1);
+  const lab = (p, a, dy) => `<circle cx="${X(p[0])}" cy="${Y(p[1])}" r="4.5" fill="#e88d3c" stroke="#120b0b" stroke-width="2"/><text x="${X(p[0])}" y="${Y(p[1]) + dy}" text-anchor="${a}" style="fill:var(--ink);font-weight:500">${unit(p[1])}</text>`;
+  return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(label)}"><path d="M8 ${Y(0)}H${W - 16}" stroke="rgba(255,235,225,.25)"/><path d="M${pts.map(p => `${X(p[0]).toFixed(1)} ${Y(p[1]).toFixed(1)}`).join('L')}" fill="none" stroke="#e88d3c" stroke-width="2" stroke-linejoin="round"/>${mx !== l && mx[0] !== x0 ? lab(mx, X(mx[0]) > W * .7 ? 'end' : 'middle', -9) : ''}${lab(l, 'end', l[1] < pts.at(-2)[1] ? 20 : -9)}<text x="8" y="${H - 6}" style="font-size:12px">${x0}</text><text x="${W - 16}" y="${H - 6}" text-anchor="end" style="font-size:12px">${x1}</text></svg><details><summary>${t('table')}</summary><ul class="rows">${pts.map(p => `<li><div class="r"><span>${p[0]}</span><span class="v">${unit(p[1])}</span></div></li>`).join('')}</ul></details>`;
+}
+const popCurve = a => `<h3>${t('popH')}</h3>` + curve(D.econ.pop.years.map((y, i) => [y, a[i]]).filter(p => p[1] != null), t('popH'), num);
+const outCurve = d => `<h3>${d ? `${t('distr')}: ${esc(d)}` : t('hoursY')}</h3>` + (() => { const s = d ? D.econ.power.saidi[d] : D.econ.power.system.saidi; return curve(Object.keys(s).map(y => [+y, s[y] / 60]), t('hoursY'), v => v.toFixed(1)); })();
+function econMun(m) {
+  const k = S.m, e = D.econ.mun[m], v = val(m), d = distOf(m), x = D.texts.measures[k];
+  return `${picker()}<h3>${t('M')[k]}</h3><p class="huge">${fmt(k, v)}${err(e, k)}</p><p class="dim">${whenOf(k)}. ${esc(L(x.text))}</p>${v == null && k === 'tax' ? `<p>${t('noTax')}</p>` : ''}${k === 'out' ? `<p>${t('distNote')(esc(d))}</p>` + outCurve(d) : ''}${popCurve(D.econ.pop.mun[m])}<h3>${t('all')}</h3><ul class="rows">${Object.values(GROUPS).flat().map(q => `<li><button data-m="${q}" aria-pressed="${q === k}"><span>${t('M')[q]}</span><span class="v">${fmt(q, val(m, q))}</span><small>${t('PR')}: ${fmt(q, islandVal(q))}</small></button></li>`).join('')}</ul>${srcs([...x.src, ...D.texts.measures.poverty.src, ...D.texts.measures.pop.src, ...D.texts.measures.out.src])}`;
+}
+const chart = k => { const c = D.texts.charts[k], hi = Math.max(...(c.bars || c.pairs).map(b => b[1])), f = v => c.unit ? v + c.unit : mill(v); return `<section class="ch"><h3>${esc(L(c.title))}</h3>${c.big ? `<p class="huge">${esc(L(c.big))}</p>` : ''}<p>${esc(L(c.text))}</p>${(c.bars || []).map(([n, v]) => bar(esc(L(n)), f(v), pct(v, hi), '#e88d3c')).join('')}${(c.pairs || []).map(([n, a, z]) => `<p class="pn">${esc(L(n))}</p>${bar(t('before'), f(a), pct(a, hi), '#8c827c')}${bar(t('aft'), f(z), pct(z, hi), '#e88d3c')}`).join('')}${srcs(c.src)}</section>`; };
+const dateOf = d => /^\d{4}$/.test(d) ? d : day(d);
+const debtBoard = () => `<div class="cols"><div>${['cost', 'debt', 'cuts', 'firms'].map(chart).join('')}<section class="ch">${outCurve()}<p class="dim">${esc(L(D.texts.measures.out.text))}</p>${srcs(D.texts.measures.out.src)}</section></div><div><h3>${t('line')}</h3><ol class="tml">${D.texts.timeline.map(x => `<li class="${x.k}"><span class="dim">${dateOf(x.d)} · <b>${t('kinds')[x.k]}</b></span><p>${esc(L(x.text))}</p>${srcs(x.src)}</li>`).join('')}</ol></div></div>`;
+const wide = matchMedia('(min-width:821px)');
+wide.addEventListener('change', () => D.map && render(true));
+Object.assign(PANEL, {
+  econ() {
+    const k = S.m, m = S.mun, x = D.texts.measures[k], c = {tax: 'tax', out: 'out'}[k] || 'econ', op = {tax: 'tax', out: 'light'}[k] || 'econ';
+    if (m) return `${back()}<h2>${esc(m)}</h2>${econMun(m)}`;
+    const list = Object.keys(D.map.mun).filter(n => val(n) != null).sort((a, b) => val(b) - val(a)), row = n => `<span class="v">${fmt(k, val(n))}</span>`;
+    const ref = D.econ.ref, cmp = ref.PR[k] ? (() => { const hi = Math.max(...['PR', 'US', 'MS'].map(g => ref[g][k][0])); return `<h3>${t('compare')}</h3>` + ['PR', 'MS', 'US'].map(g => bar(t(g), fmt(k, ref[g][k][0]), pct(ref[g][k][0], hi), g === 'PR' ? '#e88d3c' : '#8c827c')).join(''); })() : '';
+    const byDist = Object.keys(D.econ.power.customers).filter(d => outH(d, S.oy) != null).sort((a, b) => outH(b, S.oy) - outH(a, S.oy));
+    const ranks = k === 'out' ? `<h3>${t('distr')}</h3><ul class="rows">${byDist.map(d => `<li><div class="r"><span>${esc(d)}</span><span class="v">${fmt('out', outH(d, S.oy))}</span></div></li>`).join('')}</ul>` : k === 'tax' ? `<h3>${t('high')}</h3>${munRows(list, row)}<p class="dim">${t('noTax')}</p>` : `<h3>${t(k === 'pop' ? 'gain' : 'high')}</h3>${munRows(list.slice(0, 5), row)}<h3>${t(k === 'pop' ? 'loss' : 'low')}</h3>${munRows(list.slice(-5).reverse(), row)}`;
+    return `${picker()}<h2>${t('M')[k]}: ${fmt(k, islandVal(k))}</h2><p class="dim">${t('isle')}, ${whenOf(k)}${k === 'out' ? `, ${t('times')(D.econ.power.system.saifi[S.oy].toFixed(1))}` : ''}</p><p>${esc(L(x.text))}</p>${cmp}${k === 'pop' ? popCurve(D.econ.pop.total) : k === 'out' ? outCurve() : k === 'tax' ? chart('law22') : ''}${cmt(op)}${ranks}${read(c)}${srcs(x.src)}${about()}`;
+  },
+  debt() { return `<h2>${t('debtT')}</h2><p>${t('debtN')}</p>${wide.matches ? '' : debtBoard()}${cmt('debt')}${read('debt')}${cmt('light')}${about()}`; },
+});
 const note = (k, i) => { const x = D.texts.notes?.[k]?.[i]; return x ? `<p>${esc(L(x.text))}</p>${srcs(x.src)}` : ''; };
 function munCard(m, main, mayorFirst) {
   const a = mayor(m), d = D.map.mun[m];
@@ -290,7 +349,7 @@ function powerChart() {
 
 /* ---------- state ---------- */
 function render(keep) {
-  const pow = S.mode === 'power';
+  const pow = S.mode === 'power' || S.mode === 'debt', debt = S.mode === 'debt';
   document.documentElement.lang = S.lang;
   for (const l of ['es', 'en']) $(l).setAttribute('aria-pressed', S.lang === l);
   $('nav').innerHTML = Object.keys(MODES).map(m => `<button role="tab" data-mode="${m}" aria-selected="${S.mode === m}">${t(m)}</button>`).join('');
@@ -298,25 +357,27 @@ function render(keep) {
   $('find').setAttribute('aria-label', t('find'));
   $('find').innerHTML = `<option value="">${t('find')}</option>` + Object.keys(D.map.mun).map(m => `<option ${S.mun === m ? 'selected' : ''}>${esc(m)}</option>`).join('');
   for (const [i, k] of [['zin', 'zin'], ['zout', 'zout'], ['zfit', 'fit']]) $(i).setAttribute('aria-label', t(k));
-  document.body.classList.toggle('pow', pow); document.body.classList.toggle('sel', !!S.pow);
+  document.body.classList.toggle('pow', pow); document.body.classList.toggle('sel', !!S.pow); document.body.classList.toggle('debt', debt);
   mapEl.hidden = pow; $('power').hidden = !pow;
-  const T1 = S.mode === 'gov' ? D.votes.governor.map(g => [g.y, g.y === S.y, pcol(g.who[top(g.total)][0])]) : S.mode === 'status' ? D.votes.status.map(v => [v.id, v.id === S.st, OPT[v.q[0].opts[top(v.q[0].total)]][0]]) : [];
+  const T1 = S.mode === 'gov' ? D.votes.governor.map(g => [g.y, g.y === S.y, pcol(g.who[top(g.total)][0])]) : S.mode === 'status' ? D.votes.status.map(v => [v.id, v.id === S.st, OPT[v.q[0].opts[top(v.q[0].total)]][0]])
+    : S.mode !== 'econ' ? [] : S.m === 'pop' ? D.econ.pop.years.slice(1).map(y => [y, y === S.py, DIV[binOf('pop', popAt(D.econ.pop.total, y))]]) : S.m === 'out' ? [2022, 2023, 2024, 2025, 2026].map(y => [y, y === S.oy, RAMP[binOf('out', D.econ.power.system.saidi[y] / 60)]]) : S.m === 'tax' ? [2023, 2024].map(y => [y, y === S.ty, RAMP[4]]) : [];
   $('time').innerHTML = T1.map(([y, on, c]) => `<button data-y="${y}" aria-pressed="${on}" style="--c:${c}">${y}</button>`).join('');
   const on = $('time').querySelector('[aria-pressed=true]'); if (on) $('time').scrollLeft = on.offsetLeft - $('time').clientWidth / 2;
   const y = $('panel').scrollTop;
   $('panel').innerHTML = PANEL[S.mode](); $('panel').scrollTop = keep ? y : 0;
-  if (pow) powerChart(); else { colours(); frame(); }
+  if (debt) $('power').innerHTML = wide.matches ? debtBoard() : ''; else if (pow) powerChart(); else { colours(); frame(); }
 }
 function pick(n) {
   hover(null);
   if (S.mode === 'leg') S.dist = n === S.dist ? null : n; else S.mun = n === S.mun ? null : n;
   render(); if (selKey()) show(selKey());
 }
-function go(m) { if (!MODES[m]) return; const was = S.dist; S.mode = m; S.dist = null; S.pow = null; hover(null); render(); if (m === 'power') return; if (S.mun && m !== 'leg') show(S.mun); else if (was || S.mun) glide(fitView()); }
+function go(m) { if (!MODES[m]) return; const was = S.dist; S.mode = m; S.dist = null; S.pow = null; hover(null); render(); if (m === 'power' || m === 'debt') { $('power').scrollTop = 0; return; } if (S.mun && m !== 'leg') show(S.mun); else if (was || S.mun) glide(fitView()); }
 document.addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b || !D.map) return; const d = b.dataset;
   if (d.mode) { go(d.mode); try { history_(d.mode); } catch { } }
-  else if (d.y) { if (S.mode === 'gov') S.y = +d.y; else { S.st = d.y; S.q = 0; } const f = document.activeElement === b; render(true); if (f) $('time').querySelector('[aria-pressed=true]').focus(); }
+  else if (d.y) { if (S.mode === 'gov') S.y = +d.y; else if (S.mode === 'econ') S[{pop: 'py', out: 'oy', tax: 'ty'}[S.m]] = +d.y; else { S.st = d.y; S.q = 0; } const f = document.activeElement === b; render(true); if (f) $('time').querySelector('[aria-pressed=true]').focus(); }
+  else if (d.m) { S.m = d.m; render(); }
   else if (d.mun) { S.mun = d.mun; render(); show(d.mun); }
   else if (d.dist) { if (d.c) S.ch = d.c; S.mode = 'leg'; S.dist = d.dist; render(); show(d.dist); }
   else if (d.ch) { S.ch = d.ch; S.dist = null; render(); }
@@ -325,15 +386,16 @@ document.addEventListener('click', e => {
   else if (d.do === 'back') { S.mun = S.dist = null; render(); glide(fitView()); }
   else if (b.id === 'es' || b.id === 'en') { S.lang = b.id; store.set('boriken-lang', b.id); render(true); }
 });
+document.addEventListener('change', e => { if (e.target.id !== 'measure') return; S.m = e.target.value; render(); $('measure').focus(); });
 const history_ = m => { location.hash = MODES[m]; };
 const fromHash = () => Object.keys(MODES).find(m => '#' + MODES[m] === location.hash);
 addEventListener('hashchange', () => { const m = fromHash() || 'gov'; if (D.map && m !== S.mode) go(m); });
-$('find').onchange = e => { const m = e.target.value; if (S.mode === 'leg' || S.mode === 'power') S.mode = 'gov'; S.mun = m || null; render(); m ? show(m) : glide(fitView()); };
+$('find').onchange = e => { const m = e.target.value; if (['leg', 'power', 'debt'].includes(S.mode)) S.mode = 'gov'; S.mun = m || null; render(); m ? show(m) : glide(fitView()); };
 new ResizeObserver(() => D.map && size()).observe(mapEl);
 
 const get = f => fetch(`data/${f}.json`).then(r => { if (!r.ok) throw Error(f); return r.json(); });
-Promise.all(['map', 'votes', 'offices', 'texts'].map(get)).then(([map, votes, offices, texts]) => {
-  D = {map, votes, offices, texts}; prep(map); S.mode = fromHash() || 'gov'; render(); size();
+Promise.all(['map', 'votes', 'offices', 'texts', 'economy'].map(get)).then(([map, votes, offices, texts, econ]) => {
+  D = {map, votes, offices, texts, econ}; prep(map); S.mode = fromHash() || 'gov'; render(); size();
   const im = new Image(); im.onload = () => { M.relief = im; M.dirty = true; frame(); }; im.src = 'img/relief.webp';
   document.fonts?.ready.then(() => { M.dirty = true; frame(); });
 }).catch(e => { console.error(e); $('panel').innerHTML = `<p>${t('err')}</p>`; });

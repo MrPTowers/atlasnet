@@ -1,0 +1,284 @@
+{
+ "checked": "2026-12-26",
+ "facts": [
+  {
+   "id": "sj-saidi-2024-hours-total",
+   "topic": "Customer hours without power, 2024 (EIA)",
+   "fact": "In 2024 the average customer in Puerto Rico was without electricity for more than 73 hours, including 43 hours from major events; the EIA figure includes major events.",
+   "date": "2024",
+   "src": "https://www.eia.gov/todayinenergy/detail.php?id=65925",
+   "quote": "On average in 2024, customers in Puerto Rico went without electricity for more than 73 hours, of which 43 hours were attributed to major events such as hurricanes.",
+   "srcType": "official",
+   "page": null,
+   "note": "Measure is hours without electricity per average customer as reported by EIA; EIA does not name it SAIDI on this page."
+  },
+  {
+   "id": "sj-saidi-2021-2024-excl-major",
+   "topic": "Average outage hours excluding major events, 2021-2024 (EIA)",
+   "fact": "Excluding major events, customers in Puerto Rico averaged 27 hours of power-grid interruptions per year over 2021 to 2024.",
+   "date": "2021/2024",
+   "src": "https://www.eia.gov/todayinenergy/detail.php?id=65925",
+   "quote": "customers in Puerto Rico experienced on average 27 hours of power grid interruptions per year between 2021 and 2024",
+   "srcType": "official",
+   "page": null,
+   "note": "Multi-year average, not a single year. Major events excluded."
+  },
+  {
+   "id": "sj-saifi-2024-interruptions",
+   "topic": "Number of interruptions per customer, 2024 (EIA)",
+   "fact": "In 2024 the average customer in Puerto Rico experienced 19 service interruptions: 14 without major events and 5 from major events.",
+   "date": "2024",
+   "src": "https://www.eia.gov/todayinenergy/detail.php?id=65925",
+   "quote": "electricity customers in Puerto Rico experienced 19 service interruptions in 2024: 14 without major events and 5 from major events.",
+   "srcType": "official",
+   "page": null,
+   "note": "Major events included in the 19 total."
+  },
+  {
+   "id": "sj-saidi-2022-fiona-hours",
+   "topic": "Customer hours without power, 2022 (EIA)",
+   "fact": "In 2022, the year of Hurricane Fiona, the average customer in Puerto Rico experienced almost 200 hours of interruptions.",
+   "date": "2022",
+   "src": "https://www.eia.gov/todayinenergy/detail.php?id=65925",
+   "quote": "The average customer in Puerto Rico experienced almost 200 hours of electricity interruptions that year.",
+   "srcType": "official",
+   "page": null,
+   "note": "The EIA sentence does not say whether major events are included; the paragraph is about Fiona, so probably yes, but not stated."
+  },
+  {
+   "id": "luma-saidi-definition",
+   "topic": "SAIDI and SAIFI definitions (Energy Bureau order, May 2025)",
+   "fact": "SAIDI is the number of minutes of outage an average customer experiences in a period; SAIFI is the frequency of outages.",
+   "date": "2025-05-16",
+   "src": "https://energia.pr.gov/wp-content/uploads/sites/7/2025/05/20250516-MI20190007-Resolution-and-Order.pdf",
+   "quote": "SAIDI measures the number of minutes of outages an average system customer experiences in a given period, while SAIFI measures the frequency of outages in a given time period.",
+   "srcType": "official",
+   "page": 7
+  },
+  {
+   "id": "luma-saidi-exclusions",
+   "topic": "LUMA SAIDI/SAIFI exclusions (Energy Bureau order, May 2025)",
+   "fact": "LUMA calculates SAIDI and SAIFI under IEEE 1366-2012 and excludes major event days, planned interruptions and generation-caused interruptions.",
+   "date": "2025-05-16",
+   "src": "https://energia.pr.gov/wp-content/uploads/sites/7/2025/05/20250516-MI20190007-Resolution-and-Order.pdf",
+   "quote": "The Energy Bureau understands that LUMA calculates SAIDI and SAIFI in accordance with IEEE 1366-2012 and excludes interruptions classified as Major Event Days (MEDs), planned interruptions, and interruptions caused by generation events.",
+   "srcType": "official",
+   "page": 8
+  },
+  {
+   "id": "luma-monthly-reporting-2025",
+   "topic": "LUMA must report SAIDI and SAIFI monthly from June 2025",
+   "fact": "The Energy Bureau ordered LUMA to report system SAIDI and SAIFI monthly by the 20th of the following month, starting in June 2025.",
+   "date": "2025-06",
+   "src": "https://energia.pr.gov/wp-content/uploads/sites/7/2025/05/20250516-MI20190007-Resolution-and-Order.pdf",
+   "quote": "The Energy Bureau ORDERS LUMA to begin reporting system-level SAIDI and SAIFI metrics listed in Section C. paragraph a) of this Resolution and Order monthly by the 20th day of the following month, starting in June 2025.",
+   "srcType": "official",
+   "page": 9
+  },
+  {
+   "id": "luma-fy2023-restated",
+   "topic": "LUMA restated FY2023 SAIDI and SAIFI (Oct 2023)",
+   "fact": "After FY2023 closed, LUMA adjusted its FY2023 reliability data; the adjustment changed overall system SAIDI by less than 0.3%.",
+   "date": "2023-10-31",
+   "src": "https://energia.pr.gov/wp-content/uploads/sites/7/2023/11/20231031-Motion-Submitting-Restated-Values-for-the-Saidi-and-Saifi-Reliability-Performance-Metrics-Fiscal-Year-2023.pdf",
+   "quote": "to accurately reflect the outage classification which impacted the overall system SAIDI by less than 0.3%.",
+   "srcType": "official",
+   "page": 3
+  },
+  {
+   "id": "blackout-2017-maria",
+   "topic": "Hurricane Maria landfall, 20 Sept 2017",
+   "fact": "Hurricane Maria hit Puerto Rico on 20 September 2017. The source gives no customer count for the storm.",
+   "date": "2017-09-20",
+   "src": "https://www.nbcnews.com/news/us-news/island-wide-blackout-hits-puerto-rico-nearly-seven-months-after-n867031",
+   "quote": "Category 4 storm Maria hit the island on Sept. 20",
+   "srcType": "press",
+   "page": null,
+   "note": "Source is a 2018 NBC article that refers back to Maria."
+  },
+  {
+   "id": "blackout-2018-04-18",
+   "topic": "Island-wide blackout, 18 April 2018",
+   "fact": "An island-wide blackout hit on 18 April 2018, the first full island-wide blackout since Hurricane Maria. The source gives no customer count or duration.",
+   "date": "2018-04-18",
+   "src": "https://www.nbcnews.com/news/us-news/island-wide-blackout-hits-puerto-rico-nearly-seven-months-after-n867031",
+   "quote": "It's the first time since Category 4 storm Maria hit the island on Sept. 20 that Puerto Rico has experienced a full islandwide blackout.",
+   "srcType": "press",
+   "page": null,
+   "note": "Customers affected and duration not in this source."
+  },
+  {
+   "id": "blackout-2022-04-06",
+   "topic": "Island-wide blackout, April 2022 (Costa Sur fire)",
+   "fact": "A fire at the Costa Sur plant around 8:45 p.m. on Wednesday, 6 April 2022, cut power across the island.",
+   "date": "2022-04-06",
+   "src": "https://www.cnn.com/2022/04/07/us/puerto-rico-power-outage/index.html",
+   "quote": "An unspecified failure led to a fire at the Costa Sur power plant outside the town of Guayanilla on the southwest coast around 8:45 p.m. Wednesday, cutting power across the island",
+   "srcType": "press",
+   "page": null,
+   "note": "Date inferred from the Wednesday reference and the article URL (2022/04/07); customers and duration not in this source."
+  },
+  {
+   "id": "blackout-2022-09-fiona",
+   "topic": "Hurricane Fiona, September 2022",
+   "fact": "Hurricane Fiona left all 1.5 million electricity customers in Puerto Rico without power in September 2022.",
+   "date": "2022-09",
+   "src": "https://www.eia.gov/todayinenergy/detail.php?id=65925",
+   "quote": "In September 2022, Hurricane Fiona left all 1.5 million electricity customers in Puerto Rico without power.",
+   "srcType": "official",
+   "page": null,
+   "note": "Duration: see sj-saidi-2022-fiona-hours (almost 200 hours average)."
+  },
+  {
+   "id": "blackout-2024-12-31",
+   "topic": "Island-wide blackout, 31 Dec 2024",
+   "fact": "The 31 December 2024 blackout affected approximately 1,306,712 customers; LUMA reported on 3 January 2025 that service was restored to all affected customers.",
+   "date": "2024-12-31",
+   "src": "https://energia.pr.gov/wp-content/uploads/sites/7/2025/01/20240109-IN20250001-Resolution-and-Order.pdf",
+   "quote": "impacting approximately 1,306,712 customers",
+   "srcType": "official",
+   "page": 1,
+   "note": "Energy Bureau resolution page 1. Restoration date (3 Jan 2025) is on the same page: \"On January 3, 2025, LUMA notified the Energy Bureau that electric service had been restored for all affected customers.\""
+  },
+  {
+   "id": "blackout-2025-04-16",
+   "topic": "Island-wide blackout, 16 April 2025",
+   "fact": "The 16 April 2025 island-wide outage left 1.4 million customers without electricity and 328,000 without water.",
+   "date": "2025-04-16",
+   "src": "https://www.tdworld.com/disaster-response/news/55284004/puerto-rico-hit-by-island-wide-blackout-luma-energy-restores-56-of-customers",
+   "quote": "The outage left 1.4 million customers without electricity and 328,000 without water.",
+   "srcType": "press",
+   "page": null,
+   "note": "LUMA cited a restoration of 1,450,367 customers (98.8%) as of 5:00 a.m. on 18 April 2025 (TD World)."
+  },
+  {
+   "id": "blackout-2025-04-16-restore",
+   "topic": "Restoration after the 16 April 2025 blackout",
+   "fact": "As of 5:00 a.m. on 18 April 2025, LUMA had restored service to 1,450,367 customers, or 98.8%, in less than 48 hours.",
+   "date": "2025-04-18",
+   "src": "https://www.tdworld.com/disaster-response/news/55284004/puerto-rico-hit-by-island-wide-blackout-luma-energy-restores-56-of-customers",
+   "quote": "As of 5:00 a.m. on April 18, LUMA has restored electricity service to 1,450,367 customers, representing 98.8%, in less than 48 hours since the island-wide outage was registered.",
+   "srcType": "press",
+   "page": null
+  }
+ ],
+ "regions": [
+  {
+   "region": "San Juan",
+   "municipalities": [],
+   "districts": [
+    "San Juan",
+    "Canóvanas",
+    "Fajardo"
+   ],
+   "customers_note": "San Juan - 211,688 (district); with Canóvanas and Fajardo the region is 358,755 customers",
+   "saidi": {},
+   "saifi": {},
+   "src": "https://energia.pr.gov/wp-content/uploads/sites/7/2025/10/LUMA-Energy-Operational-Regions-Districts-and-Costumer-Counts.pdf",
+   "quote": "San Juan - 211,688",
+   "page": 1,
+   "note": "Region membership inferred from the sums of district counts matching the map labels. Municipality lists and SAIDI/SAIFI by region were not found in the source text."
+  },
+  {
+   "region": "Bayamón",
+   "municipalities": [],
+   "districts": [
+    "Bayamón",
+    "Toa Baja"
+   ],
+   "customers_note": "Bayamón - 116,339 (district); with Toa Baja the region is 211,700 customers",
+   "saidi": {},
+   "saifi": {},
+   "src": "https://energia.pr.gov/wp-content/uploads/sites/7/2025/10/LUMA-Energy-Operational-Regions-Districts-and-Costumer-Counts.pdf",
+   "quote": "Toa Baja - 95,361",
+   "page": 1,
+   "note": "Region membership inferred from the sums of district counts matching the map labels. Municipality lists and SAIDI/SAIFI by region were not found in the source text."
+  },
+  {
+   "region": "Caguas",
+   "municipalities": [],
+   "districts": [
+    "Caguas",
+    "Barranquitas",
+    "Humacao"
+   ],
+   "customers_note": "Caguas - 99,846 (district); with Barranquitas and Humacao the region is 250,514 customers",
+   "saidi": {},
+   "saifi": {},
+   "src": "https://energia.pr.gov/wp-content/uploads/sites/7/2025/10/LUMA-Energy-Operational-Regions-Districts-and-Costumer-Counts.pdf",
+   "quote": "Barranquitas - 86,584",
+   "page": 1,
+   "note": "Region membership inferred from the sums of district counts matching the map labels. Municipality lists and SAIDI/SAIFI by region were not found in the source text."
+  },
+  {
+   "region": "Arecibo",
+   "municipalities": [],
+   "districts": [
+    "Arecibo",
+    "Utuado",
+    "Vega Baja"
+   ],
+   "customers_note": "Arecibo - 96,061 (district); with Utuado and Vega Baja the region is 198,089 customers",
+   "saidi": {},
+   "saifi": {},
+   "src": "https://energia.pr.gov/wp-content/uploads/sites/7/2025/10/LUMA-Energy-Operational-Regions-Districts-and-Costumer-Counts.pdf",
+   "quote": "Vega Baja - 76,449",
+   "page": 1,
+   "note": "Region membership inferred from the sums of district counts matching the map labels. Municipality lists and SAIDI/SAIFI by region were not found in the source text."
+  },
+  {
+   "region": "Mayagüez",
+   "municipalities": [],
+   "districts": [
+    "Mayagüez",
+    "Aguadilla"
+   ],
+   "customers_note": "Mayagüez - 112,597 (district); with Aguadilla the region is 217,846 customers",
+   "saidi": {},
+   "saifi": {},
+   "src": "https://energia.pr.gov/wp-content/uploads/sites/7/2025/10/LUMA-Energy-Operational-Regions-Districts-and-Costumer-Counts.pdf",
+   "quote": "Aguadilla - 105,249",
+   "page": 1,
+   "note": "Region membership inferred from the sums of district counts matching the map labels. Municipality lists and SAIDI/SAIFI by region were not found in the source text."
+  },
+  {
+   "region": "Ponce",
+   "municipalities": [],
+   "districts": [
+    "Ponce",
+    "Yauco",
+    "Guayama"
+   ],
+   "customers_note": "Ponce - 92,076 (district); with Yauco and Guayama the region is 231,319 customers",
+   "saidi": {},
+   "saifi": {},
+   "src": "https://energia.pr.gov/wp-content/uploads/sites/7/2025/10/LUMA-Energy-Operational-Regions-Districts-and-Costumer-Counts.pdf",
+   "quote": "Guayama - 76,854",
+   "page": 1,
+   "note": "Region membership inferred from the sums of district counts matching the map labels. Municipality lists and SAIDI/SAIFI by region were not found in the source text."
+  }
+ ],
+ "municipal": {
+  "measure": "CHoLES (Customers Hours of Lost Electric Service), a proxy built from average residential consumption in October 2022 across the 78 municipalities; not SAIDI/SAIFI",
+  "src": "https://doi.org/10.3390/en18010072",
+  "quote": "CHoLES (Customers Hours of Lost Electric Service)",
+  "srcType": "academic",
+  "page": null,
+  "values": "Municipal values are in the paper figures; not extracted, so none entered here."
+ },
+ "looked": [
+  "LUMA SAIDI/SAIFI annual tables by fiscal year (FY2016-FY2025): not in the sources read. The Energy Bureau motion of Jan 2025 (NEPR-MI-2019-0007) has per-district component minutes for FY2024 but no full annual table.",
+  "Regional SAIDI/SAIFI by LUMA district or region: only driver contributions (minutes of SAIDI for vegetation, equipment and transmission events) appear in the Jan 2025 motion; no full regional totals found.",
+  "Municipality lists per LUMA district: the regions map (energia.pr.gov, Oct 2025) gives district counts only; municipality-to-district assignment is not legible in the extracted text.",
+  "Sept 2016 blackout: no source found; the search did not confirm any such event.",
+  "Maria (2017) customer count and duration: not found in the sources read.",
+  "April 2022 customer count and total duration: a figure of about 350,000 customers and restoration on Saturday were found in search summaries but not on the CNN page, so not entered.",
+  "NPR April 2022 article: refused (403 Access Denied); not used.",
+  "Outages after April 2025 (2025 holiday outages, 2026 load-shedding events): found only in low-authority sites (excinternational, deeparrival, riotimesonline) or unverified summaries; not entered.",
+  "Energy Bureau IE-2025 resolution gives the Dec 2024 cause and restoration; no duration in hours found.",
+  "Sources for SAIDI by municipality after Fiona or Maria: a 2025 Energy journal paper (doi 10.3390/en18010072) gives municipal CHoLES values; no SAIDI/SAIFI by municipality found."
+ ],
+ "conflicts": [
+  "EIA (2024: 73 hours including 43 from major events) vs LUMA/Energy Bureau FY2024 system SAIDI (a secondary search summary cites 1,448 minutes for FY2024, and an EnerNex review cites about 1,470 minutes): different measures, scope and periods. The 1,448 and 1,470 figures were not verified in a source read here."
+ ]
+}

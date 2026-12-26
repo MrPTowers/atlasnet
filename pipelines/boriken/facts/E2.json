@@ -1,0 +1,695 @@
+{
+  "checked": "2026-12-26",
+  "facts": [
+    {
+      "id": "promesa-enacted-debt-pensions",
+      "topic": "(a) (b) PROMESA passed: debt and pension liabilities",
+      "fact": "When PROMESA was enacted in 2016, Puerto Rico faced more than $70 billion in debt and more than $55 billion in unfunded pension liabilities, according to the Oversight Board.",
+      "date": "2016",
+      "src": "https://oversightboard.pr.gov/debt/",
+      "quote": "When PROMESA was enacted, Puerto Rico faced an unsustainable burden of more than $70 billion in debt and more than $55 billion in unfunded pension liabilities",
+      "srcType": "official",
+      "amount_debt": "70 billion",
+      "unit": "USD",
+      "pensions": "55 billion"
+    },
+    {
+      "id": "promesa-after-restructuring",
+      "topic": "(c) Debt before and after the restructurings",
+      "fact": "After the restructurings, the Oversight Board says total liabilities fell from more than $70 billion to a sustainable $37 billion, and about 80% of the debt was restructured.",
+      "date": null,
+      "src": "https://oversightboard.pr.gov/debt/",
+      "quote": "lowering total liabilities from more than $70 billion to a sustainable $37 billion",
+      "srcType": "official",
+      "page_note": "Board's own summary; undated on the page"
+    },
+    {
+      "id": "commonwealth-plan-debt-service",
+      "topic": "(c) Central government plan: debt service",
+      "fact": "The Commonwealth plan cut total debt service, including COFINA senior bonds, by more than 60%, from $90.4 billion to $34.1 billion.",
+      "date": "2022-03-15",
+      "src": "https://oversightboard.pr.gov/debt/",
+      "quote": "Reduces the Commonwealth’s total debt service payments (including COFINA senior bonds) by more than 60%, from $90.4 billion to $34.1 billion",
+      "srcType": "official",
+      "unit": "USD"
+    },
+    {
+      "id": "commonwealth-effective-2022",
+      "topic": "(c) Central government plan: effective date",
+      "fact": "The Commonwealth's plan of adjustment became effective on March 15, 2022, and Puerto Rico officially exited bankruptcy that day.",
+      "date": "2022-03-15",
+      "src": "https://oversightboard.pr.gov/debt/",
+      "quote": "became effective on March 15, 2022",
+      "srcType": "official"
+    },
+    {
+      "id": "gdb-rsa-2017-2018",
+      "topic": "(c) GDB restructuring 2018",
+      "fact": "In May 2017 the government and GDB signed a restructuring support agreement under PROMESA Title IV; after the April 2018 amendment, about $5 billion of debt was reduced to about $3 billion.",
+      "date": "2017-05",
+      "src": "https://oversightboard.pr.gov/debt/",
+      "quote": "In May 2017, the Puerto Rico Government and the GDB signed a Restructuring Support Agreement",
+      "srcType": "official",
+      "debt_before": "about $5 billion",
+      "debt_after": "about $3 billion"
+    },
+    {
+      "id": "gdb-reduction-claims-45pct",
+      "topic": "(c) GDB restructuring 2018: claims",
+      "fact": "The GDB restructuring reduced the face value of claims by 45%.",
+      "date": "2018-04",
+      "src": "https://oversightboard.pr.gov/debt/",
+      "quote": "reducing the face value of claims by 45%",
+      "srcType": "official"
+    },
+    {
+      "id": "kobre-kim-report-2018",
+      "topic": "(d) Debt investigation (Kobre & Kim)",
+      "fact": "In August 2018 the Oversight Board presented a 600-plus-page Kobre & Kim report on the debt and the factors behind the fiscal crisis.",
+      "date": "2018-08",
+      "src": "https://oversightboard.pr.gov/debt/",
+      "quote": "In August 2018, the Oversight Board presented the more than 600-page Kobre & Kim report",
+      "srcType": "official"
+    },
+    {
+      "id": "kobre-kim-debt-figures",
+      "topic": "(d) Debt investigation: debt and pension figures",
+      "fact": "The August 2018 debt investigation reported the Commonwealth had $74 billion in bond debt and $49 billion in unfunded pension liabilities as of May 2017.",
+      "date": "2017-05",
+      "src": "https://en.wikipedia.org/wiki/Puerto_Rico_debt_crisis",
+      "quote": "In August 2018, a debt investigation report of the Financial Oversight and management board for Puerto Rico reported the Commonwealth had $74 billion in bond debt and $49 billion in unfunded pension liabilities as of May 2017",
+      "srcType": "reference",
+      "note": "Wikipedia summary of the Board report; the Board page gives no matching figure"
+    },
+    {
+      "id": "underwriters-dubious",
+      "topic": "(d) Who sold the bonds: underwriters",
+      "fact": "Puerto Rico issued an unusually large number of bonds partly because of dubious underwriting by banks including Santander Bank, UBS, Barclays, Morgan Stanley and Citigroup.",
+      "date": null,
+      "src": "https://en.wikipedia.org/wiki/Puerto_Rico_debt_crisis",
+      "quote": "dubious underwriting from financial institutions such as Santander Bank , UBS , Barclays , Morgan Stanley , and Citigroup",
+      "srcType": "reference"
+    },
+    {
+      "id": "hedge-funds-2015",
+      "topic": "(d) Who held the bonds: hedge funds",
+      "fact": "In December 2015 the New York Times reported on major distressed-debt and other hedge funds investing in Puerto Rico securities, including Paulson & Co.",
+      "date": "2015-12",
+      "src": "https://en.wikipedia.org/wiki/Puerto_Rico_debt_crisis",
+      "quote": "In December 2015, the New York Times addressed investments in Puerto Rico securities by major distressed-debt and other hedge funds",
+      "srcType": "reference",
+      "names": [
+        "Paulson & Co.",
+        "Appaloosa Management",
+        "Marathon Asset Management",
+        "BlueMountain Capital Management",
+        "Monarch"
+      ]
+    },
+    {
+      "id": "section-936-end",
+      "topic": "(e) Section 936 and its end",
+      "fact": "Section 936 of the Internal Revenue Code gave tax exemptions to US corporations that settled in Puerto Rico; its repeal, with the Great Recession, caused a sharp downturn.",
+      "date": "1996-2006",
+      "src": "https://en.wikipedia.org/wiki/Puerto_Rico_debt_crisis",
+      "quote": "Section 936 of the Internal Revenue Code established tax exemptions for US corporations that settled in Puerto Rico",
+      "srcType": "reference",
+      "note": "Repeal period 1996-2006 per the same page: 'Between 1996 and 2006, Congress eliminated the tax credits'"
+    },
+    {
+      "id": "section-936-repeal-downturn",
+      "topic": "(e) Section 936 and its end: downturn",
+      "fact": "Puerto Rico's gross national income fell 14% between 2007 and 2017, after the repeal of Section 936 and the Great Recession.",
+      "date": "2017",
+      "src": "https://en.wikipedia.org/wiki/Puerto_Rico_debt_crisis",
+      "quote": "Between 2007 and 2017, Puerto Rico's gross national income declined by 14 percent",
+      "srcType": "reference"
+    },
+    {
+      "id": "chapter-9-1984",
+      "topic": "(e) Loss of Chapter 9 in 1984",
+      "fact": "In 1984 Congress explicitly forbade Puerto Rico from declaring bankruptcy under Chapter 9 of Title 11 of the US Code.",
+      "date": "1984",
+      "src": "https://en.wikipedia.org/wiki/Puerto_Rico_debt_crisis",
+      "quote": "In 1984, Congress explicitly forbade Puerto Rico from declaring bankruptcy under Chapter 9, Title 11, United States Code",
+      "srcType": "reference"
+    },
+    {
+      "id": "unpayable-2015",
+      "topic": "(e) 'Unpayable' (Garcia Padilla, June 2015)",
+      "fact": "On June 28, 2015 Governor García Padilla publicly said that the debt was not payable.",
+      "date": "2015-06-28",
+      "src": "https://en.wikipedia.org/wiki/Puerto_Rico_debt_crisis",
+      "quote": "the debt is not payable",
+      "srcType": "reference",
+      "note": "Wikipedia's wording; the quote in English as the page gives it"
+    },
+    {
+      "id": "moratorium-2016",
+      "topic": "(e) Debt moratorium, May 2016",
+      "fact": "On May 1, 2016 Governor García Padilla ordered a debt moratorium, blocking a $422 million payment due the next day.",
+      "date": "2016-05-01",
+      "src": "https://en.wikipedia.org/wiki/Puerto_Rico_debt_crisis",
+      "quote": "ordered a debt moratorium , blocking a $422 million payment due",
+      "srcType": "reference"
+    },
+    {
+      "id": "franklin-2016",
+      "topic": "(e) Franklin Trust ruling",
+      "fact": "The Supreme Court affirmed the Franklin California Tax-Free Trust ruling in June 2016 by a 5-2 vote.",
+      "date": "2016-06",
+      "src": "https://en.wikipedia.org/wiki/Puerto_Rico_debt_crisis",
+      "quote": "that ruling was additionally affirmed by a U.S. Supreme Court in a vote of 5–2",
+      "srcType": "reference"
+    },
+    {
+      "id": "debt-2017-total",
+      "topic": "(a) Debt level January 2017",
+      "fact": "By mid-January 2017 the bond debt had reached $70 billion.",
+      "date": "2017-01",
+      "src": "https://en.wikipedia.org/wiki/Puerto_Rico_debt_crisis",
+      "quote": "By mid-January 2017, the bond debt had reached $70 billion",
+      "srcType": "reference",
+      "unit": "USD"
+    },
+    {
+      "id": "total-2017-liabilities",
+      "topic": "(a) Total liabilities as of 2017",
+      "fact": "The Commonwealth's liabilities of $123 billion were $74 billion in debt and $49 billion in unfunded pension obligations.",
+      "date": "2017-05",
+      "src": "https://en.wikipedia.org/wiki/Puerto_Rico_debt_crisis",
+      "quote": "The Commonwealth's $123 billion liabilities from debt ($74 billion) and unfunded pension obligations ($49 billion)",
+      "srcType": "reference"
+    },
+    {
+      "id": "pre-promesa-go-pba-ers",
+      "topic": "(2) Amounts by issuer: Commonwealth claims before the plan",
+      "fact": "Pre-PROMESA claims included about $19 billion of GO and PBA, about $3 billion of general unsecured claims, and about $3 billion of ERS, per the Oversight Board.",
+      "date": null,
+      "src": "https://oversightboard.pr.gov/debt/",
+      "quote": "Pre-PROMESA Claims include GO/PBA of ~$19 billion, est. GUCs of ~$3 billion, and ERS of ~$3 billion",
+      "srcType": "official",
+      "note": "Board footnote on the Commonwealth plan page"
+    },
+    {
+      "id": "pre-promesa-prifa-ccda-mba",
+      "topic": "(2) Amounts by issuer: other Commonwealth claims",
+      "fact": "The same Board footnote lists about $2 billion of PRIFA and about $450 million of CCDA and MBA claims.",
+      "date": null,
+      "src": "https://oversightboard.pr.gov/debt/",
+      "quote": "as well as ~$2 billion PRIFA and ~$450 million CCDA and MBA",
+      "srcType": "official"
+    },
+    {
+      "id": "prepa-pre-claims-2023",
+      "topic": "(2)/(c) PREPA: claims before the plan",
+      "fact": "PREPA's pre-PROMESA claims include about $9 billion of bonded debt and about $1 billion of estimated general unsecured claims, per the Board's November 2023 disclosure statement.",
+      "date": "2023-11-17",
+      "src": "https://oversightboard.pr.gov/debt/",
+      "quote": "PREPA’s Pre-PROMESA Claims include ~$9 billion of bonded debt and ~$1 billion estimated GUC claim",
+      "srcType": "official"
+    },
+    {
+      "id": "prepa-post-2023",
+      "topic": "(c) PREPA: obligations after the plan (open)",
+      "fact": "The Board puts PREPA's post-restructuring obligations at about $2.6 billion, and says the PREPA restructuring is still subject to confirmation.",
+      "date": "2023-12-29",
+      "src": "https://oversightboard.pr.gov/debt/",
+      "quote": "PREPA’s Post-restructuring obligations of ~$2.6 billion represents the recovery to creditors in the Corrected 4th amended Plan of Adjustment, dated December 29, 2023",
+      "srcType": "official",
+      "status": "open: PREPA restructuring subject to Plan of Adjustment confirmation"
+    },
+    {
+      "id": "prepa-restructuring-open",
+      "topic": "(c) PREPA: status",
+      "fact": "The Board's page says the PREPA restructuring is subject to Plan of Adjustment confirmation.",
+      "date": null,
+      "src": "https://oversightboard.pr.gov/debt/",
+      "quote": "PREPA restructuring subject to Plan of Adjustment confirmation",
+      "srcType": "official"
+    },
+    {
+      "id": "prepa-bonds-2016",
+      "topic": "(2) PREPA bonds outstanding July 2016",
+      "fact": "Outstanding bonds of PREPA were $9.0 billion and of PRASA $4.6 billion, mostly repaid through utility charges (July 2016).",
+      "date": "2016-07",
+      "src": "https://www.everycrsreport.com/reports/R46788.html",
+      "quote": "Outstanding bonds for the island’s largest public corporations, PREPA ($9.0",
+      "srcType": "official"
+    },
+    {
+      "id": "total-debt-jul-2016",
+      "topic": "(a) Public debt, end of July 2016",
+      "fact": "Puerto Rico's public debt, after adjustments to avoid double-counting, totaled $68.7 billion at the end of July 2016 (unfunded pensions not included).",
+      "date": "2016-07-31",
+      "src": "https://www.everycrsreport.com/reports/R46788.html",
+      "quote": "totaled $68.7 billion at the end of July 2016",
+      "srcType": "official",
+      "unit": "USD billion",
+      "value": 68.7
+    },
+    {
+      "id": "promesa-debt-2016",
+      "topic": "(a)/(b) Public debt when PROMESA became law",
+      "fact": "Puerto Rico's public debts totaled just over $70 billion when PROMESA became law on June 30, 2016.",
+      "date": "2016-06-30",
+      "src": "https://www.everycrsreport.com/reports/R46788.html",
+      "quote": "Puerto Rico’s public debts, which totaled just over $70 billion when the Puerto Rico Oversight",
+      "srcType": "official",
+      "unit": "USD billion",
+      "value": 70
+    },
+    {
+      "id": "promesa-law-date",
+      "topic": "(b) PROMESA enactment date",
+      "fact": "PROMESA became law on June 30, 2016.",
+      "date": "2016-06-30",
+      "src": "https://www.everycrsreport.com/reports/R46788.html",
+      "quote": "became law on June 30, 2016",
+      "srcType": "official"
+    },
+    {
+      "id": "pensions-2015",
+      "topic": "(a)/(b) Unfunded pension obligations, June 2015",
+      "fact": "Unfunded obligations of Puerto Rico's pension systems were estimated at $49 billion as of June 2015, and are not included in the public debt figure.",
+      "date": "2015-06",
+      "src": "https://www.everycrsreport.com/reports/R46788.html",
+      "quote": "which were estimated at $49 billion as of",
+      "srcType": "official",
+      "unit": "USD billion",
+      "value": 49,
+      "note": "quote continues 'June 2015' on the next line of the page"
+    },
+    {
+      "id": "pensions-2016",
+      "topic": "(b) Unfunded pension obligations, 2016",
+      "fact": "Unfunded obligations of the public pension systems were estimated at over $40 billion in 2016.",
+      "date": "2016",
+      "src": "https://www.everycrsreport.com/reports/R46788.html",
+      "quote": "Unfunded obligations of Puerto Rico’s public pension systems were estimated at over $40 billion in 2016",
+      "srcType": "official",
+      "unit": "USD billion",
+      "value": 40
+    },
+    {
+      "id": "debt-2015-gni-hedge",
+      "topic": "(a) Debt held by hedge funds, fall 2014",
+      "fact": "Fitch reportedly found that some 60 hedge funds held about $16 billion of Puerto Rico's public debt, about 22% of the total, by fall 2014.",
+      "date": "2014-fall",
+      "src": "https://www.everycrsreport.com/reports/R46788.html",
+      "quote": "some 60 hedge funds held about $16 billion of Puerto Rico’s",
+      "srcType": "official",
+      "unit": "USD billion",
+      "value": 16
+    },
+    {
+      "id": "gni-debt-ratio-2007",
+      "topic": "(a) Debt as share of GNP, May 2007",
+      "fact": "In May 2007 the Puerto Rico public debt was reported to equal 76% of gross national product.",
+      "date": "2007-05",
+      "src": "https://en.wikipedia.org/wiki/Public_debt_of_Puerto_Rico",
+      "quote": "Puerto Rico public debt equaled to 76% of its gross national product",
+      "srcType": "reference",
+      "unit": "% of GNP",
+      "value": 76
+    },
+    {
+      "id": "gni-debt-ratio-2016-2017",
+      "topic": "(a) Debt as share of GNP, FY2016-2017",
+      "fact": "During fiscal years 2016-2017 the debt rose from 93% to 95% of gross national product.",
+      "date": "2016/2017",
+      "src": "https://en.wikipedia.org/wiki/Public_debt_of_Puerto_Rico",
+      "quote": "During the fiscal years 2016-2017 debt rose from 93% to 95% of its gross national product",
+      "srcType": "reference",
+      "unit": "% of GNP",
+      "value": "93 to 95"
+    },
+    {
+      "id": "debt-ratio-2000-2006",
+      "topic": "(a) Debt growth 2000-2006",
+      "fact": "Between 2000 and 2006 Puerto Rico's GNP rose 5.37% while its public debt's relation to GNP rose 18%.",
+      "date": "2000/2006",
+      "src": "https://en.wikipedia.org/wiki/Public_debt_of_Puerto_Rico",
+      "quote": "Between 2000 and 2006 alone, Puerto Rico's GNP rose 5.37%, while its public debt's relation to GNP rose 18%",
+      "srcType": "reference"
+    },
+    {
+      "id": "debt-gdp-2014-junk",
+      "topic": "(a) Credit rating, February 2014",
+      "fact": "On February 4, 2014 Standard & Poor's downgraded the debt of Puerto Rico to junk status.",
+      "date": "2014-02-04",
+      "src": "https://en.wikipedia.org/wiki/Public_debt_of_Puerto_Rico",
+      "quote": "On February 4, 2014 Standard & Poor's downgraded the debt of Puerto Rico to junk status",
+      "srcType": "reference"
+    },
+    {
+      "id": "gb-2014-go-hedge",
+      "topic": "(d) GO bonds sold to hedge funds, March 2014",
+      "fact": "The island issued $3.5 billion in GO bonds to a syndicate of hedge funds in March 2014, a month after the GO bonds were downgraded to junk.",
+      "date": "2014-03",
+      "src": "https://www.everycrsreport.com/reports/R46788.html",
+      "quote": "billion in GO bonds to a syndicate of hedge funds",
+      "srcType": "official",
+      "unit": "USD billion",
+      "value": 3.5
+    },
+    {
+      "id": "hedge-funds-2014-names",
+      "topic": "(d) Hedge funds named in the 2014 GO issue",
+      "fact": "Paulson & Company, Och-Ziff Capital, Fir Tree Partners, Perry Capital, and Brigade Capital reportedly each bought more than $100 million of the 2014 GO issue.",
+      "date": "2014-03",
+      "src": "https://www.everycrsreport.com/reports/R46788.html",
+      "quote": "Paulson & Company, Och-Ziff Capital",
+      "srcType": "official",
+      "names": [
+        "Paulson & Company",
+        "Och-Ziff Capital",
+        "Fir Tree Partners",
+        "Perry Capital",
+        "Brigade Capital"
+      ],
+      "paid": "more than $100 million each (reported)"
+    },
+    {
+      "id": "hedge-funds-100m",
+      "topic": "(d) Size of hedge fund purchases in 2014 GO",
+      "fact": "Those funds reportedly each bought more than $100 million of the issue.",
+      "date": "2014-03",
+      "src": "https://www.everycrsreport.com/reports/R46788.html",
+      "quote": "reportedly each bought more than $100 million of the issue",
+      "srcType": "official"
+    },
+    {
+      "id": "goldman-holdings-2014",
+      "topic": "(d) Goldman Sachs holdings of Puerto Rico debt",
+      "fact": "Goldman Sachs's holdings of Puerto Rican debt reportedly increased to $1.3 billion in 2014.",
+      "date": "2014",
+      "src": "https://www.everycrsreport.com/reports/R46788.html",
+      "quote": "holdings of Puerto Rican debt increased to a reported $1.3 billion in 2014",
+      "srcType": "official",
+      "unit": "USD billion",
+      "value": 1.3
+    },
+    {
+      "id": "pobs-2008-ubs-funds",
+      "topic": "(d) Pension obligation bonds: UBS funds and Santander, Popular",
+      "fact": "In 2008 UBS's own proprietary funds, largely closed-end mutual funds marketed to Puerto Rico residents, bought 41% of the first pension obligation bond issue; Santander and Banco Popular apparently bought nearly all of the remaining bonds of the second issue.",
+      "date": "2008",
+      "src": "https://www.everycrsreport.com/reports/R46788.html",
+      "quote": "UBS’s own proprietary funds—largely",
+      "srcType": "official",
+      "note": "Quote is the start of the sentence; the rest of the sentence is on the next line"
+    },
+    {
+      "id": "pobs-santander-popular",
+      "topic": "(d) Santander and Banco Popular in 2008 pension bonds",
+      "fact": "Santander and Banco Popular, two of the largest banks in Puerto Rico, apparently bought nearly all of the remaining bonds in the second pension obligation bond issue.",
+      "date": "2008",
+      "src": "https://www.everycrsreport.com/reports/R46788.html",
+      "quote": "Santander and Banco Popular, two of the largest",
+      "srcType": "official"
+    },
+    {
+      "id": "pobs-loss",
+      "topic": "(d) Pension obligation bonds: losses",
+      "fact": "The Puerto Rico pension obligation bonds incurred substantial losses.",
+      "date": "2008",
+      "src": "https://www.everycrsreport.com/reports/R46788.html",
+      "quote": "The Puerto Rico POBs incurred substantial losses",
+      "srcType": "official"
+    },
+    {
+      "id": "sec-936-triple",
+      "topic": "(e) Triple tax exemption",
+      "fact": "Puerto Rico bonds, with some exceptions, offer a triple exemption from taxes.",
+      "date": null,
+      "src": "https://www.everycrsreport.com/reports/R46788.html",
+      "quote": "offer a triple exemption from taxes",
+      "srcType": "official"
+    },
+    {
+      "id": "unpayable-crs",
+      "topic": "(e) 'Unpayable' (García Padilla, end of June 2015)",
+      "fact": "Then-Governor García Padilla called Puerto Rico's public debts 'unpayable' at the end of June 2015.",
+      "date": "2015-06",
+      "src": "https://www.everycrsreport.com/reports/R46788.html",
+      "quote": "called Puerto Rico’s public debts “unpayable” at the end of June 2015",
+      "srcType": "official"
+    },
+    {
+      "id": "franklin-2016-crs",
+      "topic": "(e) Franklin / Chapter 9: Supreme Court ruling",
+      "fact": "The Supreme Court struck down Puerto Rico's local bankruptcy law (Recovery Act), holding that the Bankruptcy Code preempted it.",
+      "date": "2016-06",
+      "src": "https://www.everycrsreport.com/reports/R46788.html",
+      "quote": "The Supreme Court struck down the local bankruptcy law",
+      "srcType": "official",
+      "note": "Case: Puerto Rico v. Franklin Cal. Tax-Free Tr., 136 S. Ct. 1938 (2016)"
+    },
+    {
+      "id": "cofina-2019-exchange",
+      "topic": "(c) COFINA 2019: exchange",
+      "fact": "On February 12, 2019, old COFINA debt with a par value of $17.6 billion was exchanged for $12 billion in new COFINA bonds.",
+      "date": "2019-02-12",
+      "src": "https://www.everycrsreport.com/reports/R46788.html",
+      "quote": "debt with a par value of $17.6 billion was exchanged for $12 billion in new COFINA bonds",
+      "srcType": "official",
+      "debt_before": 17.6,
+      "debt_after": 12,
+      "unit": "USD billion"
+    },
+    {
+      "id": "cofina-confirmed-2019",
+      "topic": "(c) COFINA 2019: court approval",
+      "fact": "Judge Swain approved the COFINA settlement and confirmed its restructuring plan on February 4, 2019.",
+      "date": "2019-02-04",
+      "src": "https://www.everycrsreport.com/reports/R46788.html",
+      "quote": "On February 4, 2019, as noted above, Judge Swain approved the COFINA settlement and confirmed its restructuring plan",
+      "srcType": "official"
+    },
+    {
+      "id": "cofina-cab-end",
+      "topic": "(c)/(d) COFINA capital appreciation bonds: maturity",
+      "fact": "The new COFINA bonds included capital appreciation bonds, with balloon payments in future decades; the last ones end in 2058.",
+      "date": "2019-02-12",
+      "src": "https://www.everycrsreport.com/reports/R46788.html",
+      "quote": "capital appreciation bonds (CABs), for which balloon payments would be due in future decades",
+      "srcType": "official",
+      "last_maturity": "2058"
+    },
+    {
+      "id": "cofina-cab-balloons",
+      "topic": "(d) COFINA CAB balloon payments",
+      "fact": "Seven sets of COFINA capital appreciation bonds mature between 2024 and 2051; the largest balloon payments are $1.1 billion in 2046 and $640 million in 2051.",
+      "date": null,
+      "src": "https://www.everycrsreport.com/reports/R46788.html",
+      "quote": "2046 ($1.1 billion) and 2051 ($640 million)",
+      "srcType": "official"
+    },
+    {
+      "id": "cofina-sec-cofina-share",
+      "topic": "(a) COFINA share of public debt",
+      "fact": "COFINA bonds represented nearly one-quarter of the island's outstanding public debt before the 2019 exchange.",
+      "date": "2019-02",
+      "src": "https://www.everycrsreport.com/reports/R46788.html",
+      "quote": "COFINA bonds represented nearly one-quarter of the island’s outstanding public debt",
+      "srcType": "official"
+    },
+    {
+      "id": "board-late-vintage-6b",
+      "topic": "(d)/(6) The Board's challenge to about $6 billion of GO bonds (2019)",
+      "fact": "On January 14, 2019 the Oversight Board, with its special claims committee and the UCC, challenged the validity of $6 billion (at par) of GO bonds issued after 2011, alleging they violated a constitutional debt limit.",
+      "date": "2019-01-14",
+      "src": "https://www.everycrsreport.com/reports/R46788.html",
+      "quote": "challenged the validity of $6 billion (at par value) of GO bonds issued after 2011",
+      "srcType": "official",
+      "unit": "USD billion",
+      "value": 6
+    },
+    {
+      "id": "board-late-vintage-2014-issue",
+      "topic": "(6) The 2014 hedge-fund GO issue in the challenge",
+      "fact": "The challenged late-vintage GO bonds included the $3.5 billion 2014 issue placed with hedge funds.",
+      "date": "2019-01-14",
+      "src": "https://www.everycrsreport.com/reports/R46788.html",
+      "quote": "such as the $3.5 billion 2014 issue placed with hedge funds",
+      "srcType": "official"
+    },
+    {
+      "id": "board-2018-invalidate",
+      "topic": "(6) Board call to invalidate late-vintage GO (January 2018)",
+      "fact": "In January 2018 the Oversight Board called for invalidating late-vintage GO issues, which caused the older GO bonds to trade at a premium to the 2014 issue.",
+      "date": "2018-01",
+      "src": "https://www.everycrsreport.com/reports/R46788.html",
+      "quote": "In January 2018, the Oversight Board called for invalidating late vintage GO issues",
+      "srcType": "official"
+    },
+    {
+      "id": "gobond-recovery-2014",
+      "topic": "(c)/(6) Recovery estimates for 2014 GO bonds",
+      "fact": "A third-party estimate put recovery rates for older GO bonds at 95% and for 2014 GO bonds sold to hedge funds at 83%.",
+      "date": null,
+      "src": "https://www.everycrsreport.com/reports/R46788.html",
+      "quote": "at 83% for 2014 GO bonds sold to hedge funds",
+      "srcType": "official",
+      "note": "Third-party estimate; the page does not name the estimator in this sentence"
+    },
+    {
+      "id": "central-debt-34-7",
+      "topic": "(c) Central government plan: debt reduction claimed in 2022",
+      "fact": "Governor Pedro Pierluisi testified in February 2022 that the plan would reduce the central government's debt from $34 billion to $7.4 billion, a 78% reduction.",
+      "date": "2022-02",
+      "src": "https://www.everycrsreport.com/reports/R46788.html",
+      "quote": "reduce the central government’s debt from $34 billion to $7.4 billion, a 78% reduction",
+      "srcType": "official",
+      "debt_before": 34,
+      "debt_after": 7.4,
+      "unit": "USD billion"
+    },
+    {
+      "id": "gobond-2021-agreement",
+      "topic": "(c) Central government: 2021 agreement",
+      "fact": "On February 23, 2021 the Oversight Board pivoted to restructuring the island's GO bonds and other central government debt, announcing an agreement with creditors.",
+      "date": "2021-02-23",
+      "src": "https://www.everycrsreport.com/reports/R46788.html",
+      "quote": "On February 23, 2021, the Oversight Board pivoted toward restructuring the island’s GO bonds",
+      "srcType": "official"
+    },
+    {
+      "id": "psa-2020-debt-service",
+      "topic": "(c) Debt service under the 2020 PSA",
+      "fact": "Future debt service under the 2020 plan support agreement would fall from levels around $3 billion a year to $1.5 billion a year.",
+      "date": "2020-02-09",
+      "src": "https://www.everycrsreport.com/reports/R46788.html",
+      "quote": "Future debt service would fall from levels that fluctuate around $3 billion to $1.5 billion per year",
+      "srcType": "official",
+      "unit": "USD billion per year"
+    },
+    {
+      "id": "cvi-sut-10bn",
+      "topic": "(c) Sales-tax and rum-tax CVIs: maximum payment",
+      "fact": "The sales-and-use tax and rum-tax contingent value instruments have a maximum cumulative payment of $10 billion.",
+      "date": null,
+      "src": "https://oversightboard.pr.gov/debt/",
+      "quote": "SUT and rum tax CVIs have a maximum cumulative payment of $10 billion",
+      "srcType": "official",
+      "unit": "USD billion",
+      "value": 10
+    },
+    {
+      "id": "cvi-definition",
+      "topic": "(c) What a CVI pays",
+      "fact": "Contingent value instruments pay creditors more if economic growth exceeds fiscal plan baseline projections.",
+      "date": null,
+      "src": "https://www.everycrsreport.com/reports/R46788.html",
+      "quote": "valuation instruments (CVIs) pay creditors more if economic growth exceeds fiscal plan baseline projections",
+      "srcType": "official"
+    },
+    {
+      "id": "hta-extinguished-p3-2023",
+      "topic": "(c) HTA debt extinguished, December 2023",
+      "fact": "HTA debt was extinguished from the proceeds of the HTA Toll Roads P3 transaction in December 2023; the Board's post-restructuring debt service includes $1.2 billion of HTA debt service paid through December 2023.",
+      "date": "2023-12",
+      "src": "https://oversightboard.pr.gov/debt/",
+      "quote": "HTA debt service paid through December 2023",
+      "srcType": "official",
+      "unit": "USD billion",
+      "value": 1.2
+    },
+    {
+      "id": "hta-p3-extinguished",
+      "topic": "(c) HTA 2022 plan: debt extinguished by P3",
+      "fact": "The Board says HTA debt was extinguished from the proceeds of the HTA Toll Roads Concession P3 transaction in December 2023.",
+      "date": "2023-12",
+      "src": "https://oversightboard.pr.gov/debt/",
+      "quote": "extinguished from the proceeds of the HTA Toll Roads Concession Private Public Partnership (P3) transaction in December 2023",
+      "srcType": "official"
+    },
+    {
+      "id": "hta-settles-cw-claims",
+      "topic": "(c) HTA plan: Commonwealth claims settled",
+      "fact": "The Board says post-plan obligations of about $1 billion settle about $6 billion of Commonwealth-related claims under the HTA plan of adjustment.",
+      "date": null,
+      "src": "https://oversightboard.pr.gov/debt/",
+      "quote": "Post-Plan Obligations of ~$1 billion settles ~$6 billion of CW related claims under the HTA Plan of Adjustment",
+      "srcType": "official",
+      "unit": "USD billion"
+    },
+    {
+      "id": "commonwealth-plan-effective-2022",
+      "topic": "(c) Commonwealth plan: cut to pensions reserve",
+      "fact": "The Commonwealth plan establishes a pension reserve trust forecast to receive $10 billion in contributions over 10 years.",
+      "date": "2022-03-15",
+      "src": "https://oversightboard.pr.gov/debt/",
+      "quote": "pension reserve trust that is forecasted to receive $10 billion in contributions over 10 years",
+      "srcType": "official",
+      "unit": "USD billion",
+      "value": 10
+    },
+    {
+      "id": "prasa-usgov-loans",
+      "topic": "(b) PRASA: loan modification",
+      "fact": "The PRASA restructuring lowers debt service on US government program loans by about $380 million over the next 10 years.",
+      "date": null,
+      "src": "https://oversightboard.pr.gov/debt/",
+      "quote": "Lowers PRASA’s debt service payments on the U.S. Government program loans by about $380 million over the next 10 years",
+      "srcType": "official",
+      "unit": "USD million",
+      "value": 380
+    },
+    {
+      "id": "audit-commission-2015",
+      "topic": "(7) Citizen audit commission: created",
+      "fact": "In July 2015 the legislature enacted Act 97-2015, which established a Commission for a Comprehensive Audit of Public Credit.",
+      "date": "2015-07",
+      "src": "https://www.everycrsreport.com/reports/R46788.html",
+      "quote": "Act 97-2015, which, among other provisions, established a Commission",
+      "srcType": "official"
+    },
+    {
+      "id": "audit-commission-scope",
+      "topic": "(7) Citizen audit commission: mandate",
+      "fact": "The enabling act described an independent commission entrusted with responsibility to audit the totality of Puerto Rico's public debt.",
+      "date": "2015-07",
+      "src": "https://www.everycrsreport.com/reports/R46788.html",
+      "quote": "entrusted with the responsibility to audit the totality of Puerto Rico’s public debt",
+      "srcType": "official"
+    },
+    {
+      "id": "audit-commission-disbanded-2017",
+      "topic": "(7) Citizen audit commission: disbanded",
+      "fact": "Governor Rosselló Nevares disbanded the audit commission after he took office in 2017.",
+      "date": "2017",
+      "src": "https://www.everycrsreport.com/reports/R46788.html",
+      "quote": "Governor Rosselló Nevares disbanded the commission after he took office in 2017",
+      "srcType": "official"
+    },
+    {
+      "id": "audit-bill-1972",
+      "topic": "(7) Proposed federal audit of debt since 1972",
+      "fact": "H.R. 6975 (introduced May 22, 2020) would have established a commission to audit all public debt Puerto Rico issued since 1972.",
+      "date": "2020-05-22",
+      "src": "https://www.everycrsreport.com/reports/R46788.html",
+      "quote": "would have established a commission to audit all public",
+      "srcType": "official",
+      "note": "Bill not enacted; quote continues 'debt issued by Puerto Rico since 1972' on the next line of the page"
+    }
+  ],
+  "looked": [
+    "(1) Public debt by year since the 1970s: only points from 2007, 2014, 2016-2017 and a 2000-2006 change were sourced (Wikipedia and CRS). No 1970-1999 series found. BDE/AAFAF and GAO tables not reached: gao.gov returned 403 and files.gao.gov unreachable; a later Bash fetch of GAO-18-387, GAO-25/691944, the Marxuach Senate testimony and the Board's FY2027 page was denied by the permission system and not retried.",
+    "(2) Full amounts by issuer at PROMESA: CRS Table A-1 (July 2016, $ millions) is in the CRS HTML but its cells are split across lines, so no quote-safe row was written; the Board page gives only ~ figures.",
+    "(3) HTA 2022 debt before and after: the Board page gives post-plan HTA obligations of ~$1 billion settling ~$6 billion of Commonwealth claims, but no HTA-only before/after figure was found. Yearly HTA payments and the year HTA payments end: not found beyond the P3 extinguishment.",
+    "(3) PREPA: open, no confirmed plan; CVIs for PREPA not found.",
+    "(4) Mutual fund names and what they got back: the 2014 buyers named in CRS (Paulson, Och-Ziff, Fir Tree, Perry, Brigade) are reported purchases only; no recovery per fund was quoted. Hedge Clippers pages fetched do not contain the Santander/UBS claims.",
+    "(5) Underwriters' fees (Santander, UBS, Popular): no fee amounts quoted from a fetched page. Only the 2008 POB role is quoted (CRS). Capital appreciation bond totals not quoted beyond maturities.",
+    "(6) How the $6 billion challenge ended: the CRS report (2021-22 edition) does not give a final ruling in the passages read; the 2021-22 plan recovery estimates are quoted instead. Outcome not confirmed.",
+    "(7) Audit commission 2015-2017: created and disbanded are quoted from CRS; the citizens' commission after 2017 is not quoted (CRS says volunteers tried to continue without quotable detail).",
+    "(8) Budget debt service FY2026/FY2027: not quoted. The Board's FY2027 budget page was not read (see the denied fetch above).",
+    "Searches with no quotable source: Kobre & Kim figures beyond the 2018 report date; the 'constitutional debt limit' ruling; Popular's 2008-2016 purchases; Act 60."
+  ],
+  "conflicts": [
+    "Debt size: the Board says 'more than $70 billion in debt' at PROMESA (https://oversightboard.pr.gov/debt/); Wikipedia says $74 billion of bond debt as of May 2017 (https://en.wikipedia.org/wiki/Puerto_Rico_debt_crisis); CRS says $68.7 billion at the end of July 2016 after adjustments (https://www.everycrsreport.com/reports/R46788.html). Different measures and dates; not reconciled.",
+    "Pensions: the Board says 'more than $55 billion in unfunded pension liabilities'; Wikipedia says $49 billion as of May 2017; CRS says $49 billion as of June 2015. Different dates; not reconciled.",
+    "Central government debt: Board says the 2022 plan saved debt service and reduced the Commonwealth's total debt service from $90.4 billion to $34.1 billion; CRS quotes Governor Pierluisi as saying central government debt goes from $34 billion to $7.4 billion. Different measures (debt service vs principal); not reconciled."
+  ]
+}
