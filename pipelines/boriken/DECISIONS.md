@@ -24,3 +24,11 @@ A separate artifact only about Puerto Rico, in the look of ATLAS - Red. Backlog 
 - **Act 60 commentary**: abolish all the tax breaks, for corporations as well as wealthy newcomers; the target is colonial capitalism and the local politicians who sell the island, not newcomers as people.
 - **Result on outages**: LUMA's filings have every interruption since July 2021 with a district (16 of them) and no municipality, so the map shows districts, finer than the six regions.
 - **Commentary reviewed (MrPTowers, 2026-12-26)**, positions kept: the debt ends when organised people refuse to pay; if a drug company leaves, its plants and machines stay, in public hands under the workers; public electricity, but not the old PREPA; the LUMA ruling is a win, with the government named as the one that sued. No words or intentions put in anyone's mouth without a source.
+
+## Step 3: land and military (MrPTowers, 2026-12-26)
+
+- **Layout**: one new tab, "Tierra y bases", with a switch between two views, Military and Land (eight tabs in total).
+- **Military**: bases today and closed (timeline from 1898, the 2025-26 build-up, Roosevelt Roads); Vieques and Culebra; contamination and health; recruitment and wars since 1917.
+- **Land**: who owned the land; farming and food; coast and beaches; protected and public land.
+- **Commentary line**: close every base now, return the land to the communities, full cleanup and reparations paid by the US, no use of the island for wars on Venezuela, Cuba or anyone. Soldiers are recruited workers, not the enemy. Harsher on enlistment: openly call on young people to refuse to enlist and on soldiers to refuse orders.
+- **Sources (MrPTowers, 2026-12-26)**: a fact that only Wikipedia holds may be used, marked as Wikipedia; where sources differ, both figures. Allowed besides the usual list: left and activist press (Truthout, The Militant, Fifth Estate, Mar Ecologista), Investigate Midwest, WOLA, The Rio Times. Not CiberCuba.

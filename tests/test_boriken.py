@@ -9,7 +9,7 @@ from pathlib import Path
 import pytest
 
 B = Path(__file__).resolve().parent.parent / 'boriken'
-MODES = ('gov', 'status', 'mayors', 'leg', 'power', 'econ', 'debt')
+MODES = ('gov', 'status', 'mayors', 'leg', 'power', 'econ', 'debt', 'land')
 load = lambda f: json.loads((B / 'data' / f).read_text())
 
 
@@ -96,6 +96,29 @@ def test_data_economy_texts():
     assert '40.5%' in t['commentary']['econ']['text']['en']
 
 
+def test_data_land():
+    d, t, m = load('land.json'), load('texts.json')['land'], load('map.json')
+    W, H = m['size']
+    assert set(d['farm']) == set(d['share']) == set(m['mun']) == set(d['vets']) - {'PR', 'US', 'MS'}
+    assert sum(x[0] for x in d['farm'].values()) == d['farmPR'][0] == 7602
+    assert all(x[1] is None or 0 <= x[2] <= 100 for x in d['farm'].values())
+    assert sum(d['vets'][n][2] for n in m['mun']) == d['vets']['PR'][2]
+    assert all(0 <= b <= a <= 100 for a, b in d['share'].values()) and d['sharePR'] == [16.2, 9.0]
+    assert len(d['toxic']) == 26 and {x['id'] for x in d['toxic']} == set(t['toxic'])
+    ids = [x['id'] for x in t['bases'] + t['coast'] + d['toxic']]
+    assert len(ids) == len(set(ids))                             # one id space: a dot is picked by its id
+    for x in t['bases'] + t['coast'] + d['toxic']:
+        assert x['m'] in m['mun'] and 0 < x['p'][0] < W and 0 < x['p'][1] < H, x['id']
+    for x in t['bases'] + t['coast'] + list(t['toxic'].values()):
+        assert x['src'] and all(s['url'].startswith('https://') for s in x['src'])
+    for x in t['bases']:
+        assert all(z is None or a < z for a, z in x['on']) and x['on'] == sorted(x['on'], key=lambda s: s[0]), x['id']
+    for k, l in t['time'].items():
+        assert [x['d'] for x in l] == sorted(x['d'] for x in l) and all(x['src'] for x in l), k
+    es = json.dumps(t, ensure_ascii=False)
+    assert '16.2%' in load('texts.json')['explain']['protected'][0]['a']['es'] and '26 lugares' in es
+
+
 class Quiet(http.server.SimpleHTTPRequestHandler):
     def log_message(self, *a):
         pass
@@ -125,7 +148,7 @@ def boot(browser, site, w, h, touch=False, hash='', locale='es'):
     p.errs = []
     p.on('pageerror', lambda e: p.errs.append(str(e)))
     p.goto(site + hash)
-    p.wait_for_function('window.__bor && __bor.M.relief')
+    p.wait_for_function('window.__bor && __bor.M.relief && __bor.D().land')
     return p
 
 
@@ -253,6 +276,61 @@ def test_debt_board(page):
     assert page.locator('#panel .cmt').count() == 2 and '$1,975 millones' in page.inner_text(where)
     page.select_option('#find', 'Lares')
     assert page.evaluate('__bor.S.mode') == 'gov' and page.is_visible('#mapbox')
+
+
+def tap(p, x, y):
+    (p.touchscreen.tap if p.evaluate("'ontouchstart' in window") else p.mouse.click)(x, y)
+
+
+def test_land_topics(page):
+    for lang in ('es', 'en'):
+        page.click('#' + lang)
+        page.click('[data-mode=land]')
+        for v, n in (('mil', 4), ('soil', 3)):
+            page.click(f'[data-v={v}]')
+            ks = page.eval_on_selector_all('#topic option', 'o => o.map(x => x.value)')
+            assert len(ks) == n
+            for k in ks:
+                page.select_option('#topic', k)
+                t = panel(page) + page.inner_text('#legend')
+                assert 'NaN' not in t and 'undefined' not in t and '[object' not in t and page.inner_text('#legend'), (lang, k)
+                assert page.locator('#panel .cmt').count() == 1 and page.locator('#panel .src a').count() > 0, (lang, k)
+                assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), (lang, k)
+                assert page.evaluate('Object.keys(__bor.M.fill).length') == {'wars': 78, 'farms': 76}.get(k, 0), k
+
+
+def test_land_dots(page):
+    page.click('[data-mode=land]')
+    for k, n in (('bases', 9), ('vieques', 2), ('toxic', 26), ('coast', 11)):
+        page.evaluate('k => __bor.topic(k)', k)
+        page.wait_for_function('!__bor.M.gl')
+        got = page.evaluate("__bor.spots().map(([x, y, p]) => [p.id, __bor.dotAt(x, y, 11)])")
+        assert len(got) == n and all(b == '•' + a for a, b in got), k          # each one can be hit, also where they crowd
+    page.evaluate("__bor.topic('bases')")
+    page.wait_for_function('!__bor.M.gl')
+    x, y = page.evaluate("(() => { const s = __bor.spots().find(a => a[2].id === 'roosevelt'), r = document.getElementById('mapbox').getBoundingClientRect(); return [r.left + s[0], r.top + s[1]]; })()")
+    tap(page, x, y)
+    assert page.inner_text('#panel h2') == 'Roosevelt Roads' and '1943–2004, 2025–hoy' in panel(page)
+    page.click('[data-do=back]')
+    page.click('#time [data-y="2005"]')
+    assert page.evaluate("__bor.spots().find(a => a[2].id === 'roosevelt')[2].hollow") is True
+    page.click('#time [data-y="1901"]')
+    assert page.inner_text('#panel h2') == '1 instalación en uso en 1901'
+
+
+def test_land_municipality(page):
+    page.click('[data-mode=land]')
+    page.select_option('#find', 'Ceiba')
+    assert 'Dato oculto por el censo' in panel(page) and 'Roosevelt Roads' in panel(page)
+    page.click('[data-pt=roosevelt]')
+    assert page.inner_text('#panel h2') == 'Roosevelt Roads'
+    page.select_option('#find', 'Peñuelas')
+    page.click('#panel [data-at=toxic]')
+    assert page.inner_text('#panel h2') == 'PROTECO' and page.evaluate('__bor.S.tp') == 'toxic'
+    for n in page.eval_on_selector_all('#find option', 'o => o.map(x => x.value).filter(Boolean)'):
+        page.evaluate("n => { __bor.S.mun = n; __bor.S.pt = null; __bor.render(); }", n)
+        t = panel(page)
+        assert 'NaN' not in t and 'undefined' not in t and 'null' not in t, n
 
 
 def test_missing_before_1970(page):

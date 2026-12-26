@@ -4,15 +4,21 @@ const $ = i => document.getElementById(i);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
 const href = u => /^https?:\/\//.test(u) ? esc(u) : '#';
 const store = {get: k => { try { return localStorage.getItem(k); } catch { return null; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch { } }};
-const S = {lang: store.get('boriken-lang') === 'en' ? 'en' : 'es', mode: 'gov', y: 2024, st: '2024', q: 0, ch: 'senate', mun: null, dist: null, pow: null, m: 'poverty', py: 2025, oy: 2026, ty: 2024};
-const MODES = {gov: 'gobernacion', status: 'estatus', mayors: 'alcaldias', leg: 'legislatura', power: 'poder', econ: 'economia', debt: 'junta-y-deuda'};
+const S = {lang: store.get('boriken-lang') === 'en' ? 'en' : 'es', mode: 'gov', y: 2024, st: '2024', q: 0, ch: 'senate', mun: null, dist: null, pow: null, m: 'poverty', py: 2025, oy: 2026, ty: 2024, tp: 'bases', by: 2026, pt: null};
+const MODES = {gov: 'gobernacion', status: 'estatus', mayors: 'alcaldias', leg: 'legislatura', power: 'poder', econ: 'economia', debt: 'junta-y-deuda', land: 'tierra-y-bases'};
 
 /* every word of the interface, in both languages */
 const T = {
-  es: {econ: 'Economía', debt: 'Junta y deuda', measure: 'Qué muestra el mapa', high: 'Los más altos', low: 'Los más bajos', gain: 'Los que más ganaron', loss: 'Los que más perdieron', compare: 'Comparación', all: 'Todas las medidas', popH: 'Población desde 1920', people: 'habitantes', since2: y => `desde ${y}`, distr: 'Distrito de LUMA', hoursY: 'Horas sin luz por cliente, toda la isla', hours: 'horas', fy: y => `año fiscal ${y}`, times: n => `${n} interrupciones por cliente`, distNote: d => `Cifra de todo el distrito de ${d}, no solo de este municipio.`, noTax: 'El informe solo nombra los diez municipios con las cantidades más altas.', table: 'Ver las cifras', isle: 'Puerto Rico', US: 'Estados Unidos', MS: 'Misisipi', PR: 'Puerto Rico', before: 'antes', aft: 'después', debtT: 'Quién manda en el dinero', debtN: 'La Junta, la deuda, los recortes y la luz: qué pasó, quién cobró y quién pagó.', line: 'Cronología', mill: ' millones', kinds: {deuda: 'Deuda', junta: 'Junta', recorte: 'Recorte', luz: 'Luz', lucha: 'Lucha'}, survey: 'Encuesta 2020-2024', per: 'de cada municipio',
+  es: {land: 'Tierra y bases', mil: 'Lo militar', soil: 'La tierra', topic: 'Tema', loading: 'Cargando…', TP: {bases: 'Bases, hoy y antes', vieques: 'Vieques y Culebra', toxic: 'Contaminación', wars: 'Guerras y reclutamiento', farms: 'Dueños y fincas', coast: 'Costa y rescates', protected: 'Tierra protegida'},
+    basesT: (n, y) => `${n} ${n === 1 ? 'instalación' : 'instalaciones'} en uso en ${y}`, inuse: 'En uso', shut: 'Cerrada', now: 'hoy', used: 'En uso', milland: 'Terreno militar', refuge: 'Refugio federal', toxT: (a, b) => `${a} lugares contaminados siguen en la lista federal, ${b} salieron`, listed: 'Sigue en la lista', deleted: 'Ya salió', navy: 'Lo contaminó la Marina', listS: d => `En la lista desde ${d}`, listE: d => `hasta ${d}`, vetT: p => `${p}% de la población adulta es veterana`, ofAdults: 'veteranos por cada 100 adultos',
+    farmT: n => `${n} fincas`, farmS: (p, n) => `${p}% de la isla es terreno de fincas (${n} cuerdas)`, hidden: 'Dato oculto por el censo', farmland: 'Terreno de fincas', farmsN: n => n === 1 ? '1 finca' : `${n} fincas`, protT: p => `${p}% de la tierra está protegida`, prot: 'Tierra protegida', karst: 'Zona del carso', area: 'Área protegida', noK: p => `sin el carso, ${p}%`, coastT: 'Peleas por la costa y la tierra', st: {open: 'Abierta', won: 'Ganada', lost: 'Perdida'}, asOfS: d => `Según una fuente de ${d}`, vets: 'Veteranos', here: 'En este municipio', none: 'No hay ninguno documentado', biggest: 'Las áreas más grandes', since1: y => `desde ${y}`, onMap: 'En el mapa', backAll: '← Volver a la lista',
+    econ: 'Economía', debt: 'Junta y deuda', measure: 'Qué muestra el mapa', high: 'Los más altos', low: 'Los más bajos', gain: 'Los que más ganaron', loss: 'Los que más perdieron', compare: 'Comparación', all: 'Todas las medidas', popH: 'Población desde 1920', people: 'habitantes', since2: y => `desde ${y}`, distr: 'Distrito de LUMA', hoursY: 'Horas sin luz por cliente, toda la isla', hours: 'horas', fy: y => `año fiscal ${y}`, times: n => `${n} interrupciones por cliente`, distNote: d => `Cifra de todo el distrito de ${d}, no solo de este municipio.`, noTax: 'El informe solo nombra los diez municipios con las cantidades más altas.', table: 'Ver las cifras', isle: 'Puerto Rico', US: 'Estados Unidos', MS: 'Misisipi', PR: 'Puerto Rico', before: 'antes', aft: 'después', debtT: 'Quién manda en el dinero', debtN: 'La Junta, la deuda, los recortes y la luz: qué pasó, quién cobró y quién pagó.', line: 'Cronología', mill: ' millones', kinds: {deuda: 'Deuda', junta: 'Junta', recorte: 'Recorte', luz: 'Luz', lucha: 'Lucha'}, survey: 'Encuesta 2020-2024', per: 'de cada municipio',
     G: {pobreza: 'Pobreza e ingreso', gente: 'Población', casa: 'Vivienda', dinero: 'Privilegios y luz'}, M: {poverty: 'Pobreza', childpov: 'Pobreza infantil', income: 'Ingreso del hogar', gini: 'Desigualdad', food: 'Asistencia nutricional', work: 'Participación laboral', unemp: 'Desempleo', pop: 'Cambio en la población', age: 'Edad mediana', vacant: 'Viviendas vacías', season: 'Casas de temporada', rent: 'Renta mensual', burden: 'Renta que ahoga', tax: 'Contribuciones exentas', out: 'Horas sin luz'},
     gov: 'Gobernación', status: 'Estatus', mayors: 'Alcaldías', leg: 'Legislatura', power: 'Quién decide', find: 'Buscar municipio', island: 'Todo Puerto Rico', back: '← Todo Puerto Rico', govT: y => `Elección a la gobernación de ${y}`, votes: 'votos', noinfo: 'No hay información', noexist: 'No aparece como municipio aparte en los resultados de ese año.', closest: 'Más reñido', hist: 'Voto por partido desde 1952', histNote: '% de los votos por candidaturas', who: 'Quién ganó en cada municipio', wins: n => n === 1 ? '1 municipio' : `${n} municipios`, src: 'Fuentes', ballots: '% de las papeletas', ofReg: p => `${p} del electorado inscrito`, valid: 'Contando solo las papeletas con una opción marcada', turnout: p => `Votó el ${p} del electorado inscrito.`, noTurn: 'El electorado inscrito no aparece en la tabla usada.', asked: 'La pregunta', camp: 'Quién la convocó y quién la boicoteó', after: 'Qué hizo Washington', mayor: 'Alcaldía', mayorsT: 'Las 78 alcaldías', mayorsN: 'Color: partido de quien ocupa la alcaldía hoy. Intensidad: ventaja en 2024.', margin: m => `ganó por ${m} puntos en 2024`, since: 'desde', repl: 'Reemplazó a', closestM: 'Las alcaldías más reñidas de 2024', dists: 'Distritos', senate: 'Senado', house: 'Cámara', sdist: 'Distrito senatorial', hdist: 'Distrito representativo', seats: 'escaños', atl: 'Por acumulación', bydist: 'Por distrito', two: 'Cada distrito senatorial elige dos personas.', cand: 'Resultado de 2024', cmt: 'Comentario socialista · opinión', read: 'Para entender', zin: 'Acercar', zout: 'Alejar', fit: 'Ver todo', pick: 'Toca un municipio para ver sus resultados.', part1: 'Pregunta 1', part2: 'Pregunta 2', others: 'Otros', blank: 'En blanco', opened: 'Escoge un recuadro para ver quién lo nombra y qué puede bloquear.', asof: 'Al día', special: 'Incluye votos sin municipio (policías o ausentes) en el total.', now: 'hoy', multi: 'Un municipio puede estar en varios distritos.', about: 'Sobre esta página', aboutT: 'ATLAS - Borikén separa los datos de la opinión. Los resultados, escaños y cargos vienen de fuentes oficiales o reconocidas, con enlace. Los recuadros rojos son comentario socialista: opinión abierta, con sus fuentes. Lo que falta se muestra como «No hay información».', shapes: 'Mapa: US Census Bureau (2024). Relieve: Terrain Tiles (USGS, SRTM).', err: 'No se pudieron cargar los datos. Recarga la página.'},
-  en: {econ: 'Economy', debt: 'Board and debt', measure: 'What the map shows', high: 'Highest', low: 'Lowest', gain: 'Gained most', loss: 'Lost most', compare: 'Comparison', all: 'All measures', popH: 'Population since 1920', people: 'inhabitants', since2: y => `since ${y}`, distr: 'LUMA district', hoursY: 'Hours without power per customer, whole island', hours: 'hours', fy: y => `fiscal year ${y}`, times: n => `${n} interruptions per customer`, distNote: d => `Figure for the whole district of ${d}, not only this municipality.`, noTax: 'The report names only the ten municipalities with the highest amounts.', table: 'Show the figures', isle: 'Puerto Rico', US: 'United States', MS: 'Mississippi', PR: 'Puerto Rico', before: 'before', aft: 'after', debtT: 'Who runs the money', debtN: 'The board, the debt, the cuts and the power grid: what happened, who was paid and who paid.', line: 'Timeline', mill: ' million', kinds: {deuda: 'Debt', junta: 'Board', recorte: 'Cut', luz: 'Power', lucha: 'Struggle'}, survey: 'Survey 2020-2024', per: 'of each municipality',
+  en: {land: 'Land and bases', mil: 'Military', soil: 'Land', topic: 'Topic', loading: 'Loading…', TP: {bases: 'Bases, now and before', vieques: 'Vieques and Culebra', toxic: 'Contamination', wars: 'Wars and recruitment', farms: 'Owners and farms', coast: 'Coast and land struggles', protected: 'Protected land'},
+    basesT: (n, y) => `${n} ${n === 1 ? 'site' : 'sites'} in use in ${y}`, inuse: 'In use', shut: 'Closed', now: 'today', used: 'In use', milland: 'Military land', refuge: 'Federal refuge', toxT: (a, b) => `${a} polluted places still on the federal list, ${b} taken off`, listed: 'Still listed', deleted: 'Taken off', navy: 'Polluted by the Navy', listS: d => `Listed since ${d}`, listE: d => `until ${d}`, vetT: p => `${p}% of adults are veterans`, ofAdults: 'veterans per 100 adults',
+    farmT: n => `${n} farms`, farmS: (p, n) => `${p}% of the island is farmland (${n} cuerdas)`, hidden: 'Withheld by the census', farmland: 'Farmland', farmsN: n => n === 1 ? '1 farm' : `${n} farms`, protT: p => `${p}% of the land is protected`, prot: 'Protected land', karst: 'Karst zone', area: 'Protected area', noK: p => `without the karst zone, ${p}%`, coastT: 'Struggles over the coast and the land', st: {open: 'Open', won: 'Won', lost: 'Lost'}, asOfS: d => `According to a source from ${d}`, vets: 'Veterans', here: 'In this municipality', none: 'None documented', biggest: 'The largest areas', since1: y => `since ${y}`, onMap: 'On the map', backAll: '← Back to the list',
+    econ: 'Economy', debt: 'Board and debt', measure: 'What the map shows', high: 'Highest', low: 'Lowest', gain: 'Gained most', loss: 'Lost most', compare: 'Comparison', all: 'All measures', popH: 'Population since 1920', people: 'inhabitants', since2: y => `since ${y}`, distr: 'LUMA district', hoursY: 'Hours without power per customer, whole island', hours: 'hours', fy: y => `fiscal year ${y}`, times: n => `${n} interruptions per customer`, distNote: d => `Figure for the whole district of ${d}, not only this municipality.`, noTax: 'The report names only the ten municipalities with the highest amounts.', table: 'Show the figures', isle: 'Puerto Rico', US: 'United States', MS: 'Mississippi', PR: 'Puerto Rico', before: 'before', aft: 'after', debtT: 'Who runs the money', debtN: 'The board, the debt, the cuts and the power grid: what happened, who was paid and who paid.', line: 'Timeline', mill: ' million', kinds: {deuda: 'Debt', junta: 'Board', recorte: 'Cut', luz: 'Power', lucha: 'Struggle'}, survey: 'Survey 2020-2024', per: 'of each municipality',
     G: {pobreza: 'Poverty and income', gente: 'Population', casa: 'Housing', dinero: 'Privileges and power'}, M: {poverty: 'Poverty', childpov: 'Child poverty', income: 'Household income', gini: 'Inequality', food: 'Food assistance', work: 'Labour participation', unemp: 'Unemployment', pop: 'Change in population', age: 'Median age', vacant: 'Vacant homes', season: 'Seasonal homes', rent: 'Monthly rent', burden: 'Rent burden', tax: 'Exempted taxes', out: 'Hours without power'},
     gov: 'Governor', status: 'Status', mayors: 'Mayors', leg: 'Legislature', power: 'Who decides', find: 'Find a municipality', island: 'All of Puerto Rico', back: '← All of Puerto Rico', govT: y => `${y} election for governor`, votes: 'votes', noinfo: 'No information', noexist: 'Not listed as a separate municipality in that year’s results.', closest: 'Closest', hist: 'Vote by party since 1952', histNote: '% of votes for candidates', who: 'Who won in each municipality', wins: n => n === 1 ? '1 municipality' : `${n} municipalities`, src: 'Sources', ballots: '% of ballots cast', ofReg: p => `${p} of registered voters`, valid: 'Counting only ballots with an option marked', turnout: p => `${p} of registered voters took part.`, noTurn: 'The table used here does not give the number of registered voters.', asked: 'The question', camp: 'Who called it and who boycotted it', after: 'What Washington did', mayor: 'Mayor', mayorsT: 'The 78 mayors', mayorsN: 'Colour: party of whoever is mayor today. Strength: margin in 2024.', margin: m => `won by ${m} points in 2024`, since: 'since', repl: 'Replaced', closestM: 'The closest mayoral races of 2024', dists: 'Districts', senate: 'Senate', house: 'House', sdist: 'Senate district', hdist: 'House district', seats: 'seats', atl: 'At large', bydist: 'By district', two: 'Each Senate district elects two people.', cand: '2024 result', cmt: 'Socialist commentary · opinion', read: 'Background', zin: 'Zoom in', zout: 'Zoom out', fit: 'Show all', pick: 'Tap a municipality to see its results.', part1: 'Question 1', part2: 'Question 2', others: 'Others', blank: 'Blank', opened: 'Pick a box to see who appoints it and what it can block.', asof: 'As of', special: 'The total includes votes with no municipality (police or absentee).', now: 'today', multi: 'A municipality can lie in several districts.', about: 'About this page', aboutT: 'ATLAS - Borikén keeps data and opinion apart. Results, seats and offices come from official or recognised sources, with links. The red boxes are socialist commentary: open opinion, with its sources. Whatever is missing is shown as “No information”.', shapes: 'Map: US Census Bureau (2024). Relief: Terrain Tiles (USGS, SRTM).', err: 'The data could not be loaded. Reload the page.'},
 };
@@ -94,16 +100,17 @@ function paint() {
   c.fillStyle = '#55494380'; c.fill(land);
   for (const n in A) { const f = M.fill[n]; if (f) { c.fillStyle = f; c.fill(A[n][P]); } }
   for (const n in M.two) stripes(c, A[n], M.two[n], 9 * d * px);
+  for (const [p, f] of M.over || []) { c.fillStyle = f; c.fill(p); }
   if (M.relief) c.drawImage(M.relief, 0, 0, D.map.size[0], D.map.size[1]);
   const z = M.k / M.fitk;
   if (z > 1.6) { c.strokeStyle = 'rgba(255,240,230,.45)'; c.lineWidth = 1.5 * d * px; c.stroke(M.roads[0]); }
   if (z > 3) { c.strokeStyle = 'rgba(255,240,230,.24)'; c.lineWidth = d * px; c.stroke(M.roads[1]); }
   if (S.mode === 'leg') { c.strokeStyle = 'rgba(10,5,5,.28)'; c.lineWidth = .7 * d * px; for (const n in D.map.mun) c.stroke(D.map.mun[n][P]); }
   c.strokeStyle = 'rgba(10,5,5,.8)'; c.lineWidth = 1.1 * d * px; for (const n in A) c.stroke(A[n][P]);
-  /* names: only where they fit inside the shape */
+  /* names: only where they fit inside the shape; fainter under the dots of the tab "Tierra y bases" */
   c.setTransform(1, 0, 0, 1, ox, oy); c.textAlign = 'center'; c.textBaseline = 'middle';
   const fs = 12.5 * d; c.font = `500 ${fs}px "IBM Plex Sans",sans-serif`; c.lineWidth = 3 * d; c.strokeStyle = 'rgba(10,5,5,.75)'; c.fillStyle = '#fff';
-  const used = [];
+  const used = []; c.globalAlpha = M.pts?.length ? .55 : 1;
   for (const n in A) {
     const a = A[n], w = c.measureText(n).width, bw = (a.b[2] - a.b[0]) * k, bh = (a.b[3] - a.b[1]) * k, isle = n === 'Vieques' || n === 'Culebra';
     if (!isle && (w > bw * .92 || fs > bh * .6)) continue;
@@ -111,6 +118,7 @@ function paint() {
     if (used.some(u => r[0] < u[2] && r[2] > u[0] && r[1] < u[3] && r[3] > u[1])) continue;
     used.push(r); c.strokeText(n, x, y); c.fillText(n, x, y);
   }
+  c.globalAlpha = 1;
   if (z > .9 && M.w > 700) { c.fillStyle = 'rgba(241,233,225,.6)'; for (const [n, x, y] of [['Mona', .037, .74], ['Desecheo', .178, .3]]) c.fillText(n, D.map.size[0] * x * k, D.map.size[1] * y * k); }
   M.bv = {x: M.x, y: M.y, k: M.k}; M.dirty = false; M.stats.full++; M.stats.ms = performance.now() - t0;
 }
@@ -133,9 +141,39 @@ function draw() {
   o.setTransform(1, 0, 0, 1, 0, 0); o.clearRect(0, 0, ov.width, ov.height);
   o.setTransform(k, 0, 0, k, M.x * d, M.y * d); o.lineJoin = 'round';
   for (const [n, w, col] of [[M.hover, 1.6, 'rgba(255,255,255,.75)'], [selKey(), 3, '#fff']]) if (n && A[n]) { o.strokeStyle = col; o.lineWidth = w * d / k; o.stroke(A[n].p); }
+  dots(o);
   clearTimeout(M.late);
   if (s !== 1 || v.x !== M.x || v.y !== M.y) M.late = setTimeout(() => { M.dirty = true; frame(); }, 110);
 }
+/* dots keep their size on screen; the names of bases and struggles stand beside them where they fit */
+function spots() {                        // where each dot stands on screen; dots that would cover each other move apart
+  const a = (M.pts || []).map(p => [M.x + p.p[0] * M.k, M.y + p.p[1] * M.k, p]), D_ = M.w > 700 ? 17 : 14;
+  for (let n = 0; n < 4; n++) for (let i = 0; i < a.length; i++) for (let j = 0; j < i; j++) {
+    const dx = a[i][0] - a[j][0] || .1, dy = a[i][1] - a[j][1], q = Math.hypot(dx, dy); if (q >= D_) continue;
+    const f = (D_ - q) / q / 2; a[i][0] += dx * f; a[i][1] += dy * f; a[j][0] -= dx * f; a[j][1] -= dy * f;
+  }
+  return a;
+}
+function dots(o) {
+  if (!M.pts?.length) return;
+  const d = M.dpr, R = M.w > 700 ? 7 : 6, sel = '•' + S.pt, used = [], L_ = spots().filter(([x, y]) => x > -20 && y > -20 && x < M.w + 20 && y < M.h + 20);
+  L_.sort((a, b) => ('•' + a[2].id === sel) - ('•' + b[2].id === sel));
+  o.setTransform(d, 0, 0, d, 0, 0);
+  for (const [x, y, p] of L_) {
+    const on = '•' + p.id === sel, r = R + (on || M.hover === '•' + p.id ? 3 : 0);
+    o.beginPath(); o.arc(x, y, r, 0, 7); o.fillStyle = p.hollow ? 'rgba(12,7,7,.85)' : p.c; o.fill();
+    o.lineWidth = p.ring || on ? 2.5 : p.hollow ? 2.5 : 1.5; o.strokeStyle = p.ring || on ? '#fff' : p.hollow ? p.c : 'rgba(10,5,5,.9)'; o.stroke();
+    used.push([x - r, y - r, x + r, y + r]);
+  }
+  if (!M.label || M.w <= 700 && M.k < M.fitk * 2) return;
+  o.font = '600 13px "IBM Plex Sans",sans-serif'; o.textBaseline = 'middle'; o.textAlign = 'left'; o.lineWidth = 4; o.strokeStyle = 'rgba(10,5,5,.9)'; o.lineJoin = 'round'; o.fillStyle = '#fff';
+  for (const [x, y, p] of L_) {
+    const n = L(p.n), w = p.w ??= o.measureText(n).width;
+    for (const X of [x + 12, x - w - 12]) { const b = [X, y - 8, X + w, y + 8]; if (X < 4 || X + w > M.w - 4 || used.some(u => b[0] < u[2] && b[2] > u[0] && b[1] < u[3] && b[3] > u[1])) continue; used.push(b); o.strokeText(n, X, y); o.fillText(n, X, y); break; }
+  }
+}
+function dotAt(x, y, reach) { let b = null, m = reach; for (const [X, Y, p] of spots()) { const q = Math.hypot(X - x, Y - y); if (q < m) { m = q; b = '•' + p.id; } } return b; }
+const under = (p, mouse) => dotAt(...p, mouse ? 11 : 20) || at(...p, mouse ? 6 : 16);
 function clamp() {
   const [W, H] = D.map.size;
   M.k = Math.min(M.fitk * 14, Math.max(M.fitk * .8, M.k));
@@ -169,19 +207,19 @@ mapEl.addEventListener('pointerdown', e => { if (e.target.closest('.zoom') || !D
 mapEl.addEventListener('pointermove', e => {
   if (!D.map) return;
   const p = pos(e), q = P.get(e.pointerId);
-  if (!q) { if (e.pointerType === 'mouse') hover(e.target.closest('.zoom') ? null : at(p[0], p[1], 6), p); return; }
+  if (!q) { if (e.pointerType === 'mouse') hover(e.target.closest('.zoom') ? null : under(p, true), p); return; }
   if (P.size === 1) { const dx = p[0] - q[0], dy = p[1] - q[1]; moved += Math.abs(dx) + Math.abs(dy); if (moved > 6) { M.x += dx; M.y += dy; clamp(); hover(null); frame(); } P.set(e.pointerId, p); return; }
   P.set(e.pointerId, p); moved = 99;
   const [a, b] = [...P.values()], dist = Math.hypot(a[0] - b[0], a[1] - b[1]), mx = (a[0] + b[0]) / 2, my = (a[1] + b[1]) / 2;
   if (pinch) { M.x += mx - pinch[1]; M.y += my - pinch[2]; zoomAt(dist / pinch[0], mx, my); }
   pinch = [dist, mx, my];
 });
-const lift = e => { if (!P.has(e.pointerId)) return; const p = pos(e); P.delete(e.pointerId); pinch = 0; if (e.type === 'pointerup' && !P.size && moved <= 6) pick(at(p[0], p[1], e.pointerType === 'mouse' ? 6 : 16)); };
+const lift = e => { if (!P.has(e.pointerId)) return; const p = pos(e); P.delete(e.pointerId); pinch = 0; if (e.type === 'pointerup' && !P.size && moved <= 6) pick(under(p, e.pointerType === 'mouse')); };
 mapEl.addEventListener('pointerup', lift); mapEl.addEventListener('pointercancel', lift);
 mapEl.addEventListener('pointerleave', () => hover(null));
 mapEl.addEventListener('wheel', e => { e.preventDefault(); if (!D.map) return; M.gl = null; const p = pos(e); zoomAt(Math.exp(-e.deltaY * (e.ctrlKey ? .01 : .0016)), ...p); }, {passive: false});
 mapEl.addEventListener('dblclick', e => { if (!e.target.closest('.zoom')) zoomAt(1.8, ...pos(e)); });
-$('zin').onclick = () => zoomAt(1.7); $('zout').onclick = () => zoomAt(1 / 1.7); $('zfit').onclick = () => glide(fitView());
+$('zin').onclick = () => zoomAt(1.7); $('zout').onclick = () => zoomAt(1 / 1.7); $('zfit').onclick = () => glide(home());
 function hover(n, p) {
   if (n !== M.hover) { M.hover = n; frame(); if (n) $('tip').innerHTML = tip(n); $('tip').hidden = !n; }
   if (n && p) { const w = $('tip').offsetWidth, h = $('tip').offsetHeight; $('tip').style.transform = `translate(${Math.min(M.w - w - 8, p[0] + 14)}px,${p[1] + h + 24 > M.h ? p[1] - h - 12 : p[1] + 16}px)`; }
@@ -201,7 +239,10 @@ function colours() {
   if (S.mode === 'mayors') for (const m in D.map.mun) { const a = mayor(m); f[m] = shade(pcol(a.party), a.m / 40 + .25); K[a.party] = (K[a.party] || 0) + 1; }
   if (S.mode === 'leg') for (const i in D.map[S.ch]) { const s = seatOf(S.ch, +i); f[i] = shade(pcol(s.who[0].party), .75); if (s.who[1] && s.who[1].party !== s.who[0].party) M.two[i] = shade(pcol(s.who[1].party), .75); for (const w of s.who) K[w.party] = (K[w.party] || 0) + 1; }
   if (S.mode === 'econ') for (const m in D.map.mun) { const v = val(m); if (v != null) { const i = binOf(S.m, v); f[m] = hue(S.m)[i]; K[i] = (K[i] || 0) + 1; } }
+  M.pts = M.over = null;
+  if (S.mode === 'land') landMap(f);
   M.fill = f; M.count = K; M.dirty = true;
+  if (S.mode === 'land') return;
   if (S.mode === 'econ') {
     const b = breaks(S.m), pre = MONEY[S.m] || S.m === 'tax' ? '$' : '', suf = S.m === 'tax' ? ' M' : pre || ['out', 'gini', 'age'].includes(S.m) ? '' : '%', N = v => num(v).replace('-', '−'), to = S.m === 'pop' ? (S.lang === 'es' ? ' a ' : ' to ') : '–';
     const lab = i => !i ? `< ${pre}${N(b[0])}${suf}` : i === 4 ? `≥ ${pre}${N(b[3])}${suf}` : `${pre}${N(b[i - 1])}${to}${N(b[i])}${suf}`;
@@ -212,6 +253,7 @@ function colours() {
   $('legend').innerHTML = Object.entries(K).sort((a, b) => b[1] - a[1]).map(([p, n]) => `<span><span class="sw" style="--c:${st ? OPT[p][0] : pcol(p)}"></span>${esc(st ? oname(p) : pname(p))} <b>${n}</b></span>`).join('') + (Object.keys(f).length < Object.keys(areas()).length ? `<span><span class="sw" style="--c:#554943"></span>${t('noinfo')}</span>` : '');
 }
 function tip(n) {
+  if (S.mode === 'land') return landTip(n);
   if (S.mode === 'econ') return `<b>${esc(n)}</b>${fmt(S.m, val(n))}${S.m === 'out' ? `<br>${t('distr')}: ${esc(distOf(n))}` : ''}`;
   if (S.mode === 'mayors') { const a = mayor(n); return `<b>${esc(n)}</b>${esc(a.name)} (${esc(a.party)})`; }
   if (S.mode === 'leg') return `<b>${t(S.ch === 'senate' ? 'sdist' : 'hdist')} ${n}</b>${seatOf(S.ch, +n).who.map(w => `${esc(w.n)} (${esc(w.party)})`).join('<br>')}`;
@@ -313,7 +355,64 @@ function econMun(m) {
   const k = S.m, e = D.econ.mun[m], v = val(m), d = distOf(m), x = D.texts.measures[k];
   return `${picker()}<h3>${t('M')[k]}</h3><p class="huge">${fmt(k, v)}${err(e, k)}</p><p class="dim">${whenOf(k)}. ${esc(L(x.text))}</p>${v == null && k === 'tax' ? `<p>${t('noTax')}</p>` : ''}${k === 'out' ? `<p>${t('distNote')(esc(d))}</p>` + outCurve(d) : ''}${popCurve(D.econ.pop.mun[m])}<h3>${t('all')}</h3><ul class="rows">${Object.values(GROUPS).flat().map(q => `<li><button data-m="${q}" aria-pressed="${q === k}"><span>${t('M')[q]}</span><span class="v">${fmt(q, val(m, q))}</span><small>${t('PR')}: ${fmt(q, islandVal(q))}</small></button></li>`).join('')}</ul>${srcs([...x.src, ...D.texts.measures.poverty.src, ...D.texts.measures.pop.src, ...D.texts.measures.out.src])}`;
 }
-const chart = k => { const c = D.texts.charts[k], hi = Math.max(...(c.bars || c.pairs).map(b => b[1])), f = v => c.unit ? v + c.unit : mill(v); return `<section class="ch"><h3>${esc(L(c.title))}</h3>${c.big ? `<p class="huge">${esc(L(c.big))}</p>` : ''}<p>${esc(L(c.text))}</p>${(c.bars || []).map(([n, v]) => bar(esc(L(n)), f(v), pct(v, hi), '#e88d3c')).join('')}${(c.pairs || []).map(([n, a, z]) => `<p class="pn">${esc(L(n))}</p>${bar(t('before'), f(a), pct(a, hi), '#8c827c')}${bar(t('aft'), f(z), pct(z, hi), '#e88d3c')}`).join('')}${srcs(c.src)}</section>`; };
+/* ---------- land and bases: seven topics in two views ---------- */
+const VIEW = {mil: ['bases', 'vieques', 'toxic', 'wars'], soil: ['farms', 'coast', 'protected']}, BY = [1901, 1923, 1936, 1943, 1956, 1971, 1976, 2005, 2026];
+const LT = () => D.texts.land, STC = {open: '#ff4b55', won: '#3fbf74', lost: '#a89b92'}, GREEN = '#4db873', TOX = '#ffb02e';
+const used = (b, y) => b.on.some(([a, z]) => a <= y && (z == null || y < z)), inUse = y => LT().bases.filter(b => used(b, y)).length;
+const spans = b => b.on.map(([a, z]) => `${a}–${z ?? t('now')}`).join(', ');
+const LVAL = {wars: ['vets', 0], farms: ['farm', 2]}, lval = (m, k) => D.land[LVAL[k][0]][m]?.[LVAL[k][1]] ?? null, LB = {wars: [1.5, 2, 2.5, 3.5], farms: [5, 15, 25, 40]}, lbin = (k, v) => LB[k].filter(b => v >= b).length;
+const isles = () => { const a = D.map.mun.Vieques.b, b = D.map.mun.Culebra.b, B = [Math.min(a[0], b[0]), Math.min(a[1], b[1]), Math.max(a[2], b[2]), Math.max(a[3], b[3])], k = Math.min((M.w - 40) / (B[2] - B[0]), (M.h - 90) / (B[3] - B[1])); return {k, x: M.w / 2 - k * (B[0] + B[2]) / 2, y: M.h / 2 - k * (B[1] + B[3]) / 2 - 10}; };
+function points(tp = S.tp) {
+  if (tp === 'bases' || tp === 'vieques') return LT().bases.filter(b => tp === 'bases' ? b.on[0][0] <= S.by : b.id === 'vieques' || b.id === 'culebra').map(b => { const u = used(b, tp === 'bases' ? S.by : 2026); return {...b, hollow: !u, c: u ? '#ff4b55' : '#c9bdb4'}; });
+  if (tp === 'toxic') return D.land.toxic.map(x => ({...x, hollow: !!x.d, c: TOX, ring: LT().toxic[x.id].mil}));
+  if (tp === 'coast') return LT().coast.map(x => ({...x, c: STC[x.st]}));
+  return [];
+}
+const key = (c, l, h) => `<span><span class="sw" style="${h ? `background:none;border:2px solid ${c}` : `--c:${c}`}"></span>${l}</span>`;
+function landMap(f) {
+  if (!D.land) { $('legend').innerHTML = ''; return; }
+  const k = S.tp, join = a => { const p = new Path2D(); for (const x of a) p.addPath(x.p); return p; }, A = D.land.areas;
+  M.pts = points(); M.label = k !== 'toxic';
+  if (LVAL[k]) for (const m in D.map.mun) { const v = lval(m, k); if (v != null) f[m] = RAMP[lbin(k, v)]; }
+  if (k === 'protected') M.over = [[join(A.filter(a => a.k)), 'rgba(120,190,140,.42)'], [join(A.filter(a => !a.k)), GREEN]];
+  if (k === 'vieques') M.over = [[join(A.filter(a => /^(Vieques|Culebra) National/.test(a.n))), GREEN]];
+  if (k === 'bases') M.over = [[join(D.land.mil), 'rgba(255,75,85,.6)']];
+  const B = LB[k], leg = k === 'bases' ? key('#ff4b55', t('inuse')) + key('#c9bdb4', t('shut'), 1) : k === 'vieques' ? key(GREEN, t('refuge')) + key('#c9bdb4', t('shut'), 1) : k === 'toxic' ? key(TOX, t('listed')) + key(TOX, t('deleted'), 1) : k === 'coast' ? Object.keys(STC).map(s => key(STC[s], t('st')[s])).join('') : k === 'protected' ? key(GREEN, t('area')) + key('#638a6c', t('karst'))
+    : `<b>${t(k === 'wars' ? 'ofAdults' : 'farmland')}</b>` + RAMP.map((c, i) => key(c, !i ? `< ${B[0]}%` : i === 4 ? `≥ ${B[3]}%` : `${B[i - 1]}–${B[i]}%`)).join('') + (k === 'farms' ? key('#554943', t('noinfo')) : '');
+  $('legend').innerHTML = leg;
+}
+const landVal = (m, k) => k === 'wars' ? `${lval(m, k).toFixed(1)}%` : k === 'farms' ? (lval(m, k) == null ? t(D.land.farm[m][0] ? 'hidden' : 'noinfo') : `${lval(m, k).toFixed(1)}%`) : `${D.land.share[m][0].toFixed(1)}%`;
+function landTip(n) {
+  if (n[0] === '•') { const p = M.pts?.find(p => '•' + p.id === n); return p ? `<b>${esc(L(p.n))}</b>${p.on ? spans(p) : p.st ? t('st')[p.st] : t(p.d ? 'deleted' : 'listed')}` : ''; }
+  return `<b>${esc(n)}</b>` + (!D.land || !['wars', 'farms', 'protected'].includes(S.tp) ? '' : `${t({wars: 'vets', farms: 'farmland', protected: 'prot'}[S.tp])}: ${landVal(n, S.tp)}`);
+}
+const landHead = () => { const v = VIEW.mil.includes(S.tp) ? 'mil' : 'soil'; return `<div class="seg two">${Object.keys(VIEW).map(k => `<button data-v="${k}" aria-pressed="${k === v}">${t(k)}</button>`).join('')}</div><label class="pick"><span>${t('topic')}</span><select id="topic">${VIEW[v].map(k => `<option value="${k}" ${k === S.tp ? 'selected' : ''}>${t('TP')[k]}</option>`).join('')}</select></label>`; };
+const ptRow = (p, tp) => `<li><button data-pt="${esc(p.id)}" data-at="${tp}"><span>${key(p.c, esc(L(p.n)), p.hollow)}</span><span class="v">${p.on ? spans(p) : p.st ? t('st')[p.st] : p.l.slice(0, 4) + (p.d ? '–' + p.d.slice(0, 4) : '')}</span><small>${esc(p.m)}</small></button></li>`;
+const ptList = tp => `<ul class="rows">${points(tp).map(p => ptRow(p, tp)).join('')}</ul>`;
+const tml = k => LT().time[k] ? `<h3>${t('line')}</h3><ol class="tml">${LT().time[k].map(x => `<li><span class="dim"><b>${dateOf(x.d)}</b></span><p>${esc(L(x.text))}</p>${srcs(x.src)}</li>`).join('')}</ol>` : '';
+function landTopic() {
+  const k = S.tp, l = D.land, x = LT().topic[k], gone = l.toxic.filter(a => a.d).length;
+  const h = {bases: () => t('basesT')(inUse(S.by), S.by), vieques: () => t('TP').vieques, toxic: () => t('toxT')(26 - gone, gone), wars: () => t('vetT')(l.vets.PR[0]), farms: () => t('farmT')(num(l.farmPR[0])), coast: () => t('coastT'), protected: () => t('protT')(l.sharePR[0])}[k]();
+  const sorted = Object.keys(D.map.mun).filter(m => k === 'protected' || LVAL[k] && lval(m, k) != null).sort((a, b) => k === 'protected' ? l.share[b][0] - l.share[a][0] : lval(b, k) - lval(a, k)), row = m => `<span class="v">${landVal(m, k)}</span>`;
+  const rank = `<h3>${t('high')}</h3>${munRows(sorted.slice(0, 6), row)}`;
+  const own = {bases: () => ptList(k), vieques: () => '', toxic: () => '', coast: () => ptList(k),
+    wars: () => `<h3>${t('compare')}</h3>` + ['PR', 'MS', 'US'].map(g => bar(t(g), l.vets[g][0] + '%', pct(l.vets[g][0], 7), g === 'PR' ? '#e88d3c' : '#8c827c')).join('') + chart('dead') + chart('served'),
+    farms: () => `<p>${t('farmS')(l.farmPR[2], num(l.farmPR[1]))}</p>`, protected: () => `<p>${t('noK')(l.sharePR[1].toFixed(1)).replace(/^./, c => c.toUpperCase())}.</p>`}[k]();
+  const op = {bases: 'mil', vieques: 'vieques', toxic: 'toxic', wars: 'wars'}[k] || 'land';
+  return `${landHead()}<h2>${h}</h2><p>${esc(L(x.text))}</p>${own}${cmt(op)}${read(k)}${tml(k)}${k === 'toxic' ? `<h3>${t('onMap')}</h3>` + ptList(k) : ''}${k === 'wars' || k === 'farms' || k === 'protected' ? rank : ''}${k === 'protected' ? `<h3>${t('biggest')}</h3><ul class="rows">${l.areas.slice(0, 12).map(a => `<li><div class="r"><span>${esc(a.n)}</span><span class="v">${num(Math.round(a.km))} km²</span>${a.y ? `<small>${t('since1')(a.y)}</small>` : ''}</div></li>`).join('')}</ul>` : ''}${srcs(x.src)}${about()}`;
+}
+function landPoint() {
+  const p = points().find(p => p.id === S.pt); if (!p) return landTopic();
+  const x = p.l ? LT().toxic[p.id] : p, st = p.on ? `${t('used')}: ${spans(p)}` : p.st ? `${t('st')[p.st]}. ${p.d ? t('asOfS')(day(p.d)) + '.' : ''}` : `${t('listS')(day(p.l))}${p.d ? ', ' + t('listE')(day(p.d)) : ''}.`;
+  return `<button class="back" data-do="back">${t('backAll')}</button><h2>${esc(L(p.n))}</h2><p class="dim">${esc(p.m)}. ${st}${x.mil ? ` <b>${t('navy')}.</b>` : ''}</p><p>${esc(L(x.text))}</p>${srcs(p.l ? [...x.src, {url: p.u, name: {es: 'EPA: página del lugar', en: 'EPA: site page'}}] : x.src)}<ul class="rows"><li><button data-mun="${esc(p.m)}"><span>${esc(p.m)}</span><span class="v">→</span></button></li></ul>`;
+}
+function landMun(m) {
+  const l = D.land, f = l.farm[m], by = S.by; S.by = 2026;
+  const here = ['bases', 'toxic', 'coast'].map(k => [k, points(k).filter(p => p.m === m)]); S.by = by;
+  const r = (k, a, v, s) => `<li><button data-tp="${k}"><span>${t(a)}</span><span class="v">${v}</span><small>${s}</small></button></li>`;
+  return `${back()}<h2>${esc(m)}</h2><ul class="rows">${r('farms', 'farmland', landVal(m, 'farms'), f[1] == null ? t('farmsN')(f[0]) : `${t('farmsN')(f[0])}, ${num(f[1])} cuerdas`)}${r('protected', 'prot', landVal(m, 'protected'), t('noK')(l.share[m][1].toFixed(1)))}${r('wars', 'vets', landVal(m, 'wars'), `${num(l.vets[m][2])} · ± ${l.vets[m][1].toFixed(1)}`)}</ul>${here.map(([k, a]) => `<h3>${t('TP')[k]}</h3>${a.length ? `<ul class="rows">${a.map(p => ptRow(p, k)).join('')}</ul>` : `<p class="dim">${t('none')}.</p>`}`).join('')}${srcs(['farms', 'protected', 'wars', 'toxic'].flatMap(k => LT().topic[k].src))}`;
+}
+const chart = k => { const c = D.texts.charts[k], hi = Math.max(...(c.bars || c.pairs).map(b => b[1])), f = v => c.unit != null ? num(v) + c.unit : mill(v); return `<section class="ch"><h3>${esc(L(c.title))}</h3>${c.big ? `<p class="huge">${esc(L(c.big))}</p>` : ''}<p>${esc(L(c.text))}</p>${(c.bars || []).map(([n, v]) => bar(esc(L(n)), f(v), pct(v, hi), '#e88d3c')).join('')}${(c.pairs || []).map(([n, a, z]) => `<p class="pn">${esc(L(n))}</p>${bar(t('before'), f(a), pct(a, hi), '#8c827c')}${bar(t('aft'), f(z), pct(z, hi), '#e88d3c')}`).join('')}${srcs(c.src)}</section>`; };
 const dateOf = d => /^\d{4}$/.test(d) ? d : day(d);
 const debtBoard = () => `<div class="cols"><div>${['cost', 'debt', 'cuts', 'firms'].map(chart).join('')}<section class="ch">${outCurve()}<p class="dim">${esc(L(D.texts.measures.out.text))}</p>${srcs(D.texts.measures.out.src)}</section></div><div><h3>${t('line')}</h3><ol class="tml">${D.texts.timeline.map(x => `<li class="${x.k}"><span class="dim">${dateOf(x.d)} · <b>${t('kinds')[x.k]}</b></span><p>${esc(L(x.text))}</p>${srcs(x.src)}</li>`).join('')}</ol></div></div>`;
 const wide = matchMedia('(min-width:821px)');
@@ -327,6 +426,10 @@ Object.assign(PANEL, {
     const byDist = Object.keys(D.econ.power.customers).filter(d => outH(d, S.oy) != null).sort((a, b) => outH(b, S.oy) - outH(a, S.oy));
     const ranks = k === 'out' ? `<h3>${t('distr')}</h3><ul class="rows">${byDist.map(d => `<li><div class="r"><span>${esc(d)}</span><span class="v">${fmt('out', outH(d, S.oy))}</span></div></li>`).join('')}</ul>` : k === 'tax' ? `<h3>${t('high')}</h3>${munRows(list, row)}<p class="dim">${t('noTax')}</p>` : `<h3>${t(k === 'pop' ? 'gain' : 'high')}</h3>${munRows(list.slice(0, 5), row)}<h3>${t(k === 'pop' ? 'loss' : 'low')}</h3>${munRows(list.slice(-5).reverse(), row)}`;
     return `${picker()}<h2>${t('M')[k]}: ${fmt(k, islandVal(k))}</h2><p class="dim">${t('isle')}, ${whenOf(k)}${k === 'out' ? `, ${t('times')(D.econ.power.system.saifi[S.oy].toFixed(1))}` : ''}</p><p>${esc(L(x.text))}</p>${cmp}${k === 'pop' ? popCurve(D.econ.pop.total) : k === 'out' ? outCurve() : k === 'tax' ? chart('law22') : ''}${cmt(op)}${ranks}${read(c)}${srcs(x.src)}${about()}`;
+  },
+  land() {
+    if (!D.land) return `<p>${t('loading')}</p>`;
+    return S.mun ? landMun(S.mun) : S.pt ? landPoint() : landTopic();
   },
   debt() { return `<h2>${t('debtT')}</h2><p>${t('debtN')}</p>${wide.matches ? '' : debtBoard()}${cmt('debt')}${read('debt')}${cmt('light')}${about()}`; },
 });
@@ -360,7 +463,7 @@ function render(keep) {
   document.body.classList.toggle('pow', pow); document.body.classList.toggle('sel', !!S.pow); document.body.classList.toggle('debt', debt);
   mapEl.hidden = pow; $('power').hidden = !pow;
   const T1 = S.mode === 'gov' ? D.votes.governor.map(g => [g.y, g.y === S.y, pcol(g.who[top(g.total)][0])]) : S.mode === 'status' ? D.votes.status.map(v => [v.id, v.id === S.st, OPT[v.q[0].opts[top(v.q[0].total)]][0]])
-    : S.mode !== 'econ' ? [] : S.m === 'pop' ? D.econ.pop.years.slice(1).map(y => [y, y === S.py, DIV[binOf('pop', popAt(D.econ.pop.total, y))]]) : S.m === 'out' ? [2022, 2023, 2024, 2025, 2026].map(y => [y, y === S.oy, RAMP[binOf('out', D.econ.power.system.saidi[y] / 60)]]) : S.m === 'tax' ? [2023, 2024].map(y => [y, y === S.ty, RAMP[4]]) : [];
+    : S.mode === 'land' ? (S.tp === 'bases' && D.land ? BY.map(y => [y, y === S.by, inUse(y) ? '#ff4b55' : '#8c827c']) : []) : S.mode !== 'econ' ? [] : S.m === 'pop' ? D.econ.pop.years.slice(1).map(y => [y, y === S.py, DIV[binOf('pop', popAt(D.econ.pop.total, y))]]) : S.m === 'out' ? [2022, 2023, 2024, 2025, 2026].map(y => [y, y === S.oy, RAMP[binOf('out', D.econ.power.system.saidi[y] / 60)]]) : S.m === 'tax' ? [2023, 2024].map(y => [y, y === S.ty, RAMP[4]]) : [];
   $('time').innerHTML = T1.map(([y, on, c]) => `<button data-y="${y}" aria-pressed="${on}" style="--c:${c}">${y}</button>`).join('');
   const on = $('time').querySelector('[aria-pressed=true]'); if (on) $('time').scrollLeft = on.offsetLeft - $('time').clientWidth / 2;
   const y = $('panel').scrollTop;
@@ -369,35 +472,44 @@ function render(keep) {
 }
 function pick(n) {
   hover(null);
+  if (n?.[0] === '•') return pickDot(n.slice(1));
+  S.pt = null;
   if (S.mode === 'leg') S.dist = n === S.dist ? null : n; else S.mun = n === S.mun ? null : n;
   render(); if (selKey()) show(selKey());
 }
-function go(m) { if (!MODES[m]) return; const was = S.dist; S.mode = m; S.dist = null; S.pow = null; hover(null); render(); if (m === 'power' || m === 'debt') { $('power').scrollTop = 0; return; } if (S.mun && m !== 'leg') show(S.mun); else if (was || S.mun) glide(fitView()); }
+function pickDot(id) { S.pt = S.pt === id ? null : id; S.mun = null; render(); }
+const home = () => S.mode === 'land' && S.tp === 'vieques' ? isles() : fitView();
+function topic(k) { S.tp = k; S.pt = null; S.mun = null; hover(null); render(); glide(home()); }
+function go(m) { if (!MODES[m]) return; const was = S.dist || S.mode === 'land' || m === 'land'; S.mode = m; S.dist = S.pt = null; S.pow = null; hover(null); render(); if (m === 'power' || m === 'debt') { $('power').scrollTop = 0; return; } if (S.mun && m !== 'leg') show(S.mun); else if (was || S.mun) glide(home()); }
 document.addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b || !D.map) return; const d = b.dataset;
   if (d.mode) { go(d.mode); try { history_(d.mode); } catch { } }
-  else if (d.y) { if (S.mode === 'gov') S.y = +d.y; else if (S.mode === 'econ') S[{pop: 'py', out: 'oy', tax: 'ty'}[S.m]] = +d.y; else { S.st = d.y; S.q = 0; } const f = document.activeElement === b; render(true); if (f) $('time').querySelector('[aria-pressed=true]').focus(); }
+  else if (d.y) { if (S.mode === 'gov') S.y = +d.y; else if (S.mode === 'land') { S.by = +d.y; S.pt = null; } else if (S.mode === 'econ') S[{pop: 'py', out: 'oy', tax: 'ty'}[S.m]] = +d.y; else { S.st = d.y; S.q = 0; } const f = document.activeElement === b; render(true); if (f) $('time').querySelector('[aria-pressed=true]').focus(); }
+  else if (d.v) topic(VIEW[d.v][0]);
+  else if (d.tp) topic(d.tp);
+  else if (d.pt) { const n = d.pt; if (d.at) { S.tp = d.at; if (d.at === 'bases') S.by = 2026; } S.mun = null; S.pt = null; pickDot(n); if (S.tp !== 'vieques') glide(fitView()); }
   else if (d.m) { S.m = d.m; render(); }
   else if (d.mun) { S.mun = d.mun; render(); show(d.mun); }
   else if (d.dist) { if (d.c) S.ch = d.c; S.mode = 'leg'; S.dist = d.dist; render(); show(d.dist); }
   else if (d.ch) { S.ch = d.ch; S.dist = null; render(); }
   else if (d.q) { S.q = +d.q; render(true); }
   else if (d.pow) { S.pow = S.pow === d.pow ? null : d.pow; const y = $('power').scrollTop; render(); $('power').scrollTop = y; if (S.pow && M.w < 820) $('power').querySelector('[aria-pressed=true]').scrollIntoView({block: 'nearest'}); }
-  else if (d.do === 'back') { S.mun = S.dist = null; render(); glide(fitView()); }
+  else if (d.do === 'back') { S.mun = S.dist = S.pt = null; render(); glide(home()); }
   else if (b.id === 'es' || b.id === 'en') { S.lang = b.id; store.set('boriken-lang', b.id); render(true); }
 });
-document.addEventListener('change', e => { if (e.target.id !== 'measure') return; S.m = e.target.value; render(); $('measure').focus(); });
+document.addEventListener('change', e => { if (e.target.id === 'topic') { topic(e.target.value); $('topic').focus(); } if (e.target.id !== 'measure') return; S.m = e.target.value; render(); $('measure').focus(); });
 const history_ = m => { location.hash = MODES[m]; };
 const fromHash = () => Object.keys(MODES).find(m => '#' + MODES[m] === location.hash);
 addEventListener('hashchange', () => { const m = fromHash() || 'gov'; if (D.map && m !== S.mode) go(m); });
-$('find').onchange = e => { const m = e.target.value; if (['leg', 'power', 'debt'].includes(S.mode)) S.mode = 'gov'; S.mun = m || null; render(); m ? show(m) : glide(fitView()); };
+$('find').onchange = e => { const m = e.target.value; if (['leg', 'power', 'debt'].includes(S.mode)) S.mode = 'gov'; S.mun = m || null; S.pt = null; render(); m ? show(m) : glide(home()); };
 new ResizeObserver(() => D.map && size()).observe(mapEl);
 
 const get = f => fetch(`data/${f}.json`).then(r => { if (!r.ok) throw Error(f); return r.json(); });
 Promise.all(['map', 'votes', 'offices', 'texts', 'economy'].map(get)).then(([map, votes, offices, texts, econ]) => {
   D = {map, votes, offices, texts, econ}; prep(map); S.mode = fromHash() || 'gov'; render(); size();
+  get('land').then(l => { for (const k of ['areas', 'mil']) for (const a of l[k]) a.p = path(a.r); D.land = l; if (S.mode === 'land') { render(); if (!S.mun) Object.assign(M, home()); frame(); } }).catch(e => { console.error(e); if (S.mode === 'land') $('panel').innerHTML = `<p>${t('err')}</p>`; });
   const im = new Image(); im.onload = () => { M.relief = im; M.dirty = true; frame(); }; im.src = 'img/relief.webp';
   document.fonts?.ready.then(() => { M.dirty = true; frame(); });
 }).catch(e => { console.error(e); $('panel').innerHTML = `<p>${t('err')}</p>`; });
-window.__bor = {S, M, D: () => D, at, pick, go, render, zoomAt, areas};
+window.__bor = {S, M, D: () => D, at, dotAt, spots, topic, pick, go, render, zoomAt, areas};
 }

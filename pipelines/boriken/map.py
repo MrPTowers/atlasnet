@@ -35,9 +35,10 @@ def ring(c):
 
 
 def read(f, keep=lambda r: True):
-    for x in shapefile.Reader(f'{SHP}{f}.zip', encoding='utf-8').iterShapeRecords():
-        if keep(x.record):
-            yield x.record, shape(x.shape.__geo_interface__)
+    r = shapefile.Reader(f'{SHP}{f}.zip', encoding='utf-8')
+    for i, rec in enumerate(r.records()):              # shapes only for the records we keep: the county file covers the whole US
+        if keep(rec):
+            yield rec, shape(r.shape(i).__geo_interface__)
 
 
 def polys(g):

@@ -1,0 +1,502 @@
+{
+  "checked": "2026-12-26",
+  "facts": [
+    {
+      "id": "pr-farms-2022",
+      "topic": "Farms in Puerto Rico, 2022 Census of Agriculture",
+      "fact": "The 2022 Census of Agriculture counted 7,602 farms in Puerto Rico, 628 fewer than in 2018.",
+      "date": "2022",
+      "src": "https://www.nass.usda.gov/Newsroom/archive/2024/07-18-2024a.php",
+      "quote": "el número de fincas disminuyó a 7,602 fincas, una pérdida de 628 fincas desde 2018",
+      "srcType": "official",
+      "table": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Outlying_Areas/Puerto_Rico/"
+    },
+    {
+      "id": "pr-avg-farm-size-2022",
+      "topic": "Average farm size, Census 2022",
+      "fact": "The average farm grew from 59.3 cuerdas in 2018 to 65.0 cuerdas in 2022.",
+      "date": "2022",
+      "src": "https://www.nass.usda.gov/Newsroom/archive/2024/07-18-2024a.php",
+      "quote": "el tamaño promedio de las fincas aumentó a partir de 2018 (59.3 cuerdas en 2018 a 65.0 cuerdas en 2022)",
+      "srcType": "official"
+    },
+    {
+      "id": "pr-land-in-farms-2022",
+      "topic": "Land in farms, Census 2022",
+      "fact": "The release gives 494,481 cuerdas in 2022, 21.9% of all land in Puerto Rico, an increase of 6,706 cuerdas (1.4%) over 2018.",
+      "date": "2022",
+      "src": "https://www.nass.usda.gov/Newsroom/archive/2024/07-18-2024a.php",
+      "quote": "la cantidad de terreno cultivable aumentó a 494,481 cuerdas, o 21.9% de todo el terreno en Puerto Rico",
+      "srcType": "official"
+    },
+    {
+      "id": "pr-farm-sales-value-2022",
+      "topic": "Value of farm production, Census 2022",
+      "fact": "Total value of farm production reached $703 million in 2022, up 45% from 2018.",
+      "date": "2022",
+      "src": "https://www.nass.usda.gov/Newsroom/archive/2024/07-18-2024a.php",
+      "quote": "el valor total de la producción agrícola de la isla alcanzó los $703 millones en 2022, un aumento de 45% en comparación con 2018",
+      "srcType": "official"
+    },
+    {
+      "id": "pr-top-products-2022",
+      "topic": "Main products by sales, Census 2022",
+      "fact": "Milk ($173 million), poultry and poultry products ($111.2 million) and field crops ($74 million) were the main products by sales value; together they made up 51% of sales.",
+      "date": "2022",
+      "src": "https://www.nass.usda.gov/Newsroom/archive/2024/07-18-2024a.php",
+      "quote": "Los principales productos básicos por valor de las ventas fueron leche ($173 millones), aves de corral y productos avícolas ($111.2 millones), y cultivos de campo ($74 millones)",
+      "srcType": "official"
+    },
+    {
+      "id": "pr-top-munis-sales-2022",
+      "topic": "Municipalities with the highest farm sales, Census 2022",
+      "fact": "The top municipalities by farm sales were Santa Isabel ($55.5 million), Arecibo ($54.6 million) and Salinas ($45.9 million).",
+      "date": "2022",
+      "src": "https://www.nass.usda.gov/Newsroom/archive/2024/07-18-2024a.php",
+      "quote": "Los principales municipios en ventas fueron Santa Isabel ($55.5 millones), Arecibo ($54.6 millones), y Salinas ($45.9 millones)",
+      "srcType": "official",
+      "municipality": "Santa Isabel; Arecibo; Salinas"
+    },
+    {
+      "id": "pr-census-farm-definition",
+      "topic": "Census definition of a farm in Puerto Rico",
+      "fact": "The Puerto Rico census defines a farm as any place from which farm products worth $500 or more were produced or sold, or would normally have been sold, in the census year.",
+      "date": "2022",
+      "src": "https://www.nass.usda.gov/Newsroom/archive/2024/07-18-2024a.php",
+      "quote": "define una finca en Puerto Rico como cualquier lugar desde el cual se produjeron o vendieron $500 o más de productos agrícolas",
+      "srcType": "official"
+    },
+    {
+      "id": "pr-census-data-levels",
+      "topic": "Census data available by municipality",
+      "fact": "NASS publishes island and regional data, and data for some municipalities, as PDFs and in its Quick Stats database.",
+      "date": "2024-07-18",
+      "src": "https://www.nass.usda.gov/Newsroom/archive/2024/07-18-2024a.php",
+      "quote": "Los datos a nivel isla, regionales y de algunos municipios están disponibles en PDF y en la base de datos en línea Quick Stats",
+      "srcType": "official"
+    },
+    {
+      "id": "pr-agri-dept-land-2025",
+      "topic": "Agriculture Department land, March 2025",
+      "fact": "As of March 2025 the Puerto Rico Department of Agriculture managed 147 farms covering 87,305.51 cuerdas.",
+      "date": "2025-03",
+      "src": "https://noticel.com/ultima-hora/20260519/el-14-de-las-tierras-bajo-agricultura-estan-en-desuso/",
+      "quote": "a marzo de 2025, Agricultura administraba 147 fincas con una superficie agregada de 87,305.51 cuerdas",
+      "srcType": "press"
+    },
+    {
+      "id": "pr-agri-dept-parcels-2025",
+      "topic": "Agriculture Department land: parcels and unused land",
+      "fact": "The 87,305.51 cuerdas are split into 2,236 parcels, and only 318 are without legal tenure in favour of a third party or out of use.",
+      "date": "2025-03",
+      "src": "https://noticel.com/ultima-hora/20260519/el-14-de-las-tierras-bajo-agricultura-estan-en-desuso/",
+      "quote": "Estas cuerdas se dividen en 2,236 predios y solo 318",
+      "srcType": "press"
+    },
+    {
+      "id": "pr-landauth-6000",
+      "topic": "Land Authority: cuerdas missing from municipal records",
+      "fact": "The Land Authority has about 6,000 cuerdas that do not appear under its name in the municipal revenue centre's records.",
+      "date": "2026-05-19",
+      "src": "https://noticel.com/ultima-hora/20260519/el-14-de-las-tierras-bajo-agricultura-estan-en-desuso/",
+      "quote": "la Autoridad de Tierras tiene 6,000 cuerdas que no aparecen para efectos del Centro de Recaudación de Ingresos Municipales",
+      "srcType": "press"
+    },
+    {
+      "id": "pr-landauth-1789-farm-service",
+      "topic": "Land Authority: cuerdas transferred by Farm Service",
+      "fact": "The Farm Service transferred a further 1,789 cuerdas to the Land Authority, but without plans for them.",
+      "date": "2026-05-19",
+      "src": "https://noticel.com/ultima-hora/20260519/el-14-de-las-tierras-bajo-agricultura-estan-en-desuso/",
+      "quote": "1,789 cuerdas adicionales fueron transferida por Farm Servicio a la Autoridad de Tierras, pero sin plannos",
+      "srcType": "press"
+    },
+    {
+      "id": "pr-fincas-familiares",
+      "topic": "Family farm program (Fincas Familiares)",
+      "fact": "The family farm program has set up 178 projects covering 53,470 cuerdas for 2,900 farming families.",
+      "date": "2026-05-19",
+      "src": "https://noticel.com/ultima-hora/20260519/el-14-de-las-tierras-bajo-agricultura-estan-en-desuso/",
+      "quote": "se han establecido 178 proyectos de este tipo en todo Puerto Rico para un total de 53,470 cuerdas y 2,900 familias agricultoras",
+      "srcType": "press"
+    },
+    {
+      "id": "pr-fincas-familiares-titles",
+      "topic": "Family farm program: titles",
+      "fact": "Between 80% and 90% of the cuerdas in the family farm program already have titleholders.",
+      "date": "2026-05-19",
+      "src": "https://noticel.com/ultima-hora/20260519/el-14-de-las-tierras-bajo-agricultura-estan-en-desuso/",
+      "quote": "entre el 80% y el 90% de las cuerdas en ese programa ya tienen titulares",
+      "srcType": "press"
+    },
+    {
+      "id": "pr-agri-land-2018-2022-noticel",
+      "topic": "Agricultural area, 2018 and 2022",
+      "fact": "Agricultural area used rose from 487,775 cuerdas in 2018 to 494,481 cuerdas in 2022, as cited by the Department of Agriculture in a 2026 Senate filing.",
+      "date": "2022",
+      "src": "https://noticel.com/ultima-hora/20260519/el-14-de-las-tierras-bajo-agricultura-estan-en-desuso/",
+      "quote": "de 487,775 cuerdas en 2018 a 494,481 cuerdas en 2022",
+      "srcType": "press"
+    },
+    {
+      "id": "pr-monsanto-leases-1500",
+      "topic": "Monsanto land leased in southern and western towns (2011)",
+      "fact": "Monsanto leased about 1,500 acres between Juana Díaz, Santa Isabel, Isabela and Aguadilla, per a 2011 investigation.",
+      "date": "2011-11-21",
+      "src": "https://periodismoinvestigativo.com/?p=1235",
+      "quote": "which leases about 1,500 acres of land between Juana Díaz, Santa Isabel, Isabela and Aguadilla",
+      "srcType": "press",
+      "municipality": "Juana Díaz; Santa Isabel; Isabela; Aguadilla"
+    },
+    {
+      "id": "pr-monsanto-500-public",
+      "topic": "Monsanto: public share of its leased land (2011)",
+      "fact": "Of Monsanto's leased acres, 500 are public property administered by the Land Authority and the rest mostly belongs to the Serrallés succession.",
+      "date": "2011-11-21",
+      "src": "https://periodismoinvestigativo.com/?p=1235",
+      "quote": "Of these acres, 500 are public property administered by the Land Authority, and the rest belongs mostly to the Succession Serrallés",
+      "srcType": "press"
+    },
+    {
+      "id": "pr-500-acre-constitution",
+      "topic": "500-acre limit on agricultural corporations (as stated in 2011)",
+      "fact": "The Constitution of Puerto Rico prevents an agricultural corporation from owning more than 500 acres, according to the 2011 investigation.",
+      "date": "2011-11-21",
+      "src": "https://periodismoinvestigativo.com/?p=1235",
+      "quote": "which prevents an agricultural corporation to own more than 500 acres",
+      "srcType": "press"
+    },
+    {
+      "id": "pr-500-acre-515cuerdas",
+      "topic": "500-acre limit in cuerdas (2011)",
+      "fact": "Most of the eight transgenic seed producers exceed the 500-acre limit, which equals some 515 cuerdas, that an agricultural corporation may own under Article VI of the Constitution.",
+      "date": "2011-11-22",
+      "src": "https://periodismoinvestigativo.com/?p=1238",
+      "quote": "exceeds the 500-acres limit (some 515 cuerdas) that an agricultural corporation may own, pursuant to Article VI of the Constitution",
+      "srcType": "press"
+    },
+    {
+      "id": "pr-landauth-2518-offer",
+      "topic": "Land Authority land offered to seed producers (2011)",
+      "fact": "The Land Authority was offering seed producers some 2,518 cuerdas (2,445 acres), about 8% of all publicly owned land in the south of the island, according to a source quoted by the investigation.",
+      "date": "2011-11-21",
+      "src": "https://periodismoinvestigativo.com/?p=1235",
+      "quote": "some 2,518 cuerdas (2,445 acres), about 8% of all publicly owned land in the south of the island",
+      "srcType": "press",
+      "municipality": "southern Puerto Rico"
+    },
+    {
+      "id": "pr-monsanto-subsidy-2011",
+      "topic": "Government payment to Monsanto, Q2 2011",
+      "fact": "The Government of Puerto Rico paid Monsanto $121,040 in the April, May and June 2011 quarter alone, according to a source close to the Department of Agriculture.",
+      "date": "2011",
+      "src": "https://periodismoinvestigativo.com/?p=1235",
+      "quote": "the Government of Puerto Rico paid Monsanto, in the April, May and June quarter alone, a total of $121,040",
+      "srcType": "press"
+    },
+    {
+      "id": "pr-field-worker-reimbursement",
+      "topic": "Wage reimbursement to seed producers (2011)",
+      "fact": "Seed producers are reimbursed $2.72 for each hour of wages paid to field workers, according to the 2011 investigation.",
+      "date": "2011",
+      "src": "https://periodismoinvestigativo.com/?p=1235",
+      "quote": "they are reimbursed $2.72 for each hour in wages paid to field workers",
+      "srcType": "press"
+    },
+    {
+      "id": "pr-monsanto-lab-2011",
+      "topic": "Monsanto laboratory in Juana Díaz (2011)",
+      "fact": "Monsanto announced a $4.3 million, 20,000 square foot laboratory in Juana Díaz, expected to create 45 new jobs.",
+      "date": "2011-06",
+      "src": "https://periodismoinvestigativo.com/?p=1235",
+      "quote": "Monsanto is investing $4.3 million to establish a 20,000 square foot laboratory in Juana Díaz",
+      "srcType": "press",
+      "municipality": "Juana Díaz"
+    },
+    {
+      "id": "pr-pioneer-lab-2011",
+      "topic": "Pioneer Hi-Bred laboratory in Salinas (2011)",
+      "fact": "Pioneer Hi-Bred announced a $6 million agricultural biotechnology research laboratory in Salinas.",
+      "date": "2011",
+      "src": "https://periodismoinvestigativo.com/?p=1235",
+      "quote": "a $6 million investment by Pioneer Hi-Bred to establish an agricultural biotechnology research laboratory in Salinas",
+      "srcType": "press",
+      "municipality": "Salinas"
+    },
+    {
+      "id": "pr-syngenta-locations-2011",
+      "topic": "Syngenta locations on the south coast (2011)",
+      "fact": "Syngenta AG operated in Juana Díaz and Salinas, per the 2011 investigation.",
+      "date": "2011-11-21",
+      "src": "https://periodismoinvestigativo.com/?p=1235",
+      "quote": "Syngenta AG (in Juana Díaz and Salinas)",
+      "srcType": "press",
+      "municipality": "Juana Díaz; Salinas"
+    },
+    {
+      "id": "pr-lease-650-cuerda",
+      "topic": "Lease rate paid by seed producers (2011)",
+      "fact": "Farmers lease land to seed producers at about $650 per private cuerda a year, according to the 2011 investigation.",
+      "date": "2011-11-22",
+      "src": "https://periodismoinvestigativo.com/?p=1238",
+      "quote": "farmers prefer to lease the land to seed producers at about $650 per private cuerda (0.97 of an acre) each year",
+      "srcType": "press"
+    },
+    {
+      "id": "pr-subletting-breach",
+      "topic": "Subletting of Land Authority leases",
+      "fact": "The 2011 investigation says subletting public lands from the Land Authority is a contractual breach of the lease.",
+      "date": "2011-11-22",
+      "src": "https://periodismoinvestigativo.com/?p=1238",
+      "quote": "Subletting public lands from the Land Authority is a contractual breach of the lease",
+      "srcType": "press"
+    },
+    {
+      "id": "pr-seed-subsidies-2006-2015",
+      "topic": "Subsidies and tax exemptions to the agro-industrial sector, 2006-2015",
+      "fact": "The seed-company sector received more than $526 million in subsidies and tax exemptions between 2006 and 2015, according to the Centro de Periodismo Investigativo.",
+      "date": "2017-03-07",
+      "src": "https://periodismoinvestigativo.com/?p=39240",
+      "quote": "This industrial sector received more than $526 million in subsidies and tax exemptions between 2006 and 2015",
+      "srcType": "press"
+    },
+    {
+      "id": "pr-seed-14pct-land",
+      "topic": "Share of the best Land Authority land taken by seed companies (2006-2015)",
+      "fact": "Multinationals took control of 14% of the public Land Authority lands with the greatest food-production potential in the Guayama to Juana Díaz corridor, by the Centro de Periodismo Investigativo's GIS calculation.",
+      "date": "2017-03-07",
+      "src": "https://periodismoinvestigativo.com/?p=39240",
+      "quote": "multinationals took control over 14% of the public lands belonging to the Lands Authority of Puerto Rico that had the greatest potential for food production in the agricultural corridor that runs from Guayama to Juana Díaz",
+      "srcType": "press",
+      "municipality": "Guayama; Juana Díaz"
+    },
+    {
+      "id": "pr-seed-10000-cuerdas-2017",
+      "topic": "Seed companies' land in the south (2017)",
+      "fact": "Seed companies already dominated about 10,000 public and private cuerdas, per the 2017 Noticel report.",
+      "date": "2017-03-07",
+      "src": "https://www.noticel.com/ahora/20170307/el-boom-de-monsanto-y-las-semilleras-estalla-en-el-sur-de-puerto-rico",
+      "quote": "las semilleras ya dominan alrededor de 10,000 cuerdas públicas y privadas",
+      "srcType": "press"
+    },
+    {
+      "id": "pr-seed-31pct-claim-2017",
+      "topic": "Seed companies' share of high-potential farmland (2017 claim)",
+      "fact": "Noticel reported that multinational seed firms such as Monsanto control 31% of the lands with the greatest potential for agriculture; the article's scope for this figure is unclear.",
+      "date": "2017-03-07",
+      "src": "https://www.noticel.com/ahora/20170307/el-boom-de-monsanto-y-las-semilleras-estalla-en-el-sur-de-puerto-rico",
+      "quote": "controlan el 31% de las tierras con mayor potencial para la agricultura",
+      "srcType": "press"
+    },
+    {
+      "id": "pr-agbio-firms-2025",
+      "topic": "Major agricultural biotechnology firms in Puerto Rico (2025 government profile)",
+      "fact": "The 2025 government agrobiotechnology profile lists BASF, Bayer Crop Science, Corteva Agriscience, Illinois Crop Improvement Association, Rice Tec and Syngenta as the six major firms.",
+      "date": "2025",
+      "src": "https://docs.pr.gov/files/DDEC/DEDC%20PUERTO%20RICO%20DATA%20CENTER/Puerto%20Rico%20Industry%20Profiles/Puerto%20Rico%27s%20Agrobiotechnology%20Profile%202025.pdf",
+      "quote": "six major firms: BASF, Bayer Crop Science, Corteva Agriscience, Illinois Crop Improvement Association, Rice Tec, and Syngenta",
+      "srcType": "official"
+    },
+    {
+      "id": "pr-agbio-employment-2023",
+      "topic": "Agrobiotechnology employment (2023)",
+      "fact": "The agrobiotechnology reporting firms had 1,539 workers in 2023 with a median wage of $62,894, per the 2025 government profile.",
+      "date": "2023",
+      "src": "https://docs.pr.gov/files/DDEC/DEDC%20PUERTO%20RICO%20DATA%20CENTER/Puerto%20Rico%20Industry%20Profiles/Puerto%20Rico%27s%20Agrobiotechnology%20Profile%202025.pdf",
+      "quote": "1,539 workers, with a median wage of $62,894",
+      "srcType": "official"
+    },
+    {
+      "id": "pr-solar-salinas-guayama-2024",
+      "topic": "Protest against industrial solar on farmland in Salinas and Guayama",
+      "fact": "Residents of Salinas and Guayama protested an industrial-scale solar installation planned on farmland near established communities.",
+      "date": "2024-06-13",
+      "src": "https://www.metro.pr/noticias/2024/06/13/protestan-contra-proyectos-solares-en-terrenos-agricolas-del-sur/",
+      "quote": "luego de que residentes en Salinas y Guayama alzaran la voz por la implementación de una instalación solar a escala industrial en tierras agrícolas cerca de comunidades establecidas",
+      "srcType": "press",
+      "municipality": "Salinas; Guayama"
+    },
+    {
+      "id": "pr-ciro-salinas-140mw",
+      "topic": "CIRO Group solar installation in Salinas",
+      "fact": "CIRO Group has a 140-megawatt solar installation in Barrio Lapas, Salinas.",
+      "date": "2024-06-13",
+      "src": "https://www.metro.pr/noticias/2024/06/13/protestan-contra-proyectos-solares-en-terrenos-agricolas-del-sur/",
+      "quote": "CIRO Group, en Salinas, que tiene una instalación solar de 140 megavatios ubicada en el Barrio Lapas",
+      "srcType": "press",
+      "municipality": "Salinas"
+    },
+    {
+      "id": "pr-josco-bravo-69cuerdas",
+      "topic": "Proyecto Agroecológico El Josco Bravo: land",
+      "fact": "El Josco Bravo is an agroecological project of 69 cuerdas in the Bucarabones valley, Toa Alta.",
+      "date": null,
+      "src": "https://www.primerahora.com/noticias/puerto-rico/notas/el-josco-bravo-nuestros-suelos-y-su-valor-nutricional-incalculable/",
+      "quote": "un espacio de 69 cuerdas de terreno",
+      "srcType": "press",
+      "municipality": "Toa Alta"
+    },
+    {
+      "id": "pr-josco-bravo-leased",
+      "topic": "El Josco Bravo: lease and production",
+      "fact": "El Josco Bravo's 69 cuerdas are leased from the Land Authority, of which about 5 to 6 cuerdas are in production.",
+      "date": null,
+      "src": "https://www.primerahora.com/noticias/puerto-rico/notas/el-josco-bravo-nuestros-suelos-y-su-valor-nutricional-incalculable/",
+      "quote": "De las 69 cuerdas, que tienen arrendadas a la Autoridad de Tierras, tienen unas 5 a 6 cuerdas en producción",
+      "srcType": "press",
+      "municipality": "Toa Alta"
+    },
+    {
+      "id": "villa-sin-miedo-land-1980",
+      "topic": "Villa Sin Miedo: land taken over (1980)",
+      "fact": "Villa Sin Miedo began on 1 January 1980 when a group took over 65 acres of government farmland, per the 1984 Fifth Estate article.",
+      "date": "1980-01-01",
+      "src": "https://www.fifthestate.org/?p=10928",
+      "quote": "On January 1, 1980, a group of Puerto Ricans took over the sixty-five acres of government farmland which later became known as Villa Sin Miedo",
+      "srcType": "press",
+      "municipality": "Río Grande"
+    },
+    {
+      "id": "villa-sin-miedo-razed-1982",
+      "topic": "Villa Sin Miedo: razed by police (1982), per Wikipedia",
+      "fact": "Wikipedia says Villa Sin Miedo, a community of about 300 families, was razed by police on 18 May 1982.",
+      "date": "1982-05-18",
+      "src": "https://en.wikipedia.org/wiki/Villa_sin_Miedo",
+      "quote": "They established their community on government land in November 1980 but it was razed by police on May 18, 1982",
+      "srcType": "reference",
+      "municipality": "Río Grande"
+    },
+    {
+      "id": "aguirre-founded-1899",
+      "topic": "Central Aguirre founded by Boston investors",
+      "fact": "Central Aguirre was established from 1899 by Boston-based investors led by Charles L. Crehore and Francis Dumaresq.",
+      "date": "1899",
+      "src": "https://en.wikipedia.org/wiki/Central_Aguirre_Historic_District",
+      "quote": "Central Aguirre was established beginning in 1899 by a group of Boston-based investors, led by Charles L. Crehore and Francis Dumaresq",
+      "srcType": "reference",
+      "municipality": "Salinas"
+    },
+    {
+      "id": "aguirre-strikes-1934",
+      "topic": "1934 island-wide sugar strikes, including at Aguirre",
+      "fact": "In 1934 widespread strikes occurred across the island, including at Aguirre, over low wages and working conditions.",
+      "date": "1934",
+      "src": "https://en.wikipedia.org/wiki/Central_Aguirre_Historic_District",
+      "quote": "In 1934, widespread strikes occurred across the island, including at Aguirre, protesting low wages and working conditions",
+      "srcType": "reference",
+      "municipality": "Salinas"
+    },
+    {
+      "id": "aguirre-gov-acquisition-1970",
+      "topic": "Government of Puerto Rico acquires Aguirre operation",
+      "fact": "In 1970 the Government of Puerto Rico began acquiring the assets of the Aguirre operation.",
+      "date": "1970",
+      "src": "https://en.wikipedia.org/wiki/Central_Aguirre_Historic_District",
+      "quote": "In 1970, the Government of Puerto Rico began acquiring the assets of the Aguirre operation",
+      "srcType": "reference",
+      "municipality": "Salinas"
+    },
+    {
+      "id": "aguirre-mill-closed-1993",
+      "topic": "Central Aguirre mill closed",
+      "fact": "The Central Aguirre sugar mill and associated facilities were permanently closed in 1993.",
+      "date": "1993",
+      "src": "https://en.wikipedia.org/wiki/Central_Aguirre_Historic_District",
+      "quote": "The sugar mill and associated facilities were permanently closed in 1993",
+      "srcType": "reference",
+      "municipality": "Salinas"
+    },
+    {
+      "id": "pr-sugar-peak-1952",
+      "topic": "Puerto Rico sugar production peak",
+      "fact": "Puerto Rico's sugar production peaked in 1952 and declined afterwards.",
+      "date": "1952",
+      "src": "https://en.wikipedia.org/wiki/Central_Aguirre_Historic_District",
+      "quote": "Puerto Rico's sugar production peaked in 1952 and declined thereafter",
+      "srcType": "reference"
+    },
+    {
+      "id": "guanica-mill-1901",
+      "topic": "Central Guánica mill built by South Puerto Rico Sugar Company",
+      "fact": "The South Puerto Rico Sugar Company of New Jersey began building the Central Guánica sugar mill in 1901.",
+      "date": "1901",
+      "src": "https://en.wikipedia.org/wiki/Central_Gu%C3%A1nica",
+      "quote": "Its owners, the South Puerto Rico Sugar Company of New Jersey, began construction of the Central Guánica sugar mill in 1901",
+      "srcType": "reference",
+      "municipality": "Guánica"
+    },
+    {
+      "id": "guanica-acquired-1967",
+      "topic": "South Puerto Rico Sugar acquired by Gulf and Western",
+      "fact": "In 1967 South Puerto Rico Sugar Company was acquired by Gulf and Western Industries.",
+      "date": "1967",
+      "src": "https://en.wikipedia.org/wiki/Central_Gu%C3%A1nica",
+      "quote": "In 1967, South Puerto Rico Sugar Company was acquired by Gulf and Western Industries",
+      "srcType": "reference",
+      "municipality": "Guánica"
+    },
+    {
+      "id": "pr-hurricane-1899-deaths",
+      "topic": "1899 hurricanes: deaths and losses",
+      "fact": "The 1899 San Ciriaco hurricane on 8 August and an unnamed hurricane on 22 August killed approximately 3,400 people and left thousands without shelter, food or work.",
+      "date": "1899-08-08",
+      "src": "https://en.wikipedia.org/wiki/Agriculture_in_Puerto_Rico",
+      "quote": "The 1899 San Ciriaco hurricane on August 8, and an unnamed hurricane on August 22 killed approximately 3,400 people and left thousands without shelter, food, or work",
+      "srcType": "reference"
+    },
+    {
+      "id": "pr-hurricane-1899-crops",
+      "topic": "1899 San Ciriaco hurricane: damage to crops",
+      "fact": "The 1899 San Ciriaco hurricane caused about $35.8 million in damage, with over half of the losses on crops, according to Wikipedia's article.",
+      "date": "1899-08-08",
+      "src": "https://en.wikipedia.org/wiki/San_Ciriaco_hurricane",
+      "quote": "Overall, damage totaled approximately $35.8 million, with over half were losses inflicted on crops",
+      "srcType": "reference"
+    },
+    {
+      "id": "pr-local-food-share-wiki",
+      "topic": "Share of local food consumed (Wikipedia)",
+      "fact": "Wikipedia says agriculture accounts for 15% of the food consumed locally in Puerto Rico.",
+      "date": null,
+      "src": "https://en.wikipedia.org/wiki/Agriculture_in_Puerto_Rico",
+      "quote": "Currently the sector accounts for 15% of the food consumed locally.",
+      "srcType": "reference"
+    },
+    {
+      "id": "pr-food-imported-85",
+      "topic": "Share of food supply imported",
+      "fact": "A 2020 academic study in Public Health Nutrition states that over 85% of the Puerto Rican food supply is imported.",
+      "date": "2020",
+      "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7940455",
+      "quote": "Today, over 85 % of the Puerto Rican food supply is imported",
+      "srcType": "academic"
+    }
+  ],
+  "looked": [
+    "1950 to 2017 farm counts and cuerdas for 1950 and 1959: the Cornell census PDFs returned error pages; not verified. Only search summaries gave 53,515 farms in 1950 and 45,792 in 1959 (not used).",
+    "Farm labour counts and farm workers by census year: not found.",
+    "Municipality-level 2022 census tables: the NASS table index lists island and regional tables only; no municipal table was opened.",
+    "Puerto Rico Land Authority: budget pages (presupuesto.pr.gov) returned 403 Forbidden and were left alone. Law 26 of 1941 (bvirtualogp.pr.gov) connection was reset twice; not read. Land Authority cuerdas owned versus leased: not confirmed (only partial 2025 figures from Noticel).",
+    "Act 26 1941 agregados families and parcels given out: not found in any opened source.",
+    "The 500-acre limit of the 1900 resolution and why it was not enforced: not verified from an opened source. Rubert Hermanos v. Puerto Rico (1940, 309 U.S. 543): Justia returned an empty page and Wikipedia's case page had no text; only search summaries were seen (12,188 acres and a 1935 jurisdiction law), so not cited.",
+    "Central Aguirre, Fajardo Sugar, South Porto Rico Sugar, United Porto Rico and Eastern Sugar acreage in the 1930s: not found. Central Guánica's 1901 founding is cited, but no acreage.",
+    "1898-1952 coffee and currency exchange (1899), credit freeze, cane workers' wages, agregados and proportional-profit farms: not found in opened sources.",
+    "1934 sugar strike and Albizu Campos: the Wikipedia strike page did not load its body text; the Albizu Campos page was opened but gave no strike detail. Not cited.",
+    "Villa Sin Miedo: hectares not found; Land Authority role not named in the sources opened.",
+    "Post-1950 farm decline and land rescues of the 1960s to 1980s: only Villa Sin Miedo was checked.",
+    "Seed companies 2025-26: Corteva and Syngenta leased cuerdas and public subsidies in 2025 not found in an opened source. Investigate Midwest (Nov 2025, 5,225 acres rented by six corn companies) was not opened; it is not on the allowed list. CPI 2011 Monsanto claim of 226 cuerdas from the Land Authority in 2006 (search summary only) not cited.",
+    "Breach of the 500-acre limit in 2025-26 and any court ruling on it: not found.",
+    "Earthjustice case (2023, 18 projects, 5,097.85 acres of Special Agricultural Reserve land): the page fetched did not contain these figures; not cited. Status of the case and the 2024-26 land use plan changes: not found.",
+    "Organización Boricua land access and young-farmer programmes: organizacionboricua.org not opened; only a SARE project report and a 2022 film appeared in search results, not cited.",
+    "El Josco Bravo: Feb 2026 El Nuevo Día item (over 550 applications for the agroecology course) appeared in search only; not opened; not cited.",
+    "Food insecurity figures for Puerto Rico 2025-26: not searched successfully.",
+    "Jones Act food prices: a 7.2% food tax estimate (Advantage Business Consulting) and a 0% impact estimate (Reeves and Estudos Técnicos) appeared in search results only and were not opened. Wikipedia's Jones Act page gives a 30% energy cost estimate, which is not a food figure, so it was left out.",
+    "Import shares other than the PMC figure: 80% (PBS NewsHour) and 90% (Marketplace) appeared only in search summaries; the Marketplace page did not load.",
+    "Coordinates for any place: none given by the sources opened."
+  ],
+  "conflicts": [
+    "Villa Sin Miedo start date: Fifth Estate (1984) says 1 January 1980 and 65 acres of government farmland (https://www.fifthestate.org/?p=10928); Wikipedia says the community was set up on government land in November 1980 and had about 300 families (https://en.wikipedia.org/wiki/Villa_sin_Miedo). Both are cited above.",
+    "1899 San Ciriaco hurricane damage: Wikipedia's infobox says 'Damage$20 million (1899 USD)' while its text says about $35.8 million (https://en.wikipedia.org/wiki/San_Ciriaco_hurricane). Both are on the same page.",
+    "Number of farms: Wikipedia says 'In 2012, there were 13,159 farms in Puerto Rico' (https://en.wikipedia.org/wiki/Agriculture_in_Puerto_Rico); NASS gives 8,230 farms in 2018 (7,602 plus 628 lost, https://www.nass.usda.gov/Newsroom/archive/2024/07-18-2024a.php). The 2012 figure is not reconciled."
+  ]
+}

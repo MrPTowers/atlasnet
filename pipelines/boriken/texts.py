@@ -6,8 +6,10 @@ import json
 import re
 import subprocess
 import sys
+import unicodedata
 
 from pipelines.boriken import econ_texts as ET
+from pipelines.boriken import land_texts as LT
 
 W, WE = 'https://en.wikipedia.org/wiki/', 'https://es.wikipedia.org/wiki/'
 LAW, MET = 'https://www.law.cornell.edu/uscode/text/48/', 'https://www.metro.pr/noticias/'
@@ -266,6 +268,9 @@ We demand: abolish the board, cancel the whole debt, throw out LUMA and Genera a
 
 assert not set(SRC) & set(ET.SRC)
 SRC.update(ET.SRC); EXPLAIN.update(ET.EXPLAIN); CMT.update(ET.CMT)
+assert not set(SRC) & set(LT.SRC), set(SRC) & set(LT.SRC)
+assert not set(EXPLAIN) & set(LT.EXPLAIN) and not set(CMT) & set(LT.CMT)
+SRC.update(LT.SRC); EXPLAIN.update(LT.EXPLAIN); CMT.update(LT.CMT)
 OUT = 'boriken/data/texts.json'
 s_ = lambda k: {'url': SRC[k][0], 'name': SRC[k][1]}
 
@@ -287,15 +292,16 @@ def page(u):
 
 def check():
     from concurrent.futures import ThreadPoolExecutor
-    n = lambda s: re.sub(r'[\W_]+', '', s).lower()
+    n = lambda s: re.sub(r'[\W_]+', '', unicodedata.normalize('NFC', s)).lower()
     urls = list(dict.fromkeys(v[0] for v in SRC.values()))
     with ThreadPoolExecutor(12) as x:
         P = dict(zip(urls, map(n, x.map(page, urls))))
     for u in urls:
         if len(P[u]) < 1000:                 # a refusal or a slow answer: once more, alone
             P[u] = n(page(u))
-    bad = [(k, len(P[u])) for k, (u, _, q) in SRC.items() if q and n(q) not in P[u]]
-    print(len(SRC), 'sources; passage not found:', bad or 'none')
+    shut = [u for u in urls if P[u].startswith('justamoment')]
+    bad = [(k, len(P[u])) for k, (u, _, q) in SRC.items() if q and u not in shut and n(q) not in P[u]]
+    print(len(SRC), 'sources; passage not found:', bad or 'none', '; closed to scripts (open by hand):', shut or 'none')
 
 
 if __name__ == '__main__':
@@ -308,7 +314,11 @@ if __name__ == '__main__':
          'power': {**POWER, 'tiers': [{**x, 'boxes': [{**y, 'facts': [{'text': t, 'src': s_(k)} for t, k in y['facts']]} for y in x['boxes']]} for x in POWER['tiers']]},
          'measures': {k: {'text': t, 'src': [s_(x) for x in s]} for k, (t, s) in ET.MEASURE.items()},
          'timeline': [{'d': d, 'k': k, 'text': t, 'src': [s_(x) for x in s]} for d, k, t, s in ET.TIMELINE],
-         'charts': {k: {**v, 'src': [s_(x) for x in v['src']]} for k, v in ET.CHARTS.items()},
+         'charts': {k: {**v, 'src': [s_(x) for x in v['src']]} for k, v in {**ET.CHARTS, **LT.CHARTS}.items()},
+         'land': {'topic': {k: {'text': t, 'src': [s_(x) for x in s]} for k, (t, s) in LT.TOPIC.items()},
+                  **{k: [{**x, 'src': [s_(y) for y in x['src']]} for x in v] for k, v in (('bases', LT.BASES), ('coast', LT.COAST))},
+                  'toxic': {k: {**v, 'src': [{'url': v['src'][0], 'name': v['src'][1]}]} for k, v in LT.TOXIC.items()},
+                  'time': {k: [{'d': d, 'text': t, 'src': [s_(x) for x in s]} for d, t, s in v] for k, v in LT.TIME.items()}},
          'commentary': {k: cite(v) for k, v in CMT.items()}}
     json.dump(d, open(OUT, 'w'), ensure_ascii=False, separators=(',', ':'))
     used = json.dumps(d)
