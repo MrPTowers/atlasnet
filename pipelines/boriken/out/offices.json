@@ -1,0 +1,2949 @@
+{
+ "mayors": {
+  "src": "https://elecciones2024.ceepur.org/Escrutinio_General_123/data/ALCALDES_Municipios.xml",
+  "races": {
+   "Adjuntas": [
+    {
+     "n": "José Hiram Soto Rivera",
+     "party": "PPD",
+     "votes": 5422
+    },
+    {
+     "n": "Obed David Cintrón González",
+     "party": "PNP",
+     "votes": 2657
+    },
+    {
+     "n": "Carlos A. Sanabria Plaza",
+     "party": "PIP",
+     "votes": 184
+    },
+    {
+     "n": "Alana Trina Feldman Soler",
+     "party": "MVC",
+     "votes": 105
+    }
+   ],
+   "Aguada": [
+    {
+     "n": "Christian Cortés",
+     "party": "PPD",
+     "votes": 10117
+    },
+    {
+     "n": "Wilbert Nieves Chaparro",
+     "party": "PNP",
+     "votes": 6435
+    },
+    {
+     "n": "Edison Vega Mendoza",
+     "party": "PD",
+     "votes": 411
+    },
+    {
+     "n": "Luis E. Agront Sánchez",
+     "party": "PIP",
+     "votes": 405
+    }
+   ],
+   "Aguadilla": [
+    {
+     "n": "Julio Roldán Concepción",
+     "party": "PPD",
+     "votes": 11247
+    },
+    {
+     "n": "Dennis Morales Rodríguez",
+     "party": "PNP",
+     "votes": 6958
+    },
+    {
+     "n": "Héctor (Cano) Rivera Viera",
+     "party": "PIP",
+     "votes": 764
+    },
+    {
+     "n": "Benito Matos",
+     "party": "PD",
+     "votes": 547
+    },
+    {
+     "n": "Nilda Burgos Declet",
+     "party": "MVC",
+     "votes": 164
+    }
+   ],
+   "Aguas Buenas": [
+    {
+     "n": "Karina Nieves Serrano",
+     "party": "PNP",
+     "votes": 7164
+    },
+    {
+     "n": "Fabián Carrión",
+     "party": "PPD",
+     "votes": 1888
+    },
+    {
+     "n": "Omar (Akiles) Falcón Velázquez",
+     "party": "PIP",
+     "votes": 845
+    },
+    {
+     "n": "José (Pepe) Córdova",
+     "party": "MVC",
+     "votes": 290
+    }
+   ],
+   "Aibonito": [
+    {
+     "n": "Willie Alicea Pérez",
+     "party": "PNP",
+     "votes": 6430
+    },
+    {
+     "n": "Wanda Denice Rolón Rodríguez",
+     "party": "PPD",
+     "votes": 2390
+    },
+    {
+     "n": "Iván (Tato) Alonso",
+     "party": "PIP",
+     "votes": 883
+    },
+    {
+     "n": "Rafael (Mister) Mercado",
+     "party": "PD",
+     "votes": 258
+    }
+   ],
+   "Añasco": [
+    {
+     "n": "Kabir Solares García",
+     "party": "PNP",
+     "votes": 6628
+    },
+    {
+     "n": "José Roberto González Montes De Oca",
+     "party": "PPD",
+     "votes": 3933
+    },
+    {
+     "n": "Víctor M. Valentín",
+     "party": "PIP",
+     "votes": 333
+    },
+    {
+     "n": "Carlos Javier Medero Barbosa",
+     "party": "MVC",
+     "votes": 78
+    }
+   ],
+   "Arecibo": [
+    {
+     "n": "Carlos Rubén (Tito) Ramírez Irizarry",
+     "party": "PPD",
+     "votes": 18770
+    },
+    {
+     "n": "José (Memo) González Mercado",
+     "party": "PNP",
+     "votes": 11899
+    },
+    {
+     "n": "Luis E. (Ricky) Del Río Morales",
+     "party": "PD",
+     "votes": 1605
+    },
+    {
+     "n": "Lauce Colón Pérez",
+     "party": "MVC",
+     "votes": 687
+    },
+    {
+     "n": "Javier Biaggi Caballero",
+     "party": "PIP",
+     "votes": 557
+    }
+   ],
+   "Arroyo": [
+    {
+     "n": "Eric Enrique Bachier Román",
+     "party": "PPD",
+     "votes": 4387
+    },
+    {
+     "n": "Evelyn Díaz Suárez",
+     "party": "PNP",
+     "votes": 3331
+    },
+    {
+     "n": "Edra Díaz",
+     "party": "PIP",
+     "votes": 213
+    }
+   ],
+   "Barceloneta": [
+    {
+     "n": "Wanda (Tata) Soler",
+     "party": "PPD",
+     "votes": 8111
+    },
+    {
+     "n": "Cynthia I. Vidot Hernández",
+     "party": "PNP",
+     "votes": 1345
+    },
+    {
+     "n": "Elvin (El Chepa) Rivera",
+     "party": "PIP",
+     "votes": 207
+    }
+   ],
+   "Barranquitas": [
+    {
+     "n": "Elliot Colón Blanco",
+     "party": "PNP",
+     "votes": 7578
+    },
+    {
+     "n": "Pablo D. Ortiz Feliciano",
+     "party": "PPD",
+     "votes": 3831
+    },
+    {
+     "n": "Edna I. Meléndez Berríos",
+     "party": "PIP",
+     "votes": 782
+    }
+   ],
+   "Bayamón": [
+    {
+     "n": "Ramón Luis Rivera Cruz",
+     "party": "PNP",
+     "votes": 49996
+    },
+    {
+     "n": "Morgan Alejandro Cordero Calderón",
+     "party": "PPD",
+     "votes": 8051
+    },
+    {
+     "n": "David A. Ávila Concepción",
+     "party": "PIP",
+     "votes": 4005
+    },
+    {
+     "n": "Luis Scharon Cruz",
+     "party": "PD",
+     "votes": 2405
+    },
+    {
+     "n": "Bryant Omar Martínez",
+     "party": "MVC",
+     "votes": 1699
+    }
+   ],
+   "Cabo Rojo": [
+    {
+     "n": "Jorge Morales Wiscovitch (Jorgito)",
+     "party": "PNP",
+     "votes": 8789
+    },
+    {
+     "n": "Roberto (Bobby) Ramírez Kurtz",
+     "party": "PPD",
+     "votes": 5455
+    },
+    {
+     "n": "Francisco Arroyo (Boriqué)",
+     "party": "PIP",
+     "votes": 1685
+    },
+    {
+     "n": "Pedro A. García Morales",
+     "party": "PD",
+     "votes": 404
+    },
+    {
+     "n": "José E. García Morales",
+     "party": "MVC",
+     "votes": 175
+    },
+    {
+     "n": "Sammy A. Lugo Seda",
+     "party": "INDPT",
+     "votes": 149
+    }
+   ],
+   "Caguas": [
+    {
+     "n": "William Miranda Torres",
+     "party": "PPD",
+     "votes": 24963
+    },
+    {
+     "n": "Roberto López",
+     "party": "PNP",
+     "votes": 15078
+    },
+    {
+     "n": "Jason Luis Domenech Miller",
+     "party": "PIP",
+     "votes": 5320
+    },
+    {
+     "n": "Dora E. Colón Almodóvar",
+     "party": "PD",
+     "votes": 1880
+    }
+   ],
+   "Camuy": [
+    {
+     "n": "Gabriel (Gaby) Hernández",
+     "party": "PNP",
+     "votes": 10870
+    },
+    {
+     "n": "Alejandro Hernández Ramos",
+     "party": "PPD",
+     "votes": 3119
+    },
+    {
+     "n": "Bernabé González Arce",
+     "party": "PD",
+     "votes": 734
+    },
+    {
+     "n": "Monserrate (Monse) Méndez Ramos",
+     "party": "PIP",
+     "votes": 533
+    }
+   ],
+   "Canóvanas": [
+    {
+     "n": "Lornna  Soto",
+     "party": "PNP",
+     "votes": 9248
+    },
+    {
+     "n": "Radziel J. Alicea Castillo",
+     "party": "PPD",
+     "votes": 2995
+    },
+    {
+     "n": "Reginald (Reggie) Smith Pizarro",
+     "party": "MVC",
+     "votes": 754
+    },
+    {
+     "n": "Iris Velia Soto Pérez",
+     "party": "PD",
+     "votes": 633
+    },
+    {
+     "n": "Luz D. González Encarnación",
+     "party": "PIP",
+     "votes": 579
+    },
+    {
+     "n": "José A. (Tebo) Meléndez Fraguada",
+     "party": "INDPT",
+     "votes": 51
+    }
+   ],
+   "Carolina": [
+    {
+     "n": "José Carlos Aponte Dalmau",
+     "party": "PPD",
+     "votes": 29882
+    },
+    {
+     "n": "Cobo Estrella Humberto",
+     "party": "PNP",
+     "votes": 12662
+    },
+    {
+     "n": "Emanuel Dufrasne González",
+     "party": "PIP",
+     "votes": 3612
+    },
+    {
+     "n": "Yeinny Rivera Ureña",
+     "party": "PD",
+     "votes": 2405
+    },
+    {
+     "n": "David Rodríguez",
+     "party": "MVC",
+     "votes": 2321
+    }
+   ],
+   "Cataño": [
+    {
+     "n": "Julio Alicea Vasallo",
+     "party": "PNP",
+     "votes": 5636
+    },
+    {
+     "n": "Norberto (Nini) Torres Serrano",
+     "party": "PPD",
+     "votes": 2912
+    },
+    {
+     "n": "Ricardo Yamil Rivera Vega",
+     "party": "PD",
+     "votes": 547
+    },
+    {
+     "n": "Yolanda Ortiz Del Rosario",
+     "party": "PIP",
+     "votes": 447
+    },
+    {
+     "n": "Armando González Ortiz",
+     "party": "MVC",
+     "votes": 250
+    }
+   ],
+   "Cayey": [
+    {
+     "n": "Rolando Ortiz",
+     "party": "PPD",
+     "votes": 10210
+    },
+    {
+     "n": "Héctor De Jesús",
+     "party": "PNP",
+     "votes": 2646
+    },
+    {
+     "n": "José Carlos Rivera Santiago",
+     "party": "MVC",
+     "votes": 1128
+    },
+    {
+     "n": "Irvin Xavier Santiago Rodríguez",
+     "party": "PIP",
+     "votes": 988
+    },
+    {
+     "n": "William Aguilú Santiago",
+     "party": "PD",
+     "votes": 398
+    }
+   ],
+   "Ceiba": [
+    {
+     "n": "Samuel Rivera Báez",
+     "party": "PNP",
+     "votes": 3000
+    },
+    {
+     "n": "Julio (Kiny) Arias Meléndez",
+     "party": "PPD",
+     "votes": 1209
+    },
+    {
+     "n": "Sonia Rivera Rosado",
+     "party": "PD",
+     "votes": 331
+    },
+    {
+     "n": "Carlos E. Pino Pagán",
+     "party": "PIP",
+     "votes": 153
+    }
+   ],
+   "Ciales": [
+    {
+     "n": "Jesús Resto",
+     "party": "PPD",
+     "votes": 4587
+    },
+    {
+     "n": "Alexander Burgos Otero",
+     "party": "PNP",
+     "votes": 3679
+    },
+    {
+     "n": "Abimael Ayala Melecio",
+     "party": "PD",
+     "votes": 250
+    },
+    {
+     "n": "Ana M. Villalobos Robles",
+     "party": "PIP",
+     "votes": 117
+    }
+   ],
+   "Cidra": [
+    {
+     "n": "Delvis Pagán Clavijo",
+     "party": "PNP",
+     "votes": 6782
+    },
+    {
+     "n": "David Concepción González",
+     "party": "PPD",
+     "votes": 6096
+    },
+    {
+     "n": "Ivelisse Vega",
+     "party": "PIP",
+     "votes": 1323
+    },
+    {
+     "n": "José (Tatito) Cabello",
+     "party": "MVC",
+     "votes": 651
+    },
+    {
+     "n": "Sheila Dávila Rodríguez",
+     "party": "PD",
+     "votes": 529
+    }
+   ],
+   "Coamo": [
+    {
+     "n": "Juan Carlos García Padilla",
+     "party": "PPD",
+     "votes": 7845
+    },
+    {
+     "n": "Merlyn Jacet Rivera Zayas",
+     "party": "PNP",
+     "votes": 4932
+    },
+    {
+     "n": "Aníbal José Díaz Santos",
+     "party": "PIP",
+     "votes": 437
+    }
+   ],
+   "Comerío": [
+    {
+     "n": "Irvin Rivera",
+     "party": "PPD",
+     "votes": 3906
+    },
+    {
+     "n": "Dennis Iván Agosto Vázquez",
+     "party": "PNP",
+     "votes": 3639
+    },
+    {
+     "n": "Germán Gadiel González Bermúdez",
+     "party": "PIP",
+     "votes": 403
+    },
+    {
+     "n": "(Chapa) José Daniel Rodríguez",
+     "party": "MVC",
+     "votes": 123
+    }
+   ],
+   "Corozal": [
+    {
+     "n": "Luis A. (Luiggi) García Rolón",
+     "party": "PNP",
+     "votes": 8884
+    },
+    {
+     "n": "José A. Cruz Lugo",
+     "party": "PPD",
+     "votes": 3902
+    },
+    {
+     "n": "Andrés Miranda Rosado",
+     "party": "PIP",
+     "votes": 777
+    }
+   ],
+   "Culebra": [
+    {
+     "n": "Edilberto Romero Llovet",
+     "party": "PNP",
+     "votes": 765
+    },
+    {
+     "n": "Carolyn Vizcarrondo Carrillo",
+     "party": "PPD",
+     "votes": 301
+    }
+   ],
+   "Dorado": [
+    {
+     "n": "Carlos A. López Rivera",
+     "party": "PPD",
+     "votes": 10619
+    },
+    {
+     "n": "Erik Rolón",
+     "party": "PNP",
+     "votes": 2977
+    },
+    {
+     "n": "Yamira Colón Rosa",
+     "party": "MVC",
+     "votes": 1347
+    }
+   ],
+   "Fajardo": [
+    {
+     "n": "José Aníbal (Joey) Meléndez Méndez",
+     "party": "PNP",
+     "votes": 6443
+    },
+    {
+     "n": "Elvin Josué Rodríguez Hernández",
+     "party": "PPD",
+     "votes": 1123
+    },
+    {
+     "n": "Antonio Prieto Colón",
+     "party": "PIP",
+     "votes": 818
+    },
+    {
+     "n": "Ana Elena Figueroa Benítez",
+     "party": "PD",
+     "votes": 732
+    }
+   ],
+   "Florida": [
+    {
+     "n": "José E. Gerena Polanco",
+     "party": "PNP",
+     "votes": 3057
+    },
+    {
+     "n": "Félix Claudio",
+     "party": "PD",
+     "votes": 1030
+    },
+    {
+     "n": "José Ángel Crespo Cortés",
+     "party": "PPD",
+     "votes": 310
+    },
+    {
+     "n": "Miguel Cruz (Nieto De Goyo)",
+     "party": "PIP",
+     "votes": 199
+    }
+   ],
+   "Guánica": [
+    {
+     "n": "Ismael (Titi) Rodríguez Ramos",
+     "party": "PPD",
+     "votes": 3915
+    },
+    {
+     "n": "Carlos (Ruca) Vega Mercado",
+     "party": "PNP",
+     "votes": 2064
+    },
+    {
+     "n": "Jasmine Negrón Otero",
+     "party": "INDPT",
+     "votes": 700
+    },
+    {
+     "n": "Aníbal Camacho Ortiz",
+     "party": "PIP",
+     "votes": 147
+    }
+   ],
+   "Guayama": [
+    {
+     "n": "O'brain Vázquez Molina",
+     "party": "PPD",
+     "votes": 8166
+    },
+    {
+     "n": "Glorimari Jaime",
+     "party": "PNP",
+     "votes": 5314
+    },
+    {
+     "n": "Ranffy Rivera Lebrón",
+     "party": "PIP",
+     "votes": 766
+    },
+    {
+     "n": "Juan (Nesty) Cotto Bristol",
+     "party": "MVC",
+     "votes": 126
+    }
+   ],
+   "Guayanilla": [
+    {
+     "n": "Raúl Rivera Rodríguez",
+     "party": "PNP",
+     "votes": 4942
+    },
+    {
+     "n": "Nelson Luis Santiago Serrano (Yanyun)",
+     "party": "PPD",
+     "votes": 4023
+    },
+    {
+     "n": "Luis Américo Echevarría Cofresí",
+     "party": "PIP",
+     "votes": 300
+    }
+   ],
+   "Guaynabo": [
+    {
+     "n": "Edward Alexis O'neill Rosa",
+     "party": "PNP",
+     "votes": 22186
+    },
+    {
+     "n": "Ernesto Cabrera Fuentes",
+     "party": "PPD",
+     "votes": 7239
+    },
+    {
+     "n": "Myrna Conty",
+     "party": "MVC",
+     "votes": 3065
+    },
+    {
+     "n": "Jaime Alonso Sánchez",
+     "party": "PIP",
+     "votes": 2605
+    },
+    {
+     "n": "Lisandra Mercado García",
+     "party": "PD",
+     "votes": 1110
+    }
+   ],
+   "Gurabo": [
+    {
+     "n": "Rosachely Rivera Santana",
+     "party": "PNP",
+     "votes": 12884
+    },
+    {
+     "n": "Noel Colón García",
+     "party": "PPD",
+     "votes": 2109
+    },
+    {
+     "n": "Héctor Rodríguez Delgado",
+     "party": "PIP",
+     "votes": 1270
+    }
+   ],
+   "Hatillo": [
+    {
+     "n": "Carlos E. Román Román",
+     "party": "PPD",
+     "votes": 7628
+    },
+    {
+     "n": "Manuel (Neito) Orriola",
+     "party": "PNP",
+     "votes": 5952
+    },
+    {
+     "n": "Edwin Del Valle Ruiz",
+     "party": "PD",
+     "votes": 580
+    },
+    {
+     "n": "Luis G. Collazo",
+     "party": "PIP",
+     "votes": 452
+    }
+   ],
+   "Hormigueros": [
+    {
+     "n": "Pedro García",
+     "party": "PPD",
+     "votes": 4432
+    },
+    {
+     "n": "José (Pache) Acevedo Olivencia",
+     "party": "PNP",
+     "votes": 1730
+    },
+    {
+     "n": "Josué André González López",
+     "party": "PIP",
+     "votes": 373
+    }
+   ],
+   "Humacao": [
+    {
+     "n": "Rosamar Trujillo Plumey",
+     "party": "PPD",
+     "votes": 8823
+    },
+    {
+     "n": "Julio Geigel Pérez",
+     "party": "PNP",
+     "votes": 8398
+    },
+    {
+     "n": "Ana (Annie) Ponce Rosa",
+     "party": "MVC",
+     "votes": 1590
+    },
+    {
+     "n": "Efrén Torres Delgado",
+     "party": "PD",
+     "votes": 724
+    }
+   ],
+   "Isabela": [
+    {
+     "n": "Miguel (Ricky) Méndez Pérez",
+     "party": "PPD",
+     "votes": 11410
+    },
+    {
+     "n": "Carlos Javier Tavárez Santiago",
+     "party": "PNP",
+     "votes": 3036
+    },
+    {
+     "n": "Wanda Maldonado",
+     "party": "PD",
+     "votes": 1639
+    },
+    {
+     "n": "Bitita Plumey Banuchi",
+     "party": "PIP",
+     "votes": 461
+    },
+    {
+     "n": "Martina Medina Cortés",
+     "party": "MVC",
+     "votes": 74
+    }
+   ],
+   "Jayuya": [
+    {
+     "n": "Jorge (Georgie) González",
+     "party": "PPD",
+     "votes": 4166
+    },
+    {
+     "n": "Ricardo (Ricky) Figueroa",
+     "party": "PNP",
+     "votes": 3316
+    },
+    {
+     "n": "Félix (Felo) González Mercado",
+     "party": "PIP",
+     "votes": 176
+    }
+   ],
+   "Juana Díaz": [
+    {
+     "n": "Ramón (Ramoncito) Hernández",
+     "party": "PPD",
+     "votes": 10206
+    },
+    {
+     "n": "Justo González Torres",
+     "party": "PNP",
+     "votes": 4950
+    },
+    {
+     "n": "Juan Rafael Rosario Ramos",
+     "party": "PIP",
+     "votes": 847
+    }
+   ],
+   "Juncos": [
+    {
+     "n": "Alfredo (Papo) Alejandro Carrión",
+     "party": "PPD",
+     "votes": 6459
+    },
+    {
+     "n": "William Serrano Serrano",
+     "party": "PNP",
+     "votes": 5854
+    },
+    {
+     "n": "Ricardo R. Quiles González",
+     "party": "PIP",
+     "votes": 779
+    },
+    {
+     "n": "Wanda L. Arzuaga López",
+     "party": "PD",
+     "votes": 716
+    }
+   ],
+   "Lajas": [
+    {
+     "n": "Jayson (Jay) Martínez",
+     "party": "PNP",
+     "votes": 5137
+    },
+    {
+     "n": "Alcides Martínez Valentín",
+     "party": "PPD",
+     "votes": 3159
+    },
+    {
+     "n": "Jaime Camacho Román",
+     "party": "PIP",
+     "votes": 296
+    },
+    {
+     "n": "César (Monchito) Corales Cotty",
+     "party": "PD",
+     "votes": 197
+    }
+   ],
+   "Lares": [
+    {
+     "n": "Fabián (Faby) Arroyo Rodríguez",
+     "party": "PPD",
+     "votes": 9286
+    },
+    {
+     "n": "Abid Quiñones Irizarry",
+     "party": "PNP",
+     "votes": 4039
+    },
+    {
+     "n": "Jeidy C. Román Irizarry",
+     "party": "PIP",
+     "votes": 251
+    }
+   ],
+   "Las Marías": [
+    {
+     "n": "Edwin Soto Santiago",
+     "party": "PNP",
+     "votes": 3355
+    },
+    {
+     "n": "José (Papo) Rodríguez Cuevas",
+     "party": "PPD",
+     "votes": 1159
+    },
+    {
+     "n": "Pedro Iván Parrilla Rodríguez",
+     "party": "PIP",
+     "votes": 138
+    }
+   ],
+   "Las Piedras": [
+    {
+     "n": "Miguel (Micky) López",
+     "party": "PNP",
+     "votes": 7863
+    },
+    {
+     "n": "Moisés Castro Perales",
+     "party": "PPD",
+     "votes": 3327
+    },
+    {
+     "n": "Pablo Daniel Martínez Pérez",
+     "party": "PIP",
+     "votes": 1279
+    },
+    {
+     "n": "Nilka Rodríguez García",
+     "party": "PD",
+     "votes": 865
+    },
+    {
+     "n": "Verónica Custodio Maisonet",
+     "party": "MVC",
+     "votes": 135
+    }
+   ],
+   "Loíza": [
+    {
+     "n": "Julia M. Nazario Fuentes",
+     "party": "PPD",
+     "votes": 4935
+    },
+    {
+     "n": "Jhondee Canales",
+     "party": "PNP",
+     "votes": 2910
+    },
+    {
+     "n": "Aquila Lebrón Ríos",
+     "party": "PIP",
+     "votes": 157
+    }
+   ],
+   "Luquillo": [
+    {
+     "n": "Jesús (Jerry) Márquez Rodríguez",
+     "party": "PPD",
+     "votes": 3251
+    },
+    {
+     "n": "Julio Samuel Menéndez Román",
+     "party": "PNP",
+     "votes": 2637
+    },
+    {
+     "n": "José Rafael Pérez Rivera",
+     "party": "PD",
+     "votes": 278
+    },
+    {
+     "n": "José González Vázquez",
+     "party": "PIP",
+     "votes": 217
+    },
+    {
+     "n": "Ángel Berríos Dávila",
+     "party": "MVC",
+     "votes": 83
+    }
+   ],
+   "Manatí": [
+    {
+     "n": "José A. Sánchez González",
+     "party": "PNP",
+     "votes": 9848
+    },
+    {
+     "n": "Christian Rosendo Marrero Ortega",
+     "party": "PPD",
+     "votes": 2374
+    },
+    {
+     "n": "Eric Martínez Martínez",
+     "party": "PIP",
+     "votes": 1072
+    }
+   ],
+   "Maricao": [
+    {
+     "n": "Wilfredo (Juny) Ruiz",
+     "party": "PPD",
+     "votes": 2017
+    },
+    {
+     "n": "Gilberto Pérez Valentín",
+     "party": "PNP",
+     "votes": 1400
+    },
+    {
+     "n": "Ferdinand Pérez Rodríguez",
+     "party": "PD",
+     "votes": 52
+    },
+    {
+     "n": "Melanie Oms Castillo",
+     "party": "PIP",
+     "votes": 18
+    },
+    {
+     "n": "Eugenio Vázquez Galarza",
+     "party": "INDPT",
+     "votes": 4
+    }
+   ],
+   "Maunabo": [
+    {
+     "n": "Ángel Omar Lafuente Amaro",
+     "party": "PNP",
+     "votes": 3056
+    },
+    {
+     "n": "Jorge Luis Márquez Pérez",
+     "party": "PPD",
+     "votes": 2757
+    },
+    {
+     "n": "Nelson (Papo) Vázquez",
+     "party": "PIP",
+     "votes": 122
+    }
+   ],
+   "Mayagüez": [
+    {
+     "n": "Jorge Luis Ramos Ruiz",
+     "party": "PPD",
+     "votes": 16583
+    },
+    {
+     "n": "Evelyn Vázquez Nieves",
+     "party": "PNP",
+     "votes": 5698
+    },
+    {
+     "n": "Orlando Ruiz Pesante",
+     "party": "PIP",
+     "votes": 1457
+    },
+    {
+     "n": "Jaime Viqueria Mariani",
+     "party": "MVC",
+     "votes": 752
+    },
+    {
+     "n": "John Edison Pérez",
+     "party": "PD",
+     "votes": 716
+    }
+   ],
+   "Moca": [
+    {
+     "n": "Efraín (Franco) Barreto",
+     "party": "PPD",
+     "votes": 7031
+    },
+    {
+     "n": "Ángel (Beto) Pérez",
+     "party": "PNP",
+     "votes": 6332
+    },
+    {
+     "n": "Melvin Lorenzo Lorenzo",
+     "party": "PD",
+     "votes": 2264
+    },
+    {
+     "n": "Carlos J. Hernández Seguí",
+     "party": "PIP",
+     "votes": 441
+    }
+   ],
+   "Morovis": [
+    {
+     "n": "Carmen Irene Maldonado González",
+     "party": "PPD",
+     "votes": 6761
+    },
+    {
+     "n": "Olvin Santiago",
+     "party": "PNP",
+     "votes": 5408
+    },
+    {
+     "n": "José Ignacio Sánchez (Mr. Sánchez)",
+     "party": "PIP",
+     "votes": 322
+    }
+   ],
+   "Naguabo": [
+    {
+     "n": "Miraidaliz Rosario Pagán",
+     "party": "PPD",
+     "votes": 4603
+    },
+    {
+     "n": "Harry Ocasio (Picalo Gallo)",
+     "party": "PNP",
+     "votes": 2909
+    },
+    {
+     "n": "Noel Prado Márquez",
+     "party": "PD",
+     "votes": 739
+    },
+    {
+     "n": "Alexeis Quiñones Scott",
+     "party": "PIP",
+     "votes": 329
+    }
+   ],
+   "Naranjito": [
+    {
+     "n": "Orlando Ortiz Chevres",
+     "party": "PNP",
+     "votes": 7446
+    },
+    {
+     "n": "Julián José Crespo López",
+     "party": "PPD",
+     "votes": 3919
+    },
+    {
+     "n": "Ariel A. Rolón",
+     "party": "PIP",
+     "votes": 1279
+    }
+   ],
+   "Orocovis": [
+    {
+     "n": "Jesús E. Colón Berlingeri",
+     "party": "PNP",
+     "votes": 6830
+    },
+    {
+     "n": "Yesenia Damaris López Rosario",
+     "party": "PPD",
+     "votes": 3597
+    },
+    {
+     "n": "Cecilio Díaz Serra",
+     "party": "PIP",
+     "votes": 124
+    },
+    {
+     "n": "José (Rafaelito) Díaz",
+     "party": "MVC",
+     "votes": 63
+    }
+   ],
+   "Patillas": [
+    {
+     "n": "Maritza Sánchez Neris",
+     "party": "PNP",
+     "votes": 3925
+    },
+    {
+     "n": "Reinaldo Rivera Ortiz",
+     "party": "PPD",
+     "votes": 3109
+    },
+    {
+     "n": "Ramfis Soto Westerband",
+     "party": "PIP",
+     "votes": 254
+    }
+   ],
+   "Peñuelas": [
+    {
+     "n": "Josean González Febres",
+     "party": "PNP",
+     "votes": 4644
+    },
+    {
+     "n": "Gregory Gonsález Souchet",
+     "party": "PPD",
+     "votes": 4362
+    },
+    {
+     "n": "Elvin E. Lugo Rodríguez",
+     "party": "PIP",
+     "votes": 456
+    },
+    {
+     "n": "Noemí Ramos Cruz",
+     "party": "PD",
+     "votes": 112
+    },
+    {
+     "n": "Ricardo (Palole) Irizarry Vázquez",
+     "party": "INDPT",
+     "votes": 107
+    }
+   ],
+   "Ponce": [
+    {
+     "n": "Marlese Sifre",
+     "party": "PPD",
+     "votes": 30968
+    },
+    {
+     "n": "Pablo Colón Santiago",
+     "party": "PNP",
+     "votes": 9809
+    },
+    {
+     "n": "Rafael González Pratts",
+     "party": "PD",
+     "votes": 2327
+    },
+    {
+     "n": "José Víctor Madera Cabán",
+     "party": "PIP",
+     "votes": 2122
+    },
+    {
+     "n": "Javier Luis Bonnin Orozco",
+     "party": "MVC",
+     "votes": 916
+    }
+   ],
+   "Quebradillas": [
+    {
+     "n": "Heriberto Vélez Vélez",
+     "party": "PPD",
+     "votes": 5330
+    },
+    {
+     "n": "Jerón Muñiz Lasalle",
+     "party": "PNP",
+     "votes": 4486
+    },
+    {
+     "n": "Ramses Ocasio Jiménez",
+     "party": "MVC",
+     "votes": 635
+    },
+    {
+     "n": "Luis Rafael Quijano López",
+     "party": "PD",
+     "votes": 284
+    },
+    {
+     "n": "René Román Iglesias",
+     "party": "PIP",
+     "votes": 190
+    }
+   ],
+   "Rincón": [
+    {
+     "n": "Carlos (Carlitos) López Bonilla",
+     "party": "PPD",
+     "votes": 3372
+    },
+    {
+     "n": "David Bonilla Cortés",
+     "party": "PNP",
+     "votes": 2102
+    },
+    {
+     "n": "Alexis Silva Bonet",
+     "party": "PIP",
+     "votes": 388
+    },
+    {
+     "n": "Rolando Aquino Carrero",
+     "party": "MVC",
+     "votes": 81
+    }
+   ],
+   "Río Grande": [
+    {
+     "n": "Ángel (Bori) González Damutd",
+     "party": "PPD",
+     "votes": 11529
+    },
+    {
+     "n": "Pablo Ramos Rivera",
+     "party": "PNP",
+     "votes": 2779
+    },
+    {
+     "n": "Nomar López",
+     "party": "MVC",
+     "votes": 523
+    },
+    {
+     "n": "José Carlos Hernández González",
+     "party": "PD",
+     "votes": 490
+    },
+    {
+     "n": "Rafael Figueroa Cartagena",
+     "party": "PIP",
+     "votes": 487
+    }
+   ],
+   "Sabana Grande": [
+    {
+     "n": "Marcos (Marquitos) Valentín Flores",
+     "party": "PPD",
+     "votes": 4997
+    },
+    {
+     "n": "Alex López",
+     "party": "PNP",
+     "votes": 2797
+    },
+    {
+     "n": "José (Maché) Ortiz",
+     "party": "PIP",
+     "votes": 609
+    }
+   ],
+   "Salinas": [
+    {
+     "n": "Karilyn Bonilla Colón",
+     "party": "PPD",
+     "votes": 6179
+    },
+    {
+     "n": "Joshua Rivera Carrasquillo",
+     "party": "PNP",
+     "votes": 2514
+    },
+    {
+     "n": "Litzy Alvarado Antonetty",
+     "party": "PIP",
+     "votes": 534
+    },
+    {
+     "n": "Edwin Santiago Domínguez",
+     "party": "PD",
+     "votes": 190
+    },
+    {
+     "n": "Wanda Janette Ríos Colorado",
+     "party": "MVC",
+     "votes": 185
+    }
+   ],
+   "San Germán": [
+    {
+     "n": "Virgilio Olivera Olivera",
+     "party": "PNP",
+     "votes": 6640
+    },
+    {
+     "n": "Jorge Ramos Vélez",
+     "party": "PPD",
+     "votes": 4468
+    },
+    {
+     "n": "Joel Vega Torres",
+     "party": "PIP",
+     "votes": 674
+    },
+    {
+     "n": "Luis Vega González",
+     "party": "PD",
+     "votes": 239
+    },
+    {
+     "n": "Geraldo Acosta Hernández (Jerry)",
+     "party": "MVC",
+     "votes": 189
+    }
+   ],
+   "San Juan": [
+    {
+     "n": "Miguel  Romero",
+     "party": "PNP",
+     "votes": 57039
+    },
+    {
+     "n": "Manuel Natal Albelo",
+     "party": "MVC",
+     "votes": 48957
+    },
+    {
+     "n": "Terestella González Denton",
+     "party": "PPD",
+     "votes": 12825
+    },
+    {
+     "n": "Maidalys Irizarry Villegas",
+     "party": "PD",
+     "votes": 2467
+    },
+    {
+     "n": "José (Joe) Vargas",
+     "party": "INDPT",
+     "votes": 298
+    }
+   ],
+   "San Lorenzo": [
+    {
+     "n": "Jaime Alverio Ramos",
+     "party": "PNP",
+     "votes": 8191
+    },
+    {
+     "n": "John Dávila Andino",
+     "party": "PPD",
+     "votes": 6506
+    },
+    {
+     "n": "Carlos Izquierdo Cáez",
+     "party": "PIP",
+     "votes": 544
+    },
+    {
+     "n": "Edgar Joel Crespo Del Toro",
+     "party": "MVC",
+     "votes": 305
+    }
+   ],
+   "San Sebastián": [
+    {
+     "n": "Eladio (Layito) Cardona Quiles",
+     "party": "PPD",
+     "votes": 6841
+    },
+    {
+     "n": "Justo Medina Esteves",
+     "party": "PNP",
+     "votes": 5480
+    },
+    {
+     "n": "Camilo Ortiz Maldonado",
+     "party": "PD",
+     "votes": 5342
+    },
+    {
+     "n": "Manuel (Wito) Acevedo Serrano",
+     "party": "PIP",
+     "votes": 471
+    },
+    {
+     "n": "Jasiel Carril Jiménez",
+     "party": "MVC",
+     "votes": 77
+    }
+   ],
+   "Santa Isabel": [
+    {
+     "n": "Meldwin Rivera Rodríguez",
+     "party": "PNP",
+     "votes": 5031
+    },
+    {
+     "n": "Rafael (Billy) Burgos Santiago",
+     "party": "PPD",
+     "votes": 4835
+    },
+    {
+     "n": "Fermín Candelario Cáliz",
+     "party": "PIP",
+     "votes": 321
+    }
+   ],
+   "Toa Alta": [
+    {
+     "n": "Clemente (Chito) Agosto",
+     "party": "PPD",
+     "votes": 10693
+    },
+    {
+     "n": "Héctor (Jun) Collazo",
+     "party": "PNP",
+     "votes": 9775
+    },
+    {
+     "n": "Iván A. Sánchez Almodóvar",
+     "party": "PIP",
+     "votes": 1612
+    },
+    {
+     "n": "Moisés (Junior) Collazo Torres",
+     "party": "PD",
+     "votes": 964
+    },
+    {
+     "n": "Josué González Pérez",
+     "party": "MVC",
+     "votes": 896
+    }
+   ],
+   "Toa Baja": [
+    {
+     "n": "Bernardo (Betito) Márquez García",
+     "party": "PNP",
+     "votes": 16558
+    },
+    {
+     "n": "Pedro J. Irene Maymí",
+     "party": "PPD",
+     "votes": 5169
+    },
+    {
+     "n": "Darío W Ortíz Seda",
+     "party": "PIP",
+     "votes": 2145
+    },
+    {
+     "n": "Daniel (Tito) Rodríguez Cabrera",
+     "party": "PD",
+     "votes": 1192
+    }
+   ],
+   "Trujillo Alto": [
+    {
+     "n": "Pedro (Pedrito) Rodríguez González",
+     "party": "PPD",
+     "votes": 10066
+    },
+    {
+     "n": "Eric Correa Rivera",
+     "party": "PNP",
+     "votes": 7728
+    },
+    {
+     "n": "Manuel Alonso López",
+     "party": "MVC",
+     "votes": 2719
+    },
+    {
+     "n": "Nellie Zambrana Ortiz",
+     "party": "PIP",
+     "votes": 2032
+    },
+    {
+     "n": "Kemuel Cruz Galarza",
+     "party": "PD",
+     "votes": 1410
+    }
+   ],
+   "Utuado": [
+    {
+     "n": "Jorge (Jorgito) Pérez",
+     "party": "PNP",
+     "votes": 6806
+    },
+    {
+     "n": "Rafael Ángel Juarbe Pagán",
+     "party": "PPD",
+     "votes": 6092
+    },
+    {
+     "n": "David Irizarry González",
+     "party": "PD",
+     "votes": 311
+    },
+    {
+     "n": "Maritza Feliciano Jordán",
+     "party": "MVC",
+     "votes": 155
+    },
+    {
+     "n": "Ramón Cruz Martínez",
+     "party": "PIP",
+     "votes": 152
+    }
+   ],
+   "Vega Alta": [
+    {
+     "n": "María Vega",
+     "party": "PNP",
+     "votes": 9194
+    },
+    {
+     "n": "Brenda Luz Rubio Mena",
+     "party": "PPD",
+     "votes": 2196
+    },
+    {
+     "n": "Luis F. Mercado Rosario",
+     "party": "PIP",
+     "votes": 459
+    },
+    {
+     "n": "Héctor Luis Zambrana Santos",
+     "party": "PD",
+     "votes": 433
+    },
+    {
+     "n": "José Antonio González Torres",
+     "party": "MVC",
+     "votes": 226
+    }
+   ],
+   "Vega Baja": [
+    {
+     "n": "Marcos Cruz Molina",
+     "party": "PPD",
+     "votes": 11477
+    },
+    {
+     "n": "Evelyn (Maga) Meléndez",
+     "party": "PNP",
+     "votes": 3544
+    },
+    {
+     "n": "Edwin (Win) Marrero Santiago",
+     "party": "MVC",
+     "votes": 2875
+    },
+    {
+     "n": "Salvador García Rivera",
+     "party": "PD",
+     "votes": 640
+    },
+    {
+     "n": "Rolando Rivera Garratón",
+     "party": "PIP",
+     "votes": 545
+    }
+   ],
+   "Vieques": [
+    {
+     "n": "José Junito Corcino Acevedo",
+     "party": "PNP",
+     "votes": 1550
+    },
+    {
+     "n": "Emir Tomás Mercado Martínez (Pepo)",
+     "party": "PPD",
+     "votes": 676
+    },
+    {
+     "n": "Pamela González Robinson",
+     "party": "MVC",
+     "votes": 204
+    },
+    {
+     "n": "Ileannexis Pereira Padró",
+     "party": "PD",
+     "votes": 37
+    },
+    {
+     "n": "Yashei Rosario Centeno",
+     "party": "INDPT",
+     "votes": 21
+    }
+   ],
+   "Villalba": [
+    {
+     "n": "Danny (Dan) Santiago",
+     "party": "PNP",
+     "votes": 6774
+    },
+    {
+     "n": "Wilfredo (Freddy) Santos Colón",
+     "party": "PPD",
+     "votes": 5270
+    },
+    {
+     "n": "Héctor Rosario Molina",
+     "party": "MVC",
+     "votes": 216
+    }
+   ],
+   "Yabucoa": [
+    {
+     "n": "Rafael Surillo Ruiz",
+     "party": "PPD",
+     "votes": 8014
+    },
+    {
+     "n": "Yesenia Feliciano Camacho",
+     "party": "PNP",
+     "votes": 5402
+    },
+    {
+     "n": "Dwayne Arroyo",
+     "party": "MVC",
+     "votes": 363
+    },
+    {
+     "n": "Daniel Cruz Donato",
+     "party": "PIP",
+     "votes": 250
+    }
+   ],
+   "Yauco": [
+    {
+     "n": "Angel (Luigi) Torres Ortiz",
+     "party": "PNP",
+     "votes": 9709
+    },
+    {
+     "n": "Alex (Chapu) García",
+     "party": "PPD",
+     "votes": 3132
+    },
+    {
+     "n": "Miguel Fernandini Torres",
+     "party": "MVC",
+     "votes": 647
+    },
+    {
+     "n": "Erving Acevedo",
+     "party": "PIP",
+     "votes": 583
+    }
+   ]
+  }
+ },
+ "senate": {
+  "src": "https://elecciones2024.ceepur.org/Escrutinio_General_123/data/SENADORES_POR_DISTRITO_Distritos_Senatoriales.xml",
+  "races": {
+   "San Juan I": [
+    {
+     "n": "Nitza Morán",
+     "party": "PNP",
+     "votes": 52617
+    },
+    {
+     "n": "Juan Oscar Morales",
+     "party": "PNP",
+     "votes": 51862
+    },
+    {
+     "n": "Adrián González Costa",
+     "party": "PIP",
+     "votes": 45950
+    },
+    {
+     "n": "Rosa  Seguí",
+     "party": "MVC",
+     "votes": 41856
+    },
+    {
+     "n": "Ivonne Lozada",
+     "party": "PPD",
+     "votes": 27904
+    },
+    {
+     "n": "Gabriel Pérez Pérez",
+     "party": "PPD",
+     "votes": 25654
+    }
+   ],
+   "Bayamón II": [
+    {
+     "n": "Carmelo Ríos",
+     "party": "PNP",
+     "votes": 56229
+    },
+    {
+     "n": "Migdalia Padilla Alvelo",
+     "party": "PNP",
+     "votes": 56106
+    },
+    {
+     "n": "José Bernardo 'Betito' Márquez",
+     "party": "MVC",
+     "votes": 36920
+    },
+    {
+     "n": "Raquel Gauthier",
+     "party": "PPD",
+     "votes": 29520
+    },
+    {
+     "n": "Antonio Cruz Rodríguez",
+     "party": "PPD",
+     "votes": 26533
+    },
+    {
+     "n": "Noel Berríos Díaz",
+     "party": "PIP",
+     "votes": 25799
+    },
+    {
+     "n": "César Vázquez Muñiz",
+     "party": "PD",
+     "votes": 12331
+    },
+    {
+     "n": "Lymari Ocasio Pérez",
+     "party": "PD",
+     "votes": 11635
+    }
+   ],
+   "Arecibo III": [
+    {
+     "n": "Brenda Pérez Soto",
+     "party": "PNP",
+     "votes": 61769
+    },
+    {
+     "n": "Gabriel (Gaby) González",
+     "party": "PNP",
+     "votes": 61241
+    },
+    {
+     "n": "Elizabeth Rosa",
+     "party": "PPD",
+     "votes": 51119
+    },
+    {
+     "n": "Ramón Luis Hernández Espino",
+     "party": "PPD",
+     "votes": 50808
+    },
+    {
+     "n": "Taíra M. Barreto Canals",
+     "party": "PIP",
+     "votes": 17212
+    },
+    {
+     "n": "Edwin Mieles Richard",
+     "party": "PD",
+     "votes": 14850
+    },
+    {
+     "n": "Mario Javier Rosario Maisonet",
+     "party": "PD",
+     "votes": 13526
+    },
+    {
+     "n": "Cristina Pérez",
+     "party": "MVC",
+     "votes": 12908
+    }
+   ],
+   "Mayagüez IV": [
+    {
+     "n": "Jeison Rosa (El Calvito)",
+     "party": "PNP",
+     "votes": 57015
+    },
+    {
+     "n": "Karen Michelle Román Rodríguez",
+     "party": "PNP",
+     "votes": 56985
+    },
+    {
+     "n": "Migdalia González",
+     "party": "PPD",
+     "votes": 56908
+    },
+    {
+     "n": "Juan Vega (Veguita)",
+     "party": "PPD",
+     "votes": 53730
+    },
+    {
+     "n": "Julia Rita Rodríguez Sánchez",
+     "party": "PIP",
+     "votes": 22002
+    },
+    {
+     "n": "José A. Bonilla Morales",
+     "party": "PD",
+     "votes": 14505
+    },
+    {
+     "n": "Raúl López Vergé",
+     "party": "PD",
+     "votes": 13245
+    },
+    {
+     "n": "Neal (Nil) Matías",
+     "party": "MVC",
+     "votes": 9271
+    }
+   ],
+   "Ponce V": [
+    {
+     "n": "Marially González",
+     "party": "PPD",
+     "votes": 67122
+    },
+    {
+     "n": "Jamie Barlucea",
+     "party": "PNP",
+     "votes": 65823
+    },
+    {
+     "n": "Jacqueline (Jackie) Rodríguez",
+     "party": "PNP",
+     "votes": 64074
+    },
+    {
+     "n": "Ramón (Ramoncito) Ruiz Nieves",
+     "party": "PPD",
+     "votes": 62263
+    },
+    {
+     "n": "Justiniano Díaz",
+     "party": "PIP",
+     "votes": 18058
+    },
+    {
+     "n": "Francisco Javier Rodríguez Napoleoni",
+     "party": "PD",
+     "votes": 9899
+    },
+    {
+     "n": "Ramón Rodríguez Ramos",
+     "party": "MVC",
+     "votes": 9791
+    },
+    {
+     "n": "José Alberto Hernández Pagán",
+     "party": "PD",
+     "votes": 9232
+    }
+   ],
+   "Guayama VI": [
+    {
+     "n": "Rafael (Rafy) Santos Ortiz",
+     "party": "PNP",
+     "votes": 67542
+    },
+    {
+     "n": "Wilmer Reyes Berríos",
+     "party": "PNP",
+     "votes": 67504
+    },
+    {
+     "n": "Albert Torres Berríos",
+     "party": "PPD",
+     "votes": 56356
+    },
+    {
+     "n": "Héctor Santiago",
+     "party": "PPD",
+     "votes": 55761
+    },
+    {
+     "n": "Víctor Alvarado Guzmán",
+     "party": "PIP",
+     "votes": 20772
+    },
+    {
+     "n": "Mariela (Luzmina) Martínez Vera",
+     "party": "MVC",
+     "votes": 15393
+    },
+    {
+     "n": "Verónica Rivera Lebrón",
+     "party": "PD",
+     "votes": 9075
+    },
+    {
+     "n": "Javier F. Concepción Vázquez",
+     "party": "PD",
+     "votes": 7927
+    }
+   ],
+   "Humacao VII": [
+    {
+     "n": "(Wandy) Wanda Soto Tolentino",
+     "party": "PNP",
+     "votes": 60403
+    },
+    {
+     "n": "Luis Daniel Colón La Santa",
+     "party": "PNP",
+     "votes": 59032
+    },
+    {
+     "n": "Nina Valedón",
+     "party": "PPD",
+     "votes": 49543
+    },
+    {
+     "n": "Luis Raúl Sánchez Hernández",
+     "party": "PPD",
+     "votes": 46404
+    },
+    {
+     "n": "Luis Domenech Sepúlveda",
+     "party": "PIP",
+     "votes": 24385
+    },
+    {
+     "n": "Jennifer López Contreras",
+     "party": "PD",
+     "votes": 15347
+    },
+    {
+     "n": "Mayra Vicil Bernier",
+     "party": "MVC",
+     "votes": 13932
+    },
+    {
+     "n": "Katherine Tirado Flores",
+     "party": "PD",
+     "votes": 13050
+    }
+   ],
+   "Carolina VIII": [
+    {
+     "n": "Marissa (Marissita) Jiménez",
+     "party": "PNP",
+     "votes": 51897
+    },
+    {
+     "n": "Héctor Joaquín Sánchez Álvarez",
+     "party": "PNP",
+     "votes": 46848
+    },
+    {
+     "n": "Enid Monge Ortiz",
+     "party": "PPD",
+     "votes": 35396
+    },
+    {
+     "n": "Frankie Guerra Morales",
+     "party": "PPD",
+     "votes": 34901
+    },
+    {
+     "n": "Dwight Rodríguez Delgado",
+     "party": "PIP",
+     "votes": 24392
+    },
+    {
+     "n": "Daniel Lugo Mercado",
+     "party": "MVC",
+     "votes": 16724
+    },
+    {
+     "n": "Eilleen Violeta Ramos Rivera",
+     "party": "PD",
+     "votes": 13463
+    },
+    {
+     "n": "David Ramón Matta Fontanet",
+     "party": "PD",
+     "votes": 12481
+    }
+   ]
+  }
+ },
+ "house": {
+  "src": "https://elecciones2024.ceepur.org/Escrutinio_General_123/data/REPRESENTANTES_POR_DISTRITO_Distritos_Representativos.xml",
+  "races": {
+   "Distrito Rep. 01": [
+    {
+     "n": "Eddie  Charbonier Chinea",
+     "party": "PNP",
+     "votes": 10961
+    },
+    {
+     "n": "Pedro Cardona Roig (El Urbanista)",
+     "party": "MVC",
+     "votes": 7889
+    },
+    {
+     "n": "Ana (Ginny) Piñero Parés",
+     "party": "PPD",
+     "votes": 4202
+    },
+    {
+     "n": "Antonio Santos",
+     "party": "PD",
+     "votes": 792
+    }
+   ],
+   "Distrito Rep. 02": [
+    {
+     "n": "Ricardo Chino Rey Ocasio Ramos",
+     "party": "PNP",
+     "votes": 8755
+    },
+    {
+     "n": "Joel Vázquez Rosario",
+     "party": "MVC",
+     "votes": 8314
+    },
+    {
+     "n": "Bryan Saavedra",
+     "party": "PPD",
+     "votes": 5772
+    },
+    {
+     "n": "Juan Gabriel Zayas Monge",
+     "party": "PD",
+     "votes": 1273
+    }
+   ],
+   "Distrito Rep. 03": [
+    {
+     "n": "José (Cheito) Hernández",
+     "party": "PNP",
+     "votes": 9797
+    },
+    {
+     "n": "Eva Prados Rodríguez",
+     "party": "MVC",
+     "votes": 9085
+    },
+    {
+     "n": "Cristofer Malespín",
+     "party": "PPD",
+     "votes": 4511
+    }
+   ],
+   "Distrito Rep. 04": [
+    {
+     "n": "Víctor Parés",
+     "party": "PNP",
+     "votes": 11210
+    },
+    {
+     "n": "Adriana Gutiérrez Colón",
+     "party": "PIP",
+     "votes": 10866
+    },
+    {
+     "n": "Manuel Calderón Cerame",
+     "party": "PPD",
+     "votes": 8228
+    },
+    {
+     "n": "Rosalina Valcárcel Ruiz",
+     "party": "PD",
+     "votes": 1591
+    }
+   ],
+   "Distrito Rep. 05": [
+    {
+     "n": "Jorge (Georgie) Navarro Suárez",
+     "party": "PNP",
+     "votes": 14748
+    },
+    {
+     "n": "Gabriel Casal Nazario",
+     "party": "PIP",
+     "votes": 6980
+    },
+    {
+     "n": "Elba Beatriz Rivera",
+     "party": "PPD",
+     "votes": 6646
+    },
+    {
+     "n": "Ricardo Rodríguez Quiles",
+     "party": "PD",
+     "votes": 2302
+    }
+   ],
+   "Distrito Rep. 06": [
+    {
+     "n": "Angel Morey",
+     "party": "PNP",
+     "votes": 14006
+    },
+    {
+     "n": "Effie Alexandra Acevedo Guasp",
+     "party": "MVC",
+     "votes": 6094
+    },
+    {
+     "n": "Magdiel Colón",
+     "party": "PPD",
+     "votes": 5655
+    },
+    {
+     "n": "Ricardo (Ricky) Aponte",
+     "party": "PD",
+     "votes": 2418
+    }
+   ],
+   "Distrito Rep. 07": [
+    {
+     "n": "Luis (Junior) Pérez Ortiz",
+     "party": "PNP",
+     "votes": 11889
+    },
+    {
+     "n": "Zabdiel Rodríguez Nieves",
+     "party": "PPD",
+     "votes": 5785
+    },
+    {
+     "n": "Marisel Álvarez Feliciano",
+     "party": "PIP",
+     "votes": 5751
+    },
+    {
+     "n": "Juan (Johnny) Rivera",
+     "party": "PD",
+     "votes": 2295
+    }
+   ],
+   "Distrito Rep. 08": [
+    {
+     "n": "Yashira Marie Lebrón  Rodríguez",
+     "party": "PNP",
+     "votes": 13006
+    },
+    {
+     "n": "Carlos A. Sánchez Rivera",
+     "party": "PPD",
+     "votes": 6083
+    },
+    {
+     "n": "Jesús M. Dávila",
+     "party": "PIP",
+     "votes": 5570
+    },
+    {
+     "n": "Abdiel Enrique Contreras Álvarez",
+     "party": "PD",
+     "votes": 2428
+    }
+   ],
+   "Distrito Rep. 09": [
+    {
+     "n": "Félix Pacheco (El Policía)",
+     "party": "PNP",
+     "votes": 12117
+    },
+    {
+     "n": "Noelia Ramos Vázquez",
+     "party": "PPD",
+     "votes": 8061
+    },
+    {
+     "n": "Gabriel Vicéns Rivera",
+     "party": "MVC",
+     "votes": 3094
+    },
+    {
+     "n": "Anabel Sánchez",
+     "party": "PIP",
+     "votes": 3020
+    }
+   ],
+   "Distrito Rep. 10": [
+    {
+     "n": "Pedro J. (Pellé) Santiago Guzmán",
+     "party": "PNP",
+     "votes": 10528
+    },
+    {
+     "n": "Deborah Soto Arroyo",
+     "party": "PPD",
+     "votes": 8822
+    },
+    {
+     "n": "Sahir Pujols",
+     "party": "MVC",
+     "votes": 3511
+    },
+    {
+     "n": "María Angélica Díaz López",
+     "party": "PD",
+     "votes": 2066
+    }
+   ],
+   "Distrito Rep. 11": [
+    {
+     "n": "Elinette González Aguayo",
+     "party": "PNP",
+     "votes": 11262
+    },
+    {
+     "n": "Rubén Soto",
+     "party": "PPD",
+     "votes": 11090
+    },
+    {
+     "n": "Eric Rossner",
+     "party": "MVC",
+     "votes": 3714
+    }
+   ],
+   "Distrito Rep. 12": [
+    {
+     "n": "Edgardo Feliciano Sánchez",
+     "party": "PPD",
+     "votes": 11869
+    },
+    {
+     "n": "Jesús (Nolo) Figueroa",
+     "party": "PNP",
+     "votes": 11235
+    },
+    {
+     "n": "Anamari Ojeda Vilá",
+     "party": "PIP",
+     "votes": 3489
+    },
+    {
+     "n": "Benjamín Cardona Rosario",
+     "party": "PD",
+     "votes": 2265
+    },
+    {
+     "n": "Ángel G. Torres Maldonado",
+     "party": "MVC",
+     "votes": 963
+    }
+   ],
+   "Distrito Rep. 13": [
+    {
+     "n": "Jerry Nieves Rosario",
+     "party": "PNP",
+     "votes": 12518
+    },
+    {
+     "n": "Yulixa Paredes Albarrán",
+     "party": "PPD",
+     "votes": 9012
+    },
+    {
+     "n": "Kevin C. Cruz Chacón",
+     "party": "PD",
+     "votes": 3272
+    },
+    {
+     "n": "Teresa Vélez Rolón",
+     "party": "MVC",
+     "votes": 2535
+    }
+   ],
+   "Distrito Rep. 14": [
+    {
+     "n": "Edgar Robles",
+     "party": "PNP",
+     "votes": 13087
+    },
+    {
+     "n": "Juan Carlos Colón González",
+     "party": "PPD",
+     "votes": 11684
+    },
+    {
+     "n": "Deniel Batista Crespo",
+     "party": "PD",
+     "votes": 3099
+    },
+    {
+     "n": "Karina García",
+     "party": "PIP",
+     "votes": 2561
+    }
+   ],
+   "Distrito Rep. 15": [
+    {
+     "n": "Joel Franqui Atiles",
+     "party": "PNP",
+     "votes": 17679
+    },
+    {
+     "n": "Iván Serrano",
+     "party": "PPD",
+     "votes": 10054
+    },
+    {
+     "n": "Abiatar Ramos Jiménez",
+     "party": "PD",
+     "votes": 3744
+    },
+    {
+     "n": "Fernando Babilonia Aguilar",
+     "party": "PIP",
+     "votes": 2781
+    }
+   ],
+   "Distrito Rep. 16": [
+    {
+     "n": "Reinaldo (Rey) Figueroa",
+     "party": "PPD",
+     "votes": 13298
+    },
+    {
+     "n": "Liza I. Alfaro Mercado",
+     "party": "PNP",
+     "votes": 11605
+    },
+    {
+     "n": "Pedro (Ángel) Lebrón",
+     "party": "PD",
+     "votes": 5555
+    },
+    {
+     "n": "Reynaldo Acevedo Vélez",
+     "party": "PIP",
+     "votes": 3139
+    }
+   ],
+   "Distrito Rep. 17": [
+    {
+     "n": "Wilson Román",
+     "party": "PNP",
+     "votes": 14615
+    },
+    {
+     "n": "Kenneth  Sanabria Domenech",
+     "party": "PPD",
+     "votes": 11141
+    },
+    {
+     "n": "Héctor H. (Playuela) Santaella Buitrago",
+     "party": "PIP",
+     "votes": 2792
+    },
+    {
+     "n": "Ramón Antonio Román Márquez",
+     "party": "PD",
+     "votes": 2712
+    }
+   ],
+   "Distrito Rep. 18": [
+    {
+     "n": "Odalys González González",
+     "party": "PNP",
+     "votes": 16515
+    },
+    {
+     "n": "Jessie Cortés Ramos",
+     "party": "PPD",
+     "votes": 14206
+    },
+    {
+     "n": "Héctor López Cardona",
+     "party": "PD",
+     "votes": 2004
+    },
+    {
+     "n": "Christian  Santiago",
+     "party": "MVC",
+     "votes": 1911
+    }
+   ],
+   "Distrito Rep. 19": [
+    {
+     "n": "Lilibeth (Lilly) Rosas",
+     "party": "PPD",
+     "votes": 10994
+    },
+    {
+     "n": "Edson Rodríguez",
+     "party": "PNP",
+     "votes": 9311
+    },
+    {
+     "n": "Leonor M. Velázquez Franceschi",
+     "party": "PIP",
+     "votes": 3723
+    },
+    {
+     "n": "Felipe Morales Nieves",
+     "party": "PD",
+     "votes": 1572
+    },
+    {
+     "n": "Julia Mignucci",
+     "party": "MVC",
+     "votes": 1420
+    }
+   ],
+   "Distrito Rep. 20": [
+    {
+     "n": "Emilio Carlo",
+     "party": "PNP",
+     "votes": 11541
+    },
+    {
+     "n": "Joel Sánchez Ayala",
+     "party": "PPD",
+     "votes": 11180
+    },
+    {
+     "n": "Juliana I. Ortiz Rodríguez",
+     "party": "PIP",
+     "votes": 5333
+    },
+    {
+     "n": "Edgar Agosto Betancourt",
+     "party": "PD",
+     "votes": 1434
+    },
+    {
+     "n": "José (Tony) Linares Hernández",
+     "party": "MVC",
+     "votes": 826
+    }
+   ],
+   "Distrito Rep. 21": [
+    {
+     "n": "Omayra Martínez",
+     "party": "PNP",
+     "votes": 15279
+    },
+    {
+     "n": "José (Joey) Cuevas",
+     "party": "PPD",
+     "votes": 13778
+    },
+    {
+     "n": "Luis (Luiche) Santiago",
+     "party": "PIP",
+     "votes": 3322
+    },
+    {
+     "n": "Leonardo (Leo) Vázquez Santiago",
+     "party": "PD",
+     "votes": 1762
+    }
+   ],
+   "Distrito Rep. 22": [
+    {
+     "n": "Joe (Joito) Colón",
+     "party": "PNP",
+     "votes": 17765
+    },
+    {
+     "n": "Jorge Alfredo Rivera Segarra",
+     "party": "PPD",
+     "votes": 16362
+    },
+    {
+     "n": "Astrid Raquel Cruz Negrón",
+     "party": "PIP",
+     "votes": 3653
+    }
+   ],
+   "Distrito Rep. 23": [
+    {
+     "n": "Ensol Rodríguez Torres",
+     "party": "PNP",
+     "votes": 15173
+    },
+    {
+     "n": "José (Cheito) Rivera Madera",
+     "party": "PPD",
+     "votes": 13361
+    },
+    {
+     "n": "Lugo Boneta",
+     "party": "PIP",
+     "votes": 3052
+    },
+    {
+     "n": "Daniel Ortiz Vargas",
+     "party": "MVC",
+     "votes": 2160
+    },
+    {
+     "n": "Josué Eliú Pagán Carbone",
+     "party": "PD",
+     "votes": 1492
+    }
+   ],
+   "Distrito Rep. 24": [
+    {
+     "n": "Ángel (Tito) Fourquet Cordero",
+     "party": "PPD",
+     "votes": 11188
+    },
+    {
+     "n": "Doris Alvarado Golderos",
+     "party": "PNP",
+     "votes": 8508
+    },
+    {
+     "n": "Elaine M. Arrufat Berastaín",
+     "party": "PD",
+     "votes": 2768
+    },
+    {
+     "n": "José A. Hernández Lázaro",
+     "party": "MVC",
+     "votes": 2720
+    }
+   ],
+   "Distrito Rep. 25": [
+    {
+     "n": "Domingo Torres García",
+     "party": "PPD",
+     "votes": 12203
+    },
+    {
+     "n": "Daniel Vega Ortiz",
+     "party": "PNP",
+     "votes": 10168
+    },
+    {
+     "n": "Gerardo Cruz López",
+     "party": "PIP",
+     "votes": 3953
+    },
+    {
+     "n": "Luis Antonio Yordán Frau",
+     "party": "PD",
+     "votes": 2419
+    }
+   ],
+   "Distrito Rep. 26": [
+    {
+     "n": "Luis (Josean) Jiménez Torres",
+     "party": "PNP",
+     "votes": 17906
+    },
+    {
+     "n": "Jesús (Chui) Hernández Arroyo",
+     "party": "PPD",
+     "votes": 15512
+    },
+    {
+     "n": "Sigfredo Torres Cintrón",
+     "party": "MVC",
+     "votes": 1916
+    }
+   ],
+   "Distrito Rep. 27": [
+    {
+     "n": "Estrella Martínez Soto",
+     "party": "PPD",
+     "votes": 13470
+    },
+    {
+     "n": "Adriach Bermúdez Ortiz",
+     "party": "PNP",
+     "votes": 12069
+    },
+    {
+     "n": "Andrés A. Román Arguinzoni",
+     "party": "PIP",
+     "votes": 4725
+    },
+    {
+     "n": "Evette Mejías Rivera",
+     "party": "PD",
+     "votes": 1562
+    }
+   ],
+   "Distrito Rep. 28": [
+    {
+     "n": "Axel (Chino) Roque",
+     "party": "PNP",
+     "votes": 16649
+    },
+    {
+     "n": "Juan José Santiago Nieves",
+     "party": "PPD",
+     "votes": 12680
+    },
+    {
+     "n": "Elsa Berríos López",
+     "party": "PIP",
+     "votes": 3322
+    }
+   ],
+   "Distrito Rep. 29": [
+    {
+     "n": "Gretchen Hau",
+     "party": "PPD",
+     "votes": 12837
+    },
+    {
+     "n": "Christopher García Figueroa",
+     "party": "PNP",
+     "votes": 9605
+    },
+    {
+     "n": "Rebecca I. Cotto Morales",
+     "party": "MVC",
+     "votes": 4905
+    }
+   ],
+   "Distrito Rep. 30": [
+    {
+     "n": "Fernándo Sanabria",
+     "party": "PNP",
+     "votes": 13651
+    },
+    {
+     "n": "Luis Ramón Ortiz Lugo",
+     "party": "PPD",
+     "votes": 13331
+    },
+    {
+     "n": "Justo Echevarría",
+     "party": "PIP",
+     "votes": 3822
+    }
+   ],
+   "Distrito Rep. 31": [
+    {
+     "n": "Vimarie Peña Dávila",
+     "party": "PNP",
+     "votes": 10962
+    },
+    {
+     "n": "Jesús Santa Rodríguez",
+     "party": "PPD",
+     "votes": 10769
+    },
+    {
+     "n": "Raúl Tirado (Hijo)",
+     "party": "PIP",
+     "votes": 6997
+    },
+    {
+     "n": "Wilfredo Elías Bachour Ortiz",
+     "party": "PD",
+     "votes": 2255
+    }
+   ],
+   "Distrito Rep. 32": [
+    {
+     "n": "José (Conny) Varela",
+     "party": "PPD",
+     "votes": 10342
+    },
+    {
+     "n": "Evelyn Aponte Vázquez",
+     "party": "PNP",
+     "votes": 9613
+    },
+    {
+     "n": "Maritza Maymí Hernández",
+     "party": "MVC",
+     "votes": 3415
+    },
+    {
+     "n": "George Mendoza Roque",
+     "party": "PD",
+     "votes": 2110
+    }
+   ],
+   "Distrito Rep. 33": [
+    {
+     "n": "Angel Peña Jr.",
+     "party": "PNP",
+     "votes": 14695
+    },
+    {
+     "n": "José Luis (Güi) Mojica Carrasquillo",
+     "party": "PPD",
+     "votes": 8292
+    },
+    {
+     "n": "Nilda (Tati) Santana Muñoz",
+     "party": "PIP",
+     "votes": 3621
+    },
+    {
+     "n": "Julio A. Muriente Pérez",
+     "party": "MVC",
+     "votes": 1491
+    }
+   ],
+   "Distrito Rep. 34": [
+    {
+     "n": "Christian Muriel",
+     "party": "PNP",
+     "votes": 16831
+    },
+    {
+     "n": "Ramón Luis Cruz Burgos",
+     "party": "PPD",
+     "votes": 15130
+    },
+    {
+     "n": "Catalino Santiago",
+     "party": "PIP",
+     "votes": 3383
+    }
+   ],
+   "Distrito Rep. 35": [
+    {
+     "n": "Sol Yamiz Higgins Cuadrado",
+     "party": "PPD",
+     "votes": 12636
+    },
+    {
+     "n": "Jean Paul Carrillo Cáceres",
+     "party": "PNP",
+     "votes": 10936
+    },
+    {
+     "n": "Ricardo Díaz Maldonado",
+     "party": "PIP",
+     "votes": 2871
+    },
+    {
+     "n": "Rosanna Ortiz García",
+     "party": "PD",
+     "votes": 2858
+    }
+   ],
+   "Distrito Rep. 36": [
+    {
+     "n": "Carlos (Johnny) Méndez Núñez",
+     "party": "PNP",
+     "votes": 12419
+    },
+    {
+     "n": "Juan (Tito) Gómez",
+     "party": "PPD",
+     "votes": 7301
+    },
+    {
+     "n": "Johanna Liz Santiago Santiago",
+     "party": "MVC",
+     "votes": 2636
+    },
+    {
+     "n": "Ricardo Ruiz Rivera",
+     "party": "PD",
+     "votes": 2381
+    }
+   ],
+   "Distrito Rep. 37": [
+    {
+     "n": "Carmen Medina Calderón",
+     "party": "PNP",
+     "votes": 10684
+    },
+    {
+     "n": "Angel Osorio",
+     "party": "PPD",
+     "votes": 9616
+    },
+    {
+     "n": "Reginald Michael Carrasquillo Maisonet",
+     "party": "PIP",
+     "votes": 3262
+    },
+    {
+     "n": "Héctor Andrés Santiago Ramos",
+     "party": "PD",
+     "votes": 2727
+    }
+   ],
+   "Distrito Rep. 38": [
+    {
+     "n": "Wanda Del Valle Correa",
+     "party": "PNP",
+     "votes": 12774
+    },
+    {
+     "n": "Christian Rodríguez Rivera",
+     "party": "PPD",
+     "votes": 7649
+    },
+    {
+     "n": "Roberto Figueroa Acosta",
+     "party": "PIP",
+     "votes": 4780
+    }
+   ],
+   "Distrito Rep. 39": [
+    {
+     "n": "Roberto Rivera",
+     "party": "PPD",
+     "votes": 8868
+    },
+    {
+     "n": "Jorge (Piku) López Santiago",
+     "party": "PNP",
+     "votes": 8061
+    },
+    {
+     "n": "Juan C. Del Valle (El Enfermero)",
+     "party": "MVC",
+     "votes": 4462
+    },
+    {
+     "n": "Janise W. Santiago Ramos",
+     "party": "PD",
+     "votes": 2659
+    }
+   ],
+   "Distrito Rep. 40": [
+    {
+     "n": "Sergio Estévez",
+     "party": "PNP",
+     "votes": 8301
+    },
+    {
+     "n": "Ángel Matos García",
+     "party": "PPD",
+     "votes": 7756
+    },
+    {
+     "n": "Nelie Lebrón Robles",
+     "party": "PIP",
+     "votes": 5884
+    },
+    {
+     "n": "Gilberto Rodríguez Velázquez",
+     "party": "PD",
+     "votes": 1942
+    }
+   ]
+  }
+ }
+}

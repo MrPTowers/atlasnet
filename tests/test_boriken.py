@@ -1,0 +1,210 @@
+"""ATLAS - Borikén: data checks (no browser: -k data) and the page (-k desktop, -k phone; serves boriken/ itself)."""
+import functools
+import http.server
+import json
+import re
+import threading
+from pathlib import Path
+
+import pytest
+
+B = Path(__file__).resolve().parent.parent / 'boriken'
+load = lambda f: json.loads((B / 'data' / f).read_text())
+
+
+def both(o, where=''):
+    """every {es, en} pair must hold both languages"""
+    if isinstance(o, dict):
+        if 'es' in o or 'en' in o:
+            assert o.get('es') and o.get('en') and type(o['es']) is type(o['en']), where
+        for k, v in o.items():
+            both(v, f'{where}/{k}')
+    elif isinstance(o, list):
+        for i, v in enumerate(o):
+            both(v, f'{where}/{i}')
+
+
+def test_data_votes_add_up():
+    v, m = load('votes.json'), load('map.json')
+    assert len(m['mun']) == 78 and len(m['senate']) == 8 and len(m['house']) == 40
+    assert [g['y'] for g in v['governor']] == list(range(1952, 2025, 4))
+    for g in v['governor']:
+        assert set(g['mun']) | set(g['missing']) == set(m['mun']), g['y']
+        assert [sum(c) for c in zip(*g['mun'].values(), *g.get('special', {}).values())] == g['total'], g['y']
+    assert [s['id'] for s in v['status']] == ['1967', '1993', '1998', '2012', '2017', '2020', '2024']
+    for s in v['status']:
+        for q in s['q']:
+            assert all(len(x) == len(q['opts']) for x in q['mun'].values())
+    s24 = v['status'][-1]['q'][0]                                # the Commission's certified figures
+    assert dict(zip(s24['opts'], s24['total']))['est'] == 620782
+
+
+def test_data_2024_matches_atlas_red():
+    r = json.loads((B.parent / 'site/data/elections/PRI.json').read_text())['presidential']['national']
+    g = load('votes.json')['governor'][-1]
+    got = {w[0]: n for w, n in zip(g['who'], g['total'])}
+    for x in r:
+        if x['short'] in ('PNP', 'PPD', 'PIP', 'PD'):
+            assert got[x['short']] == x['votes']
+
+
+def test_data_offices():
+    o = load('offices.json')
+    assert len(o['mayors']['races']) == 78 and len(o['senate']['races']) == 8 and len(o['house']['races']) == 40
+    assert len(o['atlarge']['senate']) == 12 and len(o['atlarge']['house']) == 13
+    for k in ('mayors', 'senate', 'house'):
+        for p, c in o[k]['now'].items():
+            for x in ([c] if k == 'mayors' else c.values()):
+                assert x['in'] and x['party'] and x['from'] and x['src']['url'].startswith('https://')
+    both(o)
+
+
+def test_data_texts():
+    t = load('texts.json')
+    both(t)
+    for k, c in t['commentary'].items():
+        a, b = (set(map(int, re.findall(r'\[(\d+)\]', c['text'][l]))) for l in ('es', 'en'))
+        assert a == b == set(range(1, len(c['sources']) + 1)), (k, a ^ b)
+    ids = [b['id'] for x in t['power']['tiers'] for b in x['boxes']]
+    assert len(ids) == len(set(ids)) > 6
+    assert set(t['status']) == {'1967', '1993', '1998', '2012', '2017', '2020', '2024'}
+
+
+class Quiet(http.server.SimpleHTTPRequestHandler):
+    def log_message(self, *a):
+        pass
+
+
+@pytest.fixture(scope='module')
+def site():
+    s = http.server.ThreadingHTTPServer(('127.0.0.1', 0), functools.partial(Quiet, directory=str(B)))
+    threading.Thread(target=s.serve_forever, daemon=True).start()
+    yield f'http://127.0.0.1:{s.server_port}/'
+    s.shutdown()
+
+
+@pytest.fixture(scope='module')
+def browser():
+    from playwright.sync_api import sync_playwright
+    with sync_playwright() as p:
+        b = p.chromium.launch(executable_path='/opt/pw-browsers/chromium') if Path('/opt/pw-browsers/chromium').exists() else p.chromium.launch()
+        yield b
+        b.close()
+
+
+def boot(browser, site, w, h, touch=False, hash='', locale='es'):
+    c = browser.new_context(viewport={'width': w, 'height': h}, has_touch=touch, is_mobile=touch)
+    c.route('**/fonts.g*/**', lambda r: r.abort())
+    p = c.new_page()
+    p.errs = []
+    p.on('pageerror', lambda e: p.errs.append(str(e)))
+    p.goto(site + hash)
+    p.wait_for_function('window.__bor && __bor.M.relief')
+    return p
+
+
+VIEWS = {'desktop': (1440, 860, False), 'phone': (390, 844, True)}
+
+
+@pytest.fixture(params=VIEWS)
+def page(request, browser, site):
+    p = boot(browser, site, *VIEWS[request.param])
+    yield p
+    assert not p.errs
+    p.context.close()
+
+
+def panel(p):
+    return p.inner_text('#panel')
+
+
+def centre(p, n):
+    return p.evaluate("""n => { const M = __bor.M, a = __bor.areas()[n], r = document.getElementById('mapbox').getBoundingClientRect(); return [r.left + M.x + a.c[0] * M.k, r.top + M.y + a.c[1] * M.k]; }""", n)
+
+
+def test_every_mode_in_both_languages(page):
+    for lang in ('es', 'en'):
+        page.click('#' + lang)
+        assert page.evaluate('document.documentElement.lang') == lang
+        for m in ('gov', 'status', 'mayors', 'leg', 'power'):
+            page.click(f'[data-mode={m}]')
+            t = panel(page)
+            assert 'undefined' not in t and 'NaN' not in t and '[object' not in t and len(t) > 200, (lang, m)
+            assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), (lang, m)
+            assert page.locator('#panel .cmt').count() >= 1, (lang, m)
+    assert page.evaluate("localStorage.getItem('boriken-lang')") == 'en'
+
+
+def test_every_year_and_vote(page):
+    for m in ('gov', 'status'):
+        page.click(f'[data-mode={m}]')
+        for y in page.eval_on_selector_all('#time button', 'b => b.map(x => x.dataset.y)'):
+            page.click(f'#time [data-y="{y}"]')
+            n, k = page.evaluate('[Object.keys(__bor.M.fill).length, Object.values(__bor.M.count).reduce((a, b) => a + b, 0)]')
+            assert n == k == (76 if y < '1970' else 78), (m, y)
+            assert 'NaN' not in panel(page) and 'undefined' not in panel(page), (m, y)
+
+
+def test_every_municipality_can_be_picked(page):
+    """a tap on its centre at the first view finds each of the 78"""
+    miss = [n for n in page.evaluate('Object.keys(__bor.areas())') if page.evaluate("""n => { const M = __bor.M, a = __bor.areas()[n]; return __bor.at(M.x + a.c[0] * M.k, M.y + a.c[1] * M.k, 16); }""", n) != n]
+    assert not miss
+    x, y = centre(page, 'Ponce')
+    (page.touchscreen.tap if page.evaluate("'ontouchstart' in window") else page.mouse.click)(x, y)
+    assert page.inner_text('#panel h2') == 'Ponce'
+    assert '37.6%' in panel(page) and 'Marlese Sifre' in panel(page)
+    page.click('[data-do=back]')
+    assert '2024' in page.inner_text('#panel h2')
+
+
+def test_offices(page):
+    page.click('[data-mode=mayors]')
+    page.select_option('#find', 'Cataño')
+    assert 'Hiram Torres Montalvo' in panel(page) and 'Julio Alicea Vasallo' in panel(page)
+    page.click('[data-dist][data-c=senate]')
+    assert page.evaluate('__bor.S.mode') == 'leg'
+    page.click('[data-do=back]')
+    assert page.locator('#panel svg circle').count() == 28
+    assert page.evaluate("Object.keys(__bor.M.two)") == ['5']
+    page.click('[data-ch=house]')
+    assert page.locator('#panel svg circle').count() == 53
+    page.click('[data-dist="31"]')
+    assert 'Roberto López Román' in panel(page)
+
+
+def test_missing_before_1970(page):
+    page.select_option('#find', 'Canóvanas')
+    page.click('#time [data-y="1952"]')
+    assert 'No hay información' in panel(page)
+
+
+def test_power(page):
+    page.click('[data-mode=power]')
+    assert page.is_hidden('#mapbox') and page.is_visible('#power')
+    for i in page.eval_on_selector_all('[data-pow]', 'b => b.map(x => x.dataset.pow)'):
+        page.click(f'[data-pow="{i}"]')
+        assert page.locator('#panel .src a').count() >= 1, i
+    page.click('[data-mode=gov]')
+    assert page.is_visible('#mapbox')
+
+
+def test_desktop_drag_zoom_hash(browser, site):
+    p = boot(browser, site, 1440, 860, hash='#estatus')
+    assert p.evaluate('__bor.S.mode') == 'status'
+    x0, k0 = p.evaluate('[__bor.M.x, __bor.M.k]')
+    p.mouse.move(900, 400); p.mouse.down(); p.mouse.move(960, 420, steps=5); p.mouse.up()
+    assert abs(p.evaluate('__bor.M.x') - x0 - 60) < 14
+    assert p.evaluate('__bor.S.mun') is None                     # a drag is no tap
+    p.mouse.wheel(0, -300)
+    p.wait_for_function(f'__bor.M.k > {k0 * 1.2}')
+    p.wait_for_function('!__bor.M.dirty && __bor.M.bv.k === __bor.M.k')      # sharp again after the hand stops
+    p.click('[data-mode=mayors]')
+    assert p.evaluate('location.hash') == '#alcaldias'
+    assert not p.errs
+
+
+def test_desktop_uncited_commentary_is_hidden(browser, site):
+    p = boot(browser, site, 1200, 800)
+    assert p.locator('.cmt').count() >= 1
+    p.evaluate("() => { __bor.D().texts.commentary.gov.text.es += ' [99]'; __bor.render(); }")
+    assert p.locator('.cmt').count() == 0

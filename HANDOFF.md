@@ -2,6 +2,15 @@
 
 Written 2026-12-24, last updated 2026-12-26, so that a new chat can go on without the old one. `CLAUDE.md` holds the lasting rules; this file only the current state. Update it, or empty it, when it is out of date.
 
+## Paused: ATLAS - Borikén, step 1 (2026-12-26)
+
+The Puerto Rico page ([issue 21](https://github.com/MrPTowers/atlasnet/issues/21)); decisions in `pipelines/boriken/DECISIONS.md`. Page in `boriken/` (index.html, app.js, data/, img/), pipeline in `pipelines/boriken/`: elections.py, status.py and offices.py (read `raw/boriken/elec/`, git-ignored) -> out/, map.py (Census shapes, relief), changes.json (who took office since the 2024 election), build.py, texts.py (all texts in both languages with sources; `--check` looks for every quote on its page).
+
+- Done: data for 19 governor votes and 7 status votes by municipality (every column adds up to the printed total, 2024 equals the official file), mayors, legislature, map, page, texts and commentary drafts; every quoted passage was found on its page.
+- Not done: run `tests/test_boriken.py` for the first time (`-k data`, `-k desktop`, `-k phone`), look at the page with its texts on desktop and phone, reread the commentary, create the artifact (not published yet), add the project to CLAUDE.md, comment on issue 21.
+- To check: facts/P7.json (governors, parties) is not used yet; the president's full list of board members has no verified source; changing the year is one repaint of about 50 ms in the software renderer (tests/perf_boriken.py, needs `python3 -m http.server 8766 --directory boriken`).
+- After that: steps 2 to 4, and ask MrPTowers before creating the nightly news run.
+
 ## State
 
 - `main` is complete: nothing is uncommitted and no work is half done. ATLAS - Red has the same data and page as `main`.

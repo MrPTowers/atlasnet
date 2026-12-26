@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ATLAS - Borikén</title>
+<meta name="claude:search" content="ATLAS - Borikén is a detailed map of Puerto Rico and its 78 municipalities, in Spanish with an English switch: elections for governor since 1952, every status vote since 1967, the mayors, the Senate and House by district, and a chart of who really decides over the island. Tap a municipality to see its results, mayor and districts. Separate, clearly labelled blocks give socialist commentary. Dark situation-room look with red accents.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" href="data/map.json" as="fetch" crossorigin>
+<link rel="preload" href="data/votes.json" as="fetch" crossorigin>
+<link rel="preload" href="img/relief.webp" as="image">
+<style>
+/* VOICE: ATLAS - Red's situation room, turned to one country. PICTURE: the relief map of Puerto Rico, coloured by the vote.
+   LAYOUT: desktop = panel left, map right, years along the foot; phone = map on top, panel scrolling under it. */
+:root{color-scheme:dark;--bg:#090606;--panel:#120b0b;--line:rgba(255,225,215,.14);--ink:#f1e9e1;--dim:#b3a59c;--red:#cf1f2e;--redl:#ff7a7a;--top:52px;--mono:"IBM Plex Mono",ui-monospace,monospace}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);overflow:hidden}
+body{font:16px/1.5 "IBM Plex Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased;display:grid;grid-template:var(--top) auto minmax(0,1fr) auto/minmax(360px,30vw) minmax(0,1fr);grid-template-areas:"h h" "n n" "p m" "p t"}
+a{color:var(--redl)}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
+:focus-visible{outline:2px solid var(--redl);outline-offset:2px}
+header{grid-area:h;display:flex;align-items:center;gap:14px;padding:0 16px;border-bottom:2px solid var(--red);background:#0e0707}
+h1{margin:0;font:600 18px/1 var(--mono);letter-spacing:.26em;display:flex;align-items:center;gap:10px;white-space:nowrap}h1 i{font-style:normal;color:var(--redl)}h1 svg{width:15px;fill:var(--redl);flex:none}
+header select{margin-left:auto;height:36px;max-width:220px;padding:0 10px;border:1px solid var(--line);border-radius:6px;background:#170e0e;color:var(--ink);font:16px/1 "IBM Plex Sans",sans-serif}
+.lang{display:flex;border:1px solid var(--line);border-radius:6px;overflow:hidden;flex:none}.lang button{width:40px;height:34px;font:500 13px var(--mono)}.lang [aria-pressed=true]{background:var(--red);color:#fff}
+nav{grid-area:n;display:flex;border-bottom:1px solid var(--line);background:#0e0707;overflow-x:auto;scrollbar-width:none}
+nav button{flex:none;height:44px;padding:0 18px;font-weight:500;color:var(--dim);border-bottom:3px solid transparent}nav [aria-selected=true]{color:var(--ink);border-color:var(--red)}
+#panel{grid-area:p;overflow-y:auto;overscroll-behavior:contain;padding:18px 18px 40px;background:var(--panel);border-right:1px solid var(--line)}
+#mapbox{grid-area:m;position:relative;overflow:hidden;touch-action:none;cursor:grab;background:radial-gradient(ellipse at 50% 45%,#170d0d,#090606 75%)}
+#mapbox canvas{position:absolute;inset:0;width:100%;height:100%}
+.zoom{position:absolute;right:12px;top:12px;display:grid;border:1px solid var(--line);border-radius:6px;background:rgba(18,11,11,.92)}.zoom button{width:44px;height:44px;font:500 20px/1 var(--mono)}.zoom button+button{border-top:1px solid var(--line)}
+#legend{position:absolute;left:14px;bottom:12px;max-width:calc(100% - 28px);display:flex;flex-wrap:wrap;gap:4px 14px;font-size:14px;color:var(--ink);pointer-events:none;text-shadow:0 1px 3px #000}#legend b{font-weight:500}.sw{display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:6px;background:var(--c)}
+#tip{position:absolute;pointer-events:none;padding:7px 10px;max-width:260px;background:#190f0f;border:1px solid var(--line);border-radius:6px;font-size:14px;line-height:1.35}#tip b{display:block}
+#time{grid-area:t;display:flex;gap:2px;overflow-x:auto;padding:6px 10px;border-top:1px solid var(--line);background:#0e0707;scrollbar-width:thin}#time:empty{display:none}
+#time button{flex:1 0 auto;min-width:48px;height:44px;padding:0 6px;font:500 14px var(--mono);color:var(--dim);border-radius:6px;border-top:4px solid var(--c)}#time [aria-pressed=true]{background:var(--ink);color:#120b0b}
+h2{margin:0 0 4px;font-size:25px;line-height:1.15;font-weight:600;text-wrap:balance}h3{margin:26px 0 8px;font-size:17px;font-weight:600}p{margin:0 0 10px}.dim{color:var(--dim);font-size:14px}
+.back{min-height:36px;margin:0 0 8px;color:var(--redl);font-weight:500}
+.bar{display:grid;grid-template-columns:1fr auto;gap:1px 10px;margin:9px 0}.bar span{overflow-wrap:anywhere}.bar .v{font:500 15px/1.6 var(--mono);text-align:right}.bar i{grid-column:1/3;height:8px;background:rgba(255,235,225,.1);border-radius:1px}.bar i::before{content:"";display:block;height:100%;width:var(--w);background:var(--c);border-radius:1px}.bar small{grid-column:1/3;color:var(--dim);font-size:13.5px}
+.seg{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}.seg button{min-height:40px;padding:4px 13px;border:1px solid var(--line);border-radius:6px;font-size:15px}.seg [aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+details{border-top:1px solid var(--line)}details:last-of-type{border-bottom:1px solid var(--line)}summary{padding:11px 0;font-weight:500;cursor:pointer}details p{font-size:15px}.src{font-size:13.5px;color:var(--dim)}.src a{color:var(--dim)}
+.rows{list-style:none;margin:0;padding:0}.rows li{border-bottom:1px solid var(--line)}.rows button,.rows .r{display:grid;grid-template-columns:1fr auto;gap:0 10px;width:100%;padding:9px 0;text-align:left}.rows button:hover{background:rgba(255,235,225,.05)}.rows small{color:var(--dim);font-size:14px}.rows .v{font:500 14px/1.7 var(--mono);text-align:right}
+.pt{display:inline-block;padding:0 6px;border-radius:3px;font:600 13px/20px var(--mono);background:var(--c);color:var(--t,#fff)}
+.cmt{border-left:4px solid var(--red);padding:12px 14px;margin:22px 0;background:rgba(207,31,46,.15)}.cmt .ck{display:block;margin-bottom:6px;font:600 13px var(--mono);color:var(--redl)}.cmt p{font-size:15.5px}.cmt sup a{text-decoration:none;font-size:11px}.cmt ol{margin:8px 0 0;padding-left:20px;font-size:13px;color:var(--dim)}.cmt ol a{color:var(--dim)}
+svg{display:block;width:100%;overflow:visible}svg text{fill:var(--dim);font:13px "IBM Plex Sans",sans-serif}
+/* who really decides: a chart over the map area */
+#power{grid-area:m/m/t/m;overflow:auto;padding:22px clamp(14px,2.4vw,34px) 40px;background:var(--bg)}#power[hidden],#mapbox[hidden]{display:none}
+.tier{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin:0 0 6px}.tier button{display:flex;flex-direction:column;gap:3px;padding:12px 14px;min-height:92px;text-align:left;border-radius:6px;background:#1d1111;border:1px solid var(--line)}.tier.us button{background:#5d1118}.tier button b{font-size:17px;line-height:1.2}.tier button span{font-size:14px;line-height:1.35;color:#e5d6cc}.tier button[aria-pressed=true]{outline:3px solid var(--ink)}
+.tl{margin:18px 0 8px;font-size:15px;font-weight:600}.dn{margin:4px 0 0;padding-left:14px;color:var(--redl);font-size:15px;line-height:1.4}
+.big{display:flex;gap:14px;align-items:baseline;margin:0 0 18px}.big b{font:600 clamp(44px,6vw,76px)/1 var(--mono);color:var(--redl)}.big span{font-size:18px;line-height:1.35;max-width:34em}
+@media(max-width:820px){
+body{grid-template:var(--top) auto min(37vh,300px) auto minmax(0,1fr)/minmax(0,1fr);grid-template-areas:"h" "n" "m" "t" "p"}body.pow{grid-template-rows:var(--top) auto minmax(0,1fr) 0 0}body.pow.sel{grid-template-rows:var(--top) auto minmax(0,1fr) 0 minmax(0,1fr)}
+#panel{border:0;border-top:1px solid var(--line);padding:14px 16px 40px}header{padding:0 12px;gap:8px}h1{font-size:14px;letter-spacing:.1em;gap:7px}header select{max-width:112px;font-size:16px}.lang button{width:36px}nav button{padding:0 14px}
+#legend{left:10px;bottom:6px;font-size:13px;gap:2px 10px}.zoom{right:8px;top:8px}.zoom{display:flex}.zoom button{width:40px;height:40px}.zoom button+button{border-top:0;border-left:1px solid var(--line)}.tier{grid-template-columns:repeat(2,minmax(0,1fr))}.tier button{padding:10px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><h1><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0l2.4 7.2H20l-6.200 4.500 2.400 7.300L10 14.500 3.800 19l2.400-7.300L0 7.200h7.600z"/></svg><span>ATLAS <i>BORIKÉN</i></span></h1>
+<select id="find"></select><div class="lang" role="group" aria-label="Idioma / Language"><button id="es" lang="es">ES</button><button id="en" lang="en">EN</button></div></header>
+<nav role="tablist" id="nav"></nav>
+<main id="panel" tabindex="-1"><p class="dim">Cargando el mapa…</p></main>
+<div id="mapbox"><canvas id="map"></canvas><canvas id="over"></canvas><div class="zoom"><button id="zin">+</button><button id="zout">−</button><button id="zfit">⤢</button></div><div id="legend"></div><div id="tip" hidden></div></div>
+<section id="power" hidden></section>
+<div id="time" role="group"></div>
+<script src="app.js"></script>
+</body>
+</html>

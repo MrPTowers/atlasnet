@@ -1,0 +1,182 @@
+{
+ "_": "Changes since the election of 5 November 2024, by hand, a source each (helper findings: facts/P1, P2, P5). Read by build.py.",
+ "asOf": "2026-12-26",
+ "mayors": {
+  "Dorado": {
+   "in": "Aníbal José Torres",
+   "was": "Carlos A. López Rivera",
+   "party": "PPD",
+   "from": "2025-10-29",
+   "why": {
+    "es": "López Rivera murió en el cargo en octubre de 2025.",
+    "en": "López Rivera died in office in October 2025."
+   },
+   "src": {
+    "name": "Metro, 29-10-2025",
+    "url": "https://www.metro.pr/noticias/2025/10/29/anibal-jose-torres-se-convierte-oficialmente-en-el-alcalde-de-dorado/"
+   }
+  },
+  "Gurabo": {
+   "in": "Vimarie Peña Dávila",
+   "was": "Rosachely Rivera Santana",
+   "party": "PNP",
+   "from": "2025-08-20",
+   "why": {
+    "es": "Rivera Santana renunció para ser secretaria de Estado; Peña Dávila ganó la elección especial.",
+    "en": "Rivera Santana resigned to become Secretary of State; Peña Dávila won the special election."
+   },
+   "src": {
+    "name": "Metro, 20-8-2025",
+    "url": "https://www.metro.pr/noticias/2025/08/20/vimarie-pena-davila-comienza-oficialmente-sus-funciones-como-alcaldesa-de-gurabo/"
+   }
+  },
+  "Cataño": {
+   "in": "Hiram Torres Montalvo",
+   "was": "Julio Alicea Vasallo",
+   "party": "PNP",
+   "from": "2026-10-17",
+   "why": {
+    "es": "Alicea Vasallo murió en agosto de 2026; Torres Montalvo ganó la elección especial del 27 de septiembre.",
+    "en": "Alicea Vasallo died in August 2026; Torres Montalvo won the special election of 27 September."
+   },
+   "src": {
+    "name": "Metro, 18-10-2026",
+    "url": "https://www.metro.pr/noticias/2026/10/18/hiram-torres-montalvo-juramenta-como-alcalde-de-catano"
+   }
+  }
+ },
+ "senate": {},
+ "house": {
+  "Distrito Rep. 31": {
+   "Vimarie Peña Dávila": {
+    "in": "Roberto López Román",
+    "party": "PNP",
+    "from": "2025-09-29",
+    "why": {
+     "es": "Peña Dávila dejó el escaño para ocupar la alcaldía de Gurabo; López Román ganó la elección especial del 28 de septiembre de 2025.",
+     "en": "Peña Dávila left the seat to become mayor of Gurabo; López Román won the special election of 28 September 2025."
+    },
+    "src": {
+     "name": "Metro, 29-9-2025",
+     "url": "https://www.metro.pr/noticias/2025/09/29/cee-certifica-a-roberto-lopez-roman-como-nuevo-representante-por-el-distrito-31/"
+    }
+   }
+  }
+ },
+ "atlarge": {
+  "senate": [
+   {
+    "n": "María de Lourdes Santiago Negrón",
+    "party": "PIP"
+   },
+   {
+    "n": "Adrián González Costa",
+    "party": "PIP"
+   },
+   {
+    "n": "Thomas Rivera Schatz",
+    "party": "PNP"
+   },
+   {
+    "n": "Gregorio Matías Rosario",
+    "party": "PNP"
+   },
+   {
+    "n": "Roxanna I. Soto Aguilú",
+    "party": "PNP"
+   },
+   {
+    "n": "Ángel Toledo López",
+    "party": "PNP"
+   },
+   {
+    "n": "José L. Dalmau Santiago",
+    "party": "PPD"
+   },
+   {
+    "n": "Luis Javier Hernández Ortiz",
+    "party": "PPD"
+   },
+   {
+    "n": "José A. Santiago Rivera",
+    "party": "PPD"
+   },
+   {
+    "n": "Ada M. Álvarez Conde",
+    "party": "PPD"
+   },
+   {
+    "n": "Joanne M. Rodríguez Veve",
+    "party": "IND"
+   },
+   {
+    "n": "Eliezer Molina Pérez",
+    "party": "IND"
+   }
+  ],
+  "house": [
+   {
+    "n": "Denis Márquez Lebrón",
+    "party": "PIP"
+   },
+   {
+    "n": "Adriana Gutiérrez Colón",
+    "party": "PIP"
+   },
+   {
+    "n": "Nelie Lebrón Robles",
+    "party": "PIP"
+   },
+   {
+    "n": "Héctor E. Ferrer Santiago",
+    "party": "PPD"
+   },
+   {
+    "n": "Swanny E. Vargas Laureano",
+    "party": "PPD"
+   },
+   {
+    "n": "Ramón Torres Cruz",
+    "party": "PPD"
+   },
+   {
+    "n": "José E. Torres Zamora",
+    "party": "PNP"
+   },
+   {
+    "n": "Tatiana Pérez Ramírez",
+    "party": "PNP"
+   },
+   {
+    "n": "José J. Pérez Cordero",
+    "party": "PNP"
+   },
+   {
+    "n": "Gabriel Rodríguez Aguiló",
+    "party": "PNP"
+   },
+   {
+    "n": "María de Lourdes Ramos Rivera",
+    "party": "PNP"
+   },
+   {
+    "n": "José F. Aponte Hernández",
+    "party": "PNP"
+   },
+   {
+    "n": "Lisie J. Burgos Muñiz",
+    "party": "PD"
+   }
+  ],
+  "src": [
+   {
+    "name": "Senado de Puerto Rico",
+    "url": "https://senado.pr.gov/senadores"
+   },
+   {
+    "name": "Cámara de Representantes",
+    "url": "https://www.camara.pr.gov/representante/"
+   }
+  ]
+ }
+}
