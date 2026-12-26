@@ -1,0 +1,249 @@
+{
+ "id": "ecowas",
+ "founded": "1975-05-28",
+ "ended": null,
+ "hq": "Abuja",
+ "purpose": "The treaty commits members to promote cooperation and integration, leading to an economic union in West Africa, and to maintain economic stability. Its stated aim includes raising living standards.",
+ "purposeSrc": "https://www.ecowas.int/creation-history/",
+ "predecessor": null,
+ "predecessorSrc": null,
+ "statusDefs": {
+  "partner": {
+   "text": "Associate membership, under an agreement signed with the Community.",
+   "src": "https://www.ecowas.int/creation-history/"
+  },
+  "suspended": {
+   "text": "Still a member, but barred from ECOWAS decision-making bodies or institutions.",
+   "src": "https://www.ecowas.int/wp-content/uploads/2025/11/Final-Communique-on-Guinea-Bissau_ENG_251127_220518.pdf"
+  }
+ },
+ "members": [
+  {
+   "n": "Benin",
+   "status": "member",
+   "from": "1975-05-28",
+   "to": null,
+   "as": null,
+   "note": null,
+   "src": "https://www.ecowas.int/creation-history/",
+   "quote": "The Treaty of Lagos was signed by the 15 Heads of State and government of Benin, Burkina Faso, Côte d’Ivoire, The Gambia, Ghana",
+   "wiki": false
+  },
+  {
+   "n": "Burkina Faso",
+   "status": "member",
+   "from": "1975-05-28",
+   "to": "2025-01-29",
+   "as": null,
+   "note": "Withdrawal effective 29 January 2025 (decision of 15 December 2024). The 2022 suspension is not covered here; see gaps.",
+   "src": "https://www.ecowas.int/burkina-faso-mali-and-nigers-withdrawal-from-ecowas-is-now-a-reality/",
+   "quote": "Burkina Faso, Mali and Niger will no longer be members of the Economic Community of West African States (ECOWAS) as of Wednesday January 29, 2025.",
+   "wiki": false
+  },
+  {
+   "n": "Cabo Verde",
+   "status": "member",
+   "from": "1977",
+   "to": null,
+   "as": null,
+   "note": "Joined in 1977, per the ECOWAS history page; no day given.",
+   "src": "https://www.ecowas.int/creation-history/",
+   "quote": "Cabo Verde joined the union in 1977.",
+   "wiki": false
+  },
+  {
+   "n": "Côte d'Ivoire",
+   "status": "member",
+   "from": "1975-05-28",
+   "to": null,
+   "as": null,
+   "note": null,
+   "src": "https://www.ecowas.int/creation-history/",
+   "quote": "The Treaty of Lagos was signed by the 15 Heads of State and government of Benin, Burkina Faso, Côte d’Ivoire, The Gambia, Ghana",
+   "wiki": false
+  },
+  {
+   "n": "Gambia",
+   "status": "member",
+   "from": "1975-05-28",
+   "to": null,
+   "as": null,
+   "note": null,
+   "src": "https://www.ecowas.int/creation-history/",
+   "quote": "The Treaty of Lagos was signed by the 15 Heads of State and government of Benin, Burkina Faso, Côte d’Ivoire, The Gambia, Ghana",
+   "wiki": false
+  },
+  {
+   "n": "Ghana",
+   "status": "member",
+   "from": "1975-05-28",
+   "to": null,
+   "as": null,
+   "note": null,
+   "src": "https://www.ecowas.int/creation-history/",
+   "quote": "The Treaty of Lagos was signed by the 15 Heads of State and government of Benin, Burkina Faso, Côte d’Ivoire, The Gambia, Ghana",
+   "wiki": false
+  },
+  {
+   "n": "Guinea",
+   "status": "member",
+   "from": "1975-05-28",
+   "to": null,
+   "as": null,
+   "note": "Status after the 2021 coup not checked in this run; see gaps.",
+   "src": "https://www.ecowas.int/creation-history/",
+   "quote": "Guinea, Guinea Bissau, Liberia, Mali, Mauritania, Niger, Nigeria, Sierra Leone, Sénégal and Togo",
+   "wiki": false
+  },
+  {
+   "n": "Guinea-Bissau",
+   "status": "member",
+   "from": "1975-05-28",
+   "to": "2025-11-27",
+   "as": null,
+   "note": "Suspended from decision-making bodies from 27 November 2025 (next row). The 2012 to 2014 period is not checked; see gaps.",
+   "src": "https://www.ecowas.int/creation-history/",
+   "quote": "Guinea, Guinea Bissau, Liberia, Mali, Mauritania, Niger, Nigeria, Sierra Leone, Sénégal and Togo",
+   "wiki": false
+  },
+  {
+   "n": "Guinea-Bissau",
+   "status": "suspended",
+   "from": "2025-11-27",
+   "to": null,
+   "as": null,
+   "note": "Suspended from all ECOWAS decision-making bodies until constitutional order is restored. No lifting found in the sources read.",
+   "src": "https://www.ecowas.int/wp-content/uploads/2025/11/Final-Communique-on-Guinea-Bissau_ENG_251127_220518.pdf",
+   "quote": "to suspend Guinea-Bissau from all ECOWAS decision-making bodies until",
+   "wiki": false
+  },
+  {
+   "n": "Liberia",
+   "status": "member",
+   "from": "1975-05-28",
+   "to": null,
+   "as": null,
+   "note": null,
+   "src": "https://www.ecowas.int/creation-history/",
+   "quote": "Guinea, Guinea Bissau, Liberia, Mali, Mauritania, Niger, Nigeria, Sierra Leone, Sénégal and Togo",
+   "wiki": false
+  },
+  {
+   "n": "Mali",
+   "status": "member",
+   "from": "1975-05-28",
+   "to": "2021-05-30",
+   "as": null,
+   "note": "Suspended from ECOWAS institutions by the 30 May 2021 summit (next row). The 2020 position is not checked; see gaps.",
+   "src": "https://www.ecowas.int/creation-history/",
+   "quote": "Guinea, Guinea Bissau, Liberia, Mali, Mauritania, Niger, Nigeria, Sierra Leone, Sénégal and Togo",
+   "wiki": false
+  },
+  {
+   "n": "Mali",
+   "status": "suspended",
+   "from": "2021-05-30",
+   "to": "2025-01-29",
+   "as": null,
+   "note": "Ended with the withdrawal of Burkina Faso, Mali and Niger, effective 29 January 2025.",
+   "src": "https://www.ecowas.int/communique-extraordinary-summit-on-the-political-situation-in-mali/",
+   "quote": "Decide to suspend Mali from ECOWAS Institutions in line with ECOWAS provisions",
+   "wiki": false
+  },
+  {
+   "n": "Mauritania",
+   "status": "member",
+   "from": "1975-05-28",
+   "to": "2000-12",
+   "as": null,
+   "note": "Withdrew in December 2000; no day given.",
+   "src": "https://www.ecowas.int/creation-history/",
+   "quote": "The only Arabic-speaking Member Mauritania withdrew in December 2000.",
+   "wiki": false
+  },
+  {
+   "n": "Mauritania",
+   "status": "partner",
+   "from": "2017-08",
+   "to": null,
+   "as": null,
+   "note": "Associate-membership agreement signed in August 2017; the page gives no entry-into-force date.",
+   "src": "https://www.ecowas.int/creation-history/",
+   "quote": "Mauritania recently signed a new associate-membership agreement in August 2017.",
+   "wiki": false
+  },
+  {
+   "n": "Niger",
+   "status": "member",
+   "from": "1975-05-28",
+   "to": "2025-01-29",
+   "as": null,
+   "note": "Withdrawal effective 29 January 2025. Sanctions imposed after the 2023 coup are not counted here as a suspension; see gaps.",
+   "src": "https://www.ecowas.int/burkina-faso-mali-and-nigers-withdrawal-from-ecowas-is-now-a-reality/",
+   "quote": "Burkina Faso, Mali and Niger will no longer be members of the Economic Community of West African States (ECOWAS) as of Wednesday January 29, 2025.",
+   "wiki": false
+  },
+  {
+   "n": "Nigeria",
+   "status": "member",
+   "from": "1975-05-28",
+   "to": null,
+   "as": null,
+   "note": null,
+   "src": "https://www.ecowas.int/creation-history/",
+   "quote": "Guinea, Guinea Bissau, Liberia, Mali, Mauritania, Niger, Nigeria, Sierra Leone, Sénégal and Togo",
+   "wiki": false
+  },
+  {
+   "n": "Senegal",
+   "status": "member",
+   "from": "1975-05-28",
+   "to": null,
+   "as": null,
+   "note": null,
+   "src": "https://www.ecowas.int/creation-history/",
+   "quote": "Guinea, Guinea Bissau, Liberia, Mali, Mauritania, Niger, Nigeria, Sierra Leone, Sénégal and Togo",
+   "wiki": false
+  },
+  {
+   "n": "Sierra Leone",
+   "status": "member",
+   "from": "1975-05-28",
+   "to": null,
+   "as": null,
+   "note": null,
+   "src": "https://www.ecowas.int/creation-history/",
+   "quote": "Guinea, Guinea Bissau, Liberia, Mali, Mauritania, Niger, Nigeria, Sierra Leone, Sénégal and Togo",
+   "wiki": false
+  },
+  {
+   "n": "Togo",
+   "status": "member",
+   "from": "1975-05-28",
+   "to": null,
+   "as": null,
+   "note": null,
+   "src": "https://www.ecowas.int/creation-history/",
+   "quote": "Guinea, Guinea Bissau, Liberia, Mali, Mauritania, Niger, Nigeria, Sierra Leone, Sénégal and Togo",
+   "wiki": false
+  }
+ ],
+ "unmapped": [],
+ "treaties": [],
+ "psc": [],
+ "officialCount": 12,
+ "officialCountSrc": "https://www.ecowas.int/creation-history/",
+ "sources": [
+  "https://www.ecowas.int/creation-history/",
+  "https://www.ecowas.int/burkina-faso-mali-and-nigers-withdrawal-from-ecowas-is-now-a-reality/",
+  "https://www.ecowas.int/wp-content/uploads/2025/11/Final-Communique-on-Guinea-Bissau_ENG_251127_220518.pdf",
+  "https://www.ecowas.int/communique-extraordinary-summit-on-the-political-situation-in-mali/",
+  "https://ecowas.int/wp-content/uploads/2023/07/Final-Communique_Extra-Summit-on-Niger.pdf",
+  "https://www.ecowas.int/member-states/"
+ ],
+ "changes": [
+  "new file: built from the ECOWAS history page and ECOWAS statements, no current data"
+ ],
+ "gaps": "Not sourced in this run: (1) Guinea: the 2021 suspension and any lifting; the row runs as member. The ECOWAS page for the 2021 summit links a PDF that returned 404. (2) Guinea-Bissau: the 2012 to 2014 suspension; the member row runs through it. No lifting after 27 November 2025 was found in the sources read, so the suspension is shown open. (3) Burkina Faso: the 2022 suspensions; the ECOWAS PDF links returned 404, so the row runs as member to withdrawal. (4) Mali: the 2020 suspension is not opened; the 2021 row starts from the 30 May 2021 summit communique. (5) Mauritania: no day given for the December 2000 withdrawal; the associate agreement has no entry-into-force date. (6) Niger: the 30 July 2023 communique lists sanctions, but no suspension from membership; the row runs as member. (7) The 1975 founders are the 15 signatories of the Treaty of Lagos, which the history page calls founding; 28 May 1975 is the signing date. (8) Count: the history page lists 12 current members, one of them (Guinea-Bissau) suspended, so the validator counts 11 members and warns. (9) Contradiction on the organisation's own pages: the member states page says 'fifteen member countries' while it lists 12 and its footer says 12 Member States. The withdrawal decision date of 15 December 2024 comes from the withdrawal article. No websites refused.",
+ "checked": "2026-12-26"
+}

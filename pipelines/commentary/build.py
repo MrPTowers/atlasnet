@@ -10,7 +10,7 @@ import sys
 from datetime import date
 
 P = 'pipelines/commentary/'
-KINDS = ('conflicts', 'alliances', 'politics', 'economy', 'bases', 'sanctions', 'unvotes')
+KINDS = ('conflicts', 'alliances', 'politics', 'economy', 'bases', 'sanctions', 'unvotes', 'orgs')
 SLUG = {'politics': 'gov-', 'economy': 'eco-', 'bases': 'bases-', 'sanctions': 'sanc-', 'unvotes': 'un-'}
 D = sys.argv[sys.argv.index('--date') + 1] if '--date' in sys.argv else date.today().isoformat()
 TH = json.load(open(P + 'theory.json'))

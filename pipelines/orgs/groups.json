@@ -1,0 +1,233 @@
+[
+ {
+  "id": "brics",
+  "set": "south",
+  "name": "BRICS",
+  "full": "BRICS",
+  "colour": "#ff7a3d"
+ },
+ {
+  "id": "g77",
+  "set": "south",
+  "name": "G77",
+  "full": "Group of 77",
+  "colour": "#c9a04a"
+ },
+ {
+  "id": "eaeu",
+  "set": "south",
+  "name": "Eurasian Economic Union",
+  "full": "Eurasian Economic Union",
+  "colour": "#5fd08a"
+ },
+ {
+  "id": "aiib",
+  "set": "south",
+  "name": "AIIB",
+  "full": "Asian Infrastructure Investment Bank",
+  "colour": "#e8598b"
+ },
+ {
+  "id": "ndb",
+  "set": "south",
+  "name": "New Development Bank",
+  "full": "New Development Bank (BRICS bank)",
+  "colour": "#ffc24d"
+ },
+ {
+  "id": "imf",
+  "set": "finance",
+  "name": "IMF",
+  "full": "International Monetary Fund",
+  "colour": "#6fa8ff"
+ },
+ {
+  "id": "wb",
+  "set": "finance",
+  "name": "World Bank",
+  "full": "International Bank for Reconstruction and Development",
+  "colour": "#4fd0e0"
+ },
+ {
+  "id": "wto",
+  "set": "finance",
+  "name": "WTO",
+  "full": "World Trade Organization",
+  "colour": "#9b8cff"
+ },
+ {
+  "id": "oecd",
+  "set": "finance",
+  "name": "OECD",
+  "full": "Organisation for Economic Co-operation and Development",
+  "colour": "#7fe0c0"
+ },
+ {
+  "id": "g7",
+  "set": "finance",
+  "name": "G7",
+  "full": "Group of Seven",
+  "colour": "#3d8bff"
+ },
+ {
+  "id": "g20",
+  "set": "finance",
+  "name": "G20",
+  "full": "Group of Twenty",
+  "colour": "#b0c4de"
+ },
+ {
+  "id": "eu",
+  "set": "regional",
+  "name": "European Union",
+  "full": "European Union",
+  "colour": "#ffd84a"
+ },
+ {
+  "id": "euro",
+  "set": "regional",
+  "name": "Eurozone",
+  "full": "Euro area",
+  "colour": "#5b7cff"
+ },
+ {
+  "id": "efta",
+  "set": "regional",
+  "name": "EFTA",
+  "full": "European Free Trade Association",
+  "colour": "#8fd3ff"
+ },
+ {
+  "id": "usmca",
+  "set": "regional",
+  "name": "USMCA",
+  "full": "United States–Mexico–Canada Agreement (NAFTA until 2020)",
+  "colour": "#ff6f91"
+ },
+ {
+  "id": "mercosur",
+  "set": "regional",
+  "name": "Mercosur",
+  "full": "Southern Common Market",
+  "colour": "#38c6b4"
+ },
+ {
+  "id": "pacall",
+  "set": "regional",
+  "name": "Pacific Alliance",
+  "full": "Pacific Alliance",
+  "colour": "#a5e65a"
+ },
+ {
+  "id": "can",
+  "set": "regional",
+  "name": "Andean Community",
+  "full": "Andean Community",
+  "colour": "#e39bff"
+ },
+ {
+  "id": "caricom",
+  "set": "regional",
+  "name": "CARICOM",
+  "full": "Caribbean Community",
+  "colour": "#ffa36b"
+ },
+ {
+  "id": "asean",
+  "set": "regional",
+  "name": "ASEAN",
+  "full": "Association of Southeast Asian Nations",
+  "colour": "#f25f5c"
+ },
+ {
+  "id": "rcep",
+  "set": "regional",
+  "name": "RCEP",
+  "full": "Regional Comprehensive Economic Partnership",
+  "colour": "#d0e85a"
+ },
+ {
+  "id": "cptpp",
+  "set": "regional",
+  "name": "CPTPP",
+  "full": "Comprehensive and Progressive Agreement for Trans-Pacific Partnership",
+  "colour": "#6fe3a1"
+ },
+ {
+  "id": "afcfta",
+  "set": "regional",
+  "name": "African free trade area",
+  "full": "African Continental Free Trade Area",
+  "colour": "#4bbf5a"
+ },
+ {
+  "id": "ecowas",
+  "set": "regional",
+  "name": "ECOWAS",
+  "full": "Economic Community of West African States",
+  "colour": "#c6ff6b"
+ },
+ {
+  "id": "sadc",
+  "set": "regional",
+  "name": "SADC",
+  "full": "Southern African Development Community",
+  "colour": "#58b0a0"
+ },
+ {
+  "id": "eac",
+  "set": "regional",
+  "name": "East African Community",
+  "full": "East African Community",
+  "colour": "#f0b45a"
+ },
+ {
+  "id": "gcc",
+  "set": "regional",
+  "name": "Gulf Cooperation Council",
+  "full": "Cooperation Council for the Arab States of the Gulf",
+  "colour": "#d9a7a0"
+ },
+ {
+  "id": "opec",
+  "set": "money",
+  "name": "OPEC",
+  "full": "Organization of the Petroleum Exporting Countries",
+  "colour": "#e0a030"
+ },
+ {
+  "id": "opecplus",
+  "set": "money",
+  "name": "OPEC+",
+  "full": "OPEC and the Declaration of Cooperation countries",
+  "colour": "#b5651d"
+ },
+ {
+  "id": "gecf",
+  "set": "money",
+  "name": "Gas exporters’ forum",
+  "full": "Gas Exporting Countries Forum",
+  "colour": "#70c8ff"
+ },
+ {
+  "id": "cfaw",
+  "set": "money",
+  "name": "CFA franc (West Africa)",
+  "full": "West African Economic and Monetary Union",
+  "colour": "#ff9ecb"
+ },
+ {
+  "id": "cfac",
+  "set": "money",
+  "name": "CFA franc (Central Africa)",
+  "full": "Economic and Monetary Community of Central Africa",
+  "colour": "#b48cff"
+ },
+ {
+  "id": "comecon",
+  "set": "historic",
+  "name": "Comecon",
+  "full": "Council for Mutual Economic Assistance",
+  "colour": "#e04848"
+ }
+]

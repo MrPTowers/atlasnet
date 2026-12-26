@@ -1,0 +1,120 @@
+{
+ "id": "eac",
+ "founded": "2000-07-07",
+ "ended": null,
+ "hq": "Arusha",
+ "purpose": "Members agreed to a customs union, a common market and deeper political and economic integration, with a shared treaty framework.",
+ "purposeSrc": "https://en.wikipedia.org/wiki/East_African_Community",
+ "predecessor": "East African Community (1967-1977)",
+ "predecessorSrc": "https://en.wikipedia.org/wiki/East_African_Community",
+ "statusDefs": {},
+ "members": [
+  {
+   "n": "Kenya",
+   "status": "member",
+   "from": "2000-07-07",
+   "to": null,
+   "note": "Present EAC's treaty came into force 7 July 2000; the 1999 treaty was signed 30 November 1999.",
+   "src": "https://en.wikipedia.org/wiki/East_African_Community",
+   "quote": "It came into force on 7 July 2000",
+   "wiki": true
+  },
+  {
+   "n": "Tanzania",
+   "status": "member",
+   "from": "2000-07-07",
+   "to": null,
+   "note": "Present EAC's treaty came into force 7 July 2000 (original member).",
+   "src": "https://en.wikipedia.org/wiki/East_African_Community",
+   "quote": "It came into force on 7 July 2000",
+   "wiki": true
+  },
+  {
+   "n": "Uganda",
+   "status": "member",
+   "from": "2000-07-07",
+   "to": null,
+   "note": "Present EAC's treaty came into force 7 July 2000 (original member).",
+   "src": "https://en.wikipedia.org/wiki/East_African_Community",
+   "quote": "It came into force on 7 July 2000",
+   "wiki": true
+  },
+  {
+   "n": "Burundi",
+   "status": "member",
+   "from": "2009-07-06",
+   "to": null,
+   "note": "Joined 6 July 2009 per Wikipedia; Wikipedia's source is not an official EAC page.",
+   "src": "https://en.wikipedia.org/wiki/East_African_Community",
+   "quote": "Burundi and Rwanda joined the EAC on 6 July 2009.",
+   "wiki": true
+  },
+  {
+   "n": "Rwanda",
+   "status": "member",
+   "from": "2009-07-06",
+   "to": null,
+   "note": "Joined 6 July 2009 per Wikipedia; Wikipedia's source is not an official EAC page.",
+   "src": "https://en.wikipedia.org/wiki/East_African_Community",
+   "quote": "Burundi and Rwanda joined the EAC on 6 July 2009.",
+   "wiki": true
+  },
+  {
+   "n": "DR Congo",
+   "status": "member",
+   "from": "2022-03-29",
+   "to": null,
+   "note": "Heads of State approved the admission on this date (Wikipedia); the effective date of accession is not separately sourced.",
+   "src": "https://en.wikipedia.org/wiki/East_African_Community",
+   "quote": "approve the admission on 29 March 2022",
+   "wiki": true
+  },
+  {
+   "n": "South Sudan",
+   "status": "member",
+   "from": "2016-04",
+   "to": null,
+   "note": "Approved March 2016; treaty of accession signed April 2016 (Wikipedia). The day it took effect is not sourced.",
+   "src": "https://en.wikipedia.org/wiki/East_African_Community",
+   "quote": "signed a treaty of accession in April 2016",
+   "wiki": true
+  },
+  {
+   "n": "Somalia",
+   "status": "member",
+   "from": "2024-03-04",
+   "to": null,
+   "note": "Deposited instruments of ratification on 4 March 2024, becoming the eighth member (Wikipedia). Parliament endorsed the treaty on 10 February 2024.",
+   "src": "https://en.wikipedia.org/wiki/East_African_Community",
+   "quote": "deposited its instruments of ratification on 4 March 2024",
+   "wiki": true
+  }
+ ],
+ "unmapped": [],
+ "treaties": [
+  {
+   "name": "Treaty for the Establishment of the East African Community",
+   "signed": "1999-11-30",
+   "inForce": "2000-07-07",
+   "ended": null,
+   "partners": [
+    "Kenya",
+    "Tanzania",
+    "Uganda"
+   ],
+   "note": "Signed 30 November 1999 by the three original members, in force 7 July 2000.",
+   "src": "https://en.wikipedia.org/wiki/East_African_Community"
+  }
+ ],
+ "psc": [],
+ "officialCount": null,
+ "officialCountSrc": null,
+ "sources": [
+  "https://en.wikipedia.org/wiki/East_African_Community"
+ ],
+ "changes": [
+  "Built from Wikipedia; `current` was not given for this job. The official EAC site refused plain curl (403) and was not used."
+ ],
+ "gaps": "officialCount is null: the official EAC site refused plain curl with 403, and the member-state pages checked returned 404, so no official count was read. All rows come from Wikipedia (wiki: true); no official EAC or government page was opened for membership. Exact effective days for South Sudan and DR Congo are not sourced. Somalia's date is the deposit of instruments as reported on Wikipedia. Wikipedia's own cited sources for the EAC accessions were not opened. The 1967 to 1977 predecessor is named only.",
+ "checked": "2026-12-26"
+}

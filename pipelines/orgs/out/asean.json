@@ -1,0 +1,163 @@
+{
+ "id": "asean",
+ "founded": "1967-08-08",
+ "ended": null,
+ "hq": "Jakarta",
+ "purpose": "The members set up ASEAN in 1967 and signed a binding charter in 2008. Its work has moved from political cooperation towards economic development and non-interference in the region.",
+ "purposeSrc": "https://en.wikipedia.org/wiki/ASEAN",
+ "predecessor": "Association of Southeast Asia (ASA)",
+ "predecessorSrc": "https://en.wikipedia.org/wiki/ASEAN",
+ "statusDefs": {
+  "observer": {
+   "text": "Observer state: a state that has observer status in ASEAN and is seeking accession.",
+   "src": "https://en.wikipedia.org/wiki/ASEAN"
+  }
+ },
+ "members": [
+  {
+   "n": "Brunei",
+   "status": "member",
+   "from": "1984-01-07",
+   "to": null,
+   "as": null,
+   "note": null,
+   "src": "https://en.wikipedia.org/wiki/ASEAN",
+   "wiki": true,
+   "quote": "Brunei Darussalam January 7, 1984"
+  },
+  {
+   "n": "Cambodia",
+   "status": "member",
+   "from": "1999-04-30",
+   "to": null,
+   "as": null,
+   "note": null,
+   "src": "https://en.wikipedia.org/wiki/ASEAN",
+   "wiki": true,
+   "quote": "Cambodia April 30, 1999"
+  },
+  {
+   "n": "Indonesia",
+   "status": "member",
+   "from": "1967-08-08",
+   "to": null,
+   "as": null,
+   "note": "One of the five foreign ministers who signed the ASEAN Declaration.",
+   "src": "https://en.wikipedia.org/wiki/ASEAN",
+   "wiki": true,
+   "quote": "Indonesia August 8, 1967"
+  },
+  {
+   "n": "Laos",
+   "status": "member",
+   "from": "1997-07-23",
+   "to": null,
+   "as": null,
+   "note": null,
+   "src": "https://en.wikipedia.org/wiki/ASEAN",
+   "wiki": true,
+   "quote": "Laos July 23, 1997"
+  },
+  {
+   "n": "Malaysia",
+   "status": "member",
+   "from": "1967-08-08",
+   "to": null,
+   "as": null,
+   "note": "One of the five foreign ministers who signed the ASEAN Declaration.",
+   "src": "https://en.wikipedia.org/wiki/ASEAN",
+   "wiki": true,
+   "quote": "Malaysia August 8, 1967"
+  },
+  {
+   "n": "Myanmar",
+   "status": "member",
+   "from": "1997-07-23",
+   "to": null,
+   "as": null,
+   "note": null,
+   "src": "https://en.wikipedia.org/wiki/ASEAN",
+   "wiki": true,
+   "quote": "Myanmar July 23, 1997"
+  },
+  {
+   "n": "Philippines",
+   "status": "member",
+   "from": "1967-08-08",
+   "to": null,
+   "as": null,
+   "note": "One of the five foreign ministers who signed the ASEAN Declaration.",
+   "src": "https://en.wikipedia.org/wiki/ASEAN",
+   "wiki": true,
+   "quote": "Philippines August 8, 1967"
+  },
+  {
+   "n": "Singapore",
+   "status": "member",
+   "from": "1967-08-08",
+   "to": null,
+   "as": null,
+   "note": "One of the five foreign ministers who signed the ASEAN Declaration.",
+   "src": "https://en.wikipedia.org/wiki/ASEAN",
+   "wiki": true,
+   "quote": "Singapore August 8, 1967"
+  },
+  {
+   "n": "Thailand",
+   "status": "member",
+   "from": "1967-08-08",
+   "to": null,
+   "as": null,
+   "note": "One of the five foreign ministers who signed the ASEAN Declaration.",
+   "src": "https://en.wikipedia.org/wiki/ASEAN",
+   "wiki": true,
+   "quote": "Thailand August 8, 1967"
+  },
+  {
+   "n": "Timor-Leste",
+   "status": "member",
+   "from": "2025-10-26",
+   "to": null,
+   "as": null,
+   "note": "First summit as a full member in 2026 (per the source).",
+   "src": "https://en.wikipedia.org/wiki/ASEAN",
+   "wiki": true,
+   "quote": "Timor-Leste October 26, 2025"
+  },
+  {
+   "n": "Vietnam",
+   "status": "member",
+   "from": "1995-07-28",
+   "to": null,
+   "as": null,
+   "note": null,
+   "src": "https://en.wikipedia.org/wiki/ASEAN",
+   "wiki": true,
+   "quote": "Vietnam July 28, 1995"
+  },
+  {
+   "n": "Papua New Guinea",
+   "status": "observer",
+   "from": "1976",
+   "to": null,
+   "as": null,
+   "note": "Observer; seeking accession (per the source).",
+   "src": "https://en.wikipedia.org/wiki/ASEAN",
+   "wiki": true,
+   "quote": "Accession of Papua New Guinea to ASEAN (observer status since 1976)"
+  }
+ ],
+ "unmapped": [],
+ "treaties": [],
+ "psc": [],
+ "officialCount": 11,
+ "officialCountSrc": "https://en.wikipedia.org/wiki/ASEAN",
+ "sources": [
+  "https://en.wikipedia.org/wiki/ASEAN"
+ ],
+ "changes": [
+  "new file"
+ ],
+ "gaps": "asean.org refused the connection (Sucuri firewall, 403), so every row rests on the English Wikipedia article (checked 2026-12-26). Myanmar: the instruction to note that it is barred from sending political representatives is not in the article; left without a note until a source is found (the Five-Point Consensus / 2021 coup pages were not reachable: Wikipedia returned 404 and rate-limited). Owner decision: whether Myanmar's bar should be a status or a note.",
+ "checked": "2026-12-26"
+}

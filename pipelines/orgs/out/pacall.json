@@ -1,0 +1,90 @@
+{
+ "id": "pacall",
+ "founded": "2011-04-28",
+ "ended": null,
+ "hq": "Santiago",
+ "purpose": "The members agreed to reduce trade barriers and to deepen economic and regional integration, including a joint stock-market and trade-facilitation agenda.",
+ "purposeSrc": "https://en.wikipedia.org/wiki/Pacific_Alliance",
+ "predecessor": null,
+ "predecessorSrc": null,
+ "statusDefs": {
+  "partner": {
+   "text": "Associated state of the Pacific Alliance, following a free trade agreement with the alliance.",
+   "src": "https://en.wikipedia.org/wiki/Pacific_Alliance"
+  }
+ },
+ "members": [
+  {
+   "n": "Chile",
+   "status": "member",
+   "from": "2015-07-20",
+   "to": null,
+   "as": null,
+   "note": "Declaration of Lima 28 April 2011; Framework Agreement signed 6 June 2012, in force 20 July 2015 (Wikipedia infobox). Start date is the entry into force.",
+   "src": "https://es.wikipedia.org/wiki/Alianza_del_Pac%C3%ADfico",
+   "wiki": true,
+   "quote": "6 de junio de 2012 20 de julio de 2015"
+  },
+  {
+   "n": "Colombia",
+   "status": "member",
+   "from": "2015-07-20",
+   "to": null,
+   "as": null,
+   "note": "Declaration of Lima 28 April 2011; Framework Agreement signed 6 June 2012, in force 20 July 2015 (Wikipedia infobox). Start date is the entry into force.",
+   "src": "https://es.wikipedia.org/wiki/Alianza_del_Pac%C3%ADfico",
+   "wiki": true,
+   "quote": "6 de junio de 2012 20 de julio de 2015"
+  },
+  {
+   "n": "Mexico",
+   "status": "member",
+   "from": "2015-07-20",
+   "to": null,
+   "as": null,
+   "note": "Declaration of Lima 28 April 2011; Framework Agreement signed 6 June 2012, in force 20 July 2015 (Wikipedia infobox). Start date is the entry into force.",
+   "src": "https://es.wikipedia.org/wiki/Alianza_del_Pac%C3%ADfico",
+   "wiki": true,
+   "quote": "6 de junio de 2012 20 de julio de 2015"
+  },
+  {
+   "n": "Peru",
+   "status": "member",
+   "from": "2015-07-20",
+   "to": null,
+   "as": null,
+   "note": "Declaration of Lima 28 April 2011; Framework Agreement signed 6 June 2012, in force 20 July 2015 (Wikipedia infobox). Start date is the entry into force.",
+   "src": "https://es.wikipedia.org/wiki/Alianza_del_Pac%C3%ADfico",
+   "wiki": true,
+   "quote": "6 de junio de 2012 20 de julio de 2015"
+  },
+  {
+   "n": "Singapore",
+   "status": "partner",
+   "from": "2022-01-26",
+   "to": null,
+   "as": null,
+   "note": "Associated state. The date given is the signing of the first collective free trade agreement with the alliance, not the associate decision; the associate decision date is not in this file.",
+   "src": "https://en.wikipedia.org/wiki/Pacific_Alliance",
+   "wiki": true,
+   "quote": "On 26 January 2022, the Pacific Alliance signed its first collective free trade agreement"
+  }
+ ],
+ "unmapped": [],
+ "treaties": [],
+ "psc": [],
+ "officialCount": 4,
+ "officialCountSrc": "https://alianzapacifico.net/",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Pacific_Alliance",
+  "https://es.wikipedia.org/wiki/Alianza_del_Pac%C3%ADfico",
+  "https://alianzapacifico.net/",
+  "https://alianzapacifico.net/estados-observadores/",
+  "https://alianzapacifico.net/estado-asociado/"
+ ],
+ "changes": [
+  "new file"
+ ],
+ "gaps": "The official site pages read (alianzapacifico.net) load their lists by script, so the member and associate lists and dates come from Wikipedia (wiki:true). Observer states are left out: the official observers page states 64 observers only in an image file name, and the names are not in readable text. Candidate associates (Australia, Canada, Costa Rica, Ecuador, El Salvador, Guatemala, New Zealand, Panama, United States) are not included as they are not a formal tier in this file. The associate-state decision date for Singapore is not sourced.",
+ "checked": "2026-12-26"
+}

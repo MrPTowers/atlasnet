@@ -1,0 +1,98 @@
+{
+ "id": "mercosur",
+ "founded": "1991-03-26",
+ "ended": null,
+ "hq": "Montevideo",
+ "purpose": "The members agreed a free trade zone and common market, with free movement of goods, services and productive factors and the removal of customs duties between them.",
+ "purposeSrc": "https://en.wikipedia.org/wiki/Mercosur",
+ "predecessor": null,
+ "predecessorSrc": null,
+ "statusDefs": {
+  "suspended": {
+   "text": "Still a member on paper but barred from, or formally frozen in, its participation (Venezuela, from 1 December 2016).",
+   "src": "https://en.wikipedia.org/wiki/Mercosur"
+  }
+ },
+ "members": [
+  {
+   "n": "Argentina",
+   "status": "member",
+   "from": "1991-03-26",
+   "to": null,
+   "as": null,
+   "note": "Founding member. The Treaty of Asunción is dated 26 March 1991; its entry-into-force day is not in this file.",
+   "src": "https://en.wikipedia.org/wiki/Mercosur",
+   "wiki": true,
+   "quote": "Treaty of Asunción 26 March 1991"
+  },
+  {
+   "n": "Brazil",
+   "status": "member",
+   "from": "1991-03-26",
+   "to": null,
+   "as": null,
+   "note": "Founding member. The Treaty of Asunción is dated 26 March 1991; its entry-into-force day is not in this file.",
+   "src": "https://en.wikipedia.org/wiki/Mercosur",
+   "wiki": true,
+   "quote": "Treaty of Asunción 26 March 1991"
+  },
+  {
+   "n": "Paraguay",
+   "status": "member",
+   "from": "1991-03-26",
+   "to": null,
+   "as": null,
+   "note": "Founding member. The Treaty of Asunción is dated 26 March 1991. Wikipedia reports a suspension decreed on 29 June 2012; its exact dates are not in this file, so no suspended period is recorded here.",
+   "src": "https://en.wikipedia.org/wiki/Mercosur",
+   "wiki": true,
+   "quote": "Treaty of Asunción 26 March 1991"
+  },
+  {
+   "n": "Uruguay",
+   "status": "member",
+   "from": "1991-03-26",
+   "to": null,
+   "as": null,
+   "note": "Founding member. The Treaty of Asunción is dated 26 March 1991; its entry-into-force day is not in this file.",
+   "src": "https://en.wikipedia.org/wiki/Mercosur",
+   "wiki": true,
+   "quote": "Treaty of Asunción 26 March 1991"
+  },
+  {
+   "n": "Venezuela",
+   "status": "suspended",
+   "from": "2016-12-01",
+   "to": null,
+   "as": null,
+   "note": "Full member, suspended from 1 December 2016 (Wikipedia). Its earlier full-membership start is not in this file. The suspension was disputed.",
+   "src": "https://en.wikipedia.org/wiki/Mercosur",
+   "wiki": true,
+   "quote": "Venezuela is a full member but has been suspended since 1 December 2016"
+  },
+  {
+   "n": "Bolivia",
+   "status": "member",
+   "from": "2024-07-08",
+   "to": null,
+   "as": null,
+   "note": "Accession protocol signed 7 December 2012; full member on 8 July 2024 after ratifications (Wikipedia). Earlier associate period not in this file.",
+   "src": "https://en.wikipedia.org/wiki/Mercosur",
+   "wiki": true,
+   "quote": "Bolivia became a newest full member state on 8 July 2024"
+  }
+ ],
+ "unmapped": [],
+ "treaties": [],
+ "psc": [],
+ "officialCount": null,
+ "officialCountSrc": null,
+ "sources": [
+  "https://en.wikipedia.org/wiki/Mercosur",
+  "https://www.mercosur.int/en/"
+ ],
+ "changes": [
+  "new file"
+ ],
+ "gaps": "mercosur.int refused plain curl (403), so the group's own list could not be read; all rows rest on Wikipedia (wiki:true) and officialCount is left null. Associate states (Chile, Colombia, Ecuador, Guyana, Panama, Peru, Suriname) are left out: no dated source was readable. Paraguay's 2012 suspension dates and Venezuela's full-membership start are not sourced here. Argentine, Uruguayan and Brazilian government pages refused or required a captcha (gov.br, argentina.gob.ar, infoleg.gob.ar).",
+ "checked": "2026-12-26"
+}

@@ -1,6 +1,6 @@
 # Handoff: where ATLAS (socialist edition) stands
 
-Written 2026-12-24, so that a new chat can go on without the old one. `CLAUDE.md` holds the lasting rules; this file only the current state. Update it, or empty it, when it is out of date.
+Written 2026-12-24, last updated 2026-12-26, so that a new chat can go on without the old one. `CLAUDE.md` holds the lasting rules; this file only the current state. Update it, or empty it, when it is out of date.
 
 ## State
 
@@ -18,11 +18,15 @@ Written 2026-12-24, so that a new chat can go on without the old one. `CLAUDE.md
 
 The politics run lists commentary texts that no longer fit the government in office. They are rewritten in a chat with MrPTowers, by `pipelines/commentary/POSITIONS.md`.
 
+Next work in a chat, already agreed:
+
+- **Commentary for Economic blocs**: the mode is live with an empty slot. Agree the positions with MrPTowers first, then write the texts (kind `orgs`, keyed by organisation id, plus `overview`).
+- **A separate page about Puerto Rico only** ([issue 21](https://github.com/MrPTowers/atlasnet/issues/21)): in the backlog, not started.
+
 ## Offered, not decided
 
 Ask MrPTowers before starting any of these:
 
-- **Economic organisations** globe mode (reuses the Alliances engine): the last planned phase.
 - A scheduled refresh for the policy rates that aren't from the BIS.
 - Deleting the first-generation policy-rate files (`pipelines/economy/make_rate_jobs.py`, `RATES.md`, `unions_to_extra.py`).
 - A refresh for Sanctions and UN votes (#20): the UN Library's newest file names have to be read in a browser.

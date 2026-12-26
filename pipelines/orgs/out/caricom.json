@@ -1,0 +1,288 @@
+{
+ "id": "caricom",
+ "founded": "1973-07-04",
+ "ended": null,
+ "hq": "Georgetown",
+ "purpose": "The members agreed to promote economic integration and cooperation, share its benefits equitably and coordinate foreign policy.",
+ "purposeSrc": "https://en.wikipedia.org/wiki/CARICOM",
+ "predecessor": null,
+ "predecessorSrc": null,
+ "statusDefs": {
+  "partner": {
+   "text": "Associate member: a territory or state with a formal associate tier in CARICOM, not a full member.",
+   "src": "https://en.wikipedia.org/wiki/CARICOM"
+  },
+  "suspended": {
+   "text": "Still a member on paper, but its participation was effectively suspended.",
+   "src": "https://en.wikipedia.org/wiki/CARICOM"
+  }
+ },
+ "members": [
+  {
+   "n": "Antigua and Barbuda",
+   "status": "member",
+   "from": "1974-07-04",
+   "to": null,
+   "as": null,
+   "note": null,
+   "src": "https://en.wikipedia.org/wiki/CARICOM",
+   "wiki": true,
+   "quote": "Antigua and Barbuda 4 July 1974"
+  },
+  {
+   "n": "Bahamas",
+   "status": "member",
+   "from": "1983-07-04",
+   "to": null,
+   "as": null,
+   "note": "Not a part of the customs union (per the source's notes).",
+   "src": "https://en.wikipedia.org/wiki/CARICOM",
+   "wiki": true,
+   "quote": "The Bahamas 4 July 1983"
+  },
+  {
+   "n": "Barbados",
+   "status": "member",
+   "from": "1973-08-01",
+   "to": null,
+   "as": null,
+   "note": "One of the four founding members.",
+   "src": "https://en.wikipedia.org/wiki/CARICOM",
+   "wiki": true,
+   "quote": "Barbados 1 August 1973"
+  },
+  {
+   "n": "Belize",
+   "status": "member",
+   "from": "1974-05-01",
+   "to": null,
+   "as": null,
+   "note": null,
+   "src": "https://en.wikipedia.org/wiki/CARICOM",
+   "wiki": true,
+   "quote": "Belize 1 May 1974"
+  },
+  {
+   "n": "Guyana",
+   "status": "member",
+   "from": "1973-08-01",
+   "to": null,
+   "as": null,
+   "note": "One of the four founding members.",
+   "src": "https://en.wikipedia.org/wiki/CARICOM",
+   "wiki": true,
+   "quote": "Guyana 1 August 1973"
+  },
+  {
+   "n": "Haiti",
+   "status": "member",
+   "from": "2002-07-02",
+   "to": "2004-02-29",
+   "as": null,
+   "note": "Provisional membership from 4 July 1998 (per the source).",
+   "src": "https://en.wikipedia.org/wiki/CARICOM",
+   "wiki": true,
+   "quote": "Haiti 2 July 2002"
+  },
+  {
+   "n": "Haiti",
+   "status": "suspended",
+   "from": "2004-02-29",
+   "to": "2006-06",
+   "as": null,
+   "note": "Suspended after the 2004 coup and the removal of the president; the source says 'effectively suspended'.",
+   "src": "https://en.wikipedia.org/wiki/CARICOM",
+   "wiki": true,
+   "quote": "Haiti's membership in CARICOM remained effectively suspended from 29 February 2004 through early June 2006"
+  },
+  {
+   "n": "Haiti",
+   "status": "member",
+   "from": "2006-06",
+   "to": null,
+   "as": null,
+   "note": "Participation resumed in early June 2006 (the end of the suspension period in the source).",
+   "src": "https://en.wikipedia.org/wiki/CARICOM",
+   "wiki": true,
+   "quote": "Haiti's membership in CARICOM remained effectively suspended from 29 February 2004 through early June 2006"
+  },
+  {
+   "n": "Jamaica",
+   "status": "member",
+   "from": "1973-08-01",
+   "to": null,
+   "as": null,
+   "note": "One of the four founding members.",
+   "src": "https://en.wikipedia.org/wiki/CARICOM",
+   "wiki": true,
+   "quote": "Jamaica 1 August 1973"
+  },
+  {
+   "n": "Montserrat",
+   "status": "member",
+   "from": "1974-05-01",
+   "to": null,
+   "as": null,
+   "note": "British overseas territory; a full member in its own right per the source.",
+   "src": "https://en.wikipedia.org/wiki/CARICOM",
+   "wiki": true,
+   "quote": "Montserrat 1 May 1974"
+  },
+  {
+   "n": "St. Kitts and Nevis",
+   "status": "member",
+   "from": "1974-07-26",
+   "to": null,
+   "as": null,
+   "note": "Joined as Saint Christopher-Nevis-Anguilla.",
+   "src": "https://en.wikipedia.org/wiki/CARICOM",
+   "wiki": true,
+   "quote": "Saint Kitts and Nevis 26 July 1974"
+  },
+  {
+   "n": "Saint Lucia",
+   "status": "member",
+   "from": "1974-05-01",
+   "to": null,
+   "as": null,
+   "note": null,
+   "src": "https://en.wikipedia.org/wiki/CARICOM",
+   "wiki": true,
+   "quote": "Saint Lucia 1 May 1974"
+  },
+  {
+   "n": "St. Vincent and the Grenadines",
+   "status": "member",
+   "from": "1974-05-01",
+   "to": null,
+   "as": null,
+   "note": null,
+   "src": "https://en.wikipedia.org/wiki/CARICOM",
+   "wiki": true,
+   "quote": "Saint Vincent and the Grenadines 1 May 1974"
+  },
+  {
+   "n": "Suriname",
+   "status": "member",
+   "from": "1995-07-04",
+   "to": null,
+   "as": null,
+   "note": null,
+   "src": "https://en.wikipedia.org/wiki/CARICOM",
+   "wiki": true,
+   "quote": "Suriname 4 July 1995"
+  },
+  {
+   "n": "Trinidad and Tobago",
+   "status": "member",
+   "from": "1973-08-01",
+   "to": null,
+   "as": null,
+   "note": "One of the four founding members.",
+   "src": "https://en.wikipedia.org/wiki/CARICOM",
+   "wiki": true,
+   "quote": "Trinidad and Tobago 1 August 1973"
+  },
+  {
+   "n": "Anguilla",
+   "status": "partner",
+   "from": "1999-07-04",
+   "to": null,
+   "as": null,
+   "note": "Associate member; British overseas territory.",
+   "src": "https://en.wikipedia.org/wiki/CARICOM",
+   "wiki": true,
+   "quote": "Anguilla 4 July 1999"
+  },
+  {
+   "n": "Bermuda",
+   "status": "partner",
+   "from": "2003-07-02",
+   "to": null,
+   "as": null,
+   "note": "Associate member; British overseas territory.",
+   "src": "https://en.wikipedia.org/wiki/CARICOM",
+   "wiki": true,
+   "quote": "Bermuda 2 July 2003"
+  },
+  {
+   "n": "British Virgin Islands",
+   "status": "partner",
+   "from": "1991-07-02",
+   "to": null,
+   "as": null,
+   "note": "Associate member; British overseas territory.",
+   "src": "https://en.wikipedia.org/wiki/CARICOM",
+   "wiki": true,
+   "quote": "British Virgin Islands 2 July 1991"
+  },
+  {
+   "n": "Cayman Islands",
+   "status": "partner",
+   "from": "2002-05-16",
+   "to": null,
+   "as": null,
+   "note": "Associate member; British overseas territory.",
+   "src": "https://en.wikipedia.org/wiki/CARICOM",
+   "wiki": true,
+   "quote": "Cayman Islands 16 May 2002"
+  },
+  {
+   "n": "Curaçao",
+   "status": "partner",
+   "from": "2024-07-28",
+   "to": null,
+   "as": null,
+   "note": "Associate member; constituent country of the Kingdom of the Netherlands.",
+   "src": "https://en.wikipedia.org/wiki/CARICOM",
+   "wiki": true,
+   "quote": "Curaçao 28 July 2024"
+  },
+  {
+   "n": "French Guiana",
+   "status": "partner",
+   "from": "2026-07-07",
+   "to": null,
+   "as": null,
+   "note": "Associate member; French overseas region.",
+   "src": "https://en.wikipedia.org/wiki/CARICOM",
+   "wiki": true,
+   "quote": "French Guiana 7 July 2026"
+  },
+  {
+   "n": "Martinique",
+   "status": "partner",
+   "from": "2026-06-16",
+   "to": null,
+   "as": null,
+   "note": "Associate member; French overseas region.",
+   "src": "https://en.wikipedia.org/wiki/CARICOM",
+   "wiki": true,
+   "quote": "Martinique 16 June 2026"
+  },
+  {
+   "n": "Turks and Caicos Islands",
+   "status": "partner",
+   "from": "1991-07-02",
+   "to": null,
+   "as": null,
+   "note": "Associate member; British overseas territory.",
+   "src": "https://en.wikipedia.org/wiki/CARICOM",
+   "wiki": true,
+   "quote": "Turks and Caicos Islands 2 July 1991"
+  }
+ ],
+ "unmapped": [],
+ "treaties": [],
+ "psc": [],
+ "officialCount": 14,
+ "officialCountSrc": "https://en.wikipedia.org/wiki/CARICOM",
+ "sources": [
+  "https://en.wikipedia.org/wiki/CARICOM"
+ ],
+ "changes": [
+  "new file"
+ ],
+ "gaps": "caricom.org could not be opened (TLS certificate not trusted by the proxy), so every row rests on the English Wikipedia article's membership table (checked 2026-12-26). Dominica and Grenada: the table gives no join date, so they are left out. Observers (Aruba, Colombia, Dominican Republic, Mexico, Puerto Rico, Sint Maarten, Venezuela): the article lists them with no date, so left out. officialCount 14 counts nation-states; the source says 15 full members, 14 nation-states and one dependency (Montserrat). Owner decision: whether Montserrat is counted. 13 of the 15 full members are listed; Dominica and Grenada are missing for lack of a join date. Haiti's full-membership row runs to the suspension, and the resumption date (early June 2006) is month-level.",
+ "checked": "2026-12-26"
+}

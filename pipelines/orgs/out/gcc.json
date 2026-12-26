@@ -1,0 +1,87 @@
+{
+ "id": "gcc",
+ "founded": "1981-05-25",
+ "ended": null,
+ "hq": "Riyadh",
+ "purpose": "Members agreed to coordinate and integrate their economic, financial, social and security affairs under the 1981 Charter.",
+ "purposeSrc": "https://en.wikipedia.org/wiki/Gulf_Cooperation_Council",
+ "predecessor": null,
+ "predecessorSrc": null,
+ "statusDefs": {},
+ "members": [
+  {
+   "n": "Bahrain",
+   "status": "member",
+   "from": "1981-05-25",
+   "to": null,
+   "note": "Founding member: the Charter was signed 25 May 1981 (Wikipedia).",
+   "src": "https://en.wikipedia.org/wiki/Gulf_Cooperation_Council",
+   "quote": "The Charter of the GCC was signed on 25 May 1981, formally establishing the institution.",
+   "wiki": true
+  },
+  {
+   "n": "Kuwait",
+   "status": "member",
+   "from": "1981-05-25",
+   "to": null,
+   "note": "Founding member: the Charter was signed 25 May 1981 (Wikipedia).",
+   "src": "https://en.wikipedia.org/wiki/Gulf_Cooperation_Council",
+   "quote": "The Charter of the GCC was signed on 25 May 1981, formally establishing the institution.",
+   "wiki": true
+  },
+  {
+   "n": "Oman",
+   "status": "member",
+   "from": "1981-05-25",
+   "to": null,
+   "note": "Founding member: the Charter was signed 25 May 1981 (Wikipedia).",
+   "src": "https://en.wikipedia.org/wiki/Gulf_Cooperation_Council",
+   "quote": "The Charter of the GCC was signed on 25 May 1981, formally establishing the institution.",
+   "wiki": true
+  },
+  {
+   "n": "Qatar",
+   "status": "member",
+   "from": "1981-05-25",
+   "to": null,
+   "note": "Founding member, signed 25 May 1981. Bahrain, Saudi Arabia and the UAE, with Egypt (not a member), cut diplomatic ties and imposed a blockade from 5 June 2017. The rift ended with the Al-Ula agreement on 4 January 2021 (Wikipedia, 2017 Qatar diplomatic crisis).",
+   "src": "https://en.wikipedia.org/wiki/Gulf_Cooperation_Council",
+   "quote": "The Charter of the GCC was signed on 25 May 1981, formally establishing the institution.",
+   "wiki": true
+  },
+  {
+   "n": "Saudi Arabia",
+   "status": "member",
+   "from": "1981-05-25",
+   "to": null,
+   "note": "Founding member: the Charter was signed 25 May 1981 (Wikipedia).",
+   "src": "https://en.wikipedia.org/wiki/Gulf_Cooperation_Council",
+   "quote": "The Charter of the GCC was signed on 25 May 1981, formally establishing the institution.",
+   "wiki": true
+  },
+  {
+   "n": "United Arab Emirates",
+   "status": "member",
+   "from": "1981-05-25",
+   "to": null,
+   "note": "Founding member: the Charter was signed 25 May 1981 (Wikipedia).",
+   "src": "https://en.wikipedia.org/wiki/Gulf_Cooperation_Council",
+   "quote": "The Charter of the GCC was signed on 25 May 1981, formally establishing the institution.",
+   "wiki": true
+  }
+ ],
+ "unmapped": [],
+ "treaties": [],
+ "psc": [],
+ "officialCount": null,
+ "officialCountSrc": null,
+ "sources": [
+  "https://en.wikipedia.org/wiki/Gulf_Cooperation_Council",
+  "https://en.wikipedia.org/wiki/Qatar_diplomatic_crisis"
+ ],
+ "changes": [
+  "Built from Wikipedia; `current` was not given for this job. The official GCC site refused plain curl (403) and was not used."
+ ],
+ "gaps": "officialCount is null: the official GCC site (gcc-sg.org) refused plain curl with 403, so no official count was read. All rows come from Wikipedia (wiki: true), with the blockade dates from the Wikipedia Qatar page. No membership change other than the 2017 to 2021 blockade of Qatar was found in the sources read, and the blockade is in a note, not a status change. Egypt, which joined the blockade, was never a GCC member and is not listed. The 1981 Charter is the start date; the signing day is the only date sourced.",
+ "checked": "2026-12-26"
+}

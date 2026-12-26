@@ -1,0 +1,20 @@
+{
+ "job": "E5",
+ "groups": [
+  {
+   "id": "eu",
+   "name": "European Union",
+   "ask": "All accessions since 1958 (EEC), the UK's exit 2020-01-31, Greenland (left 1985-02-01, a row with `as` Denmark until then), Algeria (part of France until 1962: note only). Territories inside the EU today: Guadeloupe, Martinique, French Guiana, Réunion, Mayotte (since 2014) with `as` France, if in country_names.txt. East Germany's land joined in 1990: note on Germany. Candidates are not rows."
+  },
+  {
+   "id": "euro",
+   "name": "Euro area",
+   "ask": "Each country from the day it adopted the euro (1999-01-01 onwards, up to Bulgaria 2026). Countries using the euro without being members (Monaco, San Marino, Vatican, Andorra with agreements) as `partner`; Kosovo and Montenegro only in `gaps`. French overseas regions with `as` France."
+  },
+  {
+   "id": "efta",
+   "name": "European Free Trade Association",
+   "ask": "Since 1960, all members and exits. Associate Finland 1961-1986 as `partner`."
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "job": "E8",
+ "groups": [
+  {
+   "id": "rcep",
+   "name": "Regional Comprehensive Economic Partnership",
+   "ask": "Each country from entry into force for it (2022-2023). Applicants are not rows; name them in `gaps`."
+  },
+  {
+   "id": "cptpp",
+   "name": "Comprehensive and Progressive Agreement for Trans-Pacific Partnership",
+   "ask": "Each country from entry into force for it, UK included, any accession of 2025-2026 (Costa Rica?). Applicants only in `gaps`."
+  },
+  {
+   "id": "oecd",
+   "name": "Organisation for Economic Co-operation and Development",
+   "ask": "Since 1961, all accession dates (up to Costa Rica 2021 and any later one). Accession candidates and key partners: key partners as `partner` only if the OECD gives the status and a date."
+  }
+ ]
+}

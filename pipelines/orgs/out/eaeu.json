@@ -1,0 +1,27 @@
+{
+ "id": "eaeu", "founded": "2015-01-01", "ended": null, "hq": "Moscow",
+ "purpose": "The union guarantees free movement of goods, services, capital and labour among its members and carries out coordinated, agreed or single policies in the economic sectors.", "purposeSrc": "https://eaeunion.org/",
+ "predecessor": "Eurasian Economic Community", "predecessorSrc": "https://en.wikipedia.org/wiki/Eurasian_Economic_Union",
+ "statusDefs": {"observer": {"text": "A state the Union's leaders have granted observer status; it may take part in meetings of the Union's bodies and appoint permanent representatives to the Eurasian Economic Commission.", "src": "https://eaeunion.org/"}},
+ "members": [
+  {"n": "Armenia", "status": "member", "from": "2015-01-02", "to": null, "as": null, "note": "Accession treaty signed 9 or 10 October 2014 (sources differ on the day); in force 2 January 2015.", "src": "https://en.wikipedia.org/wiki/Eurasian_Economic_Union", "wiki": true, "quote": "Armenia's accession treaty came into force on 2 January 2015."},
+  {"n": "Belarus", "status": "member", "from": "2015-01-01", "to": null, "as": null, "note": null, "src": "https://en.wikipedia.org/wiki/Eurasian_Economic_Union", "wiki": true, "quote": "and came into force on 1 January 2015."},
+  {"n": "Kazakhstan", "status": "member", "from": "2015-01-01", "to": null, "as": null, "note": null, "src": "https://en.wikipedia.org/wiki/Eurasian_Economic_Union", "wiki": true, "quote": "and came into force on 1 January 2015."},
+  {"n": "Russia", "status": "member", "from": "2015-01-01", "to": null, "as": null, "note": null, "src": "https://en.wikipedia.org/wiki/Eurasian_Economic_Union", "wiki": true, "quote": "and came into force on 1 January 2015."},
+  {"n": "Kyrgyzstan", "status": "member", "from": "2015", "to": null, "as": null, "note": "Accession treaty signed 23 December 2014. Wikipedia gives the entry into effect as 6 August 2015 in its text and 12 August 2015 in its membership table; the official homepage gives only the year. Day not settled here.", "src": "https://eaeunion.org/", "wiki": false, "quote": "Присоединение Кыргызской Республики к ЕАЭС"},
+  {"n": "Moldova", "status": "observer", "from": "2017", "to": null, "as": null, "note": "Official homepage gives only the year; Wikipedia gives April 2017.", "src": "https://eaeunion.org/", "wiki": false, "quote": "Предоставление Республике Молдова статуса страны-наблюдателя при ЕАЭС"},
+  {"n": "Uzbekistan", "status": "observer", "from": "2020-12-11", "to": null, "as": null, "note": "Designated observer state; the official homepage gives no day.", "src": "https://en.wikipedia.org/wiki/Eurasian_Economic_Union", "wiki": true, "quote": "Uzbekistan and Cuba became designated observer members officially on 11 December 2020."},
+  {"n": "Cuba", "status": "observer", "from": "2020-12-11", "to": null, "as": null, "note": "Designated observer state; the official homepage gives no day.", "src": "https://en.wikipedia.org/wiki/Eurasian_Economic_Union", "wiki": true, "quote": "Uzbekistan and Cuba became designated observer members officially on 11 December 2020."},
+  {"n": "Iran", "status": "observer", "from": "2024-12-26", "to": null, "as": null, "note": "Designated observer by the Union's leaders in St Petersburg; the official homepage gives no day.", "src": "https://en.wikipedia.org/wiki/Eurasian_Economic_Union", "wiki": true, "quote": "Iran was designated as an observer member by the leaders of the five Eurasian Union member states during a meeting in St. Petersburg on 26 December 2024."},
+  {"n": "Myanmar", "status": "observer", "from": "2026-12-23", "to": null, "as": null, "note": "Date is that of the official news item announcing the grant after the Supreme Council meeting; the decision day is not stated. Not yet in Wikipedia's observer list.", "src": "https://eaeunion.org/", "wiki": false, "quote": "Высший Евразийский экономический совет предоставил Республике Союз Мьянма и Республике Никарагуа статус государств – наблюдателей"},
+  {"n": "Nicaragua", "status": "observer", "from": "2026-12-23", "to": null, "as": null, "note": "Same as Myanmar: date of the official news item; decision day not stated. Not yet in Wikipedia's observer list.", "src": "https://eaeunion.org/", "wiki": false, "quote": "Высший Евразийский экономический совет предоставил Республике Союз Мьянма и Республике Никарагуа статус государств – наблюдателей"}
+ ],
+ "unmapped": [],
+ "treaties": [],
+ "psc": [],
+ "officialCount": 5, "officialCountSrc": "https://eaeunion.org/",
+ "sources": ["https://eaeunion.org/", "https://en.wikipedia.org/wiki/Eurasian_Economic_Union"],
+ "changes": ["new file"],
+ "gaps": "eec.eaeunion.org (the Commission's news and state pages) refuses plain curl with 403, so the official news items on observer grants could be read only through the homepage excerpts. docs.eaeunion.org and the 2014 treaty PDFs were intermittently unreachable through the proxy and were not used. Official pages give years only for Moldova, Kyrgyzstan and the 2015 members; exact days for those, and for Uzbekistan, Cuba and Iran, come from Wikipedia. Kyrgyzstan's entry-into-effect day is disputed within Wikipedia (6 or 12 August 2015). Myanmar and Nicaragua are missing from Wikipedia's observer list, which is older. Observer status for Myanmar and Nicaragua is dated by the news item, not by the decision.",
+ "checked": "2026-12-26"
+}

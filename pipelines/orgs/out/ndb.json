@@ -1,0 +1,154 @@
+{
+ "id": "ndb",
+ "founded": "2015",
+ "ended": null,
+ "hq": null,
+ "purpose": "The bank mobilises resources for infrastructure and sustainable development projects in BRICS and other emerging market and developing countries.",
+ "purposeSrc": "https://www.ndb.int/about-ndb/",
+ "predecessor": null,
+ "predecessorSrc": null,
+ "statusDefs": {},
+ "members": [
+  {
+   "n": "Brazil",
+   "status": "member",
+   "from": "2015-07-03",
+   "to": null,
+   "as": null,
+   "note": null,
+   "src": "https://www.ndb.int/about-ndb/members/",
+   "wiki": false,
+   "quote": "Brazil Jul. 3, 2015 Russia Jul. 3, 2015 India Jul. 3, 2015"
+  },
+  {
+   "n": "Russia",
+   "status": "member",
+   "from": "2015-07-03",
+   "to": null,
+   "as": null,
+   "note": null,
+   "src": "https://www.ndb.int/about-ndb/members/",
+   "wiki": false,
+   "quote": "Brazil Jul. 3, 2015 Russia Jul. 3, 2015 India Jul. 3, 2015"
+  },
+  {
+   "n": "India",
+   "status": "member",
+   "from": "2015-07-03",
+   "to": null,
+   "as": null,
+   "note": null,
+   "src": "https://www.ndb.int/about-ndb/members/",
+   "wiki": false,
+   "quote": "Russia Jul. 3, 2015 India Jul. 3, 2015 China Jul. 3, 2015"
+  },
+  {
+   "n": "China",
+   "status": "member",
+   "from": "2015-07-03",
+   "to": null,
+   "as": null,
+   "note": null,
+   "src": "https://www.ndb.int/about-ndb/members/",
+   "wiki": false,
+   "quote": "India Jul. 3, 2015 China Jul. 3, 2015 South Africa Jul. 3, 2015"
+  },
+  {
+   "n": "South Africa",
+   "status": "member",
+   "from": "2015-07-03",
+   "to": null,
+   "as": null,
+   "note": null,
+   "src": "https://www.ndb.int/about-ndb/members/",
+   "wiki": false,
+   "quote": "China Jul. 3, 2015 South Africa Jul. 3, 2015 New Members Bangladesh Sept. 16, 2021"
+  },
+  {
+   "n": "Bangladesh",
+   "status": "member",
+   "from": "2021-09-16",
+   "to": null,
+   "as": null,
+   "note": null,
+   "src": "https://www.ndb.int/about-ndb/members/",
+   "wiki": false,
+   "quote": "Bangladesh Sept. 16, 2021 United Arab Emirates Oct. 4, 2021"
+  },
+  {
+   "n": "United Arab Emirates",
+   "status": "member",
+   "from": "2021-10-04",
+   "to": null,
+   "as": null,
+   "note": null,
+   "src": "https://www.ndb.int/about-ndb/members/",
+   "wiki": false,
+   "quote": "United Arab Emirates Oct. 4, 2021 Egypt Feb. 20, 2023"
+  },
+  {
+   "n": "Egypt",
+   "status": "member",
+   "from": "2023-02-20",
+   "to": null,
+   "as": null,
+   "note": null,
+   "src": "https://www.ndb.int/about-ndb/members/",
+   "wiki": false,
+   "quote": "Egypt Feb. 20, 2023 Algeria May 19, 2025"
+  },
+  {
+   "n": "Algeria",
+   "status": "member",
+   "from": "2025-05-19",
+   "to": null,
+   "as": null,
+   "note": null,
+   "src": "https://www.ndb.int/about-ndb/members/",
+   "wiki": false,
+   "quote": "Algeria May 19, 2025 Uzbekistan Jun. 5, 2026"
+  },
+  {
+   "n": "Uzbekistan",
+   "status": "member",
+   "from": "2026-06-05",
+   "to": null,
+   "as": null,
+   "note": null,
+   "src": "https://www.ndb.int/about-ndb/members/",
+   "wiki": false,
+   "quote": "Uzbekistan Jun. 5, 2026 Prospective Members"
+  }
+ ],
+ "unmapped": [],
+ "treaties": [],
+ "psc": [],
+ "officialCount": null,
+ "votes": {
+  "asOf": "2026-12-26",
+  "src": "https://www.ndb.int/about-ndb/shareholding/",
+  "what": "voting power",
+  "rows": {
+   "Brazil": 18.72,
+   "Russia": 18.72,
+   "India": 18.72,
+   "China": 18.72,
+   "South Africa": 18.72,
+   "Algeria": 1.15,
+   "Bangladesh": 1.76,
+   "Egypt": 2.24,
+   "United Arab Emirates": 1.04,
+   "Uzbekistan": 0.23
+  }
+ },
+ "sources": [
+  "https://www.ndb.int/about-ndb/",
+  "https://www.ndb.int/about-ndb/members/",
+  "https://www.ndb.int/about-ndb/shareholding/"
+ ],
+ "changes": [
+  "new file"
+ ],
+ "gaps": "The members page has no member count, so officialCount is null. Prospective members (Uruguay, Ethiopia, Angola, Zimbabwe, Belarus, Indonesia) are not rows: the page says they will become members once they deposit their instrument of accession. The shareholding page gives percent of total subscribed capital and has no date; the votes asOf is the day checked, and the shares are used as voting power. Headquarters is not stated on the pages read.",
+ "checked": "2026-12-26"
+}

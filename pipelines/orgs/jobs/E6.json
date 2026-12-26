@@ -1,0 +1,25 @@
+{
+ "job": "E6",
+ "groups": [
+  {
+   "id": "usmca",
+   "name": "United States–Mexico–Canada Agreement (NAFTA until 2020)",
+   "ask": "NAFTA from 1994-01-01, USMCA from 2020-07-01, one continuous membership with a note. State in the note of each member what the 2026 joint review decided, if a source says so."
+  },
+  {
+   "id": "mercosur",
+   "name": "Southern Common Market",
+   "ask": "Members (Venezuela suspended, dates; Bolivia full member with date), associated states as `partner` with dates."
+  },
+  {
+   "id": "pacall",
+   "name": "Pacific Alliance",
+   "ask": "Members and any associate state (`partner`; Singapore, others). Observer states: only if the number is under 70 and listed officially, otherwise leave them out and say so."
+  },
+  {
+   "id": "can",
+   "name": "Andean Community",
+   "ask": "Andean Pact 1969: members, Chile's and Venezuela's exits with legal dates, associates as `partner`."
+  }
+ ]
+}

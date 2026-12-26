@@ -1,0 +1,125 @@
+{
+ "id": "g7",
+ "founded": "1975-11-15",
+ "ended": null,
+ "hq": null,
+ "purpose": "The leaders of the member states meet each year to discuss economic and political issues of common concern.",
+ "purposeSrc": "https://www.g7.utoronto.ca/summit/2014brussels/declaration.html",
+ "predecessor": null,
+ "predecessorSrc": null,
+ "statusDefs": {
+  "suspended": {
+   "text": "Still a G8 member on paper but not taking part in G8 summits since the 2014 decision.",
+   "src": "https://www.g7.utoronto.ca/summit/2014brussels/background_140603.html"
+  }
+ },
+ "members": [
+  {
+   "n": "France",
+   "status": "member",
+   "from": "1975-11-15",
+   "to": null,
+   "note": "Participant in the Rambouillet summit, 15-17 November 1975.",
+   "src": "https://g7.utoronto.ca/summit/1975rambouillet/delegation.html",
+   "wiki": false,
+   "quote": "France Valery Giscard d'Estaing, President"
+  },
+  {
+   "n": "Germany",
+   "status": "member",
+   "from": "1975-11-15",
+   "to": null,
+   "note": "West Germany (Federal Republic) at the 1975 summit; recorded here as Germany.",
+   "src": "https://g7.utoronto.ca/summit/1975rambouillet/delegation.html",
+   "wiki": false,
+   "quote": "Germany (Federal Republic) Helmut Schmidt, Federal Chancellor"
+  },
+  {
+   "n": "Italy",
+   "status": "member",
+   "from": "1975-11-15",
+   "to": null,
+   "note": "Participant in the Rambouillet summit, 15-17 November 1975.",
+   "src": "https://g7.utoronto.ca/summit/1975rambouillet/delegation.html",
+   "wiki": false,
+   "quote": "Italy Aldo Moro, President of the Council of Ministers"
+  },
+  {
+   "n": "Japan",
+   "status": "member",
+   "from": "1975-11-15",
+   "to": null,
+   "note": "Participant in the Rambouillet summit, 15-17 November 1975.",
+   "src": "https://g7.utoronto.ca/summit/1975rambouillet/delegation.html",
+   "wiki": false,
+   "quote": "Japan Takeo Miki, Prime Minister"
+  },
+  {
+   "n": "United Kingdom",
+   "status": "member",
+   "from": "1975-11-15",
+   "to": null,
+   "note": "Participant in the Rambouillet summit, 15-17 November 1975.",
+   "src": "https://g7.utoronto.ca/summit/1975rambouillet/delegation.html",
+   "wiki": false,
+   "quote": "United Kingdom Harold Wilson, Prime Minister"
+  },
+  {
+   "n": "United States",
+   "status": "member",
+   "from": "1975-11-15",
+   "to": null,
+   "note": "Participant in the Rambouillet summit, 15-17 November 1975.",
+   "src": "https://g7.utoronto.ca/summit/1975rambouillet/delegation.html",
+   "wiki": false,
+   "quote": "United States Gerald Ford, President"
+  },
+  {
+   "n": "Canada",
+   "status": "member",
+   "from": "1976-06-28",
+   "to": null,
+   "note": "Participant in the San Juan summit, June 1976; first listed here at that summit.",
+   "src": "https://g7.utoronto.ca/summit/1976sanjuan/delegation.html",
+   "wiki": false,
+   "quote": "Canada Pierre Elliot Trudeau, Prime Minister"
+  },
+  {
+   "n": "Russia",
+   "status": "member",
+   "from": "1998-05",
+   "to": "2014",
+   "note": "Took part in the G8 summits from the Birmingham summit in 1998 (G7 plus Russia); the date is the summit month.",
+   "src": "https://g7.utoronto.ca/summit/1998birmingham/delegation.htm",
+   "wiki": false,
+   "quote": "Russian Federation: Boris Yeltsin, President"
+  },
+  {
+   "n": "Russia",
+   "status": "suspended",
+   "from": "2014",
+   "to": null,
+   "note": "Suspended: the G7 leaders decided in 2014 not to take part in the planned G8 summit in Sochi after Russia's actions in Ukraine.",
+   "src": "https://www.g7.utoronto.ca/summit/2014brussels/background_140603.html",
+   "wiki": false,
+   "quote": "decided not to participate in the planned G8 Summit in Sochi (Russia) as a reaction"
+  }
+ ],
+ "unmapped": [],
+ "treaties": [],
+ "psc": [],
+ "officialCount": null,
+ "officialCountSrc": null,
+ "sources": [
+  "https://www.g7.utoronto.ca/summit/2014brussels/declaration.html",
+  "https://g7.utoronto.ca/summit/1975rambouillet/delegation.html",
+  "https://g7.utoronto.ca/summit/1976sanjuan/delegation.html",
+  "https://g7.utoronto.ca/summit/1998birmingham/delegation.htm",
+  "https://www.g7.utoronto.ca/summit/2014brussels/background_140603.html"
+ ],
+ "changes": [
+  "Current data was not supplied; list built from the summit delegation pages of the G7 Research Group."
+ ],
+ "gaps": "The EU takes part in the G7 but is not a country, so no row; the G7 pages reached give no member count, so officialCount is null. The official G7 site (g7germany.de, 2022 archive) gives no membership list. Current membership (Canada, France, Germany, Italy, Japan, UK, US) is taken from the G7 leaders' 2014 declaration and the summit delegation pages; a newer official list was not reached. Russia's G8 start is the 1998 Birmingham summit (summit month only, no day sourced). The Hague 2014 statement page was not available on the research group site, so the 2014 decision is sourced to the background note of 3 June 2014.",
+ "checked": "2026-12-26"
+}

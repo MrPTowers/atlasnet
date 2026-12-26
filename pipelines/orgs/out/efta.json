@@ -1,0 +1,153 @@
+{
+ "id": "efta",
+ "founded": "1960",
+ "ended": null,
+ "hq": null,
+ "purpose": "EFTA states were founded to promote closer economic cooperation and free trade in Europe. The EEA Agreement links the EFTA states with the EU single market.",
+ "purposeSrc": "https://www.efta.int/about-efta/history",
+ "predecessor": null,
+ "predecessorSrc": null,
+ "statusDefs": {
+  "partner": {
+   "text": "Associate member of EFTA, as Finland was from 1961 to 1986.",
+   "src": "https://www.efta.int/about-efta/history"
+  }
+ },
+ "members": [
+  {
+   "n": "Austria",
+   "status": "member",
+   "from": "1960",
+   "to": "1995",
+   "as": null,
+   "note": "Left EFTA to join the EU (the EU enlargement page dates accession 1995-01-01).",
+   "src": "https://www.efta.int/about-efta/history",
+   "wiki": false,
+   "quote": "founded by Austria, Denmark, Norway, Portugal, Sweden, Switzerland and the United Kingdom ... Austria, Finland and Sweden leave EFTA to join the EU"
+  },
+  {
+   "n": "Denmark",
+   "status": "member",
+   "from": "1960",
+   "to": "1972",
+   "as": null,
+   "note": "Left EFTA to join the EEC (EU enlargement page dates accession 1973-01-01).",
+   "src": "https://www.efta.int/about-efta/history",
+   "wiki": false,
+   "quote": "founded by Austria, Denmark, Norway, Portugal, Sweden, Switzerland and the United Kingdom ... Denmark and the United Kingdom leave EFTA to join the European Economic Community"
+  },
+  {
+   "n": "Iceland",
+   "status": "member",
+   "from": "1970",
+   "to": null,
+   "as": null,
+   "note": null,
+   "src": "https://www.efta.int/about-efta/history",
+   "wiki": false,
+   "quote": "1970 Iceland becomes a member of EFTA."
+  },
+  {
+   "n": "Liechtenstein",
+   "status": "member",
+   "from": "1991",
+   "to": null,
+   "as": null,
+   "note": null,
+   "src": "https://www.efta.int/about-efta/history",
+   "wiki": false,
+   "quote": "1991 Liechtenstein becomes a member of EFTA."
+  },
+  {
+   "n": "Norway",
+   "status": "member",
+   "from": "1960",
+   "to": null,
+   "as": null,
+   "note": null,
+   "src": "https://www.efta.int/about-efta/history",
+   "wiki": false,
+   "quote": "founded by Austria, Denmark, Norway, Portugal, Sweden, Switzerland and the United Kingdom"
+  },
+  {
+   "n": "Portugal",
+   "status": "member",
+   "from": "1960",
+   "to": "1985",
+   "as": null,
+   "note": "EFTA's timeline gives 1985 for the exit; Portugal's EEC accession is dated 1986-01-01 on the EU enlargement page.",
+   "src": "https://www.efta.int/about-efta/history",
+   "wiki": false,
+   "quote": "founded by Austria, Denmark, Norway, Portugal, Sweden, Switzerland and the United Kingdom ... 1985 Portugal leaves EFTA to become a member of the EEC"
+  },
+  {
+   "n": "Sweden",
+   "status": "member",
+   "from": "1960",
+   "to": "1995",
+   "as": null,
+   "note": "Left EFTA to join the EU (the EU enlargement page dates accession 1995-01-01).",
+   "src": "https://www.efta.int/about-efta/history",
+   "wiki": false,
+   "quote": "founded by Austria, Denmark, Norway, Portugal, Sweden, Switzerland and the United Kingdom ... Austria, Finland and Sweden leave EFTA to join the EU"
+  },
+  {
+   "n": "Switzerland",
+   "status": "member",
+   "from": "1960",
+   "to": null,
+   "as": null,
+   "note": null,
+   "src": "https://www.efta.int/about-efta/history",
+   "wiki": false,
+   "quote": "founded by Austria, Denmark, Norway, Portugal, Sweden, Switzerland and the United Kingdom"
+  },
+  {
+   "n": "United Kingdom",
+   "status": "member",
+   "from": "1960",
+   "to": "1972",
+   "as": null,
+   "note": "Left EFTA to join the EEC; the EFTA timeline dates it 1972.",
+   "src": "https://www.efta.int/about-efta/history",
+   "wiki": false,
+   "quote": "founded by Austria, Denmark, Norway, Portugal, Sweden, Switzerland and the United Kingdom ... Denmark and the United Kingdom leave EFTA to join the European Economic Community"
+  },
+  {
+   "n": "Finland",
+   "status": "partner",
+   "from": "1961",
+   "to": "1986",
+   "as": null,
+   "note": "Associate member 1961 to 1986.",
+   "src": "https://www.efta.int/about-efta/history",
+   "wiki": false,
+   "quote": "1961 Finland becomes an associate member of EFTA."
+  },
+  {
+   "n": "Finland",
+   "status": "member",
+   "from": "1986",
+   "to": "1995",
+   "as": null,
+   "note": "Full member; left EFTA in 1995 to join the EU.",
+   "src": "https://www.efta.int/about-efta/history",
+   "wiki": false,
+   "quote": "1986 Finland becomes a full member of EFTA ... Austria, Finland and Sweden leave EFTA to join the EU"
+  }
+ ],
+ "unmapped": [],
+ "treaties": [],
+ "psc": [],
+ "officialCount": 4,
+ "officialCountSrc": "https://www.efta.int/about-efta",
+ "sources": [
+  "https://www.efta.int/about-efta/history",
+  "https://www.efta.int/about-efta"
+ ],
+ "changes": [
+  "new file"
+ ],
+ "gaps": "Dates are years, as the EFTA timeline gives them. Portugal's exit year (1985) on the EFTA timeline differs from the EEC accession date (1986-01-01) on the EU enlargement page; the row keeps the EFTA year and notes the difference. Official count four is from the EFTA about page (the four Member States). No site refused.",
+ "checked": "2026-12-26"
+}
