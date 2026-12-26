@@ -172,6 +172,23 @@ def test_offices(page):
     assert 'Roberto López Román' in panel(page)
 
 
+def test_search_box_in_every_mode(page):
+    for m in ('gov', 'status', 'mayors', 'leg', 'power'):
+        page.click(f'[data-mode={m}]')
+        page.select_option('#find', 'Lares')
+        assert 'Lares' in panel(page), m
+        page.click('[data-mode=gov]')
+
+
+def test_open_tab_in_view_and_sources_once(page):
+    for m in ('gov', 'status', 'mayors', 'leg', 'power'):
+        page.click(f'[data-mode={m}]')
+        assert page.evaluate("(() => { const r = document.querySelector('nav [aria-selected=true]').getBoundingClientRect(); return r.left >= 0 && r.right <= innerWidth + 1; })()"), m
+        for u in page.eval_on_selector_all('#panel .src', 'p => p.map(x => [...x.querySelectorAll("a")].map(a => a.href))'):
+            assert len(u) == len(set(u)), m
+    page.wait_for_function("(() => { const a = document.querySelector('.big b').getBoundingClientRect(), b = document.querySelector('.big span').getBoundingClientRect(); return a.right <= b.left; })()")
+
+
 def test_missing_before_1970(page):
     page.select_option('#find', 'Canóvanas')
     page.click('#time [data-y="1952"]')

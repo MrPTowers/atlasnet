@@ -122,6 +122,15 @@ Tests in `tests/` expect that server and route globe.gl to a local copy; they pr
 - Keep the repo and the artifact in sync: commit what you publish. Test on the local server first.
 - Database (`db`, rules: `news` and `news_meta` readable by everyone who can open the page, written only by the owner): `news/<date>` = {date, stories}, `news_meta/feed` = {updated}. Filled by hand on 2026-12-23 with the days in `site/data/news.json`. Since 2026-12-23 the nightly run copies every day in `news.json` there after its push (`pipelines/news/NEWS.md`, "Copy to the live page"). If the database can't be read, the page shows `data/news.json`.
 
+## ATLAS - Borikén
+
+A second artifact, only about Puerto Rico: **ATLAS - Borikén** (slug `759204d4-5a96-4ccc-9cfe-b9e675f11f22`, private, created 2026-12-26 from `boriken/`; same publishing rules as above, paths mirror `boriken/`). Owner decisions: `pipelines/boriken/DECISIONS.md`; tracked in issue 21.
+
+- `boriken/`: index.html (HTML + CSS), app.js (the whole app: flat canvas map, modes gov, status, mayors, leg, power; test hook `__bor`), data/, img/relief.webp. Every text exists in Spanish (default) and English.
+- `pipelines/boriken/`: elections.py, status.py, offices.py (read the downloads in git-ignored `raw/boriken/elec/`) -> out/; map.py (`.venv/bin/python`; Census shapes, relief) -> map.json, relief.webp; changes.json = who took office since the 2024 election; `python3 -m pipelines.boriken.build` -> votes.json, offices.json; `python3 -m pipelines.boriken.texts` -> texts.json (explanations, status votes, power chart, commentary; `{key}` = a source in SRC with the exact passage; `--check` looks for each passage on its page). RESEARCH.md = helper rules, facts/P*.json = their sourced facts.
+- Tests: `tests/test_boriken.py` (`-k data`, `-k desktop`, `-k phone`, side by side; it serves the page itself), `tests/perf_boriken.py` (needs `python3 -m http.server 8766 --directory boriken`).
+- When an office changes hands: changes.json, build, and check the names in texts.py (governor, resident commissioner, board).
+
 ## App structure (index.html)
 
 - Globe modes (header select): **News** (stories as pulsing points/arcs, countries shaded by dominant category) **Economy** (countries coloured by a chosen indicator, ranked list in the left panel) **Alliances**, **Economic blocs**, **Sanctions**, **Conflict**, **Bases**, **Trade routes** and **UN votes** (see below).

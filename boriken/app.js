@@ -208,7 +208,7 @@ function tip(n) {
   return `<b>${esc(n)}</b>` + v.map((x, i) => [x, i]).sort((a, b) => b[0] - a[0]).slice(0, 3).map(([x, i]) => `${esc(name(i))} ${pct(x, sum(v))}`).join('<br>');
 }
 const bar = (label, val, p, c, small = '') => `<div class="bar"><span>${label}</span><span class="v">${val}</span><i style="--w:${p};--c:${c}"></i>${small ? `<small>${small}</small>` : ''}</div>`;
-const srcs = a => a?.length ? `<p class="src">${t('src')}: ${a.map(s => `<a href="${href(s.url)}">${esc(L(s.name))}</a>`).join(' · ')}</p>` : '';
+const srcs = a => a?.length ? `<p class="src">${t('src')}: ${a.filter((s, i) => a.findIndex(x => x.url === s.url) === i).map(s => `<a href="${href(s.url)}">${esc(L(s.name))}</a>`).join(' · ')}</p>` : '';
 const CEE = {es: 'Comisión Estatal de Elecciones', en: 'State Elections Commission'}, EPR = {es: 'Elecciones en Puerto Rico (datos de la Comisión Estatal de Elecciones)', en: 'Elections in Puerto Rico (figures from the State Elections Commission)'};
 const voteSrc = u => srcs([{url: u, name: u.includes('ceepur') ? CEE : EPR}]);
 const read = k => { const a = D.texts.explain[k] || []; return a.length ? `<h3>${t('read')}</h3>` + a.map(x => `<details><summary>${esc(L(x.q))}</summary><p>${esc(L(x.a))}</p>${srcs(x.src)}</details>`).join('') : ''; };
@@ -294,6 +294,7 @@ function render(keep) {
   document.documentElement.lang = S.lang;
   for (const l of ['es', 'en']) $(l).setAttribute('aria-pressed', S.lang === l);
   $('nav').innerHTML = Object.keys(MODES).map(m => `<button role="tab" data-mode="${m}" aria-selected="${S.mode === m}">${t(m)}</button>`).join('');
+  const tab = $('nav').querySelector('[aria-selected=true]'); $('nav').scrollLeft = tab.offsetLeft - ($('nav').clientWidth - tab.offsetWidth) / 2;   // the open tab stays in view on a phone
   $('find').setAttribute('aria-label', t('find'));
   $('find').innerHTML = `<option value="">${t('find')}</option>` + Object.keys(D.map.mun).map(m => `<option ${S.mun === m ? 'selected' : ''}>${esc(m)}</option>`).join('');
   for (const [i, k] of [['zin', 'zin'], ['zout', 'zout'], ['zfit', 'fit']]) $(i).setAttribute('aria-label', t(k));

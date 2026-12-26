@@ -2,14 +2,14 @@
 
 Written 2026-12-24, last updated 2026-12-26, so that a new chat can go on without the old one. `CLAUDE.md` holds the lasting rules; this file only the current state. Update it, or empty it, when it is out of date.
 
-## Paused: ATLAS - Borikén, step 1 (2026-12-26)
+## ATLAS - Borikén: step 1 done (2026-12-26)
 
-The Puerto Rico page ([issue 21](https://github.com/MrPTowers/atlasnet/issues/21)); decisions in `pipelines/boriken/DECISIONS.md`. Page in `boriken/` (index.html, app.js, data/, img/), pipeline in `pipelines/boriken/`: elections.py, status.py and offices.py (read `raw/boriken/elec/`, git-ignored) -> out/, map.py (Census shapes, relief), changes.json (who took office since the 2024 election), build.py, texts.py (all texts in both languages with sources; `--check` looks for every quote on its page).
+The Puerto Rico page ([issue 21](https://github.com/MrPTowers/atlasnet/issues/21)), a private artifact since 2026-12-26; `CLAUDE.md`, "ATLAS - Borikén", says how it is built. Step 1 = elections for governor, status votes, mayors, legislature, "Who really decides", with texts and commentary in Spanish and English.
 
-- Done: data for 19 governor votes and 7 status votes by municipality (every column adds up to the printed total, 2024 equals the official file), mayors, legislature, map, page, texts and commentary drafts; every quoted passage was found on its page.
-- Not done: run `tests/test_boriken.py` for the first time (`-k data`, `-k desktop`, `-k phone`), look at the page with its texts on desktop and phone, reread the commentary, create the artifact (not published yet), add the project to CLAUDE.md, comment on issue 21.
-- To check: facts/P7.json (governors, parties) is not used yet; the president's full list of board members has no verified source; changing the year is one repaint of about 50 ms in the software renderer (tests/perf_boriken.py, needs `python3 -m http.server 8766 --directory boriken`).
-- After that: steps 2 to 4, and ask MrPTowers before creating the nightly news run.
+- MrPTowers has not read the five commentary texts yet (`pipelines/boriken/texts.py`, CMT).
+- Next: step 2 (colony and economy), then 3 (land and military) and 4 (labour and daily news). Ask MrPTowers before creating the nightly news run.
+- Gaps: no verified full list of board members; no registered-voter figure for 1967; the campaign and aftermath of the 1993 vote; the names of the write-in candidates. `facts/P7.json` (list of governors, parties) is not used yet.
+- Changing the year is one repaint of about 50 ms on a desktop and 220 ms on a 4x slowed phone, without a graphics card; not yet tried on a real phone.
 
 ## State
 
@@ -30,7 +30,7 @@ The politics run lists commentary texts that no longer fit the government in off
 Next work in a chat, already agreed:
 
 - **Commentary for Economic blocs**: the mode is live with an empty slot. Agree the positions with MrPTowers first, then write the texts (kind `orgs`, keyed by organisation id, plus `overview`).
-- **A separate page about Puerto Rico only** ([issue 21](https://github.com/MrPTowers/atlasnet/issues/21)): in the backlog, not started.
+- **ATLAS - Borikén, step 2**: see above.
 
 ## Offered, not decided
 

@@ -28,7 +28,6 @@ SRC = {
     'e24': (WE + 'Plebiscito_sobre_el_estatus_pol%C3%ADtico_de_Puerto_Rico_de_2024', 'Wikipedia (es): 2024', 'la consulta no será vinculante ni para el Gobierno puertorriqueño ni para el Congreso de los Estados Unidos'),
     'el24': (WE + 'Elecciones_generales_de_Puerto_Rico_de_2024', 'Wikipedia (es): elecciones 2024', 'había eliminado las candidaturas coaligadas que existían en la ley para facilitar las alianzas'),
     'el24v': (WE + 'Elecciones_generales_de_Puerto_Rico_de_2024', 'Wikipedia (es): elecciones 2024', 'el éxito de la Alianza depende del mecanismo de "voto mixto"'),
-    'mvc25': (MET + '2025/11/06/cee-certifica-a-victoria-ciudadana-como-partido-politico/', 'Metro, 6-11-2025', 'El Movimiento Victoria Ciudadana fue certificado hoy, jueves, por la Comisión Estatal de Elecciones (CEE) como partido político'),
     'mvc26': (MET + '2026/12/14/victoria-ciudadana-apuesta-por-la-alianza/', 'Metro, 14-12-2026', 'promover una nueva alianza con el Partido Independentista Puertorriqueño (PIP) y otras fuerzas políticas del país bajo una sola columna electoral'),
     'bern': ('https://internationalviewpoint.org/A-New-Alliance-Could-Change-Puerto-Rican-Politics', 'Rafael Bernabe, International Viewpoint, 2024', 'I would say neither party is a socialist party.'),
     'duo': ('https://internationalviewpoint.org/A-New-Alliance-Could-Change-Puerto-Rican-Politics', 'Ed Morales, International Viewpoint, 2024', 'a series of uprisings by nationalist forces have been met with repression by US agencies'),
@@ -70,7 +69,7 @@ SRC = {
     'sen24': (CEE + 'SENADORES_POR_ACUMULACION_Resumen.xml', {'es': 'CEE: Senado por acumulación 2024', 'en': 'State Elections Commission: Senate at large 2024'}, '178575'),
     'hou24': (CEE + 'REPRESENTANTES_POR_DISTRITO_Distritos_Representativos.xml', {'es': 'CEE: Cámara por distrito 2024', 'en': 'State Elections Commission: House by district 2024'}, 'Distrito Rep. 01'),
     'sen': ('https://senado.pr.gov/senadores', {'es': 'Senado de Puerto Rico', 'en': 'Senate of Puerto Rico'}, 'Partido Nuevo Progresista'),
-    'g04': (EPR + '2004/precintos.html', {'es': 'Elecciones en Puerto Rico: 2004', 'en': 'Elections in Puerto Rico: 2004'}, None),
+    'g04': ('https://electionspuertorico.org/2004/gobernador.html', {'es': 'Elecciones en Puerto Rico: 2004', 'en': 'Elections in Puerto Rico: 2004'}, None),
     'p17': (EPR + '2017/municipalities.php', {'es': 'Elecciones en Puerto Rico: 2017', 'en': 'Elections in Puerto Rico: 2017'}, '2,260,804'),
     'connolly': (MIA + 'connolly/1897/01/socnat.htm', 'James Connolly, Socialism and Nationalism (1897)', 'unless you set about the organisation of the Socialist Republic your efforts would be in vain'),
     'lenin': (MIA + 'lenin/works/1916/jan/x01.htm', 'Lenin, The Socialist Revolution and the Right of Nations to Self-Determination (1916)', 'The proletariat must demand the right of political secession for the colonies'),
@@ -80,7 +79,7 @@ SRC = {
     'che': (MIA + 'guevara/1964/12/11.htm', 'Che Guevara, ONU / UN (1964)', 'We express our solidarity with the people of Puerto Rico and their great leader, Pedro Albizu Campos'),
     'atc': ('https://againstthecurrent.org/atc191/p5117/', 'Against the Current (2017)', 'Austerity is not inevitable, it is the policy that global capital seeks to impose to make us pay for its crisis.'),
     'jay': (W + 'Jayuya_Uprising', 'Wikipedia: Jayuya', 'The United States sent ten P-47 Thunderbolt fighter planes'),
-    'ponce': (W + 'Jayuya_Uprising', 'Wikipedia: Jayuya', 'the police opened fire on the crowd at a Nationalist parade, killing 19 people'),
+    'ponce': (W + 'Ponce_massacre', 'Wikipedia: Ponce massacre', 'a peaceful civilian march turned into a police shooting in which 17 civilians, one policeman and one National Guardsman were killed'),
     'faln': (W + 'Fraunces_Tavern', 'Wikipedia: Fraunces Tavern', 'killing four people and injuring more than 50 others'),
     'ross': (W + 'Governor_of_Puerto_Rico', 'Wikipedia: Governor of Puerto Rico', 'announced his resignation after two weeks of protests and demonstrations in Puerto Rico'),
 }
@@ -181,12 +180,12 @@ POWER = {'big': {'n': '0', 'text': b('votos finales tiene el pueblo de Puerto Ri
 ]}
 
 CMT = {
-    'gov': b("""Durante medio siglo dos partidos se turnaron la administración de la colonia. En 2004 el PPD y el PNP sumaban el 97% de los votos; en 2024, menos del 63%. Juan Dalmau, independentista, quedó segundo con el 30.7% y ganó siete municipios, San Juan y Caguas entre ellos {gov24}. Eso no cayó del cielo: viene de las calles que tumbaron a Ricardo Rosselló en 2019 {ross}, de la quiebra, de los apagones y de décadas de lucha que la represión no pudo borrar {duo}.
+    'gov': b("""Durante medio siglo dos partidos se turnaron la administración de la colonia. En 2004 el PPD y el PNP sumaban el 97% de los votos; en 2024, menos del 63% {g04}. Juan Dalmau, independentista, quedó segundo con el 30.7% y ganó siete municipios, San Juan y Caguas entre ellos {gov24}. Eso no cayó del cielo: viene de las calles que tumbaron a Ricardo Rosselló en 2019 {ross}, de la quiebra, de los apagones y de décadas de lucha que la represión no pudo borrar {duo}.
 
 Hay que defender ese avance y la Alianza que lo hizo posible. La asamblea del MVC votó el 13 de diciembre por ir con el PIP en una sola columna en 2028 {mvc26}. Es el paso correcto.
 
 Pero ganar la gobernación no es ganar el poder. Rafael Bernabe, socialista y una de las voces del MVC, lo dice claro: ninguno de los dos partidos es socialista {bern}. James Connolly escribió para Irlanda lo que vale para Borikén: quien cambia la bandera sin organizar la república socialista trabaja en vano {connolly}. La tarea es empujar la Alianza desde abajo: sindicatos, comunidades y estudiantes con un programa propio. Sacar a la Junta, no pagar la deuda, recuperar la electricidad para el pueblo, independencia y socialismo.""",
-             """For half a century two parties took turns managing the colony. In 2004 the PPD and the PNP had 97% of the vote between them; in 2024, less than 63%. Juan Dalmau, who stands for independence, came second with 30.7% and won seven municipalities, San Juan and Caguas among them {gov24}. That did not fall from the sky: it comes from the streets that brought down Ricardo Rosselló in 2019 {ross}, from the bankruptcy, from the blackouts, and from decades of struggle that repression could not erase {duo}.
+             """For half a century two parties took turns managing the colony. In 2004 the PPD and the PNP had 97% of the vote between them; in 2024, less than 63% {g04}. Juan Dalmau, who stands for independence, came second with 30.7% and won seven municipalities, San Juan and Caguas among them {gov24}. That did not fall from the sky: it comes from the streets that brought down Ricardo Rosselló in 2019 {ross}, from the bankruptcy, from the blackouts, and from decades of struggle that repression could not erase {duo}.
 
 That advance must be defended, and so must the Alianza that made it possible. On 13 December the MVC’s assembly voted to run with the PIP on a single ticket in 2028 {mvc26}. It is the right step.
 
@@ -211,12 +210,12 @@ A colonised people has the right to resist by the means it chooses, arms include
 The way out is independence, won by an organised people and not granted by a committee in Washington."""),
     'mayors': b("""Las 78 alcaldías siguen en manos de los dos partidos de siempre. Pero en San Juan Manuel Natal, del MVC, sacó 48,957 votos contra 57,039 del PNP {may24}: el muro tiene grietas.
 
-El municipio es donde la gente siente primero la colonia. La Junta eliminó el Fondo de Equiparación y dejó a casi la mitad de los municipios sin una fuente sustancial de recursos {fam}. Eso significa menos recogido de basura, menos amas de llaves para personas mayores y menos empleo público, sobre todo en los pueblos pobres de la montaña. La austeridad no es inevitable: es la política con la que el capital hace que paguemos su crisis {atc}.
+El municipio es donde la gente siente primero la colonia. La Junta eliminó el Fondo de Equiparación y dejó a casi la mitad de los municipios sin una fuente sustancial de recursos {fam}. Cada peso que se le quita a un municipio sale de los servicios de su gente. La austeridad no es inevitable: es la política con la que el capital hace que paguemos su crisis {atc}.
 
 Marx vio en la Comuna de París otra manera de gobernar una ciudad: concejales elegidos en cada barrio, responsables ante su gente y revocables en cualquier momento {marx71c}. Un municipio así, con asambleas de barrio que decidan el presupuesto, puede ser escuela de poder popular. Exijamos que vuelvan los fondos sin condiciones, y que los administre el pueblo y no el caudillo de turno.""",
                 """All 78 town halls are still in the hands of the same two parties. But in San Juan Manuel Natal of the MVC took 48,957 votes against the PNP’s 57,039 {may24}: the wall has cracks.
 
-The municipality is where people feel the colony first. The board eliminated the Equalisation Fund and left almost half the municipalities without a substantial source of income {fam}. That means less rubbish collection, fewer home helpers for the elderly and fewer public jobs, above all in the poor mountain towns. Austerity is not inevitable: it is the policy by which capital makes us pay for its crisis {atc}.
+The municipality is where people feel the colony first. The board eliminated the Equalisation Fund and left almost half the municipalities without a substantial source of income {fam}. Every dollar taken from a municipality comes out of its people’s services. Austerity is not inevitable: it is the policy by which capital makes us pay for its crisis {atc}.
 
 In the Paris Commune Marx saw another way to govern a city: councillors elected in every ward, answerable to their people and open to recall at any time {marx71c}. A municipality like that, with neighbourhood assemblies deciding the budget, can be a school of people’s power. Let us demand the funds back without conditions, run by the people and not by the local boss of the day."""),
     'leg': b("""Con el 43% de los votos por distrito, el PNP se llevó 30 de los 40 escaños de distrito de la Cámara {hou24}. En el Senado tiene 19 de 28 {sen}. El sistema de distritos convierte una minoría de votos en una aplanadora.
@@ -237,14 +236,14 @@ A seat is worth something when it is used as a platform: to denounce, to bring t
 
 Trump quiso botar a la mayoría de la Junta y el tribunal lo frenó {inj}. Ninguno de los dos pleitos es nuestro. No queremos una Junta mejor ni otra escogida por otro presidente: queremos que se vaya.
 
-La respuesta de Washington a quien lo desafió está escrita: en 1937 la policía mató a 19 personas en la Masacre de Ponce {ponce}. En 1964 Che Guevara llevó la solidaridad con Puerto Rico y con Pedro Albizu Campos a la tribuna de la ONU {che}. Esa solidaridad entre pueblos hace falta hoy.
+La colonia ya enseñó cómo responde a quien la desafía: en 1937, bajo un gobernador nombrado por Estados Unidos, la policía abrió fuego contra una marcha pacífica en Ponce y murieron 19 personas, 17 de ellas civiles {ponce}. En 1964 Che Guevara llevó la solidaridad con Puerto Rico y con Pedro Albizu Campos a la tribuna de la ONU {che}. Esa solidaridad entre pueblos hace falta hoy.
 
 Exigimos: abolir la Junta, cancelar la deuda, sacar a LUMA y a Genera, y la independencia, con el poder en manos de quienes trabajan esta tierra.""",
                """This chart is the portrait of a colony. At the top, those Puerto Rico does not elect give the orders; below, those it does elect govern as far as they are allowed. The board decides the budget at its sole discretion {p2142}, nobody on the island may oversee it {p2128}, and we pay for it on top: PROMESA has reached $1.98 billion {cost}. It is government by bondholders.
 
 Trump tried to sack most of the board and the court stopped him {inj}. Neither side of that lawsuit is ours. We don’t want a better board, or one picked by another president: we want it gone.
 
-Washington’s answer to those who defied it is on record: in 1937 police killed 19 people in the Ponce massacre {ponce}. In 1964 Che Guevara took solidarity with Puerto Rico and with Pedro Albizu Campos to the floor of the UN {che}. That solidarity between peoples is needed today.
+The colony has already shown how it answers those who defy it: in 1937, under a US-appointed governor, police opened fire on a peaceful march in Ponce and 19 people died, 17 of them civilians {ponce}. In 1964 Che Guevara took solidarity with Puerto Rico and with Pedro Albizu Campos to the floor of the UN {che}. That solidarity between peoples is needed today.
 
 We demand: abolish the board, cancel the debt, throw out LUMA and Genera, and independence, with power in the hands of those who work this land."""),
 }
