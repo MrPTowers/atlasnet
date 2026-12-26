@@ -1,0 +1,5 @@
+# News helper
+Read `pipelines/boriken/news/NEWS.md` (rules and story shape). The day is **2026-12-25** (Puerto Rico date): stories from 22 to 25 December 2026. Write only `raw/boriken/news/<your id>.json` = {"stories": [...], "dropped": ["what and why"]}. Leave `commentary` out. 5 to 8 candidate stories, both languages, each source opened, its date read on the page and its `quote` checked by script against the page's text. Suggest a level with one line of reasons in `note`. No reminders, tasks, memory, commits, sub-agents. At most about 20 minutes.
+- **R1** island press: Metro (RSS feed), El Nuevo Día, Primera Hora, NotiCel, WAPA, Telemundo, Radio Isla.
+- **R2** investigative, local and movement press: Centro de Periodismo Investigativo, Claridad, Ey Boricua, Es Noticia, Bandera Roja, regional weeklies (La Perla del Sur, El Oriental, La Semana), The Militant.
+- **R3** by topic, across all outlets: labour and pensions, housing and evictions, coast and land, bases and Venezuela or Cuba, the board, PREPA, LUMA and Genera, UPR; and wire or US press on Washington's decisions about Puerto Rico.
