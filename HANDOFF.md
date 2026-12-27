@@ -38,7 +38,7 @@ The politics run lists commentary texts that no longer fit the government in off
 Next work in a chat, already agreed:
 
 - **Commentary for Economic blocs**: the mode is live with an empty slot. Agree the positions with MrPTowers first, then write the texts (kind `orgs`, keyed by organisation id, plus `overview`).
-- **ATLAS - Borikén**: look at the first nightly runs.
+- **ATLAS - Borikén**: the first nightly run (2026-12-26) worked: 13 stories, 5 with commentary, on main and in the database; Red had 28 under the new numbers. Both had the Cuba stories and answered `watch`. Watch the balance: 4 of Borikén's 5 main stories were about Cuba or troops, and only one story was `labour`.
 
 ## Offered, not decided
 
