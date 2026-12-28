@@ -27,12 +27,12 @@
   "label": "Hamas-led attack on Israel from Gaza; Israel declares a state of war and strikes Gaza",
   "src": "https://news.un.org/en/story/2023/10/1142012"
  },
- "summary": "Israel has occupied the West Bank, East Jerusalem and Gaza since 1967. In Gaza, a US-mediated ceasefire with Hamas and allied groups has been nominally in place since October 2025, but Israeli strikes continue. In the West Bank, Israeli military operations, settler violence and demolitions keep killing and displacing Palestinians, and three northern refugee camps have been largely emptied since early 2025.",
+ "summary": "Israel has occupied the West Bank, East Jerusalem and Gaza since 1967. In Gaza, Israeli strikes have continued despite the ceasefire of October 2025, Israeli forces keep Palestinians out of 65 per cent of the territory, and an international stabilisation force is preparing to deploy. In the West Bank, Israeli military operations, settler violence and demolitions keep killing and displacing Palestinians, and more than 34,000 refugees from three northern camps still cannot return.",
  "summarySrc": [
+  "https://www.ochaopt.org/sites/default/files/OPT_HNRP_2027.pdf",
   "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
-  "https://documents.un.org/api/symbol/access?s=A/78/968&l=en&t=pdf",
-  "https://www.khaleejtimes.com/mena/foreign-peacekeepers-gaza-january-sources-say",
-  "https://www.ajc.com/news/2026/11/hamas-urges-real-ceasefire-in-gaza-and-repeats-commitment-to-disarm-and-other-mideast-news/"
+  "https://www.longwarjournal.org/archives/2026/12/new-israeli-pm-moves-to-empower-gaza-board-of-peace-idf-reports-33-ceasefire-violations-nov-25-to-dec-22.php",
+  "https://documents.un.org/api/symbol/access?s=A/78/968&l=en&t=pdf"
  ],
  "sides": [
   {
@@ -83,7 +83,29 @@
   }
  ],
  "backers": [],
- "support": [],
+ "support": [
+  {
+   "n": "United States",
+   "side": "a",
+   "kind": "arms sales (notified to Congress; confirmed by the State Department)",
+   "alleged": false,
+   "src": "https://www.abc.net.au/news/2026-12-20/7-billion-dollar-us-weapons-sale-to-israel-condemned/107520944"
+  },
+  {
+   "n": "Germany",
+   "side": "a",
+   "kind": "arms export licences (German government figures)",
+   "alleged": false,
+   "src": "https://www.bundestag.de/presse/hib/kurzmeldungen-1243084"
+  },
+  {
+   "n": "Iran",
+   "side": "b",
+   "kind": "funding, weapons and training for Hamas (US State Department assessment, 2023)",
+   "alleged": true,
+   "src": "https://www.congress.gov/crs_external_products/IF/PDF/IF12549/IF12549.1.pdf"
+  }
+ ],
  "casualties": [
   {
    "type": "killed_total",
@@ -97,13 +119,13 @@
   },
   {
    "type": "killed_total",
-   "value": 1471,
+   "value": 1783,
    "low": null,
    "high": null,
    "period": "Gaza, since the October 2025 ceasefire",
-   "asOf": "2026-10-08",
-   "srcName": "Gaza Ministry of Health, as reported by Al Jazeera",
-   "src": "https://aljazeera.com/news/2026/10/8/israel-kills-or-wounds-palestinian-every-90-minutes-in-gaza-since-ceasefire"
+   "asOf": "2026-12-14",
+   "srcName": "Gaza Ministry of Health, as reported by OCHA",
+   "src": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026"
   },
   {
    "type": "civilians_killed",
@@ -137,32 +159,32 @@
   },
   {
    "type": "displaced_internal",
-   "value": 33000,
+   "value": 34000,
    "low": null,
    "high": null,
-   "period": "West Bank, since January 2025 (more than; from three northern camps and surroundings)",
-   "asOf": "2026-04-10",
-   "srcName": "OCHA oPt (citing UNRWA)",
-   "src": "https://www.ochaopt.org/content/humanitarian-situation-report-10-april-2026"
+   "period": "West Bank, refugees from the Jenin, Tulkarm and Nur Shams camps still unable to return (more than)",
+   "asOf": "2026-12-22",
+   "srcName": "OCHA, Humanitarian Needs and Response Plan 2027",
+   "src": "https://www.ochaopt.org/sites/default/files/OPT_HNRP_2027.pdf"
   },
   {
    "type": "displaced_internal",
-   "value": 2391,
+   "value": 2415,
    "low": null,
    "high": null,
    "period": "West Bank, 2026 so far (by demolitions only)",
-   "asOf": "2026-12-22",
+   "asOf": "2026-12-28",
    "srcName": "OCHA oPt",
    "src": "https://www.ochaopt.org/"
   }
  ],
  "control": {
   "method": "admin1",
-  "asOf": "2026-10-12",
+  "asOf": "2026-12-22",
   "rest": null,
   "restSrc": null,
-  "srcName": "Al Jazeera, 'Maps show how Israel's Yellow Line keeps squeezing Palestinians in Gaza', 12 Oct 2026 (citing OCHA)",
-  "src": "https://aljazeera.com/news/2026/10/12/maps-show-how-israels-yellow-line-keeps-squeezing-palestinians-in-gaza",
+  "srcName": "OCHA, Humanitarian Needs and Response Plan 2027 (Israeli forces’ “Yellow Line” area covers 65 per cent of Gaza)",
+  "src": "https://www.ochaopt.org/sites/default/files/OPT_HNRP_2027.pdf",
   "licence": null,
   "areas": [
    {
@@ -188,9 +210,6 @@
  },
  "sources": [
   "https://ucdp.uu.se/conflict/234",
-  "https://www.khaleejtimes.com/mena/foreign-peacekeepers-gaza-january-sources-say",
-  "https://www.ajc.com/news/2026/11/hamas-urges-real-ceasefire-in-gaza-and-repeats-commitment-to-disarm-and-other-mideast-news/",
-  "https://aljazeera.com/news/2026/10/8/israel-kills-or-wounds-palestinian-every-90-minutes-in-gaza-since-ceasefire",
   "https://qna.org.qa/en/News-Area/News/2026-10/12/un-documents-deaths-of-1076-palestinians-in-gaza-since-ceasefire-last-october",
   "https://documents.un.org/api/symbol/access?s=A/78/968&l=en&t=pdf",
   "https://news.un.org/en/story/2023/10/1142012",
@@ -199,9 +218,14 @@
   "https://www.ochaopt.org/",
   "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026",
   "https://www.ochaopt.org/content/humanitarian-situation-report-10-april-2026",
-  "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026"
+  "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+  "https://www.ochaopt.org/sites/default/files/OPT_HNRP_2027.pdf",
+  "https://www.longwarjournal.org/archives/2026/12/new-israeli-pm-moves-to-empower-gaza-board-of-peace-idf-reports-33-ceasefire-violations-nov-25-to-dec-22.php",
+  "https://www.abc.net.au/news/2026-12-20/7-billion-dollar-us-weapons-sale-to-israel-condemned/107520944",
+  "https://www.bundestag.de/presse/hib/kurzmeldungen-1243084",
+  "https://www.congress.gov/crs_external_products/IF/PDF/IF12549/IF12549.1.pdf"
  ],
  "frozenBasis": null,
- "checked": "2026-12-05",
- "notes": "Start is a judgement call for the owner: 1967 (occupation, fighting recurring since) versus 7 October 2023 (current war). The UCDP 1948 date is used as roots. ICJ quote is taken from ES-10/24's account of the opinion (the ICJ summary PDF refused the download; full opinion is in A/78/968). No civilians_killed row: OCHA's totals do not separate civilians. No OCHA page opened gave a West Bank total since 7 October 2023. The 105 and 2,391 figures are live counters on the OCHA oPt home page read 22 December 2026 and will change. Gaza displaced figure counts people in displacement sites, not all displaced people."
+ "checked": "2026-12-28",
+ "notes": "Start May 1948 and phase 7 October 2023 by owner decision. ICJ quote is taken from ES-10/24's account of the opinion (the full opinion is in A/78/968). No civilians_killed row for the whole war: OCHA's totals do not separate civilians; the only UN-verified civilian figure found is the Human Rights Office's 1,076 from the ceasefire to end July 2026. No newer OCHA situation report than 17 December 2026 found on 28 December; AP (Arab News, 28 December) gives the Gaza Health Ministry's totals as 75,000 since October 2023 and 1,850 since the ceasefire. No OCHA page opened gave a West Bank death total since 7 October 2023. The 105 and 2,415 figures are live counters on the OCHA oPt home page read 28 December 2026 and will change. Gaza displaced figure counts people in displacement sites (October 2026), not all displaced people. No backers: no third state's troops or strikes against the Palestinian side were found. Italy also supplies arms to Israel (SIPRI, about 1% of imports 2021-25) but no government or UN confirmation was opened, so it is not listed. Iran's support rests on a US government statement, hence alleged."
 }

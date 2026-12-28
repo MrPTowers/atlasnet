@@ -21,14 +21,14 @@
  },
  "roots": {
   "date": "2014",
-  "label": "UCDP records armed conflict between the two governments from 2014 (Crimea and Donbas)",
-  "src": "https://ucdp.uu.se/conflict/13243"
+  "label": "Crimea crisis (the UN General Assembly declares the 16 March 2014 referendum there invalid) and violence in eastern Ukraine",
+  "src": "https://undocs.org/A/RES/68/262"
  },
  "phase": null,
- "summary": "Russia and Ukraine remain at war along a long front in eastern and southern Ukraine. In late 2026 Russia runs a long-range strike campaign against Ukrainian cities while ground gains have slowed; ISW assessed that Russian forces consolidated or seized about 196.5 sq km in November 2026.",
+ "summary": "Russia and Ukraine remain at war along a long front in eastern and southern Ukraine, with heavy long-range strikes on cities and energy infrastructure. In December 2026 Ukraine said its counter-offensive in the Donetsk region, Operation Vivaldi, had cleared 400 sq km of Russian forces. A holiday ceasefire on 23–25 December paused long-range strikes while front-line fighting went on, and the strikes resumed when it ended.",
  "summarySrc": [
-  "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-1-2026",
-  "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-3-2026"
+  "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning",
+  "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-26-2026"
  ],
  "sides": [
   {
@@ -70,26 +70,79 @@
    "src": "https://www.npr.org/2025/04/28/nx-s1-5379436/north-korea-russia-ukraine-troops-putin-kim"
   }
  ],
- "support": [],
+ "support": [
+  {
+   "n": "Iran",
+   "side": "a",
+   "kind": "attack drones and missiles (Iran has only acknowledged drones sent before the invasion)",
+   "alleged": true,
+   "src": "https://www.sipri.org/publications/2026/sipri-fact-sheets/trends-international-arms-transfers-2025"
+  },
+  {
+   "n": "North Korea",
+   "side": "a",
+   "kind": "artillery and missiles",
+   "alleged": true,
+   "src": "https://www.sipri.org/publications/2026/sipri-fact-sheets/trends-international-arms-transfers-2025"
+  },
+  {
+   "n": "China",
+   "side": "a",
+   "kind": "dual-use materials and components for the arms industry (NATO statement)",
+   "alleged": true,
+   "src": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2024/07/10/washington-summit-declaration"
+  },
+  {
+   "n": "United States",
+   "side": "b",
+   "kind": "arms and military aid (cut back in 2025)",
+   "alleged": false,
+   "src": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2022/03/16/fact-sheet-on-u-s-security-assistance-for-ukraine/"
+  },
+  {
+   "n": "Germany",
+   "side": "b",
+   "kind": "arms, military funding and training",
+   "alleged": false,
+   "src": "https://www.bundesregierung.de/breg-de/service/archiv-bundesregierung/military-support-ukraine-2054992"
+  },
+  {
+   "n": "United Kingdom",
+   "side": "b",
+   "kind": "military funding and training",
+   "alleged": false,
+   "src": "https://www.gov.uk/government/publications/uk-support-to-ukraine-factsheet/uk-support-to-ukraine-factsheet"
+  }
+ ],
  "casualties": [
   {
    "type": "civilians_killed",
-   "value": 2957,
+   "value": 3305,
    "low": null,
    "high": null,
-   "period": "2026-01-01 to 2026-10-31",
-   "asOf": "2026-11-17",
-   "srcName": "OHCHR HRMMU (UN human rights monitoring mission), as reported by Ukrainska Pravda",
-   "src": "https://www.pravda.com.ua/eng/news/2026/11/17/8063349/"
+   "period": "2026-01-01 to 2026-11-30",
+   "asOf": "2026-12-16",
+   "srcName": "OHCHR HRMMU (UN human rights monitoring mission), Protection of Civilians update, November 2026",
+   "src": "https://ukraine.un.org/en/328089-protection-civilians-armed-conflict-november-2026"
+  },
+  {
+   "type": "displaced_internal",
+   "value": 3707000,
+   "low": null,
+   "high": null,
+   "period": "estimate from a survey of 7 Oct–14 Dec 2026",
+   "asOf": "2026-12-14",
+   "srcName": "IOM Displacement Tracking Matrix, General Population Survey Round 26",
+   "src": "https://dtm.iom.int/reports/ukraine-displacement-and-return-report-general-population-survey-round-26-october-december"
   }
  ],
  "control": {
   "method": "admin1",
-  "asOf": "2026-11-15",
+  "asOf": "2026-12-25",
   "rest": null,
   "restSrc": null,
-  "srcName": "Al Jazeera, 15 Nov 2026 (Donbas) and 6 Nov 2026 (Oleshky, Kherson region)",
-  "src": "https://www.aljazeera.com/news/2026/11/15/give-donbas-take-nato-seat-could-new-us-pitch-work-for-ukraine-russia",
+  "srcName": "Al Jazeera, 25 Dec 2026 (Zaporizhzhia, Donetsk), 27 Dec 2026 (Kherson) and 15 Nov 2026 (Luhansk)",
+  "src": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning",
   "licence": null,
   "areas": [
    {
@@ -124,12 +177,24 @@
  },
  "sources": [
   "https://ucdp.uu.se/conflict/13243",
-  "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-1-2026",
-  "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-3-2026",
-  "https://www.pravda.com.ua/eng/news/2026/11/17/8063349/",
-  "https://www.npr.org/2025/04/28/nx-s1-5379436/north-korea-russia-ukraine-troops-putin-kim"
+  "https://undocs.org/A/RES/ES-11/1",
+  "https://undocs.org/A/RES/68/262",
+  "https://undocs.org/S/RES/2202(2015)",
+  "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning",
+  "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine",
+  "https://www.aljazeera.com/news/2026/11/15/give-donbas-take-nato-seat-could-new-us-pitch-work-for-ukraine-russia",
+  "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-26-2026",
+  "https://ukraine.un.org/en/328089-protection-civilians-armed-conflict-november-2026",
+  "https://dtm.iom.int/reports/ukraine-displacement-and-return-report-general-population-survey-round-26-october-december",
+  "https://www.npr.org/2025/04/28/nx-s1-5379436/north-korea-russia-ukraine-troops-putin-kim",
+  "https://www.sipri.org/publications/2026/sipri-fact-sheets/trends-international-arms-transfers-2025",
+  "https://www.theguardian.com/world/2022/nov/05/iran-says-it-supplied-drones-to-russia-before-ukraine-war-began",
+  "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2022/03/16/fact-sheet-on-u-s-security-assistance-for-ukraine/",
+  "https://www.bundesregierung.de/breg-de/service/archiv-bundesregierung/military-support-ukraine-2054992",
+  "https://www.gov.uk/government/publications/uk-support-to-ukraine-factsheet/uk-support-to-ukraine-factsheet",
+  "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2024/07/10/washington-summit-declaration"
  ],
  "frozenBasis": null,
- "checked": "2026-12-05",
- "notes": null
+ "checked": "2026-12-28",
+ "notes": "Support: SIPRI (March 2026) says at least 36 states have supplied major arms to Ukraine since 2022; only the United States, Germany and the United Kingdom are listed, confirmed by their own governments. Poland is SIPRI's third supplier (9.4 per cent of 2021–25 imports) but no Polish government page could be opened. No UN figure for total deaths; the civilian figure is OHCHR-verified only. Control: Luhansk rests on the 15 November article; Russian presence in Kharkiv, Sumy and Dnipropetrovsk regions is not mapped."
 }

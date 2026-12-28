@@ -26,18 +26,24 @@
  ],
  "start": {
   "date": "2026-02-28",
-  "label": "US and Israeli strikes on Iran begin (UN experts: unlawful operations from 28 February to early April 2026)",
-  "src": "https://www.globalsecurity.org/wmd/library/news/iran/2026/07/iran-260724-ohchr01.htm"
+  "label": "US and Israeli strikes on Iran begin",
+  "src": "https://www.aljazeera.com/news/2026/9/17/un-fact-finding-mission-says-us-committed-possible-war-crimes-in-iran"
  },
- "roots": null,
+ "roots": {
+  "date": "2025-06-13",
+  "label": "Israel strikes Iranian nuclear and military sites, opening the fighting of June 2025",
+  "src": "https://www.aljazeera.com/news/2025/6/13/israel-attacksiran-what-we-know-so-far"
+ },
  "phase": {
   "date": "2026-04-07",
   "label": "two-week US–Israel–Iran ceasefire agreed; Israel says it does not cover Lebanon",
   "src": "https://www.clickondetroit.com/news/world/2026/04/08/the-latest-trump-pulls-back-on-threats-as-us-israel-and-iran-reach-a-2-week-ceasefire-deal/"
  },
- "summary": "The United States and Israel began striking Iran on 28 February 2026; a ceasefire in April and a US-Iran memorandum in June did not last, and fire resumed in July. As of late December 2026 no ceasefire is reported: the US naval blockade of Iran continues, Iran's Revolutionary Guard reports mine strikes on tankers in the Strait of Hormuz, and mediation by Qatar and Pakistan has not produced a deal. US Secretary of State Marco Rubio said on 21 December that the United States was no closer to resolving the conflict.",
+ "summary": "The United States and Israel began striking Iran on 28 February 2026; a ceasefire in April and a US–Iran memorandum in June did not last, and strikes resumed in July. In late December 2026 the war is at a stalemate with no ceasefire: the US keeps up a naval blockade and low-level strikes, Iran strikes US bases and assets in Gulf states, including Kuwait, and ships are reported hitting Iranian mines in the Strait of Hormuz.",
  "summarySrc": [
-  "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html"
+  "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027",
+  "https://www.aljazeera.com/news/2026/12/27/you-think-things-cant-get-worse-irans-civilians-endure-tumultuous-year",
+  "https://cdn.who.int/media/docs/default-source/middle-east-situation-report/middle-east-conflict-global-situation-report-22-july-2026.pdf?sfvrsn=7d4e1583_4&download=true"
  ],
  "sides": [
   {
@@ -93,17 +99,25 @@
    "src": "https://www.clickondetroit.com/news/world/2026/04/08/the-latest-trump-pulls-back-on-threats-as-us-israel-and-iran-reach-a-2-week-ceasefire-deal/"
   }
  ],
- "support": [],
+ "support": [
+  {
+   "n": "Russia",
+   "side": "a",
+   "kind": "intelligence on US military positions (US media reports)",
+   "alleged": true,
+   "src": "https://www.aljazeera.com/news/2026/3/7/us-downplays-reports-russia-gave-iran-intel-to-help-tehran-strike-us-assets"
+  }
+ ],
  "casualties": [
   {
-   "type": "civilians_killed",
+   "type": "killed_total",
    "value": 3375,
    "low": null,
    "high": null,
-   "period": "28 Feb–early Apr 2026",
-   "asOf": "2026-07-24",
-   "srcName": "UN Special Procedures experts (OHCHR), July 2026 statement",
-   "src": "https://www.globalsecurity.org/wmd/library/news/iran/2026/07/iran-260724-ohchr01.htm"
+   "period": "deaths in Iran from 28 Feb 2026, as reported by national authorities; later deaths not fully added",
+   "asOf": "2026-07-21",
+   "srcName": "WHO situation report no. 10 (22 July 2026), citing Iran's national authorities",
+   "src": "https://cdn.who.int/media/docs/default-source/middle-east-situation-report/middle-east-conflict-global-situation-report-22-july-2026.pdf?sfvrsn=7d4e1583_4&download=true"
   }
  ],
  "control": {
@@ -117,12 +131,15 @@
   "areas": []
  },
  "sources": [
-  "https://www.globalsecurity.org/wmd/library/news/iran/2026/07/iran-260724-ohchr01.htm",
   "https://www.aljazeera.com/news/2026/9/17/un-fact-finding-mission-says-us-committed-possible-war-crimes-in-iran",
+  "https://www.aljazeera.com/news/2025/6/13/israel-attacksiran-what-we-know-so-far",
   "https://www.clickondetroit.com/news/world/2026/04/08/the-latest-trump-pulls-back-on-threats-as-us-israel-and-iran-reach-a-2-week-ceasefire-deal/",
-  "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html"
+  "https://cdn.who.int/media/docs/default-source/middle-east-situation-report/middle-east-conflict-global-situation-report-22-july-2026.pdf?sfvrsn=7d4e1583_4&download=true",
+  "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027",
+  "https://www.aljazeera.com/news/2026/12/27/you-think-things-cant-get-worse-irans-civilians-endure-tumultuous-year",
+  "https://www.aljazeera.com/news/2026/3/7/us-downplays-reports-russia-gave-iran-intel-to-help-tehran-strike-us-assets"
  ],
  "frozenBasis": null,
- "checked": "2026-12-05",
- "notes": "Owner decision: 2817 refers to 'armed attacks by the Islamic Republic of Iran' and 'egregious attacks' on third states, not on Israel or the US; judged not enough under the rule. Other summary sources read: https://jinsa.org/wp-content/uploads/2026/12/Iran-War-Update-12.7.2026.pdf (MoU of 17 June declared over 8 July; a think tank) and https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/ (blockade, mediation, 3 December). The April ceasefire is from the existing entry."
+ "checked": "2026-12-28",
+ "notes": "Owner decision: 2817 refers to 'armed attacks by the Islamic Republic of Iran' and 'egregious attacks' on third states, not on Israel or the US; judged not enough under the rule. 28 Dec 2026 check: the earlier 'civilians killed 3,375' row was replaced, because WHO gives 3,375 as all deaths reported by Iran's authorities; its source page (globalsecurity.org) now answers 402. No UN total of civilian deaths found. No UN figure for internal displacement other than a UNHCR-based 3.2 million temporary estimate (not used). Saudi Arabia acknowledged joint strikes with the US on Iran-backed militias in Iraq (29 July 2026); strikes on Iran by the UAE, Bahrain and Kuwait rest on unnamed-source press reports: none listed as backers pending an owner decision."
 }

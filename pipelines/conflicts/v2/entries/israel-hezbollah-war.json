@@ -32,12 +32,12 @@
   "label": "Major escalation of hostilities in Lebanon",
   "src": "https://documents.un.org/api/symbol/access?s=S/RES/2844(2026)&l=en&t=pdf"
  },
- "summary": "Israel and Hezbollah have fought across Lebanon since the March 2026 escalation, within a wider conflict that involves Iran and the United States. In June 2026 the UN Security Council met after Israel's deepest advance into Lebanon in over 20 years; UN officials said Israeli forces north of the Blue Line violate Lebanon's sovereignty and resolution 1701, and called for Hezbollah to disarm. UNICEF reports a ceasefire framework from 26 June 2026; Israeli forces were still in southern Lebanon in October.",
+ "summary": "Israel and Hezbollah have fought since October 2023, with a major escalation in March 2026 during the wider war involving Iran and the United States. A US-mediated framework agreed by Israel and Lebanon in June 2026 ties a staged Israeli withdrawal to Hezbollah’s disarmament, but Israeli forces still occupy part of southern Lebanon and strikes continue, including one on 26 December that killed Hezbollah’s chief of staff near Beirut. The UN peacekeeping mission UNIFIL ends its mandate on 31 December.",
  "summarySrc": [
-  "https://press.un.org/en/2026/sc16376.doc.htm",
-  "https://www.unicef.org/media/184086/file/Lebanon-Humanitarian-Situation-Report-No.5,July-2026.pdf.pdf",
-  "https://www.aljazeera.com/news/2026/6/18/israeli-attacks-on-southern-lebanon-kill-three-despite-us-iran-deal",
-  "https://www.vaticannews.va/en/world/news/2026-05/lebanon-israel-war-attacks-displacement-humanitarian-iran-us.print.html"
+  "https://documents.un.org/api/symbol/access?s=S/RES/2844(2026)&l=en&t=pdf",
+  "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit",
+  "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know",
+  "https://documents.un.org/api/symbol/access?s=S/RES/2790(2025)&l=en&t=pdf"
  ],
  "sides": [
   {
@@ -75,46 +75,52 @@
    ]
   }
  ],
- "backers": [
+ "backers": [],
+ "support": [
   {
    "n": "United States",
    "side": "a",
-   "kind": "strikes",
-   "from": null,
-   "to": null,
-   "src": "https://www.vaticannews.va/en/world/news/2026-05/lebanon-israel-war-attacks-displacement-humanitarian-iran-us.print.html"
+   "kind": "arms sales (notified to Congress; confirmed by the State Department)",
+   "alleged": false,
+   "src": "https://www.abc.net.au/news/2026-12-20/7-billion-dollar-us-weapons-sale-to-israel-condemned/107520944"
+  },
+  {
+   "n": "Germany",
+   "side": "a",
+   "kind": "arms export licences (German government figures)",
+   "alleged": false,
+   "src": "https://www.bundestag.de/presse/hib/kurzmeldungen-1243084"
   }
  ],
- "support": [],
  "casualties": [
   {
    "type": "killed_total",
-   "value": 4333,
+   "value": 4386,
    "low": null,
    "high": null,
    "period": "since the March 2026 escalation",
-   "asOf": "2026-07-31",
+   "asOf": "2026-09-26",
    "srcName": "Lebanon Ministry of Public Health, as cited by UNICEF",
-   "src": "https://www.unicef.org/media/184086/file/Lebanon-Humanitarian-Situation-Report-No.5,July-2026.pdf.pdf"
+   "src": "https://www.unicef.org/media/185516/file/UNICEF-Lebanon-Situation-Report-No-6-September-2026.pdf"
   },
   {
    "type": "displaced_internal",
-   "value": 412700,
+   "value": 290104,
    "low": null,
    "high": null,
-   "period": "current displacement",
-   "asOf": "2026-07-17",
-   "srcName": "DRM, LRC and IOM, as cited by OCHA Flash Update No. 44 (note: the total is also quoted as 704,445 in Flash Update No. 38 from MOSA; the figures are not comparable)",
-   "src": "https://unsco.unmissions.org/sites/default/files/2026-07/OCHA_Lebanon_Flash_Update%20No%2044.pdf"
+   "period": "internally displaced in Lebanon",
+   "asOf": "2026-12-15",
+   "srcName": "DRM, Lebanese Red Cross and IOM, as cited by OCHA",
+   "src": "https://www.unocha.org/attachments/3335d37f-b9cc-4fac-aa0e-d467ca351610/2026.12.11_IARU%20No.%204.pdf"
   }
  ],
  "control": {
   "method": "admin1",
-  "asOf": "2026-10-07",
+  "asOf": "2026-12-27",
   "rest": null,
   "restSrc": null,
-  "srcName": "FDD Long War Journal, 7 Oct 2026 (IDF forward-defense posture); UNIFIL positions count via The National, 22 Sep 2026",
-  "src": "https://www.longwarjournal.org/archives/2026/10/idf-shifts-southern-lebanon-forces-toward-forward-defense-posture-as-troops-prepare-for-winter.php",
+  "srcName": "Al Jazeera, 27 Dec 2026 (Israel occupies about 700 sq km of the south); provinces per FDD Long War Journal, 7 Oct 2026",
+  "src": "https://www.aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty",
   "licence": null,
   "areas": [
    {
@@ -133,17 +139,20 @@
  },
  "sources": [
   "https://press.un.org/en/2026/sc16376.doc.htm",
-  "https://www.unicef.org/media/184086/file/Lebanon-Humanitarian-Situation-Report-No.5,July-2026.pdf.pdf",
-  "https://reliefweb.int/report/lebanon/lebanon-flash-update-1-escalation-hostilities-lebanon-5-march-2026",
-  "https://unsco.unmissions.org/sites/default/files/2026-07/OCHA_Lebanon_Flash_Update%20No%2044.pdf",
-  "https://www.vaticannews.va/en/world/news/2026-05/lebanon-israel-war-attacks-displacement-humanitarian-iran-us.print.html",
-  "https://www.aljazeera.com/news/2026/6/18/israeli-attacks-on-southern-lebanon-kill-three-despite-us-iran-deal",
   "https://news.un.org/en/story/2024/10/1155221",
   "https://documents.un.org/api/symbol/access?s=S/RES/2844(2026)&l=en&t=pdf",
   "https://documents.un.org/api/symbol/access?s=S/RES/425(1978)&l=en&t=pdf",
-  "https://documents.un.org/api/symbol/access?s=S/RES/2790(2025)&l=en&t=pdf"
+  "https://documents.un.org/api/symbol/access?s=S/RES/2790(2025)&l=en&t=pdf",
+  "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know",
+  "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit",
+  "https://www.aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty",
+  "https://www.unicef.org/media/185516/file/UNICEF-Lebanon-Situation-Report-No-6-September-2026.pdf",
+  "https://www.unocha.org/attachments/3335d37f-b9cc-4fac-aa0e-d467ca351610/2026.12.11_IARU%20No.%204.pdf",
+  "https://www.longwarjournal.org/archives/2026/10/idf-shifts-southern-lebanon-forces-toward-forward-defense-posture-as-troops-prepare-for-winter.php",
+  "https://www.abc.net.au/news/2026-12-20/7-billion-dollar-us-weapons-sale-to-israel-condemned/107520944",
+  "https://www.bundestag.de/presse/hib/kurzmeldungen-1243084"
  ],
  "frozenBasis": null,
- "checked": "2026-12-05",
- "notes": "Start assumes no long break between 27 November 2024 and 2 March 2026 (S/RES/2790 of August 2025 records continuing violations, including air and drone strikes): owner to confirm; otherwise start = 2026-03-02. Resolution 2790 does not use the word occupation; it is a demand that a named state withdraw from the other's territory. It predates the March 2026 advance. Resolution 425 (1978) also calls on Israel to withdraw from all Lebanese territory."
+ "checked": "2026-12-28",
+ "notes": "Start 8 October 2023 and phase 2 March 2026 by owner decision. Resolution 2790 does not use the word occupation; it is a demand that a named state withdraw from the other's territory, and it predates the March 2026 advance. Resolution 2844 (18 December 2026) demands full implementation of 1701 and names no side. Resolution 425 (1978) also calls on Israel to withdraw from all Lebanese territory. United States removed from backers: no source shows US troops or strikes against Hezbollah (the earlier link reports US strikes on Iran); UCDP 14609 lists the US as a secondary party on Israel's side. Newer toll than UNICEF's: the Health Ministry's 4,397 killed to 27 December (Anadolu). No UN-verified civilian total found. OHCHR and UNIFIL/UNSCOL pages refused the download. Control: no dated source opened names the held provinces as a whole; South and Nabatieh rest on the October Long War Journal report."
 }

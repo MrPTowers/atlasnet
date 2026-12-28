@@ -14,16 +14,21 @@
   11.5
  ],
  "start": {
-  "date": "2023-05-25",
-  "label": "fighting between federal forces and Fano in Amhara begins (UCDP start date)",
-  "src": "https://ucdp.uu.se/conflict/16069"
+  "date": "2023-04",
+  "label": "armed conflict between federal forces and Fano militias begins after the government moves to dissolve the regional special forces",
+  "src": "https://www.ecoi.net/en/file/local/2147615/ACCORD_Amhara_November2026.pdf"
  },
- "roots": null,
+ "roots": {
+  "date": "2020",
+  "label": "Fano militias fight alongside federal forces in the Tigray war; the government later moves to disarm them",
+  "src": "https://www.ecoi.net/en/file/local/2147615/ACCORD_Amhara_November2026.pdf"
+ },
  "phase": null,
- "summary": "Federal Ethiopian forces and Fano, a loose network of Amhara militias, have fought in the Amhara region since 2023, and the UK guidance says the fighting spread across the region. Late 2025 saw Fano seize areas of North Wollo, and drone strikes on displaced people's camps in Amhara killed civilians in October 2026, according to press reports. WHO warned in November 2026 that attacks in northern Ethiopia were pushing the health system toward collapse.",
+ "summary": "Federal Ethiopian forces and Fano, Amhara militias now largely grouped in the Amhara Fano National Movement, have fought in the Amhara region since 2023. In September 2026 the movement joined an alliance with the Tigray People's Liberation Front and other armed groups against the government. In December 2026 the two sides fought for control of the highway between Dessie and Woldia and near the Sudanese border, and drone strikes have killed civilians.",
  "summarySrc": [
-  "https://ucdp.uu.se/conflict/16069",
-  "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/11/02/ethiopia-attacks-kill-civilians-as-health-system-nears-collapse-who-chief-says/"
+  "https://www.ecoi.net/en/file/local/2147615/ACCORD_Amhara_November2026.pdf",
+  "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/11/02/ethiopia-attacks-kill-civilians-as-health-system-nears-collapse-who-chief-says/",
+  "https://www.criticalthreats.org/briefs/ethiopia-war-security-review/december-22-2026"
  ],
  "sides": [
   {
@@ -56,15 +61,48 @@
   }
  ],
  "backers": [],
- "support": [],
- "casualties": [],
+ "support": [
+  {
+   "n": "Eritrea",
+   "side": "b",
+   "kind": "funding, mobilising and directing Fano (Ethiopian government accusation; Eritrea rejects it)",
+   "alleged": true,
+   "src": "https://www.ecoi.net/en/file/local/2147615/ACCORD_Amhara_November2026.pdf"
+  },
+  {
+   "n": "Turkey",
+   "side": "a",
+   "kind": "armed drones sold to the government (reported)",
+   "alleged": true,
+   "src": "https://ecfr.eu/publication/deadly-skies-drone-warfare-in-ethiopia-and-the-future-of-conflict-in-africa/"
+  },
+  {
+   "n": "United Arab Emirates",
+   "side": "a",
+   "kind": "armed drones for the government (reported)",
+   "alleged": true,
+   "src": "https://ecfr.eu/publication/deadly-skies-drone-warfare-in-ethiopia-and-the-future-of-conflict-in-africa/"
+  }
+ ],
+ "casualties": [
+  {
+   "type": "civilians_killed",
+   "value": 740,
+   "low": null,
+   "high": null,
+   "period": "2023, civilians killed in the Amhara region, most attributed to government forces",
+   "asOf": "2023-12-31",
+   "srcName": "UN Human Rights Office (OHCHR)",
+   "src": "https://www.ecoi.net/en/file/local/2111158/OHCHR-Update-HR-situation-in-Ethiopia-in-2023.pdf"
+  }
+ ],
  "control": {
   "method": "admin1",
-  "asOf": "2026-11-25",
+  "asOf": "2026-12-22",
   "rest": null,
   "restSrc": null,
-  "srcName": "ACCORD (Austrian Red Cross) COI report: Ethiopia - Amhara, Nov 2026, section 2.3 Territorial Control",
-  "src": "https://www.ecoi.net/en/file/local/2147615/ACCORD_Amhara_November2026.pdf",
+  "srcName": "Critical Threats, Ethiopia War Security Review, 22 Dec 2026; ACCORD COI report Amhara, Nov 2026",
+  "src": "https://www.criticalthreats.org/briefs/ethiopia-war-security-review/december-22-2026",
   "licence": null,
   "areas": [
    {
@@ -83,9 +121,13 @@
  "sources": [
   "https://ucdp.uu.se/conflict/16069",
   "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/11/02/ethiopia-attacks-kill-civilians-as-health-system-nears-collapse-who-chief-says/",
-  "https://allafrica.com/stories/202610300088.html"
+  "https://allafrica.com/stories/202610300088.html",
+  "https://www.ecoi.net/en/file/local/2147615/ACCORD_Amhara_November2026.pdf",
+  "https://www.criticalthreats.org/briefs/ethiopia-war-security-review/december-22-2026",
+  "https://ecfr.eu/publication/deadly-skies-drone-warfare-in-ethiopia-and-the-future-of-conflict-in-africa/",
+  "https://www.ecoi.net/en/file/local/2111158/OHCHR-Update-HR-situation-in-Ethiopia-in-2023.pdf"
  ],
  "frozenBasis": null,
- "checked": "2026-12-05",
- "notes": null
+ "checked": "2026-12-28",
+ "notes": "No UN count of civilians killed in this war after 2023; the 2023 figure covers the whole region. No UN total of people killed. No displacement row: the latest regional figures are UNHCR's (166,353 as of 31 August 2026, on 2024 IOM data). Control stays contested: an intelligence firm's zone map of July 2026, reproduced by the Dutch foreign ministry, shows Fano presence in most zones and army control of the main towns. Not listed as supporters: Sudan and Egypt (general Ethiopian accusations about armed opposition groups, both deny), China and Iran (drone deliveries reported from 2021)."
 }
