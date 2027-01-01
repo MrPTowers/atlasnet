@@ -1,10 +1,9 @@
 # ATLAS election calendar
 
-Updated 2026-12-24. Built by `pipelines/calendar/v2/build.py` from `v2/out/`; do not edit by hand.
+Updated 2027-01-01. Built by `pipelines/calendar/v2/build.py` from `v2/out/`; do not edit by hand.
 
 | Next | Country | Election | Body | Status | Last held | Source |
 |---|---|---|---|---|---|---|
-| 2026-12-27 | Serbia | presidential | President of the Republic | scheduled | 2022-04-03 | [official](https://www.rik.parlament.gov.rs/vest/824768/84-sednica-republicke-izborne-komisije.php) |
 | 2027-01-16 | Nigeria | legislative | House of Representatives | scheduled | 2023-02-25 | [official](https://www.inecnigeria.org/) |
 | 2027-01-16 | Nigeria | presidential | President | scheduled | 2023-02-25 | [official](https://www.inecnigeria.org/) |
 | 2027-01-16 | Nigeria | upper house | Senate | scheduled | 2023-02-25 | [official](https://www.inecnigeria.org/) |
@@ -432,6 +431,7 @@ Updated 2026-12-24. Built by `pipelines/calendar/v2/build.py` from `v2/out/`; do
 | by 2031-10-10 | Morocco | legislative | House of Representatives | due by | 2026-09-23 | [official](https://www.constituteproject.org/constitution/Morocco_2011?lang=en) |
 | by 2031-11-13 | Cabo Verde | presidential | President | due by | 2026-11-15 | [official](https://www.constituteproject.org/constitution/Cape_Verde_1992?lang=en) |
 | by 2031-11-22 | Bulgaria | presidential | President | due by | 2026-11-01 | [official](https://www.constituteproject.org/constitution/Bulgaria_2015?lang=en) |
+| by 2031-11-27 | Serbia | presidential | President of the Republic | due by | 2026-12-27 | [official](https://www.constituteproject.org/constitution/Serbia_2006?lang=en) |
 | by 2032-01-18 | Gambia | presidential | President | due by | 2026-12-05 | [official](https://www.constituteproject.org/constitution/Gambia_2018?lang=en) |
 | by 2032-02-21 | Iran | other body | Assembly of Experts | due by | 2024-03-01 | [official](https://www.shora-gc.ir/fa/news/5922/%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA-%D9%85%D8%AC%D9%84%D8%B3-%D8%AE%D8%A8%D8%B1%DA%AF%D8%A7%D9%86-%D8%B1%D9%87%D8%A8%D8%B1%DB%8C) |
 | by 2032-02-29 | Grenada | legislative | House of Representatives | due by | 2026-11-05 | [official](https://www.constituteproject.org/constitution/Grenada_1992?lang=en) |

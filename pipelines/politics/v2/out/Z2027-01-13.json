@@ -1,0 +1,275 @@
+[
+  {
+    "country": "Switzerland",
+    "system": {
+      "value": "Federal assembly-independent directorial republic",
+      "source": "https://en.wikipedia.org/w/index.php?title=Switzerland&action=raw"
+    },
+    "leaders": {
+      "headOfState": {
+        "title": "President of the Swiss Confederation (2027)",
+        "name": "Ignazio Cassis",
+        "source": "https://www.admin.ch/en/members-federal-council"
+      },
+      "headOfGovernment": {
+        "title": "None: the Federal Council is collegial; the President is primus inter pares",
+        "name": null,
+        "source": "https://www.admin.ch/en/members-federal-council"
+      }
+    },
+    "ruling": {
+      "value": "Federal Council: SVP, FDP, SP and The Centre",
+      "source": "https://www.admin.ch/en/members-federal-council"
+    },
+    "chambers": [
+      {
+        "name": "Council of States",
+        "type": "upper",
+        "total": 46,
+        "source": "https://en.wikipedia.org/w/index.php?title=Council_of_States_%28Switzerland%29&oldid=1390110147",
+        "sourceType": "wikipedia",
+        "parties": [
+          {
+            "name": "The Centre",
+            "short": "The Centre",
+            "seats": 15,
+            "position": "centre",
+            "positionSource": "https://en.wikipedia.org/w/index.php?title=The_Centre_%28political_party%29&oldid=1389030768",
+            "side": "gov",
+            "sideSource": "https://www.admin.ch/en/members-federal-council"
+          },
+          {
+            "name": "The Liberals",
+            "short": "FDP/PLR",
+            "seats": 11,
+            "position": "centre",
+            "positionSource": "https://en.wikipedia.org/w/index.php?title=The_Liberals_%28Switzerland%29&oldid=1389149727",
+            "side": "gov",
+            "sideSource": "https://www.admin.ch/en/members-federal-council"
+          },
+          {
+            "name": "Social Democratic Party of Switzerland",
+            "short": "SP/PS",
+            "seats": 9,
+            "position": "centre-left",
+            "positionSource": "https://en.wikipedia.org/w/index.php?title=Social_Democratic_Party_of_Switzerland&oldid=1390545119",
+            "side": "gov",
+            "sideSource": "https://www.admin.ch/en/members-federal-council"
+          },
+          {
+            "name": "Swiss People's Party",
+            "short": "SVP/UDC",
+            "seats": 6,
+            "position": "right",
+            "positionSource": "https://en.wikipedia.org/w/index.php?title=Swiss_People%27s_Party&oldid=1388968004",
+            "side": "gov",
+            "sideSource": "https://www.admin.ch/en/members-federal-council"
+          },
+          {
+            "name": "Green Party of Switzerland",
+            "short": "GPS/PES",
+            "seats": 3,
+            "position": "left",
+            "positionSource": "https://en.wikipedia.org/w/index.php?title=Green_Party_of_Switzerland&oldid=1391690828",
+            "side": "opp",
+            "sideSource": "https://www.admin.ch/en/members-federal-council"
+          },
+          {
+            "name": "Green Liberal Party of Switzerland",
+            "short": "GLP/PVL",
+            "seats": 1,
+            "position": "centre",
+            "positionSource": "https://en.wikipedia.org/w/index.php?title=Green_Liberal_Party_of_Switzerland&oldid=1388999622",
+            "side": "opp",
+            "sideSource": "https://www.admin.ch/en/members-federal-council"
+          },
+          {
+            "name": "Geneva Citizens' Movement",
+            "short": "MCG",
+            "seats": 1,
+            "position": "right",
+            "positionSource": "https://en.wikipedia.org/w/index.php?title=Geneva_Citizens%27_Movement&oldid=1389007718",
+            "side": "opp",
+            "sideSource": "https://www.admin.ch/en/members-federal-council"
+          }
+        ],
+        "asOf": "2026-12-21"
+      },
+      {
+        "name": "National Council",
+        "type": "lower",
+        "total": 200,
+        "source": "https://en.wikipedia.org/w/index.php?title=National_Council_%28Switzerland%29&oldid=1390996454",
+        "sourceType": "wikipedia",
+        "parties": [
+          {
+            "name": "Swiss People's Party",
+            "short": "SVP/UDC",
+            "seats": 62,
+            "position": "right",
+            "positionSource": "https://en.wikipedia.org/w/index.php?title=Swiss_People%27s_Party&oldid=1388968004",
+            "side": "gov",
+            "sideSource": "https://www.admin.ch/en/members-federal-council"
+          },
+          {
+            "name": "Social Democratic Party of Switzerland",
+            "short": "SP/PS",
+            "seats": 41,
+            "position": "centre-left",
+            "positionSource": "https://en.wikipedia.org/w/index.php?title=Social_Democratic_Party_of_Switzerland&oldid=1390545119",
+            "side": "gov",
+            "sideSource": "https://www.admin.ch/en/members-federal-council"
+          },
+          {
+            "name": "The Centre",
+            "short": "The Centre",
+            "seats": 29,
+            "position": "centre",
+            "positionSource": "https://en.wikipedia.org/w/index.php?title=The_Centre_%28political_party%29&oldid=1389030768",
+            "side": "gov",
+            "sideSource": "https://www.admin.ch/en/members-federal-council"
+          },
+          {
+            "name": "The Liberals",
+            "short": "FDP/PLR",
+            "seats": 28,
+            "position": "centre",
+            "positionSource": "https://en.wikipedia.org/w/index.php?title=The_Liberals_%28Switzerland%29&oldid=1389149727",
+            "side": "gov",
+            "sideSource": "https://www.admin.ch/en/members-federal-council"
+          },
+          {
+            "name": "Green Party of Switzerland",
+            "short": "GPS/PES",
+            "seats": 23,
+            "position": "left",
+            "positionSource": "https://en.wikipedia.org/w/index.php?title=Green_Party_of_Switzerland&oldid=1391690828",
+            "side": "opp",
+            "sideSource": "https://www.admin.ch/en/members-federal-council"
+          },
+          {
+            "name": "Green Liberal Party of Switzerland",
+            "short": "GLP/PVL",
+            "seats": 10,
+            "position": "centre",
+            "positionSource": "https://en.wikipedia.org/w/index.php?title=Green_Liberal_Party_of_Switzerland&oldid=1388999622",
+            "side": "opp",
+            "sideSource": "https://www.admin.ch/en/members-federal-council"
+          },
+          {
+            "name": "Geneva Citizens' Movement",
+            "short": "MCG",
+            "seats": 2,
+            "position": "right",
+            "positionSource": "https://en.wikipedia.org/w/index.php?title=Geneva_Citizens%27_Movement&oldid=1389007718",
+            "side": "opp",
+            "sideSource": "https://www.admin.ch/en/members-federal-council"
+          },
+          {
+            "name": "Evangelical People's Party of Switzerland",
+            "short": "EVP/PEV",
+            "seats": 2,
+            "position": "centre",
+            "positionSource": "https://en.wikipedia.org/wiki/Evangelical_People%27s_Party_of_Switzerland",
+            "side": "opp",
+            "sideSource": "https://www.admin.ch/en/members-federal-council"
+          },
+          {
+            "name": "Federal Democratic Union of Switzerland",
+            "short": "EDU/UDF",
+            "seats": 2,
+            "position": "right",
+            "positionSource": "https://en.wikipedia.org/w/index.php?title=Federal_Democratic_Union_of_Switzerland&oldid=1390206263",
+            "side": "opp",
+            "sideSource": "https://www.admin.ch/en/members-federal-council"
+          },
+          {
+            "name": "Ticino League",
+            "short": "Ticino League",
+            "seats": 1,
+            "position": "right",
+            "positionSource": "https://en.wikipedia.org/w/index.php?title=Ticino_League&oldid=1336734621",
+            "side": "opp",
+            "sideSource": "https://www.admin.ch/en/members-federal-council"
+          }
+        ],
+        "asOf": "2026-12-21"
+      }
+    ],
+    "cabinet": [
+      {
+        "role": "Foreign affairs",
+        "name": "Ignazio Cassis",
+        "source": "https://www.admin.ch/en/members-federal-council",
+        "note": "Head of the Federal Department of Foreign Affairs (FDFA)"
+      },
+      {
+        "role": "Defence",
+        "name": "Martin Pfister",
+        "source": "https://www.admin.ch/en/members-federal-council",
+        "note": "Head of the Federal Department of Defence, Civil Protection and Sport (DDPS)"
+      },
+      {
+        "role": "Finance",
+        "name": "Karin Keller-Sutter",
+        "source": "https://www.admin.ch/en/members-federal-council",
+        "note": "Head of the Federal Department of Finance (FDF)"
+      },
+      {
+        "role": "Interior",
+        "name": "Elisabeth Baume-Schneider",
+        "source": "https://www.admin.ch/en/members-federal-council",
+        "note": "Head of the Federal Department of Home Affairs (FDHA)"
+      },
+      {
+        "role": "Labour",
+        "name": null,
+        "source": null,
+        "note": "No labour post on the official pages read; the Federal Department of Economic Affairs (EAER) is headed by Marco Chiesa since 2027 (https://www.admin.ch/en/members-federal-council), but labour is not named there"
+      },
+      {
+        "role": "Health",
+        "name": "Elisabeth Baume-Schneider",
+        "source": "https://www.bag.admin.ch/en",
+        "note": "Health is handled by the Federal Office of Public Health (FOPH), part of the FDHA she heads"
+      },
+      {
+        "role": "Environment",
+        "name": "Albert Rösti",
+        "source": "https://www.admin.ch/en/members-federal-council",
+        "note": "Head of the Federal Department of the Environment, Transport, Energy and Communications (DETEC)"
+      }
+    ],
+    "elections": {
+      "last": {
+        "date": "2023-10-22",
+        "what": "Federal election (National Council and Council of States)",
+        "source": "https://en.wikipedia.org/wiki/2023_Swiss_federal_election"
+      },
+      "next": {
+        "date": "2027-10-24",
+        "what": "National Council election",
+        "source": "https://en.wikipedia.org/wiki/2027_Swiss_federal_election"
+      }
+    },
+    "notes": "Updated 2027-01-01. Official pages read: admin.ch members-federal-council page (loaded with curl without a changed user agent; it shows President Ignazio Cassis for 2027, Marco Chiesa (SVP/TI) 'has been a federal councillor since 2027' and heads the Federal Department of Economic Affairs, and no longer lists Guy Parmelin). Federal Council members and departments otherwise unchanged from the record (Rösti, Keller-Sutter, Baume-Schneider, Jans, Pfister, Cassis). Federal Chancellor Viktor Rossi is not a minister and is not listed. Chambers: the seats are kept from Wikipedia (the script); a Federal Council change does not change them. Council of States: Centre 15, FDP 11, SP 9, SVP 6, Greens 3, GLP 1, MCG 1. National Council: 200 seats per the script. Official group seat counts were not readable, so sourceType is wikipedia. Earlier official pages read: edi.admin.ch, wbf.admin.ch, bag.admin.ch, seco.admin.ch, parlament.ch (parties list; group seat counts are an iframe/PDF and were not readable). Labour: no named labour minister on the official pages read; left null. Health is the FDHA head (FOPH sits in FDHA per bag.admin.ch). Next election 24 October 2027 is from the Wikipedia article; the official Federal Chancellery date was not found on the pages read. Sides: the four Federal Council parties are gov; all other parties in the chambers are opp, per the rule (no cabinet post, no support agreement found).",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?title=Council_of_States_%28Switzerland%29&oldid=1390110147",
+      "https://en.wikipedia.org/w/index.php?title=National_Council_%28Switzerland%29&oldid=1390996454",
+      "https://en.wikipedia.org/w/index.php?title=Switzerland&action=raw",
+      "https://en.wikipedia.org/wiki/2023_Swiss_federal_election",
+      "https://en.wikipedia.org/wiki/2027_Swiss_federal_election",
+      "https://en.wikipedia.org/wiki/Evangelical_People%27s_Party_of_Switzerland",
+      "https://www.admin.ch/en/members-federal-council",
+      "https://www.admin.ch/gov/en/start/federal-council.html",
+      "https://www.bag.admin.ch/en",
+      "https://www.edi.admin.ch/en",
+      "https://www.parlament.ch/en",
+      "https://www.parlament.ch/en/organe/council-of-states/groups-in-chamber-cs",
+      "https://www.parlament.ch/en/organe/groups/parties-in-parliament",
+      "https://www.parlament.ch/en/organe/national-council/groups-chamber-nc",
+      "https://www.seco.admin.ch/seco/en/home.html",
+      "https://www.wbf.admin.ch/en"
+    ]
+  }
+]

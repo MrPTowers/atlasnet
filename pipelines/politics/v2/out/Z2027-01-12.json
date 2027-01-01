@@ -1,0 +1,462 @@
+[
+ {
+  "country": "Serbia",
+  "system": {
+   "value": "Parliamentary republic",
+   "source": "https://en.wikipedia.org/wiki/Government_of_Serbia"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "Acting President",
+    "name": "Aleksandar Čupić",
+    "source": "https://en.wikipedia.org/wiki/2026_Serbian_presidential_election"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister (caretaker)",
+    "name": "Đuro Macut",
+    "source": "https://www.srbija.gov.rs/sastav/177/sastav-vlade.php"
+   }
+  },
+  "ruling": {
+   "value": "Caretaker SNS-led cabinet (Macut cabinet)",
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_%C4%90uro_Macut"
+  },
+  "chambers": [
+   {
+    "name": "National Assembly",
+    "type": "unicameral",
+    "total": 250,
+    "source": "https://en.wikipedia.org/wiki/National_Assembly_(Serbia)",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Student List",
+      "short": "SL",
+      "seats": 140,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/2026_Serbian_parliamentary_election",
+      "position": "big-tent",
+      "positionSource": "https://en.wikipedia.org/wiki/Student_List"
+     },
+     {
+      "name": "Serbian Progressive Party",
+      "short": "SNS",
+      "seats": 86,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_%C4%90uro_Macut",
+      "position": "centre",
+      "positionSource": "https://en.wikipedia.org/wiki/Serbian_Progressive_Party"
+     },
+     {
+      "name": "Serbian Radical Party",
+      "short": "SRS",
+      "seats": 4,
+      "side": null,
+      "sideSource": "https://en.wikipedia.org/wiki/2026_Serbian_parliamentary_election",
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/wiki/Serbian_Radical_Party"
+     },
+     {
+      "name": "PUPS – Solidarity and Justice",
+      "short": "PUPS",
+      "seats": 3,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_%C4%90uro_Macut",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Bosniak-Serb Alliance",
+      "short": "BOSS",
+      "seats": 1,
+      "side": null,
+      "sideSource": "https://en.wikipedia.org/wiki/2026_Serbian_parliamentary_election",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "People's Peasant Party",
+      "short": "NSS",
+      "seats": 1,
+      "side": null,
+      "sideSource": "https://en.wikipedia.org/wiki/2026_Serbian_parliamentary_election",
+      "position": "right",
+      "positionSource": "https://en.wikipedia.org/wiki/People%27s_Peasant_Party"
+     },
+     {
+      "name": "Workers' Party",
+      "short": "RP",
+      "seats": 1,
+      "side": null,
+      "sideSource": "https://en.wikipedia.org/wiki/2026_Serbian_parliamentary_election",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Serbian Party Oathkeepers",
+      "short": "SSZ",
+      "seats": 1,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_%C4%90uro_Macut",
+      "position": "far-right",
+      "positionSource": "https://en.wikipedia.org/wiki/Serbian_Party_Oathkeepers"
+     },
+     {
+      "name": "United Peasant Party",
+      "short": "USS",
+      "seats": 1,
+      "side": null,
+      "sideSource": "https://en.wikipedia.org/wiki/2026_Serbian_parliamentary_election",
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/wiki/United_Peasant_Party"
+     },
+     {
+      "name": "Independent",
+      "short": "Independent",
+      "seats": 4,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/2026_Serbian_parliamentary_election",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Unaffiliated",
+      "short": "Unaffiliated",
+      "seats": 1,
+      "side": "none",
+      "sideSource": "https://en.wikipedia.org/wiki/2026_Serbian_parliamentary_election",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Alliance of Vojvodina Hungarians",
+      "short": "VMSZ/SVM",
+      "seats": 2,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_%C4%90uro_Macut",
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/wiki/Alliance_of_Vojvodina_Hungarians"
+     },
+     {
+      "name": "Alternative for Changes",
+      "short": "APN",
+      "seats": 1,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_%C4%90uro_Macut",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Party for Democratic Action",
+      "short": "PDD",
+      "seats": 1,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_%C4%90uro_Macut",
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Ljudski",
+      "short": "Ljudski",
+      "seats": 1,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_%C4%90uro_Macut",
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/wiki/Sand%C5%BEak_Democratic_Party"
+     },
+     {
+      "name": "Party of Democratic Action of Sandžak",
+      "short": "SDAS",
+      "seats": 1,
+      "side": "opp",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_%C4%90uro_Macut",
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/wiki/Party_of_Democratic_Action_of_Sand%C5%BEak"
+     },
+     {
+      "name": "Justice and Reconciliation Party",
+      "short": "SPP",
+      "seats": 1,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_%C4%90uro_Macut",
+      "position": "centre-right",
+      "positionSource": "https://en.wikipedia.org/wiki/Justice_and_Reconciliation_Party"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Marko Đurić",
+    "source": "https://www.srbija.gov.rs/sastav/177/sastav-vlade.php",
+    "note": "Minister of Foreign Affairs"
+   },
+   {
+    "role": "Defence",
+    "name": "Bratislav Gašić",
+    "source": "https://www.srbija.gov.rs/sastav/177/sastav-vlade.php",
+    "note": "Minister of Defence"
+   },
+   {
+    "role": "Finance",
+    "name": "Siniša Mali",
+    "source": "https://www.srbija.gov.rs/sastav/177/sastav-vlade.php",
+    "note": "First Deputy Prime Minister and Minister of Finance; also authorised to act as Minister of Economy since 25 Nov 2026"
+   },
+   {
+    "role": "Interior",
+    "name": "Ivica Dačić",
+    "source": "https://www.srbija.gov.rs/sastav/177/sastav-vlade.php",
+    "note": "Deputy Prime Minister and Minister of Internal Affairs"
+   },
+   {
+    "role": "Labour",
+    "name": "Milica Đurđević Stamenkovski",
+    "source": "https://www.srbija.gov.rs/sastav/177/sastav-vlade.php",
+    "note": "Minister of Labour, Employment, Veterans and Social Affairs"
+   },
+   {
+    "role": "Health",
+    "name": "Zlatibor Lončar",
+    "source": "https://www.srbija.gov.rs/sastav/177/sastav-vlade.php",
+    "note": "Minister of Health"
+   },
+   {
+    "role": "Environment",
+    "name": "Sara Pavkov",
+    "source": "https://www.srbija.gov.rs/sastav/177/sastav-vlade.php",
+    "note": "Minister of Environmental Protection"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2026-12-27",
+    "what": "Presidential election (early)",
+    "source": "https://www.rik.parlament.gov.rs/vest/926459/102-sednica-republicke-izborne-komisije.php"
+   },
+   "next": {
+    "date": "2030-10",
+    "what": "Parliamentary election (legal deadline)",
+    "source": "https://www.constituteproject.org/constitution/Serbia_2006?lang=en"
+   }
+  },
+  "notes": "Official pages read: srbija.gov.rs cabinet list (names taken from each minister's biography link; ministers' titles from the page). parlament.gov.rs and its group pages still show the 6 Feb 2024 legislature, and the RIK mandate decision PDF (rik.parlament.gov.rs) could not be read here (no PDF text tool). Chamber: 15th National Assembly as elected 25 Oct 2026 (certified per RIK, decision 6 Nov 2026 cited on Wikipedia); list totals from the Wikipedia election article (SL 140, AV–US 103, VMSZ 2, KShLP 2 = PDD 1 + APN 1, Ljudski 1, SDAS 1, SPP 1). The script's party rows double-counted: 'United Serbia 102' is the AV–US list, which holds SNS 86 and the other affiliations; the list rows are replaced by party rows that add to 250 (the script's 212 flag). Sides: gov = parties in the cabinet per Wikipedia's Cabinet of Đuro Macut article (SNS, PUPS, SSZ, SPP); SPS, SDPS and SNP are in the cabinet but won no seats in this chamber. SRS, BOSS, NSS, RP, USS sit on the AV–US list but are not named as cabinet parties, so they are opp (judgement from that article; check if the cabinet changes). Independent and Unaffiliated: none. Acting president: Čupić per Wikipedia (NA president; acting since Nov 2026). Cabinet is caretaker since Sept 2026; Economy (Mali, acting) and Culture (Justice minister Nenad Vujić, acting; not in the cabinet list here) hold portfolios until new ministers are elected. Dačić and Mali names come from their bio links; no separate ministers' pages were opened. Positions: Student List 'big tent' from its Wikipedia infobox; null for PUPS, BOSS, RP, APN, PDD, Independent, Unaffiliated (no infobox position). Second pass: SRS, BOSS, NSS, RP and USS set to side null. The 2026 election article (read in full) lists them on the Vucic-United Serbia list but states no government or support role, and the Cabinet of Macut article (read in full) says the cabinet is SNS, SPS, PUPS, SDPS, SSZ, SNP and SPP plus independents. No page read says 'support' in so many words, so they are not set to opp by judgement. Seat total unchanged. Certification of the 25 Oct 2026 result was not re-confirmed (RIK PDF still unreadable); the Wikipedia citation of RIK decision 6 Nov 2026 stands. Presidential election 27 Dec 2026 not yet held.",
+  "sources": [
+   "https://www.srbija.gov.rs/sastav/177/sastav-vlade.php",
+   "https://en.wikipedia.org/wiki/National_Assembly_(Serbia)",
+   "https://en.wikipedia.org/wiki/2026_Serbian_parliamentary_election",
+   "https://en.wikipedia.org/wiki/2026_Serbian_presidential_election",
+   "https://en.wikipedia.org/wiki/Government_of_Serbia",
+   "https://en.wikipedia.org/wiki/Cabinet_of_%C4%90uro_Macut",
+   "https://en.wikipedia.org/wiki/Student_List",
+   "https://www.parlament.gov.rs/",
+   "https://www.rik.parlament.gov.rs/",
+   "https://www.rik.parlament.gov.rs/vest/926459/102-sednica-republicke-izborne-komisije.php"
+  ]
+ },
+ {
+  "country": "South Sudan",
+  "system": {
+   "value": "Presidential republic under a transitional power-sharing government (RTGoNU)",
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_South_Sudan"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Salva Kiir",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_South_Sudan"
+   },
+   "headOfGovernment": {
+    "title": "None separate (the President also heads the government)",
+    "name": "Salva Kiir",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_South_Sudan"
+   }
+  },
+  "ruling": {
+   "value": "SPLM in the Revitalized Transitional Government of National Unity, with SPLM-IO and SSOA",
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_South_Sudan"
+  },
+  "chambers": [
+   {
+    "name": "Council of States",
+    "type": "upper",
+    "total": 100,
+    "source": "https://en.wikipedia.org/wiki/Council_of_States_(South_Sudan)",
+    "sourceType": "wikipedia",
+    "parties": [
+     {
+      "name": "Sudan People's Liberation Movement",
+      "short": "SPLM",
+      "seats": 46,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Sudan_People%27s_Liberation_Movement&oldid=1391324309",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_South_Sudan"
+     },
+     {
+      "name": "Sudan People's Liberation Movement-in-Opposition",
+      "short": "SPLM-IO",
+      "seats": 27,
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Sudan_People%27s_Liberation_Movement-in-Opposition&oldid=1390204973",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_South_Sudan"
+     },
+     {
+      "name": "South Sudan Opposition Alliance",
+      "short": "SSOA",
+      "seats": 10,
+      "position": "big-tent",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=South_Sudan_Opposition_Alliance&oldid=1389027960",
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_South_Sudan"
+     },
+     {
+      "name": "Independents",
+      "short": "Independents",
+      "seats": 9,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": null
+     },
+     {
+      "name": "Vacant",
+      "short": "Vacant",
+      "seats": 8,
+      "position": null,
+      "positionSource": null,
+      "side": "none",
+      "sideSource": null
+     }
+    ],
+    "asOf": "2026-12-21"
+   },
+   {
+    "name": "National Legislative Assembly",
+    "type": "lower",
+    "total": 550,
+    "source": "https://en.wikipedia.org/wiki/National_Legislature_(South_Sudan)",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-21",
+    "parties": [
+     {
+      "name": "Sudan People's Liberation Movement",
+      "short": "SPLM",
+      "seats": 332,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_South_Sudan",
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Sudan_People%27s_Liberation_Movement&oldid=1391324309"
+     },
+     {
+      "name": "Sudan People's Liberation Movement-in-Opposition",
+      "short": "SPLM-IO",
+      "seats": 128,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_South_Sudan",
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=Sudan_People%27s_Liberation_Movement-in-Opposition&oldid=1390204973"
+     },
+     {
+      "name": "South Sudan Opposition Alliance",
+      "short": "SSOA",
+      "seats": 50,
+      "side": "gov",
+      "sideSource": "https://en.wikipedia.org/wiki/Cabinet_of_South_Sudan",
+      "position": "big-tent",
+      "positionSource": "https://en.wikipedia.org/w/index.php?title=South_Sudan_Opposition_Alliance&oldid=1389027960"
+     },
+     {
+      "name": "Independents",
+      "short": "Independents",
+      "seats": 30,
+      "side": "none",
+      "sideSource": null,
+      "position": null,
+      "positionSource": null
+     },
+     {
+      "name": "Vacant",
+      "short": "Vacant",
+      "seats": 10,
+      "side": "none",
+      "sideSource": null,
+      "position": null,
+      "positionSource": null
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Cecilia Adut Manyok",
+    "source": "https://www.radiotamazuj.org/en/news/article/kiir-dissolves-government-appoints-caretaker-administration",
+    "note": "Caretaker minister, appointed 22 Sept 2026 (Radio Tamazuj; Catholic Radio Network lists the same)"
+   },
+   {
+    "role": "Defence",
+    "name": "Ayor Akuoch Anok",
+    "source": "https://www.radiotamazuj.org/en/news/article/kiir-dissolves-government-appoints-caretaker-administration",
+    "note": "Caretaker minister, appointed 22 Sept 2026 (Radio Tamazuj; Catholic Radio Network lists the same)"
+   },
+   {
+    "role": "Finance",
+    "name": "Athian Diing Athian",
+    "source": "https://www.radiotamazuj.org/en/news/article/kiir-dissolves-government-appoints-caretaker-administration",
+    "note": "Caretaker minister, appointed 22 Sept 2026 (Radio Tamazuj; Catholic Radio Network lists the same)"
+   },
+   {
+    "role": "Interior",
+    "name": "Rizik Zachariah Hassan",
+    "source": "https://www.radiotamazuj.org/en/news/article/kiir-dissolves-government-appoints-caretaker-administration",
+    "note": "Caretaker minister, appointed 22 Sept 2026 (Radio Tamazuj; Catholic Radio Network lists the same)"
+   },
+   {
+    "role": "Labour",
+    "name": "James Hoth Mai",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_South_Sudan",
+    "note": "Minister of Labour (Wikipedia cabinet table; not checked against an official source)"
+   },
+   {
+    "role": "Health",
+    "name": "Sarah Cleto Rial",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_South_Sudan",
+    "note": "Minister of Health (Wikipedia cabinet table; not checked against an official source)"
+   },
+   {
+    "role": "Environment",
+    "name": "Mabior Garang De-Mabior",
+    "source": "https://en.wikipedia.org/wiki/Cabinet_of_South_Sudan",
+    "note": "Minister of Environment and Forestry (Wikipedia cabinet table, citing a Sudans Post report of 26 Feb 2026)"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2010-04-11",
+    "what": "Southern Sudan general election (last national-level vote, before independence; voting 11-15 April 2010)",
+    "source": "https://en.wikipedia.org/wiki/National_Legislature_(South_Sudan)"
+   },
+   "next": {
+    "date": "2027-02-11",
+    "what": "General election",
+    "source": "https://en.wikipedia.org/wiki/2027_South_Sudanese_general_election"
+   }
+  },
+  "notes": "Official pages tried: presidency.gov.ss, gov.ss, parliament.gov.ss, nlas.gov.ss, mofa.gov.ss, mof.gov.ss, mod.gov.ss, mictps.gov.ss, mofep.gov.ss (no connection with curl). goss.org and moh.gov.ss load but show no minister or composition data (goss.org returned an unrelated page). Everything rests on Wikipedia (Cabinet of South Sudan, Council of States, National Legislature, 2027 election; raw wikitext read 2026-12-21) plus two Radio Tamazuj reshuffle reports. Script chamber fixed: the script read the whole National Legislature as one 650-seat unicameral body; the infobox has two houses: Council of States 100 seats (script's party figures kept, they add to 100) and National Legislative Assembly 550 seats (SPLM 332, SPLM-IO 128, SSOA 50, Independents 30 from the infobox). The NLA groups add to 540, so 10 seats are shown as Vacant: that is 550 minus the listed groups, not a sourced figure. Parties in the Council of States and the NLA are sided gov for SPLM, SPLM-IO and SSOA from the Wikipedia cabinet table (which lists SPLM-IO's Riek Machar as First Vice President and SSOA's Josephine Lagu as a Vice President); Machar's detention since 2025 is not checked. Last election: the 2010 Southern Sudan vote (Wikipedia gives 11-15 April 2010); it is the last national-level election, and no 2011-2026 national vote was held. Next: 11 February 2027 per Wikipedia (the legal date was set by the transitional arrangements; no official calendar read). Gaps: Defence minister (see cabinet note); Interior, Labour, Health and Environment are Wikipedia-only. Head of government: South Sudan has no separate prime minister. 2027-01: the 22 Sept 2026 order dissolved the government and legislature and named 13 caretaker ministers; none for Labour, Health or Environment was listed, so those three are kept unconfirmed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cabinet_of_South_Sudan",
+   "https://en.wikipedia.org/wiki/Council_of_States_(South_Sudan)",
+   "https://en.wikipedia.org/wiki/National_Legislature_(South_Sudan)",
+   "https://en.wikipedia.org/wiki/Politics_of_South_Sudan",
+   "https://en.wikipedia.org/wiki/2027_South_Sudanese_general_election",
+   "https://www.radiotamazuj.org/en/news/article/kiir-sacks-foreign-minister-intelligence-chief-in-latest-reshuffle",
+   "https://www.radiotamazuj.org/en/news/article/kiir-fires-finance-minister-army-chief-in-latest-government-changes",
+   "https://www.sudanspost.com/environment-minister-mabior-garang-suspends-undersecretary-names-acting-replacement/",
+   "https://www.radiotamazuj.org/en/news/article/kiir-dissolves-government-appoints-caretaker-administration"
+  ]
+ }
+]

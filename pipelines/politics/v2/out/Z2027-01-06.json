@@ -1,0 +1,132 @@
+[
+ {
+  "country": "Guadeloupe",
+  "system": {
+   "value": "Overseas department and region of France",
+   "source": "https://fr.wikipedia.org/wiki/Conseil_r%C3%A9gional_de_la_Guadeloupe"
+  },
+  "leaders": {
+   "headOfState": {
+    "title": "President of the French Republic",
+    "name": "Emmanuel Macron",
+    "source": "https://www.elysee.fr/"
+   },
+   "headOfGovernment": {
+    "title": "President of the Regional Council (interim)",
+    "name": "Marie-Luce Penchard",
+    "source": "https://www.rci.fm/guadeloupe/infos/Politique/VOEUX-2027-La-Region-Guadeloupe-presente-ses-voeux-dans-une-video-collective"
+   }
+  },
+  "ruling": {
+   "value": "The list of former president Ary Chalus (GUSR and allies), 33 of 41 seats; interim president since December 2026",
+   "source": "https://www.rci.fm/guadeloupe"
+  },
+  "chambers": [
+   {
+    "name": "Regional Council of Guadeloupe",
+    "type": "unicameral",
+    "total": 41,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89lections_r%C3%A9gionales_de_2021_en_Guadeloupe",
+    "sourceType": "wikipedia",
+    "asOf": "2026-12-24",
+    "parties": [
+     {
+      "name": "United, Solidary and Responsible Guadeloupe",
+      "short": "GUSR",
+      "seats": 33,
+      "side": "gov",
+      "sideSource": "https://fr.wikipedia.org/wiki/%C3%89lections_r%C3%A9gionales_de_2021_en_Guadeloupe",
+      "position": "centre",
+      "positionSource": "https://fr.wikipedia.org/wiki/Guadeloupe_unie,_solidaire_et_responsable"
+     },
+     {
+      "name": "Socialist Party (Péyi Gwadloup)",
+      "short": "PS",
+      "seats": 8,
+      "side": "opp",
+      "sideSource": "https://fr.wikipedia.org/wiki/%C3%89lections_r%C3%A9gionales_de_2021_en_Guadeloupe",
+      "position": "centre-left",
+      "positionSource": "https://en.wikipedia.org/wiki/Socialist_Party_(France)"
+     }
+    ]
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": null,
+    "source": null,
+    "note": "no matching portfolio on the page"
+   },
+   {
+    "role": "Defence",
+    "name": null,
+    "source": null,
+    "note": "no matching portfolio on the page"
+   },
+   {
+    "role": "Finance",
+    "name": null,
+    "source": null,
+    "note": "no matching portfolio on the page"
+   },
+   {
+    "role": "Interior",
+    "name": null,
+    "source": null,
+    "note": "no matching portfolio on the page"
+   },
+   {
+    "role": "Labour",
+    "name": null,
+    "source": null,
+    "note": "no matching portfolio on the page"
+   },
+   {
+    "role": "Health",
+    "name": null,
+    "source": null,
+    "note": "no matching portfolio on the page"
+   },
+   {
+    "role": "Environment",
+    "name": null,
+    "source": null,
+    "note": "no matching portfolio on the page"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2021-06-27",
+    "what": "Regional election (20 and 27 June 2021)",
+    "source": "https://fr.wikipedia.org/wiki/%C3%89lections_r%C3%A9gionales_de_2021_en_Guadeloupe"
+   },
+   "next": {
+    "date": "2028",
+    "what": "Regional election (term extended to 2028)",
+    "source": "https://fr.wikipedia.org/wiki/%C3%89lections_r%C3%A9gionales_de_2021_en_Guadeloupe"
+   }
+  },
+  "notes": "Checked 2027-01-01. RCI (31/12/2026, https://www.rci.fm/guadeloupe/infos/Politique/VOEUX-2027-La-Region-Guadeloupe-presente-ses-voeux-dans-une-video-collective): Marie-Luce Penchard, second vice-president, has been acting president of the Region since Monday 21 December 2026 after Ary Chalus resigned; the regional councillors meet on 5 January 2027 to elect his successor, and Penchard has declared her candidacy. The la1ere page read today (Retrospective 2026, Chalus's fall) no longer names Penchard, so the source moved to RCI. Regional seats are still the 2021 result (33 GUSR-list, 8 PS); no official composition was found, and the regional site regionguadeloupe.fr did not connect (DNS/timeout). Cabinet: no commission portfolios in the sources. Coordinates not sourced.",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Conseil_r%C3%A9gional_de_la_Guadeloupe",
+   "https://fr.wikipedia.org/wiki/%C3%89lections_r%C3%A9gionales_de_2021_en_Guadeloupe",
+   "https://en.wikipedia.org/wiki/Regional_Council_of_Guadeloupe",
+   "https://www.rci.fm/guadeloupe",
+   "https://la1ere.franceinfo.fr/guadeloupe/",
+   "https://www.elysee.fr/",
+   "https://www.rci.fm/guadeloupe/infos/Politique/VOEUX-2027-La-Region-Guadeloupe-presente-ses-voeux-dans-une-video-collective"
+  ],
+  "capital": {
+   "name": "Basse-Terre",
+   "lat": null,
+   "lng": null,
+   "source": "https://fr.wikipedia.org/wiki/Conseil_r%C3%A9gional_de_la_Guadeloupe"
+  },
+  "calendar": {
+   "term_years": 6,
+   "system_note": "Closed-list proportional representation in two rounds with a 25% majority bonus; a list with an absolute majority in the first round, or the top list in the second, takes the bonus.",
+   "source": "https://fr.wikipedia.org/wiki/%C3%89lections_r%C3%A9gionales_de_2021_en_Guadeloupe"
+  }
+ }
+]

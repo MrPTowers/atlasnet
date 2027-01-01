@@ -1,30 +1,98 @@
-{"country": "France", "iso3": "FRA", "system": "Semi-presidential republic",
+{
+ "country": "France",
+ "iso3": "FRA",
+ "system": "Semi-presidential republic",
  "elections": [
-  {"type": "presidential", "body": "President", "direct": true, "term_years": 5, "system_note": "Two rounds.",
-   "last": {"date": "2022-04-24", "name": "2022 French presidential election", "certified": null},
-   "next": {"date": "2027-04-11", "latest": null, "status": "scheduled", "name": "2027 French presidential election",
-            "rule": null, "source": "https://www.service-public.gouv.fr/particuliers/actualites/A15577", "sourceType": "official", "postponed": []},
-   "cert_lag_days": 3, "results_url": "https://www.conseil-constitutionnel.fr/", "note": "Second round on 25 April 2027. Voters in some overseas territories vote on Saturday 10 and 24 April 2027 to allow for time differences."},
-  {"type": "legislative", "body": "National Assembly", "direct": true, "term_years": 5, "system_note": "Two rounds in single-member constituencies.",
-   "last": {"date": "2024-07-07", "name": "2024 French legislative election", "certified": null},
-   "next": {"date": null, "latest": "2029-06-18", "status": "due by", "name": "Next French legislative election",
-            "rule": "Electoral Code, L.O.121 and L.O.122: the Assembly's powers expire on the third Tuesday of June in the fifth year after its election; the election is held in the 60 days before that, unless it is dissolved.",
-            "source": "https://www.senat.fr/reglement/pouvoirs_publics31.html", "sourceType": "official", "postponed": []},
-   "cert_lag_days": null, "results_url": "https://www.resultats-elections.interieur.gouv.fr/", "note": "The President can dissolve the Assembly earlier."},
-  {"type": "upper house", "body": "Senate", "direct": false, "term_years": 6, "system_note": "An electoral college of deputies and local elected officials; half the Senate is renewed every three years.",
-   "last": {"date": "2026-09-27", "name": "2026 French Senate election (series 2)", "certified": null},
-   "next": {"date": null, "latest": "2029-09-30", "status": "due by", "name": "2029 French Senate election (series 1)",
-            "rule": "Electoral Code, L.O.275 to L.O.278: six-year terms, renewed by halves; senators are elected in the 60 days before their term starts, at the opening of the October session.",
-            "source": "https://www.senat.fr/reglement/pouvoirs_publics47.html", "sourceType": "official", "postponed": []},
-   "cert_lag_days": null, "results_url": "https://www.senat.fr/", "note": null}
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Two rounds.",
+   "last": {
+    "date": "2022-04-24",
+    "name": "2022 French presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": "2027-04-11",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2027 French presidential election",
+    "rule": null,
+    "source": "https://www.service-public.gouv.fr/particuliers/actualites/A15577",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": 3,
+   "results_url": "https://www.conseil-constitutionnel.fr/",
+   "note": "Second round on 25 April 2027. Voters in some overseas territories vote on Saturday 10 and 24 April 2027 to allow for time differences."
+  },
+  {
+   "type": "legislative",
+   "body": "National Assembly",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Two rounds in single-member constituencies.",
+   "last": {
+    "date": "2024-07-07",
+    "name": "2024 French legislative election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-06-18",
+    "status": "due by",
+    "name": "Next French legislative election",
+    "rule": "Electoral Code, L.O.121 and L.O.122: the Assembly's powers expire on the third Tuesday of June in the fifth year after its election; the election is held in the 60 days before that, unless it is dissolved.",
+    "source": "https://www.senat.fr/reglement/pouvoirs_publics31.html",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": "https://www.resultats-elections.interieur.gouv.fr/",
+   "note": "The President can dissolve the Assembly earlier."
+  },
+  {
+   "type": "upper house",
+   "body": "Senate",
+   "direct": false,
+   "term_years": 6,
+   "system_note": "An electoral college of deputies and local elected officials; half the Senate is renewed every three years.",
+   "last": {
+    "date": "2026-09-27",
+    "name": "2026 French Senate election (series 2)",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-09-30",
+    "status": "due by",
+    "name": "2029 French Senate election (series 1)",
+    "rule": "Electoral Code, L.O.275 to L.O.278: six-year terms, renewed by halves; senators are elected in the 60 days before their term starts, at the opening of the October session.",
+    "source": "https://www.senat.fr/reglement/pouvoirs_publics47.html",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": "https://www.senat.fr/",
+   "note": null
+  }
  ],
  "none_reason": null,
- "sources": ["https://www.service-public.gouv.fr/particuliers/actualites/A15577", "https://www.senat.fr/reglement/pouvoirs_publics31.html", "https://www.senat.fr/reglement/pouvoirs_publics47.html", "https://www.constituteproject.org/constitution/France_2024?lang=en"],
- "checked": "2026-12-24",
+ "sources": [
+  "https://www.service-public.gouv.fr/particuliers/actualites/A15577",
+  "https://www.senat.fr/reglement/pouvoirs_publics31.html",
+  "https://www.senat.fr/reglement/pouvoirs_publics47.html",
+  "https://www.constituteproject.org/constitution/France_2024?lang=en"
+ ],
+ "checked": "2027-01-01",
  "review": [
+  "2026-12-24: service-public.gouv.fr/particuliers/actualites/A15577 (verified 23 December 2026) says: 'Le premier tour se déroulera le 11 avril 2027 et le second tour le 25 avril 2027'.",
+  "1 January 2027: the same service-public page, re-read, still gives 11 and 25 April 2027 (overseas voting on 10 and 24 April); Wikipedia's 2027 French presidential election article gives 11 April with a second round on 25 April. No change.",
   "Legifrance and info.gouv.fr returned 403; the electoral code articles come from the Senate's published compilation, whose version date is not shown.",
   "Assembly deadline: third Tuesday of June 2029 is 19 June, so the last day before expiry is 18 June. Senate: first working day of October 2029 is 1 October (art. 28 of the Constitution), so 30 September.",
   "The 2022 presidential proclamation date was not looked up.",
-  "2026-12-24: service-public.gouv.fr/particuliers/actualites/A15577 (verified 23 December 2026) says: 'Le premier tour se déroulera le 11 avril 2027 et le second tour le 25 avril 2027.' Replaces 18 April and the 2 May second round. The Interior ministry results page returned 403 (Cloudflare).",
   "No national referendum with a set date found (one news search)."
- ]}
+ ]
+}

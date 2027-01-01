@@ -1,0 +1,141 @@
+[
+  {
+    "country": "Tanzania",
+    "system": {
+      "value": "unitary presidential democratic republic",
+      "source": "https://en.wikipedia.org/wiki/Politics_of_Tanzania"
+    },
+    "leaders": {
+      "headOfState": {
+        "title": "President",
+        "name": "Samia Suluhu Hassan",
+        "source": "https://en.wikipedia.org/wiki/2025_Tanzanian_general_election"
+      },
+      "headOfGovernment": {
+        "title": "Prime Minister",
+        "name": "Mwigulu Lameck Nchemba",
+        "source": "https://www.parliament.go.tz"
+      }
+    },
+    "ruling": {
+      "value": "Chama Cha Mapinduzi (CCM)",
+      "source": "https://en.wikipedia.org/wiki/Politics_of_Tanzania"
+    },
+    "chambers": [
+      {
+        "name": "National Assembly",
+        "type": "unicameral",
+        "total": 403,
+        "source": "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Tanzania%29&oldid=1388747206",
+        "sourceType": "wikipedia",
+        "parties": [
+          {
+            "name": "Chama Cha Mapinduzi",
+            "short": "CCM",
+            "seats": 398,
+            "position": "centre-left",
+            "positionSource": "https://en.wikipedia.org/w/index.php?title=Chama_Cha_Mapinduzi&oldid=1391509833",
+            "side": "gov",
+            "sideSource": "https://en.wikipedia.org/wiki/Politics_of_Tanzania"
+          },
+          {
+            "name": "Alliance for Change and Transparency",
+            "short": "ACT",
+            "seats": 2,
+            "position": "left",
+            "positionSource": "https://en.wikipedia.org/w/index.php?title=Alliance_for_Change_and_Transparency&oldid=1389017922",
+            "side": "opp",
+            "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Tanzania)"
+          },
+          {
+            "name": "Chama cha Ukombozi wa Umma",
+            "short": "CHAUMMA",
+            "seats": 2,
+            "position": null,
+            "positionSource": null,
+            "side": "opp",
+            "sideSource": "https://en.wikipedia.org/wiki/National_Assembly_(Tanzania)"
+          },
+          {
+            "name": "Attorney General of Tanzania",
+            "short": "Attorney General",
+            "seats": 1,
+            "position": null,
+            "positionSource": null,
+            "side": "none",
+            "sideSource": null
+          }
+        ],
+        "asOf": "2026-12-21"
+      }
+    ],
+    "cabinet": [
+      {
+        "role": "Foreign affairs",
+        "name": "Mahmoud Thabit Kombo",
+        "source": "https://thecitizen.co.tz/tanzania/news/national/here-is-the-complete-list-of-tanzania-s-new-cabinet-of-27-ministers-and-29-deputies-5268016",
+        "note": "Minister of Foreign Affairs and East African Cooperation (news list, Nov 2025)"
+      },
+      {
+        "role": "Defence",
+        "name": "Rhimo Nyansaho",
+        "source": "https://thecitizen.co.tz/tanzania/news/national/here-is-the-complete-list-of-tanzania-s-new-cabinet-of-27-ministers-and-29-deputies-5268016",
+        "note": "Minister of Defence and National Service (news list, Nov 2025)"
+      },
+      {
+        "role": "Finance",
+        "name": "Khamis Mussa Omar",
+        "source": "https://thecitizen.co.tz/tanzania/news/national/here-is-the-complete-list-of-tanzania-s-new-cabinet-of-27-ministers-and-29-deputies-5268016",
+        "note": "Minister of Finance (news list, Nov 2025)"
+      },
+      {
+        "role": "Interior",
+        "name": "Patrobas Katambi",
+        "source": "https://www.ikulu.go.tz/cabinet",
+        "note": "Minister of Home Affairs (Waziri wa Mambo ya Ndani ya Nchi), appointed 8 January 2026 in a reshuffle, succeeding George Simbachawene (appointment date from The Citizen, not official)"
+      },
+      {
+        "role": "Labour",
+        "name": "Deus Clement Sangu",
+        "source": "https://thecitizen.co.tz/tanzania/news/national/here-is-the-complete-list-of-tanzania-s-new-cabinet-of-27-ministers-and-29-deputies-5268016",
+        "note": "Prime Minister's Office (Labour, Employment and Relations)"
+      },
+      {
+        "role": "Health",
+        "name": "Mohamed Omary Mchengerwa",
+        "source": "https://thecitizen.co.tz/tanzania/news/national/here-is-the-complete-list-of-tanzania-s-new-cabinet-of-27-ministers-and-29-deputies-5268016",
+        "note": "Minister of Health (news list, Nov 2025)"
+      },
+      {
+        "role": "Environment",
+        "name": "Hamad Yusuf Masauni",
+        "source": "https://thecitizen.co.tz/tanzania/news/national/here-is-the-complete-list-of-tanzania-s-new-cabinet-of-27-ministers-and-29-deputies-5268016",
+        "note": "Vice President's Office (Union and Environment) (news list, Nov 2025)"
+      }
+    ],
+    "elections": {
+      "last": {
+        "date": "2025-10-29",
+        "what": "General election (President, National Assembly, ward councillors)",
+        "source": "https://en.wikipedia.org/wiki/2025_Tanzanian_general_election"
+      },
+      "next": {
+        "date": "2030",
+        "what": "General election (five-year term; next_election 2030 per the election article)",
+        "source": "https://en.wikipedia.org/wiki/2025_Tanzanian_general_election"
+      }
+    },
+    "notes": "Official: parliament.go.tz loads (13th Parliament; names the Prime Minister as Mwigulu Lameck Nchemba) but shows no seat totals or party table; president's site (president.go.tz) and tanzania.go.tz/ikulu not usable for the current president: ikulu.go.tz/cabinet loads but still shows the previous cabinet (Nchemba as PM, Kabudi, Kikwete), so not used. Cabinet posts are from The Citizen's full list of the 2025/30 cabinet (news, not official; the Wikipedia Suluhu Cabinet article is out of date). Verify against the ministries' own sites when possible. Seats are the script's (Wikipedia; 403 total); parliament.go.tz gives no totals, so sourceType stays wikipedia. Sides: CCM in government; ACT and CHAUMMA opposition per Wikipedia's heading; the Attorney General seat is not a party (side none). Position null for CHAUMMA (no Wikipedia article with a position). Head of state from Wikipedia 2025 election article (President won the 29 Oct 2025 election). Next: five-year term, no date set. Interior updated 2027-01-01 (M14): ikulu.go.tz/cabinet lists \"Home Affairs: Patrobas Paschal Katambi\" and moha.go.tz names him as Waziri (report dated 4 Dec 2026); the previous name (Simbachawene) came from the old news list. The other six posts and both leaders match ikulu.go.tz/cabinet.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?title=National_Assembly_%28Tanzania%29&oldid=1388747206",
+      "https://en.wikipedia.org/w/index.php?title=Tanzania&oldid=1391144175",
+      "https://en.wikipedia.org/wiki/2025_Tanzanian_general_election",
+      "https://en.wikipedia.org/wiki/National_Assembly_(Tanzania)",
+      "https://en.wikipedia.org/wiki/Politics_of_Tanzania",
+      "https://thecitizen.co.tz/tanzania/news/national/here-is-the-complete-list-of-tanzania-s-new-cabinet-of-27-ministers-and-29-deputies-5268016",
+      "https://www.parliament.go.tz",
+      "https://www.ikulu.go.tz/cabinet",
+      "https://www.moha.go.tz/"
+    ]
+  }
+]

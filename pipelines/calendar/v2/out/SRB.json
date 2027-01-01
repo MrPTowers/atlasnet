@@ -10,23 +10,23 @@
    "term_years": 5,
    "system_note": "A runoff follows if no candidate has a majority of votes cast.",
    "last": {
-    "date": "2022-04-03",
-    "name": "2022 Serbian presidential election",
+    "date": "2026-12-27",
+    "name": "2026 Serbian presidential election (early)",
     "certified": null
    },
    "next": {
-    "date": "2026-12-27",
-    "latest": null,
-    "status": "scheduled",
-    "name": "2026 Serbian presidential election (early)",
-    "rule": "Called on 26 November 2026 by the Speaker of the National Assembly, acting president.",
-    "source": "https://www.rik.parlament.gov.rs/vest/824768/84-sednica-republicke-izborne-komisije.php",
+    "date": null,
+    "latest": "2031-11-27",
+    "status": "due by",
+    "name": "Next Serbian presidential election",
+    "rule": "Constitution arts. 115-116: five-year term from the oath before the National Assembly; the vote is called 90 days before the term ends and finished within the next 60 days.",
+    "source": "https://www.constituteproject.org/constitution/Serbia_2006?lang=en",
     "sourceType": "official",
     "postponed": []
    },
    "cert_lag_days": null,
    "results_url": "https://www.rik.parlament.gov.rs/",
-   "note": "Early election after Aleksandar Vučić resigned on 27 September 2026."
+   "note": "Counted from election day until the oath date is known; voting at 11 polling stations is repeated on 10 January 2027."
   },
   {
    "type": "legislative",
@@ -61,11 +61,17 @@
   "https://n1info.rs/vesti/rik-proglasio-konacne-rezultate-parlamentarnih-izbora/",
   "https://www.constituteproject.org/constitution/Serbia_2006?lang=en",
   "https://en.wikipedia.org/wiki/2026_Serbian_presidential_election",
-  "https://en.wikipedia.org/wiki/2026_Serbian_parliamentary_election"
+  "https://en.wikipedia.org/wiki/2026_Serbian_parliamentary_election",
+  "https://www.rik.parlament.gov.rs/vest/927368/103-sednica-republicke-izborne-komisije.php",
+  "https://www.rik.parlament.gov.rs/vest/sr/825317/88-sednica-republicke-izborne-komisije.php",
+  "https://www.rik.parlament.gov.rs/vest/926459/102-sednica-republicke-izborne-komisije.php"
  ],
- "checked": "2026-12-23",
+ "checked": "2027-01-01",
  "review": [
-  "The presidential vote is 4 days after this check: update 'last' and the certification after 27 December (runoff possible in January 2027).",
-  "17 November 2026 first sitting comes from Wikipedia's parliamentary election article."
+  "27 December 2026 vote: RIK 102nd session (28 Dec) gave preliminary results at 99.13% counted: Saičić 84.82%, Dačić 8.47%, Karić 4.17%. RIK 103rd session (31 Dec) annulled voting at 11 polling stations and set the repeat for 10 January 2027. No page found giving the final overall result, so certified is null.",
+  "The oath day was not found on 1 Jan 2027, so the deadline is counted from election day (five years, less the 30 days the vote must end before the term does); recount once the oath is taken.",
+  "Wikipedia's article (fetched 1 Jan 2027) gives 87.13% at 99.88% reporting, which differs from RIK's preliminary figures; RIK's numbers are used here, the percentages are not stored in the file.",
+  "17 November 2026 first sitting of the National Assembly comes from Wikipedia's parliamentary election article (unchanged).",
+  "Pages tried for the next date (1 Jan 2027): https://www.rik.parlament.gov.rs/ ; https://www.rik.parlament.gov.rs/vest/927368/103-sednica-republicke-izborne-komisije.php ; https://www.rik.parlament.gov.rs/vest/926459/102-sednica-republicke-izborne-komisije.php ; https://en.wikipedia.org/wiki/2026%E2%80%9327_Serbian_presidential_election ; https://www.constituteproject.org/constitution/Serbia_2006?lang=en (article 115-116 read)."
  ]
 }
