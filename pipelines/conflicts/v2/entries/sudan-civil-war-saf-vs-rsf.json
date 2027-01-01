@@ -14,17 +14,18 @@
   15.5
  ],
  "start": {
-  "date": "2023-04",
-  "label": "fighting erupts between the army and the RSF over plans to merge their forces (day not confirmed)",
-  "src": "https://www.aljazeera.com/news/2025/10/27/concerns-for-civilians-high-after-rsf-claims-control-of-sudans-el-fasher"
+  "date": "2023-04-15",
+  "label": "fighting breaks out between the army and the Rapid Support Forces",
+  "src": "https://news.un.org/en/story/2026/02/1166997"
  },
  "roots": null,
  "phase": null,
- "summary": "The army (SAF) and the Rapid Support Forces (RSF) remain at war. The SAF holds most of the north, east and centre, including Khartoum, while the RSF dominates much of Darfur after taking El Fasher in October 2025; Kordofan is the main contested zone, where the SAF gained ground in late 2026, and the RSF-linked Tasis coalition with SPLM-North holds parts of Blue Nile.",
+ "summary": "The army (SAF) and the Rapid Support Forces (RSF), former allies, have been at war since April 2023. The RSF controls most of Darfur and parts of Kordofan, the army holds Khartoum and the east, centre and north, and in December 2026 heavy fighting in Blue Nile displaced many thousands. On 25 December the army said RSF forces attacked Gedaref state from Ethiopian territory; Ethiopia does not accept responsibility.",
  "summarySrc": [
-  "https://www.aljazeera.com/news/2026/10/4/is-the-sudanese-army-gaining-momentum-against-the-rsf",
-  "https://www.aljazeera.com/news/2026/11/14/how-saf-successes-in-sudans-kordofan-could-turn-tide-against-the-rsf",
-  "https://sudanspost.com/territorial-control-map-sudan-conflict-as-of-june-21-2026"
+  "https://news.un.org/en/story/2026/02/1166997",
+  "https://www.thenationalnews.com/news/mena/2026/12/07/sudans-military-moves-troops-into-blue-nile-region-to-counter-rsf-offensive/",
+  "https://news.un.org/en/story/2026/12/1169061",
+  "https://allafrica.com/stories/202612280041.html"
  ],
  "sides": [
   {
@@ -69,21 +70,86 @@
   }
  ],
  "backers": [],
- "support": [],
- "casualties": [],
+ "support": [
+  {
+   "n": "United Arab Emirates",
+   "side": "b",
+   "kind": "arms, fighters and logistics through UAE-based individuals and companies (UN mission finding; the UAE denies it)",
+   "alleged": true,
+   "src": "https://documents.un.org/doc/undoc/gen/g26/136/64/pdf/g2613664.pdf"
+  },
+  {
+   "n": "Ethiopia",
+   "side": "b",
+   "kind": "training camp and rear base for RSF fighters (reported; Ethiopia does not accept it)",
+   "alleged": true,
+   "src": "https://www.timeslive.co.za/news/africa/2026-02-10-sudanese-rsf-fighters-training-at-secret-camp-in-ethiopia-say-sources/"
+  },
+  {
+   "n": "Turkey",
+   "side": "a",
+   "kind": "armed drones and other major arms (SIPRI)",
+   "alleged": true,
+   "src": "https://www.sipri.org/sites/default/files/2026-03/fs_2603_at_2025.pdf"
+  },
+  {
+   "n": "Iran",
+   "side": "a",
+   "kind": "armed drones and other major arms (SIPRI)",
+   "alleged": true,
+   "src": "https://www.sipri.org/sites/default/files/2026-03/fs_2603_at_2025.pdf"
+  },
+  {
+   "n": "Egypt",
+   "side": "a",
+   "kind": "air support, ammunition and training (reported; Egypt denies military support)",
+   "alleged": true,
+   "src": "https://euaa.europa.eu/coi/sudan/2025/security-situation/12-actors-conflict/122-international-actors"
+  },
+  {
+   "n": "Russia",
+   "side": "a",
+   "kind": "shifted its backing to the army (reported)",
+   "alleged": true,
+   "src": "https://euaa.europa.eu/coi/sudan/2025/security-situation/12-actors-conflict/122-international-actors"
+  }
+ ],
+ "casualties": [
+  {
+   "type": "civilians_killed",
+   "value": 2230,
+   "low": 2230,
+   "high": null,
+   "period": "1 January to 31 October 2026, deaths verified by the UN Human Rights Office",
+   "asOf": "2026-10-31",
+   "srcName": "UN Human Rights Office (OHCHR)",
+   "src": "https://transcripts.un.org/en/briefing/geneva/2026-11-17"
+  },
+  {
+   "type": "displaced_internal",
+   "value": 8679478,
+   "low": null,
+   "high": null,
+   "period": "internally displaced in Sudan, all 18 states",
+   "asOf": "2026-11-26",
+   "srcName": "IOM Displacement Tracking Matrix",
+   "src": "https://dtm.iom.int/reports/dtm-sudan-displacement-and-return-snapshot-12"
+  }
+ ],
  "control": {
   "method": "admin1",
-  "asOf": "2026-11-14",
+  "asOf": "2026-12-07",
   "rest": null,
   "restSrc": null,
-  "srcName": "Al Jazeera, 14 Nov 2026 (Kordofan/Darfur); Anadolu Agency, 30-31 Jul 2026 (state-by-state list)",
-  "src": "https://www.aljazeera.com/news/2026/11/14/how-saf-successes-in-sudans-kordofan-could-turn-tide-against-the-rsf",
+  "srcName": "The National, 7 Dec 2026 (national picture); Al Jazeera, 14 Nov 2026 (Kordofan and Darfur)",
+  "src": "https://www.thenationalnews.com/news/mena/2026/12/07/sudans-military-moves-troops-into-blue-nile-region-to-counter-rsf-offensive/",
   "licence": null,
   "areas": [
    {
     "side": "a",
     "kind": "held",
     "regions": [
+     "SD-NO",
      "SD-NR",
      "SD-RS",
      "SD-KA",
@@ -125,10 +191,19 @@
   "https://www.aljazeera.com/news/2026/10/4/is-the-sudanese-army-gaining-momentum-against-the-rsf",
   "https://www.aljazeera.com/news/2026/11/14/how-saf-successes-in-sudans-kordofan-could-turn-tide-against-the-rsf",
   "https://sudanspost.com/territorial-control-map-sudan-conflict-as-of-june-21-2026",
-  "https://www.aljazeera.com/news/2025/10/27/concerns-for-civilians-high-after-rsf-claims-control-of-sudans-el-fasher",
-  "https://data.unhcr.org/en/country/sdn"
+  "https://data.unhcr.org/en/country/sdn",
+  "https://news.un.org/en/story/2026/02/1166997",
+  "https://www.thenationalnews.com/news/mena/2026/12/07/sudans-military-moves-troops-into-blue-nile-region-to-counter-rsf-offensive/",
+  "https://news.un.org/en/story/2026/12/1169061",
+  "https://allafrica.com/stories/202612280041.html",
+  "https://documents.un.org/doc/undoc/gen/g26/136/64/pdf/g2613664.pdf",
+  "https://www.sipri.org/sites/default/files/2026-03/fs_2603_at_2025.pdf",
+  "https://euaa.europa.eu/coi/sudan/2025/security-situation/12-actors-conflict/122-international-actors",
+  "https://www.timeslive.co.za/news/africa/2026-02-10-sudanese-rsf-fighters-training-at-secret-camp-in-ethiopia-say-sources/",
+  "https://transcripts.un.org/en/briefing/geneva/2026-11-17",
+  "https://dtm.iom.int/reports/dtm-sudan-displacement-and-return-snapshot-12"
  ],
  "frozenBasis": null,
- "checked": "2026-12-05",
- "notes": null
+ "checked": "2026-12-28",
+ "notes": "No state is listed as a backer: Egyptian air and drone strikes from East Oweinat are reported (Reuters and New York Times, February 2026, https://kfgo.com/2026/02/03/egypts-drone-deployment-to-border-raises-stakes-in-sudans-civil-war-2/) but not confirmed by Egypt, a state or a UN report, so Egypt is under support. The UN Panel of Experts' 2026 final report is not officially published (a copy is at The Africa Report's site); it says the UAE supported the RSF with mercenaries and is not cited here. SIPRI (2021-25, may include pre-war deliveries) also names Belarus, Kyrgyzstan and the UAE as suppliers of the army; not listed. A reported Pakistani arms deal (suspended in April 2026 per Reuters) is not listed. Chad and Libya are named as transit territory, not as state supporters. No UN figure for the total number killed. Gedaref stays with the army: it said it repelled the 25 December attack; the RSF-led government claimed Gallabat. UN News and press.un.org meeting coverage of 28 December not yet available."
 }

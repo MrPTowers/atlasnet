@@ -28,11 +28,12 @@
   "label": "Fighting reignites after the 2022 truce unravels; major Houthi offensive follows in late August",
   "src": "https://www.aljazeera.com/news/2026/9/21/a-brief-history-of-the-yemen-conflict"
  },
- "summary": "The internationally recognised government and its Presidential Leadership Council (PLC) fight the Houthis (Ansar Allah), who hold the northwest including Sanaa, and the Southern Transitional Council (STC), whose seizure of Hadramawt and al-Mahra in December 2025 led to a Saudi-backed government counter-offensive in January 2026. Reporting in August and October 2026 describes renewed Houthi strikes and a Saudi-led air campaign against Houthi positions.",
+ "summary": "The internationally recognised government, led by the Presidential Leadership Council and backed by a Saudi-led coalition, fights the Houthis (Ansar Allah), who hold Sanaa and much of the northwest. Fighting that resumed in 2026 ended the relative calm of the 2022 truce, and the Houthis took Mocha in September. In late December they were besieging Taiz city, Saudi air strikes were hitting Houthi-held areas, and the Houthis were firing missiles and drones at Saudi Arabia.",
  "summarySrc": [
-  "https://www.aljazeera.com/news/2026/1/12/yemens-saudi-backed-government-retakes-southern-areas-from-stc-what-next",
-  "https://www.aljazeera.com/news/2026/6/9/mapping-who-controls-what-in-yemen-in-2026",
-  "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-it-carried-out-strikes-in-yemen/3791857"
+  "https://news.un.org/en/story/2026/12/1169020",
+  "https://www.aljazeera.com/news/2026/10/20/yemen-maps-show-10-years-of-changing-control",
+  "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces",
+  "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies"
  ],
  "sides": [
   {
@@ -42,7 +43,7 @@
    "basisSrc": null,
    "parties": [
     {
-     "name": "Houthi authorities (Ansar Allah), coded by UCDP as Government of Yemen (North Yemen)",
+     "name": "Houthis (Ansar Allah); UCDP records them as the government of Yemen (North Yemen)",
      "n": null,
      "kind": "armed group",
      "src": "https://ucdp.uu.se/conflict/230"
@@ -56,7 +57,7 @@
    "basisSrc": null,
    "parties": [
     {
-     "name": "Forces of the Presidential Leadership Council",
+     "name": "Internationally recognised government (Presidential Leadership Council) and allied forces",
      "n": null,
      "kind": "armed group",
      "src": "https://ucdp.uu.se/conflict/230"
@@ -67,29 +68,65 @@
  "backers": [
   {
    "n": "Saudi Arabia",
-   "side": "a",
+   "side": "b",
    "kind": "strikes",
-   "from": null,
+   "from": "2015-03",
    "to": null,
-   "src": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-it-carried-out-strikes-in-yemen/3791857"
+   "src": "https://www.aljazeera.com/news/2026/12/22/saudi-led-coalition-strikes-houthi-targets-as-un-warns-of-taiz-famine"
   },
   {
    "n": "United Arab Emirates",
    "side": "b",
    "kind": "troops",
    "from": null,
-   "to": null,
-   "src": "https://www.dawn.com/news/1964103"
+   "to": "2026-01",
+   "src": "https://www.trtworld.com/article/1de6397c0b7f"
   }
  ],
- "support": [],
- "casualties": [],
+ "support": [
+  {
+   "n": "Iran",
+   "side": "a",
+   "kind": "weapons, training, technical assistance and funding",
+   "alleged": false,
+   "src": "https://documents.un.org/api/symbol/access?s=S/2024/731&l=en"
+  },
+  {
+   "n": "Saudi Arabia",
+   "side": "b",
+   "kind": "budget grants, including public-sector salaries",
+   "alleged": false,
+   "src": "https://www.arabnews.com/saudi-arabia/saudi-arabia-provides-60m-to-support-yemen-govt-salaries-2647862"
+  }
+ ],
+ "casualties": [
+  {
+   "type": "civilians_killed",
+   "value": 101,
+   "low": null,
+   "high": null,
+   "period": "since 1 August 2026, UN-verified only",
+   "asOf": "2026-12-07",
+   "srcName": "UN Human Rights Office, via OCHA",
+   "src": "https://www.unocha.org/news/todays-top-news-global-humanitarian-overview-yemen-occupied-palestinian-territory-sudan"
+  },
+  {
+   "type": "displaced_internal",
+   "value": 430000,
+   "low": null,
+   "high": null,
+   "period": "newly displaced since 1 August 2026 (\"nearly 430,000\")",
+   "asOf": "2026-12-22",
+   "srcName": "OCHA",
+   "src": "https://www.unocha.org/news/todays-top-news-occupied-palestinian-territory-yemen-democratic-republic-congo-south-sudan"
+  }
+ ],
  "control": {
   "method": "admin1",
-  "asOf": "2026-10-20",
+  "asOf": "2026-10-13",
   "rest": null,
   "restSrc": null,
-  "srcName": "Al Jazeera, Yemen: Maps show 10 years of changing control, 20 Oct 2026 (map dated 13 Oct); Al Jazeera 5 Oct 2026; Al Jazeera 14 Jan 2026",
+  "srcName": "Al Jazeera, Yemen control map of 13 Oct 2026 (in the article of 20 Oct 2026); ISW/CTP and Al Jazeera, 24-27 Dec 2026, for the continuing fighting in Taiz and Lahj",
   "src": "https://www.aljazeera.com/news/2026/10/20/yemen-maps-show-10-years-of-changing-control",
   "licence": null,
   "areas": [
@@ -97,7 +134,17 @@
     "side": "a",
     "kind": "held",
     "regions": [
-     "YE-SA"
+     "YE-SA",
+     "YE-SN",
+     "YE-SD",
+     "YE-AM",
+     "YE-HJ",
+     "YE-HU",
+     "YE-MW",
+     "YE-RA",
+     "YE-DH",
+     "YE-IB",
+     "YE-BA"
     ]
    },
    {
@@ -106,6 +153,8 @@
     "regions": [
      "YE-HD",
      "YE-MR",
+     "YE-SH",
+     "YE-AB",
      "YE-AD"
     ]
    },
@@ -118,21 +167,31 @@
     ],
     "regions": [
      "YE-TA",
-     "YE-MA"
+     "YE-LA",
+     "YE-DA",
+     "YE-MA",
+     "YE-JA"
     ]
    }
   ]
  },
  "sources": [
   "https://ucdp.uu.se/conflict/230",
-  "https://www.aljazeera.com/news/2026/1/12/yemens-saudi-backed-government-retakes-southern-areas-from-stc-what-next",
-  "https://www.aljazeera.com/news/2026/6/9/mapping-who-controls-what-in-yemen-in-2026",
-  "https://www.dawn.com/news/1964103",
-  "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-it-carried-out-strikes-in-yemen/3791857",
+  "https://www.aljazeera.com/news/2026/10/20/yemen-maps-show-10-years-of-changing-control",
+  "https://www.aljazeera.com/news/2026/12/22/saudi-led-coalition-strikes-houthi-targets-as-un-warns-of-taiz-famine",
+  "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces",
+  "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies",
+  "https://news.un.org/en/story/2026/12/1169020",
+  "https://www.unocha.org/news/todays-top-news-global-humanitarian-overview-yemen-occupied-palestinian-territory-sudan",
+  "https://www.unocha.org/news/todays-top-news-occupied-palestinian-territory-yemen-democratic-republic-congo-south-sudan",
+  "https://documents.un.org/api/symbol/access?s=S/2024/731&l=en",
+  "https://www.arabnews.com/saudi-arabia/saudi-arabia-provides-60m-to-support-yemen-govt-salaries-2647862",
+  "https://www.criticalthreats.org/analysis/iran-update-december-24-2026",
   "https://www.aljazeera.com/news/2026/9/21/a-brief-history-of-the-yemen-conflict",
-  "https://www.congress.gov/crs_external_products/R/PDF/R48942/R48942.3.pdf"
+  "https://www.congress.gov/crs_external_products/R/PDF/R48942/R48942.3.pdf",
+  "https://www.trtworld.com/article/1de6397c0b7f"
  ],
  "frozenBasis": null,
- "checked": "2026-12-05",
- "notes": null
+ "checked": "2026-12-28",
+ "notes": "OWNER DECISION: sides are grey, but the government holds the UN seat and S/RES/2216 (2015) demands that the Houthis 'withdraw their forces from all areas they have seized, including the capital Sana'a'; under DECISIONS.md this would read government blue, Houthis red. Left unchanged. The United Arab Emirates is listed as a backer until January 2026, when it said it completed the withdrawal of all its forces (TRT World). The STC is no longer named: Al Jazeera reports a delegation announced its dissolution in January 2026, which coalition officials in Yemen rejected. Iran denies arming the Houthis; the listed support rests on the UN Panel of Experts (S/2024/731; the 2025 report S/2025/650 found seized weapons similar to Iranian ones; the 2026 final report could not be opened). No UN total of people killed since the war began, and no UN civilian figure after 7 December (ohchr.org refuses scripts). Control is by governorate; Socotra has no region id."
 }
